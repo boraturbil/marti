@@ -61,3 +61,19 @@ Opus kontrol/plan (alt ajan) → agy hydrogen/argon uygular (dosya sahipliğine 
 - **Hata düzeltmeleri:** çift Enter/aynı cevap 700 ms içinde yok sayılır (game.js `triedInputs`); boyutsuz pencerede 0x0 tuval çökmesi korundu.
 - **Geliştirici modu:** yerelde (localhost/file) varsayılan AÇIK → rota ve serbest oyun her açılışta rastgele soru verir, bugünün rotası sıfırlanıp tekrar oynanır. `?dev=0` kapatır, `?dev=1` açar. Yayında tarihe bağlı günlük rota (herkes için aynı) geçerli.
 - **Açık işler:** gerçek tam tur/diğer modlar elle oynanmadı; aynı dönem içinde sürekli kayan arka plan yok (sahneler döngüsel değil); yıl doğrulaması; yeni 30 sorunun gerçek doğruluk kontrolü; ekranda geliştirici etiketi yok; `launch.json` 5175 portu başka süreçte (sunucu rastgele porta düşüyor).
+
+## 2026-11-29 — v3 geliştirme turu (Opus planlar, Sonnet/Haiku uygular)
+**Kural:** kullanıcı "hiçbir şey sorma, opus planlasın sonnet yapsın" dedi; her yeni rapor/ilerlemede bu bölüm güncellenir. Planlar: `v3/rev/PV_PLAN.md`, `UI_PLAN.md`, `FUZZY_SPEC.md`, `GENERIC_MERGE_BRIEF.md`. Python yok, Node kullan.
+**Biten (push'lu, dal `entegrasyon`):**
+- Matcher: tek başına marka/ilk kelime en yüksek `sl`'li satıra gider (nintendo→Wii); ayarlanabilir bulanık otomatik kabul (`config.js` `FUZZY_*`, schumaer→Schumacher; AUTO 0.7, onay 0.6, büyük havuzda d≥2 yalnız onay); `autoFuzzy` bayrağı game.js'te onaysız kabul.
+- Genel/özel birleştirme: ~75 satır (peynir←tulum/örgü/çeçil…, tatlı 23, meslek 20, sebze 7, icat 7, uzay_sondasi 3…); raporlar `v3/rev/generic_merge_report_A/B/C.md` (büyük havuzlar video_oyunu, dunya_sehri, havayolu, hayvan, otomobil, turk_filmi, isletim_sistemi, film satır satır taranmadı).
+- Meyve: Amasya elması silindi, pay listesinde Elma.
+- `ui/tiers.js`: örnek cevap = oyuncu > hedef > en yüksek pay > en yüksek pv (+ "Wikipedia ilgisinden tahmini" etiketi). Yeni score_test.
+**Biten, HENÜZ push'lanmadı (çalışma ağacında):**
+- T1 `game.js`+`tools/game_smoke.js`: `actions.startDailyLeg`, bitmiş gün tekrar oynanamaz, günlük resume (store `days[today].legs[id].resume`, süre duvar saatiyle), süre Date.now tabanlı + visibilitychange, 1 harfli cevap serbest, öneri reddi = yeniden yaz, pending JSON kırpıldı (<50 KB), `round:end.nextLeg`, `day:complete.legs/rows`, `PUSULLA.config.DAILY_AUTOCHAIN=false` ile otomatik zincir kapatılabilir.
+- T3: matcher `normalize` +/# korunur (C++, C#, F#), prog_dili düzeltildi, `tools/alias_audit.js` (çapraz çakışma 66→0), `rev/ALIAS_AUDIT.md`. Bilinen açık: kesme işaretinden sonrasını siliyor (L'Aquila).
+- UI-A: `style.css` token/tip ölçeği/buton durumları. UI-B: `ui/menu.js` yeniden düzen, mobil tek sütun, rota bacakları startDailyLeg'e bağlı.
+**Süren:** W1b (`tools/harvest/80_pageviews.js`, MediaWiki action API 50 başlık/istek, son 60 gün; REST uç noktası 429 ile 2,5 saat sürecekti, bu yüzden 12 ay→60 gün) · UI-C (soru/sonuç/bitiş ekranları, bacak özeti, DAILY_AUTOCHAIN=false, kopyalama yedeği, Esc onayı).
+**Sırada:** UI-D (`ui/charts.js`, `ui/overlay.js`) → W2 pay hesabı (`tools/harvest/85_share_emit.js`, `data/share/*`, q_demo satır içi pay silinir) → W4a/b/c havuz genişletme (şarkı ~1500, yemek 150-300, meslek/icat ~400, Türkçe ağırlıklı) → W5 soru başına yükleme (index.html, loader.js, check.js; `daily.js` axisOf q.pool string olur) → T4 denge simülasyonu (`tools/tier_sim.js`) → T5 elle QA (`rev/QA_ELLE.md`).
+**Kararlar (kullanıcı adına verildi):** ağ kullanımı evet; boyut bütçesi = soru başına yükleme; KARAR 9 (listede olmayan=TAM) kalır; takvim dondurma yok; font = sistem fontu (indirme yok).
+**Açık/risk:** `check.js --demo` 2 eski boyut hatası (video_oyunu 252.7>250 KB, toplam 1878>1843 KB; W5 çözecek); bitmiş/yarım kalan oyunlar tarayıcıda elle oynanmadı; günlük takvim soru sayısına bağlı (soru eklenince kayar).
