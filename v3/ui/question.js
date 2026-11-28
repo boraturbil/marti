@@ -9,7 +9,7 @@
   var els = {}, badge = null;
   var st = {
     modeId: null, daily: false, index: 0, total: 5, tiers: [], closed: false,
-    sub: 'input', passOpen: false, lastValid: null, flyTimer: null, asOf: null, lastScore: 0
+    sub: 'input', exitAsk: false, passOpen: false, lastValid: null, flyTimer: null, asOf: null, lastScore: 0
   };
 
   function tierText(t) { return (t === 'pas' || t === 'sure') ? 'var(--dim-strong)' : 'var(--tier-' + t + ')'; }
@@ -144,6 +144,23 @@
     renderKeys();
   }
 
+  // soru sürerken Esc: menüye dönmeden önce onay iste (ilerleme motor tarafından kaydedilir)
+  function setExitAsk(on) {
+    st.exitAsk = !!on;
+    U.clear(els.exitBox);
+    els.exitBox.hidden = !on;
+    if (on) {
+      els.exitBox.appendChild(h('span', { class: 'tx', text: 'Menüye dönülsün mü? İlerleme kaydedilir.' }));
+      els.exitBox.appendChild(h('span', { class: 'acts' }, [
+        h('button', { class: 'btn btn-ok', type: 'button', onclick: function () { setExitAsk(false); U.act('toMenu'); } }, ['MENÜYE DÖN', U.kbd('↵')]),
+        h('button', { class: 'btn btn-no', type: 'button', onclick: function () { setExitAsk(false); focusInput(); } }, ['DEVAM ET', U.kbd('Esc')])
+      ]));
+      var b = els.exitBox.querySelector('.btn-ok');
+      if (b) { try { b.focus({ preventScroll: true }); } catch (e) { b.focus(); } }
+    }
+    renderKeys();
+  }
+
   function openPass() {
     if (st.passOpen) return;
     st.passOpen = true;
@@ -155,7 +172,8 @@
     U.clear(els.keys);
     els.keys.classList.remove('keys--tl');
     var items;
-    if (st.sub === 'confirm') items = [[['↵'], 'evet'], [['Esc'], 'hayır, düzelt']];
+    if (st.exitAsk) items = [[['↵'], 'menüye dön'], [['Esc'], 'devam et']];
+    else if (st.sub === 'confirm') items = [[['↵'], 'evet'], [['Esc'], 'hayır, düzelt']];
     else if (st.sub === 'result') items = [[['↵'], st.index + 1 >= st.total ? 'turu bitir' : 'sonraki soru'], [['Esc'], 'menü']];
     else items = [[['↵'], 'gönder'], [['Tab'], 'düğmelere geç'], [['Esc'], 'menü']];
     items.forEach(function (it) {
@@ -337,11 +355,12 @@
         h('span', null, [els.pass, els.passNote]),
         h('span', { text: 'Türkçe karakter şart değil' })
       ]);
+      els.exitBox = h('div', { class: 'fb fb--exit', role: 'alertdialog', 'aria-live': 'assertive', hidden: true });
       els.fbs = h('div', { class: 'fbs', 'aria-live': 'polite' });
       els.result = h('div', { class: 'result', 'aria-live': 'polite' });
       els.body = h('div', { class: 'qbody' }, [
         h('div', { class: 'q' }, [els.qline, els.scope]),
-        h('div', { class: 'qinput' }, [els.answer, els.aux, els.fbs]),
+        h('div', { class: 'qinput' }, [els.answer, els.aux, els.exitBox, els.fbs]),
         els.result
       ]);
       els.main = h('main', { class: 'qmain', 'data-sub': 'input' }, [els.timer, els.body]);
@@ -363,8 +382,14 @@
       var enter = e.key === 'Enter' || e.code === 'NumpadEnter';
       if (e.key === 'Escape') {
         e.preventDefault();
+        if (st.exitAsk) { setExitAsk(false); focusInput(); return; }
         if (st.sub === 'confirm') { U.act('confirmSuggestion', false); return; }
+        if (st.sub === 'input') { setExitAsk(true); return; }
         U.act('toMenu');
+        return;
+      }
+      if (st.exitAsk) {
+        if (enter && tag !== 'BUTTON') { e.preventDefault(); setExitAsk(false); U.act('toMenu'); }
         return;
       }
       if (st.sub === 'confirm' && enter) { e.preventDefault(); U.act('confirmSuggestion', true); return; }
@@ -396,6 +421,7 @@
         st.total = d.total || st.total;
         st.closed = !!d.closed;
         st.passOpen = false;
+        if (st.exitAsk) setExitAsk(false);
         st.lastValid = null;
         st.lastTimeout = false;
         st.lastPass = false;
