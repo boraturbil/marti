@@ -200,7 +200,8 @@
     lastReportKind: 'none',
     hasNoneThisQuestion: false,
     eraId: 'simdi',
-    locked: false
+    locked: false,
+    deadline: 0
   };
 
   var timerHandle = null;
@@ -487,14 +488,36 @@
     };
   }
 
+  // localStorage'a yazilan sonuc kopyasi: oyuncu + en iyi + ilk ~60 nokta (video_oyunu ~4.8k nokta tasimasin)
+  var PENDING_DOT_CAP = 60;
+  function capResultForStore(r) {
+    if (!r || !Array.isArray(r.dots)) return r;
+    var out = Object.assign({}, r);
+    var keep = [];
+    var restCount = 0;
+    for (var i = 0; i < r.dots.length; i++) {
+      var d = r.dots[i];
+      if (d && (d.isPlayer || d.isBest)) {
+        keep.push(d);
+      } else if (restCount < PENDING_DOT_CAP) {
+        restCount++;
+        keep.push(d);
+      }
+    }
+    out.dots = keep;
+    if (Array.isArray(r.best)) out.best = r.best.slice(0, 20);
+    return out;
+  }
+
   function savePending() {
     var s = readStore();
     var ids = [];
     for (var i = 0; i < state.roundQuestions.length; i++) {
       ids.push(state.roundQuestions[i].id);
     }
-    s.pending = {
-      dayKey: getTodayKey(),
+    var todayKey = getTodayKey();
+    var pend = {
+      dayKey: todayKey,
       modeId: state.modeId,
       activeSubModeId: state.activeSubModeId,
       daily: state.daily,
@@ -506,8 +529,22 @@
       rows: state.rows.slice(),
       questionIds: ids,
       phase: state.phase,
-      lastResult: state.lastResult
+      deadline: state.phase === 'question' ? state.deadline : null,
+      lastResult: capResultForStore(state.lastResult)
     };
+    if (state.daily) {
+      // Gunluk ayak: ilerleme gun kaydinda kilitli tutulur (serbest oyun pending'i ezse de kaybolmaz)
+      s.days = s.days || {};
+      var dayRec = (s.days[todayKey] = s.days[todayKey] || { legs: {}, completed: false, totalScore: 0 });
+      dayRec.legs = dayRec.legs || {};
+      var ex = dayRec.legs[state.modeId];
+      if (!ex || !ex.completed) {
+        dayRec.legs[state.modeId] = { completed: false, score: state.score, rows: state.rows.slice(), resume: pend };
+      }
+      s.pending = { ref: true, daily: true, dayKey: todayKey, modeId: state.modeId, questionIds: ids };
+    } else {
+      s.pending = pend;
+    }
     writeStore(s);
   }
 
@@ -570,34 +607,39 @@
     }
   }
 
+  // Duvar saati tabanli sayac: arka plan sekmesi interval'i kisse bile sure gercek zamanla akar.
+  function timerTick() {
+    if (!timerHandle) return;
+    var roundSec = getConfig('ROUND_SECONDS', 30);
+    var warnSec = getConfig('WARN', 5);
+    if (state.phase !== 'question') {
+      stopTimer();
+      return;
+    }
+    timerLeft = Math.max(0, +(((state.deadline || 0) - Date.now()) / 1000).toFixed(2));
+    if (timerLeft > roundSec) timerLeft = roundSec;
+    bus.emit('timer:tick', { left: timerLeft, total: roundSec });
+
+    var ceilSec = Math.ceil(timerLeft);
+    if (ceilSec <= warnSec && ceilSec > 0 && ceilSec !== lastWarnSecond) {
+      lastWarnSecond = ceilSec;
+      bus.emit('timer:warn', { left: ceilSec });
+    }
+
+    if (timerLeft <= 0) {
+      stopTimer();
+      handleTimeout();
+    }
+  }
+
+  // state.deadline (ms, Date.now) showQuestion'da ayarlanir; devam ederken kalan sure korunur.
   function startTimer() {
     stopTimer();
     var roundSec = getConfig('ROUND_SECONDS', 30);
-    var warnSec = getConfig('WARN', 5);
-    timerLeft = roundSec;
+    if (!state.deadline) state.deadline = Date.now() + roundSec * 1000;
     lastWarnSecond = -1;
-
-    bus.emit('timer:tick', { left: timerLeft, total: roundSec });
-
-    timerHandle = global.setInterval(function () {
-      if (state.phase !== 'question') {
-        stopTimer();
-        return;
-      }
-      timerLeft = Math.max(0, +(timerLeft - 0.25).toFixed(2));
-      bus.emit('timer:tick', { left: timerLeft, total: roundSec });
-
-      var ceilSec = Math.ceil(timerLeft);
-      if (ceilSec <= warnSec && ceilSec > 0 && ceilSec !== lastWarnSecond) {
-        lastWarnSecond = ceilSec;
-        bus.emit('timer:warn', { left: ceilSec });
-      }
-
-      if (timerLeft <= 0) {
-        stopTimer();
-        handleTimeout();
-      }
-    }, 250);
+    timerHandle = global.setInterval(timerTick, 250);
+    timerTick();
   }
 
   // --- Soru Secimi ---
@@ -729,7 +771,7 @@
 
     // Yerlesik fallback matcher
     var n = normText(raw);
-    if (!n) return { type: 'invalid', reason: 'En az 2 karakter yaz.' };
+    if (!n) return { type: 'invalid', reason: 'Bir şey yaz.' };
 
     // Gecersiz anahtarlar
     if (Array.isArray(q.invalid)) {
@@ -897,7 +939,7 @@
     });
   }
 
-  function showQuestion() {
+  function showQuestion(deadlineMs) {
     var total = state.total || getConfig('QUESTIONS_PER_ROUND', 5);
     var q = state.roundQuestions[state.index] || MOCK_QUESTIONS[state.index % MOCK_QUESTIONS.length];
     state.phase = 'question';
@@ -907,6 +949,7 @@
     state.triedInputs = Object.create(null);
     state.hasNoneThisQuestion = false;
     state.locked = false;
+    state.deadline = deadlineMs || (Date.now() + getConfig('ROUND_SECONDS', 30) * 1000);
 
     // Karma modda her soru icin bir alt-mod belirle
     if (state.modeId === 'karma') {
@@ -1133,6 +1176,54 @@
     recordZeroResult('(süre doldu)', 'sure');
   }
 
+  function completedLegsTotal(dayRec, exceptLegId) {
+    var total = 0;
+    var legs = (dayRec && dayRec.legs) || {};
+    for (var i = 0; i < state.dailyLegs.length; i++) {
+      var id = state.dailyLegs[i];
+      if (id !== exceptLegId && legs[id] && legs[id].completed) total += legs[id].score || 0;
+    }
+    return total;
+  }
+
+  // Siradaki bitmemis ayak: mevcut ayaktan sonrakilerden basla, basa sar; hepsi bittiyse null
+  function nextUnfinishedLeg(dayRec, afterLegId) {
+    var legs = (dayRec && dayRec.legs) || {};
+    var n = state.dailyLegs.length;
+    var start = state.dailyLegs.indexOf(afterLegId);
+    for (var k = 1; k <= n; k++) {
+      var id = state.dailyLegs[((start < 0 ? -1 : start) + k + n) % n];
+      if (!legs[id] || !legs[id].completed) return id;
+    }
+    return null;
+  }
+
+  function isDayDone(dayRec) {
+    return nextUnfinishedLeg(dayRec, null) === null;
+  }
+
+  function buildDayCompletePayload(s) {
+    var dayRec = (s.days && s.days[getTodayKey()]) || { legs: {} };
+    var legs = {};
+    var rows = [];
+    for (var i = 0; i < state.dailyLegs.length; i++) {
+      var id = state.dailyLegs[i];
+      var l = dayRec.legs && dayRec.legs[id];
+      if (l && l.completed) {
+        legs[id] = { completed: true, score: l.score || 0, rows: (l.rows || []).slice() };
+        rows = rows.concat(legs[id].rows);
+      }
+    }
+    return {
+      score: dayRec.totalScore || 0,
+      max: getConfig('DAY_MAX', 2000),
+      streak: (s.stats && s.stats.streak) || 1,
+      shareText: dayRec.shareText || '',
+      legs: legs,
+      rows: rows
+    };
+  }
+
   function finishRound() {
     stopTimer();
     clearPending();
@@ -1143,25 +1234,35 @@
     var todayKey = getTodayKey();
     var shareTextOut = '';
 
+    // Tamamlanmis gunluk ayak degismez: puan/en iyi/paylasim metni ezilmez
+    if (state.daily) {
+      var prevLeg = s.days && s.days[todayKey] && s.days[todayKey].legs && s.days[todayKey].legs[state.modeId];
+      if (prevLeg && prevLeg.completed) {
+        var dr0 = s.days[todayKey];
+        bus.emit('round:end', {
+          modeId: state.modeId,
+          score: prevLeg.score || 0,
+          max: getConfig('ROUND_MAX', 500),
+          rows: (prevLeg.rows || []).slice(),
+          nextLeg: nextUnfinishedLeg(dr0, state.modeId)
+        });
+        if (isDayDone(dr0)) bus.emit('day:complete', buildDayCompletePayload(s));
+        return;
+      }
+    }
+
     if (state.daily) {
       s.days = s.days || {};
       var dayRec = (s.days[todayKey] = s.days[todayKey] || { legs: {}, completed: false, totalScore: 0 });
+      dayRec.legs = dayRec.legs || {};
       dayRec.legs[state.modeId] = {
         completed: true,
         score: state.score,
         rows: state.rows.slice()
       };
 
-      var allDone = true;
-      var totalDayScore = 0;
-      for (var i = 0; i < state.dailyLegs.length; i++) {
-        var leg = dayRec.legs[state.dailyLegs[i]];
-        if (!leg || !leg.completed) {
-          allDone = false;
-        } else {
-          totalDayScore += leg.score || 0;
-        }
-      }
+      var allDone = isDayDone(dayRec);
+      var totalDayScore = completedLegsTotal(dayRec, null);
       dayRec.totalScore = totalDayScore;
       state.dailyScore = totalDayScore;
 
@@ -1183,6 +1284,7 @@
         }
       }
 
+      // EPOCH oncesi gunler #1'e sabitlenir
       var dayNum = (P.daily && typeof P.daily.dayKeyToEpochDay === 'function')
         ? Math.max(1, P.daily.dayKeyToEpochDay(todayKey) + 1)
         : 1;
@@ -1218,38 +1320,34 @@
 
     writeStore(s);
 
+    var nextLeg = state.daily ? nextUnfinishedLeg(s.days[todayKey], state.modeId) : null;
     bus.emit('round:end', {
       modeId: state.modeId,
       score: state.score,
       max: getConfig('ROUND_MAX', 500),
-      rows: state.rows.slice()
+      rows: state.rows.slice(),
+      nextLeg: nextLeg
     });
 
     if (state.daily) {
-      var nextLegIdx = -1;
-      var legsMap = (s.days[todayKey] && s.days[todayKey].legs) || {};
-      for (var li = 0; li < state.dailyLegs.length; li++) {
-        if (!legsMap[state.dailyLegs[li]] || !legsMap[state.dailyLegs[li]].completed) {
-          nextLegIdx = li;
-          break;
+      if (nextLeg) {
+        // Varsayilan: siradaki ayaga otomatik gec (DAILY_AUTOCHAIN=false ile kapatilir; ui startDailyLeg cagirir)
+        if (getConfig('DAILY_AUTOCHAIN', true)) {
+          beginDailyLeg(nextLeg);
         }
-      }
-      if (nextLegIdx !== -1) {
-        state.dailyLegIndex = nextLegIdx;
-        state.locked = false;
-        startMode(state.dailyLegs[nextLegIdx], true);
       } else {
-        bus.emit('day:complete', {
-          score: state.dailyScore,
-          max: getConfig('DAY_MAX', 2000),
-          streak: s.stats.streak || 1,
-          shareText: shareTextOut
-        });
+        bus.emit('day:complete', buildDayCompletePayload(s));
       }
     }
   }
 
   function resumeFromPending(pending) {
+    if (pending && pending.ref && pending.daily) {
+      var rs = readStore();
+      var rd = rs.days && rs.days[pending.dayKey];
+      var rl = rd && rd.legs && rd.legs[pending.modeId];
+      pending = (rl && !rl.completed && rl.resume) ? rl.resume : null;
+    }
     if (!pending || !pending.modeId || !Array.isArray(pending.questionIds) || !pending.questionIds.length) {
       return false;
     }
@@ -1276,6 +1374,14 @@
     state.score = pending.score || 0;
     state.rows = Array.isArray(pending.rows) ? pending.rows : [];
     state.roundQuestions = rQs;
+    state.deadline = 0;
+    state.pendingConfirm = null;
+    if (state.daily) {
+      var li0 = state.dailyLegs.indexOf(state.modeId);
+      if (li0 >= 0) state.dailyLegIndex = li0;
+      var rs2 = readStore();
+      state.dailyScore = completedLegsTotal(rs2.days && rs2.days[getTodayKey()], state.modeId) + state.score;
+    }
 
     safeSetModeScene(state.modeId);
     bus.emit('mode:start', { modeId: state.modeId, daily: state.daily, total: state.total });
@@ -1288,7 +1394,8 @@
       setBodyAttrs();
       bus.emit('result:show', pending.lastResult);
     } else {
-      showQuestion();
+      var dl = (pending.phase === 'question' && typeof pending.deadline === 'number') ? pending.deadline : 0;
+      showQuestion(dl);
     }
     return true;
   }
@@ -1344,24 +1451,50 @@
     showMenu();
   }
 
+  function beginDailyLeg(legId) {
+    var idx = state.dailyLegs.indexOf(legId);
+    if (idx < 0) return false;
+    var s = readStore();
+    var dayRec = (s.days && s.days[getTodayKey()]) || { legs: {}, totalScore: 0 };
+    var legRec = dayRec.legs && dayRec.legs[legId];
+    if (legRec && legRec.completed) {
+      if (isDayDone(dayRec)) bus.emit('day:complete', buildDayCompletePayload(s));
+      return false;
+    }
+    state.dailyLegIndex = idx;
+    state.dailyScore = completedLegsTotal(dayRec, legId);
+    state.locked = false;
+    if (legRec && legRec.resume && resumeFromPending(legRec.resume)) return true;
+    startMode(legId, true);
+    return true;
+  }
+
   P.actions = {
     startDaily: function () {
       var s = readStore();
       var todayKey = getTodayKey();
       if (isDevMode() && s.days && s.days[todayKey]) { delete s.days[todayKey]; writeStore(s); s = readStore(); }
       var dayRec = (s.days && s.days[todayKey]) || { legs: {}, totalScore: 0 };
-      var startIdx = 0;
-      for (var i = 0; i < state.dailyLegs.length; i++) {
-        var leg = dayRec.legs && dayRec.legs[state.dailyLegs[i]];
-        if (!leg || !leg.completed) {
-          startIdx = i;
-          break;
-        }
+      if (isDayDone(dayRec)) {
+        // Biten gun tekrar oynanmaz: kayitli sonucu goster
+        stopTimer();
+        state.phase = 'summary';
+        state.locked = false;
+        setBodyAttrs();
+        bus.emit('day:complete', buildDayCompletePayload(s));
+        return;
       }
-      state.dailyLegIndex = startIdx;
-      state.dailyScore = dayRec.totalScore || 0;
-      state.locked = false;
-      startMode(state.dailyLegs[startIdx], true);
+      // Yarim kalan ayak varsa ona don; yoksa ilk bitmemis ayak
+      var pick = null;
+      for (var i = 0; i < state.dailyLegs.length && !pick; i++) {
+        var l = dayRec.legs && dayRec.legs[state.dailyLegs[i]];
+        if (l && !l.completed && l.resume) pick = state.dailyLegs[i];
+      }
+      beginDailyLeg(pick || nextUnfinishedLeg(dayRec, null));
+    },
+    // Gunluk ayagi (yaygin/nadir/eski/yeni) herhangi bir sirada, KAYITLI ayak olarak baslatir/surdurur.
+    startDailyLeg: function (legId) {
+      return beginDailyLeg(legId);
     },
     selectMode: function (modeId) {
       if (!modeId) return;
@@ -1385,8 +1518,8 @@
       if (state.triedInputs && state.triedInputs[tryKey] && nowT - state.triedInputs[tryKey] < 700) return; // çift tetik
       if (state.triedInputs) state.triedInputs[tryKey] = nowT;
       state.lastRawInput = raw;
-      if (raw.length < 2) {
-        bus.emit('answer:invalid', { raw: raw, reason: 'En az 2 karakter yaz.' });
+      if (raw.length < 1) {
+        bus.emit('answer:invalid', { raw: raw, reason: 'Bir şey yaz.' });
         return;
       }
 
@@ -1427,11 +1560,8 @@
       state.pendingConfirm = null;
 
       if (!accept) {
-        // Hayir ise soru cevap olarak yanlis sayilir
-        state.locked = true;
-        stopTimer();
-        bus.emit('answer:invalid', { raw: pending.raw, reason: 'Öneri reddedildi, yanlış sayıldı.' });
-        recordZeroResult(pending.raw + ' (yanlış)', 'zayif');
+        // Hayir: soru bitmez, sayac akmaya devam eder; oyuncu yeniden yazar
+        bus.emit('answer:invalid', { raw: pending.raw, reason: 'Öneri reddedildi, yeniden yaz.' });
         return;
       }
 
@@ -1490,7 +1620,7 @@
       var s = readStore();
       var todayKey = getTodayKey();
       var dayRec = s.days && s.days[todayKey];
-      var text = (dayRec && dayRec.shareText) || ('PUSULLA Günün Rotası: ' + state.dailyScore + '/2000');
+      var text = (dayRec && dayRec.shareText) || ('PUSULLA Günün Rotası: ' + state.dailyScore + '/' + getConfig('DAY_MAX', 2000));
       if (global.navigator && global.navigator.clipboard && typeof global.navigator.clipboard.writeText === 'function') {
         global.navigator.clipboard.writeText(text).catch(function () {});
       }
@@ -1524,6 +1654,12 @@
   };
 
   function init() {
+    if (global.document && typeof global.document.addEventListener === 'function' && !init._vis) {
+      init._vis = true;
+      global.document.addEventListener('visibilitychange', function () {
+        if (!global.document.hidden) timerTick();
+      });
+    }
     var root = global.document ? global.document.getElementById('app') : null;
     if (P.ui && typeof P.ui.mount === 'function' && root) {
       P.ui.mount(root);

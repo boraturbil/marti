@@ -253,7 +253,14 @@
       "note": "genel bilgi - Vikipedi ile dogrulanacak"
     }
   ],
-  "alias": {},
+  "alias": {
+    "Bedri Rahmi Eyüboğlu Müze Evi": [
+      "!Müze"
+    ],
+    "Anadolu Hisarı": [
+      "!Yenicehisar"
+    ]
+  },
   "year": {
     "Maslak Kasrı": {
       "year": 1984,

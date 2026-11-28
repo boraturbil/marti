@@ -189,6 +189,8 @@
       .toLocaleLowerCase('tr-TR')
       .replace(/\u0307/g, '')
       .replace(/['’][^\s]*/g, '')
+      // C++ / C# / F#: harfe bitişik +/# anlam taşır (c plus plus / c sharp); "c" ile çakışmasın
+      .replace(/([a-z0-9])(\+{1,3}|#)/g, function (m, c, sym) { return c + (sym === '#' ? ' sharp ' : sym.replace(/\+/g, ' plus ')); })
       .replace(/[.,!?;:"“”…–—()\[\]{}\-_/\\&+*=<>~`|@#%^$]+/g, ' ')
       .replace(/\s+/g, ' ')
       .trim();

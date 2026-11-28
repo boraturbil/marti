@@ -80,7 +80,7 @@
     ["Askam",[],1962,"Q4807118",7,4],
     ["FNSS",["FNSS Company"],1988,"Q5426786",7,4],
     ["Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş.",["Kardemir"],1937,"Q6100799",7,4],
-    ["TTNET",["TTNET Anonim Şirketi","TTNET AŞ","Türk Telekom Net","türktelekom"],2006,"Q7671959",7,4],
+    ["TTNET",["TTNET Anonim Şirketi","TTNET AŞ","Türk Telekom Net"],2006,"Q7671959",7,4],
     ["Türk Ekonomi Bankası",["TEB"],1927,"Q7862447",7,4],
     ["TİSAŞ",[],1993,"Q7862595",7,4],
     ["Şişecam",[],1935,"Q8082554",7,4],

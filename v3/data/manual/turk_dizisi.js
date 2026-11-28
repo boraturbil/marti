@@ -666,7 +666,11 @@
       "note": "genel bilgi - Vikipedi ile dogrulanacak"
     }
   ],
-  "alias": {},
+  "alias": {
+    "Ben Gri": [
+      "!The Choice"
+    ]
+  },
   "year": {}
 };
   if (typeof module !== 'undefined' && module.exports) {

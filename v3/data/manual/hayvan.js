@@ -243,7 +243,23 @@
       "note": "genel bilgi - Vikipedi ile dogrulanacak"
     }
   ],
-  "alias": {},
+  "alias": {
+    "Serapias vomeracea": [
+      "!sağırkulağı"
+    ],
+    "Himantoglossum caprinum": [
+      "!kayışlı keşkeş"
+    ],
+    "Achillea collina": [
+      "!Civanperçemi"
+    ],
+    "Ada çayı": [
+      "!Salvia"
+    ],
+    "Spiranthes": [
+      "!incisalebi"
+    ]
+  },
   "year": {}
 };
   if (typeof module !== 'undefined' && module.exports) {

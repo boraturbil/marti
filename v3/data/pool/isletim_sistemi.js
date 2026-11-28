@@ -198,7 +198,7 @@
     ["Nintendo 3DS sistem yazılımı",[],2011,"Q3138061",10,4],
     ["MP/M",[],1979,"Q3317219",10,4],
     ["Junos",[],1998,"Q4041744",10,4],
-    ["System 1",["Macintosh System Software"],1984,"Q7663614",10,4],
+    ["System 1",[],1984,"Q7663614",10,4],
     ["Nokia X platform",["Nokia X"],2014,"Q15814161",9,4],
     ["TinyOS",[],2000,"Q1934217",9,4],
     ["Android 1.1",["Petit Four"],2009,"Q23310067",9,4],

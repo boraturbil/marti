@@ -610,8 +610,34 @@
     }
   ],
   "alias": {
+    "C": [
+      "!c artı artı",
+      "!c plus plus",
+      "!Microsoft Java",
+      "!C minus minus"
+    ],
+    "C++": [
+      "c artı artı",
+      "c plus plus",
+      "cpp"
+    ],
+    "C#": [
+      "c sharp",
+      "c diyez",
+      "csharp",
+      "Microsoft Java"
+    ],
     "Python 3": [
       "Python"
+    ],
+    "TurboBasic": [
+      "!PowerBASIC"
+    ],
+    "Monkey X": [
+      "!Monkey"
+    ],
+    "Casio BASIC": [
+      "!BASIC"
     ]
   },
   "year": {

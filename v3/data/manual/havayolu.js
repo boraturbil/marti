@@ -25,7 +25,28 @@
       "note": "genel bilgi - Vikipedi ile dogrulanacak"
     }
   ],
-  "alias": {},
+  "alias": {
+    "LATAM Airlines Colombia": [
+      "!LATAM Airways",
+      "!LATAM Airlines"
+    ],
+    "LATAM Airlines Ecuador": [
+      "!LATAM",
+      "!LATAM Airlines"
+    ],
+    "Aero Contractors": [
+      "!Aero"
+    ],
+    "Smartwings Slovakia": [
+      "!Travel Service"
+    ],
+    "Copenhagen Air Taxi": [
+      "!CAT"
+    ],
+    "National Airways Corporation": [
+      "!NAC"
+    ]
+  },
   "year": {}
 };
   if (typeof module !== 'undefined' && module.exports) {

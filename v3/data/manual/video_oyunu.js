@@ -76,13 +76,16 @@
       "PUBG"
     ],
     "The Legend of Zelda: Breath of the Wild": [
-      "Zelda"
+      "!Zelda"
     ],
     "The Witcher 3: Wild Hunt": [
       "The Witcher 3"
     ],
     "Grand Theft Auto: San Andreas": [
       "GTA San Andreas"
+    ],
+    "Tekken 1": [
+      "!Tekken"
     ]
   },
   "year": {}

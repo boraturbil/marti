@@ -75,6 +75,45 @@
     ],
     "Harry Potter ve Felsefe Taşı": [
       "Harry Potter"
+    ],
+    "Ölümsüz": [
+      "!The Crow"
+    ],
+    "Onur Savaşı": [
+      "!The Hunt"
+    ],
+    "Muhteşem Yedili": [
+      "!The Magnificent Seven"
+    ],
+    "Günah Tohumu 3": [
+      "!Carrie"
+    ],
+    "Cadılar Bayramı": [
+      "!Halloween"
+    ],
+    "HII: Katliam": [
+      "!Halloween II"
+    ],
+    "Batan Güneş": [
+      "!Eclipse"
+    ],
+    "Zaman makinesi": [
+      "!The Time Machine"
+    ],
+    "Taksi Tahran": [
+      "!Taxi"
+    ],
+    "Klass": [
+      "!The Class"
+    ],
+    "Canavar": [
+      "!Monster"
+    ],
+    "Aklım Karıştı": [
+      "!Girl"
+    ],
+    "Ghostbusters: Hayalet Avcıları": [
+      "!Ghostbusters"
     ]
   },
   "year": {}

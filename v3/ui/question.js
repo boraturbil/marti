@@ -12,6 +12,7 @@
     sub: 'input', passOpen: false, lastValid: null, flyTimer: null, asOf: null, lastScore: 0
   };
 
+  function tierText(t) { return (t === 'pas' || t === 'sure') ? 'var(--dim-strong)' : 'var(--tier-' + t + ')'; }
   function cfgNum(k, d) { var c = U.cfg(); return (c && typeof c[k] === 'number') ? c[k] : d; }
 
   /* ---------- başlık ---------- */
@@ -184,7 +185,7 @@
     var player = d.player || {};
     var timedOut = st.lastTimeout, passed = st.lastPass;
     var head = h('div', { class: 'res-head' }, [
-      h('div', { class: 'res-tier' + (tier === 'tam' && !timedOut ? ' res-tier-tam' : ''), style:'color:var(--tier-' + tier + ')' }, [
+      h('div', { class: 'res-tier' + (tier === 'tam' && !timedOut ? ' res-tier-tam' : ''), style: 'color:' + tierText(timedOut ? 'sure' : (passed ? 'pas' : tier)) }, [
         h('span', { class: 'res-dot', style: 'background:var(--tier-' + tier + ')' }),
         timedOut ? 'SÜRE DOLDU' : (passed ? 'GEÇİLDİ' : U.tierLabel(tier))
       ]),
@@ -324,7 +325,7 @@
 
       els.qline = h('div', { class: 'q-line' });
       els.scope = h('div', { class: 'scope' });
-      els.input = h('input', { type: 'text', autocomplete: 'off', spellcheck: 'false', maxlength: '80', 'aria-label': 'Cevabın', placeholder: 'Cevabını yaz…' });
+      els.input = h('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'go', maxlength: '80', 'aria-label': 'Cevabın', placeholder: 'Cevabını yaz…' });
       els.input.addEventListener('input', function () {
         if (st.sub === 'confirm') { dropConfirm(); setSub('input'); }
       });

@@ -238,6 +238,7 @@
     SEED_PREFIX: 'pusulla|',
     BOTH_FEEDS_SINGLE: true,
     DAILY_LEGS: ['yaygin', 'nadir', 'eski', 'yeni'],
+    DAILY_AUTOCHAIN: false, // sıradaki bacağı UI başlatır (özet ekranında "SONRAKİ BACAK")
     NORMAL_MODES: ['yaygin', 'nadir', 'eski', 'yeni'],
     KARMA_MODES: ['klasik', 'gundem', 'antika', 'kesif'],
     MODE_ORDER: ['yaygin', 'nadir', 'eski', 'yeni', 'klasik', 'gundem', 'antika', 'kesif', 'rota'],

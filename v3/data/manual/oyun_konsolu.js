@@ -248,7 +248,14 @@
       "note": "genel bilgi - Vikipedi ile dogrulanacak"
     }
   ],
-  "alias": {},
+  "alias": {
+    "PSP-3000 serisi": [
+      "!PSP 3000"
+    ],
+    "PlayStation Portable": [
+      "!PSP-3000"
+    ]
+  },
   "year": {
     "Fantezi video oyun konsolu": {
       "year": 2014,

@@ -37,6 +37,15 @@
     ],
     "BYD Auto": [
       "BYD"
+    ],
+    "Automobilwerk Eisenach": [
+      "!EMW"
+    ],
+    "Maybach Manufaktur": [
+      "!Maybach"
+    ],
+    "Reichenberger Automobil Fabrik": [
+      "!RAF"
     ]
   },
   "year": {}

@@ -12,7 +12,7 @@
     ["Kayıp Balık Nemo",["Finding Nemo"],2003,"Q132863",92,4],
     ["Ratatuy",["Ratatouille"],2007,"Q170035",90,4],
     ["Oyuncak Hikâyesi",["Toy Story"],1995,"Q171048",116,4],
-    ["Yukarı Bak",["Up"],2009,"Q174811",85,4],
+    ["Yukarı Bak",[],2009,"Q174811",85,4],
     ["Arabalar",["Cars"],2006,"Q182153",82,5],
     ["Oyuncak Hikâyesi 2",["Toy Story 2"],1999,"Q187266",89,4],
     ["Oyuncak Hikâyesi 3",["Toy Story 3"],2010,"Q187278",86,4],

@@ -9,7 +9,7 @@
   cols: ["label","aliases","year","src","sl","f"],
   rows: [
     ["Wii",["Nintendo Wii","Revolution"],2006,"Q8079",87,4],
-    ["PlayStation Portable",["PSP","Sony PSP","Play Station Portable","PS Portable","PSP-1000","PSP-1006","PSP-2006","PSP-3000"],2004,"Q170325",71,4],
+    ["PlayStation Portable",["PSP","Sony PSP","Play Station Portable","PS Portable","PSP-1000","PSP-1006","PSP-2006"],2004,"Q170325",71,4],
     ["Nintendo DS",["DS Game card","DS Oyun kartı","Developers' System","Double Screen","Dual Screen","IiQue DS","iQue Dual Screen","N DS","Nintendo Developers' System","Nintendo Double Screen","Nintendo Dual Screen","Project Nitro"],2004,"Q170323",68,4],
     ["Nintendo 64",["N 64","N64","Famicom 64","Family Computer 64","FC 64","FC64","NINTENDO64","Project Reality","Ultra 64","Nintendo Ultra 64"],1996,"Q184839",65,4],
     ["PlayStation Vita",["Vita","PSV","Psvita"],2011,"Q188808",62,4],
@@ -98,7 +98,7 @@
     ["Panasonic M2",[],null,"Q7130104",9,0],
     ["VTech Socrates",[],1988,"Q7907638",9,4],
     ["Cybiko",[],1998,"Q1147227",8,4],
-    ["PSP-3000 serisi",["PSP 3000","PSP3","Psp3000","PlayStation Portable 3000"],2008,"Q2737730",8,4],
+    ["PSP-3000 serisi",["PSP3","Psp3000","PlayStation Portable 3000"],2008,"Q2737730",8,4],
     ["GPD Win",[],2016,"Q27983315",8,4],
     ["GPD XD",[],2015,"Q30592482",8,4],
     ["Ping-O-Tronic",["Sèleco Ping-O-Tronic","Zanussi Ping-O-Tronic"],1974,"Q3388702",8,4],

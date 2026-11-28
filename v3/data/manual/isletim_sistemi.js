@@ -928,7 +928,11 @@
       "note": "genel bilgi - Vikipedi ile dogrulanacak"
     }
   ],
-  "alias": {},
+  "alias": {
+    "System 1": [
+      "!Macintosh System Software"
+    ]
+  },
   "year": {
     "Dartmouth Time Sharing System": {
       "year": 1964,

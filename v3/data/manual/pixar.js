@@ -63,7 +63,7 @@
       "WALL-E"
     ],
     "Yukarı Bak": [
-      "Up"
+      "!Up"
     ],
     "Oyuncak Hikâyesi 3": [
       "Toy Story 3"

@@ -304,7 +304,7 @@
     ["Seni Kalbime Sakladım",[],2022,"Q113513782",4,4],
     ["Gelsin Hayat Bildiği Gibi",[],2022,"Q113699730",4,4],
     ["Kusursuz Kiracı",[],2022,"Q113952906",4,4],
-    ["Ben Gri",["The Choice"],2022,"Q114840976",4,4],
+    ["Ben Gri",[],2022,"Q114840976",4,4],
     ["Hayat Bugün",["New Amsterdam"],2022,"Q115343990",4,4],
     ["Bir Peri Masalı",[],2022,"Q115550217",4,4],
     ["Barbaros Hayreddin: Sultanın Fermanı",[],2022,"Q116457184",4,4],

@@ -147,6 +147,9 @@
   "alias": {
     "Sabancı Holding": [
       "Sabancı"
+    ],
+    "TTNET": [
+      "!türktelekom"
     ]
   },
   "year": {}

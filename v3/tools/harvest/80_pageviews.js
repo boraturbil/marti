@@ -1,5 +1,5 @@
 'use strict';
-// W1: Wikimedia pageviews (tr+en, last 12 full months) per pool row.
+// W1: Wikimedia pageviews (tr+en, last ~60 days via action API, 50 titles/request) per pool row.
 // Usage: node tools/harvest/80_pageviews.js [--pool sarki|--only sarki] [--offline] [--limit N]
 // Output: out/pv_<pool>.json {qid:{tr,en,raw}}; cache: out/cache/pv/{wd|tr|en}/{qid}.json
 const fs = require('fs');
@@ -11,8 +11,7 @@ const POOL_DIR = path.join(ROOT, 'data', 'pool');
 const OUT_DIR = path.join(__dirname, 'out');
 const CACHE = path.join(OUT_DIR, 'cache', 'pv');
 const UA = 'pusulla-harvest/1.0 (offline quiz data tool)';
-let DELAY = 1000; // adaptive: grows on 429 (Wikimedia rate limit is strict for anonymous clients)
-const START = '20251101', END = '20261031';
+let DELAY = 300; // adaptive: grows on 429 (Wikimedia rate limit is strict for anonymous clients)
 
 function parseArgs(argv) {
   const a = { only: null, offline: false, limit: 0 };
@@ -40,7 +39,9 @@ async function getJson(url) {
     if (res.status === 404) return { notFound: true };
     if (res.status === 429 || res.status >= 500) { if (process.env.PVDBG) console.log("retry", res.status, url); stats.retries++; const ra = +res.headers.get("retry-after") || 0; await sleep(Math.max(ra * 1000 + 500, 2000 * 2 ** attempt)); continue; }
     if (!res.ok) { stats.failures++; return null; }
-    return res.json();
+    const jj = await res.json();
+    if (jj && jj.error && jj.error.code === 'maxlag') { stats.retries++; await sleep(3000 * (attempt + 1)); continue; }
+    return jj;
   }
   stats.failures++;
   return null;
@@ -72,18 +73,46 @@ async function resolveBatch(qids, offline) {
   }
 }
 
-async function views(wiki, qid, title, offline) {
-  const p = path.join(CACHE, wiki, qid + '.json');
-  const c = rd(p);
-  if (c) return c.total;
-  if (!title) { if (!offline) wr(p, { title: null, total: 0 }); return 0; }
-  if (offline) return 0;
-  const url = `https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/${wiki}.wikipedia/all-access/user/${encodeURIComponent(title.replace(/ /g, '_'))}/monthly/${START}/${END}`;
-  const j = await getJson(url);
-  if (j === null) return 0; // failure: not cached, retried next run
-  const total = j.items ? j.items.reduce((s, it) => s + it.views, 0) : 0;
-  wr(p, { title, total });
-  return total;
+// Batched action-API pageviews (last ~60 days, 50 titles/request). Cache: cache/pv/{tr60|en60}/{qid}.json = {title,total}
+async function fetchViews(wiki, items, offline) { // items: [{qid,title}]
+  const dir = wiki + '60';
+  const need = [];
+  const res = {};
+  for (const it of items) {
+    const c = rd(path.join(CACHE, dir, it.qid + '.json'));
+    if (c) res[it.qid] = c.total;
+    else if (!it.title) { if (!offline) wr(path.join(CACHE, dir, it.qid + '.json'), { title: null, total: 0 }); res[it.qid] = 0; }
+    else if (offline) res[it.qid] = 0;
+    else need.push(it);
+  }
+  for (let i = 0; i < need.length; i += 50) {
+    const b = need.slice(i, i + 50);
+    const url0 = 'https://' + wiki + '.wikipedia.org/w/api.php?action=query&prop=pageviews&format=json&redirects=1&maxlag=5&titles=' + encodeURIComponent(b.map(x => x.title).join('|'));
+    const totals = {}; // final title -> sum
+    const map = {};    // from -> to
+    let cont = '', ok = true;
+    for (let g = 0; g < 20; g++) {
+      const j = await getJson(url0 + (cont ? '&pvipcontinue=' + encodeURIComponent(cont) : ''));
+      if (!j || !j.query) { ok = false; break; }
+      for (const n of j.query.normalized || []) map[n.from] = n.to;
+      for (const r of j.query.redirects || []) map[r.from] = r.to;
+      for (const p of Object.values(j.query.pages || {})) {
+        let t = totals[p.title] || 0;
+        for (const v of Object.values(p.pageviews || {})) t += v || 0;
+        totals[p.title] = t;
+      }
+      if (j.continue && j.continue.pvipcontinue) cont = j.continue.pvipcontinue; else break;
+    }
+    if (!ok) { for (const it of b) res[it.qid] = 0; continue; } // not cached; retried next run
+    for (const it of b) {
+      let t = it.title, k = 0;
+      while (map[t] && k++ < 5) t = map[t];
+      const total = totals[t] || 0;
+      wr(path.join(CACHE, dir, it.qid + '.json'), { title: t, total });
+      res[it.qid] = total;
+    }
+  }
+  return res;
 }
 
 async function main() {
@@ -99,14 +128,11 @@ async function main() {
     const before = stats.requests;
     await resolveBatch(qids, args.offline);
     const out = {};
-    let n = 0;
-    for (const q of qids) {
-      const wd = rd(path.join(CACHE, 'wd', q + '.json'));
-      const tr = await views('tr', q, wd && wd.tr, args.offline);
-      const en = await views('en', q, wd && wd.en, args.offline);
-      out[q] = { tr, en, raw: 3 * tr + en };
-      if (++n % 50 === 0) console.log(`  ${id} ${n}/${qids.length} req=${stats.requests} delay=${DELAY}`);
-    }
+    const wds = {};
+    for (const q of qids) wds[q] = rd(path.join(CACHE, 'wd', q + '.json'));
+    const trv = await fetchViews('tr', qids.map(q => ({ qid: q, title: wds[q] && wds[q].tr })), args.offline);
+    const env = await fetchViews('en', qids.map(q => ({ qid: q, title: wds[q] && wds[q].en })), args.offline);
+    for (const q of qids) out[q] = { tr: trv[q] || 0, en: env[q] || 0, raw: 3 * (trv[q] || 0) + (env[q] || 0) };
     wr(path.join(OUT_DIR, `pv_${id}.json`), out);
     console.log(`${id}: ${qids.length} qids, ${stats.requests - before} requests`);
   }

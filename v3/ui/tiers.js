@@ -17,6 +17,8 @@
     ['metropol', 'METROPOL', 2010, 2030]
   ];
 
+  // metin rengi: pas/süre dolu dolgu rengi AA vermez, --dim-strong kullan
+  function tierText(t) { return (t === 'pas' || t === 'sure') ? 'var(--dim-strong)' : 'var(--tier-' + t + ')'; }
   function hasYear(y) { return y !== null && y !== undefined && y !== '' && !isNaN(+y); }
   function fy(y, approx) {
     var c = ui.parts.charts;
@@ -55,8 +57,8 @@
     U.clear(box);
     var kind = d.kind || 'pop';
     var head = h('div', { class: 'ch-head' }, [
-      h('span', { class: 'over', text: 'HER KATMANDAN BİR ÖRNEK' }),
-      kind !== 'time' ? h('span', { class: 'badge badge--big', text: 'PAYLAR TAHMİNİ' }) : null,
+      h('span', { class: 'over', text: 'Her katmandan bir örnek' }),
+      kind !== 'time' ? h('span', { class: 'badge badge--big', text: 'Paylar tahmini' }) : null,
       d.poolSize ? h('span', { class: 'ch-note', text: 'havuzda ' + d.poolSize + ' aday' }) : null
     ]);
     box.appendChild(head);
@@ -71,7 +73,7 @@
         if ((kind === 'pop' || kind === 'combo') && (ex.share === null || ex.share === undefined) && ex.sl > 0) meta.push('Wikipedia ilgisinden tahmini');
       }
       tbl.appendChild(h('div', { class: 'tex-row' + (ex && ex.isPlayer ? ' is-you' : '') + (ex ? '' : ' is-empty'), role: 'row' }, [
-        h('span', { class: 'tex-tier', style: 'color:var(--tier-' + t + ')' }, [h('i', { style: 'background:var(--tier-' + t + ')' }), U.tierLabel(t)]),
+        h('span', { class: 'tex-tier', style: 'color:' + tierText(t) }, [h('i', { style: 'background:var(--tier-' + t + ')' }), U.tierLabel(t)]),
         h('span', { class: 'tex-pts', text: '+' + tierPoints(t) }),
         h('span', { class: 'tex-ans' }, ex ? [
           h('b', { text: ex.label || '' })
