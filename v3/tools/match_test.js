@@ -105,21 +105,74 @@ test('Tarayıcı fikstürü: chrome, krom, opera, Mozilla', function () {
   assert.strictEqual(rMozilla.label, 'Mozilla Firefox');
 });
 
-// 6. Üç durumlu sonuç: bulanık eşleşme "onay_iste" döner (otomatik kabul YOK)
-test('Bulanık eşleşme onay_iste döner, kısa adlarda bulanık yok', function () {
+// 6. Yazim hatasi: yakin eslesme otomatik kabul (autoFuzzy), kisa adlarda bulanik yok
+test('Bulanık eşleşme autoFuzzy kabul eder, kısa adlarda bulanık yok', function () {
   var typo = matcher.matchAnswer('firefoks', idxTarayici);
-  assert.strictEqual(typo.status, 'onay_iste');
-  assert.strictEqual(typo.type, 'confirm');
-  assert.strictEqual(typo.suggestion, 'Firefox');
+  assert.strictEqual(typo.status, 'eslesti');
+  assert.strictEqual(typo.type, 'valid');
+  assert.strictEqual(typo.label, 'Firefox');
   assert.strictEqual(typo.fuzzy, true);
+  assert.strictEqual(typo.autoFuzzy, true);
 
   var typo2 = matcher.matchAnswer('kadioky', idxIlce);
-  assert.strictEqual(typo2.status, 'onay_iste');
-  assert.strictEqual(typo2.suggestion, 'Kadıköy');
+  assert.strictEqual(typo2.status, 'eslesti');
+  assert.strictEqual(typo2.autoFuzzy, true);
+  assert.strictEqual(typo2.label, 'Kadıköy');
 
   // Kısa ad (<=4): bulanık eşleşme olmamalı
   var shortTypo = matcher.matchAnswer('edg', idxTarayici);
   assert.strictEqual(shortTypo.status, 'yok');
+});
+
+// 6b. Konfigure edilebilir bulanik otomatik kabul (f1_pilotu havuzu, buyuk havuz)
+var path = require('path');
+globalThis.PUSULLA_POOLS = globalThis.PUSULLA_POOLS || {};
+require(path.resolve(__dirname, '../data/pool/f1_pilotu.js'));
+var idxF1 = matcher.createIndex(globalThis.PUSULLA_POOLS.f1_pilotu);
+
+test('Fuzzy: schumaer -> Michael Schumacher otomatik', function () {
+  var r = matcher.matchAnswer('schumaer', idxF1);
+  assert.strictEqual(r.status, 'eslesti');
+  assert.strictEqual(r.label, 'Michael Schumacher');
+  assert.strictEqual(r.autoFuzzy, true);
+  var ex = matcher.matchAnswer('schumacher', idxF1);
+  assert.strictEqual(ex.status, 'eslesti');
+  assert.ok(!ex.fuzzy, 'tam eşleşme fuzzy olmamalı');
+  var sw = matcher.matchAnswer('schuamcher', idxF1);
+  assert.strictEqual(sw.status, 'eslesti');
+  assert.strictEqual(sw.label, 'Michael Schumacher');
+  var full = matcher.matchAnswer('michael schumaer', idxF1);
+  assert.strictEqual(full.status, 'eslesti');
+  assert.strictEqual(full.label, 'Michael Schumacher');
+});
+
+test('Fuzzy: olumsuz durumlar', function () {
+  assert.strictEqual(matcher.matchAnswer('edg', idxF1).status, 'yok');
+  // 4 harfli yazim hatasi: bulanik yok
+  assert.strictEqual(matcher.matchAnswer('sena', idxF1).status, 'yok');
+  // iki satira esit uzaklikta: otomatik kabul yok
+  var rows = [['Kalemx', [], null, 'm', 50, 2], ['Kalemy', [], null, 'm', 50, 2]];
+  var idxTie = matcher.createIndex({ cols: ['label', 'aliases', 'year', 'src', 'sl', 'f'], rows: rows });
+  var tie = matcher.matchAnswer('kalemz', idxTie);
+  assert.ok(!tie.autoFuzzy, 'esit uzaklikta otomatik kabul olmamali');
+  // ilk harf farkli, d=2: otomatik degil, onay
+  var rows2 = [['Mercedes', [], null, 'm', 50, 2], ['Zorlukla', [], null, 'm', 50, 2]];
+  var idxF = matcher.createIndex({ cols: ['label', 'aliases', 'year', 'src', 'sl', 'f'], rows: rows2 });
+  var fl2 = matcher.matchAnswer('bnrcedes', idxF); // ilk harf farkli, d=2
+  assert.ok(!fl2.autoFuzzy, 'ilk harf farkli d=2 otomatik olmamali');
+  assert.strictEqual(fl2.status, 'onay_iste');
+});
+
+test('Fuzzy: buyuk havuzda d=2 sadece onay', function () {
+  var rows = [['Michael Schumacher', ['Schumacher'], null, 'm', 99, 2]];
+  for (var i = 0; i < 2100; i++) rows.push(['Zzqx' + i.toString(36) + 'vvk', [], null, 'm', 1, 2]);
+  var idxBig = matcher.createIndex({ cols: ['label', 'aliases', 'year', 'src', 'sl', 'f'], rows: rows });
+  assert.ok(idxBig.size > 2000);
+  var r = matcher.matchAnswer('schumaer', idxBig);
+  assert.strictEqual(r.status, 'onay_iste');
+  var r1 = matcher.matchAnswer('schumachr', idxBig);
+  assert.strictEqual(r1.status, 'eslesti');
+  assert.strictEqual(r1.autoFuzzy, true);
 });
 
 // 7. Invalid ve genel kelimeler + yok

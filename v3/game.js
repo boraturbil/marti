@@ -1398,8 +1398,13 @@
         return;
       }
 
-      // Yazim hatasi -> otomatik kabul YOK, "Şunu mu demek istedin?" onayi
-      if (res.type === 'confirm' || (res.type === 'valid' && res.fuzzy)) {
+      // Yazim hatasi: yakin eslesme otomatik kabul (autoFuzzy), belirsiz olan "Şunu mu demek istedin?" onayi
+      if (res.type === 'valid' && res.autoFuzzy && res.row) {
+        state.locked = true;
+        finalizeAnswer(res.row, raw, true);
+        return;
+      }
+      if (res.type === 'confirm' || (res.type === 'valid' && res.fuzzy && !res.autoFuzzy)) {
         var sugLabel = res.label || res.suggestion || (res.row && res.row.label);
         state.pendingConfirm = { raw: raw, label: sugLabel, row: res.row || null };
         bus.emit('answer:confirm', { raw: raw, suggestion: sugLabel, label: sugLabel });

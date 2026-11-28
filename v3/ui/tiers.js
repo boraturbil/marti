@@ -31,7 +31,7 @@
     return (m && m[t] && typeof m[t].points === 'number') ? m[t].points : POINTS[t];
   }
 
-  // Katman başına bir örnek: oyuncunun katmanında oyuncunun cevabı, diğerlerinde en bilinen (sl) cevap.
+  // Katman başına bir örnek: oyuncunun katmanında oyuncunun cevabı, diğerlerinde isPlayer > isBest > en yüksek pay > en yüksek pv (sl; Wikipedia ilgisinden tahmini).
   function pick(d) {
     var dots = (d && d.dots) || [];
     if (!dots.length || !dots.some(function (x) { return x && x.tierId; })) return null;
@@ -41,7 +41,8 @@
       var ex = grp.filter(function (x) { return x.isPlayer; })[0] || null;
       if (!ex) {
         grp.slice().sort(function (a, b) {
-          return ((b.isBest ? 1 : 0) - (a.isBest ? 1 : 0)) || ((b.sl || 0) - (a.sl || 0));
+          var sa = (typeof a.share === 'number') ? a.share : -1, sb = (typeof b.share === 'number') ? b.share : -1;
+          return ((b.isBest ? 1 : 0) - (a.isBest ? 1 : 0)) || (sb - sa) || ((b.sl || 0) - (a.sl || 0));
         }).slice(0, 1).forEach(function (x) { ex = x; });
       }
       out.push({ tier: t, ex: ex, count: grp.length });
@@ -67,6 +68,7 @@
         if ((kind === 'time' || kind === 'combo') && hasYear(ex.year)) meta.push(fy(ex.year, ex.approx));
         if ((kind === 'pop' || kind === 'combo') && ex.share !== null && ex.share !== undefined) meta.push(fshare(ex.share));
         if (kind === 'pop' && (ex.share === null || ex.share === undefined)) meta.push('listede yok');
+        if ((kind === 'pop' || kind === 'combo') && (ex.share === null || ex.share === undefined) && ex.sl > 0) meta.push('Wikipedia ilgisinden tahmini');
       }
       tbl.appendChild(h('div', { class: 'tex-row' + (ex && ex.isPlayer ? ' is-you' : '') + (ex ? '' : ' is-empty'), role: 'row' }, [
         h('span', { class: 'tex-tier', style: 'color:var(--tier-' + t + ')' }, [h('i', { style: 'background:var(--tier-' + t + ')' }), U.tierLabel(t)]),

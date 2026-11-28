@@ -1,0 +1,19 @@
+# Plan: real-data popularity (pv) + pool expansion (approved by user 2026-11-29)
+Decisions: network OK (Wikimedia API, cached, ~10-30k req); size budget = lazy-load pool+share per question (W5, later); KARAR 9 stays.
+Python NOT installed: Node 18+ only (global fetch). Run from D:\martı\v3. After edits always run: node tools/match_test.js, node tools/score_test.js, node tools/check.js --demo (2 known size errors pre-exist). Workers own disjoint files; never edit others'. Do not commit (main session commits). Generic User-Agent only: `pusulla-harvest/1.0 (offline quiz data tool)`; no personal/project info.
+
+## Findings
+- sarki pool: 927 rows from Wikidata by sitelinks -> old foreign obscure songs (Sea of Flags 1904) rank high; no Turkish songs; share list only 40 LLM-estimated rows (data/share/sarki_01.js, duplicated inline in data/q_demo.js).
+- engine.js: NADIR (KARAR 9 ~line 336) = rows not on share list score TAM; combo modes (~361-379) use `sl` as popularity fallback (mostly ties -> time axis decides). ui/tiers.js (~43-45) example per tier = highest `sl` row.
+
+## Score
+Source: Wikimedia Pageviews REST per-article monthly, last 12 months, tr.wikipedia + en.wikipedia (title via Wikidata wbgetentities sitelinks, redirects resolved). raw = 3*tr12m + en12m. pv = round(99*log10(1+raw)/log10(1+maxRawInPool)) (0-99). Store pv in the existing `sl` column (meaning changes; old sitelinks kept only in out/ cache). Curated Turkish manual rows: pv = max(pv, prior) with prior tiers A=80,B=60,C=40 recorded with a reason in data/manual/<pool>.js.
+Share: w = raw^0.7; top K=200 by w; scale so sum = 65% (rest = implicit long tail). Emit data/share/<qid>.js as {"estimated":true,"by":"wiki-pageviews-2026-11","method":"tr*3+en, 12mo, ^0.7, top200->65%","list":[[label,pct],...]}. Old LLM share only as tiebreak for raw=0 rows, never averaged. UI text: "Paylar Wikipedia ilgisinden (tr+en sayfa görüntüleme) tahmin edilmiştir, gerçek oyuncu verisi değildir." (Turkish, verbatim).
+
+## Tasks
+W1 (owns tools/harvest/80_pageviews.js, out/cache/pv/): resolver QID->titles, pageviews fetch, throttle 100-200ms, backoff on 429, cache-first per QID at out/cache/pv/{wiki}/{qid}.json, resumable, --offline flag, writes out/pv_<pool>.json {qid:{tr,en,raw}}. Accept: offline run with empty cache exits 0; online run fills cache; rerun = 0 new requests. Start with pool sarki, then all pools in data/pool.
+W3 (owns engine.js, ui/tiers.js): combo secondary key = sl(pv); tiers example pick order: isPlayer > isBest > highest share > highest pv, with caption "Wikipedia ilgisinden tahmini". Accept: tests pass + new score_test case: old row with pv 0 never TAM in klasik when a known row exists.
+W2 (after W1; owns tools/harvest/85_share_emit.js, data/share/*, data/q_demo*.js share parts via generator): compute pv into pools' sl + shares per above; remove inline share from q_demo*.js (single source = data/share).
+W4a sarki; W4b meyve,sebze,corba,tatli,kahvaltilik; W4c meslek,icat,uzay_sondasi (after W1; each owns only its data/manual/<pool>.js + data/pool/<pool>.js): add candidates (SPARQL, trwiki categories, manual Turkish lists e.g. Tarkan, Sezen Aksu, Baris Manco, MFO, Ajda Pekkan for songs), filter (label Turkish or known original title; drop no-article rows without manual flag; pv>=5 floor; generic-vs-variant rule from rev/GENERIC_MERGE_BRIEF.md; dedupe via matcher normFold), targets: sarki ~1500, food pools 150-300, meslek ~400, icat ~400, uzay ~150; re-emit via tools/harvest/60_emit.js; report top-30 by pv in rev/.
+W5 (later, owns index.html, new loader.js, tools/check.js): lazy-load active question's pool+share via <script> injection (NOT fetch; must work on file://); check.js budget = initial load + largest per-question load.
+W6 final: full tests, screenshot of ŞARKI result, DEVIR_NOTU.md + notlar/2026-11-29_pageview_share.md.

@@ -1,0 +1,17 @@
+# Spec: configurable fuzzy auto-accept (user request: "schumaer" -> Schumacher; 5 of 7 letters right should auto-accept; adjacent swaps count as one error)
+Files: v3/matcher.js (CRLF! use node script or exact Edit), v3/game.js, v3/config.js, v3/tools/match_test.js. Python not installed. Do not commit. Another job (data harvesting) is running in tools/harvest and data/: do not touch those.
+
+Facts: boundedLevenshtein is already Damerau-OSA (transposition=1) - do not rewrite. "schumaer"->"schumacher" is d=2, len 8. FIRST run a node check over createIndex(f1_pilotu pool)+matchAnswer('schumaer') and log the result (expected 'onay_iste'; if 'yok', find why: stem step, firstWordMap, tie). game.js ~line 1402 turns res.type==='valid' && res.fuzzy into a confirm prompt, so auto-accept needs a new flag `autoFuzzy`. Config is read in game.js:18 via P.config[key]; matcher.js must read root.PUSULLA.config lazily inside tryFuzzy with fallback defaults (node tests run without config.js).
+
+config.js (config object ~line 222) add:
+ FUZZY_MIN_LEN: 5; FUZZY_AUTO_MIN: 0.7 (sim = 1 - d/max(len(q),len(key)); user wants 5-of-7 = 0.714 accepted); FUZZY_CONFIRM_MIN: 0.6; FUZZY_MAX_DIST: [[5,1],[8,2],[12,3]] (len>=5->1, >=8->2, >=12->3); FUZZY_AUTO_MAX_DIST: [[5,1],[7,2]]; FUZZY_BIG_POOL: 2000 (index.size above -> auto only if d<=1 && len>=6; d>=2 confirm only).
+tryFuzzy(qFold,index):
+ 1. maxDist = cap by length from FUZZY_MAX_DIST; q length < FUZZY_MIN_LEN -> no fuzzy. Keep bucket window [len-maxDist,len+maxDist] and charMask prefilter maxDist*2.
+ 2. Track best per ROW (not per key): bestDist/bestRowIdx/bestKey, secondDist only over rows != bestRowIdx (current bug: alias of same row can count as second).
+ 3. sim = 1 - bestDist/max(len,bestKey.length). AUTO if: sim>=AUTO_MIN && bestDist<=autoCap(len) && no tie && secondDist>=bestDist+2 && (bestDist<2 || qFold[0]===bestKey[0]) && !(index.size>BIG_POOL && (bestDist>=2||len<6)) && no invalidMap conflict. Else CONFIRM if sim>=CONFIRM_MIN && no tie && secondDist>=bestDist+1 && no invalid conflict (existing rule). Else null.
+ 4. AUTO return {status:'eslesti',type:'valid',row,rowIndex,label,fuzzy:true,autoFuzzy:true,via:'fuzzy',distance,similarity}.
+ 5. invalidMap conflict check kept, using max(bestDist,1).
+matchAnswer order unchanged (exact/invalid/stem/firstWord run before fuzzy).
+game.js ~1402: confirm only if res.type==='confirm' || (res.type==='valid' && res.fuzzy && !res.autoFuzzy); for autoFuzzy call finalizeAnswer(res.row, raw, true) so it stays reportable.
+Tests (match_test.js): UPDATE test 6 ('firefoks','kadioky' become eslesti+autoFuzzy; fix the comment "otomatik kabul YOK"). ADD f1 pool: 'schumaer'->eslesti Michael Schumacher autoFuzzy; 'schumacher' exact fuzzy:false; 'schuamcher' (swap)->eslesti; 'michael schumaer'->eslesti. Negatives: 'edg'->yok; 4-letter typo->yok; typo equidistant to two rows->not auto; first letter differs at d=2->confirm not auto; big pool (>2000) d=2->onay_iste only.
+Verify: node tools/match_test.js; node tools/match_bench.js (<=5 ms/query; if over, d=3 only when index.size<=BIG_POOL); node tools/blind_test.js before/after; a scratch FP script over f1_pilotu, ist_ilce, tr_il and one big pool: random 1-2 edit typos of each key, count wrong-row auto-accepts (target 0) vs correct. Also node tools/score_test.js and node tools/check.js --demo (2 known size errors pre-exist). Report (max 10 lines, English).

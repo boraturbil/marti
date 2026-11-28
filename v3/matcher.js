@@ -694,19 +694,42 @@
     return null;
   }
 
+  function fuzzyCfg() {
+    var c = (root.PUSULLA && root.PUSULLA.config) || {};
+    return {
+      minLen: c.FUZZY_MIN_LEN != null ? c.FUZZY_MIN_LEN : 5,
+      autoMin: c.FUZZY_AUTO_MIN != null ? c.FUZZY_AUTO_MIN : 0.7,
+      confirmMin: c.FUZZY_CONFIRM_MIN != null ? c.FUZZY_CONFIRM_MIN : 0.6,
+      maxDist: c.FUZZY_MAX_DIST || [[5, 1], [8, 2], [12, 3]],
+      autoMaxDist: c.FUZZY_AUTO_MAX_DIST || [[5, 1], [7, 2]],
+      bigPool: c.FUZZY_BIG_POOL != null ? c.FUZZY_BIG_POOL : 2000
+    };
+  }
+
+  function capByLen(table, len) {
+    var cap = 0;
+    for (var i = 0; i < table.length; i++) {
+      if (len >= table[i][0]) cap = table[i][1];
+    }
+    return cap;
+  }
+
   function tryFuzzy(qFold, index) {
+    var cfg = fuzzyCfg();
     var len = qFold.length;
-    var maxDist = 0;
-    if (len >= 5 && len <= 7) maxDist = 1;
-    else if (len >= 8) maxDist = index.size > 2000 ? 1 : 2;
+    if (len < cfg.minLen) return null;
+    var maxDist = capByLen(cfg.maxDist, len);
     if (maxDist <= 0) return null;
 
     var qMask = charMask(qFold);
     var maxBitDiff = maxDist * 2;
-    var bestDist = maxDist + 1;
-    var secondDist = maxDist + 2;
+    var INF = maxDist + 100;
+    var bestDist = INF;
+    var bestKey = '';
     var bestRowIdx = -1;
     var tieOnBest = false;
+    // en iyi satirdan farkli satirlar icin en yakin mesafe
+    var rowBest = new Map();
 
     for (var l = len - maxDist; l <= len + maxDist; l++) {
       var bucket = index.buckets.get(l);
@@ -721,46 +744,69 @@
         var candRowIdx = candRows && candRows.length > 0 ? candRows[0] : -1;
         if (candRowIdx < 0) continue;
 
-        if (dist < bestDist) {
-          secondDist = bestDist;
-          bestDist = dist;
-          bestRowIdx = candRowIdx;
-          tieOnBest = false;
-        } else if (dist === bestDist) {
-          if (candRowIdx !== bestRowIdx) {
-            tieOnBest = true;
-            secondDist = dist;
-          }
-        } else if (dist < secondDist) {
-          secondDist = dist;
-        }
+        var prev = rowBest.get(candRowIdx);
+        if (prev === undefined || dist < prev.d) rowBest.set(candRowIdx, { d: dist, key: cand.key });
       }
     }
 
-    if (bestRowIdx >= 0 && !tieOnBest && secondDist >= bestDist + 1) {
-      var invConflict = false;
-      index.invalidMap.forEach(function (_, invKey) {
-        if (invConflict) return;
-        if (Math.abs(invKey.length - len) <= bestDist) {
-          if (boundedLevenshtein(qFold, invKey, bestDist) <= bestDist) {
-            invConflict = true;
-          }
-        }
-      });
-
-      if (!invConflict) {
-        var fRow = index.rows[bestRowIdx];
-        return {
-          status: 'onay_iste',
-          type: 'confirm',
-          row: fRow,
-          rowIndex: bestRowIdx,
-          suggestion: fRow.label,
-          label: fRow.label,
-          fuzzy: true,
-          distance: bestDist
-        };
+    rowBest.forEach(function (v, ri) {
+      if (v.d < bestDist) {
+        bestDist = v.d; bestRowIdx = ri; bestKey = v.key; tieOnBest = false;
+      } else if (v.d === bestDist) {
+        tieOnBest = true;
       }
+    });
+    if (bestRowIdx < 0 || tieOnBest) return null;
+
+    var secondDist = INF;
+    rowBest.forEach(function (v, ri) {
+      if (ri !== bestRowIdx && v.d < secondDist) secondDist = v.d;
+    });
+
+    var sim = 1 - bestDist / Math.max(len, bestKey.length);
+    var invConflict = false;
+    var invD = Math.max(bestDist, 1);
+    index.invalidMap.forEach(function (_, invKey) {
+      if (invConflict) return;
+      if (Math.abs(invKey.length - len) <= invD) {
+        if (boundedLevenshtein(qFold, invKey, invD) <= invD) invConflict = true;
+      }
+    });
+    if (invConflict) return null;
+
+    var fRow = index.rows[bestRowIdx];
+    var big = index.size > cfg.bigPool;
+    var auto = sim >= cfg.autoMin &&
+      bestDist <= capByLen(cfg.autoMaxDist, len) &&
+      secondDist >= bestDist + 2 &&
+      (bestDist < 2 || qFold.charAt(0) === bestKey.charAt(0)) &&
+      !(big && (bestDist >= 2 || len < 6));
+    if (auto) {
+      return {
+        status: 'eslesti',
+        type: 'valid',
+        row: fRow,
+        rowIndex: bestRowIdx,
+        label: fRow.label,
+        fuzzy: true,
+        autoFuzzy: true,
+        via: 'fuzzy',
+        distance: bestDist,
+        similarity: sim
+      };
+    }
+    if (sim >= cfg.confirmMin && secondDist >= bestDist + 1) {
+      return {
+        status: 'onay_iste',
+        type: 'confirm',
+        row: fRow,
+        rowIndex: bestRowIdx,
+        suggestion: fRow.label,
+        label: fRow.label,
+        fuzzy: true,
+        distance: bestDist,
+        similarity: sim
+      };
     }
     return null;
   }

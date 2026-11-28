@@ -165,6 +165,25 @@ test('Karma modlarda her alt mod için >=1 satır 100 ve Dmin tutarlılığı', 
   }
 });
 
+// 6b. W3: pv (sl) = ikincil anahtar; pv 0 eski/pay-dışı satır klasikte TAM olmaz
+test('Klasik: pv 0 pay-dışı eski satır, bilinen satır varken TAM almaz', function () {
+  var pool = JSON.parse(JSON.stringify(tarayiciFx.pool));
+  var cols = pool.cols, slI = cols.indexOf('sl');
+  var www = pool.rows[0]; // WorldWideWeb 1990, pay listesinde yok
+  assert.strictEqual(www[0], 'WorldWideWeb');
+  www[slI] = 0;
+  var all = engine.scoreAllRows('klasik', tarayiciFx.question, pool);
+  var r0 = all.results[0];
+  assert.notStrictEqual(r0.tierId, 'tam', 'pv 0 satır TAM olmamalı');
+  assert.ok(all.results.some(function (r) { return r.tierId === 'tam'; }), 'bir TAM satır olmalı');
+  // pay-dışı satırlar arasında yüksek pv, düşük pv'den iyi (veya eşit) puan alır
+  var lynx = pool.rows[1], lynxSl0 = lynx[slI];
+  lynx[slI] = 99;
+  var all2 = engine.scoreAllRows('klasik', tarayiciFx.question, pool);
+  assert.ok(all2.results[1].points >= all2.results[0].points, 'yüksek pv >= düşük pv');
+  lynx[slI] = lynxSl0;
+});
+
 // 7. PAS ve SÜRE DOLDU
 test('PAS ve SÜRE DOLDU 0 puan', function () {
   var pas = engine.scoreAnswer({ modeId: 'pas', pass: true });

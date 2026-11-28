@@ -221,6 +221,12 @@
 
   var config = {
     ROUND_SECONDS: 30,
+    FUZZY_MIN_LEN: 5,
+    FUZZY_AUTO_MIN: 0.7,
+    FUZZY_CONFIRM_MIN: 0.6,
+    FUZZY_MAX_DIST: [[5, 1], [8, 2], [12, 3]],
+    FUZZY_AUTO_MAX_DIST: [[5, 1], [7, 2]],
+    FUZZY_BIG_POOL: 2000,
     QUESTIONS_PER_ROUND: 5,
     ROUND_MAX: 500,
     DAY_MAX: 2000,
