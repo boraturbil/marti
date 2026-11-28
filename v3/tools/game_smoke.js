@@ -271,5 +271,22 @@ test('DAILY_AUTOCHAIN=true siradaki ayagi baslatir', function () {
   } finally { P.config.DAILY_AUTOCHAIN = false; }
 });
 
+// 9. Mod ortalamasi soru basi 0-100
+test('mod ortalamasi (modeTotals/modeCounts) <= 100, eski kayit onarilir', function () {
+  resetAll();
+  playLeg('yaygin'); playLeg('eski');
+  var st = P.store.read().stats;
+  Object.keys(st.modeCounts).forEach(function (k) {
+    var avg = st.modeTotals[k] / st.modeCounts[k];
+    assert.ok(avg >= 0 && avg <= 100, k + ' ort=' + avg);
+  });
+  assert.ok(st.modeCounts.yaygin === 5, 'sayac soru bazli');
+  var raw = P.store.read();
+  raw.stats.modeTotals = { yaygin: 1285 }; raw.stats.modeCounts = { yaygin: 5 }; delete raw.stats.modeAvgV;
+  P.store.write(raw);
+  var fixed = P.store.read().stats;
+  assert.ok(fixed.modeTotals.yaygin / fixed.modeCounts.yaygin <= 100, 'migrasyon');
+});
+
 console.log('game_smoke: ' + passed + '/' + total);
 process.exit(passed === total ? 0 : 1);

@@ -436,6 +436,7 @@
         bestByMode: {},
         modeTotals: {},
         modeCounts: {},
+        modeAvgV: 2,
         tierCounts: { tam: 0, cokyakin: 0, yakin: 0, uzak: 0, zayif: 0 }
       },
       recentFreeIds: [],
@@ -1309,7 +1310,8 @@
     s.stats.modeTotals = s.stats.modeTotals || {};
     s.stats.modeCounts = s.stats.modeCounts || {};
     s.stats.modeTotals[state.modeId] = (s.stats.modeTotals[state.modeId] || 0) + state.score;
-    s.stats.modeCounts[state.modeId] = (s.stats.modeCounts[state.modeId] || 0) + 1;
+    s.stats.modeCounts[state.modeId] = (s.stats.modeCounts[state.modeId] || 0) + (state.rows.length || 1);
+    s.stats.modeAvgV = 2;
     s.stats.tierCounts = s.stats.tierCounts || { tam: 0, cokyakin: 0, yakin: 0, uzak: 0, zayif: 0 };
     for (var ti = 0; ti < state.rows.length; ti++) {
       var tId = state.rows[ti].tierId;

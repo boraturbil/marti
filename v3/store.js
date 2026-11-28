@@ -25,6 +25,7 @@
         bestByMode: {},
         modeTotals: {},
         modeCounts: {},
+        modeAvgV: 2,
         tierCounts: { tam: 0, cokyakin: 0, yakin: 0, uzak: 0, zayif: 0 }
       },
       recentFreeIds: [],
@@ -104,6 +105,10 @@
       if (s.bestByMode && typeof s.bestByMode === 'object') base.stats.bestByMode = s.bestByMode;
       if (s.modeTotals && typeof s.modeTotals === 'object') base.stats.modeTotals = s.modeTotals;
       if (s.modeCounts && typeof s.modeCounts === 'object') base.stats.modeCounts = s.modeCounts;
+      // v1 kayitlarda modeCounts tur sayisiydi (toplam/tur 0-500 gorunuyordu); soru sayisina cevir (tur = 5 soru)
+      if (Number(s.modeAvgV) !== 2) {
+        Object.keys(base.stats.modeCounts).forEach(function (k) { base.stats.modeCounts[k] = (Number(base.stats.modeCounts[k]) || 0) * 5; });
+      }
       if (s.tierCounts && typeof s.tierCounts === 'object') {
         var tiers = ['tam', 'cokyakin', 'yakin', 'uzak', 'zayif'];
         for (var i = 0; i < tiers.length; i++) {
