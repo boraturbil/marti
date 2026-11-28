@@ -133,7 +133,6 @@
     ["Sukkari",[],null,"tr:Sukkari",0,0],
     ["Zahidi",[],null,"tr:Zahidi (hurma)",0,0],
     ["Sebze bahçesi",["ev bahçesi"],null,"tr:Sebze bahçesi",0,0],
-    ["Amasya elması",[],null,"tr:Amasya elması",0,0],
     ["Batum elması",[],null,"tr:Batum elması",0,0],
     ["Çiçek elması",["Malus"],null,"tr:Çiçek elması",0,0],
     ["Elma",["Elmalar","Malus domestica","Hüryemez elması","Demir elması","Elma kültivarları"],null,"tr:Elma",0,0],

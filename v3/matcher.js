@@ -449,6 +449,23 @@
       }
     }
 
+    // Marka/ilk kelime ("nintendo", "sony"): birden fazla adın ilk kelimesiyse en yüksek puanlı satır varsayılır
+    var firstWordMap = new Map();
+    for (var fw = 0; fw < rows.length; fw++) {
+      var fr = rows[fw];
+      if (!fr || !fr.label) continue;
+      var fkeys = [fr._normLabel];
+      if (!(fr.f & 8)) for (var fa = 0; fa < fr.aliases.length; fa++) fkeys.push(normFold(fr.aliases[fa]));
+      for (var fk = 0; fk < fkeys.length; fk++) {
+        var fparts = (fkeys[fk] || '').split(' ');
+        if (fparts.length < 2 || fparts[0].length < 3 || !/[a-z]{3,}/.test(fparts[0])) continue;
+        var w0 = fparts[0];
+        if (exactMap.has(w0) || invalidMap.has(w0)) continue;
+        var cur = firstWordMap.get(w0);
+        if (cur === undefined || (fr.sl || 0) > (rows[cur].sl || 0)) firstWordMap.set(w0, fw);
+      }
+    }
+
     // Tür kelimesi atılmış anahtarlar: geçersiz/genel kelimeyi ezmez, en az 3 harf, kısa olanlar bulanığa girmez
     for (var hp = 0; hp < headPending.length; hp++) {
       var hk = headPending[hp][0];
@@ -463,6 +480,7 @@
       rows: rows,
       exactMap: exactMap,
       headMap: headMap,
+      firstWordMap: firstWordMap,
       invalidMap: invalidMap,
       buckets: buckets,
       size: rows.length,
@@ -765,6 +783,13 @@
     for (var ci = 0; ci < strippedList.length; ci++) {
       var subRes = tryExactInvalidStem(strippedList[ci], index, 'subject');
       if (subRes) return subRes;
+    }
+
+    // 3c. Marka / ilk kelime -> en yüksek puanlı satır
+    var fwKey = (qFold.length >= 3 && index.firstWordMap) ? index.firstWordMap.get(qFold) : undefined;
+    if (fwKey !== undefined) {
+      var fwRow = index.rows[fwKey];
+      return { status: 'eslesti', type: 'valid', row: fwRow, rowIndex: fwKey, label: fwRow.label, fuzzy: false, via: 'firstword', homonyms: 1 };
     }
 
     // 4. Sınırlı bulanık eşleşme (§5.2) -> "onay iste" (otomatik kabul YOK)
