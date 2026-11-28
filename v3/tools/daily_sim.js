@@ -142,11 +142,69 @@ function runSanityChecks() {
   return ok;
 }
 
+function runRouteScenario(name, tCount, pCount, bCount, expectedW) {
+  var fixture = makeFixture(tCount, pCount, bCount);
+  var errors = [];
+  var ROUTE = config.DAILY_ROUTE;
+  var COMBO = config.COMBO_MODES;
+  var W = daily.computeRouteCycleDays(tCount, pCount, bCount);
+  if (W !== expectedW) errors.push('routeW=' + W + ', beklenen=' + expectedW);
+
+  var seen = {};
+  for (var d = 0; d < W * 2; d++) {
+    var dayKey = daily.epochDayToDayKey(d);
+    var res = daily.getDailyRoute(dayKey, fixture);
+    var daySeen = {};
+    var count = 0;
+    for (var ri = 0; ri < ROUTE.length; ri++) {
+      var m = ROUTE[ri];
+      var arr = res.legs[m] || [];
+      if (arr.length !== 3) errors.push('Gün ' + d + ' (' + m + ') soru sayısı ' + arr.length + ' != 3');
+      for (var qi = 0; qi < arr.length; qi++) {
+        var q = arr[qi];
+        count++;
+        if (daySeen[q.id]) errors.push('Gün ' + d + ' içinde tekrar: ' + q.id);
+        daySeen[q.id] = true;
+        var ax = daily.axisOf(q);
+        if (COMBO.indexOf(m) >= 0 && ax !== 'B') errors.push('Gün ' + d + ' combo ' + m + ' B olmayan soru: ' + q.id);
+        if ((m === 'eski' || m === 'yeni') && ax === 'P') errors.push('Gün ' + d + ' ' + m + ' bacağına P düştü: ' + q.id);
+        if ((m === 'yaygin' || m === 'nadir') && ax === 'T') errors.push('Gün ' + d + ' ' + m + ' bacağına T düştü: ' + q.id);
+        if (d < W) {
+          if (seen[q.id]) errors.push('Döngü içi tekrar: ' + q.id + ' (gün ' + d + ')');
+          seen[q.id] = true;
+        }
+      }
+    }
+    if (count !== 24) errors.push('Gün ' + d + ' toplam soru ' + count + ' != 24');
+    var again = daily.getDailyRoute(dayKey, fixture);
+    if (JSON.stringify(again.legs) !== JSON.stringify(res.legs)) errors.push('Gün ' + d + ' deterministik değil');
+  }
+
+  var passed = errors.length === 0;
+  console.log((passed ? '[PASS] ' : '[FAIL] ') + 'OYNA ' + name + ' | T=' + tCount + ', P=' + pCount + ', B=' + bCount + ' | gün=' + W + ' (beklenen ' + expectedW + ')');
+  if (!passed) {
+    for (var ei = 0; ei < Math.min(errors.length, 10); ei++) console.log('   HATA: ' + errors[ei]);
+  }
+  return passed;
+}
+
+function runRouteSanity() {
+  var ok = config.DAILY_ROUTE.length === 8 && config.DAILY_PER_MODE === 3 && config.DAY_MAX === 2400 &&
+    config.MODE_DAILY_MAX === 300 && config.MENU_MODES.indexOf('karma') < 0 && config.KARMA_GROUP === undefined;
+  console.log((ok ? '[PASS] ' : '[FAIL] ') + 'OYNA config (8 mod x 3, DAY_MAX 2400, KARMA yok)');
+  return ok;
+}
+
 var allPass = true;
 allPass = runSanityChecks() && allPass;
 allPass = runScenario('Senaryo 1 (Demo 42)',   12, 14,  16,  2) && allPass;
 allPass = runScenario('Senaryo 2 (Orta 150)',  40, 50,  60,  7) && allPass;
 allPass = runScenario('Senaryo 3 (Hedef 300)', 60, 80, 160, 15) && allPass;
+allPass = runRouteSanity() && allPass;
+allPass = runRouteScenario('Demo 42', 12, 14, 16, 1) && allPass;
+allPass = runRouteScenario('Orta 150', 40, 50, 60, 5) && allPass;
+allPass = runRouteScenario('Hedef 300', 60, 80, 160, 12) && allPass;
+allPass = runRouteScenario('Gerçek veri 72', 9, 34, 29, 2) && allPass;
 
 console.log('SONUC: ' + (allPass ? 'TUMU GECTI' : 'BASARISIZ'));
 process.exit(allPass ? 0 : 1);

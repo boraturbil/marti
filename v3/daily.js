@@ -323,6 +323,127 @@
     };
   }
 
+  // ---------------------------------------------------------------------------
+  // OYNA: 8 mod x 3 soru = 24 soru/gün, sabit saat yönü rotası.
+  // Combo modlar (klasik, gundem, antika, kesif) yalnız B (iki eksenli) soru ister.
+  // ---------------------------------------------------------------------------
+  var ROUTE = CFG.DAILY_ROUTE || ['yaygin', 'gundem', 'yeni', 'kesif', 'nadir', 'antika', 'eski', 'klasik'];
+  var PER_MODE = CFG.DAILY_PER_MODE || 3;
+  var ROUTE_PER_DAY = ROUTE.length * PER_MODE; // 24
+  var COMBO_NEED = 12; // 4 combo mod x 3
+  var TIME_NEED = 6;   // eski + yeni
+  var POP_NEED = 6;    // yaygin + nadir
+
+  function routeFeasible(w, t, p, b) {
+    if (b < COMBO_NEED * w) return false;
+    var bLeft = b - COMBO_NEED * w;
+    var timeNeed = TIME_NEED * w;
+    var popNeed = POP_NEED * w;
+    if (t + bLeft < timeNeed) return false;
+    var bAfterTime = bLeft - Math.max(0, timeNeed - t);
+    return p + bAfterTime >= popNeed;
+  }
+
+  function computeRouteCycleDays(t, p, b) {
+    var w = Math.floor((t + p + b) / ROUTE_PER_DAY);
+    while (w > 1 && !routeFeasible(w, t, p, b)) w--;
+    return Math.max(1, w);
+  }
+
+  // Yetersiz liste: önce ek havuzdan tamamla, sonra modülo ile sar.
+  function fillTo(list, need, extras) {
+    var out = list.slice();
+    var seen = {};
+    for (var i = 0; i < out.length; i++) seen[out[i].id] = true;
+    for (var e = 0; e < extras.length && out.length < need; e++) {
+      if (!seen[extras[e].id]) { out.push(extras[e]); seen[extras[e].id] = true; }
+    }
+    if (!out.length) return [];
+    var base = out.length;
+    for (var k = 0; out.length < need; k++) out.push(out[k % base]);
+    return out.slice(0, need);
+  }
+
+  function buildRoutePlan(cycle, W, tList0, pList0, bList0, all) {
+    var rng = mulberry32(fnv1a(SEED_PREFIX + 'r8|' + cycle));
+    var tList = shuffle(tList0, rng);
+    var pList = shuffle(pList0, rng);
+    var bList = shuffle(bList0, rng);
+    var allShuf = shuffle(all, rng);
+
+    var comboNeed = COMBO_NEED * W;
+    var timeNeed = TIME_NEED * W;
+    var popNeed = POP_NEED * W;
+
+    var combo = bList.slice(0, comboNeed);
+    var bLeft = bList.slice(combo.length);
+    var timeBase = tList.concat(bLeft);
+    var time = timeBase.slice(0, timeNeed);
+    // time yalnız T sonra B kullandı; kullanılan B sayısı:
+    var usedBForTime = Math.max(0, time.length - tList.length);
+    var bRest = bLeft.slice(usedBForTime);
+    var popBase = pList.concat(bRest);
+    var pop = popBase.slice(0, popNeed);
+
+    combo = fillTo(combo, comboNeed, bList.concat(allShuf));
+    time = fillTo(time, timeNeed, tList.concat(bList, allShuf));
+    pop = fillTo(pop, popNeed, pList.concat(bList, allShuf));
+
+    function spread(list, perDay) {
+      var buckets = [];
+      for (var d = 0; d < W; d++) buckets.push([]);
+      placeAcrossDays(list, buckets, perDay, 0, {}, rng);
+      return buckets;
+    }
+    return {
+      combo: spread(combo, COMBO_NEED),
+      time: spread(time, TIME_NEED),
+      pop: spread(pop, POP_NEED)
+    };
+  }
+
+  function getDailyRoute(dayKey, questions) {
+    var qs = sortQuestions(questions);
+    var n = qs.length;
+    var epochDay = dayKeyToEpochDay(dayKey);
+    var dayNumber = Math.max(1, epochDay + 1);
+    var legs = {};
+    for (var r = 0; r < ROUTE.length; r++) legs[ROUTE[r]] = [];
+    var base = { dayKey: dayKey, epochDay: epochDay, dayNumber: dayNumber, cycle: 0, cycleDays: 0, order: ROUTE.slice(), legs: legs };
+    if (n === 0) return base;
+
+    var tList = [], pList = [], bList = [];
+    for (var i = 0; i < n; i++) {
+      var ax = axisOf(qs[i]);
+      if (ax === 'T') tList.push(qs[i]);
+      else if (ax === 'P') pList.push(qs[i]);
+      else bList.push(qs[i]);
+    }
+
+    var W = computeRouteCycleDays(tList.length, pList.length, bList.length);
+    var cycle = Math.floor(epochDay / W);
+    var part = ((epochDay % W) + W) % W;
+    var plan = buildRoutePlan(cycle, W, tList, pList, bList, qs);
+
+    var combo = shuffle(plan.combo[part], mulberry32(fnv1a(dayKey + '|combo')));
+    var time = shuffle(plan.time[part], mulberry32(fnv1a(dayKey + '|time')));
+    var pop = shuffle(plan.pop[part], mulberry32(fnv1a(dayKey + '|pop')));
+    var P3 = PER_MODE;
+
+    legs.gundem = combo.slice(0, P3);
+    legs.kesif = combo.slice(P3, P3 * 2);
+    legs.antika = combo.slice(P3 * 2, P3 * 3);
+    legs.klasik = combo.slice(P3 * 3, P3 * 4);
+    legs.yeni = time.slice(0, P3);
+    legs.eski = time.slice(P3, P3 * 2);
+    legs.yaygin = pop.slice(0, P3);
+    legs.nadir = pop.slice(P3, P3 * 2);
+
+    base.cycle = cycle;
+    base.cycleDays = W;
+    return base;
+  }
+
   var daily = {
     fnv1a: fnv1a,
     mulberry32: mulberry32,
@@ -332,7 +453,9 @@
     dayKeyToEpochDay: dayKeyToEpochDay,
     epochDayToDayKey: epochDayToDayKey,
     getTodayKey: getTodayKey,
-    getDailySet: getDailySet
+    getDailySet: getDailySet,
+    getDailyRoute: getDailyRoute,
+    computeRouteCycleDays: computeRouteCycleDays
   };
 
   root.PUSULLA = root.PUSULLA || {};

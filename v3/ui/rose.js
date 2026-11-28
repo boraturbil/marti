@@ -17,7 +17,7 @@
     { id: 'eski',   ang: 270, main: true,  name: 'EN ESKİ', card: 'BATI' },
     { id: 'klasik', ang: 315, main: false, name: 'KLASİK',  card: 'KUZEYBATI' }
   ];
-  var LEGS = ['yaygin', 'yeni', 'nadir', 'eski'];
+  var LEGS = ['yaygin', 'gundem', 'yeni', 'kesif', 'nadir', 'antika', 'eski', 'klasik']; // günlük rota, saat yönü
   var byId = {};
   DIRS.forEach(function (d) { byId[d.id] = d; });
 
@@ -187,13 +187,13 @@
       var w = d.main ? 24 : 21, r0 = 22, r1 = RO + 26;
       var o0 = pol(r1, d.ang - w), o1 = pol(r1, d.ang + w), i1 = pol(r0, d.ang + w), i0 = pol(r0, d.ang - w);
       var f = function (p) { return (CX + p[0]).toFixed(1) + ',' + (CY + p[1]).toFixed(1); };
-      s.push('<path class="hit" tabindex="0" role="button" data-id="' + d.id + '" aria-label="' + d.name + (d.main ? ' modu' : ' — karma mod') + '" d="M' + f(o0) + ' A' + r1 + ' ' + r1 + ' 0 0 1 ' + f(o1) + ' L' + f(i1) + ' A' + r0 + ' ' + r0 + ' 0 0 0 ' + f(i0) + 'Z"/>');
+      s.push('<path class="hit" tabindex="0" role="button" data-id="' + d.id + '" aria-label="' + d.name + ' modu' + '" d="M' + f(o0) + ' A' + r1 + ' ' + r1 + ' 0 0 1 ' + f(o1) + ' L' + f(i1) + ' A' + r0 + ' ' + r0 + ' 0 0 0 ' + f(i0) + 'Z"/>');
     });
-    s.push('<circle class="hit hit--center" tabindex="0" role="button" data-id="rota" aria-label="Günün rotası" cx="' + CX + '" cy="' + CY + '" r="21"/></svg>');
+    s.push('<circle class="hit hit--center" tabindex="0" role="button" data-id="rota" aria-label="Oyna: günün oyunu" cx="' + CX + '" cy="' + CY + '" r="21"/></svg>');
     wrap.insertAdjacentHTML('beforeend', s.join(''));
     container.appendChild(wrap);
 
-    var st = { focus: null, ang: 0, from: 0, to: 0, tStart: 0, prog: {}, kb: false, bezel: 0 };
+    var st = { focus: null, ang: 0, from: 0, to: 0, tStart: 0, prog: {}, meta: null, kb: false, bezel: 0 };
     var raf = 0, reduced = ui.util.reducedMotion();
 
     function draw() {
@@ -241,11 +241,12 @@
         fillPoly(c, [[CX + t1[0] * 0.97, CY + t1[1] * 0.97], [CX + b1[0], CY + b1[1]], [CX + b2[0], CY + b2[1]]], nc);
         fillPoly(c, [[CX + tl[0] * 0.9, CY + tl[1] * 0.9], [CX + b1[0], CY + b1[1]], [CX + b2[0], CY + b2[1]]], K.cream);
       }
-      // rota halkası (20 parça, her çeyrek kendi yönüne bakar)
-      LEGS.forEach(function (id, qi) {
-        var n = Math.max(0, Math.min(5, +st.prog[id] || 0));
-        for (var i = 0; i < 5; i++) {
-          var a0 = qi * 90 - 40 + i * 16 + 2;
+      // günlük halka (24 parça: her yön kendi açısında 3 parça)
+      LEGS.forEach(function (id) {
+        var n = Math.max(0, Math.min(3, +st.prog[id] || 0));
+        var ang = byId[id].ang;
+        for (var i = 0; i < 3; i++) {
+          var a0 = ang - 20 + i * 14 + 1;
           ring(c, CX, CY, 25, 3, i < n ? modeColor(id) : K.halfDark2, a0, a0 + 12);
         }
       });
@@ -253,9 +254,10 @@
       var rotaOn = st.focus === 'rota';
       disc(c, CX, CY, 21, K.panelSolid);
       ring(c, CX, CY, 21, rotaOn ? 3 : 2, rotaOn ? K.gold : K.cream);
-      text(c, 'ROTA', CX, CY - 15, { align: 'center', color: rotaOn ? K.gold : '#cbb9dc' });
-      var total = 0; LEGS.forEach(function (id) { total += Math.max(0, Math.min(5, +st.prog[id] || 0)); });
-      text(c, total + '/20', CX, CY - 3, { align: 'center', color: K.creamHi });
+      text(c, 'OYNA', CX, CY - 15, { align: 'center', color: rotaOn ? K.gold : K.creamHi });
+      var total = 0; LEGS.forEach(function (id) { total += Math.max(0, Math.min(3, +st.prog[id] || 0)); });
+      var done = !!(st.meta && st.meta.completed);
+      text(c, done ? 'TAMAM' : total + '/24', CX, CY - 3, { align: 'center', color: done ? K.gold : '#cbb9dc' });
       // etiketler (kadranın dışında, konturlu)
       DIRS.forEach(function (d) {
         var on = d.id === st.focus;
@@ -312,7 +314,7 @@
       for (var i = 0; i < hits.length; i++) hits[i].classList.toggle('is-focus', hits[i].getAttribute('data-id') === id);
       draw(); kick();
     };
-    api.setProgress = function (prog) { st.prog = prog || {}; draw(); };
+    api.setProgress = function (prog, meta) { st.prog = prog || {}; st.meta = meta || null; draw(); };
     api.focusEl = function (id) {
       var el = wrap.querySelector('.hit[data-id="' + id + '"]');
       if (el && typeof el.focus === 'function') { try { el.focus({ preventScroll: true }); } catch (e) { el.focus(); } }
@@ -381,7 +383,7 @@
         fillPoly(c, [[12 + t1[0], 12 + t1[1]], [12 + b1[0], 12 + b1[1]], [12 + b2[0], 12 + b2[1]]], modeColor(mode));
         fillPoly(c, [[12 + tl[0], 12 + tl[1]], [12 + b1[0], 12 + b1[1]], [12 + b2[0], 12 + b2[1]]], K.cream);
       } else {
-        disc(c, 12, 12, 3, modeColor('karma'));
+        disc(c, 12, 12, 3, modeColor('rota'));
       }
     }
     draw();

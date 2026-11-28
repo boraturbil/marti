@@ -58,8 +58,13 @@
       ['↓', 'nadir', 'Nadir', 'En az yazılan ama geçerli cevabı söyle.'],
       ['←', 'eski', 'En eski', 'En erken tarihli cevabı söyle.'],
       ['→', 'yeni', 'En yeni', 'En geç tarihli cevabı söyle.'],
-      ['✦', 'karma', 'Karma', 'Çapraz uçlar: iki ölçüt birden (ör. hem eski hem yaygın).']
+      ['↖', 'klasik', 'Klasik', 'Hem eski hem yaygın cevabı söyle.'],
+      ['↗', 'gundem', 'Gündem', 'Hem yeni hem yaygın cevabı söyle.'],
+      ['↙', 'antika', 'Antika', 'Hem eski hem nadir cevabı söyle.'],
+      ['↘', 'kesif', 'Keşif', 'Hem yeni hem nadir cevabı söyle.']
     ];
+    var cm = U.cfg().MODES || {};
+    dirs.forEach(function (d) { if (cm[d[1]] && cm[d[1]].arrow) d[0] = cm[d[1]].arrow; });
     frame('Nasıl oynanır', [
       h('p', { class: 'ov-lead' }, ['Her soru aynı kalıpta: ', h('b', { text: 'Bir tane ___ söyle.' }), ' Aklına gelen cevabı yaz; puanını pusulada seçtiğin yön belirler.']),
       h('div', { class: 'ov-dirs' }, dirs.map(function (d) {
@@ -71,8 +76,8 @@
       })),
       h('div', { class: 'ov-cols' }, [
         h('div', null, [
-          h('div', { class: 'over', text: 'Günün rotası' }),
-          h('p', { text: 'Dört ana yönden 5’er soru, toplam 20. Rota herkes için aynıdır ve serini belirler; bacakları istediğin sırayla oyna.' }),
+          h('div', { class: 'over', text: 'Oyna' }),
+          h('p', { text: 'Pusulanın 8 yönünden saat yönünde 3’er soru, toplam 24. Günün oyunu herkes için aynıdır ve serini belirler; çıkarsan kaldığın yerden devam edersin. Bir yöne tıklarsan o modda 5 soruluk serbest tur oynarsın.' }),
           h('div', { class: 'over', text: 'Süre ve cevap' }),
           h('p', { text: 'Her soruda 30 saniye. 10 saniye sonra GEÇ açılır. Yazım hatasında “Şunu mu demek istedin?” diye sorulur. Havuzda bulunmayan bir cevabı BİLDİR ile işaretleyebilirsin.' })
         ]),
@@ -81,14 +86,14 @@
           h('div', { class: 'ov-tiers' }, tiers.map(function (t) {
             return h('div', null, [h('i', { style: 'background:var(--tier-' + t.id + ')' }), h('span', { text: t.label }), h('b', { text: String(t.points) })]);
           })),
-          h('p', { class: 'ov-small', text: 'Tur 5 soru, en çok 500 puan; günün rotası en çok 2000 puan. Paylar yapay zekâ tahminidir.' })
+          h('p', { class: 'ov-small', text: 'Serbest tur 5 soru, en çok 500 puan; günün oyunu en çok 2400 puan (8 mod x 3 soru). KLASİK, GÜNDEM, ANTİKA ve KEŞİF modlarında soru puanı 0–100 arası sürekli yüzdeliktir (en iyi cevap 100, en kötü 0). Paylar yapay zekâ tahminidir.' })
         ])
       ]),
       h('div', { class: 'over', text: 'Klavye' }),
       h('div', { class: 'ov-keys' }, [
         h('span', null, [U.kbd('↑'), U.kbd('↓'), U.kbd('←'), U.kbd('→'), 'yön (iki ok birlikte: çapraz)']),
         h('span', null, [U.kbd('Q'), U.kbd('W'), U.kbd('E'), U.kbd('A'), U.kbd('D'), U.kbd('Z'), U.kbd('X'), U.kbd('C'), 'yön']),
-        h('span', null, [U.kbd('S'), 'ya da ', U.kbd('5'), 'günün rotası']),
+        h('span', null, [U.kbd('S'), 'ya da ', U.kbd('5'), 'oyna (günün oyunu)']),
         h('span', null, [U.kbd('↵'), 'başla / gönder']),
         h('span', null, [U.kbd('Esc'), 'menü'])
       ])

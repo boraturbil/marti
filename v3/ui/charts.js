@@ -1,4 +1,4 @@
-/* PUSULLA görsel katman — sonuç grafikleri: zaman şeridi (time), sıralı pay listesi (pop), karma harita (combo)
+/* PUSULLA görsel katman — sonuç grafikleri: zaman şeridi (time), sıralı pay listesi (pop), çapraz harita (combo)
  * ve ortak bilgi kartı. Veri metni yalnız textContent ile DOM'a girer. */
 (function (global) {
   'use strict';
@@ -285,7 +285,7 @@
     wire(list, card, items);
   }
 
-  /* ================= KARMA HARİTA ================= */
+  /* ================= ÇAPRAZ HARİTA ================= */
   function renderCombo(box, d) {
     var all = (d.dots || []).filter(function (x) { return x && x.year !== null && x.year !== undefined; });
     var noYear = (d.dots || []).length - all.length;
@@ -305,7 +305,7 @@
     map.appendChild(h('i', { class: 'cx', 'aria-hidden': 'true' }));
     map.appendChild(h('i', { class: 'cy', 'aria-hidden': 'true' }));
     [['klasik', 'q-tl'], ['gundem', 'q-tr'], ['antika', 'q-bl'], ['kesif', 'q-br']].forEach(function (q) {
-      var on = d.modeId === q[0] || (d.modeId === 'karma' && false);
+      var on = d.modeId === q[0];
       map.appendChild(h('span', { class: 'quad ' + q[1] + (on ? ' on' : ''), style: 'color:var(--mode-' + q[0] + ')', text: ui.parts.rose.byId[q[0]].name }));
     });
     map.appendChild(h('span', { class: 'axl axl-x0', text: '← eski' }));
@@ -322,7 +322,7 @@
       items.push({ el: b, d: x });
     });
     box.appendChild(h('div', { class: 'ch-head' }, [
-      h('span', { class: 'over', text: 'Karma harita' }),
+      h('span', { class: 'over', text: 'Çapraz harita' }),
       h('span', { class: 'ch-note', text: noteText(d, dots.length, all.length, noYear) })
     ]));
     box.appendChild(map);

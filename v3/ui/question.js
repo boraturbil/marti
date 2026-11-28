@@ -9,7 +9,7 @@
   var els = {}, badge = null;
   var st = {
     modeId: null, daily: false, index: 0, total: 5, tiers: [], closed: false,
-    sub: 'input', exitAsk: false, passOpen: false, lastValid: null, flyTimer: null, asOf: null, lastScore: 0
+    sub: 'input', exitAsk: false, passOpen: false, routeIndex: 0, routeTotal: 8, lastValid: null, flyTimer: null, asOf: null, lastScore: 0
   };
 
   function ico(name, cls) {
@@ -35,8 +35,8 @@
     els.modeGoal.hidden = !info.hint;
     els.modeChip.title = info.hint || '';
     els.dailyTag.hidden = !st.daily;
-    if (badge) badge.setMode(id === 'karma' ? null : id);
-    els.badgeWrap.setAttribute('data-karma', id === 'karma' ? '1' : '0');
+    els.dailyTag.textContent = 'GÜNLÜK · ' + ((st.routeIndex || 0) + 1) + '/' + (st.routeTotal || 8);
+    if (badge) badge.setMode(id);
   }
 
   function renderPips() {
@@ -153,7 +153,7 @@
     var items;
     if (st.exitAsk) items = [[['↵'], 'menüye dön'], [['Esc'], 'devam et']];
     else if (st.sub === 'confirm') items = [[['↵'], 'evet'], [['Esc'], 'hayır, düzelt']];
-    else if (st.sub === 'result') items = [[['↵'], st.index + 1 >= st.total ? 'turu bitir' : 'sonraki soru'], [['Esc'], 'menü']];
+    else if (st.sub === 'result') items = [[['↵'], st.index + 1 >= st.total ? (st.daily ? 'mod sonucu' : 'turu bitir') : 'sonraki soru'], [['Esc'], 'menü']];
     else items = [[['↵'], 'gönder'], [['Tab'], 'düğmelere geç'], [['Esc'], 'menü']];
     items.forEach(function (it) {
       els.keys.appendChild(h('span', null, it[0].map(U.kbd).concat([it[1]])));
@@ -359,7 +359,7 @@
     else if (ui.parts.charts && typeof ui.parts.charts.render === 'function') ui.parts.charts.render(els.chart, d);
     els.main.classList.toggle('res-compact', !!tlist);
     var last = st.index + 1 >= st.total;
-    var nextBtn = h('button', { class: 'btn btn-primary', type: 'button', onclick: function () { U.act('next'); } }, [global.PUSULLA.paper ? (last ? 'Turu bitir' : 'Sonraki') : (last ? 'TURU BİTİR' : 'SONRAKİ'), U.kbd('↵')]);
+    var nextBtn = h('button', { class: 'btn btn-primary', type: 'button', onclick: function () { U.act('next'); } }, [global.PUSULLA.paper ? (last ? (st.daily ? 'Mod sonucu' : 'Turu bitir') : 'Sonraki') : (last ? (st.daily ? 'MOD SONUCU' : 'TURU BİTİR') : 'SONRAKİ'), U.kbd('↵')]);
     // havuz boyutu yalnız grafik/katman başlığındaki alt yazıda geçer (burada tekrar yok)
     R.appendChild(h('div', { class: 'res-acts' }, [nextBtn]));
     topR.appendChild(body);
@@ -429,7 +429,7 @@
     init: function (sec) {
       els.badgeWrap = h('div', { class: 'mini', 'aria-hidden': 'true' });
       els.modeName = h('b');
-      els.dailyTag = h('em', { class: 'daily-tag', text: 'GÜNÜN ROTASI', hidden: true });
+      els.dailyTag = h('em', { class: 'daily-tag', text: 'GÜNLÜK', hidden: true });
       els.modeGoal = h('span', { class: 'mode-goal' });
       els.modeChip = h('div', { class: 'modechip' }, [
         els.badgeWrap,
@@ -527,9 +527,11 @@
         st.modeId = d.modeId || null;
         st.daily = !!d.daily;
         st.total = d.total || cfgNum('QUESTIONS_PER_ROUND', 5);
-        st.tiers = [];
-        st.index = 0;
-        st.lastScore = 0;
+        st.tiers = (d.tiers || []).slice();
+        st.index = d.daily ? st.tiers.length : 0;
+        st.lastScore = d.score || 0;
+        st.routeIndex = d.routeIndex || 0;
+        st.routeTotal = d.routeTotal || 8;
         updateEraTag('simdi', null);
         renderHead();
         renderPips();
