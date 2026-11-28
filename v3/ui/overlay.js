@@ -41,7 +41,7 @@
     U.append(win, [
       h('div', { class: 'ov-head' }, [
         h('h2', { id: tid, class: 'ov-title', text: title }),
-        h('button', { class: 'btn btn-no ov-x', type: 'button', 'aria-label': 'Kapat', onclick: close }, ['KAPAT', U.kbd('Esc')])
+        h('button', { class: 'btn btn-no ov-x', type: 'button', 'aria-label': 'Kapat', onclick: close }, ['Kapat', U.kbd('Esc')])
       ]),
       h('div', { class: 'ov-body' }, body),
       acts && acts.length ? h('div', { class: 'ov-acts' }, acts) : null
@@ -54,13 +54,13 @@
       { id: 'tam', label: 'TAM İSABET', points: 100 }, { id: 'cokyakin', label: 'ÇOK YAKIN', points: 70 },
       { id: 'yakin', label: 'YAKIN', points: 50 }, { id: 'uzak', label: 'UZAK', points: 30 }, { id: 'zayif', label: 'ZAYIF', points: 10 }];
     var dirs = [
-      ['↑', 'yaygin', 'YAYGIN', 'En çok yazılan cevabı söyle.'],
-      ['↓', 'nadir', 'NADİR', 'En az yazılan ama geçerli cevabı söyle.'],
-      ['←', 'eski', 'EN ESKİ', 'En erken tarihli cevabı söyle.'],
-      ['→', 'yeni', 'EN YENİ', 'En geç tarihli cevabı söyle.'],
-      ['✦', 'karma', 'KARMA', 'Çapraz uçlar: iki ölçüt birden (ör. hem eski hem yaygın).']
+      ['↑', 'yaygin', 'Yaygın', 'En çok yazılan cevabı söyle.'],
+      ['↓', 'nadir', 'Nadir', 'En az yazılan ama geçerli cevabı söyle.'],
+      ['←', 'eski', 'En eski', 'En erken tarihli cevabı söyle.'],
+      ['→', 'yeni', 'En yeni', 'En geç tarihli cevabı söyle.'],
+      ['✦', 'karma', 'Karma', 'Çapraz uçlar: iki ölçüt birden (ör. hem eski hem yaygın).']
     ];
-    frame('NASIL OYNANIR', [
+    frame('Nasıl oynanır', [
       h('p', { class: 'ov-lead' }, ['Her soru aynı kalıpta: ', h('b', { text: 'Bir tane ___ söyle.' }), ' Aklına gelen cevabı yaz; puanını pusulada seçtiğin yön belirler.']),
       h('div', { class: 'ov-dirs' }, dirs.map(function (d) {
         return h('div', { class: 'ov-dir' }, [
@@ -71,45 +71,45 @@
       })),
       h('div', { class: 'ov-cols' }, [
         h('div', null, [
-          h('div', { class: 'over', text: 'GÜNÜN ROTASI' }),
+          h('div', { class: 'over', text: 'Günün rotası' }),
           h('p', { text: 'Dört ana yönden 5’er soru, toplam 20. Rota herkes için aynıdır ve serini belirler; bacakları istediğin sırayla oyna.' }),
-          h('div', { class: 'over', text: 'SÜRE VE CEVAP' }),
+          h('div', { class: 'over', text: 'Süre ve cevap' }),
           h('p', { text: 'Her soruda 30 saniye. 10 saniye sonra GEÇ açılır. Yazım hatasında “Şunu mu demek istedin?” diye sorulur. Havuzda bulunmayan bir cevabı BİLDİR ile işaretleyebilirsin.' })
         ]),
         h('div', null, [
-          h('div', { class: 'over', text: 'PUAN (SORU BAŞI)' }),
+          h('div', { class: 'over', text: 'Puan (soru başı)' }),
           h('div', { class: 'ov-tiers' }, tiers.map(function (t) {
             return h('div', null, [h('i', { style: 'background:var(--tier-' + t.id + ')' }), h('span', { text: t.label }), h('b', { text: String(t.points) })]);
           })),
           h('p', { class: 'ov-small', text: 'Tur 5 soru, en çok 500 puan; günün rotası en çok 2000 puan. Paylar yapay zekâ tahminidir.' })
         ])
       ]),
-      h('div', { class: 'over', text: 'KLAVYE' }),
+      h('div', { class: 'over', text: 'Klavye' }),
       h('div', { class: 'ov-keys' }, [
-        h('span', null, [U.kbd('↑'), U.kbd('↓'), U.kbd('←'), U.kbd('→'), 'yön (iki ok: çapraz)']),
+        h('span', null, [U.kbd('↑'), U.kbd('↓'), U.kbd('←'), U.kbd('→'), 'yön (iki ok birlikte: çapraz)']),
         h('span', null, [U.kbd('Q'), U.kbd('W'), U.kbd('E'), U.kbd('A'), U.kbd('D'), U.kbd('Z'), U.kbd('X'), U.kbd('C'), 'yön']),
         h('span', null, [U.kbd('S'), 'ya da ', U.kbd('5'), 'günün rotası']),
         h('span', null, [U.kbd('↵'), 'başla / gönder']),
         h('span', null, [U.kbd('Esc'), 'menü'])
       ])
-    ], [h('button', { class: 'btn btn-primary', type: 'button', onclick: close }, ['ANLADIM', U.kbd('↵')])]);
+    ], [h('button', { class: 'btn btn-primary', type: 'button', onclick: close }, ['Anladım', U.kbd('↵')])]);
   }
 
   /* ---------- Hakkında ---------- */
   function about() {
     var a = metaAttribution();
     var n = readReports().length || sessionReports;
-    frame('HAKKINDA', [
+    frame('Hakkında', [
       h('p', { class: 'ov-lead' }, [h('b', { text: 'PUSULLA' }), ' — günlük yön bulmacası. Herkesin aklına gelen mi, kimsenin bilmediği mi? Bir yön seç, bir tane söyle.']),
-      h('div', { class: 'over', text: 'VERİ VE ATIF' }),
+      h('div', { class: 'over', text: 'Veri ve atıf' }),
       h('p', { class: 'ov-attr', text: a.text }),
       asOf ? h('p', { class: 'ov-small', text: 'Veri tarihi: ' + asOf + '. Bu tarihten yeni cevaplar havuzda olmayabilir; BİLDİR ile işaretleyebilirsin.' }) : null,
-      h('div', { class: 'over', text: 'GİZLİLİK' }),
+      h('div', { class: 'over', text: 'Gizlilik' }),
       h('p', { class: 'ov-small', text: 'Oyun internete bağlanmaz. İlerlemen ve bildirimlerin yalnız bu tarayıcıda saklanır; kimlik bilgisi tutulmaz.' }),
       P.version ? h('p', { class: 'ov-small', text: 'Sürüm ' + P.version }) : null
     ], [
-      h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { open('reports'); } }, ['BİLDİRİMLERİM (' + n + ')']),
-      h('button', { class: 'btn btn-primary', type: 'button', onclick: close }, ['TAMAM', U.kbd('↵')])
+      h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { open('reports'); } }, ['Bildirimlerim (' + n + ')']),
+      h('button', { class: 'btn btn-primary', type: 'button', onclick: close }, ['Tamam', U.kbd('↵')])
     ]);
   }
 
@@ -123,7 +123,7 @@
     } else {
       body.push(h('p', { class: 'ov-small', text: list.length + ' kayıt. Panoya kopyalayıp geliştiriciye iletebilirsin; kimlik bilgisi içermez.' }));
       var tbl = h('div', { class: 'rep-list', role: 'table', 'aria-label': 'Bildirimlerim' });
-      tbl.appendChild(h('div', { class: 'rep rep--head', role: 'row' }, ['TARİH', 'SORU', 'YAZDIĞIN', 'TÜR'].map(function (t) { return h('span', { role: 'columnheader', text: t }); })));
+      tbl.appendChild(h('div', { class: 'rep rep--head', role: 'row' }, ['Tarih', 'Soru', 'Yazdığın', 'Tür'].map(function (t) { return h('span', { role: 'columnheader', text: t }); })));
       list.slice().reverse().forEach(function (r) {
         r = r || {};
         tbl.appendChild(h('div', { class: 'rep', role: 'row' }, [
@@ -137,11 +137,11 @@
     }
     var canClear = !!(P.store && typeof P.store.clearReports === 'function') && list.length > 0;
     var armed = false, timer = null;
-    var clearBtn = h('button', { class: 'btn btn-no', type: 'button', disabled: !canClear }, ['TEMİZLE']);
+    var clearBtn = h('button', { class: 'btn btn-no', type: 'button', disabled: !canClear }, ['Temizle']);
     clearBtn.addEventListener('click', function () {
       if (!armed) {
-        armed = true; clearBtn.firstChild.textContent = 'EMİN MİSİN? TEMİZLE'; clearBtn.classList.add('btn-danger');
-        timer = global.setTimeout(function () { armed = false; clearBtn.firstChild.textContent = 'TEMİZLE'; clearBtn.classList.remove('btn-danger'); }, 3500);
+        armed = true; clearBtn.firstChild.textContent = 'Emin misin? Temizle'; clearBtn.classList.add('btn-danger');
+        timer = global.setTimeout(function () { armed = false; clearBtn.firstChild.textContent = 'Temizle'; clearBtn.classList.remove('btn-danger'); }, 3500);
         return;
       }
       if (timer) global.clearTimeout(timer);
@@ -150,8 +150,8 @@
       reports();
       var s = win.querySelector('.note'); if (s) s.textContent = 'Bildirimler temizlendi.';
     });
-    frame('BİLDİRİMLERİM', body, [
-      h('button', { class: 'btn btn-primary', type: 'button', disabled: !list.length, onclick: function () { copyJSON(list, status); } }, ['PANOYA KOPYALA (JSON)']),
+    frame('Bildirimlerim', body, [
+      h('button', { class: 'btn btn-primary', type: 'button', disabled: !list.length, onclick: function () { copyJSON(list, status); } }, ['Panoya kopyala (JSON)']),
       clearBtn,
       status
     ]);

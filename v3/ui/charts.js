@@ -55,8 +55,8 @@
       owner = btn;
       U.clear(card);
       var tags = [];
-      if (d.isPlayer) tags.push(h('span', { class: 'tag tag--you', text: 'SENİN CEVABIN' }));
-      if (d.isBest) tags.push(h('span', { class: 'tag tag--best', text: 'HEDEF' }));
+      if (d.isPlayer) tags.push(h('span', { class: 'tag tag--you', text: 'Senin cevabın' }));
+      if (d.isBest) tags.push(h('span', { class: 'tag tag--best', text: 'Hedef' }));
       U.append(card, [
         tags.length ? h('div', { class: 'ic-tags' }, tags) : null,
         h('div', { class: 'ic-name', text: d.label || '' })
@@ -123,6 +123,9 @@
     return bits.join(', ');
   }
 
+  function pct(x, W) { return (Math.round(x / W * 10000) / 100) + '%'; }
+  function chartW(box) { var w = box.clientWidth || 780; return Math.max(240, Math.min(780, w)); }
+
   function stagger(el, i, n) {
     if (U.reducedMotion()) return;
     el.style.animationDelay = Math.round(380 + (i / Math.max(1, n)) * 700) + 'ms';
@@ -134,7 +137,7 @@
     var noYear = (d.dots || []).length - all.length;
     if (!all.length) { box.appendChild(h('p', { class: 'ch-empty', text: 'Bu soruda gösterilecek yıl verisi yok.' })); return; }
     var dots = sample(all, function (x) { return +x.year; });
-    var W = 780, PADX = 18, stepY = 12;
+    var W = chartW(box), PADX = 18, stepY = 12;
 
     // parçalı ölçek: büyük boşluklarda // kırığı
     var ys = dots.map(function (x) { return +x.year; }).sort(function (a, b) { return a - b; });
@@ -164,18 +167,18 @@
       return PADX;
     }
 
-    var stage = h('div', { class: 'ch ch-time', style: 'width:' + W + 'px' });
+    var stage = h('div', { class: 'ch ch-time', style: 'max-width:' + W + 'px' });
     var AXB = 4, lastTickR = -999;
     function tickLabel(x, txt, mode) {
       var w = txt.length * 7 + 4, l = mode === 'c' ? x - w / 2 : (mode ? x - w : x);
       if (l < lastTickR + 8) return;
       lastTickR = l + w;
-      stage.appendChild(h('span', { class: 'tk' + (mode === 'c' ? ' tk--c' : (mode ? ' tk--r' : '')), style: 'left:' + x + 'px', text: txt }));
+      stage.appendChild(h('span', { class: 'tk' + (mode === 'c' ? ' tk--c' : (mode ? ' tk--r' : '')), style: 'left:' + pct(x, W), text: txt }));
     }
     var axis = h('div', { class: 'ax' });
     segs.forEach(function (sg, k) {
-      axis.appendChild(h('i', { class: 'ax-seg', style: 'left:' + sg.x0 + 'px;width:' + Math.max(2, sg.w) + 'px;animation-delay:' + (k * 120) + 'ms' }));
-      if (k > 0) axis.appendChild(h('span', { class: 'ax-break', style: 'left:' + (sg.x0 - BREAK / 2 - 7) + 'px', text: '//' }));
+      axis.appendChild(h('i', { class: 'ax-seg', style: 'left:' + pct(sg.x0, W) + ';width:' + pct(Math.max(2, sg.w), W) + ';animation-delay:' + (k * 120) + 'ms' }));
+      if (k > 0) axis.appendChild(h('span', { class: 'ax-break', style: 'left:' + pct(sg.x0 - BREAK / 2 - 7, W), text: '//' }));
       // uç etiketleri (çakışan etiket atlanır)
       if (sg.b === sg.a) tickLabel(sg.x0 + sg.w / 2, fmtYear(sg.a), 'c');
       else {
@@ -195,7 +198,7 @@
       lvl = Math.min(lvl, 6);
       maxLvl = Math.max(maxLvl, lvl);
       var cls = 'dot' + (dt.isPlayer ? ' dot--you' : '') + (dt.isBest ? ' dot--best' : '');
-      var b = h('button', { type: 'button', class: cls, 'aria-label': dotLabel(dt), style: 'left:' + x + 'px;bottom:' + (AXB + 6 + lvl * stepY) + 'px' });
+      var b = h('button', { type: 'button', class: cls, 'aria-label': dotLabel(dt), style: 'left:' + pct(x, W) + ';bottom:' + (AXB + 6 + lvl * stepY) + 'px' });
       if (dt.isBest) b.appendChild(h('span', { class: 'star', 'aria-hidden': 'true', text: '★' }));
       stagger(b, n, order.length);
       stage.appendChild(b);
@@ -212,16 +215,16 @@
       left = Math.max(0, Math.min(W - wpx, left));
       flagRows.forEach(function (f) { if (Math.abs(f.left - left) < wpx && Math.abs(f.bottom - bottom) < 18) bottom = f.bottom + 20; });
       flagRows.push({ left: left, bottom: bottom });
-      stage.appendChild(h('span', { class: 'flag ' + cls, style: 'left:' + Math.round(left) + 'px;bottom:' + bottom + 'px', text: txt }));
+      stage.appendChild(h('span', { class: 'flag ' + cls, style: 'left:' + pct(left, W) + ';bottom:' + bottom + 'px', text: txt }));
       return bottom + 18;
     }
     var topY = AXB + 6 + (maxLvl + 1) * stepY + 14;
-    placed.forEach(function (p) { if (p.d.isPlayer) topY = Math.max(topY, flag(p, 'flag--you', 'SEN · ' + fmtYear(p.d.year, p.d.approx))); });
-    placed.forEach(function (p) { if (p.d.isBest && !p.d.isPlayer) topY = Math.max(topY, flag(p, 'flag--best', 'HEDEF · ' + fmtYear(p.d.year, p.d.approx))); });
+    placed.forEach(function (p) { if (p.d.isPlayer) topY = Math.max(topY, flag(p, 'flag--you', 'Sen · ' + fmtYear(p.d.year, p.d.approx))); });
+    placed.forEach(function (p) { if (p.d.isBest && !p.d.isPlayer) topY = Math.max(topY, flag(p, 'flag--best', 'Hedef · ' + fmtYear(p.d.year, p.d.approx))); });
     stage.style.height = Math.max(70, topY) + 'px';
     var dir = d.modeId === 'yeni' ? 'daha yeni →' : '← daha eski';
     box.appendChild(h('div', { class: 'ch-head' }, [
-      h('span', { class: 'over', text: 'ZAMAN ŞERİDİ' }),
+      h('span', { class: 'over', text: 'Zaman şeridi' }),
       h('span', { class: 'ch-dir', text: dir }),
       h('span', { class: 'ch-note', text: noteText(d, dots.length, all.length, noYear) })
     ]));
@@ -252,8 +255,8 @@
     var maxS = listed.length ? listed[0].share : 1;
 
     box.appendChild(h('div', { class: 'ch-head' }, [
-      h('span', { class: 'over', text: d.modeId === 'nadir' ? 'PAY SIRALAMASI · EN AZ YAZILAN KAZANIR' : 'PAY SIRALAMASI' }),
-      h('span', { class: 'badge badge--big', text: 'PAYLAR TAHMİNİ' }),
+      h('span', { class: 'over', text: d.modeId === 'nadir' ? 'Pay sıralaması · en az yazılan kazanır' : 'Pay sıralaması' }),
+      h('span', { class: 'badge badge--big', text: 'Paylar tahmini' }),
       h('span', { class: 'ch-note', text: noteText(d, rows.length, all.length, 0) })
     ]));
     var list = h('div', { class: 'ch ch-pop', role: 'list' });
@@ -269,8 +272,8 @@
         h('span', { class: 'pr-rank', text: on ? '#' + (rank + 1) : '—' }),
         h('span', { class: 'pr-name' }, [
           h('span', { class: 'pr-label', text: x.label || '' }),
-          x.isPlayer ? h('span', { class: 'tag tag--you', text: 'SEN' }) : null,
-          x.isBest ? h('span', { class: 'tag tag--best', text: '★ HEDEF' }) : null
+          x.isPlayer ? h('span', { class: 'tag tag--you', text: 'Sen' }) : null,
+          x.isBest ? h('span', { class: 'tag tag--best', text: '★ Hedef' }) : null
         ]),
         h('span', { class: 'pr-bar' + (on ? '' : ' pr-bar--none') }, on ? [h('i', { style: 'width:' + w + '%' })] : [h('em', { text: 'listede yok · çok nadir' })]),
         h('span', { class: 'pr-val', text: on ? fmtShare(x.share) : '' })
@@ -290,7 +293,7 @@
     var noYear = (d.dots || []).length - all.length;
     if (!all.length) { box.appendChild(h('p', { class: 'ch-empty', text: 'Bu soruda gösterilecek iki eksenli veri yok.' })); return; }
     var dots = sample(all, function (x) { return +x.year; });
-    var W = 780, H = 190, P = 16;
+    var W = chartW(box), H = W < 420 ? 220 : 190, P = 16;
     // yüzdelik eksenler: x = yıl sırası (eski → yeni), y = pay sırası (yaygın üstte; listede olmayan en altta)
     var byYear = dots.slice().sort(function (a, b) { return a.year - b.year; });
     var shared = dots.filter(function (x) { return x.share !== null && x.share !== undefined; }).sort(function (a, b) { return b.share - a.share; });
@@ -300,7 +303,7 @@
       var i = shared.indexOf(x);
       return P + (shared.length > 1 ? i / (shared.length - 1) : 0.5) * (H - 2 * P - 18);
     }
-    var map = h('div', { class: 'ch ch-combo', style: 'width:' + W + 'px;height:' + H + 'px' });
+    var map = h('div', { class: 'ch ch-combo', style: 'max-width:' + W + 'px;height:' + H + 'px' });
     map.appendChild(h('i', { class: 'cx', 'aria-hidden': 'true' }));
     map.appendChild(h('i', { class: 'cy', 'aria-hidden': 'true' }));
     [['klasik', 'q-tl'], ['gundem', 'q-tr'], ['antika', 'q-bl'], ['kesif', 'q-br']].forEach(function (q) {
@@ -314,15 +317,15 @@
     var items = [];
     byYear.forEach(function (x, n) {
       var cls = 'dot' + (x.isPlayer ? ' dot--you' : '') + (x.isBest ? ' dot--best' : '');
-      var b = h('button', { type: 'button', class: cls, 'aria-label': dotLabel(x), style: 'left:' + Math.round(px(x)) + 'px;top:' + Math.round(py(x)) + 'px' });
+      var b = h('button', { type: 'button', class: cls, 'aria-label': dotLabel(x), style: 'left:' + pct(px(x), W) + ';top:' + Math.round(py(x)) + 'px' });
       if (x.isBest) b.appendChild(h('span', { class: 'star', 'aria-hidden': 'true', text: '★' }));
       stagger(b, n, byYear.length);
       map.appendChild(b);
       items.push({ el: b, d: x });
     });
     box.appendChild(h('div', { class: 'ch-head' }, [
-      h('span', { class: 'over', text: 'KARMA HARİTA' }),
-      h('span', { class: 'badge badge--big', text: 'PAYLAR TAHMİNİ' }),
+      h('span', { class: 'over', text: 'Karma harita' }),
+      h('span', { class: 'badge badge--big', text: 'Paylar tahmini' }),
       h('span', { class: 'ch-note', text: noteText(d, dots.length, all.length, noYear) })
     ]));
     box.appendChild(map);
