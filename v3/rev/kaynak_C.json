@@ -1,0 +1,3682 @@
+{
+  "date": "2026-11-29",
+  "scope": "Non-Trends proxies for the 72 questions (Google Trends TR excluded). Real measured data only; no AI estimates, no Wikipedia pageviews, no player data.",
+  "coverage_count": {
+    "yes": 13,
+    "partial": 55,
+    "no": 4
+  },
+  "total": 72,
+  "missing_ids": [],
+  "questions": [
+    {
+      "id": "ist_ilce_01",
+      "question": "Bir tane İSTANBUL İLÇESİ",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "population (reference ordering, weak as recall)",
+      "method": "TÜİK ADNKS 2025 district population via press (Esenyurt, Küçükçekmece, Ümraniye).",
+      "source_urls": [
+        "https://www.yenisafak.com/esenyurtun-nufusu-kac-oldu-istanbulun-en-kalabalik-ilcesi-esenyurt-mu-h-4796072"
+      ],
+      "date": "31 Dec 2025",
+      "share_basis": "none_population_reference",
+      "ranked": [
+        {
+          "answer": "Esenyurt",
+          "value": 1003905,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Küçükçekmece",
+          "value": 785270,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Ümraniye",
+          "value": 728913,
+          "share_pct": null,
+          "note": null
+        }
+      ],
+      "notes": "Bağcılar count not verified: one source claims top-5 membership, which conflicts with the top-10 list. Kadıköy not found. Use TÜİK table before publishing.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "tr_il_01",
+      "question": "Bir tane TÜRKİYE İLİ",
+      "coverage": "partial",
+      "confidence": "med",
+      "proxy_type": "population (reference ordering, weak as recall)",
+      "method": "TÜİK ADNKS 2025 population by province (31 Dec 2025; release 9 Feb 2026), via press reports.",
+      "source_urls": [
+        "https://www.karar.com/guncel-haberler/son-dakika-tuik-acikladi-turkiye-nufusu-86-milyon-92-bin-168e-yukseldi-2027851"
+      ],
+      "date": "31 Dec 2025",
+      "share_basis": "none_population_reference",
+      "ranked": [
+        {
+          "answer": "İstanbul",
+          "value": 15754053,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Ankara",
+          "value": 5910320,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "İzmir",
+          "value": 4504185,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Bursa",
+          "value": 3263011,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Antalya",
+          "value": 2777677,
+          "share_pct": null,
+          "note": null
+        }
+      ],
+      "notes": "Population is a reference size, not recall. National total 86,092,168; İstanbul 18.3% of national (TÜİK via press). Primary TÜİK table not fetched.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "ulke_01",
+      "question": "Bir tane ÜLKE",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "foreign visitors by nationality (not recall)",
+      "method": "Culture and Tourism Ministry provisional 2025 foreign-visitor counts by nationality, via alomaliye.com bulletin summary.",
+      "source_urls": [
+        "https://www.alomaliye.com/2026/01/30/2025-yilinda-ulkemize-gelen-yerli-yabanci-ziyaretci-istatistikleri/"
+      ],
+      "date": "2025 (provisional)",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "Rusya Federasyonu",
+          "value": 13.08,
+          "share_pct": 13.08,
+          "note": "6,904,011"
+        },
+        {
+          "answer": "Almanya",
+          "value": 12.78,
+          "share_pct": 12.78,
+          "note": "6,745,190"
+        },
+        {
+          "answer": "Birleşik Krallık",
+          "value": 8.09,
+          "share_pct": 8.09,
+          "note": "4,270,038"
+        }
+      ],
+      "notes": "Visitor share, not recall. Provisional numbers; 4th and 5th were Iran and Bulgaria (no counts read). Total foreign visitors 2025: 52,775,261.",
+      "candidate_proxy": "Turkish foreign-visitor source countries (Ministry of Culture and Tourism); weak as recall."
+    },
+    {
+      "id": "baskent_01",
+      "question": "Bir tane BAŞKENT",
+      "coverage": "no",
+      "confidence": null,
+      "proxy_type": null,
+      "method": "Pass 4: not searched; capital recall has no measurable market proxy.",
+      "source_urls": [],
+      "date": null,
+      "share_basis": null,
+      "ranked": [],
+      "notes": null,
+      "candidate_proxy": "none"
+    },
+    {
+      "id": "dunya_sehri_01",
+      "question": "Bir tane DÜNYA ŞEHRİ",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "international visitor arrivals (ordering only, no numbers extracted)",
+      "method": "Searched Mastercard GDCI and Euromonitor Top 100 City Destinations 2025.",
+      "source_urls": [
+        "https://www.euromonitor.com/article/top-100-city-destinations-index-2025-driving-growth-and-innovation",
+        "https://www.mastercard.com/content/dam/mccom/shared/news-and-trends/press/2024/soaring-passenger-traffic-longer-stays/Travel_Trends_2025.pdf"
+      ],
+      "date": "2024/2025 reports",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "Bangkok",
+          "value": null,
+          "share_pct": null,
+          "note": "Euromonitor 2025: #1 by international arrivals"
+        },
+        {
+          "answer": "Tokyo",
+          "value": null,
+          "share_pct": null,
+          "note": "Mastercard GDCI 2024: #1, displacing Bangkok"
+        }
+      ],
+      "notes": "Two indices disagree on #1 and their methods differ. Mastercard 2025 table not extracted; Euromonitor numbers not extracted.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "corba_01",
+      "question": "Bir tane ÇORBA",
+      "coverage": "yes",
+      "confidence": "med",
+      "proxy_type": "survey (stated favourite, n=1100)",
+      "method": "Areda Survey 'Türkiye'de en çok sevilen çorba' favourite-soup question; percentages as published.",
+      "source_urls": [
+        "https://www.posta.com.tr/turkiyenin-corba-tercihi-arastirildi-kelle-paca-zirvede-2426459"
+      ],
+      "date": "2022 (article 19 Jan 2022; fieldwork date not stated)",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "Kelle paça",
+          "value": 23.7,
+          "share_pct": 23.7,
+          "note": null
+        },
+        {
+          "answer": "Mercimek",
+          "value": 20,
+          "share_pct": 20,
+          "note": null
+        },
+        {
+          "answer": "Tarhana",
+          "value": 13.9,
+          "share_pct": 13.9,
+          "note": null
+        },
+        {
+          "answer": "Ezogelin",
+          "value": 13.3,
+          "share_pct": 13.3,
+          "note": null
+        },
+        {
+          "answer": "Yayla",
+          "value": 7.4,
+          "share_pct": 7.4,
+          "note": null
+        },
+        {
+          "answer": "Domates",
+          "value": 5.7,
+          "share_pct": 5.7,
+          "note": null
+        },
+        {
+          "answer": "İşkembe",
+          "value": 5.1,
+          "share_pct": 5.1,
+          "note": null
+        }
+      ],
+      "notes": "From kaynak_A summary; primary page not re-fetched in this pass. Favourite soup, not first-thought recall.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "kahvaltilik_01",
+      "question": "Bir tane KAHVALTILIK",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "survey (sub-category: jam only)",
+      "method": "Areda Survey breakfast-jam question (1,100 respondents); favourite jam.",
+      "source_urls": [
+        "https://www.posta.com.tr/yasam/yemek/turk-kahvaltisina-tatli-dokunus-en-cok-kisin-tuketiliyor-2579359"
+      ],
+      "date": "undated (Areda jam survey)",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "Vişne reçeli (sour cherry jam)",
+          "value": 27.7,
+          "share_pct": 27.7,
+          "note": null
+        }
+      ],
+      "notes": "Jam only, not a general breakfast-food ranking. Date not shown in the summary read.",
+      "candidate_proxy": "TÜİK household consumption by food item; Areda breakfast survey if one exists."
+    },
+    {
+      "id": "tatli_01",
+      "question": "Bir tane TATLI",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "survey (sub-category only)",
+      "method": "Areda Piar survey on şerbetli desserts (fieldwork 14-17 Mar 2025). Only the baklava figure was found; no general dessert ranking.",
+      "source_urls": [
+        "https://www.gzt.com/foto-galeri/jurnalist/areda-piardan-dikkat-ceken-arastirma-en-sevilen-serbetli-tatli-belli-oldu-2040236"
+      ],
+      "date": "Mar 2025",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "Baklava (şerbetli tatlı, sub-category)",
+          "value": 64.1,
+          "share_pct": 64.1,
+          "note": null
+        }
+      ],
+      "notes": "Not a general dessert ranking. Do not use as a TATLI share.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "meyve_01",
+      "question": "Bir tane MEYVE",
+      "coverage": "no",
+      "confidence": null,
+      "proxy_type": null,
+      "method": "Pass 3: TÜİK 2025 fruit output down 30.9%; no ranked fruit list. Pass 4: not re-searched.",
+      "source_urls": [],
+      "date": null,
+      "share_basis": null,
+      "ranked": [],
+      "notes": null,
+      "candidate_proxy": "TÜİK bitkisel üretim (fruit production tonnage ranking); reference only."
+    },
+    {
+      "id": "sebze_01",
+      "question": "Bir tane SEBZE",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "production tonnage (single item)",
+      "method": "TÜİK 2025 crop production via press summaries: vegetables total and potato figure.",
+      "source_urls": [
+        "https://sabah.com.tr/ekonomi/tuik-acikladi-bitkisel-uretim-azaldi-7491357"
+      ],
+      "date": "2025",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "Patates",
+          "value": 6400000,
+          "share_pct": null,
+          "note": "t, -7.2% vs 2024"
+        }
+      ],
+      "notes": "Vegetables total 2025 about 33.3 million t (-0.9%). Only potato found as a single national item; no ranking. Tomato figure in press not verified.",
+      "candidate_proxy": "TÜİK bitkisel üretim (vegetable production tonnage); reference only."
+    },
+    {
+      "id": "hayvan_01",
+      "question": "Bir tane HAYVAN",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "livestock counts (reference, weak as recall)",
+      "method": "TÜİK livestock year-end 2025 counts via press summaries.",
+      "source_urls": [
+        "https://www.alomaliye.com/2026/02/10/hayvansal-uretim-istatistikleri-2025/"
+      ],
+      "date": "31 Dec 2025",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "Koyun (sheep)",
+          "value": 46689000,
+          "share_pct": 61.9,
+          "note": null
+        },
+        {
+          "answer": "Sığır (cattle)",
+          "value": 17544000,
+          "share_pct": 23.3,
+          "note": null
+        },
+        {
+          "answer": "Keçi (goat)",
+          "value": 11186000,
+          "share_pct": 14.8,
+          "note": null
+        }
+      ],
+      "notes": "Counts, not recall. Chicken/poultry counts not found. Sources differ by about 1,000 head on sheep.",
+      "candidate_proxy": "TÜİK livestock counts (weak as recall)."
+    },
+    {
+      "id": "meslek_01",
+      "question": "Bir tane MESLEK",
+      "coverage": "no",
+      "confidence": null,
+      "proxy_type": null,
+      "method": "Pass 3: TÜİK ISCO employment not found. Pass 4: not re-searched.",
+      "source_urls": [],
+      "date": null,
+      "share_basis": null,
+      "ranked": [],
+      "notes": null,
+      "candidate_proxy": "TÜİK employment by occupation (weak as recall)."
+    },
+    {
+      "id": "spor_dali_01",
+      "question": "Bir tane SPOR DALI",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "licence count (federation claim, undated)",
+      "method": "Searched Gençlik ve Spor Bakanlığı licence data 2025. No official per-branch table found; one federation official's claim found.",
+      "source_urls": [
+        "https://www.benguturk.com/spor/turkiye-sporda-altin-cagini-yasiyor-son-20-yilda-sporcu-sayisi-63-kat-artti-232512h"
+      ],
+      "date": "undated",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "Satranç (chess)",
+          "value": 1631000,
+          "share_pct": null,
+          "note": "federation official, undated"
+        }
+      ],
+      "notes": "Conflicts: the same coverage gives 7.1M licensed athletes overall, and another official gave 10M. Not usable as a ranking. Official sgm.gsb.gov.tr table not fetched.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "turk_markasi_01",
+      "question": "Bir tane TÜRK MARKASI",
+      "coverage": "partial",
+      "confidence": "med",
+      "proxy_type": "brand value (not recall)",
+      "method": "Brand Finance Türkiye 125 2026 brand value ranking (USD mn) as reported by Bloomberg HT.",
+      "source_urls": [
+        "https://www.bloomberght.com/turkiye-nin-en-degerli-5-markasi-3779528"
+      ],
+      "date": "Report published 10 Jun 2026",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "THY",
+          "value": 2884,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Arçelik",
+          "value": 1989,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "İş Bankası",
+          "value": 1243,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Ford Otosan",
+          "value": 1037,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Ziraat Bankası",
+          "value": 958,
+          "share_pct": null,
+          "note": null
+        }
+      ],
+      "notes": "Brand value, not recall. One outlet lists Vestel at #4, conflicting with others.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "tarayici_01",
+      "question": "Bir tane TARAYICI",
+      "coverage": "yes",
+      "confidence": "med",
+      "proxy_type": "traffic share (web, all platforms)",
+      "method": "StatCounter browser market share, Turkey, all platforms, Oct 2026 (page fetched and verified).",
+      "source_urls": [
+        "https://gs.statcounter.com/browser-market-share/desktop-mobile-tablet/turkey"
+      ],
+      "date": "Oct 2026",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "Chrome",
+          "value": 78.4,
+          "share_pct": 78.4,
+          "note": null
+        },
+        {
+          "answer": "Safari",
+          "value": 13.04,
+          "share_pct": 13.04,
+          "note": null
+        },
+        {
+          "answer": "Opera",
+          "value": 2.54,
+          "share_pct": 2.54,
+          "note": null
+        },
+        {
+          "answer": "Samsung Internet",
+          "value": 2.37,
+          "share_pct": 2.37,
+          "note": null
+        },
+        {
+          "answer": "Edge",
+          "value": 1.47,
+          "share_pct": 1.47,
+          "note": null
+        },
+        {
+          "answer": "Yandex Browser",
+          "value": 0.93,
+          "share_pct": 0.93,
+          "note": null
+        }
+      ],
+      "notes": "Page view share, not user-count recall. Firefox not listed on the page. Chrome 78.4 verified on page.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "isletim_sistemi_01",
+      "question": "Bir tane İŞLETİM SİSTEMİ",
+      "coverage": "yes",
+      "confidence": "med",
+      "proxy_type": "traffic share (mobile OS)",
+      "method": "StatCounter mobile OS market share, Turkey, Oct 2026 (page fetched and verified). Mobile-only split chosen because 'all platforms' mixes desktop.",
+      "source_urls": [
+        "https://gs.statcounter.com/os-market-share/mobile/turkey"
+      ],
+      "date": "Oct 2026",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "Android",
+          "value": 76.78,
+          "share_pct": 76.78,
+          "note": null
+        },
+        {
+          "answer": "iOS",
+          "value": 23.22,
+          "share_pct": 23.22,
+          "note": null
+        }
+      ],
+      "notes": "Earlier all-platform figure from kaynak_A (Android 61.2, iOS 18.53, Windows 17.5) was read via summary and is not re-verified; it mixes desktop traffic. Mobile split used here.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "oyun_konsolu_01",
+      "question": "Bir tane OYUN KONSOLU",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "traffic share (web, console vendor)",
+      "method": "StatCounter console vendor share, Turkey, Oct 2026 (page fetched and verified).",
+      "source_urls": [
+        "https://gs.statcounter.com/vendor-market-share/console/turkey"
+      ],
+      "date": "Oct 2026",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "Sony (PlayStation)",
+          "value": 57.17,
+          "share_pct": 57.17,
+          "note": null
+        },
+        {
+          "answer": "Microsoft (Xbox)",
+          "value": 42.81,
+          "share_pct": 42.81,
+          "note": null
+        },
+        {
+          "answer": "Nintendo",
+          "value": 0.02,
+          "share_pct": 0.02,
+          "note": null
+        }
+      ],
+      "notes": "Web-traffic share of console vendors, not unit sales. BTK traffic (2025 Q4) shows Steam 35.6, PlayStation 21.9, Xbox 5.3 (not a console share).",
+      "candidate_proxy": "none identified for Turkey"
+    },
+    {
+      "id": "prog_dili_01",
+      "question": "Bir tane PROGRAMLAMA DİLİ",
+      "coverage": "partial",
+      "confidence": "med",
+      "proxy_type": "popularity index (global, not Turkey)",
+      "method": "TIOBE Index November 2026 (fetched). Top 10 listed.",
+      "source_urls": [
+        "https://www.tiobe.com/tiobe-index/"
+      ],
+      "date": "Nov 2026",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "Python",
+          "value": 20.86,
+          "share_pct": 20.86,
+          "note": null
+        },
+        {
+          "answer": "C",
+          "value": 11.48,
+          "share_pct": 11.48,
+          "note": null
+        },
+        {
+          "answer": "Java",
+          "value": 8.89,
+          "share_pct": 8.89,
+          "note": null
+        },
+        {
+          "answer": "C++",
+          "value": 8.35,
+          "share_pct": 8.35,
+          "note": null
+        },
+        {
+          "answer": "C#",
+          "value": 3.39,
+          "share_pct": 3.39,
+          "note": null
+        },
+        {
+          "answer": "JavaScript",
+          "value": 2.42,
+          "share_pct": 2.42,
+          "note": null
+        },
+        {
+          "answer": "R",
+          "value": 2.27,
+          "share_pct": 2.27,
+          "note": null
+        },
+        {
+          "answer": "SQL",
+          "value": 1.91,
+          "share_pct": 1.91,
+          "note": null
+        },
+        {
+          "answer": "Visual Basic",
+          "value": 1.88,
+          "share_pct": 1.88,
+          "note": null
+        },
+        {
+          "answer": "Go",
+          "value": 1.69,
+          "share_pct": 1.69,
+          "note": null
+        }
+      ],
+      "notes": "Global search-based index, not Turkey. Letter names (C, R, Go) are ambiguous in searches.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "sosyal_medya_01",
+      "question": "Bir tane SOSYAL MEDYA PLATFORMU",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "referral traffic share (not user count)",
+      "method": "StatCounter social media share, Turkey, Oct 2026 (page fetched and verified).",
+      "source_urls": [
+        "https://gs.statcounter.com/social-media-stats/all/turkey"
+      ],
+      "date": "Oct 2026",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "Facebook",
+          "value": 67.25,
+          "share_pct": 67.25,
+          "note": null
+        },
+        {
+          "answer": "Instagram",
+          "value": 14.97,
+          "share_pct": 14.97,
+          "note": null
+        },
+        {
+          "answer": "YouTube",
+          "value": 10.89,
+          "share_pct": 10.89,
+          "note": null
+        },
+        {
+          "answer": "Twitter/X",
+          "value": 4.72,
+          "share_pct": 4.72,
+          "note": null
+        },
+        {
+          "answer": "Pinterest",
+          "value": 1.22,
+          "share_pct": 1.22,
+          "note": null
+        },
+        {
+          "answer": "Reddit",
+          "value": 0.49,
+          "share_pct": 0.49,
+          "note": null
+        }
+      ],
+      "notes": "Referral-traffic based, not usage. Facebook share is likely overstated against usage (per kaynak_B method note).",
+      "candidate_proxy": null
+    },
+    {
+      "id": "video_oyunu_01",
+      "question": "Bir tane VİDEO OYUNU",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "concurrent players snapshot (global, undated)",
+      "method": "steamcharts.com top games by current players (fetched).",
+      "source_urls": [
+        "https://steamcharts.com/top"
+      ],
+      "date": "Undated snapshot (no timestamp on page)",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "Counter-Strike 2",
+          "value": 1239960,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Dota 2",
+          "value": 819581,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "PUBG: BATTLEGROUNDS",
+          "value": 749454,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Apex Legends",
+          "value": 238666,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "GTA V Enhanced",
+          "value": 143501,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Phantom Blade Zero",
+          "value": 133174,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Slay the Spire 2",
+          "value": 130346,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Team Fortress 2",
+          "value": 109662,
+          "share_pct": null,
+          "note": null
+        }
+      ],
+      "notes": "Global PC (Steam) only, not Turkey. Concurrent players, not recall. Snapshot time unknown.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "telefon_markasi_01",
+      "question": "Bir tane TELEFON MARKASI",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "traffic share (mobile vendor, UA-based)",
+      "method": "StatCounter mobile vendor share, Turkey, Oct 2026 (values from kaynak_A; Apple/iOS 23.22 consistent with the fetched iOS share).",
+      "source_urls": [
+        "https://gs.statcounter.com/vendor-market-share/mobile/turkey"
+      ],
+      "date": "Oct 2026",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "Apple",
+          "value": 23.22,
+          "share_pct": 23.22,
+          "note": null
+        },
+        {
+          "answer": "Samsung",
+          "value": 9.16,
+          "share_pct": 9.16,
+          "note": null
+        },
+        {
+          "answer": "Xiaomi",
+          "value": 8.61,
+          "share_pct": 8.61,
+          "note": null
+        },
+        {
+          "answer": "Oppo",
+          "value": 1.19,
+          "share_pct": 1.19,
+          "note": null
+        },
+        {
+          "answer": "Tecno",
+          "value": 0.87,
+          "share_pct": 0.87,
+          "note": null
+        }
+      ],
+      "notes": "Unknown vendor (53.94%) excluded. Traffic share, not sales or recall.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "otomobil_markasi_01",
+      "question": "Bir tane OTOMOBİL MARKASI",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "monthly sales units (single news outlet)",
+      "method": "ODMD October 2026 brand sales as reported by Yeni Bakış. ODMD total verified on odmd.org.tr (Jan-Oct cumulative passenger cars 692,916, -16.8%). Brand units NOT on ODMD page.",
+      "source_urls": [
+        "https://www.yenibakishaber.com/ekim-2026da-en-cok-satan-otomobil-markalari-aciklandi",
+        "https://www.odmd.org.tr/"
+      ],
+      "date": "Oct 2026",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "Renault",
+          "value": 10686,
+          "share_pct": 29.5,
+          "note": null
+        },
+        {
+          "answer": "Volkswagen",
+          "value": 8434,
+          "share_pct": 23.2,
+          "note": null
+        },
+        {
+          "answer": "Togg",
+          "value": 6761,
+          "share_pct": 18.6,
+          "note": null
+        },
+        {
+          "answer": "Hyundai",
+          "value": 5500,
+          "share_pct": 15.2,
+          "note": null
+        },
+        {
+          "answer": "Toyota",
+          "value": 4898,
+          "share_pct": 13.5,
+          "note": null
+        }
+      ],
+      "notes": "Brand units come from one news outlet, not verified on ODMD. Verify against the ODMD press release before publishing.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "havayolu_01",
+      "question": "Bir tane HAVAYOLU ŞİRKETİ",
+      "coverage": "yes",
+      "confidence": "high",
+      "proxy_type": "passenger share, domestic lines (iç hat), official",
+      "method": "DHMİ 2025 Havayolu Sektör Raporu (official PDF). Text extracted with pdftotext; the domestic-line share sentence and the chart values match.",
+      "source_urls": [
+        "https://dhmi.gov.tr/Lists/HavaYoluSektorRaporlari/Attachments/19/2025%20Havayolu%20Sektör%20Raporu.pdf"
+      ],
+      "date": "2025",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "Türk Hava Yolları (THY)",
+          "value": 34.72,
+          "share_pct": 34.72,
+          "note": "domestic lines"
+        },
+        {
+          "answer": "Pegasus",
+          "value": 29.97,
+          "share_pct": 29.97,
+          "note": "domestic lines"
+        },
+        {
+          "answer": "AJet",
+          "value": 29.96,
+          "share_pct": 29.96,
+          "note": "domestic lines"
+        },
+        {
+          "answer": "SunExpress",
+          "value": 5.33,
+          "share_pct": 5.33,
+          "note": "domestic lines"
+        }
+      ],
+      "notes": "Domestic-line (iç hat) passenger shares, 2025. Same report, international (dış hat) by Turkish carriers: THY 47.67, Pegasus 24.45, SunExpress 11.95, AJet 7.80, Corendon 2.61, others 5.52. Total 2025 air passengers 247,163,531 incl. transit (news, DHMİ).",
+      "candidate_proxy": null
+    },
+    {
+      "id": "turk_filmi_01",
+      "question": "Bir tane TÜRK FİLMİ",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "box-office admissions (single figure)",
+      "method": "Box Office Türkiye via news (single figure found).",
+      "source_urls": [
+        "https://www.yenibakishaber.com/turkiyede-sinema-gisesinin-lideri-belli-oldu-iste-hafta-sonunun-en-cok-izlenen-5-filmi"
+      ],
+      "date": "2026 (to May)",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "D.I.S.C.O.",
+          "value": 1094130,
+          "share_pct": null,
+          "note": null
+        }
+      ],
+      "notes": "One figure, mid-year. Full 2026 Turkish film ranking not extracted.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "film_01",
+      "question": "Bir tane FİLM",
+      "coverage": "yes",
+      "confidence": "med",
+      "proxy_type": "box-office admissions (2025, Türkiye)",
+      "method": "Cumhuriyet 2025 box-office top-10 article for Türkiye (audience data source not named in the article).",
+      "source_urls": [
+        "https://www.cumhuriyet.com.tr/kultur-sanat/2025-in-gise-sampiyonlari-belli-oldu-iste-turkiye-de-en-cok-izlenen-10-film-2464555"
+      ],
+      "date": "2025 (published 25 Dec 2025)",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "Yan Yana",
+          "value": 2400000,
+          "share_pct": 26.4,
+          "note": null
+        },
+        {
+          "answer": "Rafadan Tayfa: Kapadokya",
+          "value": 1700000,
+          "share_pct": 18.7,
+          "note": null
+        },
+        {
+          "answer": "Bir Minecraft Filmi",
+          "value": 1000000,
+          "share_pct": 11,
+          "note": null
+        },
+        {
+          "answer": "Zootropolis 2",
+          "value": 967000,
+          "share_pct": 10.6,
+          "note": null
+        },
+        {
+          "answer": "Uykucu",
+          "value": 830000,
+          "share_pct": 9.1,
+          "note": null
+        },
+        {
+          "answer": "Sihirli Annem: Hepimiz Biriz",
+          "value": 817000,
+          "share_pct": 9,
+          "note": null
+        },
+        {
+          "answer": "ŞamPİYONlar",
+          "value": 702000,
+          "share_pct": 7.7,
+          "note": null
+        },
+        {
+          "answer": "Kardeş Takımı 2",
+          "value": 675000,
+          "share_pct": 7.4,
+          "note": null
+        }
+      ],
+      "notes": "Values are admissions. Yan Yana and Minecraft are lower bounds ('2.4M+', '1M+'). Cross-check the audience source before publishing.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "turk_dizisi_01",
+      "question": "Bir tane TÜRK DİZİSİ",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TV ratings (one month of weeks)",
+      "method": "Weekly #1 series for 5-11 and 20-26 Jan 2026 via news (ölçüm ratings).",
+      "source_urls": [
+        "https://www.birgun.net/haber/haftanin-en-cok-izlenen-10-dizisi-belli-oldu-5-11-ocak-2026-683619"
+      ],
+      "date": "Jan 2026",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "Taşacak Bu Deniz",
+          "value": 15.07,
+          "share_pct": null,
+          "note": "daily total rating, 30 Jan"
+        },
+        {
+          "answer": "Uzak Şehir",
+          "value": 12.43,
+          "share_pct": null,
+          "note": "weekly rating 20-26 Jan"
+        }
+      ],
+      "notes": "Only two weeks, not a full ranking. Ratings, not share.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "sarki_01",
+      "question": "Bir tane ŞARKI",
+      "coverage": "yes",
+      "confidence": "med",
+      "proxy_type": "streaming chart (current, not all-time recall)",
+      "method": "Spotify Turkey daily chart (kworb mirror) and weekly chart; top-10 daily values extracted.",
+      "source_urls": [
+        "https://kworb.net/spotify/country/tr_daily.html",
+        "https://kworb.net/spotify/country/tr_weekly.html"
+      ],
+      "date": "Daily 2026-11-27; weekly 2026-11-26",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "Mabel Matiz - Umrumdışı",
+          "value": 466825,
+          "share_pct": 12.8,
+          "note": null
+        },
+        {
+          "answer": "Ahiyan - Kralın Kızı",
+          "value": 435696,
+          "share_pct": 12,
+          "note": null
+        },
+        {
+          "answer": "BLOK3 - Sebebi Yar",
+          "value": 413223,
+          "share_pct": 11.3,
+          "note": null
+        },
+        {
+          "answer": "Zeki Arkun - AYRILIYORUZ",
+          "value": 388425,
+          "share_pct": 10.7,
+          "note": null
+        },
+        {
+          "answer": "manifest - TRALALA",
+          "value": 372480,
+          "share_pct": 10.2,
+          "note": null
+        },
+        {
+          "answer": "BLOK3 - Kayıp Kalp",
+          "value": 364306,
+          "share_pct": 10,
+          "note": null
+        },
+        {
+          "answer": "Bora Duran - Döndüm",
+          "value": 328587,
+          "share_pct": 9,
+          "note": null
+        },
+        {
+          "answer": "BLOK3 - Kırgınım",
+          "value": 295797,
+          "share_pct": 8.1,
+          "note": null
+        },
+        {
+          "answer": "Aykut Aksöz - Yüreğime mi Sorsam?",
+          "value": 292457,
+          "share_pct": 8,
+          "note": null
+        },
+        {
+          "answer": "Candan Erçetin - Gamsız Hayat",
+          "value": 284564,
+          "share_pct": 7.8,
+          "note": null
+        }
+      ],
+      "notes": "Values are daily streams. Weekly #1 is also Umrumdışı (3,623,024). Current chart, so it is a popularity proxy, not recall.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "super_lig_01",
+      "question": "Bir tane SÜPER LİG TAKIMI",
+      "coverage": "yes",
+      "confidence": "med",
+      "proxy_type": "reference ordering (league titles)",
+      "method": "Count of Süper Lig championships per club from the Wikipedia Süper Lig article (table read on page).",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Süper_Lig"
+      ],
+      "date": "Page snapshot 2026 (includes 2025-26 title for Galatasaray)",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "Galatasaray",
+          "value": 26,
+          "share_pct": 37.1,
+          "note": null
+        },
+        {
+          "answer": "Fenerbahçe",
+          "value": 19,
+          "share_pct": 27.1,
+          "note": null
+        },
+        {
+          "answer": "Beşiktaş",
+          "value": 16,
+          "share_pct": 22.9,
+          "note": null
+        },
+        {
+          "answer": "Trabzonspor",
+          "value": 7,
+          "share_pct": 10,
+          "note": null
+        },
+        {
+          "answer": "Bursaspor",
+          "value": 1,
+          "share_pct": 1.4,
+          "note": null
+        },
+        {
+          "answer": "Başakşehir",
+          "value": 1,
+          "share_pct": 1.4,
+          "note": null
+        }
+      ],
+      "notes": "Titles, not recall. Primary TFF table not fetched in this pass.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "para_birimi_01",
+      "question": "Bir tane PARA BİRİMİ",
+      "coverage": "partial",
+      "confidence": "med",
+      "proxy_type": "FX turnover share (global, BIS 2025)",
+      "method": "BIS Triennial Central Bank Survey 2025, currency shares of global FX turnover (April 2025), fetched from bis.org.",
+      "source_urls": [
+        "https://www.bis.org/statistics/rpfx25_fx.htm"
+      ],
+      "date": "April 2025 turnover (published Sep 2025)",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "US dollar",
+          "value": 89.2,
+          "share_pct": 89.2,
+          "note": null
+        },
+        {
+          "answer": "Euro",
+          "value": 28.9,
+          "share_pct": 28.9,
+          "note": null
+        },
+        {
+          "answer": "Japanese yen",
+          "value": 16.8,
+          "share_pct": 16.8,
+          "note": null
+        },
+        {
+          "answer": "Pound sterling",
+          "value": 10.2,
+          "share_pct": 10.2,
+          "note": null
+        },
+        {
+          "answer": "Chinese renminbi",
+          "value": 8.5,
+          "share_pct": 8.5,
+          "note": null
+        },
+        {
+          "answer": "Swiss franc",
+          "value": 6.4,
+          "share_pct": 6.4,
+          "note": null
+        }
+      ],
+      "notes": "Shares sum to 200% (two currencies per trade). Global market use, not Turkey recall. Turkish lira not listed on the page.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "pixar_01",
+      "question": "Bir tane PIXAR FİLMİ",
+      "coverage": "partial",
+      "confidence": "med",
+      "proxy_type": "box office worldwide (reference ordering)",
+      "method": "Worldwide grosses from several secondary lists (Box Office Mojo quoted in one). Box Office Mojo page 404 on fetch.",
+      "source_urls": [
+        "https://bgr.com/entertainment/inside-out-2-is-pixars-top-grossing-movie-heres-the-rest-of-the-top-10/",
+        "https://www.hollywoodreporter.com/lists/pixar-movies-ranked-worst-best-list-902472/"
+      ],
+      "date": "2026 (mixed dates)",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "Inside Out 2",
+          "value": 1620000000,
+          "share_pct": null,
+          "note": ">1.62B one list"
+        },
+        {
+          "answer": "Incredibles 2",
+          "value": 1242805359,
+          "share_pct": null,
+          "note": "Box Office Mojo"
+        },
+        {
+          "answer": "Toy Story 4",
+          "value": 1073394593,
+          "share_pct": null,
+          "note": "one source"
+        },
+        {
+          "answer": "Finding Nemo",
+          "value": 941637960,
+          "share_pct": null,
+          "note": "one source; another gives 871M"
+        }
+      ],
+      "notes": "Box office, not recall. Mixed sources and dates; ordering consistent across sources. Toy Story 1-3 and Monsters Inc. not checked.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "element_01",
+      "question": "Bir tane ELEMENT",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "altın",
+          "value": 25220,
+          "share_pct": 40,
+          "note": "per million: 128.9"
+        },
+        {
+          "answer": "demir",
+          "value": 13203,
+          "share_pct": 21,
+          "note": "per million: 67.5"
+        },
+        {
+          "answer": "gümüş",
+          "value": 7896,
+          "share_pct": 12.5,
+          "note": "per million: 40.4"
+        },
+        {
+          "answer": "kurşun",
+          "value": 4255,
+          "share_pct": 6.8,
+          "note": "per million: 21.8"
+        },
+        {
+          "answer": "bakır",
+          "value": 3005,
+          "share_pct": 4.8,
+          "note": "per million: 15.4"
+        },
+        {
+          "answer": "karbon",
+          "value": 2948,
+          "share_pct": 4.7,
+          "note": "per million: 15.1"
+        },
+        {
+          "answer": "oksijen",
+          "value": 2465,
+          "share_pct": 3.9,
+          "note": "per million: 12.6"
+        },
+        {
+          "answer": "hidrojen",
+          "value": 1558,
+          "share_pct": 2.5,
+          "note": "per million: 8.0"
+        },
+        {
+          "answer": "kalsiyum",
+          "value": 1067,
+          "share_pct": 1.7,
+          "note": "per million: 5.5"
+        },
+        {
+          "answer": "sodyum",
+          "value": 765,
+          "share_pct": 1.2,
+          "note": "per million: 3.9"
+        },
+        {
+          "answer": "azot",
+          "value": 364,
+          "share_pct": 0.6,
+          "note": "per million: 1.9"
+        },
+        {
+          "answer": "helyum",
+          "value": 261,
+          "share_pct": 0.4,
+          "note": "per million: 1.3"
+        }
+      ],
+      "notes": "Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "gezegen_01",
+      "question": "Bir tane GEZEGEN veya CÜCE GEZEGEN",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "mars",
+          "value": 1669,
+          "share_pct": 25.7,
+          "note": "per million: 8.5"
+        },
+        {
+          "answer": "venüs",
+          "value": 1075,
+          "share_pct": 16.6,
+          "note": "per million: 5.5"
+        },
+        {
+          "answer": "jüpiter",
+          "value": 975,
+          "share_pct": 15,
+          "note": "per million: 5.0"
+        },
+        {
+          "answer": "merkür",
+          "value": 939,
+          "share_pct": 14.5,
+          "note": "per million: 4.8"
+        },
+        {
+          "answer": "satürn",
+          "value": 827,
+          "share_pct": 12.7,
+          "note": "per million: 4.2"
+        },
+        {
+          "answer": "uranüs",
+          "value": 409,
+          "share_pct": 6.3,
+          "note": "per million: 2.1"
+        },
+        {
+          "answer": "neptün",
+          "value": 345,
+          "share_pct": 5.3,
+          "note": "per million: 1.8"
+        },
+        {
+          "answer": "plüton",
+          "value": 251,
+          "share_pct": 3.9,
+          "note": "per million: 1.3"
+        }
+      ],
+      "notes": "Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "osmanli_padisahi_01",
+      "question": "Bir tane OSMANLI PADİŞAHI",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "mehmet",
+          "value": 29395,
+          "share_pct": 34,
+          "note": "per million: 150.3"
+        },
+        {
+          "answer": "fatih",
+          "value": 11898,
+          "share_pct": 13.8,
+          "note": "per million: 60.8"
+        },
+        {
+          "answer": "murat",
+          "value": 11731,
+          "share_pct": 13.6,
+          "note": "per million: 60.0"
+        },
+        {
+          "answer": "osman",
+          "value": 8842,
+          "share_pct": 10.2,
+          "note": "per million: 45.2"
+        },
+        {
+          "answer": "süleyman",
+          "value": 7336,
+          "share_pct": 8.5,
+          "note": "per million: 37.5"
+        },
+        {
+          "answer": "orhan",
+          "value": 5517,
+          "share_pct": 6.4,
+          "note": "per million: 28.2"
+        },
+        {
+          "answer": "yavuz",
+          "value": 4304,
+          "share_pct": 5,
+          "note": "per million: 22.0"
+        },
+        {
+          "answer": "selim",
+          "value": 3900,
+          "share_pct": 4.5,
+          "note": "per million: 19.9"
+        },
+        {
+          "answer": "kanuni",
+          "value": 2018,
+          "share_pct": 2.3,
+          "note": "per million: 10.3"
+        },
+        {
+          "answer": "abdülhamid",
+          "value": 1098,
+          "share_pct": 1.3,
+          "note": "per million: 5.6"
+        },
+        {
+          "answer": "bayezid",
+          "value": 442,
+          "share_pct": 0.5,
+          "note": "per million: 2.3"
+        }
+      ],
+      "notes": "Names like Mehmet, Murat, Osman, Süleyman are common first names; counts mix persons. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "cumhurbaskani_01",
+      "question": "Bir tane CUMHURBAŞKANI",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "erdoğan",
+          "value": 29217,
+          "share_pct": 41.9,
+          "note": "per million: 149.4"
+        },
+        {
+          "answer": "atatürk",
+          "value": 16736,
+          "share_pct": 24,
+          "note": "per million: 85.6"
+        },
+        {
+          "answer": "gül",
+          "value": 10462,
+          "share_pct": 15,
+          "note": "per million: 53.5"
+        },
+        {
+          "answer": "evren",
+          "value": 4256,
+          "share_pct": 6.1,
+          "note": "per million: 21.8"
+        },
+        {
+          "answer": "demirel",
+          "value": 2744,
+          "share_pct": 3.9,
+          "note": "per million: 14.0"
+        },
+        {
+          "answer": "inönü",
+          "value": 2585,
+          "share_pct": 3.7,
+          "note": "per million: 13.2"
+        },
+        {
+          "answer": "özal",
+          "value": 1868,
+          "share_pct": 2.7,
+          "note": "per million: 9.5"
+        },
+        {
+          "answer": "sezer",
+          "value": 1255,
+          "share_pct": 1.8,
+          "note": "per million: 6.4"
+        },
+        {
+          "answer": "bayar",
+          "value": 676,
+          "share_pct": 1,
+          "note": "per million: 3.5"
+        }
+      ],
+      "notes": "'Gül' means rose too; 'Atatürk' and 'Erdoğan' are the dominant names. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified (Trends covers it)"
+    },
+    {
+      "id": "bm_genel_sekreter_01",
+      "question": "Bir tane BM GENEL SEKRETERİ",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "ban",
+          "value": 483,
+          "share_pct": 37.7,
+          "note": "per million: 2.5"
+        },
+        {
+          "answer": "annan",
+          "value": 427,
+          "share_pct": 33.3,
+          "note": "per million: 2.2"
+        },
+        {
+          "answer": "guterres",
+          "value": 234,
+          "share_pct": 18.3,
+          "note": "per million: 1.2"
+        },
+        {
+          "answer": "kofi",
+          "value": 106,
+          "share_pct": 8.3,
+          "note": "per million: 0.5"
+        },
+        {
+          "answer": "hammarskjöld",
+          "value": 21,
+          "share_pct": 1.6,
+          "note": "per million: 0.1"
+        },
+        {
+          "answer": "waldheim",
+          "value": 7,
+          "share_pct": 0.5,
+          "note": "per million: 0.0"
+        },
+        {
+          "answer": "boutros",
+          "value": 3,
+          "share_pct": 0.2,
+          "note": "per million: 0.0"
+        }
+      ],
+      "notes": "'Ban' is an ordinary word; 'Annan' and 'Guterres' are names. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "dk_sampiyon_01",
+      "question": "Bir tane DÜNYA KUPASI ŞAMPİYONU",
+      "coverage": "yes",
+      "confidence": "med",
+      "proxy_type": "reference ordering (World Cup titles)",
+      "method": "FIFA World Cup titles per national team (Wikipedia FIFA World Cup article; counts read from intro table).",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+      ],
+      "date": "Page snapshot, revision oldid=1386052828",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "Brazil",
+          "value": 5,
+          "share_pct": 21.7,
+          "note": null
+        },
+        {
+          "answer": "Germany",
+          "value": 4,
+          "share_pct": 17.4,
+          "note": null
+        },
+        {
+          "answer": "Italy",
+          "value": 4,
+          "share_pct": 17.4,
+          "note": null
+        },
+        {
+          "answer": "Argentina",
+          "value": 3,
+          "share_pct": 13,
+          "note": null
+        },
+        {
+          "answer": "France",
+          "value": 2,
+          "share_pct": 8.7,
+          "note": null
+        },
+        {
+          "answer": "Spain",
+          "value": 2,
+          "share_pct": 8.7,
+          "note": null
+        },
+        {
+          "answer": "Uruguay",
+          "value": 2,
+          "share_pct": 8.7,
+          "note": null
+        },
+        {
+          "answer": "England",
+          "value": 1,
+          "share_pct": 4.3,
+          "note": null
+        }
+      ],
+      "notes": "Spain's 2nd title is listed as 2026 on the page; confirm on fifa.com before publishing. Titles, not recall.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "olimpiyat_sehri_01",
+      "question": "Bir tane YAZ OLİMPİYATI EV SAHİBİ ŞEHİR",
+      "coverage": "yes",
+      "confidence": "med",
+      "proxy_type": "reference ordering (Summer Games hosted)",
+      "method": "Number of Summer Olympic Games hosted per city (IOC host list via Wikipedia summaries; counts read, not on olympics.com).",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+      ],
+      "date": "2026 snapshot",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "London",
+          "value": 3,
+          "share_pct": 30,
+          "note": null
+        },
+        {
+          "answer": "Paris",
+          "value": 3,
+          "share_pct": 30,
+          "note": null
+        },
+        {
+          "answer": "Athens",
+          "value": 2,
+          "share_pct": 20,
+          "note": null
+        },
+        {
+          "answer": "Los Angeles",
+          "value": 2,
+          "share_pct": 20,
+          "note": null
+        }
+      ],
+      "notes": "Top-4 only. Los Angeles 2028 pending and not counted. Counts, not recall.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "uzay_sondasi_01",
+      "question": "Bir tane UZAY SONDASI",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "apollo",
+          "value": 367,
+          "share_pct": 25,
+          "note": "per million: 1.9"
+        },
+        {
+          "answer": "galileo",
+          "value": 339,
+          "share_pct": 23.1,
+          "note": "per million: 1.7"
+        },
+        {
+          "answer": "viking",
+          "value": 284,
+          "share_pct": 19.3,
+          "note": "per million: 1.5"
+        },
+        {
+          "answer": "voyager",
+          "value": 118,
+          "share_pct": 8,
+          "note": "per million: 0.6"
+        },
+        {
+          "answer": "juno",
+          "value": 111,
+          "share_pct": 7.6,
+          "note": "per million: 0.6"
+        },
+        {
+          "answer": "pioneer",
+          "value": 75,
+          "share_pct": 5.1,
+          "note": "per million: 0.4"
+        },
+        {
+          "answer": "rosetta",
+          "value": 75,
+          "share_pct": 5.1,
+          "note": "per million: 0.4"
+        },
+        {
+          "answer": "cassini",
+          "value": 55,
+          "share_pct": 3.7,
+          "note": "per million: 0.3"
+        },
+        {
+          "answer": "curiosity",
+          "value": 36,
+          "share_pct": 2.5,
+          "note": "per million: 0.2"
+        },
+        {
+          "answer": "perseverance",
+          "value": 9,
+          "share_pct": 0.6,
+          "note": "per million: 0.0"
+        }
+      ],
+      "notes": "'Galileo' and 'Apollo' are also non-probe words. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "NASA mission list ordering (weak)"
+    },
+    {
+      "id": "gunes_uydu_01",
+      "question": "Bir tane GÜNEŞ SİSTEMİ UYDUSU",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "europa",
+          "value": 234,
+          "share_pct": 38.5,
+          "note": "per million: 1.2"
+        },
+        {
+          "answer": "titan",
+          "value": 202,
+          "share_pct": 33.2,
+          "note": "per million: 1.0"
+        },
+        {
+          "answer": "ganymede",
+          "value": 76,
+          "share_pct": 12.5,
+          "note": "per million: 0.4"
+        },
+        {
+          "answer": "callisto",
+          "value": 36,
+          "share_pct": 5.9,
+          "note": "per million: 0.2"
+        },
+        {
+          "answer": "phobos",
+          "value": 26,
+          "share_pct": 4.3,
+          "note": "per million: 0.1"
+        },
+        {
+          "answer": "triton",
+          "value": 15,
+          "share_pct": 2.5,
+          "note": "per million: 0.1"
+        },
+        {
+          "answer": "charon",
+          "value": 10,
+          "share_pct": 1.6,
+          "note": "per million: 0.1"
+        },
+        {
+          "answer": "enceladus",
+          "value": 9,
+          "share_pct": 1.5,
+          "note": "per million: 0.0"
+        }
+      ],
+      "notes": "Moon ('Ay') not queried (ambiguous with 'month'); only non-Earth satellite names checked. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "icat_01",
+      "question": "Bir tane İCAT",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "internet",
+          "value": 34836,
+          "share_pct": 31.8,
+          "note": "per million: 178.1"
+        },
+        {
+          "answer": "telefon",
+          "value": 19887,
+          "share_pct": 18.2,
+          "note": "per million: 101.7"
+        },
+        {
+          "answer": "bilgisayar",
+          "value": 19699,
+          "share_pct": 18,
+          "note": "per million: 100.7"
+        },
+        {
+          "answer": "televizyon",
+          "value": 15358,
+          "share_pct": 14,
+          "note": "per million: 78.5"
+        },
+        {
+          "answer": "uçak",
+          "value": 9797,
+          "share_pct": 9,
+          "note": "per million: 50.1"
+        },
+        {
+          "answer": "radyo",
+          "value": 7705,
+          "share_pct": 7,
+          "note": "per million: 39.4"
+        },
+        {
+          "answer": "matbaa",
+          "value": 846,
+          "share_pct": 0.8,
+          "note": "per million: 4.3"
+        },
+        {
+          "answer": "ampul",
+          "value": 606,
+          "share_pct": 0.6,
+          "note": "per million: 3.1"
+        },
+        {
+          "answer": "pusula",
+          "value": 597,
+          "share_pct": 0.5,
+          "note": "per million: 3.1"
+        },
+        {
+          "answer": "penisilin",
+          "value": 98,
+          "share_pct": 0.1,
+          "note": "per million: 0.5"
+        }
+      ],
+      "notes": "Counts are product/object words, not invention-origin statements. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "sinan_yapisi_01",
+      "question": "Bir tane MİMAR SİNAN YAPISI",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "visitor count (single building)",
+      "method": "Press report on Selimiye visitors after restoration reopening.",
+      "source_urls": [
+        "https://www.gzt.com/kultur/selimiye-camisini-restorasyon-sonrasi-2-milyon-kisi-gezdi-4243001"
+      ],
+      "date": "about 5 months after reopening (year not confirmed)",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "Selimiye Camii",
+          "value": 2000000,
+          "share_pct": null,
+          "note": "approx., ~5 months"
+        }
+      ],
+      "notes": "No Süleymaniye count found; no comparison across Sinan works. Year unconfirmed.",
+      "candidate_proxy": "Ministry visitor counts for Süleymaniye / Selimiye (not pulled)."
+    },
+    {
+      "id": "ist_muze_01",
+      "question": "Bir tane İSTANBUL MÜZESİ",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "visitor counts (partial list)",
+      "method": "Ministry 2025 visitor data via press (Istanbul aggregate and two museums). Hagia Sophia and Topkapı not found.",
+      "source_urls": [
+        "https://www.posta.com.tr/galeri/istanbulun-kulturel-mirasi-2025te-zirvede-2958209"
+      ],
+      "date": "2025",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "Galata Tower (museum)",
+          "value": 951338,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Maiden's Tower",
+          "value": 246047,
+          "share_pct": null,
+          "note": null
+        }
+      ],
+      "notes": "Istanbul museums aggregate 18,307,485 (2025). Per-museum ranking for Hagia Sophia / Topkapı missing (Topkapı under Milli Saraylar).",
+      "candidate_proxy": null
+    },
+    {
+      "id": "ankara_ilce_01",
+      "question": "Bir tane ANKARA İLÇESİ",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "population (reference ordering)",
+      "method": "TÜİK ADNKS district population via press (kaynak_B summary).",
+      "source_urls": [
+        "https://www.yeniankara.com.tr/guncel/turkiyenin-nufus-tablosu-degisti-ankara-rekora-kosuyor-155001"
+      ],
+      "date": "2024 (per kaynak_B)",
+      "share_basis": "none_population_reference",
+      "ranked": [
+        {
+          "answer": "Çankaya",
+          "value": 952198,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Keçiören",
+          "value": 931722,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Yenimahalle",
+          "value": 714866,
+          "share_pct": null,
+          "note": null
+        }
+      ],
+      "notes": "Year and figures from kaynak_B summary, not re-verified. Use TÜİK table before publishing.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "turk_universitesi_01",
+      "question": "Bir tane TÜRKİYE ÜNİVERSİTESİ",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "program-level preference counts (blog, unverified)",
+      "method": "YÖK Atlas-based program preference counts as shown on a YKS guide blog. Not university-level.",
+      "source_urls": [
+        "https://ykskocum.com/hangi-bolum-hangi-universitede-yks-tercih-rehberi/"
+      ],
+      "date": "2025 YKS",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "Erzincan Binali Yıldırım Ü. (yapay zeka müh.)",
+          "value": 5214,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Anadolu Ü. (yapay zeka müh.)",
+          "value": 4832,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Sakarya Ü. (yapay zeka müh.)",
+          "value": 4686,
+          "share_pct": null,
+          "note": null
+        }
+      ],
+      "notes": "Program level, one major only. Not verified against YÖK Atlas. Do not use as a university ranking without YÖK Atlas export.",
+      "candidate_proxy": "YÖK Atlas enrolment or placement data (official)."
+    },
+    {
+      "id": "antik_kent_tr_01",
+      "question": "Bir tane TÜRKİYE ANTİK KENTİ",
+      "coverage": "partial",
+      "confidence": "med",
+      "proxy_type": "site visitor counts (one value)",
+      "method": "Culture Ministry 2025 site visitors via press; only Efes value captured.",
+      "source_urls": [
+        "https://www.24saatgazetesi.com/muze-ve-orenyerlerini-gecen-yil-33-milyon-kisi-ziyaret-etti-efes-zirvede"
+      ],
+      "date": "2025",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "Efes",
+          "value": 2552734,
+          "share_pct": null,
+          "note": null
+        }
+      ],
+      "notes": "Rank 2 not captured (Hierapolis, Göbeklitepe, Zelve, Zeugma named but not counted). Efes first in press.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "milli_park_tr_01",
+      "question": "Bir tane TÜRKİYE MİLLİ PARKI",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "visitor count (protected areas, period per news)",
+      "method": "Forest and Water Affairs (DKMP) protected-area visitor counts via news summaries of the minister's statement.",
+      "source_urls": [
+        "https://www.trthaber.com/haber/saglik/bakan-memisoglu-senede-5-bin-nakil-149-nakil-merkeziyle-dunyaya-ornek-oluyoruz-924906.html"
+      ],
+      "date": "2025, first 4 months (per news wording)",
+      "share_basis": "source_percent_visitors",
+      "ranked": [
+        {
+          "answer": "Marmaris Milli Parkı",
+          "value": 5054586,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Ormanya Tabiat Parkı",
+          "value": 2426824,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Beyşehir Gölü Milli Parkı",
+          "value": 2024002,
+          "share_pct": null,
+          "note": null
+        }
+      ],
+      "notes": "Protected areas total in that period 12,850,678. Values are visitor counts. Caveat: national-park-only ranking not confirmed; tabiat park included. Verify on DKMP page.",
+      "candidate_proxy": "Ministry milli park visitor counts (official)."
+    },
+    {
+      "id": "avrupa_kulubu_01",
+      "question": "Bir tane AVRUPA FUTBOL KULÜBÜ",
+      "coverage": "yes",
+      "confidence": "med",
+      "proxy_type": "reference ordering (European Cup/UCL titles)",
+      "method": "UEFA Champions League/European Cup titles per club. Real Madrid 15 verified on Wikipedia list page; others from kaynak_B summaries.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_winners"
+      ],
+      "date": "2026 snapshot",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "Real Madrid",
+          "value": 15,
+          "share_pct": 44.1,
+          "note": null
+        },
+        {
+          "answer": "AC Milan",
+          "value": 7,
+          "share_pct": 20.6,
+          "note": null
+        },
+        {
+          "answer": "Liverpool",
+          "value": 6,
+          "share_pct": 17.6,
+          "note": null
+        },
+        {
+          "answer": "Bayern Munich",
+          "value": 6,
+          "share_pct": 17.6,
+          "note": null
+        }
+      ],
+      "notes": "Only Real Madrid verified on page in this pass; confirm the others on uefa.com.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "nba_takimi_01",
+      "question": "Bir tane NBA TAKIMI",
+      "coverage": "yes",
+      "confidence": "med",
+      "proxy_type": "reference ordering (NBA titles)",
+      "method": "NBA championships per franchise (Wikipedia List of NBA champions, table read on page).",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_NBA_champions"
+      ],
+      "date": "2026 snapshot",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "Boston Celtics",
+          "value": 18,
+          "share_pct": 34,
+          "note": null
+        },
+        {
+          "answer": "Los Angeles Lakers",
+          "value": 17,
+          "share_pct": 32.1,
+          "note": null
+        },
+        {
+          "answer": "Golden State Warriors",
+          "value": 7,
+          "share_pct": 13.2,
+          "note": null
+        },
+        {
+          "answer": "Chicago Bulls",
+          "value": 6,
+          "share_pct": 11.3,
+          "note": null
+        },
+        {
+          "answer": "San Antonio Spurs",
+          "value": 5,
+          "share_pct": 9.4,
+          "note": null
+        }
+      ],
+      "notes": "Titles, not recall. Top-5 shown.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "f1_pilotu_01",
+      "question": "Bir tane FORMULA 1 PİLOTU",
+      "coverage": "yes",
+      "confidence": "med",
+      "proxy_type": "reference ordering (career race wins)",
+      "method": "Career race wins from Crash.net and Motorsport.com all-time winners lists (Oct 2026 update, read via search). Vettel 53 from kaynak_B summary, not re-verified. formula1.com and Wikipedia list not retrievable in this pass.",
+      "source_urls": [
+        "https://www.crash.net/f1/news/1092987/1/all-time-f1-winners-list",
+        "https://www.motorsport.com/f1/news/formula-1-all-time-driver-wins-list/10763731/"
+      ],
+      "date": "Oct 2026 list",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "Lewis Hamilton",
+          "value": 106,
+          "share_pct": 33,
+          "note": null
+        },
+        {
+          "answer": "Michael Schumacher",
+          "value": 91,
+          "share_pct": 28.3,
+          "note": null
+        },
+        {
+          "answer": "Max Verstappen",
+          "value": 71,
+          "share_pct": 22.1,
+          "note": null
+        },
+        {
+          "answer": "Sebastian Vettel",
+          "value": 53,
+          "share_pct": 16.5,
+          "note": null
+        }
+      ],
+      "notes": "Hamilton 106 is the Oct 2026 list figure (105 on an earlier list). Verstappen may change in the last races of 2026; re-check before publishing.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "spor_ekipmani_01",
+      "question": "Bir tane SPOR EKİPMANI",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "top",
+          "value": 9442,
+          "share_pct": 36.5,
+          "note": "per million: 48.3"
+        },
+        {
+          "answer": "ağırlık",
+          "value": 5101,
+          "share_pct": 19.7,
+          "note": "per million: 26.1"
+        },
+        {
+          "answer": "bisiklet",
+          "value": 4262,
+          "share_pct": 16.5,
+          "note": "per million: 21.8"
+        },
+        {
+          "answer": "kayak",
+          "value": 2704,
+          "share_pct": 10.5,
+          "note": "per million: 13.8"
+        },
+        {
+          "answer": "kürek",
+          "value": 1921,
+          "share_pct": 7.4,
+          "note": "per million: 9.8"
+        },
+        {
+          "answer": "eldiven",
+          "value": 1253,
+          "share_pct": 4.8,
+          "note": "per million: 6.4"
+        },
+        {
+          "answer": "file",
+          "value": 558,
+          "share_pct": 2.2,
+          "note": "per million: 2.9"
+        },
+        {
+          "answer": "kask",
+          "value": 240,
+          "share_pct": 0.9,
+          "note": "per million: 1.2"
+        },
+        {
+          "answer": "paten",
+          "value": 219,
+          "share_pct": 0.8,
+          "note": "per million: 1.1"
+        },
+        {
+          "answer": "raket",
+          "value": 146,
+          "share_pct": 0.6,
+          "note": "per million: 0.7"
+        }
+      ],
+      "notes": "Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "bilim_insani_01",
+      "question": "Bir tane BİLİM İNSANI",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "einstein",
+          "value": 967,
+          "share_pct": 21.4,
+          "note": "per million: 4.9"
+        },
+        {
+          "answer": "sina",
+          "value": 651,
+          "share_pct": 14.4,
+          "note": "per million: 3.3"
+        },
+        {
+          "answer": "newton",
+          "value": 645,
+          "share_pct": 14.3,
+          "note": "per million: 3.3"
+        },
+        {
+          "answer": "tesla",
+          "value": 529,
+          "share_pct": 11.7,
+          "note": "per million: 2.7"
+        },
+        {
+          "answer": "darwin",
+          "value": 440,
+          "share_pct": 9.7,
+          "note": "per million: 2.2"
+        },
+        {
+          "answer": "galileo",
+          "value": 339,
+          "share_pct": 7.5,
+          "note": "per million: 1.7"
+        },
+        {
+          "answer": "farabi",
+          "value": 259,
+          "share_pct": 5.7,
+          "note": "per million: 1.3"
+        },
+        {
+          "answer": "edison",
+          "value": 242,
+          "share_pct": 5.4,
+          "note": "per million: 1.2"
+        },
+        {
+          "answer": "hawking",
+          "value": 191,
+          "share_pct": 4.2,
+          "note": "per million: 1.0"
+        },
+        {
+          "answer": "biruni",
+          "value": 89,
+          "share_pct": 2,
+          "note": "per million: 0.5"
+        },
+        {
+          "answer": "pasteur",
+          "value": 86,
+          "share_pct": 1.9,
+          "note": "per million: 0.4"
+        },
+        {
+          "answer": "curie",
+          "value": 80,
+          "share_pct": 1.8,
+          "note": "per million: 0.4"
+        }
+      ],
+      "notes": "'Tesla', 'Edison' also name products/companies. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "Nobel laureate count by nation (weak)."
+    },
+    {
+      "id": "insan_organi_01",
+      "question": "Bir tane İNSAN ORGANI",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "transplant counts (Ministry, press)",
+      "method": "2025 solid-organ transplant counts from Ministry data via press (Milliyet and Habertürk). Sources disagree.",
+      "source_urls": [
+        "https://www.milliyet.com.tr/gundem/organ-bagisinda-uzen-tablo-7515429",
+        "https://www.haberturk.com/turkiyede-2025-te-5-bin-95-organ-nakli-yapildi-3850756"
+      ],
+      "date": "2025",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "Böbrek (kidney)",
+          "value": 3375,
+          "share_pct": null,
+          "note": "Habertürk 3,299"
+        },
+        {
+          "answer": "Karaciğer (liver)",
+          "value": 1764,
+          "share_pct": null,
+          "note": "Habertürk 1,728"
+        },
+        {
+          "answer": "Kalp (heart)",
+          "value": 46,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Akciğer (lung)",
+          "value": 21,
+          "share_pct": null,
+          "note": null
+        }
+      ],
+      "notes": "Kidney is first in both sources. Cornea 4,792 (Milliyet only) conflicts with the waiting-list figures, so excluded. Transplants, not recall.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "degerli_tas_01",
+      "question": "Bir tane DEĞERLİ TAŞ veya MİNERAL",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "inci",
+          "value": 7909,
+          "share_pct": 55.9,
+          "note": "per million: 40.4"
+        },
+        {
+          "answer": "elmas",
+          "value": 1541,
+          "share_pct": 10.9,
+          "note": "per million: 7.9"
+        },
+        {
+          "answer": "zümrüt",
+          "value": 1015,
+          "share_pct": 7.2,
+          "note": "per million: 5.2"
+        },
+        {
+          "answer": "mercan",
+          "value": 923,
+          "share_pct": 6.5,
+          "note": "per million: 4.7"
+        },
+        {
+          "answer": "pırlanta",
+          "value": 802,
+          "share_pct": 5.7,
+          "note": "per million: 4.1"
+        },
+        {
+          "answer": "yakut",
+          "value": 546,
+          "share_pct": 3.9,
+          "note": "per million: 2.8"
+        },
+        {
+          "answer": "turkuaz",
+          "value": 517,
+          "share_pct": 3.7,
+          "note": "per million: 2.6"
+        },
+        {
+          "answer": "kehribar",
+          "value": 293,
+          "share_pct": 2.1,
+          "note": "per million: 1.5"
+        },
+        {
+          "answer": "safir",
+          "value": 216,
+          "share_pct": 1.5,
+          "note": "per million: 1.1"
+        },
+        {
+          "answer": "akik",
+          "value": 133,
+          "share_pct": 0.9,
+          "note": "per million: 0.7"
+        },
+        {
+          "answer": "opal",
+          "value": 95,
+          "share_pct": 0.7,
+          "note": "per million: 0.5"
+        },
+        {
+          "answer": "topaz",
+          "value": 85,
+          "share_pct": 0.6,
+          "note": "per million: 0.4"
+        },
+        {
+          "answer": "ametist",
+          "value": 68,
+          "share_pct": 0.5,
+          "note": "per million: 0.3"
+        }
+      ],
+      "notes": "'İnci' also means 'pearl' generally; 'Pırlanta' is a diamond term. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "takimyildiz_01",
+      "question": "Bir tane TAKIMYILDIZ",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "balık",
+          "value": 13073,
+          "share_pct": 30,
+          "note": "per million: 66.8"
+        },
+        {
+          "answer": "koç",
+          "value": 9098,
+          "share_pct": 20.9,
+          "note": "per million: 46.5"
+        },
+        {
+          "answer": "aslan",
+          "value": 6443,
+          "share_pct": 14.8,
+          "note": "per million: 32.9"
+        },
+        {
+          "answer": "yay",
+          "value": 4085,
+          "share_pct": 9.4,
+          "note": "per million: 20.9"
+        },
+        {
+          "answer": "boğa",
+          "value": 3031,
+          "share_pct": 7,
+          "note": "per million: 15.5"
+        },
+        {
+          "answer": "akrep",
+          "value": 2723,
+          "share_pct": 6.3,
+          "note": "per million: 13.9"
+        },
+        {
+          "answer": "kova",
+          "value": 2524,
+          "share_pct": 5.8,
+          "note": "per million: 12.9"
+        },
+        {
+          "answer": "ikizler",
+          "value": 2382,
+          "share_pct": 5.5,
+          "note": "per million: 12.2"
+        },
+        {
+          "answer": "orion",
+          "value": 173,
+          "share_pct": 0.4,
+          "note": "per million: 0.9"
+        }
+      ],
+      "notes": "'Balık', 'Koç', 'Aslan', 'Kova', 'Yay' are common nouns; zodiac use not isolated. Kassiopeia not in corpus. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "turk_kebabi_01",
+      "question": "Bir tane KEBAP veya ET YEMEĞİ",
+      "coverage": "no",
+      "confidence": null,
+      "proxy_type": null,
+      "method": "Pass 2: Areda kebap survey not found; corpus 'kebap' 1,447 only. Pass 4: candidate list not built.",
+      "source_urls": [],
+      "date": null,
+      "share_basis": null,
+      "ranked": [],
+      "notes": null,
+      "candidate_proxy": "Areda or similar national food survey with a kebap item."
+    },
+    {
+      "id": "peynir_cesidi_01",
+      "question": "Bir tane PEYNİR ÇEŞİDİ",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "survey (undated, sample not stated)",
+      "method": "Survey figures reported by Türkiye Gazetesi (cheese types, share of respondents). Date and sample not shown in the summary read.",
+      "source_urls": [
+        "https://www.turkiyegazetesi.com.tr/ekonomi/peynirde-tercihimiz-beyaz-ve-ucuz-799324"
+      ],
+      "date": "undated",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "Beyaz peynir",
+          "value": 57.5,
+          "share_pct": 57.5,
+          "note": null
+        },
+        {
+          "answer": "Kaşar",
+          "value": 45.5,
+          "share_pct": 45.5,
+          "note": null
+        },
+        {
+          "answer": "Ezine",
+          "value": 42.1,
+          "share_pct": 42.1,
+          "note": null
+        },
+        {
+          "answer": "Süzme",
+          "value": 24.4,
+          "share_pct": 24.4,
+          "note": null
+        },
+        {
+          "answer": "Çeçil",
+          "value": 16.6,
+          "share_pct": 16.6,
+          "note": null
+        }
+      ],
+      "notes": "Pulside Research cited by Marketing Türkiye says the same order (white, kaşar second) with no number. Year and sample size need checking.",
+      "candidate_proxy": "TÜİK / Areda cheese consumption survey."
+    },
+    {
+      "id": "baharat_01",
+      "question": "Bir tane BAHARAT",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "academic survey (women, cities, undated)",
+      "method": "Academic study on spice use among women in Turkish cities (dergipark). Year and sample not read.",
+      "source_urls": [
+        "https://dergipark.org.tr/en/download/article-file/2151633"
+      ],
+      "date": "undated",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "Kırmızı pul biber",
+          "value": null,
+          "share_pct": null,
+          "note": "rank 1"
+        },
+        {
+          "answer": "Karabiber",
+          "value": 8,
+          "share_pct": 8,
+          "note": null
+        }
+      ],
+      "notes": "Only the top item and black pepper share were read. Not a national 2025 survey; cumin not in the top list read.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "icecek_01",
+      "question": "Bir tane ALKOLSÜZ İÇECEK",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "kola",
+          "value": 2042,
+          "share_pct": 45.6,
+          "note": "per million: 10.4"
+        },
+        {
+          "answer": "ayran",
+          "value": 833,
+          "share_pct": 18.6,
+          "note": "per million: 4.3"
+        },
+        {
+          "answer": "gazoz",
+          "value": 578,
+          "share_pct": 12.9,
+          "note": "per million: 3.0"
+        },
+        {
+          "answer": "limonata",
+          "value": 413,
+          "share_pct": 9.2,
+          "note": "per million: 2.1"
+        },
+        {
+          "answer": "pepsi",
+          "value": 270,
+          "share_pct": 6,
+          "note": "per million: 1.4"
+        },
+        {
+          "answer": "şalgam",
+          "value": 250,
+          "share_pct": 5.6,
+          "note": "per million: 1.3"
+        },
+        {
+          "answer": "fanta",
+          "value": 71,
+          "share_pct": 1.6,
+          "note": "per million: 0.4"
+        },
+        {
+          "answer": "sprite",
+          "value": 23,
+          "share_pct": 0.5,
+          "note": "per million: 0.1"
+        }
+      ],
+      "notes": "'Kola' is also a word ('collar/gum'); brand names not in the list. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "Coca-Cola İçecek investor report market share (not fetched)."
+    },
+    {
+      "id": "muzik_aleti_01",
+      "question": "Bir tane MÜZİK ALETİ",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "kanun",
+          "value": 9753,
+          "share_pct": 38.2,
+          "note": "per million: 49.9"
+        },
+        {
+          "answer": "piyano",
+          "value": 3822,
+          "share_pct": 15,
+          "note": "per million: 19.5"
+        },
+        {
+          "answer": "gitar",
+          "value": 2539,
+          "share_pct": 10,
+          "note": "per million: 13.0"
+        },
+        {
+          "answer": "keman",
+          "value": 2306,
+          "share_pct": 9,
+          "note": "per million: 11.8"
+        },
+        {
+          "answer": "bağlama",
+          "value": 1625,
+          "share_pct": 6.4,
+          "note": "per million: 8.3"
+        },
+        {
+          "answer": "davul",
+          "value": 1466,
+          "share_pct": 5.7,
+          "note": "per million: 7.5"
+        },
+        {
+          "answer": "saz",
+          "value": 1017,
+          "share_pct": 4,
+          "note": "per million: 5.2"
+        },
+        {
+          "answer": "flüt",
+          "value": 885,
+          "share_pct": 3.5,
+          "note": "per million: 4.5"
+        },
+        {
+          "answer": "ney",
+          "value": 756,
+          "share_pct": 3,
+          "note": "per million: 3.9"
+        },
+        {
+          "answer": "zurna",
+          "value": 446,
+          "share_pct": 1.7,
+          "note": "per million: 2.3"
+        },
+        {
+          "answer": "klarnet",
+          "value": 373,
+          "share_pct": 1.5,
+          "note": "per million: 1.9"
+        },
+        {
+          "answer": "kaval",
+          "value": 241,
+          "share_pct": 0.9,
+          "note": "per million: 1.2"
+        },
+        {
+          "answer": "trompet",
+          "value": 200,
+          "share_pct": 0.8,
+          "note": "per million: 1.0"
+        },
+        {
+          "answer": "darbuka",
+          "value": 85,
+          "share_pct": 0.3,
+          "note": "per million: 0.4"
+        }
+      ],
+      "notes": "'Kanun' means 'law' too; 'Ud' not in corpus as a standalone token. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "muzik_turu_01",
+      "question": "Bir tane MÜZİK TÜRÜ",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "artist ranking as genre proxy (not genre share)",
+      "method": "Spotify 2025 Türkiye year-end top artists via news. All five are rap artists. No genre percentage found.",
+      "source_urls": [
+        "https://www.log.com.tr/spotify-turkiyede-bu-yil-en-cok-dinlenenler-blok3-ati242-semicenk-era7capone-ve-lvbel-c5-oldu/",
+        "https://bianet.org/haber/spotify-2025-turkiye-ozeti-rap-ve-melankoli-yine-zirvede-314224"
+      ],
+      "date": "2025 year-end",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "Rap (top 5 artists: BLOK3, Ati242, Semicenk, Era7capone, Lvbel C5)",
+          "value": null,
+          "share_pct": null,
+          "note": null
+        }
+      ],
+      "notes": "Proxy is top artists' genre, not a share of listening. Turkish-language rap dominates the top list.",
+      "candidate_proxy": "Spotify Turkey genre share (not pulled)."
+    },
+    {
+      "id": "turk_muzik_grubu_01",
+      "question": "Bir tane TÜRK MÜZİK GRUBU",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "streaming chart (track level, group only)",
+      "method": "Spotify Turkey weekly chart (2026-11-26): group BLOK3 counted by its tracks in the top 15.",
+      "source_urls": [
+        "https://kworb.net/spotify/country/tr_weekly.html"
+      ],
+      "date": "2026-11-26 (weekly)",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "BLOK3 (4 tracks in top 15, sum of weekly streams)",
+          "value": 9195253,
+          "share_pct": null,
+          "note": null
+        }
+      ],
+      "notes": "Sum of 4 BLOK3 tracks in the weekly top 15 (2026-11-26). BLOK3 was also Spotify Türkiye's most-streamed artist of 2025 (Spotify year-end via news). Track-level counts; not artist monthly listeners.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "klasik_besteci_01",
+      "question": "Bir tane KLASİK MÜZİK BESTECİSİ",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "monthly listeners (Soundcharts, undated)",
+      "method": "Soundcharts classical-genre artist ranking by Spotify monthly listeners (snapshot undated, read via search).",
+      "source_urls": [
+        "https://soundcharts.com/en/artists/spotify-monthly-listeners/genre/classical"
+      ],
+      "date": "undated snapshot",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "Johann Sebastian Bach",
+          "value": 6600000,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Wolfgang Amadeus Mozart",
+          "value": 6600000,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Ludwig van Beethoven",
+          "value": 6200000,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Frédéric Chopin",
+          "value": 5600000,
+          "share_pct": null,
+          "note": null
+        }
+      ],
+      "notes": "Undated and mixed with non-composer artists in the list. Statista snapshot (Chopin ~7.2M) conflicts; not used.",
+      "candidate_proxy": "Spotify monthly listeners per composer (not pulled)."
+    },
+    {
+      "id": "deniz_okyanus_01",
+      "question": "Bir tane DENİZ veya OKYANUS",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "ege",
+          "value": 7118,
+          "share_pct": 25.3,
+          "note": "per million: 36.4"
+        },
+        {
+          "answer": "akdeniz",
+          "value": 6506,
+          "share_pct": 23.1,
+          "note": "per million: 33.3"
+        },
+        {
+          "answer": "karadeniz",
+          "value": 4919,
+          "share_pct": 17.5,
+          "note": "per million: 25.1"
+        },
+        {
+          "answer": "marmara",
+          "value": 4784,
+          "share_pct": 17,
+          "note": "per million: 24.5"
+        },
+        {
+          "answer": "hint",
+          "value": 2845,
+          "share_pct": 10.1,
+          "note": "per million: 14.5"
+        },
+        {
+          "answer": "pasifik",
+          "value": 917,
+          "share_pct": 3.3,
+          "note": "per million: 4.7"
+        },
+        {
+          "answer": "atlantik",
+          "value": 834,
+          "share_pct": 3,
+          "note": "per million: 4.3"
+        },
+        {
+          "answer": "arktik",
+          "value": 120,
+          "share_pct": 0.4,
+          "note": "per million: 0.6"
+        },
+        {
+          "answer": "kızıldeniz",
+          "value": 89,
+          "share_pct": 0.3,
+          "note": "per million: 0.5"
+        }
+      ],
+      "notes": "'Hint' is also an ordinary word; 'Ege' and 'Marmara' also name places. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "nehir_01",
+      "question": "Bir tane NEHİR",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "murat",
+          "value": 11731,
+          "share_pct": 48,
+          "note": "per million: 60.0"
+        },
+        {
+          "answer": "sakarya",
+          "value": 4211,
+          "share_pct": 17.2,
+          "note": "per million: 21.5"
+        },
+        {
+          "answer": "fırat",
+          "value": 3292,
+          "share_pct": 13.5,
+          "note": "per million: 16.8"
+        },
+        {
+          "answer": "aras",
+          "value": 1137,
+          "share_pct": 4.7,
+          "note": "per million: 5.8"
+        },
+        {
+          "answer": "ceyhan",
+          "value": 1102,
+          "share_pct": 4.5,
+          "note": "per million: 5.6"
+        },
+        {
+          "answer": "dicle",
+          "value": 945,
+          "share_pct": 3.9,
+          "note": "per million: 4.8"
+        },
+        {
+          "answer": "meriç",
+          "value": 768,
+          "share_pct": 3.1,
+          "note": "per million: 3.9"
+        },
+        {
+          "answer": "seyhan",
+          "value": 694,
+          "share_pct": 2.8,
+          "note": "per million: 3.5"
+        },
+        {
+          "answer": "kızılırmak",
+          "value": 417,
+          "share_pct": 1.7,
+          "note": "per million: 2.1"
+        },
+        {
+          "answer": "yeşilırmak",
+          "value": 129,
+          "share_pct": 0.5,
+          "note": "per million: 0.7"
+        }
+      ],
+      "notes": "'Murat' and 'Sakarya' are also person/province names; counts are inflated. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "dag_01",
+      "question": "Bir tane DAĞ",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "ağrı",
+          "value": 4375,
+          "share_pct": 55.8,
+          "note": "per million: 22.4"
+        },
+        {
+          "answer": "uludağ",
+          "value": 1387,
+          "share_pct": 17.7,
+          "note": "per million: 7.1"
+        },
+        {
+          "answer": "erciyes",
+          "value": 652,
+          "share_pct": 8.3,
+          "note": "per million: 3.3"
+        },
+        {
+          "answer": "toros",
+          "value": 505,
+          "share_pct": 6.4,
+          "note": "per million: 2.6"
+        },
+        {
+          "answer": "nemrut",
+          "value": 394,
+          "share_pct": 5,
+          "note": "per million: 2.0"
+        },
+        {
+          "answer": "ida",
+          "value": 159,
+          "share_pct": 2,
+          "note": "per million: 0.8"
+        },
+        {
+          "answer": "munzur",
+          "value": 156,
+          "share_pct": 2,
+          "note": "per million: 0.8"
+        },
+        {
+          "answer": "kaçkar",
+          "value": 133,
+          "share_pct": 1.7,
+          "note": "per million: 0.7"
+        },
+        {
+          "answer": "süphan",
+          "value": 50,
+          "share_pct": 0.6,
+          "note": "per million: 0.3"
+        },
+        {
+          "answer": "cilo",
+          "value": 27,
+          "share_pct": 0.3,
+          "note": "per million: 0.1"
+        }
+      ],
+      "notes": "'Ağrı' is also a province name; 'Erciyes', 'Uludağ' are also place names. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "ada_01",
+      "question": "Bir tane ADA",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "kıbrıs",
+          "value": 12279,
+          "share_pct": 76.8,
+          "note": "per million: 62.8"
+        },
+        {
+          "answer": "sakız",
+          "value": 1320,
+          "share_pct": 8.3,
+          "note": "per million: 6.7"
+        },
+        {
+          "answer": "girit",
+          "value": 576,
+          "share_pct": 3.6,
+          "note": "per million: 2.9"
+        },
+        {
+          "answer": "sicilya",
+          "value": 568,
+          "share_pct": 3.6,
+          "note": "per million: 2.9"
+        },
+        {
+          "answer": "bozcaada",
+          "value": 339,
+          "share_pct": 2.1,
+          "note": "per million: 1.7"
+        },
+        {
+          "answer": "heybeliada",
+          "value": 330,
+          "share_pct": 2.1,
+          "note": "per million: 1.7"
+        },
+        {
+          "answer": "büyükada",
+          "value": 232,
+          "share_pct": 1.5,
+          "note": "per million: 1.2"
+        },
+        {
+          "answer": "gökçeada",
+          "value": 148,
+          "share_pct": 0.9,
+          "note": "per million: 0.8"
+        },
+        {
+          "answer": "madagaskar",
+          "value": 139,
+          "share_pct": 0.9,
+          "note": "per million: 0.7"
+        },
+        {
+          "answer": "burgazada",
+          "value": 57,
+          "share_pct": 0.4,
+          "note": "per million: 0.3"
+        }
+      ],
+      "notes": "'Kıbrıs' and 'Girit' are countries/islands; counts include country mentions. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "antik_uygarlik_01",
+      "question": "Bir tane TARİHİ DEVLET veya UYGARLIK",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "roma",
+          "value": 9029,
+          "share_pct": 23.5,
+          "note": "per million: 46.2"
+        },
+        {
+          "answer": "yunan",
+          "value": 8737,
+          "share_pct": 22.7,
+          "note": "per million: 44.7"
+        },
+        {
+          "answer": "mısır",
+          "value": 8564,
+          "share_pct": 22.3,
+          "note": "per million: 43.8"
+        },
+        {
+          "answer": "bizans",
+          "value": 3910,
+          "share_pct": 10.2,
+          "note": "per million: 20.0"
+        },
+        {
+          "answer": "selçuklu",
+          "value": 2102,
+          "share_pct": 5.5,
+          "note": "per million: 10.7"
+        },
+        {
+          "answer": "maya",
+          "value": 1965,
+          "share_pct": 5.1,
+          "note": "per million: 10.0"
+        },
+        {
+          "answer": "hitit",
+          "value": 1168,
+          "share_pct": 3,
+          "note": "per million: 6.0"
+        },
+        {
+          "answer": "sümer",
+          "value": 745,
+          "share_pct": 1.9,
+          "note": "per million: 3.8"
+        },
+        {
+          "answer": "babil",
+          "value": 671,
+          "share_pct": 1.7,
+          "note": "per million: 3.4"
+        },
+        {
+          "answer": "asur",
+          "value": 360,
+          "share_pct": 0.9,
+          "note": "per million: 1.8"
+        },
+        {
+          "answer": "hun",
+          "value": 350,
+          "share_pct": 0.9,
+          "note": "per million: 1.8"
+        },
+        {
+          "answer": "inka",
+          "value": 228,
+          "share_pct": 0.6,
+          "note": "per million: 1.2"
+        },
+        {
+          "answer": "aztek",
+          "value": 201,
+          "share_pct": 0.5,
+          "note": "per million: 1.0"
+        },
+        {
+          "answer": "urartu",
+          "value": 198,
+          "share_pct": 0.5,
+          "note": "per million: 1.0"
+        },
+        {
+          "answer": "lidya",
+          "value": 153,
+          "share_pct": 0.4,
+          "note": "per million: 0.8"
+        },
+        {
+          "answer": "frigya",
+          "value": 85,
+          "share_pct": 0.2,
+          "note": "per million: 0.4"
+        }
+      ],
+      "notes": "'Roma', 'Mısır', 'Yunan' are also country/city/people words. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "savas_antlasma_01",
+      "question": "Bir tane TARİHİ ANTLAŞMA",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "çanakkale",
+          "value": 5026,
+          "share_pct": 50.1,
+          "note": "per million: 25.7"
+        },
+        {
+          "answer": "berlin",
+          "value": 2681,
+          "share_pct": 26.7,
+          "note": "per million: 13.7"
+        },
+        {
+          "answer": "lozan",
+          "value": 766,
+          "share_pct": 7.6,
+          "note": "per million: 3.9"
+        },
+        {
+          "answer": "malazgirt",
+          "value": 566,
+          "share_pct": 5.6,
+          "note": "per million: 2.9"
+        },
+        {
+          "answer": "mudanya",
+          "value": 406,
+          "share_pct": 4.1,
+          "note": "per million: 2.1"
+        },
+        {
+          "answer": "sevr",
+          "value": 291,
+          "share_pct": 2.9,
+          "note": "per million: 1.5"
+        },
+        {
+          "answer": "versay",
+          "value": 155,
+          "share_pct": 1.5,
+          "note": "per million: 0.8"
+        },
+        {
+          "answer": "vestfalya",
+          "value": 59,
+          "share_pct": 0.6,
+          "note": "per million: 0.3"
+        },
+        {
+          "answer": "kadeş",
+          "value": 42,
+          "share_pct": 0.4,
+          "note": "per million: 0.2"
+        },
+        {
+          "answer": "karlofça",
+          "value": 31,
+          "share_pct": 0.3,
+          "note": "per million: 0.2"
+        }
+      ],
+      "notes": "'Çanakkale' is also a province and a battle name; 'Berlin' is a city. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "dunya_harikasi_01",
+      "question": "Bir tane DÜNYA HARİKASI veya ANIT",
+      "coverage": "partial",
+      "confidence": "med",
+      "proxy_type": "visitor counts (UNESCO/heritage sites, Ministry via press)",
+      "method": "Culture and Tourism Ministry 2025 site visitors via press: top sites Efes, Hierapolis (Pamukkale), Göbeklitepe.",
+      "source_urls": [
+        "https://www.hurriyetdailynews.com/turkiyes-museums-heritage-sites-draw-nearly-66-million-visitors-in-2025-226560",
+        "https://www.karar.com/guncel-haberler/turkiyede-en-cok-ziyaret-edilen-muze-neresi-en-populer-turizm-rotalari-2032899"
+      ],
+      "date": "2025 (Göbeklitepe Jan–Aug)",
+      "share_basis": "none",
+      "ranked": [
+        {
+          "answer": "Efes Ören Yeri",
+          "value": 2552734,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Hierapolis (Pamukkale)",
+          "value": 2302218,
+          "share_pct": null,
+          "note": null
+        },
+        {
+          "answer": "Göbeklitepe",
+          "value": 497394,
+          "share_pct": null,
+          "note": "Jan–Aug only"
+        }
+      ],
+      "notes": "Visitor counts, not recall. Ayasofya not in the Ministry top lists read. Göbeklitepe value is partial-year.",
+      "candidate_proxy": "UNESCO site visitor counts (not pulled)."
+    },
+    {
+      "id": "yapay_zeka_01",
+      "question": "Bir tane YAPAY ZEKA MODELİ veya ARACI",
+      "coverage": "yes",
+      "confidence": "med",
+      "proxy_type": "traffic share (AI chatbot, web)",
+      "method": "StatCounter AI chatbot market share, Turkey, Oct 2026 (page fetched and verified).",
+      "source_urls": [
+        "https://gs.statcounter.com/ai-chatbot-market-share/all/turkey"
+      ],
+      "date": "Oct 2026",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "Google Gemini",
+          "value": 60.42,
+          "share_pct": 60.42,
+          "note": null
+        },
+        {
+          "answer": "ChatGPT",
+          "value": 32.07,
+          "share_pct": 32.07,
+          "note": null
+        },
+        {
+          "answer": "Perplexity",
+          "value": 3.28,
+          "share_pct": 3.28,
+          "note": null
+        },
+        {
+          "answer": "Claude",
+          "value": 2.68,
+          "share_pct": 2.68,
+          "note": null
+        },
+        {
+          "answer": "Microsoft Copilot",
+          "value": 1.55,
+          "share_pct": 1.55,
+          "note": null
+        }
+      ],
+      "notes": "CONFLICT: kaynak_B (June 2026 summary) gave ChatGPT 76.2 / Gemini 15.89 / Claude 3.11. The Oct 2026 page is newer and is used here; B value is superseded.",
+      "candidate_proxy": null
+    },
+    {
+      "id": "dosya_uzantisi_01",
+      "question": "Bir tane DOSYA FORMATI veya UZANTISI",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "TS Corpus word frequency (LexiTR) of candidate answers; usage proxy, weak for recall",
+      "method": "Pass 4: candidate answers queried one by one on LexiTR /freq/frequency (as_is, total_freq across 195.6M words, four genres). Shares are over the listed candidates only.",
+      "source_urls": [
+        "https://lexitr.tscorpus.com/freq/frequency"
+      ],
+      "date": "queried 2026-11-29",
+      "share_basis": "share_of_listed",
+      "ranked": [
+        {
+          "answer": "mp3",
+          "value": 703,
+          "share_pct": 22.5,
+          "note": "per million: 3.6"
+        },
+        {
+          "answer": "pdf",
+          "value": 611,
+          "share_pct": 19.5,
+          "note": "per million: 3.1"
+        },
+        {
+          "answer": "html",
+          "value": 584,
+          "share_pct": 18.7,
+          "note": "per million: 3.0"
+        },
+        {
+          "answer": "doc",
+          "value": 205,
+          "share_pct": 6.6,
+          "note": "per million: 1.0"
+        },
+        {
+          "answer": "exe",
+          "value": 124,
+          "share_pct": 4,
+          "note": "per million: 0.6"
+        },
+        {
+          "answer": "txt",
+          "value": 112,
+          "share_pct": 3.6,
+          "note": "per million: 0.6"
+        },
+        {
+          "answer": "rar",
+          "value": 109,
+          "share_pct": 3.5,
+          "note": "per million: 0.6"
+        },
+        {
+          "answer": "zip",
+          "value": 99,
+          "share_pct": 3.2,
+          "note": "per million: 0.5"
+        },
+        {
+          "answer": "gif",
+          "value": 95,
+          "share_pct": 3,
+          "note": "per million: 0.5"
+        },
+        {
+          "answer": "png",
+          "value": 92,
+          "share_pct": 2.9,
+          "note": "per million: 0.5"
+        },
+        {
+          "answer": "avi",
+          "value": 92,
+          "share_pct": 2.9,
+          "note": "per million: 0.5"
+        },
+        {
+          "answer": "mp4",
+          "value": 91,
+          "share_pct": 2.9,
+          "note": "per million: 0.5"
+        },
+        {
+          "answer": "jpg",
+          "value": 62,
+          "share_pct": 2,
+          "note": "per million: 0.3"
+        },
+        {
+          "answer": "wav",
+          "value": 36,
+          "share_pct": 1.2,
+          "note": "per million: 0.2"
+        },
+        {
+          "answer": "csv",
+          "value": 34,
+          "share_pct": 1.1,
+          "note": "per million: 0.2"
+        },
+        {
+          "answer": "json",
+          "value": 33,
+          "share_pct": 1.1,
+          "note": "per million: 0.2"
+        },
+        {
+          "answer": "mkv",
+          "value": 24,
+          "share_pct": 0.8,
+          "note": "per million: 0.1"
+        },
+        {
+          "answer": "docx",
+          "value": 15,
+          "share_pct": 0.5,
+          "note": "per million: 0.1"
+        },
+        {
+          "answer": "xlsx",
+          "value": 6,
+          "share_pct": 0.2,
+          "note": "per million: 0.0"
+        }
+      ],
+      "notes": "Corpus is running text, not file usage; extensions mostly appear in technical/social text. Usage frequency in text, not what people name first. Candidate list is partial; absent answers not scored.",
+      "candidate_proxy": "none identified"
+    },
+    {
+      "id": "bilgisayar_donanimi_01",
+      "question": "Bir tane BİLGİSAYAR DONANIM PARÇASI",
+      "coverage": "partial",
+      "confidence": "low",
+      "proxy_type": "usage share (global, GPU only)",
+      "method": "Steam Hardware Survey (global) GPU share, Oct 2026, from kaynak_B summary.",
+      "source_urls": [
+        "https://store.steampowered.com/hwsurvey/videocard/"
+      ],
+      "date": "Oct 2026",
+      "share_basis": "source_percent",
+      "ranked": [
+        {
+          "answer": "NVIDIA RTX 3060",
+          "value": 3.62,
+          "share_pct": 3.62,
+          "note": null
+        },
+        {
+          "answer": "NVIDIA RTX 5070",
+          "value": 3.56,
+          "share_pct": 3.56,
+          "note": null
+        }
+      ],
+      "notes": "Global and GPU-only. Does not cover CPU, RAM or storage.",
+      "candidate_proxy": null
+    }
+  ],
+  "pass": "pass 4 applied on top of passes 1-3"
+}

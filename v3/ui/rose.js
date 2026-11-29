@@ -123,7 +123,9 @@
     s.push('</svg>');
     wrap.innerHTML = s.join('');
     container.appendChild(wrap);
-    var needle = wrap.querySelector('.pc-needle'), st = { focus: null, ang: 0 };
+    var needle = wrap.querySelector('.pc-needle'), dial = wrap.querySelector('.pc-dial');
+    // base: odak iğnesi açısı; deg/scale: spin.js'in kadran dönüşü (yalnız sürüklemede)
+    var st = { focus: null, ang: 0, base: 0, deg: 0, scale: 1, spin: false };
     function each(sel, fn) { Array.prototype.forEach.call(wrap.querySelectorAll(sel), fn); }
     each('.pc-tag', function (tag) {
       var hit = wrap.querySelector('.hit[data-id="' + tag.getAttribute('data-id') + '"]');
@@ -135,7 +137,8 @@
       st.focus = id;
       wrap.setAttribute('data-focus', id || '');
       var d = byId[id], target = d ? d.ang : 0;
-      st.ang += ((target - st.ang) % 360 + 540) % 360 - 180;
+      st.base += ((target - st.base) % 360 + 540) % 360 - 180;
+      st.ang = st.base + st.deg;
       needle.style.transform = 'rotate(' + st.ang + 'deg)';
       each('.hit, .pc-tag', function (n) { n.classList.toggle('is-focus', n.getAttribute('data-id') === id); });
     };
@@ -164,6 +167,45 @@
     api.fit = fit;
     global.addEventListener('resize', fit);
     global.setTimeout(fit, 0);
+    // dönüş (spin.js): yalnız kadran görseli ve iğne döner; etiketler ve dilimler yerinde kalır.
+    // Dönüşüm tek transform listesi: translate(-50%,-50%) önce, sonra rotate/scale (ayrı rotate özelliği merkezi kaydırırdı).
+    function dialStyle() {
+      // kadran sabit: yalnız iğne döner (kullanıcı kararı 2026-11-29); kadran için dönüşüm yok
+      dial.style.transform = '';
+    }
+    api.spinBegin = function () { st.spin = true; st.deg = 0; st.scale = 1; wrap.classList.add('is-spinning'); };
+    api.spinSet = function (deg) {
+      st.deg = deg; st.ang = st.base + deg;
+      needle.style.transform = 'rotate(' + st.ang + 'deg)';
+      dialStyle();
+    };
+    api.spinScale = function (s) { st.scale = s; dialStyle(); };
+    api.spinEnd = function () {
+      st.spin = false; st.deg = 0; st.scale = 1;
+      dial.style.transform = '';
+      st.ang = st.base;
+      needle.style.transform = 'rotate(' + st.ang + 'deg)'; // dönüş tam tura oturdu: görsel aynı, geçiş yok
+      global.requestAnimationFrame(function () { if (!st.spin) wrap.classList.remove('is-spinning'); });
+    };
+    api.isSpinning = function () { return !!st.spin; };
+    api.baseAng = function () { return st.base; };
+    api.dirAng = function (id) { return byId[id] ? byId[id].ang : 0; };
+    // iğnenin o an gösterdiği yön (deg: spin açısı); kadranlar arasında en yakın
+    api.pointedId = function (deg) {
+      var sc = global.PUSULLA && global.PUSULLA.spinCore;
+      return sc ? sc.nearestId(st.base + deg, DIRS) : null;
+    };
+    // iğne olduğu açıda kalır; odak o yöne geçer (görsel sıçrama yok)
+    api.commitSpin = function (id) {
+      if (!byId[id]) return;
+      st.base = st.base + st.deg; st.focus = id; st.deg = 0; st.scale = 1; st.spin = false;
+      wrap.setAttribute('data-focus', id);
+      each('.hit, .pc-tag', function (n) { n.classList.toggle('is-focus', n.getAttribute('data-id') === id); });
+      st.ang = st.base;
+      needle.style.transform = 'rotate(' + st.ang + 'deg)';
+      dial.style.transform = '';
+      global.requestAnimationFrame(function () { if (!st.spin) wrap.classList.remove('is-spinning'); });
+    };
     return api;
   }
 

@@ -232,6 +232,28 @@ body.paper .pu-scene { display: none; }
 .pc-tag.is-focus .pc-pip.on { fill: #ffd24d; }
 .paper .rose-badge { filter: drop-shadow(0 2px 2px rgba(35, 12, 50, .35)); }
 @media (prefers-reduced-motion: reduce) { .pc-sway { animation: none; } .pc-needle, .pc-lift { transition: none; } }
+
+/* ---------- pusula dönüşü (spin.js) ---------- */
+.rose--paper { touch-action: none; }
+@media (max-width: 640px) { .rose--paper { touch-action: manipulation; } }
+.rose--paper.is-spinning, .rose--paper.is-spinning * { cursor: grabbing; user-select: none; }
+.rose--paper.is-spinning .pc-needle { transition: none; }
+.rose--paper.is-spinning .pc-sway { animation-play-state: paused; }
+.pc-dial { transition: filter .25s ease; }
+.rose--paper.spin-pulse .pc-dial { filter: drop-shadow(0 0 14px rgba(255, 210, 122, .85)) drop-shadow(0 0 3px #fff6df); }
+.spin-hud { position: fixed; left: 50%; bottom: 54px; z-index: 20; display: flex; align-items: baseline; gap: 8px;
+  padding: 8px 16px 7px; background: var(--grain), #f8ecd2; border-top: 5px solid var(--red); border-radius: 3px 3px 8px 6px;
+  color: #26162f; font-family: var(--font-display); font-weight: 800; box-shadow: var(--drop);
+  translate: -50% 24px; rotate: -1.5deg; opacity: 0; pointer-events: none; transition: translate .22s cubic-bezier(.3, 1.6, .5, 1), opacity .2s; }
+.spin-hud.on { translate: -50% 0; opacity: 1; }
+.spin-hud .spin-n { font-size: 30px; line-height: .9; display: inline-block; }
+.spin-hud .spin-n.bump { animation: pu-tick .3s ease-out; }
+.spin-hud .spin-l, .spin-hud .spin-s, .spin-hud .spin-r { font-size: 13px; color: #4a3656; }
+.spin-hud .spin-r { color: #a51f2d; }
+.spin-hud.rec .spin-r { background: var(--red); color: #fff8e8; padding: 1px 6px; }
+.spin-hud.stamp { animation: pu-stamp .35s cubic-bezier(.3, 1.6, .5, 1); }
+@media (max-width: 640px) { .spin-hud { display: none; } }
+@media (prefers-reduced-motion: reduce) { .spin-hud { transition: none; } .spin-hud .spin-n.bump, .spin-hud.stamp { animation: none; } .rose--paper.spin-pulse .pc-dial { filter: none; } }
 @media (min-width: 901px) {
   .paper .scr--menu .menu { grid-template-columns: 280px minmax(0, 1fr) 280px; gap: 8px; padding: 0 20px; }
   .paper .scr--menu .mi, .paper .scr--menu .log { width: 280px; }

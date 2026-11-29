@@ -109,8 +109,13 @@
 
   function start(id) {
     id = id || (rose && rose.current()) || 'rota';
-    if (id === 'rota') U.act('startDaily');
-    else U.act('selectMode', id);
+    var go = function () {
+      if (id === 'rota') U.act('startDaily');
+      else U.act('selectMode', id);
+    };
+    // OYNA ortası: çark bir tur döner (spin.js); ikinci basış yutulur
+    if (id === 'rota' && ui.parts.spin && ui.parts.spin.oyna && ui.parts.spin.oyna(go)) return;
+    go();
   }
 
   function keyTarget(e) {
@@ -173,12 +178,16 @@
 
       if (ui.parts.logo) ui.parts.logo.create(els.logoWrap);
       rose = ui.parts.rose.create(els.roseWrap);
+      if (ui.parts.spin) ui.parts.spin.attach(rose, sec, { // pusula dönüşü (yalnız kağıt pusula)
+        active: function () { return ui.screen === 'menu'; },
+        launch: function (id) { setFocus(id, false); start(id); }
+      });
       var hits = rose.el.querySelectorAll('.hit');
       for (var i = 0; i < hits.length; i++) {
         (function (el) {
           var id = el.getAttribute('data-id');
-          el.addEventListener('mouseenter', function () { setFocus(id, true); });
-          el.addEventListener('focus', function () { setFocus(id, true); });
+          el.addEventListener('mouseenter', function () { if (rose.isSpinning && rose.isSpinning()) return; setFocus(id, true); });
+          el.addEventListener('focus', function () { if (rose.isSpinning && rose.isSpinning()) return; setFocus(id, true); });
           el.addEventListener('click', function () { setFocus(id, false); start(id); });
         })(hits[i]);
       }

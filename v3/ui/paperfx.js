@@ -176,6 +176,36 @@
     });
   }
 
+  /* ---------- pusula dönüşü: kağıt kırpıntıları (spin.js) ----------
+   * (x,y) merkez, n kırpıntı, opts.ang halka üstündeki açı (yoksa tüm halka), opts.dir teğet yön (+1/-1), opts.ring yarıçap px. */
+  function burst(x, y, n, opts) {
+    if (reduced()) return;
+    opts = opts || {};
+    ensure();
+    var cols = ['#c8363c', '#2448a0', '#e8a526', '#1f8a80', '#f6ead2', '#e57a9a'], R = opts.ring || 150, dir = opts.dir < 0 ? -1 : 1, bits = [];
+    for (var i = 0; i < n; i++) {
+      var a = opts.ang === undefined || opts.ang === null ? Math.random() * Math.PI * 2 : opts.ang + (Math.random() - 0.5) * 0.5;
+      var tang = dir * (160 + Math.random() * 200), out = 60 + Math.random() * 120;
+      bits.push({ x: x + Math.cos(a) * R, y: y + Math.sin(a) * R,
+        vx: -Math.sin(a) * tang + Math.cos(a) * out, vy: Math.cos(a) * tang + Math.sin(a) * out,
+        w: 4 + Math.random() * 5, h: 3 + Math.random() * 4, a: Math.random() * 6, va: (Math.random() - 0.5) * 16, c: cols[i % cols.length] });
+    }
+    var T = 0.9;
+    add(T * 1000, function (p) {
+      var t = p * T;
+      ctx.save();
+      ctx.globalAlpha = p > 0.7 ? (1 - p) / 0.3 : 1;
+      bits.forEach(function (b) {
+        ctx.save();
+        ctx.translate(b.x + b.vx * t, b.y + b.vy * t + 260 * t * t);
+        ctx.rotate(b.a + b.va * t);
+        ctx.fillStyle = b.c; ctx.fillRect(-b.w / 2, -b.h / 2, b.w, b.h);
+        ctx.restore();
+      });
+      ctx.restore();
+    });
+  }
+
   function remember() {
     var c = doc.querySelector('.scr--question .qbody');
     if (c) { var r = c.getBoundingClientRect(); if (r.width) lastCard = r; }
@@ -208,5 +238,5 @@
   doc.addEventListener('keydown', function () { if (skip) skip(); }, true);
   doc.addEventListener('pointerdown', function () { if (skip) skip(); }, true);
   bind(0);
-  P.paperfx = { INTRO_MS: INTRO + 60, confetti: confetti, isReduced: reduced };
+  P.paperfx = { INTRO_MS: INTRO + 60, confetti: confetti, burst: burst, isReduced: reduced };
 })(typeof window !== 'undefined' ? window : globalThis);

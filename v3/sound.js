@@ -43,6 +43,73 @@
     } catch (e) {}
   }
 
+  /* ---- Web Audio sentezi (pusula dönüşü: tik, tur notası, sürtünme). Dosya yok; yalnız jest içinde açılır. ---- */
+  var actx = null, voices = 0, lastSynth = {};
+  function ac() {
+    if (!actx) {
+      var C = window.AudioContext || window.webkitAudioContext;
+      if (!C) return null;
+      try { actx = new C(); } catch (e) { return null; }
+    }
+    if (actx.state === 'suspended') { try { actx.resume(); } catch (e) {} }
+    return actx;
+  }
+  function noiseBuf(c, sec) {
+    var len = Math.max(1, Math.floor(c.sampleRate * sec)), buf = c.createBuffer(1, len, c.sampleRate), d = buf.getChannelData(0);
+    for (var i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+    return buf;
+  }
+  function synth(kind, opts) {
+    if (!cfg.on || !unlocked) return;
+    opts = opts || {};
+    var now = Date.now();
+    if (kind === 'tick') { if (lastSynth.tick && now - lastSynth.tick < 35) return; }
+    if (voices >= 6) return;
+    var c = ac();
+    if (!c) return;
+    lastSynth[kind] = now;
+    var t0 = c.currentTime + 0.005, dur = 0, master = c.createGain(), base = cfg.vol * SFX_VOL;
+    master.connect(c.destination);
+    function env(g, peak, att, dec) {
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.linearRampToValueAtTime(peak, t0 + att);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + att + dec);
+    }
+    if (kind === 'tick') {
+      // kağıt çıtırtısı: kısa üçgen tını + band geçiren gürültü
+      master.gain.value = base * 0.12;
+      dur = 0.045;
+      var o = c.createOscillator(), og = c.createGain();
+      o.type = 'triangle'; o.frequency.value = 1800;
+      o.connect(og); og.connect(master); env(og, 1, 0.003, 0.04); o.start(t0); o.stop(t0 + 0.05);
+      var n = c.createBufferSource(), bp = c.createBiquadFilter(), ng = c.createGain();
+      n.buffer = noiseBuf(c, 0.025); bp.type = 'bandpass'; bp.frequency.value = 2500; bp.Q.value = 1.5;
+      n.connect(bp); bp.connect(ng); ng.connect(master); env(ng, 0.6, 0.002, 0.024); n.start(t0); n.stop(t0 + 0.03);
+    } else if (kind === 'turn') {
+      // tur notası: yükselen kalimba tınısı (bir oktavla sınırlı)
+      master.gain.value = base * 0.22;
+      dur = 0.4;
+      var f = 523.25 * Math.pow(2, Math.min((opts.n || 1) - 1, 12) / 12);
+      var s1 = c.createOscillator(), g1 = c.createGain(), s2 = c.createOscillator(), g2 = c.createGain();
+      s1.type = 'sine'; s1.frequency.value = f; s1.connect(g1); g1.connect(master); env(g1, 1, 0.006, 0.35); s1.start(t0); s1.stop(t0 + 0.4);
+      s2.type = 'sine'; s2.frequency.value = f * 2.76; s2.connect(g2); g2.connect(master); env(g2, 0.18, 0.006, 0.2); s2.start(t0); s2.stop(t0 + 0.25);
+    } else if (kind === 'whoosh') {
+      // hızlı bırakma: band geçiren gürültü süpürmesi, hıza göre
+      var sp = Math.min(1, Math.max(0, +opts.s || 0));
+      if (sp < 0.15) return;
+      master.gain.value = base * 0.25 * sp;
+      dur = 0.35;
+      var wn = c.createBufferSource(), wb = c.createBiquadFilter(), wg = c.createGain();
+      wn.buffer = noiseBuf(c, 0.35); wb.type = 'bandpass'; wb.Q.value = 1.2;
+      wb.frequency.setValueAtTime(400, t0); wb.frequency.linearRampToValueAtTime(400 + 1200 * sp, t0 + 0.3);
+      wn.connect(wb); wb.connect(wg); wg.connect(master);
+      wg.gain.setValueAtTime(0.0001, t0); wg.gain.linearRampToValueAtTime(1, t0 + 0.05); wg.gain.linearRampToValueAtTime(0.0001, t0 + 0.35);
+      wn.start(t0); wn.stop(t0 + 0.36);
+    } else return;
+    voices++;
+    setTimeout(function () { voices = Math.max(0, voices - 1); try { master.disconnect(); } catch (e) {} }, (dur + 0.15) * 1000);
+  }
+
   /* ---- Müzik (çapraz geçişli döngü) ---- */
   var cur = null, curName = '', fades = [];
   function tickFades() {
@@ -81,6 +148,7 @@
   function applyEnabled() {
     if (!cfg.on) {
       fades = [];
+      if (actx && actx.suspend) { try { actx.suspend(); } catch (e) {} }
       if (cur) { try { cur.pause(); } catch (e) {} }
       cur = null; curName = '';
     } else if (unlocked) {
@@ -94,6 +162,7 @@
   }
   P.sound = {
     play: function (name, gap) { sfx(name, gap); },
+    synth: synth,
     setEnabled: function (b) { cfg.on = !!b; save(); applyEnabled(); },
     isEnabled: function () { return cfg.on; },
     setVolume: function (v) { cfg.vol = Math.min(1, Math.max(0, +v || 0)); save(); if (cur) cur.volume = cfg.vol * MUSIC_VOL * (cur._lv == null ? 1 : cur._lv); },
