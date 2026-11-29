@@ -37,7 +37,7 @@
     var ENGAGE_DEG = opt.engageDeg != null ? opt.engageDeg : 30;
     var ENGAGE_PX = opt.engagePx != null ? opt.engagePx : 6;
     var REVERSE_DEG = opt.reverseDeg != null ? opt.reverseDeg : 40;
-    var HOVER_TURNS = opt.hoverTurns != null ? opt.hoverTurns : 3; // 0: kapalı
+    var HOVER_TURNS = opt.hoverTurns != null ? opt.hoverTurns : 0; // 0: imleç turu oyunu BAŞLATMAZ (yalnız minigame: sayaç+efekt+ses)
     var HOVER_WINDOW = opt.hoverWindowMs || 12000;
 
     var spin = 0, v = 0, combo = 0, sessionTurns = 0, best = +opt.best || 0;
