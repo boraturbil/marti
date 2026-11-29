@@ -71,6 +71,7 @@
       }
     }
     if (!Array.isArray(obj.aliases)) obj.aliases = [];
+    if (obj.date === undefined) obj.date = null;
     if (typeof obj.sl !== 'number') obj.sl = 0;
     if (typeof obj.f !== 'number') obj.f = 0;
     return obj;
@@ -95,11 +96,18 @@
     for (var i = 0; i < rows.length; i++) {
       var r = rows[i];
       if (!r) continue;
-      if (f.minYear !== undefined && f.minYear !== null) {
-        if (typeof r.year !== 'number' || r.year < f.minYear) continue;
-      }
-      if (f.maxYear !== undefined && f.maxYear !== null) {
-        if (typeof r.year !== 'number' || r.year > f.maxYear) continue;
+      var hasMin = f.minYear !== undefined && f.minYear !== null;
+      var hasMax = f.maxYear !== undefined && f.maxYear !== null;
+      if (hasMin || hasMax) {
+        var ys = rowYears(r);
+        var inRange = false;
+        for (var yi = 0; yi < ys.length; yi++) {
+          if ((!hasMin || ys[yi] >= f.minYear) && (!hasMax || ys[yi] <= f.maxYear)) {
+            inRange = true;
+            break;
+          }
+        }
+        if (!inRange) continue;
       }
       if (f.tag !== undefined && f.tag !== null) {
         var hasTag = r.tag === f.tag || (Array.isArray(r.tags) && r.tags.indexOf(f.tag) !== -1);
@@ -191,10 +199,13 @@
     var distinct = Object.create(null);
     var nDistinct = 0;
     for (var i = 0; i < rows.length; i++) {
-      if (hasYear(rows[i])) {
+      var rys = rowYears(rows[i]);
+      if (rys.length > 0) {
         withYear++;
-        var dy0 = rowYears(rows[i])[0];
-        if (!distinct[dy0]) { distinct[dy0] = true; nDistinct++; }
+        for (var yi = 0; yi < rys.length; yi++) {
+          var dy = rys[yi];
+          if (!distinct[dy]) { distinct[dy] = true; nDistinct++; }
+        }
       }
     }
     var yearRatio = rows.length > 0 ? (withYear / rows.length) : 0;
@@ -214,12 +225,42 @@
     var hasPop = knownCount >= POP_MIN_KNOWN && coverage >= POP_MIN_COVERAGE;
     var hasCombo = hasTime && hasPop && knownWithYear >= COMBO_MIN_ROWS;
 
-    // axis 'B' = karma modlara uygun (günlük rota B'yi karma bacaklarına verir)
-    var axis = hasCombo ? 'B' : (hasTime ? 'T' : (hasPop ? 'P' : null));
     var modes = [];
     if (hasPop) modes.push('yaygin', 'nadir');
     if (hasTime) modes.push('eski', 'yeni');
     if (hasCombo) modes.push('klasik', 'gundem', 'antika', 'kesif');
+
+    // (a) MODE_FIT kesişimi (kullanıcı kararı 2026-11-29): haritada yoksa yalnız yaygın/nadir
+    if (CFG.MODE_FIT && typeof CFG.MODE_FIT === 'object') {
+      var qid = q && q.id;
+      var fit = (qid && Object.prototype.hasOwnProperty.call(CFG.MODE_FIT, qid))
+        ? CFG.MODE_FIT[qid]
+        : ['yaygin', 'nadir'];
+      if (Array.isArray(fit)) {
+        modes = modes.filter(function (m) { return fit.indexOf(m) >= 0; });
+      }
+    }
+
+    // (b) havuz veya soru üzerindeki modesOff dizileri listedeki modları kapatır
+    var off = Object.create(null);
+    var hasOff = false;
+    if (pool && Array.isArray(pool.modesOff)) {
+      for (var pi = 0; pi < pool.modesOff.length; pi++) { off[pool.modesOff[pi]] = true; hasOff = true; }
+    }
+    if (q && Array.isArray(q.modesOff)) {
+      for (var qi = 0; qi < q.modesOff.length; qi++) { off[q.modesOff[qi]] = true; hasOff = true; }
+    }
+    if (hasOff) {
+      modes = modes.filter(function (m) { return !off[m]; });
+    }
+
+    // Filtrelenmiş modlara göre eksen bayraklarını yeniden hesapla
+    hasTime = modes.indexOf('eski') >= 0 || modes.indexOf('yeni') >= 0;
+    hasPop = modes.indexOf('yaygin') >= 0 || modes.indexOf('nadir') >= 0;
+    hasCombo = modes.indexOf('klasik') >= 0 || modes.indexOf('gundem') >= 0 ||
+      modes.indexOf('antika') >= 0 || modes.indexOf('kesif') >= 0;
+    // axis 'B' = karma modlara uygun (günlük rota B'yi karma bacaklarına verir)
+    var axis = hasCombo ? 'B' : (hasTime ? 'T' : (hasPop ? 'P' : null));
 
     return {
       time: hasTime,
@@ -302,7 +343,7 @@
   function fracYear(row, dir, asOfYear) {
     var y = effYear(row, dir, asOfYear);
     if (y > asOfYear) return asOfYear;
-    var m = (!isMultiYear(row) && row.date) ? String(row.date).match(/^-?d{1,4}-(d{2})/) : null;
+    var m = (!isMultiYear(row) && row.date) ? String(row.date).match(/^-?\d{1,4}-(\d{2})/) : null;
     if (m) {
       var mo = parseInt(m[1], 10);
       if (mo >= 1 && mo <= 12) y += (mo - 0.5) / 12;
@@ -472,29 +513,52 @@
         isTam[p] = false;
       }
     }
-    var nSlots = pos;
-    var rest = nSlots - T;
+    // KESİN KURAL (kullanıcı 2026-11-29): her soruda her katmanda en az bir cevap olmalı.
+    // Dilim sıra numarasıyla değil yer (slot) sırasıyla atanır; eşitlikler dilim atlatmaz.
+    // Kesin satırlar 4 dilimi dolduramıyorsa kesin olmayanlar (pay/yıl bilinmeyen) S ve sl'ye
+    // göre sıralanıp kuyruğa eklenir ve dilimlere katılır.
+    var slotOf = new Array(cert.length);
+    var sp = 0;
+    for (var s1 = 0; s1 < cert.length; s1++) {
+      var c1 = results[cert[s1]], p1 = s1 > 0 ? results[cert[s1 - 1]] : null;
+      if (p1 && c1.entry && c1.entry === p1.entry && Math.abs(p1.S - c1.S) <= 1e-9) slotOf[s1] = slotOf[s1 - 1];
+      else slotOf[s1] = ++sp;
+    }
+    var unc = [];
+    for (var u0 = 0; u0 < n; u0++) if (!results[u0].certain) unc.push(u0);
+    var useUnc = (sp - T) < 4 && unc.length > 0;
+    if (useUnc) {
+      unc.sort(function (a, b) {
+        var ra = results[a], rb = results[b];
+        var Sa = typeof ra.S === 'number' ? ra.S : -1, Sb = typeof rb.S === 'number' ? rb.S : -1;
+        if (Math.abs(Sa - Sb) > 1e-9) return Sb - Sa;
+        return ((rb.row.sl || 0) - (ra.row.sl || 0)) || (a - b);
+      });
+    }
+    var total = sp + (useUnc ? unc.length : 0);
+    var rest = Math.max(0, total - T);
     var bands = ['cokyakin', 'yakin', 'uzak', 'zayif'];
+    var bandOf = function (slot) { return bands[Math.min(3, Math.floor((slot - T - 1) * 4 / Math.max(1, rest)))]; };
     for (var q2 = 0; q2 < cert.length; q2++) {
       var res = results[cert[q2]];
-      var tid;
-      if (isTam[q2]) {
-        tid = 'tam';
-      } else {
-        tid = bands[Math.min(3, Math.floor((ranks[q2] - T - 1) / Math.max(1, rest) * 4))];
-      }
+      var tid = isTam[q2] ? 'tam' : bandOf(Math.max(T + 1, slotOf[q2]));
       res.tierId = tid;
       res.points = tierById(tid).points;
       res.rankAll = ranks[q2];
       res.pinned = false;
     }
     var pinTid = PIN_TIER[modeId] || 'zayif';
-    for (var u = 0; u < n; u++) {
-      if (results[u].certain) continue;
-      results[u].tierId = pinTid;
-      results[u].points = tierById(pinTid).points;
-      results[u].rankAll = null;
-      results[u].pinned = true;
+    for (var u = 0; u < unc.length; u++) {
+      var ru = results[unc[u]];
+      var tu = pinTid;
+      if (useUnc) {
+        var slotU = sp + u + 1;
+        tu = slotU <= T ? 'tam' : bandOf(slotU);
+      }
+      ru.tierId = tu;
+      ru.points = tierById(tu).points;
+      ru.rankAll = null;
+      ru.pinned = !useUnc;
     }
   }
 
@@ -563,6 +627,9 @@
     var playerRes = all.results[playerIdx];
     var bestList = all.results.slice().sort(function (a, b) {
       if (b.points !== a.points) return b.points - a.points;
+      var ra = typeof a.rankAll === 'number' ? a.rankAll : Infinity;
+      var rb = typeof b.rankAll === 'number' ? b.rankAll : Infinity;
+      if (ra !== rb) return ra - rb;
       return (b.row.sl || 0) - (a.row.sl || 0);
     });
 

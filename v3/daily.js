@@ -71,8 +71,54 @@
     return y + '-' + m + '-' + day;
   }
 
+  var _cachedEngine = null;
+  function getEngine() {
+    if (root.PUSULLA && root.PUSULLA.engine) return root.PUSULLA.engine;
+    if (_cachedEngine) return _cachedEngine;
+    if (typeof require === 'function') {
+      try { _cachedEngine = require('./engine.js'); return _cachedEngine; } catch (e) { /* ignore */ }
+    }
+    return null;
+  }
+
+  function resolvePool(q) {
+    if (!q || !q.pool) return null;
+    if (typeof q.pool === 'string') {
+      if (root.PUSULLA && root.PUSULLA.data && root.PUSULLA.data.pools && root.PUSULLA.data.pools[q.pool]) {
+        return root.PUSULLA.data.pools[q.pool];
+      }
+      if (root.PUSULLA_POOLS && root.PUSULLA_POOLS[q.pool]) {
+        return root.PUSULLA_POOLS[q.pool];
+      }
+      return null;
+    }
+    return q.pool;
+  }
+
+  function modesOf(q) {
+    if (!q || typeof q !== 'object') return [];
+    var eng = getEngine();
+    var pool = resolvePool(q);
+    if (pool && eng && typeof eng.axesOf === 'function') {
+      var info = eng.axesOf(q, pool);
+      return (info && Array.isArray(info.modes)) ? info.modes.slice() : [];
+    }
+    if (Array.isArray(q.modes)) return q.modes.slice();
+    var ax = axisOf(q);
+    if (ax === 'B') return ['yaygin', 'nadir', 'eski', 'yeni', 'klasik', 'gundem', 'antika', 'kesif'];
+    if (ax === 'T') return ['eski', 'yeni'];
+    if (ax === 'P') return ['yaygin', 'nadir'];
+    return [];
+  }
+
   function axisOf(q) {
     if (!q || typeof q !== 'object') return 'B';
+    var eng = getEngine();
+    var pool = resolvePool(q);
+    if (pool && eng && typeof eng.axesOf === 'function') {
+      var info = eng.axesOf(q, pool);
+      return (info && info.axis) ? info.axis : 'N';
+    }
     if (q.axis === 'T' || q.axis === 'P' || q.axis === 'B' || q.axis === 'N') return q.axis;
     if (q.axes === 'T' || q.axes === 'P' || q.axes === 'B') return q.axes;
     var hasT = Boolean(q.hasTime);
@@ -326,9 +372,15 @@
 
   // ---------------------------------------------------------------------------
   // OYNA: 8 mod x 3 soru = 24 soru/gün, sabit saat yönü rotası.
-  // Combo modlar (klasik, gundem, antika, kesif) yalnız B (iki eksenli) soru ister.
+  // Uygunluk kaynağı yalnızca engine.axesOf(q, pool).modes listesidir.
+  // Karma modlara uygun soru sayısı günlük karma ihtiyacından azsa, eksik yuvalar
+  // döngü içinde soru tekrar etmeden zaman/pay bacaklarının uygun sorularıyla doldurulur.
   // ---------------------------------------------------------------------------
   var ROUTE = CFG.DAILY_ROUTE || ['yaygin', 'gundem', 'yeni', 'kesif', 'nadir', 'antika', 'eski', 'klasik'];
+  var COMBO_LIST = ['gundem', 'kesif', 'antika', 'klasik'];
+  var TIME_LIST = ['yeni', 'eski'];
+  var POP_LIST = ['yaygin', 'nadir'];
+  var FILL_LIST = ['yaygin', 'yeni', 'nadir', 'eski'];
   var PER_MODE = CFG.DAILY_PER_MODE || 3;
   var ROUTE_PER_DAY = ROUTE.length * PER_MODE; // 24
   var COMBO_NEED = 12; // 4 combo mod x 3
@@ -346,63 +398,122 @@
   }
 
   function computeRouteCycleDays(t, p, b) {
-    var w = Math.floor((t + p + b) / ROUTE_PER_DAY);
-    while (w > 1 && !routeFeasible(w, t, p, b)) w--;
+    var total = t + p + b;
+    var w = Math.floor(total / ROUTE_PER_DAY);
+    if (b >= COMBO_NEED) {
+      while (w > 1 && !routeFeasible(w, t, p, b)) w--;
+    }
     return Math.max(1, w);
   }
 
-  // Yetersiz liste: önce ek havuzdan tamamla, sonra modülo ile sar.
-  function fillTo(list, need, extras) {
-    var out = list.slice();
-    var seen = {};
-    for (var i = 0; i < out.length; i++) seen[out[i].id] = true;
-    for (var e = 0; e < extras.length && out.length < need; e++) {
-      if (!seen[extras[e].id]) { out.push(extras[e]); seen[extras[e].id] = true; }
-    }
-    if (!out.length) return [];
-    var base = out.length;
-    for (var k = 0; out.length < need; k++) out.push(out[k % base]);
-    return out.slice(0, need);
-  }
-
-  function buildRoutePlan(cycle, W, tList0, pList0, bList0, all) {
+  function buildRoutePlan(cycle, W, eligible) {
     var rng = mulberry32(fnv1a(SEED_PREFIX + 'r8|' + cycle));
-    var tList = shuffle(tList0, rng);
-    var pList = shuffle(pList0, rng);
-    var bList = shuffle(bList0, rng);
-    var allShuf = shuffle(all, rng);
+    var shuf = shuffle(eligible, rng);
+    // Önce en az moda uygun soruları seç (dar uygunluklu sorular aç kalmasın)
+    var ordered = shuf.map(function (item, idx) {
+      return { q: item.q, modes: item.modes, modeMap: item.modeMap, ord: idx };
+    });
+    ordered.sort(function (a, b) {
+      if (a.modes.length !== b.modes.length) return a.modes.length - b.modes.length;
+      return a.ord - b.ord;
+    });
 
-    var comboNeed = COMBO_NEED * W;
-    var timeNeed = TIME_NEED * W;
-    var popNeed = POP_NEED * W;
+    var used = Object.create(null);
+    var modeLists = {};
+    for (var r = 0; r < ROUTE.length; r++) modeLists[ROUTE[r]] = [];
+    var totalAssigned = 0;
 
-    var combo = bList.slice(0, comboNeed);
-    var bLeft = bList.slice(combo.length);
-    var timeBase = tList.concat(bLeft);
-    var time = timeBase.slice(0, timeNeed);
-    // time yalnız T sonra B kullandı; kullanılan B sayısı:
-    var usedBForTime = Math.max(0, time.length - tList.length);
-    var bRest = bLeft.slice(usedBForTime);
-    var popBase = pList.concat(bRest);
-    var pop = popBase.slice(0, popNeed);
-
-    // Puanlama v2: eksik bacak yalnız o moda uygun sorularla (gerekirse tekrar ederek) doldurulur;
-    // uygun olmayan soru (tüm satırları veri-yok katmanında) bacağa girmez.
-    combo = fillTo(combo, comboNeed, bList);
-    time = fillTo(time, timeNeed, tList.concat(bList));
-    pop = fillTo(pop, popNeed, pList.concat(bList));
-
-    function spread(list, perDay) {
-      var buckets = [];
-      for (var d = 0; d < W; d++) buckets.push([]);
-      placeAcrossDays(list, buckets, perDay, 0, {}, rng);
-      return buckets;
+    function hasCandidate(m) {
+      for (var i = 0; i < ordered.length; i++) {
+        if (!used[ordered[i].q.id] && ordered[i].modeMap[m]) return true;
+      }
+      return false;
     }
-    return {
-      combo: spread(combo, COMBO_NEED),
-      time: spread(time, TIME_NEED),
-      pop: spread(pop, POP_NEED)
-    };
+
+    function pickOne(m) {
+      for (var i = 0; i < ordered.length; i++) {
+        var it = ordered[i];
+        if (!used[it.q.id] && it.modeMap[m]) {
+          used[it.q.id] = true;
+          modeLists[m].push(it.q);
+          totalAssigned++;
+          return true;
+        }
+      }
+      return false;
+    }
+
+    function fillRoundRobin(modesArr, capPerMode) {
+      var progress = true;
+      while (progress) {
+        progress = false;
+        for (var mi = 0; mi < modesArr.length; mi++) {
+          var m = modesArr[mi];
+          if (modeLists[m].length < capPerMode && pickOne(m)) {
+            progress = true;
+          }
+        }
+      }
+    }
+
+    var baseCap = PER_MODE * W;
+    // 1. Karma bacakları: yalnız karma uygun sorularla (tekrar yok)
+    var comboOrder = shuffle(COMBO_LIST, rng);
+    fillRoundRobin(comboOrder, baseCap);
+
+    // 2. Temel zaman ve pay bacakları
+    fillRoundRobin(TIME_LIST, baseCap);
+    fillRoundRobin(POP_LIST, baseCap);
+
+    // 3. Karma açığı (veya diğer açıklar): tekrar yerine kalan uygun sorularla zaman/pay bacaklarına doldur
+    var targetTotal = Math.min(ROUTE_PER_DAY * W, ordered.length);
+    while (totalAssigned < targetTotal) {
+      var bestMode = null;
+      var bestLen = Infinity;
+      for (var fi = 0; fi < FILL_LIST.length; fi++) {
+        var fm = FILL_LIST[fi];
+        if (modeLists[fm].length < bestLen && hasCandidate(fm)) {
+          bestLen = modeLists[fm].length;
+          bestMode = fm;
+        }
+      }
+      if (!bestMode) {
+        for (var ci = 0; ci < comboOrder.length; ci++) {
+          var cm = comboOrder[ci];
+          if (modeLists[cm].length < bestLen && hasCandidate(cm)) {
+            bestLen = modeLists[cm].length;
+            bestMode = cm;
+          }
+        }
+      }
+      if (!bestMode || !pickOne(bestMode)) break;
+    }
+
+    // 4. Günlere dengeli dağıt (her gün eşit toplam soru ve mod başına dengeli dağılım)
+    var days = [];
+    for (var d = 0; d < W; d++) {
+      var dl = {};
+      for (var ri = 0; ri < ROUTE.length; ri++) dl[ROUTE[ri]] = [];
+      days.push({ legs: dl, total: 0 });
+    }
+    for (var r2 = 0; r2 < ROUTE.length; r2++) {
+      var modeId = ROUTE[r2];
+      var mList = shuffle(modeLists[modeId], rng);
+      for (var qi = 0; qi < mList.length; qi++) {
+        var bestDay = 0;
+        for (var di = 1; di < W; di++) {
+          var curM = days[di].legs[modeId].length;
+          var bestM = days[bestDay].legs[modeId].length;
+          if (curM < bestM || (curM === bestM && days[di].total < days[bestDay].total)) {
+            bestDay = di;
+          }
+        }
+        days[bestDay].legs[modeId].push(mList[qi]);
+        days[bestDay].total++;
+      }
+    }
+
+    return days;
   }
 
   function getDailyRoute(dayKey, questions) {
@@ -415,33 +526,56 @@
     var base = { dayKey: dayKey, epochDay: epochDay, dayNumber: dayNumber, cycle: 0, cycleDays: 0, order: ROUTE.slice(), legs: legs };
     if (n === 0) return base;
 
-    var tList = [], pList = [], bList = [];
+    var eligible = [];
+    var cCount = 0, tOnly = 0, pOnly = 0, tpCount = 0;
     for (var i = 0; i < n; i++) {
-      var ax = axisOf(qs[i]);
-      if (ax === 'N') continue; // hiçbir moda uygun değil
-      if (ax === 'T') tList.push(qs[i]);
-      else if (ax === 'P') pList.push(qs[i]);
-      else bList.push(qs[i]);
+      var mList = modesOf(qs[i]);
+      if (!mList.length) continue;
+      var mMap = Object.create(null);
+      var hasC = false, hasT = false, hasP = false;
+      for (var mi = 0; mi < mList.length; mi++) {
+        var mid = mList[mi];
+        mMap[mid] = true;
+        if (mid === 'klasik' || mid === 'gundem' || mid === 'antika' || mid === 'kesif') hasC = true;
+        else if (mid === 'eski' || mid === 'yeni') hasT = true;
+        else if (mid === 'yaygin' || mid === 'nadir') hasP = true;
+      }
+      eligible.push({ q: qs[i], modes: mList, modeMap: mMap });
+      if (hasC) cCount++;
+      else if (hasT && hasP) tpCount++;
+      else if (hasT) tOnly++;
+      else if (hasP) pOnly++;
     }
 
-    var W = computeRouteCycleDays(tList.length, pList.length, bList.length);
+    if (eligible.length === 0) return base;
+
+    var W;
+    if (cCount >= COMBO_NEED) {
+      W = Math.floor(eligible.length / ROUTE_PER_DAY);
+      while (W > 1) {
+        var cLeft = cCount - COMBO_NEED * W;
+        if (cLeft >= 0) {
+          var tNeed = TIME_NEED * W;
+          var pNeed = POP_NEED * W;
+          var flex = tpCount + cLeft;
+          if (tOnly + flex >= tNeed && pOnly + (flex - Math.max(0, tNeed - tOnly)) >= pNeed) break;
+        }
+        W--;
+      }
+      W = Math.max(1, W);
+    } else {
+      W = Math.max(1, Math.floor(eligible.length / ROUTE_PER_DAY));
+    }
+
     var cycle = Math.floor(epochDay / W);
     var part = ((epochDay % W) + W) % W;
-    var plan = buildRoutePlan(cycle, W, tList, pList, bList, qs);
+    var planDays = buildRoutePlan(cycle, W, eligible);
+    var dayLegs = planDays[part].legs;
 
-    var combo = shuffle(plan.combo[part], mulberry32(fnv1a(dayKey + '|combo')));
-    var time = shuffle(plan.time[part], mulberry32(fnv1a(dayKey + '|time')));
-    var pop = shuffle(plan.pop[part], mulberry32(fnv1a(dayKey + '|pop')));
-    var P3 = PER_MODE;
-
-    legs.gundem = combo.slice(0, P3);
-    legs.kesif = combo.slice(P3, P3 * 2);
-    legs.antika = combo.slice(P3 * 2, P3 * 3);
-    legs.klasik = combo.slice(P3 * 3, P3 * 4);
-    legs.yeni = time.slice(0, P3);
-    legs.eski = time.slice(P3, P3 * 2);
-    legs.yaygin = pop.slice(0, P3);
-    legs.nadir = pop.slice(P3, P3 * 2);
+    for (var ri = 0; ri < ROUTE.length; ri++) {
+      var rm = ROUTE[ri];
+      legs[rm] = shuffle(dayLegs[rm], mulberry32(fnv1a(dayKey + '|' + rm)));
+    }
 
     base.cycle = cycle;
     base.cycleDays = W;
@@ -453,6 +587,7 @@
     mulberry32: mulberry32,
     shuffle: shuffle,
     axisOf: axisOf,
+    modesOf: modesOf,
     computeCycleDays: computeCycleDays,
     dayKeyToEpochDay: dayKeyToEpochDay,
     epochDayToDayKey: epochDayToDayKey,
