@@ -504,3 +504,24 @@ body.paper .pu-scene { display: none; }
   .paper .scr--menu .nav .lnk { padding: 3px 8px; font-size: 12.5px; }
 }
 @media (min-width: 901px) and (max-width: 1059px) { .paper .scr--menu .plogo span { font-size: 32px; } }
+
+/* ---------- PC büyütme: sonuç kartı + puan bileti + mod etiketi aynı oranda (2026-11-29) ----------
+ * Kart, raptiye, yırtık kenar ve clip-path'ler birlikte ölçeklensin diye tek tek font yerine `zoom` kademesi.
+ * 1100+ genişlikte kedi sola (0.2vw) park eder, kart sağa yaslanır; kademe kediye çarpmayacak şekilde seçildi.
+ * Yükseklik koşulu: kısa pencerede bir alt kademeye düşer, kart kaydırmasız sığar. Mobil/dar kurallar aynen. */
+@media (min-width: 1100px) and (min-height: 640px) {
+  .paper .qmain[data-sub="result"] .qbody, .paper .qstats, .paper .modechip { zoom: 1.1; }
+  .paper .qmain[data-sub="result"], .paper .qmain.res-compact[data-sub="result"] { padding-top: 8px; padding-bottom: 8px; }
+}
+@media (min-width: 1280px) and (min-height: 700px) {
+  .paper .qmain[data-sub="result"] .qbody, .paper .qstats, .paper .modechip { zoom: 1.2; }
+}
+@media (min-width: 1280px) and (min-height: 800px) {
+  .paper .qmain[data-sub="result"] .qbody, .paper .qstats, .paper .modechip { zoom: 1.3; }
+}
+@media (min-width: 1600px) and (min-height: 900px) {
+  .paper .qmain[data-sub="result"] .qbody, .paper .qstats, .paper .modechip { zoom: 1.45; }
+}
+@media (min-width: 2200px) and (min-height: 1200px) {
+  .paper .qmain[data-sub="result"] .qbody, .paper .qstats, .paper .modechip { zoom: 1.6; }
+}
