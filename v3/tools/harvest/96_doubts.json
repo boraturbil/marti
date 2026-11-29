@@ -1,0 +1,141 @@
+{
+ "manual": {},
+ "auto": {
+  "ist_ilce_01": [
+   {
+    "answer": "Tuzla",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Kartal",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   }
+  ],
+  "ulke_01": [
+   {
+    "answer": "Türkiye",
+    "reason": "tr: dominance cap, 9.2x the runner-up, capped at 3x"
+   }
+  ],
+  "baskent_01": [
+   {
+    "answer": "Ottawa",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Canberra",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Yeni Delhi",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Ankara",
+    "reason": "tr: dominance cap, 31.6x the runner-up, capped at 3x"
+   }
+  ],
+  "kahvaltilik_01": [
+   {
+    "answer": "bal-kaymak",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "tahin-pekmez",
+    "reason": "tr: entity \"Tahini & Molasses [Food]\" may be a different sense, check"
+   }
+  ],
+  "tatli_01": [
+   {
+    "answer": "Bupyeon",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Tatlı",
+    "reason": "tr: label equals the category word, its interest is the whole category; unranked"
+   }
+  ],
+  "hayvan_01": [
+   {
+    "answer": "Güney örümcek maymunu",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Babun",
+    "reason": "tr: entity \"Huntsman spider [Animal]\" may be a different sense, check"
+   }
+  ],
+  "meslek_01": [
+   {
+    "answer": "pratisyen hekimlik",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Elektrikçi",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "gazeteci",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "futbolcu",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "siyasetçi",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "bilim insanı",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   }
+  ],
+  "spor_dali_01": [
+   {
+    "answer": "sanat",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Bilardo",
+    "reason": "tr: entity \"Cue sports [Sports]\" may be a different sense, check"
+   },
+   {
+    "answer": "taekwondo",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "güreş",
+    "reason": "tr: entity \"Professional wrestling [Sports]\" may be a different sense, check"
+   }
+  ],
+  "turk_markasi_01": [
+   {
+    "answer": "ASELSAN",
+    "reason": "tr: entity \"Aselsan [Arms manufacturers company]\" may be a different sense, check"
+   },
+   {
+    "answer": "TUSAŞ",
+    "reason": "tr: entity \"Turkish Aerospace Industries [Aerospace and defense company]\" may be a different sense, check"
+   }
+  ],
+  "nehir_01": [
+   {
+    "answer": "Amazon",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Ren",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Amazon",
+    "reason": "global: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Ren",
+    "reason": "global: no topic entity of the pool type, unranked (raw term not used)"
+   }
+  ]
+ }
+}

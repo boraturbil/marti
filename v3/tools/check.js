@@ -129,8 +129,8 @@ function main() {
     }
 
     const questions = globalThis.PUSULLA_QUESTIONS || [];
-    if (args.demo && questions.length !== 42) {
-      err(`--demo: q_demo.js 42 soru icermeli (mevcut: ${questions.length})`);
+    if (args.demo && questions.length !== 39) {
+      err(`--demo: q_demo.js 39 soru (bm_genel_sekreter, uzay_sondasi, gunes_uydu 2026-11-29 kaldirildi) icermeli (mevcut: ${questions.length})`);
     }
 
     const seenIds = new Set();
@@ -206,8 +206,11 @@ function main() {
 
       // Share kontrolu
       if (q.share) {
-        if (q.share.estimated !== true) {
-          err(`Soru ${q.id}: share.estimated === true olmali`);
+        if (q.share.estimated !== true && q.share.real !== true) {
+          err(`Soru ${q.id}: share.real === true (veya eski estimated === true) olmali`);
+        }
+        if (q.share.real === true && q.share.list && q.share.list.filter((it) => (Array.isArray(it) ? it[1] : it.share) > 0).length < 5) {
+          err(`Soru ${q.id}: share.list en az 5 pozitif gercek pay icermeli`);
         }
         const list = Array.isArray(q.share.list) ? q.share.list : [];
         const rowKeys = new Set(rows.map((r) => matcher.normFold(r.label)));

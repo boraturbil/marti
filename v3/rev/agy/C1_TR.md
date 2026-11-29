@@ -1,0 +1,4 @@
+# C1_TR — completeness pass
+Follow v3/rev/agy/C_COMMON.md exactly. YOUR ID: C1_TR
+YOUR POOL FILES (v3/data/pool/): turk_universitesi.js, tr_il.js, ist_muze.js, antik_kent_tr.js, milli_park_tr.js
+Notes: turk_universitesi: ALL Turkish universities (state + foundation, YÖK list https://www.yok.gov.tr/universiteler/universitelerimiz , ~208) incl. Bahçeşehir (BAU), Demokrasi; aliases short name, abbreviations (ODTÜ/METU, İTÜ, YTÜ, KTÜ, DEÜ, BAU, İÜ, AÜ...), ASCII; year = founding per YÖK/Wikipedia (time modes are off for this question). tr_il: verify 81 + aliases (plates not needed). ist_muze: broaden common museums. milli_park_tr: all national parks (DKMP list, ~49+). antik_kent_tr: broaden common ancient cities in Türkiye. Another worker adds a modesOff line to milli_park_tr.js/ist_muze.js/turk_universitesi.js — if present keep it; if absent do not add.
