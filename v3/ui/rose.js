@@ -115,6 +115,15 @@
       s.push('<path class="hit" tabindex="0" role="button" data-id="' + d.id + '" aria-label="' + d.name + (d.main ? ' modu' : ' — karma mod') + '" d="M' + f(o0) + ' A' + r1 + ' ' + r1 + ' 0 0 1 ' + f(o1) + ' L' + f(i1) + ' A' + r0 + ' ' + r0 + ' 0 0 0 ' + f(i0) + 'Z"/>');
     });
     s.push('<circle class="hit hit--center" tabindex="0" role="button" data-id="rota" aria-label="Günün rotası" cx="' + CX + '" cy="' + CY + '" r="21"/></svg>');
+    if (global.PUSULLA.paper) {
+      s[s.length - 1] = s[s.length - 1].replace('</svg>', '');
+      s.push('<g class="rose-needle" pointer-events="none" style="transform-origin:' + CX + 'px ' + CY + 'px"><path class="nn" d="M' + CX + ' ' + (CY - 31) + 'l5 14h-10z"/></g>');
+      DIRS.forEach(function (d) {
+        var q = pol((22 + RO + 26) / 2, d.ang);
+        s.push('<text class="rose-lbl' + (d.main ? ' main' : '') + '" data-id="' + d.id + '" x="' + (CX + q[0]).toFixed(1) + '" y="' + (CY + q[1]).toFixed(1) + '">' + d.name + '</text>');
+      });
+      s.push('<text class="rose-lbl center" x="' + CX + '" y="' + CY + '">Rota</text></svg>');
+    }
     wrap.insertAdjacentHTML('beforeend', s.join(''));
     container.appendChild(wrap);
 
@@ -269,7 +278,20 @@
   }
 
   /* ---------- soru ekranı rozeti ---------- */
+  function paperBadge(container) {
+    var d0 = doc.createElement('span');
+    d0.innerHTML = '<svg class="rose-badge" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f6ead2" stroke="#bfa274"/><circle cx="12" cy="12" r="7.6" fill="none" stroke="#3d2b4a" stroke-width=".7" stroke-dasharray="1.2 2.8"/><g class="bn"><path d="M12 2.6l3 9.4h-6z" fill="#c8363c"/><path d="M12 21.4l-3-9.4h6z" fill="#3d2b4a"/></g><circle cx="12" cy="12" r="1.7" fill="#e8a526"/></svg>';
+    var svg = d0.firstChild, needle = svg.querySelector('.bn'), mode = null;
+    needle.style.transformOrigin = '12px 12px';
+    needle.style.transition = 'transform .4s cubic-bezier(.3,1.5,.5,1)';
+    container.appendChild(svg);
+    function set(id) { mode = id; needle.style.transform = 'rotate(' + (byId[id] ? byId[id].ang : 30) + 'deg)'; }
+    set(null);
+    return { el: svg, setMode: set, setFocus: set, setProgress: function () {}, focusEl: function () {}, current: function () { return mode; } };
+  }
+
   function createBadge(container) {
+    if (global.PUSULLA.paper) return paperBadge(container);
     var cv = doc.createElement('canvas');
     cv.width = 24; cv.height = 24;
     cv.className = 'rose-badge';

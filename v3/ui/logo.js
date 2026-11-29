@@ -5,7 +5,18 @@
   if (!ui) return;
   var LW = 132, LH = 40;
 
+  function paperLogo(container) {
+    var d = global.document, el = d.createElement('div');
+    el.className = 'plogo'; el.setAttribute('role', 'img'); el.setAttribute('aria-label', 'Pusulla');
+    'Pusulla'.split('').forEach(function (ch, i) {
+      var s = d.createElement('span'); s.textContent = ch; s.setAttribute('aria-hidden', 'true'); s.style.setProperty('--i', i); el.appendChild(s);
+    });
+    container.appendChild(el);
+    return el;
+  }
+
   function create(container) {
+    if (global.PUSULLA.paper) return paperLogo(container);
     var cv = global.document.createElement('canvas');
     cv.width = LW; cv.height = LH;
     cv.className = 'logo';

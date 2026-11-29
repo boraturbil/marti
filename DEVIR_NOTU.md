@@ -108,3 +108,13 @@ Opus kontrol/plan (alt ajan) → agy hydrogen/argon uygular (dosya sahipliğine 
 - **Bekleyen:** kullanıcı kedi A/B seçecek -> prompt (b) yürüme/düşünme/sevinme/omuz silkme kareleri. Sonra L0 yerleşim kodu (plan görev listesi).
 - Başlık çözümleme artık SPARQL (400 QID/istek) ile `81_dump_pv.js titles`.
 - (11-29) **Kullanıcı kedi A'yı seçti** (job 0cce57c2-933b-4a84-8fb4-b92786c639a2). Animasyon sayfaları üretildi: `v3/shots/ai_bg/diorama/v2/anim/` (walk1, walk2, think, happy, shrug, idle; şeffaf). `v3/tools/paper/slice.js` ile hizalı şeritler `anim/frames/*.png+json`; yürümede walk2 kullanıldı (boy sapması %0,9; walk1 %5,9). Her sayfanın ölçeği farklı: oyunda ayakta boyuna göre normalize et. Önizleme `anim/kedi_onizleme.mp4` (kullanıcı onayı bekliyor). Henüz oyuna bağlı değil; sıradaki L0 yerleşim + sahne/karakter kodu.
+
+## 2026-11-29 — v3 tamamen kağıt diorama stiline geçti (dal `entegrasyon`)
+- Yeni: `v3/paper.css`, `v3/scenes/diorama.js` (levha + kağıt bulut/kuş/vapur/duman/yıldız + kedi A kare animasyonu), `v3/ui/paperfx.js` (buruşuk top soru, atma/yırtma, konfeti), `v3/assets/paper/`, Baloo 2, `v3/tools/gen_audio.js`.
+- Sesler: ElevenLabs ile 22 efekt (5'i kağıt) + 3 müzik üretildi; eski 8-bit sesler git geçmişinde. Kulakla kontrol edilmedi.
+- Kağıt logo, pusula, rozet; `?bg=pixel` eski piksel görünümü açar (eski logo/pusula dahil, ses yeni kalır).
+- `game.js`: süre, kağıt top animasyonu kadar (~1,35 sn) geç başlar; hareket azaltma açıksa ve testlerde gecikme yok.
+- 6 levha var (bogaz, gobeklitepe, misir, roma, cumhuriyet, uzay); yakın dönemler eşlendi, geri kalan sahneler Boğaz'a düşer. Eksik dönemler için yeni levha üretilecek.
+- Test: v2 868/868, match 22/22, score 9/9, game_smoke 9/9, `check.js --demo` eski 2 boyut hatası. Tarayıcıda 1280x800 ve 375x812: menü, soru, sonuç, özet, istatistik; konsol hatası yok. Kısa ekran/klavye açık hali ve üst pencereler denenmedi.
+- Sunucu notu: 5175 doluysa `serve` rastgele port açıyor (preview_logs'tan bakılır).
+- Wikipedia dökümü süzülüyor (`D:\wiki_dumps\process.sh`, log `part/*.log`, ilk dosyalarda bad=0). Bitince: `cd v3; PVWORK=D:/wiki_dumps node tools/harvest/81_dump_pv.js build`, sonra `node tools/harvest/85_share_emit.js` (yalnız önizleme, `--apply` YAPMA).

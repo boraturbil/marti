@@ -5,7 +5,8 @@
   var P = (window.PUSULLA = window.PUSULLA || {});
   var DIR = 'sound/';
   var SFX = ['ui_hover', 'ui_click', 'mode_select', 'tam', 'cokyakin', 'yakin', 'uzak', 'invalid', 'none',
-    'pass', 'timeout', 'warn', 'streak', 'round_end', 'day_complete', 'era_change', 'confirm'];
+    'pass', 'timeout', 'warn', 'streak', 'round_end', 'day_complete', 'era_change', 'confirm',
+    'paper_throw', 'paper_bounce', 'paper_unfold', 'paper_crumple', 'paper_tear'];
   var MUSIC = ['muzik_menu', 'muzik_soru', 'muzik_gerilim'];
   var SFX_VOL = 0.8, MUSIC_VOL = 0.55;
 
@@ -92,6 +93,7 @@
     } catch (e) {}
   }
   P.sound = {
+    play: function (name, gap) { sfx(name, gap); },
     setEnabled: function (b) { cfg.on = !!b; save(); applyEnabled(); },
     isEnabled: function () { return cfg.on; },
     setVolume: function (v) { cfg.vol = Math.min(1, Math.max(0, +v || 0)); save(); if (cur) cur.volume = cfg.vol * MUSIC_VOL * (cur._lv == null ? 1 : cur._lv); },

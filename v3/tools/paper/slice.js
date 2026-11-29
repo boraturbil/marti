@@ -51,5 +51,5 @@ for (let p = 0; p < W * H; p++) {
 fs.mkdirSync(outDir, { recursive: true });
 execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${fw * n}x${fh}`, '-i', '-', '-frames:v', '1', path.join(outDir, name + '.png')], { input: out });
 const heights = frames.map(f => f.m.y1 - f.m.y0);
-fs.writeFileSync(path.join(outDir, name + '.json'), JSON.stringify({ n, w: fw, h: fh, heights }));
+fs.writeFileSync(path.join(outDir, name + '.json'), JSON.stringify({ n, w: fw, h: fh, ax: left, gy: up, heights }));
 console.log(name, `${n} frames ${fw}x${fh}`, 'height spread %', (100 * (Math.max(...heights) - Math.min(...heights)) / Math.max(...heights)).toFixed(1));

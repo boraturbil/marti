@@ -1,0 +1,2 @@
+- 2026-11-29 | ElevenLabs sound-generation + music | Pusulla kağıt stil: 22 SFX (bildirilen karakter maliyeti toplam 282) + 3 müzik (48+48+20 sn, maliyet başlıkta dönmedi) | v3/sound, kopyası uzun_video/ses_kutuphane (pusulla_kagit_*)
+- 2026-11-29 | Higgsfield gpt_image_2_6 | diorama arka plan levhaları, kedi A/B ve animasyon kare sayfaları | v3/shots/ai_bg/diorama

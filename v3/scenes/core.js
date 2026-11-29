@@ -478,7 +478,12 @@
     doc.addEventListener('visibilitychange', function () { if (doc.hidden) stop(); else { if (!G.W) resize(); start(); } });
   }
 
+  function state() {
+    return { id: cur, dir: walk ? walk.dir : walkDir, walk: walk ? { from: walk.fromId, to: walk.toId, dir: walk.dir, p: (now() - walk.t0) / (walk.dur * 1000) } : null };
+  }
+
   P.scene = {
+    state: state,
     name: 'pusulla-sahne',
     mount: mount,
     setScene: setScene,

@@ -306,7 +306,7 @@
     else if (ui.parts.charts && typeof ui.parts.charts.render === 'function') ui.parts.charts.render(els.chart, d);
     els.main.classList.toggle('res-compact', !!tlist);
     var last = st.index + 1 >= st.total;
-    var nextBtn = h('button', { class: 'btn btn-primary', type: 'button', onclick: function () { U.act('next'); } }, [last ? 'TURU BİTİR' : 'SONRAKİ', U.kbd('↵')]);
+    var nextBtn = h('button', { class: 'btn btn-primary', type: 'button', onclick: function () { U.act('next'); } }, [global.PUSULLA.paper ? (last ? 'Turu bitir' : 'Sonraki') : (last ? 'TURU BİTİR' : 'SONRAKİ'), U.kbd('↵')]);
     // havuz boyutu yalnız grafik/katman başlığındaki alt yazıda geçer (burada tekrar yok)
     R.appendChild(h('div', { class: 'res-acts' }, [nextBtn]));
     topR.appendChild(body);
@@ -322,7 +322,7 @@
   /* ---------- menüden rozete uçuş ---------- */
   function fly() {
     var menu = ui.parts.menu && ui.parts.menu.roseEl && ui.parts.menu.roseEl();
-    if (!menu || U.reducedMotion()) return;
+    if (!menu || U.reducedMotion() || global.PUSULLA.paper) return; // kagit stilde gecisi kagit top yapar
     var from = menu.getBoundingClientRect(), to = els.badgeWrap.getBoundingClientRect();
     if (!from.width || !to.width) return;
     var clone;

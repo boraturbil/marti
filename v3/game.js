@@ -950,7 +950,9 @@
     state.triedInputs = Object.create(null);
     state.hasNoneThisQuestion = false;
     state.locked = false;
-    state.deadline = deadlineMs || (Date.now() + getConfig('ROUND_SECONDS', 30) * 1000);
+    // kagit top animasyonu surerken sure baslamaz (timerTick fazlayi ROUND_SECONDS'a kirpar)
+    var introMs = (P.paperfx && !P.paperfx.isReduced()) ? P.paperfx.INTRO_MS : 0;
+    state.deadline = deadlineMs || (Date.now() + introMs + getConfig('ROUND_SECONDS', 30) * 1000);
 
     // Karma modda her soru icin bir alt-mod belirle
     if (state.modeId === 'karma') {
