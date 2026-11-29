@@ -274,7 +274,7 @@
           mixT = Math.max(0, Math.min(1, (ease(p) - 0.35) / 0.3));
         }
         roadOffset -= walk.dir * 40 * dt;
-        if (walk.stroll) layers[front].s_off = -walk.dir * 0.5 * ease(p);
+        if (walk.stroll) layers[front].s_off = walk.dir * 0.5 * ease(p);
       }
     } else {
       lastWalkTs = 0;
@@ -479,7 +479,7 @@
   }
 
   function state() {
-    return { id: cur, dir: walk ? walk.dir : walkDir, walk: walk ? { from: walk.fromId, to: walk.toId, dir: walk.dir, p: (now() - walk.t0) / (walk.dur * 1000), dur: walk.dur, stroll: !!walk.stroll } : null };
+    return { id: cur, dir: walk ? walk.dir : walkDir, walk: walk ? { from: walk.fromId, to: walk.toId, dir: walk.dir, p: (now() - walk.t0) / (walk.dur * 1000), dur: walk.dur, t0: walk.t0, stroll: !!walk.stroll } : null };
   }
 
   P.scene = {

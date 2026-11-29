@@ -207,18 +207,25 @@
     c.globalAlpha = 1;
   }
   var OUT_MS = 520, IN_MS = 1000;
-  function drawSky(now, theme, t) {
+  function drawSky(now, theme, t, oldDx, curDx) {
     if (!sky.cur) { sky.cur = makeSet(theme); sky.t0 = now - OUT_MS; }
     else if (sky.cur.theme !== theme) { sky.old = sky.cur; sky.cur = makeSet(theme); sky.t0 = now; }
     var c = el.ctx, dt = reduced ? 1e9 : now - sky.t0;
     c.setTransform(dpr, 0, 0, dpr, 0, 0);
     c.clearRect(0, 0, vw, vh);
     if (sky.old) {
-      if (dt < OUT_MS) drawSet(c, sky.old, geom(sky.old.id), t, dt / OUT_MS, true);
-      else sky.old = null;
+      if (dt < OUT_MS) {
+        c.save(); c.translate(oldDx || 0, 0);
+        drawSet(c, sky.old, geom(sky.old.id), t, dt / OUT_MS, true);
+        c.restore();
+      } else sky.old = null;
     }
     // yenisi, eskisi büyük ölçüde gittikten sonra girer
-    if (dt > OUT_MS * 0.75) drawSet(c, sky.cur, geom(sky.cur.id), t, Math.min(1, (dt - OUT_MS * 0.75) / IN_MS), false);
+    if (dt > OUT_MS * 0.75) {
+      c.save(); c.translate(curDx || 0, 0);
+      drawSet(c, sky.cur, geom(sky.cur.id), t, Math.min(1, (dt - OUT_MS * 0.75) / IN_MS), false);
+      c.restore();
+    }
   }
 
   /* ---------- kedi (tuvale çizilir: kare/animasyon değişirken asla boş kalmaz) ---------- */
@@ -259,36 +266,60 @@
     }
     return ['idle', blink(now)];
   }
+  function walkDirection(w, want, x) {
+    if (w) return w.dir < 0 ? -1 : 1;
+    return want < x ? -1 : 1;
+  }
   /* Yürüyüş TEK oturumdur: kenara kayma ile dönem geçişi birleşir, aynı anda başlar-biter;
    * kedi bir kez yürür, bir kez durur. Yön oturum boyunca değişmez. */
-  function updateCat(now, dt, w, g) {
-    var want = (phase === 'result' && vw >= 1100) ? 0.2 : 0.5;
+  function updateCat(now, dt, w, g, want, dir) {
     if (reduced) {
       cat.x = want; cat.walk = null;
       drawCat(react === 'happy' ? 'happy' : react ? 'shrug' : 'idle', react ? 2 : 0, g, vw * cat.x, 1);
       return;
     }
-    var era = w ? Math.max(0, (1 - w.p) * w.dur * 1000) : 0; // süren dönem geçişinin kalanı
-    var o = cat.walk, far = Math.abs(want - cat.x) > 0.025;
-    var retarget = o && (o.x1 !== want || era > o.t0 + o.dur - now + 80);
-    if (retarget || (!o && (far || era > 250))) {
-      var slide = far ? 650 + Math.abs(want - cat.x) * 1800 : 0;
-      var dir = far ? (want < cat.x ? -1 : 1) : (o ? o.dir : (w.dir < 0 ? -1 : 1));
-      var dur = Math.max(slide, era, o && !far ? o.t0 + o.dur - now : 0, 1);
-      o = cat.walk = { t0: now, dur: dur, x0: cat.x, x1: want, dir: dir, flow: !!retarget };
-    }
     var moving = false;
-    if (o) {
-      var u = Math.min(1, (now - o.t0) / o.dur);
-      // yürürken yeniden hedeflenirse yeniden hızlanma beklemesi olmasın
-      var e = o.flow ? 1 - (1 - u) * (1 - u) : u * u * (3 - 2 * u);
-      cat.x = o.x0 + (o.x1 - o.x0) * e;
-      if (u >= 1) { cat.x = o.x1; cat.walk = null; if (react) reactT0 = now; }
-      else moving = true;
-    } else cat.x = want;
-    var target = moving ? o.dir : 1; // dururken sağa bakar
-    cat.face += Math.max(-dt * 9, Math.min(dt * 9, target - cat.face));
-    if (moving) cat.clock += dt * 10; else cat.clock = 0;
+    if (w && w.p < 1) {
+      if (!cat.walk || cat.walk.wT0 !== w.t0) {
+        cat.walk = { wT0: w.t0, x0: cat.x, x1: want, p0: 0 };
+      } else if (cat.walk.x1 !== want) {
+        cat.walk.x0 = cat.x;
+        cat.walk.x1 = want;
+        cat.walk.p0 = w.p;
+      }
+      var p0 = cat.walk.p0 || 0;
+      var u = p0 < 1 ? Math.max(0, Math.min(1, (w.p - p0) / (1 - p0))) : 1;
+      var e = u * u * (3 - 2 * u);
+      cat.x = cat.walk.x0 + (cat.walk.x1 - cat.walk.x0) * e;
+      moving = true;
+      cat.face = dir;
+    } else {
+      if (cat.walk && cat.walk.wT0 !== undefined) {
+        cat.x = want;
+        cat.walk = null;
+        if (react) reactT0 = now;
+      }
+      var far = Math.abs(want - cat.x) > 0.025;
+      if (far && (!cat.walk || cat.walk.x1 !== want)) {
+        var slide = 650 + Math.abs(want - cat.x) * 1800;
+        cat.walk = { t0: now, dur: slide, x0: cat.x, x1: want, dir: dir };
+      }
+      if (cat.walk) {
+        var u2 = Math.min(1, (now - cat.walk.t0) / cat.walk.dur);
+        var e2 = u2 * u2 * (3 - 2 * u2);
+        cat.x = cat.walk.x0 + (cat.walk.x1 - cat.walk.x0) * e2;
+        if (u2 >= 1) { cat.x = cat.walk.x1; cat.walk = null; if (react) reactT0 = now; }
+        else { moving = true; cat.face = cat.walk.dir; }
+      } else {
+        cat.x = want;
+      }
+    }
+    if (!moving) {
+      cat.face += Math.max(-dt * 9, Math.min(dt * 9, 1 - cat.face)); // dururken sağa bakar
+      cat.clock = 0;
+    } else {
+      cat.clock += dt * 10;
+    }
     var pose = catPose(now, moving);
     drawCat(pose[0], pose[1], g, vw * cat.x, cat.face);
   }
@@ -297,17 +328,24 @@
     var s = P.scene.state(), t = reduced ? 20 : now / 1000;
     phase = (doc.body.dataset && doc.body.dataset.phase) || '';
     var w = (s.walk && !s.walk.stroll) ? s.walk : null, id = plateId(s.id), g;
+    var want = (phase === 'result' && vw >= 1100) ? 0.2 : 0.5;
+    var dir = walkDirection(w, want, cat.x);
+    var oldDx = 0, curDx = 0;
     if (w && !reduced) {
       var p = Math.max(0, Math.min(1, w.p)), e = p * p * (3 - 2 * p);
-      var from = plateId(w.from), to = plateId(w.to), dir = w.dir;
+      var from = plateId(w.from), to = plateId(w.to);
       if (from !== to) {
-        place(0, from, -dir * e * vw * 0.12);
-        place(1, to, dir * (1 - e) * vw * 1.12);
+        oldDx = -dir * e * vw * 0.12;
+        var inDx = dir * (1 - e) * vw * 1.12;
+        curDx = p < 0.5 ? oldDx : inDx;
+        place(0, from, oldDx);
+        place(1, to, inDx);
         el.plates[1].style.display = 'block';
         el.plates[1].classList.toggle('from-left', dir < 0);
         g = geom(e < 0.5 ? from : to);
       } else {
-        g = place(0, from, -dir * Math.sin(p * Math.PI) * vw * 0.025);
+        oldDx = curDx = -dir * Math.sin(p * Math.PI) * vw * 0.025;
+        g = place(0, from, oldDx);
         el.plates[1].style.display = 'none';
       }
     } else {
@@ -315,11 +353,11 @@
       el.plates[1].style.display = 'none';
     }
     // gök kadrosu levhayla birlikte değişir: yeni araçlar eski zeminde görünmesin
-    drawSky(now, (w && !reduced) ? (w.p < 0.5 ? w.from : w.to) : s.id, t);
+    drawSky(now, (w && !reduced) ? (w.p < 0.5 ? w.from : w.to) : s.id, t, oldDx, curDx);
     var inGame = phase === 'question' || phase === 'result';
     el.cat.style.display = el.shade.style.display = inGame ? 'block' : 'none';
     var dt = Math.max(0, Math.min(0.05, (now - lastT) / 1000));
-    if (inGame) updateCat(now, dt, w, g);
+    if (inGame) updateCat(now, dt, w, g, want, dir);
     else { cat.x = 0.5; cat.face = 1; cat.walk = null; }
     lastT = now;
   }
