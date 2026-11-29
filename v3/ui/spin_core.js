@@ -143,7 +143,7 @@
           dd = hvPend; hvPend = 0;
           hovering = true; hvStart = tMs;
         }
-        if (hvStart && tMs - hvStart > HOVER_WINDOW) { resetRun(); hvStart = tMs; }
+        if (HOVER_TURNS > 0 && hvStart && tMs - hvStart > HOVER_WINDOW) { resetRun(); hvStart = tMs; }
         applySpin(dd, out);
         applyNet(dd, out);
         if (HOVER_TURNS > 0 && combo >= HOVER_TURNS && !launched) { launched = true; out.push({ type: 'launch' }); }
