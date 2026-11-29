@@ -527,6 +527,57 @@ test('scoreAnswer bestList sırası: points desc, rankAll asc, sl desc', functio
   assert.strictEqual(ans2.best[1].label, 'R2', 'sayısal rankAll null (sabit) satırdan önce');
 });
 
+// 7. Gizli satır (f & 16): best/dots/TAM dışında; cevabı her modda sabit ZAYIF, pinned, mesajsız
+test('Gizli satır: sıralamada yok, cevabı ZAYIF pinned', function () {
+  var names = ['R1', 'R2', 'R3', 'R4', 'R5', 'R6', 'R7', 'R8'];
+  var rows7 = names.map(function (n, i) { return [n, [], 2000 + i, '', 10, 0]; });
+  rows7.push(['Gizli', [], 1900, '', 10, 16]);
+  var list7 = names.map(function (n, i) { return [n, 100 - i * 10]; }).concat([['Gizli', 5000]]);
+  var q7 = mkQ(list7);
+  var pool7 = mkPool(rows7);
+  ALL_MODES.forEach(function (modeId) {
+    var all7 = engine.scoreAllRows(modeId, q7, pool7);
+    var g = all7.results[8];
+    assert.strictEqual(g.row.label, 'Gizli');
+    assert.strictEqual(g.tierId, 'zayif', modeId + ' gizli satır ZAYIF');
+    assert.strictEqual(g.pinned, true, modeId + ' gizli satır pinned');
+    assert.ok(!all7.results.some(function (r) { return r.obscure && r.tierId === 'tam'; }), modeId + ' gizli TAM olmaz');
+    var ans = engine.scoreAnswer({ modeId: modeId, question: q7, pool: pool7, rowIndex: 8 });
+    assert.strictEqual(ans.tierId, 'zayif', modeId + ' oyuncu gizli satırı: ZAYIF');
+    assert.strictEqual(ans.points, 10);
+    assert.strictEqual(ans.pinned, true);
+    assert.strictEqual(ans.message, null);
+    assert.ok(ans.best.every(function (b) { return b.label !== 'Gizli'; }), modeId + ' best gizli içermez');
+    assert.ok(ans.dots.every(function (d) { return d.label !== 'Gizli' || d.isPlayer; }), modeId + ' dots gizli içermez');
+  });
+  var ans0 = engine.scoreAnswer({ modeId: 'yaygin', question: q7, pool: pool7, rowIndex: 0 });
+  assert.strictEqual(ans0.dots.length, 8, 'dots yalnız sıralı satırlar');
+  assert.strictEqual(ans0.best.length, 3);
+  assert.strictEqual(ans0.tierId, 'tam', 'R1 yaygın TAM');
+  var tam7 = engine.scoreAllRows('yaygin', q7, pool7).results.filter(function (r) { return r.tierId === 'tam'; });
+  assert.strictEqual(tam7.length, 1);
+  assert.strictEqual(tam7[0].row.label, 'R1');
+});
+
+// 8. Gating: gizli satırlar yıl/pay sayımlarını değiştirmez (kapalı havuzda yılsız gizli satır zamanı bozmaz)
+test('Gating: gizli satır eksen sayımlarını değiştirmez', function () {
+  var base8 = [];
+  var list8 = [];
+  for (var i = 0; i < 12; i++) {
+    base8.push(['Y' + i, [], 2000 + i, '', 10, 0]);
+    list8.push(['Y' + i, 100 - i * 5]);
+  }
+  list8.push(['Gizli', 900]);
+  var q8 = mkQ(list8, { closed: true });
+  var axPlain = engine.axesOf(q8, mkPool(base8, { closed: true }));
+  var withObs = base8.concat([['Gizli', [], 0, '', 10, 16]]);
+  var axObs = engine.axesOf(q8, mkPool(withObs, { closed: true }));
+  assert.deepStrictEqual(axObs, axPlain, 'gizli satır eksenleri değiştirmez');
+  // yearRatio MODE_FIT filtresinden önce hesaplanır: gizli yılsız satır sayılsaydı 12/13 olurdu
+  assert.strictEqual(axObs.yearRatio, 1, 'kapalı havuz: yılsız gizli satır yıl oranını düşürmez');
+  assert.strictEqual(axObs.distinctYears, 12);
+});
+
 console.log('score_test.js: ' + passed + '/' + total + ' test geçti.');
 if (passed !== total) {
   process.exit(1);

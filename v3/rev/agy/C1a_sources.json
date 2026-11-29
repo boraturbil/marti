@@ -1,0 +1,31 @@
+{
+  "worker": "C1a",
+  "pool": "turk_universitesi",
+  "fetched": "2026-11-29",
+  "sources": [
+    {
+      "name": "Türkiye'deki üniversiteler listesi (Turkish Wikipedia)",
+      "url": "https://tr.wikipedia.org/wiki/Türkiye%27deki_üniversiteler_listesi",
+      "used_for": "all official names and founding years of added rows",
+      "status": "fetched in two passes; the page text is ~163k chars; pass 1 and pass 2 counts disagree with the page intro (intro: 129 state / 75 foundation; table: 131 state / 72 foundation in pass 1, 117 state + 3 military + 11 technical in pass 2)"
+    },
+    {
+      "name": "YÖK universiteler listesi",
+      "url": "https://www.yok.gov.tr/universiteler/universitelerimiz",
+      "used_for": "none",
+      "status": "HTTP 404 on fetch; not verified"
+    },
+    {
+      "name": "Web search: YÖK üniversite sayısı 2025-2026 (secondary reports)",
+      "url": "https://www.yok.gov.tr/",
+      "used_for": "count cross-check only: 129 devlet, 75 vakıf, 4 vakıf meslek yüksekokulu (secondary source, not YÖK)",
+      "status": "search summary, no official YÖK list retrieved"
+    }
+  ],
+  "excluded": [
+    "4 vakıf meslek yüksekokulu (Ataşehir Adıgüzel, İstanbul Sağlık ve Sosyal Bilimler, İstanbul Şişli, İzmir Kavram)",
+    "closed institutions (Harp Akademileri, GATA, Anka Teknoloji, Bursa Orhangazi, ... Zirve)",
+    "Sanko and Hasan Kalyoncu: included with null year (listed in source table without a founding year)"
+  ],
+  "year_changes_to_existing_rows": "none; existing rows kept as-is. Wikipedia list shows different years for Sabancı (1996 vs existing 1999) and Gazi (1982 vs existing 1926); not changed, flagged for review"
+}

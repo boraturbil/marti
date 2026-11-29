@@ -106,8 +106,8 @@
     ["kefir",[],null,"m",0,0],
     ["çikolata",[],null,"m",0,0],
     ["margarin",[],null,"m",0,0],
-    ["tuzlu yoğurt",["Hatay tuzlu yoğurdu"],null,"m",0,0],
-    ["sürke",["çökelek salatası"],null,"m",0,0],
+    ["tuzlu yoğurt",["Hatay tuzlu yoğurdu"],null,"m",0,16],
+    ["sürke",["çökelek salatası"],null,"m",0,16],
     ["kızarmış hellim",["peynir kızartması"],null,"m",0,0],
     ["humus",[],null,"m",0,0],
     ["muhammara",[],null,"m",0,0],
@@ -115,7 +115,7 @@
     ["közlenmiş biber",["köz biber"],null,"m",0,0],
     ["sandviç",["kahvaltılık sandviç","soğuk sandviç"],null,"m",0,0],
     ["yulaf lapası",["porridge","yulaf kasesi"],null,"m",0,0],
-    ["chia puding",["çiya pudingi"],null,"m",0,0],
+    ["chia puding",["çiya pudingi"],null,"m",0,16],
     ["pide",["tırnak pide","tahinli pide"],null,"m",0,0],
     ["yufka",[],null,"m",0,0]
   ]

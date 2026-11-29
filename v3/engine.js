@@ -190,8 +190,13 @@
     return shareObj.real === undefined && shareObj.estimated === true;
   }
 
+  // Gizli satır (f & 16): geçerli cevap, ama hiçbir sıralamada, istatistikte, en iyi/örnekte görünmez.
+  function isObscure(row) {
+    return Boolean(row && (row.f & 16));
+  }
+
   function axesOf(q, pool) {
-    var rows = filterPool(pool, q);
+    var rows = filterPool(pool, q).filter(function (r) { return !isObscure(r); });
     var closed = Boolean((q && q.closed !== undefined) ? q.closed : (pool && pool.closed));
     var yearKind = (q && q.yearKind !== undefined) ? q.yearKind : ((pool && pool.yearKind) || null);
 
@@ -597,25 +602,58 @@
     var rows = filterPool(pool, q);
     var shareLookup = buildShareLookup(q);
     var shape = modeShape(modeId);
-    var timeStats = computeTimeStats(rows, q, pool, shape.time || 'eski');
-    var ps = popStats(rows, shareLookup);
+    // Gizli satırlar (f & 16) sıralamaya, istatistiğe ve TAM/dilim seçimine hiç girmez
+    var ranked = [];
+    for (var ri = 0; ri < rows.length; ri++) if (!isObscure(rows[ri])) ranked.push(ri);
+    var rankedRows = ranked.map(function (idx) { return rows[idx]; });
+    var timeStats = computeTimeStats(rankedRows, q, pool, shape.time || 'eski');
+    var ps = popStats(rankedRows, shareLookup);
     var isTime = !shape.pop;
     var isPop = !shape.time;
 
-    var results = new Array(rows.length);
-    for (var i = 0; i < rows.length; i++) {
-      var res = evalRow(rows[i], modeId, shape, shareLookup, ps, timeStats);
-      if (isTime && !hasYear(rows[i])) {
+    var rres = new Array(rankedRows.length);
+    for (var i = 0; i < rankedRows.length; i++) {
+      var res = evalRow(rankedRows[i], modeId, shape, shareLookup, ps, timeStats);
+      if (isTime && !hasYear(rankedRows[i])) {
         res.noYear = true;
         res.message = 'Geçerli ama yılsız kayıt';
       } else if (isTime) {
         res.noYear = false;
       }
-      res.row = rows[i];
-      res.rowIndex = i;
-      results[i] = res;
+      res.row = rankedRows[i];
+      res.rowIndex = ranked[i];
+      rres[i] = res;
     }
-    applyRankTiers(results, modeId);
+    applyRankTiers(rres, modeId);
+
+    // Gizli satır: geçerli cevap, sabit ZAYIF katmanı, sıra ve pay/yıl bilgisi yok (dilim tüketmez)
+    var results = new Array(rows.length);
+    var rk = 0;
+    for (var j = 0; j < rows.length; j++) {
+      if (isObscure(rows[j])) {
+        var eo = getShareEntry(shareLookup, rows[j]);
+        results[j] = {
+          share: eo ? eo.share : null,
+          rankP: null,
+          rankT: null,
+          year: null,
+          certain: false,
+          S: 0,
+          sec: 0,
+          tierId: 'zayif',
+          points: tierById('zayif').points,
+          rankAll: null,
+          pinned: true,
+          obscure: true,
+          noYear: false,
+          message: null,
+          row: rows[j],
+          rowIndex: j
+        };
+      } else {
+        results[j] = rres[rk++];
+      }
+    }
     for (var k = 0; k < results.length; k++) delete results[k].entry;
     return {
       rows: rows,
@@ -656,7 +694,7 @@
     }
 
     var playerRes = all.results[playerIdx];
-    var bestList = all.results.slice().sort(function (a, b) {
+    var bestList = all.results.filter(function (x) { return !x.obscure; }).sort(function (a, b) {
       if (b.points !== a.points) return b.points - a.points;
       var ra = typeof a.rankAll === 'number' ? a.rankAll : Infinity;
       var rb = typeof b.rankAll === 'number' ? b.rankAll : Infinity;
@@ -679,7 +717,10 @@
       bestLabels[bestTop[b].label] = true;
     }
 
-    var dots = all.results.map(function (item, idx) {
+    // Gizli satırlar örnek (dots) listesinde yer almaz; yalnız oyuncunun kendi cevabı kalır
+    var dots = all.results.filter(function (item) {
+      return !item.obscure || item.rowIndex === playerIdx;
+    }).map(function (item) {
       var r = item.row;
       return {
         label: r.label,
@@ -691,7 +732,7 @@
         share: item.share !== undefined ? item.share : null,
         info: r.info || null,
         src: r.src || null,
-        isPlayer: idx === playerIdx,
+        isPlayer: item.rowIndex === playerIdx,
         isBest: Boolean(bestLabels[r.label]),
         // ekleme (geriye uyumlu): sonuç ekranında katman başına örnek cevap için
         tierId: item.tierId || null,
@@ -708,6 +749,7 @@
       points: playerRes.points,
       noYear: Boolean(playerRes.noYear),
       message: playerRes.message || null,
+      pinned: Boolean(playerRes.pinned),
       player: {
         label: playerRes.row.label,
         year: playerRes.year !== undefined && playerRes.year !== null ? playerRes.year : playerRes.row.year,

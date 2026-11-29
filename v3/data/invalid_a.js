@@ -56,10 +56,10 @@ o["corba_01"] = [
 ];
 o["kahvaltilik_01"] = [
   { "aliases": ["adana kebap", "urfa kebap", "döner", "köfte", "kokoreç", "tantuni", "beyti", "ali nazik"], "reason": "Genellikle öğle/akşam ana yemeğidir, kahvaltılık değildir." },
-  { "aliases": ["pizza", "hamburger", "pide", "çiğ köfte", "midye dolma", "kumru", "hot dog"], "reason": "Genellikle kahvaltılık sayılan bir yiyecek değildir." },
+  { "aliases": ["pizza", "hamburger",  "çiğ köfte", "midye dolma", "kumru", "hot dog"], "reason": "Genellikle kahvaltılık sayılan bir yiyecek değildir." },
   { "aliases": ["mercimek çorbası", "işkembe çorbası", "pilav", "makarna", "sarma", "dolma", "imam bayıldı", "musakka"], "reason": "Bu bir çorba veya ana yemektir, kahvaltılık değildir." },
   { "aliases": ["baklava", "künefe", "sütlaç", "tiramisu", "profiterol", "dondurma", "kazandibi"], "reason": "Bu bir tatlıdır, kahvaltılık değildir." },
-  { "aliases": ["kola", "ayran", "şalgam", "bira", "şarap", "rakı", "enerji içeceği"], "reason": "Bu bir içecektir, kahvaltılık yiyecek değildir." },
+  { "aliases": ["kola",  "şalgam", "bira", "şarap", "rakı", "enerji içeceği"], "reason": "Bu bir içecektir, kahvaltılık yiyecek değildir." },
   { "aliases": ["çaydanlık", "tost makinesi", "kahvaltı tabağı", "peçete", "bardak", "kaşık", "tava"], "reason": "Yiyecek değil, mutfak veya sofra eşyasıdır." },
   { "aliases": ["ketçap", "mayonez", "hardal", "soya sosu", "karabiber", "tuz", "sirke"], "reason": "Tek başına kahvaltılık değil, sos veya baharattır." }
 ];

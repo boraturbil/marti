@@ -19,7 +19,10 @@ qs.forEach(function (q) {
     var r; try { r = E.scoreAllRows(m, q, pool); } catch (e) { return; }
     if (!r || !r.results.length) return;
     tot++;
-    var seen = {}; r.results.forEach(function (x) { seen[x.tierId] = 1; });
+    // gizli (f & 16) satırlar bir katmanı dolduramaz: yalnız görünür satırlar sayılır
+    var seen = {}; r.results.forEach(function (x) { if (!x.obscure) seen[x.tierId] = 1; });
+    var obsTam = r.results.filter(function (x) { return x.obscure && x.tierId === 'tam'; }).length;
+    if (obsTam) bad.push(q.id + ' ' + m + ' gizli TAM:' + obsTam);
     var miss = TIERS.filter(function (t) { return !seen[t]; });
     if (miss.length) bad.push(q.id + ' ' + m + ' eksik:' + miss.join(',') + ' (' + r.results.length + ' satır)');
     var uncTam = r.results.filter(function (x) { return !x.certain && x.tierId === 'tam'; }).length;

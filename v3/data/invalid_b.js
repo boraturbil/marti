@@ -53,7 +53,7 @@ o["avrupa_kulubu_01"] = [
 o["nba_takimi_01"] = [
   { "aliases": ["galatasaray ekmas", "beşiktaş fibabanka", "pınar karşıyaka", "darüşşafaka", "türk telekom", "tofaş", "bahçeşehir koleji", "bursaspor"], "reason": "Bu bir Türkiye basketbol takımıdır, NBA takımı değildir." },
   { "aliases": ["barcelona", "cska moskova", "maccabi tel aviv", "zalgiris", "partizan", "kızılyıldız", "olimpia milano", "virtus bologna"], "reason": "Bu bir Avrupa / EuroLeague basketbol takımıdır, NBA takımı değildir." },
-  { "aliases": ["vancouver grizzlies", "baltimore bullets", "charlotte bobcats", "new orleans hornets", "st louis hawks", "kansas city kings", "san diego clippers", "washington bullets"], "reason": "Bu eski veya taşınmış bir takımdır, güncel 30 NBA takımı arasında yoktur." },
+  { "aliases": [ "baltimore bullets",   "st louis hawks", "kansas city kings", "san diego clippers"], "reason": "Bu eski veya taşınmış bir takımdır, güncel 30 NBA takımı arasında yoktur." },
   { "aliases": ["kansas city chiefs", "dallas cowboys", "new england patriots", "green bay packers", "san francisco 49ers", "philadelphia eagles", "miami dolphins"], "reason": "Bu bir NFL (Amerikan futbolu) takımıdır, NBA takımı değildir." },
   { "aliases": ["new york yankees", "los angeles dodgers", "boston red sox", "chicago cubs", "toronto maple leafs", "montreal canadiens", "new york rangers"], "reason": "Bu bir beyzbol (MLB) veya buz hokeyi (NHL) takımıdır, NBA takımı değildir." },
   { "aliases": ["las vegas aces", "new york liberty", "seattle storm", "connecticut sun", "indiana fever", "minnesota lynx"], "reason": "Bu bir WNBA (kadın basketbol) takımıdır, NBA takımı değildir." },
@@ -71,8 +71,8 @@ o["f1_pilotu_01"] = [
 ];
 
 o["spor_ekipmani_01"] = [
-  { "aliases": ["hentbol", "güreş", "atletizm", "jimnastik", "eskrim", "maraton", "kürek", "bisiklet yarışı"], "reason": "Bu bir spor dalıdır, spor ekipmanı değildir." },
-  { "aliases": ["karate", "judo", "tekvando", "kickboks", "su topu", "snowboard", "buz hokeyi", "ragbi"], "reason": "Bu bir spor dalıdır, spor ekipmanı değildir." },
+  { "aliases": ["hentbol", "güreş", "atletizm", "jimnastik", "eskrim", "maraton",  "bisiklet yarışı"], "reason": "Bu bir spor dalıdır, spor ekipmanı değildir." },
+  { "aliases": ["karate", "judo", "tekvando", "kickboks", "su topu",  "buz hokeyi", "ragbi"], "reason": "Bu bir spor dalıdır, spor ekipmanı değildir." },
   { "aliases": ["kort", "ring", "pist", "havuz", "halı saha", "hipodrom", "velodrom", "minder sahası"], "reason": "Bu bir spor alanı veya tesisidir, spor ekipmanı değildir." },
   { "aliases": ["sporcu", "futbolcu", "kaleci", "kaptan", "teknik direktör", "taraftar", "masör", "fizyoterapist"], "reason": "Bu bir kişi veya görevlidir, spor ekipmanı değildir." },
   { "aliases": ["olimpiyat", "dünya kupası", "madalya", "kupa", "şampiyona", "lig", "derbi", "turnuva"], "reason": "Bu bir organizasyon veya ödüldür, spor ekipmanı değildir." },
@@ -87,7 +87,7 @@ o["bilim_insani_01"] = [
   { "aliases": ["mustafa kemal atatürk", "fatih sultan mehmet", "napolyon", "jül sezar", "büyük iskender", "cengiz han", "kanuni sultan süleyman", "abraham lincoln"], "reason": "Bu bir devlet adamı veya komutandır, bilim insanı değildir." },
   { "aliases": ["steve jobs", "bill gates", "elon musk", "jeff bezos", "mark zuckerberg", "warren buffett", "henry ford"], "reason": "Bu bir girişimci veya iş insanıdır, bilim insanı değildir." },
   { "aliases": ["sherlock holmes", "tony stark", "iron man", "dr frankenstein", "rick sanchez", "sheldon cooper", "walter white", "doc brown"], "reason": "Bu kurgusal bir karakterdir, gerçek bir bilim insanı değildir." },
-  { "aliases": ["nasa", "cern", "tübitak", "nobel", "laboratuvar", "mikroskop", "teleskop"], "reason": "Bu bir kurum, ödül veya araçtır; bilim insanı değildir." }
+  { "aliases": ["nasa", "cern", "tübitak",  "laboratuvar", "mikroskop", "teleskop"], "reason": "Bu bir kurum, ödül veya araçtır; bilim insanı değildir." }
 ];
 
 o["insan_organi_01"] = [
@@ -95,9 +95,9 @@ o["insan_organi_01"] = [
   { "aliases": ["hücre", "dna", "rna", "kromozom", "gen", "alyuvar", "akyuvar", "trombosit"], "reason": "Bu bir hücre veya genetik yapıdır, organ değildir." },
   { "aliases": ["kanser", "astım", "migren", "ülser", "fıtık", "alerji", "zatürre", "sarılık"], "reason": "Bu bir hastalık veya tıbbi durumdur, organ değildir." },
   { "aliases": ["sindirim sistemi", "sinir sistemi", "solunum sistemi", "dolaşım sistemi", "bağışıklık sistemi", "iskelet sistemi", "boşaltım sistemi", "kas sistemi"], "reason": "Bu birden çok organdan oluşan bir vücut sistemidir, tek bir organ değildir." },
-  { "aliases": ["kıkırdak", "tendon", "bağ doku", "epitel doku", "kas lifi", "yağ dokusu", "keratin"], "reason": "Bu bir doku veya biyolojik maddedir, organ değildir." },
+  { "aliases": [  "bağ doku", "epitel doku", "kas lifi", "yağ dokusu", "keratin"], "reason": "Bu bir doku veya biyolojik maddedir, organ değildir." },
   { "aliases": ["dirsek", "diz", "bilek", "omuz", "bel", "ense", "topuk", "avuç"], "reason": "Bu bir vücut bölgesi veya eklemdir, organ değildir." },
-  { "aliases": ["saç", "tırnak", "kirpik", "kaş", "sakal", "bıyık", "nabız", "ateş"], "reason": "Bu bir dış uzantı veya yaşamsal bulgudur, organ değildir." }
+  { "aliases": ["saç",  "kirpik",  "sakal", "bıyık", "nabız", "ateş"], "reason": "Bu bir dış uzantı veya yaşamsal bulgudur, organ değildir." }
 ];
 
 o["degerli_tas_01"] = [
@@ -143,7 +143,7 @@ o["peynir_cesidi_01"] = [
 o["baharat_01"] = [
   { "aliases": ["tuz", "pirinç", "bulgur", "makarna", "irmik", "nişasta", "maya", "kabartma tozu"], "reason": "Bu temel bir mutfak veya tahıl malzemesidir, baharat değildir." },
   { "aliases": ["ayçiçek yağı", "margarin", "sirke", "nar ekşisi", "soya sosu", "limon suyu", "su", "süt"], "reason": "Bu bir sıvı veya yağdır, baharat değildir." },
-  { "aliases": ["ketçap", "mayonez", "hardal", "barbekü sos", "pesto", "beşamel", "ranch sos", "acı sos"], "reason": "Bu hazır veya karma bir sostur, tekil baharat değildir." },
+  { "aliases": ["ketçap", "mayonez",  "barbekü sos", "pesto", "beşamel", "ranch sos", "acı sos"], "reason": "Bu hazır veya karma bir sostur, tekil baharat değildir." },
   { "aliases": ["domates", "salatalık", "soğan", "havuç", "patlıcan", "kabak", "ıspanak", "brokoli"], "reason": "Bu bir sebzedir, baharat değildir." },
   { "aliases": ["muz", "çilek", "portakal", "mandalina", "üzüm", "kiraz", "şeftali", "kayısı"], "reason": "Bu bir meyvedir, baharat değildir." },
   { "aliases": ["fındık", "fıstık", "ceviz", "badem", "kaju", "leblebi", "çekirdek", "kuru üzüm"], "reason": "Bu bir kuruyemiştir, baharat değildir." },
@@ -203,9 +203,9 @@ o["klasik_besteci_01"] = [
 o["deniz_okyanus_01"] = [
   { "aliases": ["yeşilırmak", "sakarya", "seyhan", "ceyhan", "meriç", "mississippi", "ganj", "volga"], "reason": "Bu bir akarsu veya nehirdir, deniz ya da okyanus değildir." },
   { "aliases": ["sapanca gölü", "salda gölü", "eğirdir gölü", "iznik gölü", "ulubat gölü", "abant gölü", "manyas gölü", "çıldır gölü"], "reason": "Bu bir iç göldür, deniz veya okyanus değildir." },
-  { "aliases": ["viktorya gölü", "superior gölü", "michigan gölü", "tanganika gölü", "como gölü", "cenevre gölü", "titicaca gölü", "aral gölü"], "reason": "Bu bir göldür, deniz veya okyanus değildir." },
+  { "aliases": ["viktorya gölü", "superior gölü", "michigan gölü", "tanganika gölü", "como gölü", "cenevre gölü", "titicaca gölü"], "reason": "Bu bir göldür, deniz veya okyanus değildir." },
   { "aliases": ["istanbul boğazı", "çanakkale boğazı", "cebelitarık boğazı", "hürmüz boğazı", "süveyş kanalı", "panama kanalı", "bering boğazı", "malakka boğazı"], "reason": "Bu bir boğaz veya kanaldır, deniz ya da okyanus değildir." },
-  { "aliases": ["basra körfezi", "meksika körfezi", "izmir körfezi", "iskenderun körfezi", "saros körfezi", "bengal körfezi", "hudson körfezi"], "reason": "Bu bir körfezdir, ayrı bir deniz veya okyanus değildir." },
+  { "aliases": [  "izmir körfezi", "iskenderun körfezi", "saros körfezi"], "reason": "Bu bir körfezdir, ayrı bir deniz veya okyanus değildir." },
   { "aliases": ["asya", "avrupa", "afrika", "amerika", "güney amerika", "okyanusya", "avustralya"], "reason": "Bu bir kıta veya kara parçasıdır, deniz ya da okyanus değildir." },
   { "aliases": ["niagara şelalesi", "victoria şelalesi", "düden şelalesi", "atatürk barajı", "keban barajı", "ılısu barajı"], "reason": "Bu bir şelale veya barajdır, deniz ya da okyanus değildir." }
 ];
@@ -254,7 +254,7 @@ o["savas_antlasma_01"] = [
   { "aliases": ["büyük taarruz", "başkomutanlık meydan muharebesi", "birinci inönü", "ikinci inönü", "kütahya eskişehir", "kurtuluş savaşı", "kıbrıs barış harekatı", "preveze"], "reason": "Bu bir savaş veya askeri harekâttır, antlaşma değildir." },
   { "aliases": ["istanbulun fethi", "kosova savaşı", "niğbolu savaşı", "ankara savaşı", "çaldıran savaşı", "ridaniye", "merc-i dabık", "viyana kuşatması"], "reason": "Bu bir savaş veya kuşatmadır, antlaşma değildir." },
   { "aliases": ["birinci dünya savaşı", "ikinci dünya savaşı", "soğuk savaş", "waterloo", "stalingrad", "normandiya", "kore savaşı", "vietnam savaşı"], "reason": "Bu bir savaş veya muharebedir, antlaşma değildir." },
-  { "aliases": ["erzurum kongresi", "sivas kongresi", "amasya genelgesi", "tanzimat fermanı", "ıslahat fermanı", "sened-i ittifak", "misak-ı milli", "magna carta"], "reason": "Bu bir kongre, ferman veya belgedir; devletlerarası antlaşma değildir." },
+  { "aliases": ["erzurum kongresi", "sivas kongresi", "amasya genelgesi", "tanzimat fermanı", "ıslahat fermanı", "sened-i ittifak", "misak-ı milli"], "reason": "Bu bir kongre, ferman veya belgedir; devletlerarası antlaşma değildir." },
   { "aliases": ["kazım karabekir", "fevzi çakmak", "yavuz sultan selim", "yıldırım bayezid", "alparslan", "napolyon", "churchill", "hitler"], "reason": "Bu bir tarihi komutan veya liderdir, antlaşma değildir." },
   { "aliases": ["birleşmiş milletler", "nato", "avrupa birliği", "milletler cemiyeti", "unesco", "tbmm"], "reason": "Bu bir kuruluş veya meclistir, tarihi antlaşma değildir." },
   { "aliases": ["fransız ihtilali", "cumhuriyetin ilanı", "saltanatın kaldırılması", "kavimler göçü", "coğrafi keşifler", "haçlı seferleri"], "reason": "Bu bir tarihi olay veya süreçtir, antlaşma değildir." }
@@ -296,7 +296,7 @@ o["bilgisayar_donanimi_01"] = [
   { "aliases": ["instagram", "whatsapp", "discord", "spotify", "steam", "minecraft", "valorant", "league of legends"], "reason": "Bu bir uygulama veya oyundur, bilgisayar donanımı değildir." },
   { "aliases": ["c++", "ruby", "php", "css", "sql", "swift", "kotlin", "rust"], "reason": "Bu bir programlama veya biçimlendirme dilidir, donanım değildir." },
   { "aliases": ["pdf", "mp3", "mp4", "jpg", "png", "zip", "exe", "docx"], "reason": "Bu bir dosya formatı veya uzantısıdır, donanım parçası değildir." },
-  { "aliases": ["internet", "wifi", "bulut", "algoritma", "yapay zeka", "virüs", "antivirüs", "tarayıcı"], "reason": "Bu bir yazılım veya ağ kavramıdır, fiziksel donanım değildir." },
+  { "aliases": ["internet", "wifi", "bulut", "algoritma", "yapay zeka", "virüs", "antivirüs"], "reason": "Bu bir yazılım veya ağ kavramıdır, fiziksel donanım değildir." },
   { "aliases": ["apple", "lenovo", "asus", "hp", "dell", "msi", "acer", "casper"], "reason": "Bu bir bilgisayar markasıdır, tekil bir donanım parçası değildir." }
 ];
 

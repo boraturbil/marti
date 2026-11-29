@@ -1,0 +1,20 @@
+{
+  "worker": "C6b",
+  "asOf": "2026-11-29",
+  "items": [
+    {"label": "Veo", "year": 2024, "verified": "partly", "note": "Announced May 2024 (I/O); public access via VideoFX Dec 2024. yearKind ilk-yayin is ambiguous, 2024 taken as first release.", "urls": ["https://en.wikipedia.org/wiki/Veo_(text-to-video_model)", "https://9to5google.com/2024/05/14/google-launches-veo/"]},
+    {"label": "Qwen", "year": 2023, "verified": "partly", "note": "Beta from Tongyi Qianwen name reported April 2023, public Sept 2023 (single Wikipedia mirror for April; not independently confirmed).", "urls": ["https://www.marktechpost.com/2026/10/04/the-story-of-qwen-alibabas-ai-models-from-7b-to-2-4t/"]},
+    {"label": "Kimi", "year": 2023, "verified": "yes", "note": "Kimi Chat announced 9 Oct 2023; general public release in China 16 Nov 2023. 2023 used.", "urls": ["https://en.wikipedia.org/wiki/Kimi_(chatbot)", "https://cn.chinadaily.com.cn/a/202310/10/WS652517eaa310d5acd87694a2.html"]},
+    {"label": "Claude Code", "year": 2025, "verified": "yes", "note": "Research preview 24 Feb 2025; GA 22 May 2025.", "urls": ["https://devclass.com/2025/02/27/anthropic-previews-claude-code-agentic-coding-capable-but-costly/", "https://www.scriptbyai.com/claude-code-timeline/"]},
+    {"label": "Manus", "year": 2025, "verified": "yes", "note": "Preview released 5 Mar 2025 (evening China time), public-facing reports 6 Mar 2025.", "urls": ["https://asiatimes.com/?p=911851", "https://www.scriptbyai.com/manus-ai-timeline/"]},
+    {"label": "Antigravity", "year": 2025, "verified": "yes", "note": "Launched 18 Nov 2025 with Gemini 3. Product Hunt lists 19 Nov (not used).", "urls": ["https://en.wikipedia.org/wiki/Google_Antigravity", "https://developers.googleblog.com/build-with-google-antigravity-our-new-agentic-development-platform/"]},
+    {"label": "Bluesky", "year": 2024, "verified": "yes", "note": "Public opening 6 Feb 2024 (invite-only beta began 2023). yearKind kurulus vs public launch not resolved (see report).", "urls": ["https://www.bloomberg.com/news/articles/2024-02-06/jack-dorsey-s-bluesky-opens-up-social-network-to-everyone", "https://techcrunch.com/2024/02/07/despite-outages-bluesky-gets-nearly-800k-new-users-in-its-first-day-open-to-the-public/"]}
+  ],
+  "removals": [
+    {"pool": "tarayici", "label": "Web", "why": "generic word, not a browser product"},
+    {"pool": "tarayici", "label": "Vikipedi:Huggle", "why": "Wikipedia anti-vandalism tool, not a browser"}
+  ],
+  "alias_removals": [
+    {"pool": "prog_dili", "label": "C#", "alias": "Microsoft Java", "why": "wrong alias, Microsoft Java is not C#"}
+  ]
+}

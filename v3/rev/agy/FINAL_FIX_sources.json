@@ -1,0 +1,3182 @@
+{
+ "baseCommit": "9a38e0e",
+ "method": "query.wikidata.org SPARQL 2026-11-29: for the 791 rows the C7b worker had removed, P171+ against Q756 (plant), Q764 (fungi), Q10876 (bacteria), Q729 (animal). C7b had used Q25241, which is Vertebrata, not Animalia. Only positive plant/fungus matches are removed, plus three rows whose label itself names a non-animal group.",
+ "hayvanRemove": [
+  [
+   "şeftali",
+   "Q13189"
+  ],
+  [
+   "Hindistan Cevizi",
+   "Q13187"
+  ],
+  [
+   "Beyaz yulaf",
+   "Q12104"
+  ],
+  [
+   "Soya",
+   "Q11006"
+  ],
+  [
+   "Çam",
+   "Q12024"
+  ],
+  [
+   "ayçiçeği",
+   "Q171497"
+  ],
+  [
+   "Nar",
+   "Q13188"
+  ],
+  [
+   "Manyok",
+   "Q83124"
+  ],
+  [
+   "Brassica oleracea",
+   "Q146212"
+  ],
+  [
+   "mandalina",
+   "Q125337"
+  ],
+  [
+   "Mercimek",
+   "Q131226"
+  ],
+  [
+   "Kimyon",
+   "Q132624"
+  ],
+  [
+   "Karabuğday",
+   "Q132734"
+  ],
+  [
+   "Isırgan",
+   "Q121671"
+  ],
+  [
+   "Keklik Otu",
+   "Q134283"
+  ],
+  [
+   "menekşe",
+   "Q146095"
+  ],
+  [
+   "Dişbudak",
+   "Q128887"
+  ],
+  [
+   "Sarısabır",
+   "Q127134"
+  ],
+  [
+   "Crataegus",
+   "Q132557"
+  ],
+  [
+   "Zakkum",
+   "Q155833"
+  ],
+  [
+   "Ekmek ağacı",
+   "Q14677"
+  ],
+  [
+   "Çiçek elması",
+   "Q104819"
+  ],
+  [
+   "Rubus idaeus",
+   "Q12252383"
+  ],
+  [
+   "kestane",
+   "Q129324"
+  ],
+  [
+   "Yıldız çiçeği",
+   "Q130918"
+  ],
+  [
+   "Karahindiba",
+   "Q131219"
+  ],
+  [
+   "Patlıcangiller",
+   "Q134172"
+  ],
+  [
+   "Hazanbel",
+   "Q158008"
+  ],
+  [
+   "Mabet ağacı",
+   "Q43284"
+  ],
+  [
+   "Çay",
+   "Q101815"
+  ],
+  [
+   "Yonca",
+   "Q156106"
+  ],
+  [
+   "Semizotu",
+   "Q158015"
+  ],
+  [
+   "Sedir",
+   "Q128550"
+  ],
+  [
+   "Çakal eriği",
+   "Q129018"
+  ],
+  [
+   "Pinopsida",
+   "Q132825"
+  ],
+  [
+   "Çemen otu",
+   "Q133205"
+  ],
+  [
+   "Adi fındık",
+   "Q124969"
+  ],
+  [
+   "Yerelması",
+   "Q146190"
+  ],
+  [
+   "servi",
+   "Q146911"
+  ],
+  [
+   "karanfil",
+   "Q156099"
+  ],
+  [
+   "Gelincik",
+   "Q130201"
+  ],
+  [
+   "vişne",
+   "Q131517"
+  ],
+  [
+   "Köpek üzümü",
+   "Q146400"
+  ],
+  [
+   "Siyah frenk üzümü",
+   "Q146604"
+  ],
+  [
+   "Manolya",
+   "Q157017"
+  ],
+  [
+   "Kekik",
+   "Q131224"
+  ],
+  [
+   "Mürver",
+   "Q131448"
+  ],
+  [
+   "Baobab",
+   "Q157991"
+  ],
+  [
+   "Şerbetçi otu",
+   "Q104212"
+  ],
+  [
+   "Küstüm otu",
+   "Q148532"
+  ],
+  [
+   "Ebegümecigiller",
+   "Q156551"
+  ],
+  [
+   "Hünnap",
+   "Q11181633"
+  ],
+  [
+   "maydanozgiller",
+   "Q145794"
+  ],
+  [
+   "Artemisia",
+   "Q156421"
+  ],
+  [
+   "Kuşburnu",
+   "Q146066"
+  ],
+  [
+   "Gladiolus",
+   "Q156207"
+  ],
+  [
+   "turunç",
+   "Q147096"
+  ],
+  [
+   "Sütleğengiller",
+   "Q156584"
+  ],
+  [
+   "Çamgiller",
+   "Q101680"
+  ],
+  [
+   "Vigna radiata",
+   "Q484447"
+  ],
+  [
+   "Düğün çiçeği",
+   "Q146130"
+  ],
+  [
+   "hanımeli",
+   "Q156047"
+  ],
+  [
+   "Güzelavrat otu",
+   "Q156091"
+  ],
+  [
+   "Ak söğüt",
+   "Q156918"
+  ],
+  [
+   "düğün çiçeğigiller",
+   "Q145869"
+  ],
+  [
+   "Hodan",
+   "Q147075"
+  ],
+  [
+   "Aspir",
+   "Q156625"
+  ],
+  [
+   "Melisa",
+   "Q148396"
+  ],
+  [
+   "Gebre otu",
+   "Q156251"
+  ],
+  [
+   "Turpgiller",
+   "Q156888"
+  ],
+  [
+   "Mavi kantaron",
+   "Q156921"
+  ],
+  [
+   "Fındık",
+   "Q145889"
+  ],
+  [
+   "Pyrus communis",
+   "Q146281"
+  ],
+  [
+   "Su teresi",
+   "Q150452"
+  ],
+  [
+   "Kökboyasıgiller",
+   "Q156569"
+  ],
+  [
+   "Trabzon hurması",
+   "Q158482"
+  ],
+  [
+   "Bostan karanfili",
+   "Q158984"
+  ],
+  [
+   "Çörek otu",
+   "Q160575"
+  ],
+  [
+   "Banotu",
+   "Q161058"
+  ],
+  [
+   "Ada çayı",
+   "Q1111359"
+  ],
+  [
+   "Haşhaş",
+   "Q146391"
+  ],
+  [
+   "Tagetes",
+   "Q147552"
+  ],
+  [
+   "Nilüfergiller",
+   "Q148650"
+  ],
+  [
+   "Tik ağacı",
+   "Q156938"
+  ],
+  [
+   "Kantaron",
+   "Q158289"
+  ],
+  [
+   "Rutaceae",
+   "Q146030"
+  ],
+  [
+   "Unutmabeni",
+   "Q147149"
+  ],
+  [
+   "Leylak",
+   "Q157449"
+  ],
+  [
+   "Fagaceae",
+   "Q145977"
+  ],
+  [
+   "Servigiller",
+   "Q146037"
+  ],
+  [
+   "bataklık yaban mersini",
+   "Q146967"
+  ],
+  [
+   "Zeytingiller",
+   "Q155966"
+  ],
+  [
+   "Sakız ağacıgiller",
+   "Q156589"
+  ],
+  [
+   "Kahkahaçiçeğigiller",
+   "Q145777"
+  ],
+  [
+   "Fragaria vesca",
+   "Q146684"
+  ],
+  [
+   "Nergisgiller",
+   "Q155848"
+  ],
+  [
+   "Kurtboğan",
+   "Q155904"
+  ],
+  [
+   "Adi dişbudak",
+   "Q156907"
+  ],
+  [
+   "Dağ akçaağacı",
+   "Q156944"
+  ],
+  [
+   "Begonvil",
+   "Q156996"
+  ],
+  [
+   "Beyaz çiçekli yalancı akasya",
+   "Q157417"
+  ],
+  [
+   "Çiğdem",
+   "Q157806"
+  ],
+  [
+   "Dağ lalesi",
+   "Q158286"
+  ],
+  [
+   "Muşmula",
+   "Q146186"
+  ],
+  [
+   "Şakayık",
+   "Q147105"
+  ],
+  [
+   "Brüksel lahanası",
+   "Q150463"
+  ],
+  [
+   "Ispanakgiller",
+   "Q155931"
+  ],
+  [
+   "Moraceae",
+   "Q156579"
+  ],
+  [
+   "Papirüsgiller",
+   "Q155843"
+  ],
+  [
+   "Betulaceae",
+   "Q156064"
+  ],
+  [
+   "Mersingiller",
+   "Q156563"
+  ],
+  [
+   "Labada",
+   "Q157264"
+  ],
+  [
+   "Söğütgiller",
+   "Q158487"
+  ],
+  [
+   "Kızılcık",
+   "Q158642"
+  ],
+  [
+   "Kiraz eriği",
+   "Q146951"
+  ],
+  [
+   "Çan çiçeği",
+   "Q157069"
+  ],
+  [
+   "Begonia",
+   "Q158617"
+  ],
+  [
+   "Kafur ağacı",
+   "Q158722"
+  ],
+  [
+   "Sümbül",
+   "Q158758"
+  ],
+  [
+   "Kara kavak",
+   "Q147064"
+  ],
+  [
+   "Kuzukulağıgiller",
+   "Q156117"
+  ],
+  [
+   "Acı bakla",
+   "Q156811"
+  ],
+  [
+   "Drosera",
+   "Q266"
+  ],
+  [
+   "Kardelen",
+   "Q105415"
+  ],
+  [
+   "Ak kavak",
+   "Q146269"
+  ],
+  [
+   "Urticaceae",
+   "Q156332"
+  ],
+  [
+   "Çuha çiçeği",
+   "Q158974"
+  ],
+  [
+   "Lübnan sediri",
+   "Q61105"
+  ],
+  [
+   "Süsengiller",
+   "Q155941"
+  ],
+  [
+   "Dar yapraklı sinirli ot",
+   "Q157408"
+  ],
+  [
+   "Carex",
+   "Q158501"
+  ],
+  [
+   "Crassulaceae",
+   "Q155938"
+  ],
+  [
+   "Gilaburu",
+   "Q156928"
+  ],
+  [
+   "Gürgen",
+   "Q158513"
+  ],
+  [
+   "Kokulu menekşe",
+   "Q108684"
+  ],
+  [
+   "Gelincikgiller",
+   "Q144723"
+  ],
+  [
+   "Malva",
+   "Q147325"
+  ],
+  [
+   "Çan çiçeğigiller",
+   "Q155802"
+  ],
+  [
+   "Salkım söğüt",
+   "Q156307"
+  ],
+  [
+   "Kuşkonmazgiller",
+   "Q157167"
+  ],
+  [
+   "Kartopu",
+   "Q158492"
+  ],
+  [
+   "kavuzlu buğday",
+   "Q158767"
+  ],
+  [
+   "sisal",
+   "Q159221"
+  ],
+  [
+   "keten",
+   "Q161100"
+  ],
+  [
+   "Mazı",
+   "Q147255"
+  ],
+  [
+   "Vicia",
+   "Q147337"
+  ],
+  [
+   "Primulaceae",
+   "Q157115"
+  ],
+  [
+   "Beyaz nilüfer",
+   "Q147030"
+  ],
+  [
+   "Ketengiller",
+   "Q155951"
+  ],
+  [
+   "Rhamnaceae",
+   "Q156083"
+  ],
+  [
+   "Kendirgiller",
+   "Q156338"
+  ],
+  [
+   "Ananasgiller",
+   "Q156529"
+  ],
+  [
+   "Çayır üçgülü",
+   "Q156635"
+  ],
+  [
+   "Verbenaceae - Mine çiçeğigiller",
+   "Q156960"
+  ],
+  [
+   "Astragalus",
+   "Q157184"
+  ],
+  [
+   "Clematis",
+   "Q157634"
+  ],
+  [
+   "Aquilegia",
+   "Q147641"
+  ],
+  [
+   "Adi kadıntuzluğu",
+   "Q158563"
+  ],
+  [
+   "Şimşir",
+   "Q158703"
+  ],
+  [
+   "Kaynanadili",
+   "Q158991"
+  ],
+  [
+   "Ilex",
+   "Q117085"
+  ],
+  [
+   "Ökse otu",
+   "Q144940"
+  ],
+  [
+   "Itır",
+   "Q146118"
+  ],
+  [
+   "Siklamen",
+   "Q147295"
+  ],
+  [
+   "Kadıntuzluğugiller",
+   "Q155949"
+  ],
+  [
+   "Digitalis",
+   "Q156533"
+  ],
+  [
+   "Araucaria",
+   "Q157214"
+  ],
+  [
+   "Koka ağacı",
+   "Q158018"
+  ],
+  [
+   "Çarkıfelek",
+   "Q161185"
+  ],
+  [
+   "Orchis",
+   "Q161714"
+  ],
+  [
+   "Ficus benghalensis",
+   "Q1405636"
+  ],
+  [
+   "Calendula",
+   "Q147281"
+  ],
+  [
+   "Su yoncası",
+   "Q156153"
+  ],
+  [
+   "loğusa otugiller",
+   "Q156446"
+  ],
+  [
+   "Karabibergiller",
+   "Q156522"
+  ],
+  [
+   "Su ladini",
+   "Q156800"
+  ],
+  [
+   "Adi gürgen",
+   "Q158776"
+  ],
+  [
+   "Yakıotu",
+   "Q160104"
+  ],
+  [
+   "Akşamsefası",
+   "Q13710"
+  ],
+  [
+   "İğne yapraklılar",
+   "Q1000370"
+  ],
+  [
+   "Bataklık nergisi",
+   "Q147192"
+  ],
+  [
+   "Karamuk",
+   "Q147852"
+  ],
+  [
+   "Türk zambağı",
+   "Q156363"
+  ],
+  [
+   "Oxalidaceae",
+   "Q156544"
+  ],
+  [
+   "Sumak",
+   "Q157649"
+  ],
+  [
+   "Kana çiçeği",
+   "Q161182"
+  ],
+  [
+   "Galanthus nivalis",
+   "Q109995"
+  ],
+  [
+   "Karaçam",
+   "Q145954"
+  ],
+  [
+   "Achillea",
+   "Q146617"
+  ],
+  [
+   "Çayırkraliçesi",
+   "Q147176"
+  ],
+  [
+   "Violaceae",
+   "Q156060"
+  ],
+  [
+   "Ulmaceae",
+   "Q156311"
+  ],
+  [
+   "Tüylü huş",
+   "Q157624"
+  ],
+  [
+   "Kokulu yoğurt otu",
+   "Q161090"
+  ],
+  [
+   "Petunya",
+   "Q161103"
+  ],
+  [
+   "Beyaz hardal",
+   "Q146202"
+  ],
+  [
+   "Geraniaceae",
+   "Q155945"
+  ],
+  [
+   "Hanımeligiller",
+   "Q156301"
+  ],
+  [
+   "Büyük ebegümeci",
+   "Q156835"
+  ],
+  [
+   "Symphytum officinale",
+   "Q157561"
+  ],
+  [
+   "Orman ekşi yoncası",
+   "Q158576"
+  ],
+  [
+   "Sakız ağacı",
+   "Q159812"
+  ],
+  [
+   "Yarpuz",
+   "Q161235"
+  ],
+  [
+   "Yerba mate",
+   "Q117068"
+  ],
+  [
+   "Ova karaağacı",
+   "Q147487"
+  ],
+  [
+   "Bromus",
+   "Q147621"
+  ],
+  [
+   "Solanum dulcamara",
+   "Q147707"
+  ],
+  [
+   "Sarı yoğurt otu",
+   "Q156854"
+  ],
+  [
+   "Mürdümük",
+   "Q157209"
+  ],
+  [
+   "Nepenthes",
+   "Q217530"
+  ],
+  [
+   "Barut ağacı",
+   "Q146136"
+  ],
+  [
+   "Rhamnus cathartica",
+   "Q147861"
+  ],
+  [
+   "Galium",
+   "Q148633"
+  ],
+  [
+   "Lythraceae",
+   "Q156022"
+  ],
+  [
+   "Su biberi",
+   "Q160113"
+  ],
+  [
+   "Amorphophallus titanum",
+   "Q431224"
+  ],
+  [
+   "Canavar otugiller",
+   "Q156192"
+  ],
+  [
+   "Festuca",
+   "Q157337"
+  ],
+  [
+   "Küpe çiçeği",
+   "Q161066"
+  ],
+  [
+   "Sarı taş yoncası",
+   "Q161160"
+  ],
+  [
+   "Adi engerek otu",
+   "Q157722"
+  ],
+  [
+   "Chenopodium",
+   "Q158094"
+  ],
+  [
+   "Yabani yulaf",
+   "Q158634"
+  ],
+  [
+   "At kestanesi",
+   "Q158752"
+  ],
+  [
+   "Erguvan",
+   "Q29488"
+  ],
+  [
+   "Lamium",
+   "Q146675"
+  ],
+  [
+   "Saxifraga",
+   "Q156146"
+  ],
+  [
+   "Latin çiçeği",
+   "Q156288"
+  ],
+  [
+   "Fiğ",
+   "Q157071"
+  ],
+  [
+   "Aslanpençesi",
+   "Q157180"
+  ],
+  [
+   "Saat otu",
+   "Q157726"
+  ],
+  [
+   "Acanthus",
+   "Q158091"
+  ],
+  [
+   "Abaka",
+   "Q161097"
+  ],
+  [
+   "Helvacı kabağı",
+   "Q161180"
+  ],
+  [
+   "Çiçekli dişbudak",
+   "Q161421"
+  ],
+  [
+   "İsviçre fıstık çamı",
+   "Q147278"
+  ],
+  [
+   "Polygalaceae",
+   "Q156360"
+  ],
+  [
+   "Melilotus",
+   "Q161142"
+  ],
+  [
+   "İğdegiller",
+   "Q156326"
+  ],
+  [
+   "Saponaria officinalis",
+   "Q156841"
+  ],
+  [
+   "Damkoruğu",
+   "Q156851"
+  ],
+  [
+   "Passifloraceae",
+   "Q157164"
+  ],
+  [
+   "Su karanfili",
+   "Q157407"
+  ],
+  [
+   "Karayemiş",
+   "Q157508"
+  ],
+  [
+   "İğ ağacı",
+   "Q161113"
+  ],
+  [
+   "Züfa Otu",
+   "Q137931"
+  ],
+  [
+   "Küçük ısırgan",
+   "Q157175"
+  ],
+  [
+   "Oxalis",
+   "Q157378"
+  ],
+  [
+   "Basur otu",
+   "Q157557"
+  ],
+  [
+   "Antirrhinum",
+   "Q157646"
+  ],
+  [
+   "Lolium",
+   "Q158509"
+  ],
+  [
+   "Japon Kamelyası",
+   "Q160121"
+  ],
+  [
+   "Spiraea",
+   "Q148745"
+  ],
+  [
+   "Beşparmak otu",
+   "Q156512"
+  ],
+  [
+   "Acı damkoruğu",
+   "Q156823"
+  ],
+  [
+   "Poa",
+   "Q157656"
+  ],
+  [
+   "Melilotus albus",
+   "Q158596"
+  ],
+  [
+   "İğde",
+   "Q161042"
+  ],
+  [
+   "Trapa natans",
+   "Q161110"
+  ],
+  [
+   "Lemna",
+   "Q161207"
+  ],
+  [
+   "elsbeere",
+   "Q147459"
+  ],
+  [
+   "Köpek otu",
+   "Q157631"
+  ],
+  [
+   "Catalpa",
+   "Q158072"
+  ],
+  [
+   "Sarmısak otu",
+   "Q160097"
+  ],
+  [
+   "Su miğferi",
+   "Q161195"
+  ],
+  [
+   "Su Arumu, Gala Çiçeği, Gelin Çiçeği, Kala Çiçeği",
+   "Q175886"
+  ],
+  [
+   "Triticum",
+   "Q12106"
+  ],
+  [
+   "Kuzugöbeği",
+   "Q1129282"
+  ],
+  [
+   "Yabani kimyongiller",
+   "Q155982"
+  ],
+  [
+   "Aristolochia",
+   "Q156212"
+  ],
+  [
+   "Ladengiller",
+   "Q156282"
+  ],
+  [
+   "Satureja hortensis",
+   "Q157283"
+  ],
+  [
+   "Canavar otu",
+   "Q157302"
+  ],
+  [
+   "Acı çiğdem",
+   "Q157411"
+  ],
+  [
+   "Kraltacı",
+   "Q157503"
+  ],
+  [
+   "Yara otu",
+   "Q158469"
+  ],
+  [
+   "Sepetçi söğüdü",
+   "Q158590"
+  ],
+  [
+   "Ornithogalum",
+   "Q161148"
+  ],
+  [
+   "Mührüsüleyman",
+   "Q161152"
+  ],
+  [
+   "Begoniaceae",
+   "Q161189"
+  ],
+  [
+   "Palmiye",
+   "Q1096533"
+  ],
+  [
+   "Çin Ispanağı",
+   "Q1130368"
+  ],
+  [
+   "Medine çiçeği",
+   "Q1200680"
+  ],
+  [
+   "Charophyta",
+   "Q133219"
+  ],
+  [
+   "Pulsatilla",
+   "Q147764"
+  ],
+  [
+   "Euphorbia helioscopia",
+   "Q148889"
+  ],
+  [
+   "Veronica officinalis",
+   "Q156402"
+  ],
+  [
+   "Afşar otu",
+   "Q156853"
+  ],
+  [
+   "Adi kızılyaprak",
+   "Q156865"
+  ],
+  [
+   "Sanguisorba",
+   "Q158282"
+  ],
+  [
+   "germeşo",
+   "Q158508"
+  ],
+  [
+   "Ophrys apifera",
+   "Q159291"
+  ],
+  [
+   "Laden",
+   "Q206127"
+  ],
+  [
+   "Kenaf",
+   "Q1137540"
+  ],
+  [
+   "Güzelhatmi",
+   "Q132638"
+  ],
+  [
+   "Ranunculus sceleratus",
+   "Q1339284"
+  ],
+  [
+   "Bataklık unutmabenisi",
+   "Q147165"
+  ],
+  [
+   "Scabiosa",
+   "Q147772"
+  ],
+  [
+   "Poa pratensis",
+   "Q147783"
+  ],
+  [
+   "Çöl minesi",
+   "Q148829"
+  ],
+  [
+   "Kivigiller",
+   "Q156666"
+  ],
+  [
+   "Polygala",
+   "Q156909"
+  ],
+  [
+   "Orchis mascula",
+   "Q157435"
+  ],
+  [
+   "Kurşun kalem ardıcı",
+   "Q157522"
+  ],
+  [
+   "Ejder ağacı",
+   "Q157952"
+  ],
+  [
+   "Mayasıl otu",
+   "Q158472"
+  ],
+  [
+   "Ak zambak",
+   "Q159811"
+  ],
+  [
+   "Taxodium",
+   "Q147392"
+  ],
+  [
+   "Güngüzeli",
+   "Q156275"
+  ],
+  [
+   "Dağ mayasıl otu",
+   "Q157249"
+  ],
+  [
+   "Eşek otu",
+   "Q157353"
+  ],
+  [
+   "Salvia sclarea",
+   "Q157872"
+  ],
+  [
+   "Corydalis",
+   "Q159568"
+  ],
+  [
+   "Anacamptis morio",
+   "Q161153"
+  ],
+  [
+   "Myosotis sylvatica",
+   "Q149464"
+  ],
+  [
+   "Kokulu mührüsüleyman",
+   "Q157430"
+  ],
+  [
+   "Boz söğüt",
+   "Q157540"
+  ],
+  [
+   "Kısamahmut",
+   "Q157714"
+  ],
+  [
+   "Bambul otu",
+   "Q158082"
+  ],
+  [
+   "Amerika lale ağacı",
+   "Q158783"
+  ],
+  [
+   "Kara kiraz",
+   "Q158987"
+  ],
+  [
+   "Nigella",
+   "Q161065"
+  ],
+  [
+   "Arap sümbülü",
+   "Q161151"
+  ],
+  [
+   "Ageratum",
+   "Q132653"
+  ],
+  [
+   "Laburnum",
+   "Q147184"
+  ],
+  [
+   "Noel gülü",
+   "Q147834"
+  ],
+  [
+   "Allium ampeloprasum",
+   "Q148995"
+  ],
+  [
+   "Onobrychis",
+   "Q156932"
+  ],
+  [
+   "Plantago media",
+   "Q157272"
+  ],
+  [
+   "Platanthera bifolia",
+   "Q157433"
+  ],
+  [
+   "Gevrek söğüt",
+   "Q157518"
+  ],
+  [
+   "Centaurium",
+   "Q157703"
+  ],
+  [
+   "Echium",
+   "Q157711"
+  ],
+  [
+   "Alopecurus",
+   "Q158104"
+  ],
+  [
+   "Kara pazı",
+   "Q158505"
+  ],
+  [
+   "Defne yapraklı söğüt",
+   "Q158912"
+  ],
+  [
+   "Misk Maydanozu",
+   "Q1137175"
+  ],
+  [
+   "Tavşanayağı",
+   "Q125813"
+  ],
+  [
+   "Cardamine",
+   "Q147299"
+  ],
+  [
+   "Ortancagiller",
+   "Q156609"
+  ],
+  [
+   "Kırmızı frenk gülü",
+   "Q157668"
+  ],
+  [
+   "Mum çiçeği",
+   "Q157749"
+  ],
+  [
+   "Yabani kına çiçeği",
+   "Q158748"
+  ],
+  [
+   "Filbahri",
+   "Q107394"
+  ],
+  [
+   "Çayır peygamber çiçeğ",
+   "Q1130177"
+  ],
+  [
+   "Durian",
+   "Q1135236"
+  ],
+  [
+   "Kaya koruğu",
+   "Q1136311"
+  ],
+  [
+   "Monteri Servisi",
+   "Q1137183"
+  ],
+  [
+   "balmumu_elma",
+   "Q11643111"
+  ],
+  [
+   "Çobangülü",
+   "Q126256"
+  ],
+  [
+   "Çakşır",
+   "Q1342970"
+  ],
+  [
+   "Hikori",
+   "Q142788"
+  ],
+  [
+   "Cennetkuşu",
+   "Q148904"
+  ],
+  [
+   "Amerika kara kavağı",
+   "Q149319"
+  ],
+  [
+   "Lale ağacı",
+   "Q157236"
+  ],
+  [
+   "Nicar otu",
+   "Q157285"
+  ],
+  [
+   "Alisma",
+   "Q157350"
+  ],
+  [
+   "Telgraf çiçeği",
+   "Q157498"
+  ],
+  [
+   "Badem yapraklı söğüt",
+   "Q157532"
+  ],
+  [
+   "Adi sığırdili",
+   "Q157577"
+  ],
+  [
+   "Suoku",
+   "Q157652"
+  ],
+  [
+   "Phytolacca americana",
+   "Q157853"
+  ],
+  [
+   "Doğu gürgeni",
+   "Q1088271"
+  ],
+  [
+   "Athyrium filix-femina",
+   "Q1345500"
+  ],
+  [
+   "Zantedeschia",
+   "Q147043"
+  ],
+  [
+   "Yalancı Servi",
+   "Q147791"
+  ],
+  [
+   "Sarısalkım",
+   "Q147939"
+  ],
+  [
+   "Caltha",
+   "Q148547"
+  ],
+  [
+   "Yumurta yapraklı orkide",
+   "Q15502088"
+  ],
+  [
+   "Linaria",
+   "Q156692"
+  ],
+  [
+   "Thalictrum",
+   "Q157177"
+  ],
+  [
+   "Keçisedefi",
+   "Q157287"
+  ],
+  [
+   "Yem kanyaşı",
+   "Q157419"
+  ],
+  [
+   "Epipactis helleborine",
+   "Q157426"
+  ],
+  [
+   "Batı çınarı",
+   "Q157739"
+  ],
+  [
+   "Anacamptis pyramidalis",
+   "Q158118"
+  ],
+  [
+   "Sardunya",
+   "Q158387"
+  ],
+  [
+   "Küçük Trabzon hurması",
+   "Q771101"
+  ],
+  [
+   "Oya ağacı",
+   "Q1148692"
+  ],
+  [
+   "Gürgen yapraklı kayacık",
+   "Q1367533"
+  ],
+  [
+   "Agrostemma",
+   "Q148897"
+  ],
+  [
+   "Alp frenk üzümü",
+   "Q149260"
+  ],
+  [
+   "Tarak otugiller",
+   "Q156665"
+  ],
+  [
+   "Şekerciboyasıgiller",
+   "Q156981"
+  ],
+  [
+   "Tarla üçgülü",
+   "Q157334"
+  ],
+  [
+   "Leucojum",
+   "Q157511"
+  ],
+  [
+   "Ateş dikeni",
+   "Q157748"
+  ],
+  [
+   "Gazel otu",
+   "Q157755"
+  ],
+  [
+   "Kapari",
+   "Q157866"
+  ],
+  [
+   "Lolium multiflorum",
+   "Q157883"
+  ],
+  [
+   "Kelebek otu",
+   "Q157923"
+  ],
+  [
+   "Campanula glomerata",
+   "Q158045"
+  ],
+  [
+   "Briza",
+   "Q158120"
+  ],
+  [
+   "Abelya",
+   "Q158261"
+  ],
+  [
+   "Duvar fesleğeni",
+   "Q158578"
+  ],
+  [
+   "Adi sıraca otu",
+   "Q159115"
+  ],
+  [
+   "Monstera",
+   "Q159216"
+  ],
+  [
+   "Thlaspi",
+   "Q1133524"
+  ],
+  [
+   "Sibirya ladini",
+   "Q1137607"
+  ],
+  [
+   "Iris sibirica",
+   "Q145686"
+  ],
+  [
+   "Küçük ebegümeci",
+   "Q153343"
+  ],
+  [
+   "Doğu kayını",
+   "Q1543749"
+  ],
+  [
+   "Deniz lavantası",
+   "Q157375"
+  ],
+  [
+   "Şam çörek otu",
+   "Q158338"
+  ],
+  [
+   "Kaliforniya gelinciği",
+   "Q158795"
+  ],
+  [
+   "Karlı kaya armudu",
+   "Q159560"
+  ],
+  [
+   "Büyük yapraklı acı bakla",
+   "Q159737"
+  ],
+  [
+   "Adi şakayık",
+   "Q159738"
+  ],
+  [
+   "Tüylü fiğ",
+   "Q159752"
+  ],
+  [
+   "Platanthera",
+   "Q161849"
+  ],
+  [
+   "Lambert fındığı",
+   "Q1801446"
+  ],
+  [
+   "Karabaş otu",
+   "Q1342976"
+  ],
+  [
+   "Çalı fiği",
+   "Q148570"
+  ],
+  [
+   "Kandamlası",
+   "Q148926"
+  ],
+  [
+   "Alopecurus pratensis",
+   "Q157346"
+  ],
+  [
+   "Hakiki çuha çiçeği",
+   "Q157842"
+  ],
+  [
+   "İnci çalısı",
+   "Q157972"
+  ],
+  [
+   "Astragalus glycyphyllos",
+   "Q158127"
+  ],
+  [
+   "Küçük üçgül",
+   "Q158179"
+  ],
+  [
+   "Sisymbrium",
+   "Q158183"
+  ],
+  [
+   "Çayır yulafı",
+   "Q159815"
+  ],
+  [
+   "Yabani arpa",
+   "Q1072892"
+  ],
+  [
+   "Kroton",
+   "Q1345646"
+  ],
+  [
+   "Lysimachia nummularia",
+   "Q147305"
+  ],
+  [
+   "Caladium",
+   "Q1521382"
+  ],
+  [
+   "Doronicum",
+   "Q157601"
+  ],
+  [
+   "Farekulağı",
+   "Q157732"
+  ],
+  [
+   "Kırmızı kedi otu",
+   "Q158231"
+  ],
+  [
+   "Veronica hederifolia",
+   "Q158319"
+  ],
+  [
+   "Iberis",
+   "Q158380"
+  ],
+  [
+   "Ateş çiçeği",
+   "Q161080"
+  ],
+  [
+   "Orchis simia",
+   "Q161518"
+  ],
+  [
+   "Viburnum tinus",
+   "Q1321268"
+  ],
+  [
+   "Euphorbia peplus",
+   "Q148924"
+  ],
+  [
+   "Cunninghamia lanceolata",
+   "Q149115"
+  ],
+  [
+   "Balsam kavağı",
+   "Q149471"
+  ],
+  [
+   "Phalaris",
+   "Q157573"
+  ],
+  [
+   "Derman otu",
+   "Q157846"
+  ],
+  [
+   "Sarı boynuzlu gelincik",
+   "Q157916"
+  ],
+  [
+   "Ehrami mayasıl otu",
+   "Q159714"
+  ],
+  [
+   "İsveç üçgülü",
+   "Q159745"
+  ],
+  [
+   "Kaşık otu",
+   "Q160191"
+  ],
+  [
+   "Kum zambağı",
+   "Q1271785"
+  ],
+  [
+   "Turuncu güngüzeli",
+   "Q1424440"
+  ],
+  [
+   "Ruscus",
+   "Q157597"
+  ],
+  [
+   "Mercurialis",
+   "Q157606"
+  ],
+  [
+   "Fiğ yapraklı korunga",
+   "Q157933"
+  ],
+  [
+   "Spiranthes spiralis",
+   "Q159283"
+  ],
+  [
+   "Maun",
+   "Q1247582"
+  ],
+  [
+   "Fazelya",
+   "Q133285"
+  ],
+  [
+   "Fırat kavağı",
+   "Q1374188"
+  ],
+  [
+   "Cadıfındığı",
+   "Q148463"
+  ],
+  [
+   "Sarı huş",
+   "Q1499241"
+  ],
+  [
+   "Irmak labadası",
+   "Q158188"
+  ],
+  [
+   "Okluşalba",
+   "Q158374"
+  ],
+  [
+   "Göl soğanı",
+   "Q159119"
+  ],
+  [
+   "Yumuşak brom",
+   "Q159156"
+  ],
+  [
+   "Boğumluca otu",
+   "Q159299"
+  ],
+  [
+   "Çayır atkuyruğu",
+   "Q1123127"
+  ],
+  [
+   "Aster alpinus",
+   "Q1342885"
+  ],
+  [
+   "Adaçayı yapraklı laden",
+   "Q136801"
+  ],
+  [
+   "Sarı mürdümük",
+   "Q158592"
+  ],
+  [
+   "Gün çiçeği",
+   "Q161075"
+  ],
+  [
+   "Ophrys sphegodes",
+   "Q161476"
+  ],
+  [
+   "Amerika karaağacı",
+   "Q469382"
+  ],
+  [
+   "Japon anasonu",
+   "Q27019"
+  ],
+  [
+   "deniz marulu",
+   "Q1109330"
+  ],
+  [
+   "Amerika dişbudağı",
+   "Q1193369"
+  ],
+  [
+   "Usnea",
+   "Q121799"
+  ],
+  [
+   "Havlıcan",
+   "Q1281083"
+  ],
+  [
+   "Fener ağacı",
+   "Q132703"
+  ],
+  [
+   "Hovenia dulcis",
+   "Q1478203"
+  ],
+  [
+   "Neotinea tridentata",
+   "Q15474500"
+  ],
+  [
+   "Keşişkülahı",
+   "Q157746"
+  ],
+  [
+   "Yünlü yüksük otu",
+   "Q157838"
+  ],
+  [
+   "Havlupüskülü",
+   "Q157860"
+  ],
+  [
+   "Carex hirta",
+   "Q158312"
+  ],
+  [
+   "Altuni üçgül",
+   "Q158941"
+  ],
+  [
+   "Helezonik mührüsüleyman",
+   "Q159281"
+  ],
+  [
+   "Himantoglossum",
+   "Q163991"
+  ],
+  [
+   "Eichhornia",
+   "Q2144596"
+  ],
+  [
+   "Sibirya karaağacı",
+   "Q1079824"
+  ],
+  [
+   "Japon eriği",
+   "Q1250033"
+  ],
+  [
+   "Ariocarpus",
+   "Q131642"
+  ],
+  [
+   "Yabani diş otu",
+   "Q133477"
+  ],
+  [
+   "Büyük zembil otu",
+   "Q140178"
+  ],
+  [
+   "keklikgözü",
+   "Q148907"
+  ],
+  [
+   "Dağ üçgülü",
+   "Q157583"
+  ],
+  [
+   "Dicentra",
+   "Q157857"
+  ],
+  [
+   "Büyük yengeç otu",
+   "Q158994"
+  ],
+  [
+   "Çin karanfili",
+   "Q159013"
+  ],
+  [
+   "Asya gün çiçeği",
+   "Q159111"
+  ],
+  [
+   "Sarı acı bakla",
+   "Q159751"
+  ],
+  [
+   "Spiranthes",
+   "Q163541"
+  ],
+  [
+   "Kumçanı",
+   "Q245982"
+  ],
+  [
+   "Salvia verticillata",
+   "Q129775"
+  ],
+  [
+   "Schizanthus",
+   "Q1425929"
+  ],
+  [
+   "Deniz yaban arpası",
+   "Q1426766"
+  ],
+  [
+   "Kokuşuk çöpleme",
+   "Q149421"
+  ],
+  [
+   "Carex canescens",
+   "Q157766"
+  ],
+  [
+   "Teucrium scordium",
+   "Q158832"
+  ],
+  [
+   "Arı otu",
+   "Q158942"
+  ],
+  [
+   "Serapias",
+   "Q230118"
+  ],
+  [
+   "Çin karaağacı",
+   "Q1074099"
+  ],
+  [
+   "Yalancı portakalağacı",
+   "Q137091"
+  ],
+  [
+   "Mor dut",
+   "Q1520764"
+  ],
+  [
+   "Boyacı papatyası",
+   "Q15551906"
+  ],
+  [
+   "Virjinya hurması",
+   "Q158356"
+  ],
+  [
+   "Glaucium",
+   "Q158826"
+  ],
+  [
+   "Dağ labadası",
+   "Q159084"
+  ],
+  [
+   "Yumrulu salkım otu",
+   "Q159237"
+  ],
+  [
+   "Çayır salebi",
+   "Q159287"
+  ],
+  [
+   "Kırmızı boynuzlu gelincik",
+   "Q159368"
+  ],
+  [
+   "Neotinea",
+   "Q954710"
+  ],
+  [
+   "Erkenci unutmabeni",
+   "Q1430020"
+  ],
+  [
+   "Pinus ayacahuite",
+   "Q1546541"
+  ],
+  [
+   "Kılçıksız brom",
+   "Q159066"
+  ],
+  [
+   "Mor sığırkuyruğu",
+   "Q159104"
+  ],
+  [
+   "Küçük taş yoncası",
+   "Q159138"
+  ],
+  [
+   "Haç otu",
+   "Q159244"
+  ],
+  [
+   "Küçük uyuz otu",
+   "Q159263"
+  ],
+  [
+   "Symphytum tuberosum",
+   "Q159613"
+  ],
+  [
+   "Veronica verna",
+   "Q160045"
+  ],
+  [
+   "Havvaanaeli",
+   "Q1281021"
+  ],
+  [
+   "Asya ak huşu",
+   "Q1373854"
+  ],
+  [
+   "Yeşil çöpleme",
+   "Q149328"
+  ],
+  [
+   "Cupressus funebris",
+   "Q149709"
+  ],
+  [
+   "Katırkuyruğu",
+   "Q158369"
+  ],
+  [
+   "Salvia nemorosa",
+   "Q159121"
+  ],
+  [
+   "İğde yapraklı söğüt",
+   "Q159484"
+  ],
+  [
+   "Japon kayını",
+   "Q1078985"
+  ],
+  [
+   "Kore mazısı",
+   "Q1196569"
+  ],
+  [
+   "Achillea nobilis",
+   "Q1285422"
+  ],
+  [
+   "Ebegümeci",
+   "Q136377"
+  ],
+  [
+   "Yürüyen palmiye",
+   "Q140538"
+  ],
+  [
+   "Amur kirazı",
+   "Q149392"
+  ],
+  [
+   "Parmaklı ayak otu",
+   "Q158237"
+  ],
+  [
+   "Sakallı çan çiçeği",
+   "Q158949"
+  ],
+  [
+   "Ak menekşe",
+   "Q159046"
+  ],
+  [
+   "Yassı salkım otu",
+   "Q159258"
+  ],
+  [
+   "Orchis pallens",
+   "Q159298"
+  ],
+  [
+   "Tüylü mürdümük",
+   "Q159773"
+  ],
+  [
+   "Pilosella",
+   "Q9059678"
+  ],
+  [
+   "Ayı fındığı",
+   "Q1281140"
+  ],
+  [
+   "Misk gülü",
+   "Q141182"
+  ],
+  [
+   "Çay yapraklı söğüt",
+   "Q1425243"
+  ],
+  [
+   "Datura inoxia",
+   "Q1519478"
+  ],
+  [
+   "Beyaz dağ taşkıranı",
+   "Q159367"
+  ],
+  [
+   "Scabiosa atropurpurea",
+   "Q159446"
+  ],
+  [
+   "Ravent",
+   "Q1109580"
+  ],
+  [
+   "Japon kızılağacı",
+   "Q1196169"
+  ],
+  [
+   "Çin kayını",
+   "Q1342471"
+  ],
+  [
+   "Sarı at kestanesi",
+   "Q159620"
+  ],
+  [
+   "Sarı keten",
+   "Q159858"
+  ],
+  [
+   "Japon cevizi",
+   "Q1655870"
+  ],
+  [
+   "Bataklık kazayağı",
+   "Q17271835"
+  ],
+  [
+   "Anacamptis laxiflora",
+   "Q266732"
+  ],
+  [
+   "Çin lale ağacı",
+   "Q1074257"
+  ],
+  [
+   "Agave fourcroydes",
+   "Q136120"
+  ],
+  [
+   "Formoza yalancı servisi",
+   "Q136170"
+  ],
+  [
+   "Pinus engelmannii",
+   "Q137009"
+  ],
+  [
+   "Scandix",
+   "Q1439641"
+  ],
+  [
+   "Fransız lavantası",
+   "Q1450735"
+  ],
+  [
+   "Serapias vomeracea",
+   "Q1472728"
+  ],
+  [
+   "Iris xiphium",
+   "Q1505610"
+  ],
+  [
+   "Akçakesme",
+   "Q1512683"
+  ],
+  [
+   "Populus grandidentata",
+   "Q1536353"
+  ],
+  [
+   "kavak yapraklı huş",
+   "Q1543680"
+  ],
+  [
+   "Veronica montana",
+   "Q159502"
+  ],
+  [
+   "Pürtüklü üçgül",
+   "Q159827"
+  ],
+  [
+   "Ophrys tenthredinifera",
+   "Q931138"
+  ],
+  [
+   "Ipomoea purga",
+   "Q1123117"
+  ],
+  [
+   "Dağ kirazı",
+   "Q1258395"
+  ],
+  [
+   "Kış semiz otu",
+   "Q1376670"
+  ],
+  [
+   "Büyük kozalaklı ardıç",
+   "Q138307"
+  ],
+  [
+   "Amerika kayacığı",
+   "Q1489573"
+  ],
+  [
+   "Yıldızlı üçgül",
+   "Q1491092"
+  ],
+  [
+   "Alp üçgülü",
+   "Q159593"
+  ],
+  [
+   "Tüylü brom",
+   "Q159955"
+  ],
+  [
+   "Amerika fındığı",
+   "Q468659"
+  ],
+  [
+   "Ophrys fusca",
+   "Q900777"
+  ],
+  [
+   "Sikatlar",
+   "Q1089795"
+  ],
+  [
+   "Euphorbia marginata",
+   "Q1152788"
+  ],
+  [
+   "Horozibiği",
+   "Q1186867"
+  ],
+  [
+   "Himalaya yabani kirazı",
+   "Q150149"
+  ],
+  [
+   "Parıltılı kayın",
+   "Q1532567"
+  ],
+  [
+   "Kanada porsuğu",
+   "Q1723511"
+  ],
+  [
+   "Romulea",
+   "Q587958"
+  ],
+  [
+   "Küçük turnagagası",
+   "Q10360891"
+  ],
+  [
+   "Carolina sugası",
+   "Q1044374"
+  ],
+  [
+   "Çuvan",
+   "Q10926875"
+  ],
+  [
+   "Kola ağacı",
+   "Q1185081"
+  ],
+  [
+   "Ophrys bombyliflora",
+   "Q1260073"
+  ],
+  [
+   "Serapias cordigera",
+   "Q1301974"
+  ],
+  [
+   "Orchis provincialis",
+   "Q1314791"
+  ],
+  [
+   "Salvia argentea",
+   "Q1431474"
+  ],
+  [
+   "Gri yapraklı söğüt",
+   "Q158458"
+  ],
+  [
+   "Dağ kısamahmudu",
+   "Q159340"
+  ],
+  [
+   "Kaya cehrisi",
+   "Q114259"
+  ],
+  [
+   "Populus lasiocarpa",
+   "Q1306148"
+  ],
+  [
+   "Kardinal çiçeği",
+   "Q1396837"
+  ],
+  [
+   "Henry ıhlamuru",
+   "Q142912"
+  ],
+  [
+   "Kahverengi bataklık üçgülü",
+   "Q160055"
+  ],
+  [
+   "Anacamptis papilionacea",
+   "Q6632387"
+  ],
+  [
+   "Çin sugası",
+   "Q1073911"
+  ],
+  [
+   "Ulmus thomasii",
+   "Q1147786"
+  ],
+  [
+   "Pis kokulu çayırsedefi",
+   "Q1255793"
+  ],
+  [
+   "Himantoglossum caprinum",
+   "Q1315516"
+  ],
+  [
+   "Işgın",
+   "Q1376178"
+  ],
+  [
+   "Kalpkalbekarşı",
+   "Q148960"
+  ],
+  [
+   "Kedi Otugiller",
+   "Q15074600"
+  ],
+  [
+   "Bataklık farekulağı",
+   "Q160247"
+  ],
+  [
+   "Yayla sütotu",
+   "Q160345"
+  ],
+  [
+   "söküotu",
+   "Q6053198"
+  ],
+  [
+   "Açık tohumlular",
+   "Q1329304"
+  ],
+  [
+   "Bodur cehri",
+   "Q145255"
+  ],
+  [
+   "Tayvan su sediri",
+   "Q146734"
+  ],
+  [
+   "Kahverengi üçgül",
+   "Q160246"
+  ],
+  [
+   "Japon ıhlamuru",
+   "Q161442"
+  ],
+  [
+   "Çin huşu",
+   "Q290605"
+  ],
+  [
+   "Japon kayacığı",
+   "Q1072399"
+  ],
+  [
+   "Yeşil köpekdili",
+   "Q1203135"
+  ],
+  [
+   "Achillea macrophylla",
+   "Q1290936"
+  ],
+  [
+   "Yünlü üçgül",
+   "Q1415674"
+  ],
+  [
+   "Su sıraca otu",
+   "Q160256"
+  ],
+  [
+   "Steveniella satyrioides",
+   "Q1728715"
+  ],
+  [
+   "Orchis anatolica",
+   "Q2905499"
+  ],
+  [
+   "Ulmus macrocarpa",
+   "Q1037467"
+  ],
+  [
+   "Kenger",
+   "Q11151237"
+  ],
+  [
+   "Macar üçgülü",
+   "Q11742449"
+  ],
+  [
+   "Pisikulağı",
+   "Q1282705"
+  ],
+  [
+   "Kara gözlü turnagagası",
+   "Q136923"
+  ],
+  [
+   "Büyük çiçekli kaplan otu",
+   "Q1434698"
+  ],
+  [
+   "Achillea collina",
+   "Q15257146"
+  ],
+  [
+   "Ilex colchica",
+   "Q15383610"
+  ],
+  [
+   "Yalancı kenevir",
+   "Q15533257"
+  ],
+  [
+   "Mavi söğüt",
+   "Q1592917"
+  ],
+  [
+   "Çin balsam kavağı",
+   "Q1073825"
+  ],
+  [
+   "Achillea setacea",
+   "Q10871274"
+  ],
+  [
+   "Yabani pirinç",
+   "Q15251393"
+  ],
+  [
+   "Deniz üçgülü",
+   "Q15543765"
+  ],
+  [
+   "İsviçre söğüdü",
+   "Q159822"
+  ],
+  [
+   "Sarı sıraca otu",
+   "Q160079"
+  ],
+  [
+   "Mor eğikçiçek",
+   "Q849890"
+  ],
+  [
+   "Acımık",
+   "Q12866704"
+  ],
+  [
+   "Sideritis scardica",
+   "Q15367189"
+  ],
+  [
+   "İtalya kuzugevreği",
+   "Q15396518"
+  ],
+  [
+   "Akdeniz taş yoncası",
+   "Q15477415"
+  ],
+  [
+   "Ophrys umbilicata",
+   "Q490831"
+  ],
+  [
+   "Fagus longipetiolata",
+   "Q1005330"
+  ],
+  [
+   "Boynuz otları",
+   "Q12207651"
+  ],
+  [
+   "Cephalanthera epipactoides",
+   "Q15443781"
+  ],
+  [
+   "Sarı çiçekli kısamahmut",
+   "Q1553939"
+  ],
+  [
+   "Ok yapraklı üçgül",
+   "Q15544469"
+  ],
+  [
+   "Tulipa cypria",
+   "Q15546347"
+  ],
+  [
+   "Orman kafesotu",
+   "Q17417209"
+  ],
+  [
+   "Doğu kızılağacı",
+   "Q6773197"
+  ],
+  [
+   "Fraxinus sogdiana",
+   "Q1024066"
+  ],
+  [
+   "Fındık yapraklı huş",
+   "Q1110521"
+  ],
+  [
+   "Çin ak kavağı",
+   "Q11127825"
+  ],
+  [
+   "Doğu düğün çiçeği",
+   "Q12209031"
+  ],
+  [
+   "Doğu kartopu",
+   "Q12213084"
+  ],
+  [
+   "Yalancı mazı",
+   "Q12317810"
+  ],
+  [
+   "Altuni şifa otu",
+   "Q1534536"
+  ],
+  [
+   "Kaliforniya cehrisi",
+   "Q15539781"
+  ],
+  [
+   "Serapias bergonii",
+   "Q3955777"
+  ],
+  [
+   "Korumürdüğümü",
+   "Q10511345"
+  ],
+  [
+   "Doğu mührüsüleymanı",
+   "Q12227444"
+  ],
+  [
+   "Sarı civanperçemi",
+   "Q12234008"
+  ],
+  [
+   "Girit sateri",
+   "Q12248164"
+  ],
+  [
+   "Kafkas tüylü huşu",
+   "Q15375916"
+  ],
+  [
+   "Himalaya kızılağacı",
+   "Q15376140"
+  ],
+  [
+   "İtalya taş yoncası",
+   "Q15472870"
+  ],
+  [
+   "Ipomoea orizabensis",
+   "Q15484739"
+  ],
+  [
+   "Bizon üçgülü",
+   "Q15546026"
+  ],
+  [
+   "Koca pireotu",
+   "Q15555509"
+  ],
+  [
+   "Pir gentiyanı",
+   "Q15560296"
+  ],
+  [
+   "Achillea aleppica",
+   "Q15585243"
+  ],
+  [
+   "Achillea crithmifolia",
+   "Q15586894"
+  ],
+  [
+   "Tepeli labada",
+   "Q15599692"
+  ],
+  [
+   "Achillea cretica",
+   "Q340262"
+  ],
+  [
+   "Sibirya mührüsüleymanı",
+   "Q12227443"
+  ],
+  [
+   "Kardikeni",
+   "Q12229661"
+  ],
+  [
+   "Teucrium divaricatum",
+   "Q15370933"
+  ],
+  [
+   "Laz salebi",
+   "Q15447670"
+  ],
+  [
+   "Avrupa taş yoncası",
+   "Q15474661"
+  ],
+  [
+   "Gökyiğit soğanı",
+   "Q15519763"
+  ],
+  [
+   "Artvin kuduz otu",
+   "Q15531654"
+  ],
+  [
+   "Dik üçgül",
+   "Q15543742"
+  ],
+  [
+   "Centaurea behen",
+   "Q15563251"
+  ],
+  [
+   "Purdom kavağı",
+   "Q10895223"
+  ],
+  [
+   "Çin cehrisi",
+   "Q10895651"
+  ],
+  [
+   "Bodur şifa otu",
+   "Q12723063"
+  ],
+  [
+   "Çin Kartopu",
+   "Q15232320"
+  ],
+  [
+   "Kafkas söğüdü",
+   "Q15377051"
+  ],
+  [
+   "Osmanlı salebi",
+   "Q15447453"
+  ],
+  [
+   "Zarif taş yoncası",
+   "Q15471870"
+  ],
+  [
+   "Güney taş yoncası",
+   "Q15474322"
+  ],
+  [
+   "Tilkiüzümü",
+   "Q15545603"
+  ],
+  [
+   "Japon cehrisi",
+   "Q15546409"
+  ],
+  [
+   "Kore cehrisi",
+   "Q11092805"
+  ],
+  [
+   "Patlak otu",
+   "Q11465558"
+  ],
+  [
+   "Büyük mührüsüleyman",
+   "Q15227033"
+  ],
+  [
+   "Trifolium acaule",
+   "Q15544539"
+  ],
+  [
+   "Afrika üçgülü",
+   "Q15545292"
+  ],
+  [
+   "Achillea multifida",
+   "Q15585794"
+  ],
+  [
+   "Aztek üçgülü",
+   "Q15546493"
+  ],
+  [
+   "Micropus supinus",
+   "Q15560062"
+  ],
+  [
+   "Dikenli çörtük",
+   "Q15572132"
+  ],
+  [
+   "Aptesbozan otu",
+   "Q1245955"
+  ],
+  [
+   "Tahtacı otu",
+   "Q15348630"
+  ],
+  [
+   "Satureja cuneifolia",
+   "Q15364005"
+  ],
+  [
+   "Bozdağ geyikgöbeği",
+   "Q15594024"
+  ],
+  [
+   "Anacamptis coriophora",
+   "Q158144"
+  ],
+  [
+   "Süt otugiller",
+   "Q12244411"
+  ],
+  [
+   "Kafesotu",
+   "Q1660741"
+  ],
+  [
+   "Limodorum abortivum var. rubrum",
+   "Q21380885"
+  ],
+  [
+   "Arizona göknarı",
+   "Q14955046"
+  ],
+  [
+   "Anadolu korungası",
+   "Q15536295"
+  ],
+  [
+   "Sinerarya",
+   "Q15591639"
+  ],
+  [
+   "Turuncu şahin otu",
+   "Q159107"
+  ],
+  [
+   "Vasabi",
+   "Q15548023"
+  ],
+  [
+   "Çok tohumlu kazayağı",
+   "Q159109"
+  ],
+  [
+   "Doğu hanımelisi",
+   "Q16121245"
+  ],
+  [
+   "İngiliz karaağacı",
+   "Q1342743"
+  ],
+  [
+   "Altın haşhaş",
+   "Q1578328"
+  ],
+  [
+   "bakteri",
+   "Q10876"
+  ],
+  [
+   "Arkea",
+   "Q10872"
+  ],
+  [
+   "Kırmızı algler",
+   "Q103169"
+  ]
+ ],
+ "hayvanAdd": [
+  [
+   "Eşek",
+   [
+    "Merkep"
+   ]
+  ],
+  [
+   "Deve",
+   []
+  ],
+  [
+   "Hindi",
+   [
+    "Hint tavuğu"
+   ]
+  ],
+  [
+   "Papağan",
+   []
+  ],
+  [
+   "Bülbül",
+   []
+  ],
+  [
+   "Leylek",
+   []
+  ],
+  [
+   "Sığırcık",
+   []
+  ],
+  [
+   "Kırlangıç",
+   []
+  ],
+  [
+   "Yarasa",
+   [
+    "Yarasalar"
+   ]
+  ],
+  [
+   "Kirpi",
+   [
+    "Kirpiler"
+   ]
+  ],
+  [
+   "Porsuk",
+   []
+  ],
+  [
+   "Sansar",
+   []
+  ],
+  [
+   "Geyik",
+   []
+  ],
+  [
+   "Ceylan",
+   []
+  ],
+  [
+   "Salyangoz",
+   [
+    "Kara salyangozu"
+   ]
+  ],
+  [
+   "Yengeç",
+   []
+  ],
+  [
+   "Istakoz",
+   []
+  ],
+  [
+   "Kertenkele",
+   [
+    "Kertenkeleler"
+   ]
+  ],
+  [
+   "Solucan",
+   [
+    "Yer solucanı"
+   ]
+  ],
+  [
+   "Yaban domuzu",
+   []
+  ],
+  [
+   "Kanguru",
+   []
+  ],
+  [
+   "Zürafa",
+   []
+  ],
+  [
+   "Gergedan",
+   []
+  ],
+  [
+   "Su aygırı",
+   [
+    "Hipopotam"
+   ]
+  ],
+  [
+   "Kunduz",
+   []
+  ],
+  [
+   "Vaşak",
+   [
+    "Lynx"
+   ]
+  ],
+  [
+   "Puma",
+   []
+  ],
+  [
+   "Jaguar",
+   []
+  ],
+  [
+   "Leopar",
+   []
+  ],
+  [
+   "Çita",
+   []
+  ],
+  [
+   "Goril",
+   [
+    "Gorilla"
+   ]
+  ],
+  [
+   "Şempanze",
+   [
+    "Şempanzeler"
+   ]
+  ],
+  [
+   "Orangutan",
+   []
+  ],
+  [
+   "Koala",
+   []
+  ],
+  [
+   "Lama",
+   []
+  ],
+  [
+   "Bizon",
+   []
+  ],
+  [
+   "Pelikan",
+   []
+  ],
+  [
+   "Kuğu",
+   []
+  ],
+  [
+   "Flamingo",
+   []
+  ],
+  [
+   "Kumru",
+   []
+  ],
+  [
+   "Serçe",
+   []
+  ],
+  [
+   "Sincap",
+   []
+  ],
+  [
+   "Kurt",
+   []
+  ],
+  [
+   "Çakal",
+   []
+  ],
+  [
+   "Tilki",
+   []
+  ],
+  [
+   "Ayı",
+   []
+  ],
+  [
+   "Kaplan",
+   []
+  ]
+ ],
+ "hayvanObscure": [
+  "Malay Tepeli Argusu",
+  "Büyük sabun balığı",
+  "Sumatra Kısakanadı",
+  "Filipin Telli Drongosu",
+  "Probosciger",
+  "Asya dik kuyruklu ötleğeni",
+  "Bogenvil Islıkçısı",
+  "Flores Kısakanadı",
+  "Marmaronetta",
+  "Bugenvil Ada Ardıcı",
+  "Bugenvil Adası Gözlükçüsü",
+  "Buru Çalı Ötleğeni",
+  "Seram Çalı Ötleğeni",
+  "Mniotilta",
+  "Bogenvil monarkı",
+  "Kalao Mavi Sinekkapanı",
+  "Bogenvil Ardıcı",
+  "Kolugo",
+  "Afrika kaplan balıkçılı",
+  "Sibirya mersin balığı",
+  "Koyu sırtlı saka",
+  "Siyah iskete",
+  "Kap kaşıkgagası",
+  "Kuzey Suötleğeni",
+  "Filipinler ağaçkakanı",
+  "Hint benekli kartalı",
+  "Kırmızı iskete",
+  "Takkeli Ötleğen",
+  "Yeşil göğüslü mango",
+  "Kızıl kaşıkgaga",
+  "Palmiye Ötleğeni",
+  "Kırmızı başlı çütre",
+  "And isketesi",
+  "Kolumbiya yünlü maymunu",
+  "Gümüş yünlü maymun",
+  "Amerika ağaç serçesi",
+  "Asya kısa parmaklı toygarı",
+  "turuncu boğazlı ötleğen",
+  "Kanada Ötleğeni",
+  "Kaplan Ötleğeni",
+  "Turdoides altirostris",
+  "Bonaparte Tinamusu",
+  "Cava Yaprakkuşu",
+  "Delikliler",
+  "Dinoflagellata",
+  "Işınlılar"
+ ]
+}

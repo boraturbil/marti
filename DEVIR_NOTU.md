@@ -1,3 +1,14 @@
+## UPDATE 2026-11-29 final repair (read first; the older "RUNNING" sections are stale)
+- No agents or agy workers are running. agy quota resets about 00:20.
+- Repair script: `v3/tools/fix/FINAL_FIX.js` (re-runnable; sources `v3/rev/agy/FINAL_FIX_sources.json`). Re-running the older C*/Q_* worker scripts can undo it; do not run them (C7b used Vertebrata Q25241 as "Animalia").
+- DONE: hayvan.js restored from HEAD; 726 rows with a positive Wikidata plant/fungus match + bakteri/Arkea/Kirmizi algler removed; C7b animal adds + 22 long-missing common animals added. Wrongly removed nuts, Hosaf/Churchill/Frozen, Mars Entertainment Group, Ankara aliases restored. Heavy over-flagging (bit 16) undone, by label judgement (not web-verified); dunya_sehri uses sitelinks >= 70 + province names; havayolu/dosya/video_oyunu still have many flags.
+- DONE: obscure-row engine rule; tier_full_test now counts visible rows only (63/63). INV_FIX (21 aliases removed; doubtful: "kaş" folds onto "Kas" (muscle), ayran/pide in kahvaltilik). Stale share.list entries removed, closed-set expect counts fixed.
+- Tests: v2 check 868/868; tier_full 63/63; score 24/24; match 22/22; game_smoke 9/9; invalid 9/9; plates72 pass; alias_audit collisions 2 (HEAD 21). NOT checked in the browser (navigation denied).
+- RED: v3/tools/check.js 44 errors: 39 "gecerli eksen yok" (36 already at HEAD; new today: avrupa_kulubu_01, milli_park_tr_01, turk_universitesi_01, because pools grew without shares and fall under POP_MIN_COVERAGE 0.6); 4 "share toplami" (spor_dali, havayolu, super_lig, sinan_yapisi: stale entries removed, values not rescaled); 1 data size budget (2048 KB > 1843 KB).
+- Also lost yaygin/nadir (still have other modes, so no check.js error): antik_uygarlik_01; yapay_zeka_01 lost yaygin/nadir/combo modes. sinan_yapisi_01 gained yaygin/nadir. tier_full went 75 -> 63 for these reasons.
+- Options for no-axis questions: fetch Trends shares for the new rows; or user decides on the coverage gate; or leave them out of the daily route. For share sums: refetch, or proportional rescale if the user accepts.
+- OPEN: end screen redesign waits for the user go. Trends fetch stopped at icat_01 (Google blocking), resumable; shares are preview only (96_share_v2.js --apply NOT run). SHARE_REAL_V2.md, harvest/96_doubts.json and logs left uncommitted. Turkish lira year rule (1923 vs 2005) undecided and unchanged.
+
 ## UPDATE 2026-11-29 ~22:30 (read first)
 DONE today (all on entegrasyon):
 - Hard rule, every tier non-empty in every question/mode: engine applyRankTiers + tools/tier_full_test.js (75/75, 69 questions).

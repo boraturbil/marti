@@ -10,7 +10,7 @@
   rows: [
     ["C",["C programlama dili","C programming language","C language"],1972,"Q15777",166,5],
     ["C++",["c artı artı","c plus plus","cpp"],1983,"Q2407",149,6],
-    ["C#",["Microsoft Java","c sharp","c diyez","csharp"],2001,"Q2370",115,6],
+    ["C#",["c sharp","c diyez","csharp"],2001,"Q2370",115,6],
     ["JavaScript",[],1995,"Q2005",163,4],
     ["Java",["java programming language"],1995,"Q251",159,4],
     ["CSS",["Geçişli Stil Sayfaları","Cascading Style Sheets"],1996,"Q46441",135,4],

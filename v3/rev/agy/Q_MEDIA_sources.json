@@ -1,0 +1,18 @@
+{
+  "id": "Q_MEDIA",
+  "accessed": "2026-11-29",
+  "years": [
+    {"pool": "turk_dizisi", "label": "Aşk-ı Memnu", "from": 1975, "to": 2008, "sources": ["https://www.haberturk.com/ask-i-memnu-hangi-yil-cekildi-ne-zaman-yayinlandi-3696773", "https://www.thetvdb.com/series/forbidden-love-2008/episodes/4193703"], "note": "2008 Kanal D series, first episode 4 Eylul 2008 (Wikidata Q794784 start 2008-09-04)"},
+    {"pool": "turk_dizisi", "label": "Doktorlar", "from": 1989, "to": 2006, "sources": ["https://www.milligazete.com.tr/doktorlar-dizisi-kac-bolum-toplam-kac-sezon-surdu-ilk-bolum-ne-zaman-yayinlandi-final-hangi-tarihte-yapildi", "https://www.turkgun.com/televizyon-dizi-film/doktorlar-dizisi-kac-yil-surdu-kac-bolum-kac-sezon/401727"], "note": "Show TV, started 28 Dec 2006; no TRT 1989 Doktorlar found"},
+    {"pool": "turk_filmi", "label": "Araf", "from": 2006, "to": 2012, "sources": ["https://cineuropa.org/film/225173/", "https://europeanfilmawards.eu/en_EN/film/araf-somewhere-in-between.6052"], "note": "Production 2012, Venice 2012 competition. Turkish release date NOT verified; 2012 used as production/festival year"}
+  ],
+  "years_unchanged_checked": [
+    {"pool": "turk_dizisi", "label": "Çalıkuşu", "year": 1986, "sources": ["https://kureansiklopedi.com/tr/detay/calikusu-dizi-1986-028c5"], "note": "1986 TRT 1 version kept. Wikidata Q15709921 start 2013 looks like the Kanal D remake; row item ambiguity NOT resolved"}
+  ],
+  "removed_foreign_rows": {
+    "pool": "turk_filmi",
+    "basis": "Wikidata P364 original language (query.wikidata.org, fetched 2026-11-29): no Turkish (Q256) credit, English/Bosnian/other original language",
+    "labels": ["Hüzün Üçgeni", "Nereye Gidiyorsun Aida?", "The Water Diviner", "Fuse", "Klondike", "The Man Who Sold His Skin", "Children of Sarajevo", "Yor, the Hunter from the Future", "L'Immortelle", "Meeting with Pol Pot", "The War Show"]
+  },
+  "kept_borderline_for_review": ["Kebab Connection", "Yasemin", "Berlin in Berlin", "Kuşlar Bizim Gibi", "Astana - My Love (turk_dizisi, Kazakh-language credit; not removed)"]
+}
