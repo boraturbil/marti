@@ -120,8 +120,8 @@
 
   function setSub(sub) {
     st.sub = sub;
-    // öneri ekrandayken kutu kilitli: motor bekleyen öneri varken gönderimleri yok sayar, EVET/HAYIR ile cevaplanmalı
-    if (els.input) els.input.readOnly = (sub === 'confirm');
+    // öneri ekrandayken kutu kilitli DEĞİL: oyuncu silip yeniden yazabilir (input olayı öneriyi kapatır)
+    if (els.input) els.input.readOnly = false;
     els.main.setAttribute('data-sub', sub);
     renderKeys();
   }
@@ -462,7 +462,8 @@
       els.info.addEventListener('blur', function () { setInfo(false); });
       els.input = h('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'go', maxlength: '80', 'aria-label': 'Cevabın', placeholder: 'Cevabını yaz…' });
       els.input.addEventListener('input', function () {
-        if (st.sub === 'confirm') { dropConfirm(); setSub('input'); }
+        // öneri açıkken tek karakter bile değişirse öneri kalkar, yazmaya devam edilir
+        if (st.sub === 'confirm') { dropConfirm(); U.act('cancelConfirm'); setSub('input'); }
       });
       var send = h('button', { class: 'btn btn-primary btn-sq', type: 'button', 'aria-label': 'Gönder', title: 'Gönder (Enter)', onclick: function () { submit(); } }, [ico('enter')]);
       els.answer = h('div', { class: 'answer' }, [els.input, send]);
@@ -616,6 +617,8 @@
         if (btn) { U.clear(btn); btn.appendChild(h('span', { class: 'reported', text: 'Bildirildi' + (n ? ' · toplam ' + n : '') })); }
       },
       'answer:valid': function (d) { st.lastValid = d || null; },
+      // süre dolarken motor kutudaki yazıyı ister (Enter'a basılmamış cevap)
+      'answer:draft': function (d) { if (d && els.input && st.sub !== 'result') d.raw = els.input.value || ''; },
       'era:change': function (d) {
         st.era = (d && d.eraId) || null;
         st.eraYear = d ? d.year : null;

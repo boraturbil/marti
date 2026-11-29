@@ -1180,6 +1180,23 @@
 
   function handleTimeout() {
     if (state.phase !== 'question') return;
+    // Kullanıcı isteği: süre dolduğunda kutuda yazı varsa Enter'a basılmamış olsa bile o cevap değerlendirilir.
+    var draft = { raw: '' };
+    try { bus.emit('answer:draft', draft); } catch (e) { draft.raw = ''; }
+    var rawT = String(draft.raw || '').trim();
+    if (!rawT && state.pendingConfirm) rawT = state.pendingConfirm.raw || '';
+    if (rawT && !state.locked) {
+      var resT = null;
+      try { resT = matchAnswer(state.question, rawT); } catch (e) { resT = null; }
+      var rowT = resT && resT.row;
+      if (rowT && (resT.type === 'valid' || resT.type === 'confirm')) {
+        state.pendingConfirm = null;
+        state.locked = true;
+        finalizeAnswer(rowT, rawT, Boolean(resT.fuzzy || resT.autoFuzzy || resT.type === 'confirm'));
+        return;
+      }
+    }
+    state.pendingConfirm = null;
     state.locked = true;
     bus.emit('answer:timeout', {});
     recordZeroResult('(süre doldu)', 'sure');
@@ -1735,6 +1752,11 @@
       state.hasNoneThisQuestion = true;
       state.lastReportKind = 'none';
       bus.emit('answer:none', { raw: raw, newerThanAsOf: Boolean(res.newerThanAsOf), canReport: true });
+    },
+    // Oyuncu öneri açıkken kutuyu düzenlemeye başladı: öneri sessizce kapanır, yeni yazı normal gönderilir.
+    cancelConfirm: function () {
+      if (state.phase !== 'question' || state.locked) return;
+      state.pendingConfirm = null;
     },
     confirmSuggestion: function (accept) {
       if (state.phase !== 'question' || !state.pendingConfirm || state.locked) return;
