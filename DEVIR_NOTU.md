@@ -23,7 +23,9 @@
 
 **Not verified:** sounds/music never judged by ear; mobile keyboard open; overlay windows (how-to, about, reports) in paper style.
 
-**Wikipedia pageview job:** `D:wiki_dumpsprocess.sh` runs in the background of this session; 14 of 28 files done at 04:55 local on 2026-11-29 (all `bad=0`, about 4 files per 10 min, expected to finish around 05:30-05:40). It skips files that already have `part/<name>.tsv`, so restarting is safe. If the process is gone, check whether `process.sh` skips finished files before restarting it. When all are done: `cd v3; PVWORK=D:/wiki_dumps node tools/harvest/81_dump_pv.js build`, then `node tools/harvest/85_share_emit.js` (preview only, do NOT `--apply`). Earlier preview showed pageviews alone are a bad share proxy for capitals; suggestion: keep AI estimates for the top ~40, use pageviews for the long tail (user has not decided).
+**ALL WORK STOPPED by the user on 2026-11-29 (about 05:00 local). Do not restart anything until the user asks.** Stopped: the Wikipedia job and the preview server (port 5186). No jobs or agents are running.
+
+**Wikipedia pageview job (stopped):** 14 of 28 files done (`D:wiki_dumpspart*.tsv`, all `bad=0`; `data/` + `part/` about 17 GB, outside the repo). Resume: `bash /d/wiki_dumps/process.sh > /d/wiki_dumps/process.log 2>&1` (run in background; it skips files that already have `part/<name>.tsv`, so the interrupted ones are redone; it overwrites `process.log`). Killing only the parent shell leaves `xargs`/`bzcat`/`node` children alive, so stop those too. When all 28 are done: `cd v3; PVWORK=D:/wiki_dumps node tools/harvest/81_dump_pv.js build`, then `node tools/harvest/85_share_emit.js` (preview only, do NOT `--apply`). Earlier preview showed pageviews alone are a bad share proxy for capitals; suggestion: keep AI estimates for the top ~40, use pageviews for the long tail (user has not decided).
 
 ## Ne bu
 Türkçe, piksel sanat "çoğu insanın vereceği cevabı tahmin et" tarayıcı oyunu. Yalnız PC. Saf HTML/CSS/JS,
@@ -67,7 +69,7 @@ klasik script (file:// açılır), harici kütüphane/API yok (tarandı: http/fe
 Opus kontrol/plan (alt ajan) → agy hydrogen/argon uygular (dosya sahipliğine göre en çok 3 paralel işçi) → Opus kontrol. DERS: paralel agy işçileri birbirinin dosyasını yedekten geri yüklememeli; brief'te dosya sahipliği ve "geri yükleme yok" yazılmalı, brief dosyaları benzersiz adlı olmalı.
 
 ## Kim ne yapıyor
-- 2026-11-29 Claude (Emir session), v3 paper style round 3: finished and pushed to entegrasyon; no one is editing v3 files now.
+- 2026-11-29 Claude (Emir session): stopped at the user's request; everything pushed to entegrasyon; no one is editing v3 files now.
 - `agy arkaplan` + `entegrasyon`: TAMAM (2026-11-23, dal `agy/arkaplan`). 36 yeni sahne (`v3/scenes/bg_a.js..bg_f.js`) + `PICK_BY_YEAR` (46 yıl sahnesi + `bogaz` = 47 tema), `walker.js` `ROADS` (47 palet), `index.html`, `game.js`/`ui/question.js` isteğe bağlı `scene` alanı, `q_demo.js`/`q_demo2.js` 4 soru `scene` etiketi, `v3/tools/scene_pick_test.js` eklendi.
   - Kontroller: `node --check` PASS, `scene_smoke.js --year-table` 47/47, `scene_pick_test.js` 46/46 PASS, `check.js --demo` 0 HATA, `match_test.js` 19/19, `score_test.js` 8/8, `v2/tools/check.js` 868/868, `shot_scenes.js --all --check` 12/12 sheet OK.
   - Tarayıcı duman testi (Edge headless + yerel HTTP 8123): `?scene=<id>` 36/36, `walkTo(-9000/537/1566/1915/2022)` 5/5, soru→sonuç turu (1988 → `berlin_duvari` / `BERLİN DUVARI`), 375×812 kare, 0 konsol/sayfa hatası.
