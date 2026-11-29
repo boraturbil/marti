@@ -1,37 +1,30 @@
-﻿# Martı — Devir notu (güncelleme: 2026-11-23, akşam)
+# Martı — Devir notu (güncelleme: 2026-11-29, gece)
 
-## CURRENT STATE — read this first (2026-11-29, after v3 paper-style round 3)
-**Branch:** `entegrasyon` (pushed). v3 ("Pusulla") is fully in the paper-cut diorama style. `?bg=pixel` shows the old pixel look.
+## CURRENT STATE — read this first (2026-11-29, end of later session)
+**Branch:** `entegrasyon` (all pushed). v3 ("Pusulla") is in the paper diorama style; `?bg=pixel` shows the old pixel look. No jobs or agents running.
 
-**Run:** preview config `pusulla-v3-b` in `.claude/launch.json` (port 5186). `pusulla-v3` uses 5175; if another session holds it, `serve` silently picks a random port. `v3/index.html` also works from file://.
+**Run:** preview config `pusulla-v3-b` in `.claude/launch.json` (port 5186; `pusulla-v3` uses 5175, if busy `serve` picks a random port). `v3/index.html` also works from file://. `?scene=<id>` forces a plate.
 
 **Map**
-- Scene: `v3/scenes/diorama.js` (6 plates; per-plate `CAST` of clouds/birds/vehicles in plate-measured coordinates; `front` = foreground railing line, water vehicles are clipped above it; `xr` = allowed plate x-range; cat on its own canvas).
-- UI: `v3/paper.css`, paper compass `v3/ui/rose.js` (`createPaper`), effects `v3/ui/paperfx.js`. Audio: `v3/tools/gen_audio.js`. Asset tools: `v3/tools/paper/slice.js`, `props.js`.
+- Scene: `v3/scenes/diorama.js` (12 plates; per-plate `CAST` of clouds/birds/vehicles in plate-measured coordinates; `front` = foreground railing line; `xr` = allowed x-range; cat on its own canvas; walk direction single source `walkDirection`). Themes: `core.js`, `themes.js`, `walker.js` road palettes.
+- UI: `v3/paper.css`, `v3/ui/question.js`, compass `v3/ui/rose.js` (`createPaper`), effects `v3/ui/paperfx.js`. Audio: `v3/tools/gen_audio.js`. Asset tools: `v3/tools/paper/slice.js`, `props.js`.
 
-**Round 3 (user feedback, done)**
-- Boats/ferries no longer float on the bridge/balustrade: water bands measured per plate, vehicles repositioned, resized and clipped behind the railing; gazelle limited to the far right plain.
-- Beige top bar removed: floating paper pieces (menu: calendar leaf, streak ribbon, tilted nav tags; question: luggage-tag mode chip, postage-stamp era tag, dotted route with map pin, brass score medallion). Bottom key bar is still beige (user did not ask about it).
-- Main-menu compass enlarged. Narrow desktop (901–1199 px): smaller nav tags/logo so they do not overlap.
-- Cat extra steps: side slide + era walk are now ONE walk session; in-place walk removed; core's question-time stroll is ignored. Measured at 1280x784: one walk segment per transition, including a forced era walk on the result screen (same time and 500 ms later; forced with `scene.walkTo`, not by typing a real answer).
+**Done this session (user feedback)**
+- Answer shares: user REJECTED both AI estimates and Wikipedia pageviews. Wiki job stopped for good (data left in `D:\wiki_dumps`, ~17 GB, outside repo, not deleted). Research: `v3/rev/PAY_KAYNAKLARI.md` (Google Trends TR for ranking; real sales/box-office/chart data per category; optional paid open-ended survey for 10-15 hard questions; own anonymous player answers with a prior; Google Analytics only measures own traffic). NO source chosen or implemented yet; next decision for the user.
+- Bottom key bar -> floating paper key tags (still hidden <=640px).
+- Question screen: hint "Türkçe karakter şart değil" and era/scene tag ("BOĞAZ · ŞİMDİ") removed; new cobalt paper score ticket with pop animation (+ result/summary screens); mode chip shows mode name + goal (from `config.js`, all 10 modes); red thumbtack centred on card band; card swings as damped pendulum around the pin (reduced-motion: off; answer box fixed).
+- Cat walk vs plate slide sync fixed (one direction source; `core.js` s_off sign). Test `v3/tools/walk_sync_test.js` 3/3.
+- 6 new plates (suleymaniye, sanayi, dijital, stadyum, milli_park, karadeniz) generated and WIRED: `v3/assets/paper/bg_*.webp`, bands + CAST in diorama.js (props cut from `pilot6/props_*.png`; karadeniz clouds+birds only), themes registered, `scene` set on 6 questions (osmanli_padisahi_01, bilim_insani_01, bilgisayar_donanimi_01, avrupa_kulubu_01, milli_park_tr_01, kahvaltilik_01), ALIAS per plan (tanzimat still on cumhuriyet). Plan + prompt history + generation logs: `v3/rev/PILOT6_PLAN.md` (v1 painted -> rejected; v2 hard cardstock -> "too paper"; v3 matches old plates, ref = in-game bogaz/cumhuriyet). Shots: `v3/shots/pilot6_oyun/`, `v3/shots/ai_bg/diorama/pilot6/v3/`. Untracked v1 pilot pngs in `pilot6/` (rejected, can be deleted).
 
-**Checked:** screenshots at 1280x784, 1070x656, 375x812 (menu, question, result on mobile; statistics header at 1070x656); 920x656 by element rects only. Tests: v2 check 868/868, match 22/22, score 9/9, game_smoke 9/9; `v3/tools/check.js --demo` has 2 known old size errors (video_oyunu pool, total data budget).
+**Waiting on user**
+- User says the new plates still don't look paper-cut enough; wanted to see them in game first. Options if rejected: a softer v2 prompt, or hybrid (cut-paper foreground layers on illustrated background). The rest of the 72 per-question plates waits for this.
+- Choose answer-share source (see PAY_KAYNAKLARI.md).
 
-**User has NOT yet tried round 3** (boats, top pieces, compass size, cat walk).
+**Credits:** this session 48 (Higgsfield balance 5131.92). Log: `v3/rev/KREDI_KAYDI.md`.
 
-**Scene plan, under discussion (nothing generated yet, wait for approval):** user asked whether to make a background per answer or per question. Counts: 72 questions/pools, 24,725 unique answers (25,461 rows); only 4 questions carry a `scene` field. Per answer is not feasible (about 50k credits; Higgsfield balance 5179.92; plates are 0.5-1.1 MB each, `assets/paper` is already 8.9 MB). Recommended: one scene per question (72; est. 290-430 credits, background only 150-220), pilot 6 first; optionally later extra scenes for the most common answers. Each new plate also needs water/ground bands measured for vehicle placement. Spent so far on this game: about 99 credits (balance 5278.92 -> 5179.92; the transactions tool errors out).
+**Tests:** v2 check 868/868, match 22/22, score 9/9, game_smoke 9/9, walk_sync 3/3; `v3/tools/check.js --demo` has 2 known old size errors (video_oyunu pool, total data budget).
 
-**Not verified:** sounds/music never judged by ear; mobile keyboard open; overlay windows (how-to, about, reports) in paper style.
-
-**ALL WORK STOPPED by the user on 2026-11-29 (about 05:00 local). Do not restart anything until the user asks.** Stopped: the Wikipedia job and the preview server (port 5186). No jobs or agents are running.
-
-**2026-11-29 later session (all pushed):**
-- User REJECTED Wikipedia pageviews AND AI estimates for answer shares; wiki job stopped for good (data left in D:\wiki_dumps, not deleted). Source research: `v3/rev/PAY_KAYNAKLARI.md` (Trends TR for ranking, real sales/box-office/chart data per category, optional paid open-ended survey for 10-15 hard questions, own anonymous player answers with prior; GA only measures own traffic). No source chosen/implemented yet.
-- Bottom key bar -> floating paper key tags (hidden <=640px as before). Question screen: hint "Türkçe karakter şart değil" and era tag removed; new cobalt paper score ticket (+ result screen); mode chip shows mode goal (from config.js); red thumbtack on card band; card swings as damped pendulum (reduced-motion off). Open: at 375 result screen the slip overlaps the cat; dead CSS in style.css (.aux .hint, .era-tag).
-- Cat walk vs plate slide direction fixed (single source `walkDirection` in diorama.js, core.js s_off sign); `v3/tools/walk_sync_test.js` 3/3.
-- Pilot 6 plates (suleymaniye, sanayi, dijital, stadyum, milli_park, karadeniz; plan `v3/rev/PILOT6_PLAN.md`): v1 in `pilot6/` looked painted, user rejected. Prompts v2 (paper-cut strengthened, ref media 6b299735) tested on dijital + milli_park -> `pilot6/v2/`, clearly cut-paper. Road band lands low (f≈0.72-0.74). User said v2 was too paper-like. Prompts v3 (match approved plates, ref = in-game bogaz/cumhuriyet) tested -> `pilot6/v3/` + kiyas.jpg; user approved v3; all 6 v3 plates generated (`pilot6/v3/`, kontak6.jpg). WIRED into game (assets/paper/bg_*.webp, diorama.js bands+CAST, core.js/themes.js/walker.js themes, q.scene on 6 questions, ALIAS per plan; tanzimat still on cumhuriyet). User: plates still not paper-like enough, wants to look in game first. Shots `v3/shots/pilot6_oyun/`. Not wired into the game yet (themes stadyum/milli_park/karadeniz need core.js registration + band measurement + CAST). Credits this session: 48 (balance 5131.92).
-
-**Wikipedia pageview job (was stopped):** 14 of 28 files done (`D:wiki_dumpspart*.tsv`, all `bad=0`; `data/` + `part/` about 17 GB, outside the repo). Resume: `bash /d/wiki_dumps/process.sh > /d/wiki_dumps/process.log 2>&1` (run in background; it skips files that already have `part/<name>.tsv`, so the interrupted ones are redone; it overwrites `process.log`). Killing only the parent shell leaves `xargs`/`bzcat`/`node` children alive, so stop those too. When all 28 are done: `cd v3; PVWORK=D:/wiki_dumps node tools/harvest/81_dump_pv.js build`, then `node tools/harvest/85_share_emit.js` (preview only, do NOT `--apply`). Earlier preview showed pageviews alone are a bad share proxy for capitals; suggestion: keep AI estimates for the top ~40, use pageviews for the long tail (user has not decided).
+**Not verified / open:** 6 pilot questions not clicked through in a live browser; 375 px result screen: slip overlaps the cat; dead CSS in style.css (`.aux .hint`, `.era-tag`); `?bg=pixel` stroll path and same-plate theme swaps not tested; sounds never judged by ear; mobile keyboard open; overlay windows in paper style.
 
 ## Ne bu
 Türkçe, piksel sanat "çoğu insanın vereceği cevabı tahmin et" tarayıcı oyunu. Yalnız PC. Saf HTML/CSS/JS,
