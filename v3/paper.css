@@ -17,7 +17,7 @@ body.paper {
   --accent-12: rgba(232, 165, 38, .16); --accent-16: rgba(232, 165, 38, .24); --accent-glow: rgba(232, 165, 38, .55);
   --on-accent-hi: #ffe3a3; --scrim: rgba(40, 18, 58, .55); --bevel-dark: transparent; --drop-c: rgba(44, 20, 60, .3);
   --mode-yaygin: #8a5600; --mode-eski: #a8431f; --mode-klasik: #7d5a12; --mode-rota: #8a5600; --mode-yeni: #0d6b70;
-  --mode-kesif: #2448a0; --mode-nadir: #5b3fa6; --mode-antika: #99305e; --mode-karma: #a23a34; --mode-gundem: #35692a;
+  --mode-kesif: #2448a0; --mode-nadir: #5b3fa6; --mode-antika: #99305e; --mode-gundem: #35692a;
   --tier-tam: #8a5600; --tier-cokyakin: #1f6b35; --tier-yakin: #2448a0; --tier-uzak: #a2501a; --tier-zayif: #a82a2f; --tier-pas: #6f5d70; --tier-sure: #6f5d70;
   --paper: #f6ead2; --paper-ink: #2c1d38; --paper-edge: #d9c39a; --gold-lo: #c9973f; --gold-hi: #ffe3a3;
   --font-display: "Baloo 2", "Segoe UI", system-ui, sans-serif;
@@ -246,7 +246,6 @@ body.paper .pu-scene { display: none; }
 .paper .mi { rotate: .5deg; }
 .paper .log { rotate: -.6deg; }
 .paper .leg { border-radius: 8px; }
-.paper .karma summary::before { color: var(--cobalt); }
 .paper .center-col .btn, .paper .center-col .btn-text, .paper .center-col .lnk { box-shadow: var(--drop); }
 
 /* ---------- soru ekranı: üç bant (kart üstte, yol ve kedi ortada, cevap altta) ---------- */

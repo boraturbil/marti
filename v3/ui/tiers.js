@@ -57,8 +57,7 @@
     U.clear(box);
     var kind = d.kind || 'pop';
     var head = h('div', { class: 'ch-head' }, [
-      h('span', { class: 'over', text: 'Her katmandan bir örnek' }),
-      kind !== 'time' ? h('span', { class: 'badge badge--big', text: 'Paylar tahmini' }) : null
+      h('span', { class: 'over', text: 'Her katmandan bir örnek' })
     ]);
     box.appendChild(head);
     var tbl = h('div', { class: 'tex', role: 'table', 'aria-label': 'Katman başına örnek cevaplar' });
@@ -81,7 +80,6 @@
       ]));
     });
     box.appendChild(tbl);
-    if (d.poolSize) box.appendChild(h('p', { class: 'ch-cap', text: 'havuzda ' + d.poolSize + ' aday' }));
   }
 
   /* ---------- alt şerit: dönem zaman çizelgesi ---------- */

@@ -61,13 +61,16 @@
     return y + '-' + m + '-' + d;
   }
 
-  // Menü modları: 4 ana yön NORMAL, 4 çapraz uç menüde TEK KARMA girişi
+  // Menü modları: 8 bağımsız yön modu (4 ana + 4 çapraz combo) + OYNA
   var DEFAULT_MODES = [
     { id: 'yaygin', label: 'YAYGIN', group: 'normal', dir: 'K ↑', kind: 'pop' },
     { id: 'nadir', label: 'NADİR', group: 'normal', dir: 'G ↓', kind: 'pop' },
     { id: 'eski', label: 'EN ESKİ', group: 'normal', dir: 'B ←', kind: 'time' },
     { id: 'yeni', label: 'EN YENİ', group: 'normal', dir: 'D →', kind: 'time' },
-    { id: 'karma', label: 'KARMA', group: 'karma', dir: '✦', kind: 'combo' }
+    { id: 'klasik', label: 'KLASİK', group: 'combo', dir: 'KB ↖', kind: 'combo' },
+    { id: 'gundem', label: 'GÜNDEM', group: 'combo', dir: 'KD ↗', kind: 'combo' },
+    { id: 'antika', label: 'ANTİKA', group: 'combo', dir: 'GB ↙', kind: 'combo' },
+    { id: 'kesif', label: 'KEŞİF', group: 'combo', dir: 'GD ↘', kind: 'combo' }
   ];
 
   // Mock / fallback soru havuzu
@@ -184,8 +187,8 @@
     modeId: null,
     activeSubModeId: null,
     daily: false,
-    dailyLegs: getConfig('DAILY_LEGS', ['yaygin', 'nadir', 'eski', 'yeni']),
-    dailyLegIndex: 0,
+    routeIndex: 0,
+    dailyKey: null,
     dailyScore: 0,
     index: 0,
     total: 5,
@@ -450,23 +453,44 @@
     }
   }
 
+  function getRoute() {
+    return getConfig('DAILY_ROUTE', ['yaygin', 'gundem', 'yeni', 'kesif', 'nadir', 'antika', 'eski', 'klasik']);
+  }
+
+  function perMode() { return getConfig('DAILY_PER_MODE', 3); }
+
+  // Bugünün kaydından: {modeId: biten satır 0..3} ve özet (meta)
   function getDailyProgressForToday(storeData) {
     var todayKey = getTodayKey();
-    var dayRec = (storeData.days && storeData.days[todayKey]) || {};
-    var legs = dayRec.legs || {};
+    var dayRec = (storeData.days && storeData.days[todayKey]) || null;
+    var route = getRoute();
+    var per = perMode();
     var progress = {};
-    for (var i = 0; i < state.dailyLegs.length; i++) {
-      var legId = state.dailyLegs[i];
-      var leg = legs[legId];
-      progress[legId] = leg ? (leg.completed ? 5 : (leg.rows ? leg.rows.length : 0)) : 0;
+    var tiers = {};
+    var done = 0;
+    for (var i = 0; i < route.length; i++) {
+      var leg = dayRec && dayRec.legs && dayRec.legs[route[i]];
+      var rows = (leg && Array.isArray(leg.rows)) ? leg.rows.slice(0, per) : [];
+      progress[route[i]] = rows.length;
+      tiers[route[i]] = rows.map(function (r) { return r.tierId; });
+      done += rows.length;
     }
-    return progress;
+    var meta = {
+      done: done,
+      total: route.length * per,
+      started: done > 0,
+      completed: Boolean(dayRec && dayRec.completed),
+      score: (dayRec && dayRec.totalScore) || 0,
+      tiers: tiers
+    };
+    return { progress: progress, meta: meta };
   }
 
   function getStoreSummary() {
     var s = readStore();
     var st = s.stats || {};
     var best = st.bestDayScore || 0;
+    var dp = getDailyProgressForToday(s);
     if (st.bestByMode) {
       var keys = Object.keys(st.bestByMode);
       for (var i = 0; i < keys.length; i++) {
@@ -483,7 +507,8 @@
       modeTotals: st.modeTotals || {},
       modeCounts: st.modeCounts || {},
       tierCounts: st.tierCounts || { tam: 0, cokyakin: 0, yakin: 0, uzak: 0, zayif: 0 },
-      dailyProgress: getDailyProgressForToday(s),
+      dailyProgress: dp.progress,
+      dailyMeta: dp.meta,
       reportsCount: getReportsCount(),
       hasPending: Boolean(s.pending)
     };
@@ -516,14 +541,11 @@
     for (var i = 0; i < state.roundQuestions.length; i++) {
       ids.push(state.roundQuestions[i].id);
     }
-    var todayKey = getTodayKey();
     var pend = {
-      dayKey: todayKey,
+      dayKey: getTodayKey(),
       modeId: state.modeId,
       activeSubModeId: state.activeSubModeId,
       daily: state.daily,
-      dailyLegIndex: state.dailyLegIndex,
-      dailyScore: state.dailyScore,
       index: state.index,
       total: state.total,
       score: state.score,
@@ -533,19 +555,7 @@
       deadline: state.phase === 'question' ? state.deadline : null,
       lastResult: capResultForStore(state.lastResult)
     };
-    if (state.daily) {
-      // Gunluk ayak: ilerleme gun kaydinda kilitli tutulur (serbest oyun pending'i ezse de kaybolmaz)
-      s.days = s.days || {};
-      var dayRec = (s.days[todayKey] = s.days[todayKey] || { legs: {}, completed: false, totalScore: 0 });
-      dayRec.legs = dayRec.legs || {};
-      var ex = dayRec.legs[state.modeId];
-      if (!ex || !ex.completed) {
-        dayRec.legs[state.modeId] = { completed: false, score: state.score, rows: state.rows.slice(), resume: pend };
-      }
-      s.pending = { ref: true, daily: true, dayKey: todayKey, modeId: state.modeId, questionIds: ids };
-    } else {
-      s.pending = pend;
-    }
+    s.pending = pend;
     writeStore(s);
   }
 
@@ -663,7 +673,7 @@
     var ax = getAxesOf(q);
     if (modeId === 'yaygin' || modeId === 'nadir') return ax === 'P' || ax === 'B';
     if (modeId === 'eski' || modeId === 'yeni') return ax === 'T' || ax === 'B';
-    if (modeId === 'karma' || modeId === 'klasik' || modeId === 'gundem' || modeId === 'antika' || modeId === 'kesif') {
+    if (modeId === 'klasik' || modeId === 'gundem' || modeId === 'antika' || modeId === 'kesif') {
       return ax === 'B';
     }
     return true;
@@ -676,9 +686,9 @@
     var recent = s.recentFreeIds || [];
     var dailyExcluded = {};
 
-    if (P.daily && typeof P.daily.getDailySet === 'function' && all.length >= 20) {
-      var dSet = P.daily.getDailySet(todayKey, all);
-      var legs = ['yaygin', 'nadir', 'eski', 'yeni'];
+    if (P.daily && typeof P.daily.getDailyRoute === 'function' && all.length >= 24) {
+      var dSet = P.daily.getDailyRoute(todayKey, all).legs;
+      var legs = getRoute();
       for (var li = 0; li < legs.length; li++) {
         var arr = dSet[legs[li]] || [];
         for (var ai = 0; ai < arr.length; ai++) {
@@ -724,18 +734,6 @@
       picked.push(pool[k % pool.length]);
     }
     return picked;
-  }
-
-  function selectDailyQuestions(legModeId) {
-    var all = getLoadedQuestions();
-    var todayKey = isDevMode() ? randomDayKey() : getTodayKey();
-    if (P.daily && typeof P.daily.getDailySet === 'function') {
-      var dSet = P.daily.getDailySet(todayKey, all);
-      if (dSet && Array.isArray(dSet[legModeId]) && dSet[legModeId].length) {
-        return dSet[legModeId];
-      }
-    }
-    return selectFreeQuestions(legModeId, getConfig('QUESTIONS_PER_ROUND', 5));
   }
 
   // --- Eslestirme & Puanlama (engine.js / matcher.js ile veya fallback) ---
@@ -820,7 +818,8 @@
           question: q,
           pool: rawPool || items,
           rowIndex: item && typeof item._rowIndex === 'number' ? item._rowIndex : -1,
-          row: item
+          row: item,
+          percent: getConfig('COMBO_MODES', ['klasik', 'gundem', 'antika', 'kesif']).indexOf(modeId) >= 0
         });
         if (eRes && typeof eRes.points === 'number') {
           return eRes;
@@ -878,7 +877,7 @@
         else points = 10;
       }
     } else {
-      // Karma alt modlari (klasik, gundem, antika, kesif)
+      // Combo modlari (klasik, gundem, antika, kesif)
       points = item.share ? Math.min(100, Math.max(30, Math.round(item.share * 3))) : 70;
     }
 
@@ -891,28 +890,26 @@
     return { points: points, tierId: tierId };
   }
 
-  function buildShareText(dayNumber, totalScore, legsObj) {
-    var tierEmoji = {
-      tam: '🟨',
-      cokyakin: '🟩',
-      yakin: '🟦',
-      uzak: '🟧',
-      zayif: '🟥',
-      pas: '⬜',
-      sure: '⬜'
-    };
+  function tierEmojiOf(tierId) {
+    var map = { tam: '🟨', cokyakin: '🟩', yakin: '🟦', uzak: '🟧', zayif: '🟥', pas: '⬜', sure: '⬜' };
+    return map[tierId] || '⬜';
+  }
+
+  function buildShareText(dayNumber, totalScore, rec) {
     var modesCfg = getConfig('MODES', {});
-    var lines = ['PUSULLA #' + dayNumber + ' · ' + totalScore + '/' + getConfig('DAY_MAX', 2000)];
-    for (var i = 0; i < state.dailyLegs.length; i++) {
-      var legId = state.dailyLegs[i];
+    var route = getRoute();
+    var per = perMode();
+    var lines = ['PUSULLA #' + dayNumber + ' · ' + totalScore + '/' + getConfig('DAY_MAX', 2400)];
+    for (var i = 0; i < route.length; i++) {
+      var legId = route[i];
       var arrow = (modesCfg[legId] && modesCfg[legId].arrow) || '•';
-      var legData = legsObj[legId] || { rows: [] };
+      var legData = (rec.legs && rec.legs[legId]) || { rows: [], score: 0 };
       var squares = '';
-      for (var j = 0; j < 5; j++) {
+      for (var j = 0; j < per; j++) {
         var r = legData.rows && legData.rows[j];
-        squares += (r && tierEmoji[r.tierId]) ? tierEmoji[r.tierId] : '⬜';
+        squares += r ? tierEmojiOf(r.tierId) : '⬜';
       }
-      lines.push(arrow + squares);
+      lines.push(arrow + squares + ' ' + (legData.score || 0));
     }
     return lines.join('\n');
   }
@@ -935,6 +932,7 @@
     var summary = getStoreSummary();
     bus.emit('menu:show', {
       dailyProgress: summary.dailyProgress,
+      daily: summary.dailyMeta,
       best: summary.best,
       streak: summary.streak
     });
@@ -954,13 +952,7 @@
     var introMs = (P.paperfx && !P.paperfx.isReduced()) ? P.paperfx.INTRO_MS : 0;
     state.deadline = deadlineMs || (Date.now() + introMs + getConfig('ROUND_SECONDS', 30) * 1000);
 
-    // Karma modda her soru icin bir alt-mod belirle
-    if (state.modeId === 'karma') {
-      var karmaSubs = getConfig('KARMA_MODES', ['klasik', 'gundem', 'antika', 'kesif']);
-      state.activeSubModeId = karmaSubs[state.index % karmaSubs.length];
-    } else {
-      state.activeSubModeId = state.modeId;
-    }
+    state.activeSubModeId = state.modeId;
 
     setBodyAttrs();
 
@@ -984,30 +976,28 @@
       loadPoolScript(q.pool);
     }
     preloadNextQuestionPool();
-    savePending();
+    if (!state.daily) savePending();
     startTimer();
   }
 
-  function startMode(modeId, isDaily) {
+  function startMode(modeId) {
     if (state.locked) return;
     state.locked = true;
     state.modeId = modeId;
-    state.daily = !!isDaily;
+    state.daily = false;
     state.index = 0;
     state.total = getConfig('QUESTIONS_PER_ROUND', 5);
     state.score = 0;
     state.rows = [];
     state.lastResult = null;
-    state.roundQuestions = isDaily
-      ? selectDailyQuestions(modeId)
-      : selectFreeQuestions(modeId, state.total);
+    state.roundQuestions = selectFreeQuestions(modeId, state.total);
     setBodyAttrs();
 
     safeSetModeScene(modeId);
 
     bus.emit('mode:start', {
       modeId: modeId,
-      daily: !!isDaily,
+      daily: false,
       total: state.total
     });
 
@@ -1097,9 +1087,6 @@
     var tierId = scored.tierId;
 
     state.score += points;
-    if (state.daily) {
-      state.dailyScore += points;
-    }
 
     state.rows.push({
       qId: q.id,
@@ -1108,6 +1095,7 @@
       points: points,
       tierId: tierId
     });
+    if (state.daily) persistDailyAnswer();
 
     state.lastReportKind = fuzzy ? 'fuzzy' : 'wrong';
 
@@ -1131,7 +1119,7 @@
     state.lastResult = resultPayload;
     state.locked = false;
     setBodyAttrs();
-    savePending();
+    if (!state.daily) savePending();
     bus.emit('result:show', resultPayload);
   }
 
@@ -1145,6 +1133,7 @@
       points: 0,
       tierId: tierId
     });
+    if (state.daily) persistDailyAnswer();
 
     // Cevap yokken (GEÇ / süre) de hedef ve örnek cevaplar modun ölçütüne göre gelsin:
     // motor puanlamasını herhangi bir satırla çalıştır, sonra "oyuncu" işaretini kaldır.
@@ -1168,7 +1157,7 @@
     state.lastResult = resultPayload;
     state.locked = false;
     setBodyAttrs();
-    savePending();
+    if (!state.daily) savePending();
     bus.emit('result:show', resultPayload);
   }
 
@@ -1179,54 +1168,7 @@
     recordZeroResult('(süre doldu)', 'sure');
   }
 
-  function completedLegsTotal(dayRec, exceptLegId) {
-    var total = 0;
-    var legs = (dayRec && dayRec.legs) || {};
-    for (var i = 0; i < state.dailyLegs.length; i++) {
-      var id = state.dailyLegs[i];
-      if (id !== exceptLegId && legs[id] && legs[id].completed) total += legs[id].score || 0;
-    }
-    return total;
-  }
-
-  // Siradaki bitmemis ayak: mevcut ayaktan sonrakilerden basla, basa sar; hepsi bittiyse null
-  function nextUnfinishedLeg(dayRec, afterLegId) {
-    var legs = (dayRec && dayRec.legs) || {};
-    var n = state.dailyLegs.length;
-    var start = state.dailyLegs.indexOf(afterLegId);
-    for (var k = 1; k <= n; k++) {
-      var id = state.dailyLegs[((start < 0 ? -1 : start) + k + n) % n];
-      if (!legs[id] || !legs[id].completed) return id;
-    }
-    return null;
-  }
-
-  function isDayDone(dayRec) {
-    return nextUnfinishedLeg(dayRec, null) === null;
-  }
-
-  function buildDayCompletePayload(s) {
-    var dayRec = (s.days && s.days[getTodayKey()]) || { legs: {} };
-    var legs = {};
-    var rows = [];
-    for (var i = 0; i < state.dailyLegs.length; i++) {
-      var id = state.dailyLegs[i];
-      var l = dayRec.legs && dayRec.legs[id];
-      if (l && l.completed) {
-        legs[id] = { completed: true, score: l.score || 0, rows: (l.rows || []).slice() };
-        rows = rows.concat(legs[id].rows);
-      }
-    }
-    return {
-      score: dayRec.totalScore || 0,
-      max: getConfig('DAY_MAX', 2000),
-      streak: (s.stats && s.stats.streak) || 1,
-      shareText: dayRec.shareText || '',
-      legs: legs,
-      rows: rows
-    };
-  }
-
+  // --- Serbest oyun turu sonu (5 soru, tek mod) ---
   function finishRound() {
     stopTimer();
     clearPending();
@@ -1234,74 +1176,14 @@
     setBodyAttrs();
 
     var s = readStore();
-    var todayKey = getTodayKey();
-    var shareTextOut = '';
 
-    // Tamamlanmis gunluk ayak degismez: puan/en iyi/paylasim metni ezilmez
-    if (state.daily) {
-      var prevLeg = s.days && s.days[todayKey] && s.days[todayKey].legs && s.days[todayKey].legs[state.modeId];
-      if (prevLeg && prevLeg.completed) {
-        var dr0 = s.days[todayKey];
-        bus.emit('round:end', {
-          modeId: state.modeId,
-          score: prevLeg.score || 0,
-          max: getConfig('ROUND_MAX', 500),
-          rows: (prevLeg.rows || []).slice(),
-          nextLeg: nextUnfinishedLeg(dr0, state.modeId)
-        });
-        if (isDayDone(dr0)) bus.emit('day:complete', buildDayCompletePayload(s));
-        return;
-      }
+    // Serbest oyunda son 40 soruyu kaydet
+    s.recentFreeIds = s.recentFreeIds || [];
+    for (var ri = 0; ri < state.roundQuestions.length; ri++) {
+      s.recentFreeIds.push(state.roundQuestions[ri].id);
     }
-
-    if (state.daily) {
-      s.days = s.days || {};
-      var dayRec = (s.days[todayKey] = s.days[todayKey] || { legs: {}, completed: false, totalScore: 0 });
-      dayRec.legs = dayRec.legs || {};
-      dayRec.legs[state.modeId] = {
-        completed: true,
-        score: state.score,
-        rows: state.rows.slice()
-      };
-
-      var allDone = isDayDone(dayRec);
-      var totalDayScore = completedLegsTotal(dayRec, null);
-      dayRec.totalScore = totalDayScore;
-      state.dailyScore = totalDayScore;
-
-      if (allDone && !dayRec.completed) {
-        dayRec.completed = true;
-        s.stats.playedDays = (s.stats.playedDays || 0) + 1;
-        var yKey = getYesterdayKey(todayKey);
-        if (s.stats.lastCompletedDay === yKey) {
-          s.stats.streak = (s.stats.streak || 0) + 1;
-        } else if (s.stats.lastCompletedDay !== todayKey) {
-          s.stats.streak = 1;
-        }
-        if (s.stats.streak > (s.stats.bestStreak || 0)) {
-          s.stats.bestStreak = s.stats.streak;
-        }
-        s.stats.lastCompletedDay = todayKey;
-        if (totalDayScore > (s.stats.bestDayScore || 0)) {
-          s.stats.bestDayScore = totalDayScore;
-        }
-      }
-
-      // EPOCH oncesi gunler #1'e sabitlenir
-      var dayNum = (P.daily && typeof P.daily.dayKeyToEpochDay === 'function')
-        ? Math.max(1, P.daily.dayKeyToEpochDay(todayKey) + 1)
-        : 1;
-      shareTextOut = buildShareText(dayNum, totalDayScore, dayRec.legs);
-      dayRec.shareText = shareTextOut;
-    } else {
-      // Serbest oyunda son 40 soruyu kaydet
-      s.recentFreeIds = s.recentFreeIds || [];
-      for (var ri = 0; ri < state.roundQuestions.length; ri++) {
-        s.recentFreeIds.push(state.roundQuestions[ri].id);
-      }
-      if (s.recentFreeIds.length > 40) {
-        s.recentFreeIds = s.recentFreeIds.slice(s.recentFreeIds.length - 40);
-      }
+    if (s.recentFreeIds.length > 40) {
+      s.recentFreeIds = s.recentFreeIds.slice(s.recentFreeIds.length - 40);
     }
 
     // Genel mod & katman istatistikleri
@@ -1324,38 +1206,293 @@
 
     writeStore(s);
 
-    var nextLeg = state.daily ? nextUnfinishedLeg(s.days[todayKey], state.modeId) : null;
     bus.emit('round:end', {
       modeId: state.modeId,
       score: state.score,
       max: getConfig('ROUND_MAX', 500),
-      rows: state.rows.slice(),
-      nextLeg: nextLeg
+      rows: state.rows.slice()
+    });
+  }
+
+  // =====================================================================
+  // OYNA: günün oyunu (8 mod x 3 soru, sabit saat yönü rotası)
+  // Kayıt: s.days[gün] = { fmt:2, route, seedKey, dayNumber, qids, legs, cursor, completed, totalScore, shareText }
+  // =====================================================================
+  function dayNumberOf(key) {
+    return (P.daily && typeof P.daily.dayKeyToEpochDay === 'function')
+      ? Math.max(1, P.daily.dayKeyToEpochDay(key) + 1)
+      : 1;
+  }
+
+  function modeName(id) {
+    var m = getConfig('MODES', {})[id];
+    return (m && m.name) || String(id || '').toUpperCase();
+  }
+
+  function modeArrow(id) {
+    var m = getConfig('MODES', {})[id];
+    return (m && m.arrow) || '•';
+  }
+
+  function sumLegScore(leg) {
+    var t = 0;
+    var rows = (leg && leg.rows) || [];
+    for (var i = 0; i < rows.length; i++) t += rows[i].points || 0;
+    return t;
+  }
+
+  function sumDayScore(rec) {
+    var route = rec.route || getRoute();
+    var t = 0;
+    for (var i = 0; i < route.length; i++) {
+      var leg = rec.legs && rec.legs[route[i]];
+      t += leg ? (leg.score || sumLegScore(leg)) : 0;
+    }
+    return t;
+  }
+
+  function ensureDayRecord(s, key) {
+    s.days = s.days || {};
+    var rec = s.days[key];
+    if (rec && rec.fmt === 2) return rec;
+    if (rec && rec.completed) return rec; // eski biçimde tamamlanmış gün: olduğu gibi göster
+
+    var route = getRoute().slice();
+    var all = getLoadedQuestions();
+    var seedKey = isDevMode() ? randomDayKey() : key;
+    var plan = (P.daily && typeof P.daily.getDailyRoute === 'function')
+      ? P.daily.getDailyRoute(seedKey, all)
+      : { legs: {} };
+    var qids = {};
+    var legs = {};
+    var per = perMode();
+    for (var i = 0; i < route.length; i++) {
+      var m = route[i];
+      var arr = (plan.legs && plan.legs[m]) || [];
+      var ids = [];
+      for (var a = 0; a < arr.length && ids.length < per; a++) ids.push(arr[a].id);
+      if (ids.length < per) {
+        var extra = selectFreeQuestions(m, per);
+        for (var e = 0; e < extra.length && ids.length < per; e++) ids.push(extra[e].id);
+      }
+      qids[m] = ids;
+      legs[m] = { rows: [], score: 0, completed: false };
+    }
+    rec = {
+      fmt: 2,
+      route: route,
+      seedKey: seedKey,
+      dayNumber: dayNumberOf(key),
+      qids: qids,
+      legs: legs,
+      cursor: { leg: 0, q: 0, phase: 'question' },
+      completed: false,
+      totalScore: 0,
+      shareText: ''
+    };
+    s.days[key] = rec;
+    return rec;
+  }
+
+  // Günlük bir cevap işlendikten hemen sonra: satırları, puanı ve konumu kalıcı yaz.
+  function persistDailyAnswer() {
+    var s = readStore();
+    var rec = s.days && s.days[state.dailyKey];
+    if (!rec || rec.fmt !== 2) return;
+    var m = state.modeId;
+    var leg = rec.legs[m] = rec.legs[m] || { rows: [], score: 0, completed: false };
+    leg.rows = state.rows.slice();
+    leg.score = sumLegScore(leg);
+    state.score = leg.score;
+    rec.totalScore = sumDayScore(rec);
+    state.dailyScore = rec.totalScore;
+    var done = state.index + 1 >= state.total;
+    if (done) {
+      leg.completed = true;
+      rec.cursor = { leg: state.routeIndex, q: state.total, phase: 'board' };
+    } else {
+      rec.cursor = { leg: state.routeIndex, q: state.index + 1, phase: 'question' };
+    }
+    var last = state.rows[state.rows.length - 1];
+    s.stats.tierCounts = s.stats.tierCounts || { tam: 0, cokyakin: 0, yakin: 0, uzak: 0, zayif: 0 };
+    if (last && s.stats.tierCounts[last.tierId] !== undefined) s.stats.tierCounts[last.tierId] += 1;
+    writeStore(s);
+  }
+
+  function startDailyLeg(rec, leg) {
+    var route = rec.route || getRoute();
+    var m = route[leg];
+    var per = perMode();
+    var legRec = rec.legs[m] = rec.legs[m] || { rows: [], score: 0, completed: false };
+    var all = getLoadedQuestions();
+    var qMap = {};
+    for (var i = 0; i < all.length; i++) qMap[all[i].id] = all[i];
+    var ids = (rec.qids && rec.qids[m]) || [];
+    var qs = [];
+    var fresh = null;
+    for (var k = 0; k < per; k++) {
+      var qq = qMap[ids[k]];
+      if (!qq) {
+        if (!fresh) fresh = selectFreeQuestions(m, per);
+        qq = fresh[k % Math.max(1, fresh.length)];
+      }
+      if (qq) qs.push(qq);
+    }
+
+    clearPending();
+    state.locked = false;
+    state.modeId = m;
+    state.daily = true;
+    state.dailyKey = state.dailyKey || getTodayKey();
+    state.routeIndex = leg;
+    state.total = per;
+    state.rows = (legRec.rows || []).slice(0, per);
+    state.index = state.rows.length;
+    state.score = sumLegScore({ rows: state.rows });
+    state.dailyScore = rec.totalScore || 0;
+    state.roundQuestions = qs;
+    state.lastResult = null;
+    setBodyAttrs();
+
+    safeSetModeScene(m);
+
+    bus.emit('mode:start', {
+      modeId: m,
+      daily: true,
+      total: per,
+      routeIndex: leg,
+      routeTotal: route.length,
+      tiers: state.rows.map(function (r) { return r.tierId; }),
+      score: state.score
     });
 
-    if (state.daily) {
-      if (nextLeg) {
-        // Varsayilan: siradaki ayaga otomatik gec (DAILY_AUTOCHAIN=false ile kapatilir; ui startDailyLeg cagirir)
-        if (getConfig('DAILY_AUTOCHAIN', true)) {
-          beginDailyLeg(nextLeg);
-        }
-      } else {
-        bus.emit('day:complete', buildDayCompletePayload(s));
+    showQuestion();
+  }
+
+  function emitModeBoard(rec, leg) {
+    var route = rec.route || getRoute();
+    var m = route[leg];
+    var L = rec.legs[m] || { rows: [], score: 0 };
+    var nextId = route[leg + 1] || null;
+
+    stopTimer();
+    state.daily = true;
+    state.modeId = m;
+    state.routeIndex = leg;
+    state.phase = 'summary';
+    state.locked = false;
+    state.question = null;
+    setBodyAttrs();
+    safeSetModeScene(m);
+
+    bus.emit('daily:modeEnd', {
+      modeId: m,
+      routeIndex: leg,
+      routeTotal: route.length,
+      rows: (L.rows || []).slice(),
+      score: L.score || sumLegScore(L),
+      max: getConfig('MODE_DAILY_MAX', 300),
+      dayScore: rec.totalScore || 0,
+      dayMax: getConfig('DAY_MAX', 2400),
+      nextModeId: nextId,
+      nextModeName: nextId ? modeName(nextId) : ''
+    });
+  }
+
+  function emitDayComplete(rec, s) {
+    var route = rec.route || getRoute();
+    var per = perMode();
+    var legs = [];
+    var rows = [];
+    for (var i = 0; i < route.length; i++) {
+      var m = route[i];
+      var L = (rec.legs && rec.legs[m]) || { rows: [], score: 0 };
+      var lr = (L.rows || []).slice(0, per);
+      legs.push({
+        modeId: m,
+        name: modeName(m),
+        arrow: modeArrow(m),
+        tiers: lr.map(function (r) { return r.tierId; }),
+        score: L.score || sumLegScore({ rows: lr }),
+        max: getConfig('MODE_DAILY_MAX', 300)
+      });
+      for (var r = 0; r < lr.length; r++) {
+        rows.push({ modeId: m, qId: lr[r].qId, subject: lr[r].subject, answer: lr[r].answer, points: lr[r].points, tierId: lr[r].tierId });
       }
+    }
+    stopTimer();
+    state.daily = true;
+    state.phase = 'summary';
+    state.locked = false;
+    state.question = null;
+    state.dailyScore = rec.totalScore || 0;
+    setBodyAttrs();
+    bus.emit('day:complete', {
+      score: rec.totalScore || 0,
+      max: getConfig('DAY_MAX', 2400),
+      streak: (s && s.stats && s.stats.streak) || 1,
+      shareText: rec.shareText || '',
+      dayNumber: rec.dayNumber || dayNumberOf(getTodayKey()),
+      legs: legs,
+      rows: rows,
+      dev: isDevMode()
+    });
+  }
+
+  function applyDayCompletion(s, key, total) {
+    s.stats.playedDays = (s.stats.playedDays || 0) + 1;
+    var yKey = getYesterdayKey(key);
+    if (s.stats.lastCompletedDay === yKey) {
+      s.stats.streak = (s.stats.streak || 0) + 1;
+    } else if (s.stats.lastCompletedDay !== key) {
+      s.stats.streak = 1;
+    }
+    if (s.stats.streak > (s.stats.bestStreak || 0)) {
+      s.stats.bestStreak = s.stats.streak;
+    }
+    s.stats.lastCompletedDay = key;
+    if (total > (s.stats.bestDayScore || 0)) {
+      s.stats.bestDayScore = total;
+    }
+  }
+
+  function finishDay() {
+    stopTimer();
+    var s = readStore();
+    var key = state.dailyKey || getTodayKey();
+    var rec = s.days && s.days[key];
+    if (!rec) return;
+    if (!rec.completed) {
+      rec.completed = true;
+      rec.totalScore = sumDayScore(rec);
+      applyDayCompletion(s, key, rec.totalScore);
+      rec.shareText = buildShareText(rec.dayNumber || dayNumberOf(key), rec.totalScore, rec);
+      writeStore(s);
+    }
+    emitDayComplete(rec, s);
+  }
+
+  function finishDailyLeg() {
+    stopTimer();
+    var s = readStore();
+    var rec = s.days && s.days[state.dailyKey];
+    if (!rec) { showMenu(); return; }
+    var route = rec.route || getRoute();
+    if (state.routeIndex < route.length - 1) {
+      rec.cursor = { leg: state.routeIndex, q: state.total, phase: 'board' };
+      writeStore(s);
+      emitModeBoard(rec, state.routeIndex);
+    } else {
+      finishDay();
     }
   }
 
   function resumeFromPending(pending) {
-    if (pending && pending.ref && pending.daily) {
-      var rs = readStore();
-      var rd = rs.days && rs.days[pending.dayKey];
-      var rl = rd && rd.legs && rd.legs[pending.modeId];
-      pending = (rl && !rl.completed && rl.resume) ? rl.resume : null;
-    }
     if (!pending || !pending.modeId || !Array.isArray(pending.questionIds) || !pending.questionIds.length) {
       return false;
     }
-    if (pending.daily && pending.dayKey !== getTodayKey()) {
+    if (pending.daily) {
+      // Eski günlük (4x5) bekleyen kaydı: artık geçersiz
       clearPending();
       return false;
     }
@@ -1370,9 +1507,7 @@
 
     state.modeId = pending.modeId;
     state.activeSubModeId = pending.activeSubModeId || pending.modeId;
-    state.daily = Boolean(pending.daily);
-    state.dailyLegIndex = pending.dailyLegIndex || 0;
-    state.dailyScore = pending.dailyScore || 0;
+    state.daily = false;
     state.index = pending.index || 0;
     state.total = pending.total || rQs.length;
     state.score = pending.score || 0;
@@ -1380,15 +1515,9 @@
     state.roundQuestions = rQs;
     state.deadline = 0;
     state.pendingConfirm = null;
-    if (state.daily) {
-      var li0 = state.dailyLegs.indexOf(state.modeId);
-      if (li0 >= 0) state.dailyLegIndex = li0;
-      var rs2 = readStore();
-      state.dailyScore = completedLegsTotal(rs2.days && rs2.days[getTodayKey()], state.modeId) + state.score;
-    }
 
     safeSetModeScene(state.modeId);
-    bus.emit('mode:start', { modeId: state.modeId, daily: state.daily, total: state.total });
+    bus.emit('mode:start', { modeId: state.modeId, daily: false, total: state.total });
 
     if (pending.phase === 'result' && pending.lastResult) {
       state.question = rQs[state.index] || rQs[0];
@@ -1412,7 +1541,8 @@
 
     bus.emit('app:ready', { asOf: asOf, modes: modes, keymap: keymap });
     bus.emit('menu:show', {
-      dailyProgress: { yaygin: 0, nadir: 0, eski: 0, yeni: 0 },
+      dailyProgress: { yaygin: 0, gundem: 0, yeni: 0, kesif: 0, nadir: 0, antika: 0, eski: 0, klasik: 0 },
+      daily: { done: 0, total: 24, started: false, completed: false, score: 0, tiers: {} },
       best: 420,
       streak: 1
     });
@@ -1449,56 +1579,86 @@
     bus.emit('answer:pass', {});
     bus.emit('answer:timeout', {});
     bus.emit('round:end', { modeId: 'nadir', score: 100, max: 500, rows: [] });
-    bus.emit('day:complete', { score: 1600, max: 2000, streak: 1, shareText: 'PUSULLA #1 · 1600/2000' });
+    var mockRoute = getRoute();
+    var mockTiers = ['tam', 'cokyakin', 'yakin'];
+    bus.emit('daily:modeEnd', {
+      modeId: mockRoute[0],
+      routeIndex: 0,
+      routeTotal: 8,
+      rows: [
+        { qId: 'm1', subject: 'ÇORBA', answer: 'Mercimek Çorbası', points: 100, tierId: 'tam' },
+        { qId: 'm2', subject: 'GEZEGEN', answer: 'Mars', points: 70, tierId: 'cokyakin' },
+        { qId: 'm3', subject: 'İCAT', answer: 'Matbaa', points: 50, tierId: 'yakin' }
+      ],
+      score: 220,
+      max: 300,
+      dayScore: 220,
+      dayMax: 2400,
+      nextModeId: mockRoute[1],
+      nextModeName: modeName(mockRoute[1])
+    });
+    bus.emit('day:complete', {
+      score: 1760,
+      max: 2400,
+      streak: 1,
+      shareText: 'PUSULLA #1 · 1760/2400',
+      dayNumber: 1,
+      dev: true,
+      rows: [],
+      legs: mockRoute.map(function (m) {
+        return { modeId: m, name: modeName(m), arrow: modeArrow(m), tiers: mockTiers.slice(), score: 220, max: 300 };
+      })
+    });
     bus.emit('stats:show', getStoreSummary());
 
     showMenu();
-  }
-
-  function beginDailyLeg(legId) {
-    var idx = state.dailyLegs.indexOf(legId);
-    if (idx < 0) return false;
-    var s = readStore();
-    var dayRec = (s.days && s.days[getTodayKey()]) || { legs: {}, totalScore: 0 };
-    var legRec = dayRec.legs && dayRec.legs[legId];
-    if (legRec && legRec.completed) {
-      if (isDayDone(dayRec)) bus.emit('day:complete', buildDayCompletePayload(s));
-      return false;
-    }
-    state.dailyLegIndex = idx;
-    state.dailyScore = completedLegsTotal(dayRec, legId);
-    state.locked = false;
-    if (legRec && legRec.resume && resumeFromPending(legRec.resume)) return true;
-    startMode(legId, true);
-    return true;
   }
 
   P.actions = {
     startDaily: function () {
       var s = readStore();
       var todayKey = getTodayKey();
-      if (isDevMode() && s.days && s.days[todayKey]) { delete s.days[todayKey]; writeStore(s); s = readStore(); }
-      var dayRec = (s.days && s.days[todayKey]) || { legs: {}, totalScore: 0 };
-      if (isDayDone(dayRec)) {
-        // Biten gun tekrar oynanmaz: kayitli sonucu goster
-        stopTimer();
-        state.phase = 'summary';
-        state.locked = false;
-        setBodyAttrs();
-        bus.emit('day:complete', buildDayCompletePayload(s));
+      var rec = ensureDayRecord(s, todayKey);
+      writeStore(s);
+      clearPending();
+      state.dailyKey = todayKey;
+      state.daily = true;
+      if (rec.completed) {
+        emitDayComplete(rec, s);
         return;
       }
-      // Yarim kalan ayak varsa ona don; yoksa ilk bitmemis ayak
-      var pick = null;
-      for (var i = 0; i < state.dailyLegs.length && !pick; i++) {
-        var l = dayRec.legs && dayRec.legs[state.dailyLegs[i]];
-        if (l && !l.completed && l.resume) pick = state.dailyLegs[i];
+      var route = rec.route || getRoute();
+      var cur = rec.cursor || { leg: 0, q: 0, phase: 'question' };
+      if (cur.phase === 'board') {
+        if (cur.leg >= route.length - 1) finishDay();
+        else emitModeBoard(rec, cur.leg);
+        return;
       }
-      beginDailyLeg(pick || nextUnfinishedLeg(dayRec, null));
+      startDailyLeg(rec, cur.leg);
     },
-    // Gunluk ayagi (yaygin/nadir/eski/yeni) herhangi bir sirada, KAYITLI ayak olarak baslatir/surdurur.
-    startDailyLeg: function (legId) {
-      return beginDailyLeg(legId);
+    // Mod sonuç tablosundan bir sonraki moda geç
+    nextDailyMode: function () {
+      if (!state.daily || state.phase !== 'summary') return;
+      var s = readStore();
+      var rec = s.days && s.days[state.dailyKey];
+      if (!rec || rec.fmt !== 2 || !rec.cursor || rec.cursor.phase !== 'board') return;
+      var route = rec.route || getRoute();
+      var leg = rec.cursor.leg;
+      if (leg >= route.length - 1) {
+        finishDay();
+        return;
+      }
+      rec.cursor = { leg: leg + 1, q: 0, phase: 'question' };
+      writeStore(s);
+      startDailyLeg(rec, leg + 1);
+    },
+    // Yalnız geliştirici modu: bugünün kaydını sil ve yeni gün başlat
+    resetDaily: function () {
+      if (!isDevMode()) return;
+      var s = readStore();
+      if (s.days) delete s.days[getTodayKey()];
+      writeStore(s);
+      P.actions.startDaily();
     },
     selectMode: function (modeId) {
       if (!modeId) return;
@@ -1507,7 +1667,7 @@
         return;
       }
       state.locked = false;
-      startMode(modeId, false);
+      startMode(modeId);
     },
     focusMode: function (modeId) {
       if (!modeId) return;
@@ -1599,7 +1759,8 @@
       state.locked = true;
       state.index += 1;
       if (state.index >= state.total) {
-        finishRound();
+        if (state.daily) finishDailyLeg();
+        else finishRound();
       } else {
         showQuestion();
       }
@@ -1624,7 +1785,7 @@
       var s = readStore();
       var todayKey = getTodayKey();
       var dayRec = s.days && s.days[todayKey];
-      var text = (dayRec && dayRec.shareText) || ('PUSULLA Günün Rotası: ' + state.dailyScore + '/' + getConfig('DAY_MAX', 2000));
+      var text = (dayRec && dayRec.shareText) || ('PUSULLA #' + dayNumberOf(todayKey) + ' · ' + state.dailyScore + '/' + getConfig('DAY_MAX', 2400));
       if (global.navigator && global.navigator.clipboard && typeof global.navigator.clipboard.writeText === 'function') {
         global.navigator.clipboard.writeText(text).catch(function () {});
       }

@@ -5,25 +5,27 @@
   if (!ui) return;
   var U = ui.util, h = U.h;
 
-  var LEGS = [
-    { id: 'yaygin', arrow: '↑' }, { id: 'yeni', arrow: '→' },
-    { id: 'nadir', arrow: '↓' }, { id: 'eski', arrow: '←' }
-  ];
+  var ROUTE = ['yaygin', 'gundem', 'yeni', 'kesif', 'nadir', 'antika', 'eski', 'klasik']; // saat yönü
+  var ARROWS = { yaygin: '↑', gundem: '↗', yeni: '→', kesif: '↘', nadir: '↓', antika: '↙', eski: '←', klasik: '↖' };
+  function route() { var r = U.cfg().DAILY_ROUTE; return (r && r.length) ? r : ROUTE; }
   var DESC = {
     yaygin: 'Çoğu insanın aklına ilk gelen cevabı yaz. Tahmini paylarda ne kadar üstteysen o kadar puan.',
     nadir: 'Geçerli ama az kişinin söyleyeceği cevabı bul. Listede hiç olmayan geçerli bir cevap tam puan alır.',
     eski: 'Kümedeki en eski olanı yaz. Hedefe yıl olarak ne kadar yakınsan o kadar puan.',
     yeni: 'Kümedeki en yeni olanı yaz. Veriler belli bir tarihte donar; daha yenisini bildirebilirsin.',
-    karma: 'Çapraz uçlar tek bir KARMA moda açılır: soru karma havuzdan gelir, puan iki ölçütün birleşimidir.',
-    rota: 'Rota herkes için aynıdır ve serini belirler. Dört bacağı istediğin sırayla oynayabilirsin.'
+    gundem: 'Hem yeni hem yaygın olanı yaz. Puan iki ölçütün birleşimidir: ikisine de ne kadar yakınsan o kadar yüksek.',
+    kesif: 'Hem yeni hem nadir olanı yaz. Puan iki ölçütün birleşimidir: ikisine de ne kadar yakınsan o kadar yüksek.',
+    antika: 'Hem eski hem nadir olanı yaz. Puan iki ölçütün birleşimidir: ikisine de ne kadar yakınsan o kadar yüksek.',
+    klasik: 'Hem eski hem yaygın olanı yaz. Puan iki ölçütün birleşimidir: ikisine de ne kadar yakınsan o kadar yüksek.',
+    rota: 'Herkes için aynı gün: pusulanın 8 yönünden saat yönünde 3’er soru, toplam 24. Çıkarsan kaldığın yerden devam edersin.'
   };
   var DEG = { yaygin: 0, gundem: 45, yeni: 90, kesif: 135, nadir: 180, antika: 225, eski: 270, klasik: 315 };
 
-  var rose = null, els = {}, data = { dailyProgress: {}, best: null, streak: 0 };
+  var rose = null, els = {}, data = { dailyProgress: {}, daily: null, best: null, streak: 0 };
   var held = {}, lastArrow = null;
 
   function isMix(id) { return id === 'klasik' || id === 'gundem' || id === 'antika' || id === 'kesif'; }
-  function engineId(id) { return isMix(id) ? 'karma' : id; }
+  function dailyMeta() { return data.daily || { done: 0, total: 24, started: false, completed: false, score: 0, tiers: {} }; }
 
   function cap(t) { t = String(t || ''); return t.charAt(0).toLocaleUpperCase('tr') + t.slice(1).toLocaleLowerCase('tr'); }
 
@@ -42,65 +44,59 @@
     var dir = dirs[id];
     var mix = isMix(id);
     var info = U.modeInfo(id === 'rota' ? 'rota' : id);
-    var over = id === 'rota' ? 'Merkez · günlük' : (dir ? cap(dir.card) + ' · ' + ('00' + DEG[id]).slice(-3) + '°' + (mix ? ' · karma' : '') : '');
-    var title = id === 'rota' ? 'Günün rotası' : (dir ? cap(dir.name) : info.name);
+    var over = id === 'rota' ? 'Merkez · günlük' : (dir ? cap(dir.card) + ' · ' + ('00' + DEG[id]).slice(-3) + '°' + (mix ? ' · çapraz' : '') : '');
+    var title = id === 'rota' ? 'Oyna' : (dir ? cap(dir.name) : info.name);
     var color = id === 'rota' ? 'var(--mode-rota)' : 'var(--mode-' + id + ')';
     var prog = data.dailyProgress || {};
-    var total = 0; LEGS.forEach(function (l) { total += Math.min(5, +prog[l.id] || 0); });
+    var meta = dailyMeta();
 
     U.append(box, [
       h('div', { class: 'over', text: over }),
       h('h2', { class: 'mi-title', style: 'color:' + color, text: title }),
       h('div', { class: 'mi-goal', text: info.hint || '' }),
-      h('p', { class: 'mi-desc', text: DESC[mix ? 'karma' : id] || '' })
+      h('p', { class: 'mi-desc', text: DESC[id] || '' })
     ]);
 
     var f1, f2;
-    var hasBest = data.best !== null && data.best !== undefined;
-    if (id === 'rota') { f1 = ['Bugün', total, '/ 20']; f2 = ['En iyi', hasBest ? data.best : '–', '']; }
-    else if (mix) { f1 = ['Mod', 'Karma', '']; f2 = ['Oyun', 'Serbest', '']; }
-    else { f1 = ['Bu bacak', Math.min(5, +prog[id] || 0), '/ 5']; f2 = ['Bugün', total, '/ 20']; }
+    if (id === 'rota') { f1 = ['Bugün', meta.done, '/ ' + meta.total]; f2 = ['Seri', data.streak || 0, 'gün']; }
+    else { f1 = ['Günlük', Math.min(3, +prog[id] || 0), '/ 3']; f2 = ['Oyun', 'Serbest', '']; }
     U.append(box, h('div', { class: 'facts' }, [f1, f2].map(function (f) {
       return h('div', null, [h('span', { class: 'over', text: f[0] }), h('b', null, [String(f[1]), f[2] ? h('small', { text: ' ' + f[2] }) : null])]);
     })));
 
-    var label = id === 'rota' ? 'Rotaya başla' : (mix ? 'Karmaya başla' : 'Başla');
+    var label = id === 'rota' ? (meta.completed ? 'Sonucu gör' : (meta.started ? 'Devam et' : 'Oyna')) : 'Serbest oyna';
     var btn = h('button', { class: 'btn btn-primary btn-cta', type: 'button', style: '--accent:' + color, onclick: function () { start(id); } }, [label, U.kbd('↵')]);
     U.append(box, btn);
   }
 
   function renderLog() {
     var box = U.clear(els.log);
+    var meta = dailyMeta();
     var prog = data.dailyProgress || {};
-    var total = 0;
-    U.append(box, h('div', { class: 'over', text: 'Bugünün rotası' }));
+    U.append(box, h('div', { class: 'over', text: 'Bugünün oyunu' }));
     var list = h('div', { class: 'legs' });
-    LEGS.forEach(function (l) {
-      var n = Math.max(0, Math.min(5, +prog[l.id] || 0));
-      total += n;
+    route().forEach(function (id) {
+      var n = Math.max(0, Math.min(3, +prog[id] || 0));
+      var tiers = (meta.tiers && meta.tiers[id]) || [];
       var sq = h('span', { class: 'sq', 'aria-hidden': 'true' });
-      for (var i = 0; i < 5; i++) sq.appendChild(h('i', i < n ? { class: 'on', style: 'background:var(--mode-' + l.id + ')' } : null));
+      for (var i = 0; i < 3; i++) sq.appendChild(h('i', tiers[i] ? { class: 'on', style: 'background:var(--tier-' + tiers[i] + ')' } : null));
       list.appendChild(h('button', {
-        class: 'leg', type: 'button', 'aria-label': U.modeInfo(l.id).name + ' ' + n + ' / 5',
-        onclick: function () { U.act('startDailyLeg', l.id); }, onmouseenter: function () { setFocus(l.id, true); }
+        class: 'leg', type: 'button', 'aria-label': U.modeInfo(id).name + ' ' + n + ' / 3',
+        onclick: function () { setFocus(id, true); }, onmouseenter: function () { setFocus(id, true); }
       }, [
-        h('span', { class: 'ar', style: 'color:var(--mode-' + l.id + ')', text: l.arrow }),
-        h('span', { class: 'nm', text: U.modeInfo(l.id).name }),
+        h('span', { class: 'ar', style: 'color:var(--mode-' + id + ')', text: ARROWS[id] || '' }),
+        h('span', { class: 'nm', text: U.modeInfo(id).name }),
         sq,
-        h('span', { class: 'pt' + (n ? '' : ' none'), text: n + '/5' })
+        h('span', { class: 'pt' + (n ? '' : ' none'), text: n + '/3' })
       ]));
     });
     box.appendChild(list);
-    U.append(box, h('div', { class: 'total' }, [h('span', { class: 'over', text: 'Toplam' }), h('b', null, [String(total), h('small', { text: ' / 20' })])]));
-    if (data.best !== null && data.best !== undefined) U.append(box, h('div', { class: 'sub', text: 'En iyi ' + data.best }));
-    U.append(box, h('details', { class: 'karma' }, [
-      h('summary', { class: 'over', text: 'Serbest oyun · Karma' }),
-      h('p', { text: 'Çapraz uçlar tek bir karma moda açılır: iki ölçüt birden, hem eski hem yaygın gibi.' }),
-      h('div', { class: 'chips' }, ['klasik', 'gundem', 'antika', 'kesif'].map(function (id) {
-        return h('span', { style: 'color:var(--mode-' + id + ')', text: ui.parts.rose.byId[id].name });
-      }))
-    ]));
-    if (rose) rose.setProgress(prog);
+    U.append(box, h('div', { class: 'total' }, [h('span', { class: 'over', text: 'Toplam' }), h('b', null, [String(meta.done), h('small', { text: ' / ' + meta.total })])]));
+    var sub = [];
+    sub.push('Seri ' + (data.streak || 0) + ' gün');
+    if (data.best !== null && data.best !== undefined) sub.push('En iyi ' + data.best);
+    U.append(box, h('div', { class: 'sub', text: sub.join(' · ') }));
+    if (rose) rose.setProgress(prog, meta);
     els.streak.textContent = 'Seri ' + (data.streak || 0) + ' gün';
   }
 
@@ -108,13 +104,13 @@
     if (!id || !rose || rose.current() === id) return;
     rose.setFocus(id);
     renderInfo(id);
-    if (emit) U.act('focusMode', engineId(id)); // yalnız değişince: iğne tıkı bir kez
+    if (emit) U.act('focusMode', id); // yalnız değişince: iğne tıkı bir kez
   }
 
   function start(id) {
     id = id || (rose && rose.current()) || 'rota';
     if (id === 'rota') U.act('startDaily');
-    else U.act('selectMode', engineId(id));
+    else U.act('selectMode', id);
   }
 
   function keyTarget(e) {
@@ -170,7 +166,7 @@
       var main = h('main', { class: 'menu' }, [els.info, h('div', { class: 'center-col' }, [els.logoWrap, els.roseWrap]), els.log]);
       var foot = h('footer', { class: 'keys' }, [
         h('span', null, [U.kbd('↑'), U.kbd('↓'), U.kbd('←'), U.kbd('→'), 'Yön seç']),
-        h('span', null, [U.kbd('S'), 'Günün rotası']),
+        h('span', null, [U.kbd('S'), 'Oyna']),
         h('span', null, [U.kbd('↵'), 'Başla'])
       ]);
       U.append(sec, [top, main, foot]);
@@ -220,7 +216,7 @@
     events: {
       'menu:show': function (d) {
         d = d || {};
-        data = { dailyProgress: d.dailyProgress || {}, best: d.best, streak: d.streak || 0 };
+        data = { dailyProgress: d.dailyProgress || {}, daily: d.daily || null, best: d.best, streak: d.streak || 0 };
         renderLog();
         if (rose) renderInfo(rose.current() || 'rota');
         ui.show('menu');
@@ -228,7 +224,6 @@
       'menu:focus': function (d) {
         var id = d && d.modeId;
         if (!id || !rose) return;
-        if (id === 'karma') { if (!isMix(rose.current())) setFocus('klasik', false); return; }
         if (id !== rose.current()) setFocus(id, false);
       }
     }

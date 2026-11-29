@@ -26,7 +26,7 @@
     combo:      { exactDelta: 0, cokyakin: 0.10, yakin: 0.25, uzak: 0.45 }
   };
 
-  // 9 mod: 4 ana NORMAL mod + 4 karma alt-mod (menüde tek KARMA girişi) + Günün Rotası
+  // 9 giriş: 8 bağımsız yön modu (4 ana + 4 çapraz) + OYNA (günün oyunu)
   var MODES = {
     yaygin: {
       id: 'yaygin',
@@ -85,11 +85,11 @@
       name: 'KLASİK',
       dir: 'KB',
       arrow: '↖',
-      group: 'karma',
+      group: 'combo',
       kind: 'combo',
       axis: 'B',
       requires: ['T', 'P'],
-      dailyLeg: false,
+      dailyLeg: true,
       cssVar: '--mode-klasik',
       hint: 'Hem eski hem yaygın cevabı söyle.'
     },
@@ -98,11 +98,11 @@
       name: 'GÜNDEM',
       dir: 'KD',
       arrow: '↗',
-      group: 'karma',
+      group: 'combo',
       kind: 'combo',
       axis: 'B',
       requires: ['T', 'P'],
-      dailyLeg: false,
+      dailyLeg: true,
       cssVar: '--mode-gundem',
       hint: 'Hem yeni hem yaygın cevabı söyle.'
     },
@@ -111,11 +111,11 @@
       name: 'ANTİKA',
       dir: 'GB',
       arrow: '↙',
-      group: 'karma',
+      group: 'combo',
       kind: 'combo',
       axis: 'B',
       requires: ['T', 'P'],
-      dailyLeg: false,
+      dailyLeg: true,
       cssVar: '--mode-antika',
       hint: 'Hem eski hem nadir cevabı söyle.'
     },
@@ -124,17 +124,17 @@
       name: 'KEŞİF',
       dir: 'GD',
       arrow: '↘',
-      group: 'karma',
+      group: 'combo',
       kind: 'combo',
       axis: 'B',
       requires: ['T', 'P'],
-      dailyLeg: false,
+      dailyLeg: true,
       cssVar: '--mode-kesif',
       hint: 'Hem yeni hem nadir cevabı söyle.'
     },
     rota: {
       id: 'rota',
-      name: 'GÜNÜN ROTASI',
+      name: 'OYNA',
       dir: 'MERKEZ',
       arrow: '◎',
       group: 'daily',
@@ -143,21 +143,8 @@
       requires: ['T', 'P'],
       dailyLeg: false,
       cssVar: '--mode-rota',
-      hint: '4 ana yönden 5’er soru: toplam 20 soru.'
+      hint: 'Pusulanın 8 yönünden 3’er soru: toplam 24 soru.'
     }
-  };
-
-  var KARMA_GROUP = {
-    id: 'karma',
-    name: 'KARMA',
-    dir: 'ÇAPRAZ',
-    arrow: '✦',
-    group: 'karma',
-    kind: 'combo',
-    axis: 'B',
-    requires: ['T', 'P'],
-    subModes: ['klasik', 'gundem', 'antika', 'kesif'],
-    hint: 'İki eksenli karma havuzdan sorular.'
   };
 
   var KEYMAP = {
@@ -229,7 +216,11 @@
     FUZZY_BIG_POOL: 2000,
     QUESTIONS_PER_ROUND: 5,
     ROUND_MAX: 500,
-    DAY_MAX: 2000,
+    DAY_MAX: 2400,
+    MODE_DAILY_MAX: 300,
+    DAILY_PER_MODE: 3,
+    DAILY_ROUTE: ['yaygin', 'gundem', 'yeni', 'kesif', 'nadir', 'antika', 'eski', 'klasik'],
+    COMBO_MODES: ['klasik', 'gundem', 'antika', 'kesif'],
     SKIP_AFTER: 10,
     WARN: 5,
     EPOCH: '2026-12-01', // §8.2-S5
@@ -238,13 +229,10 @@
     SEED_PREFIX: 'pusulla|',
     BOTH_FEEDS_SINGLE: true,
     DAILY_LEGS: ['yaygin', 'nadir', 'eski', 'yeni'],
-    DAILY_AUTOCHAIN: false, // sıradaki bacağı UI başlatır (özet ekranında "SONRAKİ BACAK")
     NORMAL_MODES: ['yaygin', 'nadir', 'eski', 'yeni'],
-    KARMA_MODES: ['klasik', 'gundem', 'antika', 'kesif'],
     MODE_ORDER: ['yaygin', 'nadir', 'eski', 'yeni', 'klasik', 'gundem', 'antika', 'kesif', 'rota'],
-    MENU_MODES: ['yaygin', 'nadir', 'eski', 'yeni', 'karma', 'rota'],
+    MENU_MODES: ['yaygin', 'nadir', 'eski', 'yeni', 'klasik', 'gundem', 'antika', 'kesif', 'rota'],
     MODES: MODES,
-    KARMA_GROUP: KARMA_GROUP,
     KEYMAP: KEYMAP,
     TIERS: TIERS,
     TIER_MAP: TIER_MAP,

@@ -39,7 +39,6 @@
   function cfg() { return P.config || {}; }
   function modeInfo(id) {
     var c = cfg();
-    if (id === 'karma') return c.KARMA_GROUP || { id: 'karma', name: 'KARMA', hint: 'İki ölçüt birden.' };
     return (c.MODES && c.MODES[id]) || { id: id, name: upper(id || ''), hint: '' };
   }
   function act(name) {

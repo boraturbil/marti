@@ -65,7 +65,6 @@
   --mode-kesif: #8fb8ec;
   --mode-nadir: #b7a6e8;
   --mode-antika: #e8a0b8;
-  --mode-karma: #eba7a0;
   --mode-gundem: #a8d09a;
 
   /* katman renkleri (paylaşım kareleri); panel üstünde >= 4.5:1 */
@@ -283,14 +282,6 @@ kbd {
 .total b { font-size: var(--fs-h1); color: var(--cream-hi); text-shadow: var(--outline-sm); }
 .total b small { font-size: var(--fs-sm); color: var(--dim); text-shadow: none; }
 .sub { font-size: var(--fs-sm); color: var(--muted); line-height: 1.6; margin: 0; }
-.karma { margin-top: var(--s4); padding-top: var(--s3); border-top: 2px dashed var(--line); }
-.karma summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: var(--s2); min-height: 28px; }
-.karma summary::-webkit-details-marker { display: none; }
-.karma summary::before { content: "▸"; color: var(--gold); transition: transform .12s ease; }
-.karma[open] summary::before { transform: rotate(90deg); }
-.karma summary:focus-visible { outline: var(--focus); outline-offset: 3px; }
-.karma p { margin: 6px 0 0; font-size: var(--fs-sm); line-height: 1.5; color: var(--muted); }
-.karma .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; font-size: var(--fs-xs); font-weight: 700; letter-spacing: 0;  }
 
 /* ============ soru (UI2/T2) ============ */
 .qtop { padding: 0 var(--s4); gap: var(--s3); }
@@ -574,7 +565,7 @@ kbd {
 .tag--you { background: var(--accent); }
 .tag--best { background: var(--gold); }
 
-/* karma harita */
+/* çapraz harita */
 .ch-combo { background: var(--ink-45); border: 2px dashed var(--line); }
 .ch-combo .dot { transform: translate(-50%, -50%); }
 .cx { position: absolute; left: 0; right: 0; top: 50%; border-top: 2px dashed var(--line); }
@@ -844,4 +835,34 @@ kbd {
   .qmain.res-in .res-body, .qmain.res-in .res-tier-tam .hop, .qmain.res-in .res-tier-tam::after, .sum.is-in, .sum.is-in .row, .cine-card { animation: none !important; }
   .res-tier-tam::after { display: none; }
   .cine { transition: none; }
+}
+
+/* ============ günün oyunu: mod sonuç tablosu + günün sonucu ============ */
+.sum.mode-board { width: min(720px, 100%); }
+.sum.day-sum { width: min(900px, 100%); }
+.center:has(> .sum.mode-board), .center:has(> .sum.day-sum) { overflow-y: auto; align-items: safe center; }
+.mb-total { display: flex; justify-content: space-between; gap: var(--s5); margin-top: var(--s4); }
+.mb-total .over { color: var(--dim); text-shadow: none; font-size: var(--fs-xs); }
+.mb-total b { display: block; font-size: var(--fs-h1); margin-top: var(--s1); color: var(--cream-hi); text-shadow: var(--outline-sm); }
+.mb-total b small { font-size: var(--fs-sm); color: var(--dim); text-shadow: none; }
+
+.day-sum .sum-head { align-items: flex-start; }
+.ds-cols { display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--s5); margin-top: var(--s4); align-items: start; }
+.ds-grid { display: grid; gap: var(--s2); }
+.ds-row { display: grid; grid-template-columns: 18px 96px auto 52px; align-items: center; gap: var(--s3); }
+.ds-row .ar { font-weight: 700; font-size: var(--fs-body); }
+.ds-row .nm { font-size: var(--fs-sm); font-weight: 700; letter-spacing: var(--track-caps); color: var(--muted); }
+.ds-row .tsq i { width: 16px; height: 16px; }
+.ds-row .pt { text-align: right; font: 700 var(--fs-sm) var(--font-display); font-variant-numeric: tabular-nums; color: var(--cream-hi); }
+.ds-total { display: flex; justify-content: space-between; align-items: baseline; border-top: 2px dashed var(--line); padding-top: var(--s2); margin-top: var(--s1); }
+.ds-total b { font-size: var(--fs-h2); color: var(--cream-hi); text-shadow: var(--outline-sm); }
+.day-sum .over--dim:first-child { margin-top: 0; }
+.day-sum .share { margin-top: 0; }
+.day-sum .best { grid-template-columns: 12px 140px 1fr 50px; }
+@media (max-width: 760px) {
+  .ds-cols { grid-template-columns: 1fr; gap: var(--s4); }
+  .day-sum .best { grid-template-columns: 12px minmax(0, 1fr) auto; }
+  .day-sum .best .b-subj { display: none; }
+  .center:has(> .sum.mode-board), .center:has(> .sum.day-sum) { overflow-y: visible; }
+  .mb-total b { font-size: var(--fs-h2); }
 }
