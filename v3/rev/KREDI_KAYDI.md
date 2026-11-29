@@ -4,3 +4,10 @@
 - 2026-11-29 | Higgsfield gpt_image_2_6 (4 görsel, 2k high, 8 kredi) | PILOT6 güçlendirilmiş kağıt-kesik prompt testi: dijital x2, milli_park x2 (job 2d86298b, 9167879e, 223bd247, 700edb6f) | v3/shots/ai_bg/diorama/pilot6/v2
 - 2026-11-29 | Higgsfield gpt_image_2_6 (4 görsel, 2k high, 8 kredi) | PILOT6 v3 onaylı levhalara uyan prompt testi: dijital x2, milli_park x2 (job bd1925c6, 6a2ff958, c84765f7, 1091c373) | v3/shots/ai_bg/diorama/pilot6/v3
 2026-11-29 | Pilot6 v3: 4 plates (suleymaniye, sanayi, stadyum, karadeniz) gpt_image_2_6 2k, 4 jobs, 8 credits, 0 re-rolls; balance 5131.92 | PILOT6_PLAN.md Generation log v3
+
+## LEVHA72 B0 (2026-11-29, de-risk batch, 6 plates)
+- Model gpt_image_2_6, 16:9, 2k, high, 2 credits/image (estimate_image_cost confirmed 2).
+- Balance start 5100.42 -> end 5088.42 = 12 credits spent (6 images, 0 re-rolls). Uploads (3 refs) free.
+- Jobs: laboratuvar 34b3393a-f3d5-4fd6-84bd-9dcd509a6f55; kristal_maden b145ba3c-51ec-4aaa-8bd2-02d1bedbc8b8; manav af219250-2179-4691-823e-1013c8b177d2; havalimani bf874661-fe2a-43aa-a1d3-3b2bead107e2; konser_salonu bd5e8b4b-ede7-4a7c-8ec6-f6c0c128ed23; liman b758419f-f3ad-4d10-84a1-2bd0903c4e67.
+- Refs uploaded: CITY_DAY dcbb414e-0076-4fb8-9acf-49ec2900e5a2, NATURE_DAY 7a3ca855-5b3b-4191-9f1e-d14ab5e7f808, NIGHT abb22497-3227-4975-98ff-33dbbdfa1d33.
+- Note: transactions tool returns a schema error, so the ledger was checked with balance only.

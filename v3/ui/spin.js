@@ -32,7 +32,7 @@
     var r = wrap.getBoundingClientRect();
     if (!r.width) return null;
     var k = r.width / 432;
-    return { cx: r.left + r.width / 2, cy: r.top + r.height / 2, k: k, R: 150 * k, rMin: 35 * k, rMax: 230 * k };
+    return { cx: r.left + r.width / 2, cy: r.top + r.height / 2, k: k, R: 150 * k, rMin: 35 * k, rMax: 900 * k }; // pusula dışında da (sayfanın her yerinde) imleç turu algılanır
   }
   function loadBest() {
     try { var s = JSON.parse(global.localStorage.getItem(KEY) || 'null'); return s && +s.best > 0 ? +s.best : 0; } catch (e) { return 0; }
@@ -428,8 +428,8 @@
       core = P.spinCore.createCore({ best: loadBest() });
       buildHud(sec);
       wrap.addEventListener('pointerdown', onDown);
-      wrap.addEventListener('pointermove', onHover);
-      wrap.addEventListener('pointerleave', function () { if (mode === 'hover') endHover(); });
+      global.addEventListener('pointermove', onHover); // yalnız pusula kutusu değil: tüm sayfa
+      global.document.addEventListener('mouseleave', function () { if (mode === 'hover') endHover(); });
       wrap.addEventListener('lostpointercapture', onLost);
       wrap.addEventListener('click', onClickCapture, true);
       global.document.addEventListener('visibilitychange', function () { if (global.document.hidden) reset(); });

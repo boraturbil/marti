@@ -101,7 +101,7 @@
     var s = ['<img class="pc-dial" src="assets/paper/pusula.webp" alt="" draggable="false">',
       '<svg class="pc-svg" viewBox="-216 -194 432 388" role="group" aria-label="Pusula: mod seç">'];
     DIRS.forEach(function (d) {
-      var w = d.main ? 24 : 21, RH = 188; // etki alanı kadranın dışına, etiketlere kadar uzanır
+      var w = d.main ? 24 : 21, RH = R; // etki alanı kadranla sınırlı (etiketlerin üstüne taşmaz)
       s.push('<path class="hit" tabindex="0" role="button" data-id="' + d.id + '" aria-label="' + d.name + ' modu" d="M' + xy(34, d.ang - w) + ' L' + xy(RH, d.ang - w) + ' A' + RH + ' ' + RH + ' 0 0 1 ' + xy(RH, d.ang + w) + ' L' + xy(34, d.ang + w) + ' A34 34 0 0 0 ' + xy(34, d.ang - w) + 'Z"/>');
     });
     // ibre: kuzey ucu kırmızı, güney ucu çelik; iki yüzü farklı tonda katlanmış kağıt
