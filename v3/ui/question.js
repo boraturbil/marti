@@ -12,6 +12,16 @@
     sub: 'input', exitAsk: false, passOpen: false, lastValid: null, flyTimer: null, asOf: null, lastScore: 0
   };
 
+  function ico(name, cls) {
+    var NS = 'http://www.w3.org/2000/svg', d = global.document;
+    var svg = d.createElementNS(NS, 'svg');
+    svg.setAttribute('class', 'ico' + (cls ? ' ' + cls : ''));
+    svg.setAttribute('aria-hidden', 'true');
+    var use = d.createElementNS(NS, 'use');
+    use.setAttribute('href', 'ui/icons.svg#' + name);
+    svg.appendChild(use);
+    return svg;
+  }
   function tierText(t) { return (t === 'pas' || t === 'sure') ? 'var(--dim-strong)' : 'var(--tier-' + t + ')'; }
   function cfgNum(k, d) { var c = U.cfg(); return (c && typeof c[k] === 'number') ? c[k] : d; }
 
@@ -21,7 +31,7 @@
     var info = U.modeInfo(id);
     ui.root.style.setProperty('--accent', 'var(--mode-' + id + ')');
     els.modeName.textContent = U.upper(info.name || id);
-    els.modeHint.textContent = info.hint || '';
+    els.modeChip.title = info.hint || '';
     els.dailyTag.hidden = !st.daily;
     if (badge) badge.setMode(id === 'karma' ? null : id);
     els.badgeWrap.setAttribute('data-karma', id === 'karma' ? '1' : '0');
@@ -33,13 +43,10 @@
       var t = st.tiers[i];
       var cls = 'pip' + (t ? ' done' : '') + (!t && i === st.index ? ' now' : '');
       els.pips.appendChild(h('span', {
-        class: cls, style: t ? 'background:var(--tier-' + t + ')' : null,
-        'aria-label': (i + 1) + '. soru' + (t ? ': ' + U.tierLabel(t) : (i === st.index ? ' (şimdi)' : '')),
-        text: String(i + 1)
+        class: cls, role: 'listitem', style: t ? 'background:var(--tier-' + t + ')' : null,
+        'aria-label': (i + 1) + '. soru' + (t ? ': ' + U.tierLabel(t) : (i === st.index ? ' (şimdi)' : ''))
       }));
     }
-    els.qNum.textContent = String(Math.min(st.index + 1, st.total));
-    els.qTot.textContent = ' / ' + st.total;
   }
 
   function renderScore() {
@@ -87,48 +94,23 @@
       els.scope.appendChild(h('i', { class: 'sep', text: '·' }));
       els.scope.appendChild(h('span', null, ['havuzda ', h('b', { text: String(d.poolSize) }), ' aday']));
     }
+    setInfo(false);
   }
 
-  // konu: piksel yazı (canvas, aria-hidden) + ekran okuyucu için gizli metin; eksik glif varsa düz metin
+  function setInfo(on) {
+    els.info.setAttribute('aria-expanded', on ? 'true' : 'false');
+    els.scope.classList.toggle('open', !!on);
+  }
+
+  // konu: ekran yazısı (display font)
   function subjectNode(str) {
-    var pf = ui.parts.pixfont;
-    var wrap = h('span', { class: 'subj' }, [h('span', { class: 'sr', text: str })]);
-    if (!pf || pf.missing(str).length) { wrap.appendChild(h('span', { class: 'subj-txt', 'aria-hidden': 'true', text: str })); return wrap; }
-    var MAXW = 760, words = String(str).split(/\s+/), lines = [str];
-    var w1 = pf.measure(str, 1).w;
-    if (w1 * 4 > MAXW && words.length > 1) {
-      var best = null;
-      for (var i = 1; i < words.length; i++) {
-        var a = words.slice(0, i).join(' '), b = words.slice(i).join(' ');
-        var m = Math.max(pf.measure(a, 1).w, pf.measure(b, 1).w);
-        if (!best || m < best.m) best = { m: m, l: [a, b] };
-      }
-      lines = best.l;
-    }
-    var lw = 0;
-    lines.forEach(function (l) { lw = Math.max(lw, pf.measure(l, 1).w); });
-    var scale = Math.max(2, Math.min(6, Math.floor(MAXW / (lw + 2))));
-    var cv = global.document.createElement('canvas');
-    cv.width = lw + 3; cv.height = lines.length * 11 + 2;
-    cv.className = 'subj-cv';
-    cv.setAttribute('aria-hidden', 'true');
-    var c = cv.getContext('2d');
-    c.imageSmoothingEnabled = false;
-    lines.forEach(function (l, i) {
-      var w = pf.measure(l, 1).w;
-      pf.draw(c, l, 1 + Math.round((lw - w) / 2), i * 11, { color: '#fff1d6', outline: '#1a1128', shadow: '#5a2a5e' });
-    });
-    cv.setAttribute('data-scale', String(scale));
-    cv.style.width = (cv.width * scale) + 'px';
-    cv.style.height = (cv.height * scale) + 'px';
-    wrap.appendChild(cv);
-    return wrap;
+    return h('span', { class: 'subj' }, [h('span', { class: 'subj-txt', text: str })]);
   }
 
   /* ---------- geri bildirim ---------- */
   function addFb(node) {
     els.fbs.insertBefore(node, els.fbs.firstChild);
-    while (els.fbs.children.length > 3) els.fbs.removeChild(els.fbs.lastChild);
+    while (els.fbs.children.length > 2) els.fbs.removeChild(els.fbs.lastChild);
   }
   function dropConfirm() {
     var c = els.fbs.querySelector('.fb--confirm');
@@ -164,8 +146,7 @@
   function openPass() {
     if (st.passOpen) return;
     st.passOpen = true;
-    els.pass.disabled = false;
-    els.passNote.textContent = '';
+    els.pass.hidden = false;
   }
 
   function renderKeys() {
@@ -310,6 +291,13 @@
     if (els.badgeWrap) els.badgeWrap.style.opacity = '';
   }
 
+  function shake() {
+    if (U.reducedMotion()) return;
+    els.input.classList.remove('shake');
+    void els.input.offsetWidth;
+    els.input.classList.add('shake');
+  }
+
   function focusInput() {
     try { els.input.focus({ preventScroll: true }); } catch (e) { els.input.focus(); }
   }
@@ -318,20 +306,15 @@
     init: function (sec) {
       els.badgeWrap = h('div', { class: 'mini', 'aria-hidden': 'true' });
       els.modeName = h('b');
-      els.modeHint = h('span');
-      els.eraTag = h('div', { class: 'era-tag', text: 'BOĞAZ · ŞİMDİ' });
       els.dailyTag = h('em', { class: 'daily-tag', text: 'GÜNÜN ROTASI', hidden: true });
+      els.modeChip = h('div', { class: 'modechip' }, [els.badgeWrap, els.modeName, els.dailyTag]);
+      els.eraTag = h('div', { class: 'era-tag', text: 'BOĞAZ · ŞİMDİ' });
       els.pips = h('div', { class: 'pips', role: 'list', 'aria-label': 'Tur ilerlemesi' });
-      els.qNum = h('span', { text: '1' });
-      els.qTot = h('small', { text: ' / 5' });
       els.score = h('b', { text: '0' });
       var top = h('header', { class: 'qtop top' }, [
-        h('div', { class: 'modebadge' }, [els.badgeWrap, h('div', null, [h('div', { class: 'mb-name' }, [els.modeName, els.dailyTag]), els.modeHint, els.eraTag])]),
+        h('div', { class: 'qchips' }, [els.modeChip, els.eraTag]),
         els.pips,
-        h('div', { class: 'qstats' }, [
-          h('div', null, [h('span', { class: 'over', text: 'SORU' }), h('b', null, [els.qNum, els.qTot])]),
-          h('div', null, [h('span', { class: 'over', text: 'PUAN' }), els.score])
-        ])
+        h('div', { class: 'qstats' }, [h('span', { class: 'over', text: 'PUAN' }), els.score])
       ]);
 
       els.fill = h('div', { class: 'fill' });
@@ -342,30 +325,30 @@
       ]);
 
       els.qline = h('div', { class: 'q-line' });
-      els.scope = h('div', { class: 'scope' });
+      els.scope = h('div', { class: 'scope', id: 'q-scope', role: 'tooltip' });
+      els.info = h('button', { class: 'qinfo', type: 'button', 'aria-label': 'Soru bilgisi', 'aria-describedby': 'q-scope', 'aria-expanded': 'false',
+        onclick: function () { setInfo(els.info.getAttribute('aria-expanded') !== 'true'); } }, [ico('info')]);
+      els.info.addEventListener('blur', function () { setInfo(false); });
       els.input = h('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'go', maxlength: '80', 'aria-label': 'Cevabın', placeholder: 'Cevabını yaz…' });
       els.input.addEventListener('input', function () {
         if (st.sub === 'confirm') { dropConfirm(); setSub('input'); }
       });
-      var send = h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { submit(); } }, ['GÖNDER', U.kbd('↵')]);
+      var send = h('button', { class: 'btn btn-primary btn-sq', type: 'button', 'aria-label': 'Gönder', title: 'Gönder (Enter)', onclick: function () { submit(); } }, [ico('enter')]);
       els.answer = h('div', { class: 'answer' }, [els.input, send]);
-      els.pass = h('button', { class: 'btn-text', type: 'button', disabled: true, onclick: function () { U.act('pass'); } }, ['GEÇ']);
-      els.passNote = h('span', { class: 'note' });
-      els.aux = h('div', { class: 'aux' }, [
-        h('span', null, [els.pass, els.passNote]),
-        h('span', { text: 'Türkçe karakter şart değil' })
-      ]);
+      els.pass = h('button', { class: 'btn-text', type: 'button', hidden: true, onclick: function () { U.act('pass'); } }, [ico('skip', 'ico--sm'), 'GEÇ']);
+      els.aux = h('div', { class: 'aux' }, [els.pass, h('span', { class: 'hint', text: 'Türkçe karakter şart değil' })]);
       els.exitBox = h('div', { class: 'fb fb--exit', role: 'alertdialog', 'aria-live': 'assertive', hidden: true });
       els.fbs = h('div', { class: 'fbs', 'aria-live': 'polite' });
       els.result = h('div', { class: 'result', 'aria-live': 'polite' });
       els.body = h('div', { class: 'qbody' }, [
-        h('div', { class: 'q' }, [els.qline, els.scope]),
-        h('div', { class: 'qinput' }, [els.answer, els.aux, els.exitBox, els.fbs]),
+        h('div', { class: 'q' }, [h('div', { class: 'qrow' }, [els.qline, els.info]), els.scope]),
+        els.timer,
         els.result
       ]);
-      els.main = h('main', { class: 'qmain', 'data-sub': 'input' }, [els.timer, els.body]);
+      els.main = h('main', { class: 'qmain', 'data-sub': 'input' }, [els.body]);
+      els.dock = h('div', { class: 'qdock pane qinput' }, [els.exitBox, els.fbs, els.answer, els.aux]);
       els.keys = h('footer', { class: 'keys' });
-      U.append(sec, [top, els.main, els.keys]);
+      U.append(sec, [top, els.main, els.dock, els.keys]);
       badge = ui.parts.rose.create(els.badgeWrap, { badge: true });
       renderKeys();
     },
@@ -427,8 +410,7 @@
         st.lastPass = false;
         st.era = null;
         st.scene = null;
-        els.pass.disabled = true;
-        els.passNote.textContent = cfgNum('SKIP_AFTER', 10) + ' sn sonra açılır';
+        els.pass.hidden = true;
         U.clear(els.fbs);
         U.clear(els.result);
         els.input.value = '';
@@ -453,6 +435,7 @@
         d = d || {};
         if (st.sub === 'confirm') { dropConfirm(); setSub('input'); }
         addFb(h('div', { class: 'fb fb--bad' }, [h('span', { class: 'mk', text: '×' }), h('span', { class: 'tx' }, [d.raw ? q(d.raw) : null, d.raw ? ' — ' : '', String(d.reason || 'Geçersiz cevap.')])]));
+        shake();
         focusInput(); els.input.select();
       },
       'answer:none': function (d) {
