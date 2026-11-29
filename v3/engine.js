@@ -22,6 +22,8 @@
   var PASS_TIER = CFG.PASS_TIER || { id: 'pas', label: 'PAS', points: 0, emoji: '⬜', cssVar: '--tier-pas' };
   var TIMEOUT_TIER = CFG.TIMEOUT_TIER || { id: 'sure', label: 'SÜRE DOLDU', points: 0, emoji: '⬜', cssVar: '--tier-sure' };
 
+  var MIN_POP_LIST = CFG.MIN_POP_LIST || 5; // min answers with real share > 0 for yaygin/nadir modes
+
   var THRESH = CFG.TIER_THRESHOLDS || {
     timeClosed: { exactRank: 1, cokyakin: 0.10, yakin: 0.25, uzak: 0.50 },
     timeOpen:   { exactDiff: 0, cokyakin: 0.03, yakin: 0.10, uzak: 0.30 },
@@ -151,16 +153,18 @@
 
     var shareObj = q && q.share;
     var hasPop = false;
-    if (shareObj && shareObj.estimated === true && Array.isArray(shareObj.list)) {
+    // Share v2 (2026-11-29): lists hold only answers with a real measured signal (Trends / survey);
+    // valid pool answers missing from the list are unranked (yaygin 10 pts, nadir tam, KARAR 9).
+    if (shareObj && (shareObj.real === true || shareObj.estimated === true) && Array.isArray(shareObj.list)) {
       var listLen = shareObj.list.length;
-      var lenOk = closed ? (rows.length > 0 ? listLen >= rows.length : listLen > 0) : (listLen >= 10);
+      var sum = 0, posCount = 0;
+      for (var j = 0; j < listLen; j++) {
+        var item = shareObj.list[j];
+        var val = Array.isArray(item) ? item[1] : (item && item.share);
+        if (typeof val === 'number' && !isNaN(val)) { sum += val; if (val > 0) posCount++; }
+      }
+      var lenOk = posCount >= MIN_POP_LIST;
       if (lenOk) {
-        var sum = 0;
-        for (var j = 0; j < listLen; j++) {
-          var item = shareObj.list[j];
-          var val = Array.isArray(item) ? item[1] : (item && item.share);
-          if (typeof val === 'number' && !isNaN(val)) sum += val;
-        }
         if (sum >= 99 && sum <= 101) {
           hasPop = true;
         }
@@ -483,6 +487,61 @@
     };
   }
 
+  // Kullanıcı kuralı (2026-11-29): her modda yalnız en iyi 3 cevap TAM İSABET;
+  // kalanlar sıraya göre 4 eşit dilime bölünür: ÇOK YAKIN / YAKIN / UZAK / ZAYIF.
+  // Eşit anahtarlarda havuz sırası belirler; böylece TAM hiçbir zaman 3'ü geçmez.
+  var TAM_COUNT = (CFG.TAM_COUNT > 0) ? CFG.TAM_COUNT : 3;
+  function rankKey(res, i, modeId, isTime, isPop, shareLookup, timeStats, comboData) {
+    var row = res.row;
+    var sl = typeof row.sl === 'number' ? row.sl : 0;
+    if (isPop) {
+      var e = getShareEntry(shareLookup, row);
+      var sh = e && e.share > 0 ? e.share : 0;
+      // yaygın: yüksek pay önce, paysızlar sonda (yüksek sl önce); nadir: paysızlar önce (düşük sl önce), sonra düşük pay
+      return modeId === 'yaygin' ? [sh > 0 ? 0 : 1, -sh, -sl] : [sh > 0 ? 1 : 0, sh, sl];
+    }
+    if (isTime) {
+      var r = (typeof row.year === 'number' && !isNaN(row.year)) ? rankTime(row, timeStats.validRows, modeId) : null;
+      return [r === null ? 1 : 0, r === null ? 0 : r, 0];
+    }
+    return [0, comboData.items[i].D, 0];
+  }
+  function cmpKey(a, b) {
+    for (var k = 0; k < a.length; k++) {
+      if (Math.abs(a[k] - b[k]) > 1e-12) return a[k] - b[k];
+    }
+    return 0;
+  }
+  function applyRankTiers(results, modeId, isTime, isPop, shareLookup, timeStats, comboData) {
+    var n = results.length;
+    if (!n) return;
+    var idx = [];
+    var keys = new Array(n);
+    for (var i = 0; i < n; i++) {
+      keys[i] = rankKey(results[i], i, modeId, isTime, isPop, shareLookup, timeStats, comboData);
+      idx.push(i);
+    }
+    idx.sort(function (a, b) { return cmpKey(keys[a], keys[b]) || a - b; });
+    var rank = new Array(n);
+    for (var p = 0; p < n; p++) {
+      rank[idx[p]] = p + 1; // kesin sıra: eşitlikte havuz sırası (en çok TAM_COUNT tam isabet)
+    }
+    var rest = Math.max(1, n - TAM_COUNT);
+    var order = ['cokyakin', 'yakin', 'uzak', 'zayif'];
+    for (var j = 0; j < n; j++) {
+      var tid;
+      if (rank[j] <= TAM_COUNT) {
+        tid = 'tam';
+      } else {
+        var f = (rank[j] - TAM_COUNT - 1) / rest; // 0..<1
+        tid = order[Math.min(3, Math.floor(f * 4))];
+      }
+      results[j].tierId = tid;
+      results[j].points = tierById(tid).points;
+      results[j].rankAll = rank[j];
+    }
+  }
+
   function scoreAllRows(modeId, q, pool, percent) {
     var rows = filterPool(pool, q);
     var shareLookup = buildShareLookup(q);
@@ -505,6 +564,7 @@
       res.rowIndex = i;
       results[i] = res;
     }
+    if (!percent) applyRankTiers(results, modeId, isTime, isPop, shareLookup, timeStats, comboData);
     return {
       rows: rows,
       results: results,
