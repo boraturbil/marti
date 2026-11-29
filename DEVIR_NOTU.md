@@ -1,3 +1,31 @@
+## UPDATE 2026-11-29 ~22:30 (read first)
+DONE today (all on entegrasyon):
+- Hard rule, every tier non-empty in every question/mode: engine applyRankTiers + tools/tier_full_test.js (75/75, 69 questions).
+- W4 (eafd853):
+  - "listede yok" removed;
+  - uncertain rows never TAM;
+  - gating counts certain rows per mode;
+  - daily/saved lists re-check eligibility (this was why meyve showed up in NADİR with no data).
+- Adaptive share decimals game-wide: ui/core.js ui.fmtShares, e.g. 0.22/0.21 → %0,22/%0,21; non-zero never %0. "tahmini" pay labels removed.
+- Skip button after 5 s (6c55082).
+- W1 UI (109b87f): question card higher/bigger, sky lanes without overlap, ferry behind railing.
+- Hybrid wrong-answer warnings: W2 code + sibling_map, W3A/B curated lists invalid_a/b.js.
+- Opus completeness passes C2_GEO / C4_PEOPLE / C5_MISC committed.
+RUNNING:
+- Opus audit agent: pool completeness (YÖK universities…); obscure-row flag f&16 (M4_ENG: valid but never shown/ranked, answer → ZAYIF); year semantics (brand = first product); removing out-of-category rows (meyve: Ayçekirdeği, Hindistan cevizi sütü); fixing the 18 invalid_test conflicts.
+- Data agent: real Trends shares v2 with TR/global split; ambiguous terms via topic entities (Amazon in nil).
+- agy quota exhausted until ~01:30 (neon and hydrogen).
+WAITING FOR USER GO (do NOT start before the user says so). End screen (mode result + day result), user request verbatim Turkish:
+"bu son mod sonucu bölümünde de üstteki gibi kareleri falan o şekilde o stili koymalısın. mod sonucu gün sonucu bölümünde de sağdaki paylaşım cevapla gizli bölümünü kaldır tamamen. ayrıca gündemde 50 70 70 toplam 204 bulmuş bunlar değişebilir. ayrıca pek okunabilir değil. paylaş bölümü güzelleştirilmeli: kedinin bir fotoğrafı arkaplan güzel şekilde, kedi sevinir bir poz verir, üstte PUSULLA yazısı sembollü logolu, altta puan; instagram story için. bugünün en iyi cevapları bölümü silinebilir. alttaki yeni gün bölümü kaldırılabilir."
+Plan:
+1. Mode/day result rows use the tier-row style of the result card (colored squares + labels).
+2. Remove the "Paylaşım (cevaplar gizli)" panel.
+3. Bug: per-mode total ≠ sum of tier points (GÜNDEM 50+70+70 shows 204) → fix and test.
+4. Readability: bigger, higher contrast.
+5. Share = generated 1080x1920 story image (cat celebrating pose on a background, PUSULLA logo + symbol on top, score below). The cat image needs generation; ask about credits.
+6. Remove "Bugünün en iyi cevapların".
+7. Remove the "YENİ GÜN (dev)" button.
+
 ## UPDATE 2026-11-29 ~21:30 (read first)
 - Skip (pass) button now appears after 5 s (25 s left), user decision: config.js SKIP_AFTER 5 (6c55082, done by agy neon).
 - HARD USER RULE (permanent): every tier (TAM/ÇOK YAKIN/YAKIN/UZAK/ZAYIF) must contain >=1 answer in every question and mode. "bu katmanda cevap yok" must never appear.
