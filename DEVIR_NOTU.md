@@ -1,3 +1,10 @@
+## UPDATE 2026-11-30 character variants (read first)
+- Paper-cut animal sheets (Higgsfield gpt_image_2_6, cat ref 0cce57c2) in v3/shots/ai_bg/karakterler/. LOCAL ONLY: not pushed, not wired into the game.
+- Variant letters (see karsilastirma/*.jpg): A = first round (cat outfit), B = Turkish theme (v2/), C/D = global (global/ _a/_b), E = fan theme (fan/). Cat has no B; sincap and ceylan have no A; kopek and kapibara have no E.
+- Waiting: user picks a variant per animal. Then animation frames (quote cost first).
+- Known: back view probably mirrors the hand prop on fan sheets; rabbit E reads skirt-like. Fan/political themes carry trademark/sensitivity risk for a global release.
+- Plans: v3/rev/KARAKTER_{KIYAFET,GLOBAL,FAN}_PLAN.md. Credits in v3/rev/KREDI_KAYDI.md (balance 4878.42).
+
 ## UPDATE 2026-11-29 gece: bitiş ekranı (dal `claude/bitis-ekrani`, read first)
 - GÖREV 1 DONE: mod sonucu + günün sonucu yeniden yapıldı (`v3/ui/screens.js`, `v3/paper.css` sonundaki blok).
   - Mod sonucu satırları soru sonuç kartındaki katman satırı stili (renkli kare + katman adı, +puan, konu + cevap); üstte puanlı kareler.
