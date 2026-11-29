@@ -107,6 +107,8 @@
     ["Opera Mini",[],2005,"m",0,6],
     ["K-Meleon",[],2000,"m",0,6],
     ["GNOME Web",["Epiphany"],2002,"m",0,6],
-    ["Netscape Communicator",[],1997,"m",0,6]
+    ["Netscape Communicator",[],1997,"m",0,6],
+    ["Comet",["Perplexity Comet"],2025,"m",0,0],
+    ["ChatGPT Atlas",["OpenAI Atlas","Atlas"],2025,"m",0,0]
   ]
 }; })(typeof window!=='undefined'?window:globalThis);

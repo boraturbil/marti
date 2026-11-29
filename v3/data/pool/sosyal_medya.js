@@ -212,6 +212,7 @@
     ["VK",[],2006,"m",0,6],
     ["BeReal",[],2020,"m",0,6],
     ["Clubhouse",[],2020,"m",120,6],
-    ["Mastodon",[],2016,"m",120,6]
+    ["Mastodon",[],2016,"m",120,6],
+    ["Kick",["Kick.com"],2022,"m",0,0]
   ]
 }; })(typeof window!=='undefined'?window:globalThis);

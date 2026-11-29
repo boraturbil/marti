@@ -16,5 +16,7 @@
 ["Google Asistan",["Google Assistant"],2016,"m",81,6],
 ["Mistral",["Mistral AI"],2023,"m",80,6],
 ["Suno",["Suno AI"],2023,"m",79,6],
-["Cursor",["Cursor AI"],2023,"m",78,6]
+["Cursor",["Cursor AI"],2023,"m",78,6],
+["NotebookLM",["Google NotebookLM"],2023,"m",0,0],
+["Nano Banana",["Gemini 2.5 Flash Image","Nano Banana Pro"],2025,"m",0,0]
 ]};})(typeof window!=='undefined'?window:globalThis);

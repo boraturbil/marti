@@ -1,0 +1,224 @@
+{
+  "added": [
+    {
+      "pool": "yapay_zeka",
+      "label": "NotebookLM",
+      "year": 2023,
+      "url": "https://en.wikipedia.org/wiki/NotebookLM",
+      "why": "Google AI research/Audio Overviews assistant, widely used by Turkish students and professionals"
+    },
+    {
+      "pool": "yapay_zeka",
+      "label": "Nano Banana",
+      "year": 2025,
+      "url": "https://blog.google/products/gemini/updated-image-editing-model/",
+      "why": "Google Gemini image model that went massively viral in Turkey in 2025 and updates max year to 2025"
+    },
+    {
+      "pool": "oyun_konsolu",
+      "label": "Nintendo Switch 2",
+      "year": 2025,
+      "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+      "why": "Launched June 5, 2025"
+    },
+    {
+      "pool": "oyun_konsolu",
+      "label": "PlayStation 5 Pro",
+      "year": 2024,
+      "url": "https://en.wikipedia.org/wiki/PlayStation_5_Pro",
+      "why": "Launched November 7, 2024"
+    },
+    {
+      "pool": "tarayici",
+      "label": "Comet",
+      "year": 2025,
+      "url": "https://en.wikipedia.org/wiki/Comet_(browser)",
+      "why": "Perplexity AI browser, released July 9, 2025"
+    },
+    {
+      "pool": "tarayici",
+      "label": "ChatGPT Atlas",
+      "year": 2025,
+      "url": "https://en.wikipedia.org/wiki/ChatGPT_Atlas",
+      "why": "OpenAI browser, released October 21, 2025"
+    },
+    {
+      "pool": "isletim_sistemi",
+      "label": "visionOS",
+      "year": 2024,
+      "url": "https://en.wikipedia.org/wiki/VisionOS",
+      "why": "Apple spatial OS, released February 2, 2024"
+    },
+    {
+      "pool": "sosyal_medya",
+      "label": "Kick",
+      "year": 2022,
+      "url": "https://en.wikipedia.org/wiki/Kick_(service)",
+      "why": "Live-streaming platform founded late 2022, major presence in Turkey"
+    },
+    {
+      "pool": "prog_dili",
+      "label": "Mojo",
+      "year": 2023,
+      "url": "https://en.wikipedia.org/wiki/Mojo_(programming_language)",
+      "why": "Modular AI/systems language, first released May 2023"
+    }
+  ],
+  "skipped": [
+    {
+      "pool": "yapay_zeka",
+      "label": "Veo",
+      "reason": "coverage"
+    },
+    {
+      "pool": "yapay_zeka",
+      "label": "Manus",
+      "reason": "coverage"
+    },
+    {
+      "pool": "yapay_zeka",
+      "label": "Qwen",
+      "reason": "coverage"
+    },
+    {
+      "pool": "yapay_zeka",
+      "label": "Kimi",
+      "reason": "coverage"
+    },
+    {
+      "pool": "yapay_zeka",
+      "label": "Grok Imagine",
+      "reason": "coverage"
+    },
+    {
+      "pool": "yapay_zeka",
+      "label": "Codex",
+      "reason": "coverage"
+    },
+    {
+      "pool": "yapay_zeka",
+      "label": "Claude Code",
+      "reason": "coverage"
+    },
+    {
+      "pool": "yapay_zeka",
+      "label": "Antigravity",
+      "reason": "coverage"
+    },
+    {
+      "pool": "otomobil_markasi",
+      "label": "Togg",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "otomobil_markasi",
+      "label": "BYD",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "otomobil_markasi",
+      "label": "Leapmotor",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "otomobil_markasi",
+      "label": "Zeekr",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "otomobil_markasi",
+      "label": "Omoda",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "otomobil_markasi",
+      "label": "Jaecoo",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "otomobil_markasi",
+      "label": "Lynk & Co",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "otomobil_markasi",
+      "label": "XPeng",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "otomobil_markasi",
+      "label": "Lotus",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "otomobil_markasi",
+      "label": "Polestar",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "otomobil_markasi",
+      "label": "Tesla",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "havayolu",
+      "label": "AJet",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "telefon_markasi",
+      "label": "Nothing",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "telefon_markasi",
+      "label": "Honor",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "telefon_markasi",
+      "label": "Xiaomi",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "sosyal_medya",
+      "label": "Threads",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "sosyal_medya",
+      "label": "Bluesky",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "sosyal_medya",
+      "label": "BeReal",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "tarayici",
+      "label": "Dia",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "tarayici",
+      "label": "Arc",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "isletim_sistemi",
+      "label": "HarmonyOS",
+      "reason": "duplicate"
+    },
+    {
+      "pool": "uzay_sondasi",
+      "label": "*",
+      "reason": "removed in commit 7302afb (user decision)"
+    },
+    {
+      "pool": "gunes_uydu",
+      "label": "*",
+      "reason": "removed in commit 4207dfd (user decision)"
+    }
+  ]
+}

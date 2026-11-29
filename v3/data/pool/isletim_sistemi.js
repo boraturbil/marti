@@ -414,6 +414,7 @@
     ["Fedora",["Fedora Linux"],2003,"m",200,6],
     ["Windows 98",[],1998,"m",180,6],
     ["watchOS",[],2015,"m",180,6],
-    ["Solaris",[],1992,"m",180,6]
+    ["Solaris",[],1992,"m",180,6],
+    ["visionOS",["Apple visionOS"],2024,"m",0,0]
   ]
 }; })(typeof window!=='undefined'?window:globalThis);

@@ -257,6 +257,8 @@
     ["Dreamcast",[],1998,"m",0,6],
     ["Wii U",[],2012,"m",150,6],
     ["Game Boy Advance",[],2001,"m",150,6],
-    ["Sega Saturn",[],1994,"m",150,6]
+    ["Sega Saturn",[],1994,"m",150,6],
+    ["Nintendo Switch 2",["Switch 2"],2025,"m",0,0],
+    ["PlayStation 5 Pro",["PS5 Pro"],2024,"m",0,0]
   ]
 }; })(typeof window!=='undefined'?window:globalThis);

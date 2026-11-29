@@ -785,6 +785,7 @@
     ["Python",[],1991,"m",0,6],
     ["PHP",[],1995,"m",0,6],
     ["Kotlin",[],2011,"m",0,6],
-    ["Dart",[],2011,"m",0,6]
+    ["Dart",[],2011,"m",0,6],
+    ["Mojo",[],2023,"m",0,0]
   ]
 }; })(typeof window!=='undefined'?window:globalThis);
