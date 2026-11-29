@@ -25,7 +25,9 @@
 
 **ALL WORK STOPPED by the user on 2026-11-29 (about 05:00 local). Do not restart anything until the user asks.** Stopped: the Wikipedia job and the preview server (port 5186). No jobs or agents are running.
 
-**Wikipedia pageview job (stopped):** 14 of 28 files done (`D:wiki_dumpspart*.tsv`, all `bad=0`; `data/` + `part/` about 17 GB, outside the repo). Resume: `bash /d/wiki_dumps/process.sh > /d/wiki_dumps/process.log 2>&1` (run in background; it skips files that already have `part/<name>.tsv`, so the interrupted ones are redone; it overwrites `process.log`). Killing only the parent shell leaves `xargs`/`bzcat`/`node` children alive, so stop those too. When all 28 are done: `cd v3; PVWORK=D:/wiki_dumps node tools/harvest/81_dump_pv.js build`, then `node tools/harvest/85_share_emit.js` (preview only, do NOT `--apply`). Earlier preview showed pageviews alone are a bad share proxy for capitals; suggestion: keep AI estimates for the top ~40, use pageviews for the long tail (user has not decided).
+**2026-11-29 later: Wikipedia job RESUMED by user request** (`/d/wiki_dumps/process3.sh` = process.sh with `xargs -P 3`, log `process.log`). After it ends: agy (gemini-yardimci) runs build + share preview and writes the blend analysis.
+
+**Wikipedia pageview job (was stopped):** 14 of 28 files done (`D:wiki_dumpspart*.tsv`, all `bad=0`; `data/` + `part/` about 17 GB, outside the repo). Resume: `bash /d/wiki_dumps/process.sh > /d/wiki_dumps/process.log 2>&1` (run in background; it skips files that already have `part/<name>.tsv`, so the interrupted ones are redone; it overwrites `process.log`). Killing only the parent shell leaves `xargs`/`bzcat`/`node` children alive, so stop those too. When all 28 are done: `cd v3; PVWORK=D:/wiki_dumps node tools/harvest/81_dump_pv.js build`, then `node tools/harvest/85_share_emit.js` (preview only, do NOT `--apply`). Earlier preview showed pageviews alone are a bad share proxy for capitals; suggestion: keep AI estimates for the top ~40, use pageviews for the long tail (user has not decided).
 
 ## Ne bu
 Türkçe, piksel sanat "çoğu insanın vereceği cevabı tahmin et" tarayıcı oyunu. Yalnız PC. Saf HTML/CSS/JS,
