@@ -636,3 +636,18 @@ body.paper .pu-scene { display: none; }
   .story-frame { height: min(62vh, 560px); }
   .story-side { width: 100%; }
 }
+
+/* ============ mobil düzeltmeler (≤640px, 2026-11-29 GÖREV 4) ============ */
+.paper .day-sum .ds-row .pt { white-space: nowrap; }
+@media (max-width: 640px) {
+  /* mod etiketinin hedef açıklaması dar kutuda harf harf kırılıyordu: yalnız mod adı kalır */
+  .paper .mode-goal { display: none; }
+  /* sonuç kâğıdı ekran boyunu aşınca kendi içinde kayar; "Sonraki" düğmesi hep görünür */
+  .paper .qmain[data-sub="result"] .qbody { max-height: calc(100svh - 120px); overflow-y: auto; overscroll-behavior: contain; }
+  .paper .qmain[data-sub="result"] .res-acts { position: sticky; bottom: -2px; z-index: 1; margin-bottom: -2px; padding: 10px 0 2px; background: linear-gradient(rgba(246, 234, 210, 0), var(--sheet, #f6ead2) 35%); }
+  /* kâğıt kediyi örtüyor: yarım görünen kedi yerine kâğıt açıkken kedi gizlenir */
+  body.paper[data-phase="result"] .dio-cat, body.paper[data-phase="result"] .dio-shade { opacity: 0; transition: opacity .25s; }
+  .paper .day-sum .ds-row { grid-template-columns: 20px 82px auto 1fr; }
+  .paper .day-sum .ds-row .pt { font-size: 20px; }
+  .paper .day-sum .ds-row .pt small { font-size: 13px; }
+}
