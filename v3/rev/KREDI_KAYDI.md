@@ -48,3 +48,5 @@
 - Jobs: lozan_1923 e1c196e2, anadolu_sehri 69f41f18, selimiye_edirne fe96ac57, arkeoloji_bahcesi ea9ab70f, ankara d8e6f368, kampus 329bc4c8. 6 submitted in one call, 0 failed, 0 re-rolls.
 - Credits: 12 spent. Balance 4958.42 -> 4946.42. Files v3/shots/ai_bg/levha72/B5/bg_<plate>.png, sheet B5/contact_B5.jpg.
 - Task total B3-B5: 60 credits (cap 130). Background job total ~154 (94 before + 60).
+- 2026-11-30 | Higgsfield gpt_image_2_6 | 5 karakter sayfasi (tilki 0f4e3549, tavsan c6ea84dc, kopek 81196ba4, kaplumbaga f7986f72, kapibara f7f601e4), ref kedi 0cce57c2, 10 kredi | v3/shots/ai_bg/karakterler
+- 2026-11-30 | Higgsfield gpt_image_2_6 | 7 karakter sayfasi tur 2 (tilki 75c53e67-837e-45b9-b70a-639b270f4bdb, tavsan 199acda2-f39e-4a73-afef-855cd12d5f06, kopek 69525c20-d86d-4e53-8bb8-7598557e1a59, kaplumbaga ee4fef12-f914-4214-99b3-04edf5a6a836, kapibara f746db1c-32e0-46cc-961d-25b677597e68, sincap 204aac45-ef6b-4d26-92ab-a89bcee69d37, ceylan b652c87f-0586-4719-ab4f-ac8810f57d05), ref kedi 0cce57c2, 14 kredi (bakiye 4936.42 -> 4922.42), reroll yok | v3/shots/ai_bg/karakterler/v2
