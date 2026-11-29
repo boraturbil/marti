@@ -564,7 +564,7 @@
       res.rowIndex = i;
       results[i] = res;
     }
-    if (!percent) applyRankTiers(results, modeId, isTime, isPop, shareLookup, timeStats, comboData);
+    applyRankTiers(results, modeId, isTime, isPop, shareLookup, timeStats, comboData);
     return {
       rows: rows,
       results: results,

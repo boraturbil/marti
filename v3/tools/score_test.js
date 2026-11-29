@@ -185,30 +185,22 @@ test('Klasik: pv 0 pay-dışı eski satır, bilinen satır varken TAM almaz', fu
 });
 
 // 6c. Karma yuzdelik puan: en iyi 100, en kotu 0, arasi dogrusal tam sayi
-test('Karma yüzdelik puan: min 100, max 0, tam sayı, D ile azalan', function () {
-  var karmaModes = ['klasik', 'gundem', 'antika', 'kesif'];
+test('Tüm modlar: en çok 3 TAM, kalan 4 dilim, puan kademeli, D ile azalan', function () {
+  var modes = ['yaygin', 'nadir', 'klasik', 'gundem', 'antika', 'kesif'];
   var fxs = [tarayiciFx, ilceFx];
   for (var f = 0; f < fxs.length; f++) {
-    for (var m = 0; m < karmaModes.length; m++) {
-      var all = engine.scoreAllRows(karmaModes[m], fxs[f].question, fxs[f].pool, true);
-      var pts = all.results.map(function (r) { return r.points; });
-      assert.ok(pts.every(function (p) { return Number.isInteger(p) && p >= 0 && p <= 100; }), 'tam sayı 0-100');
-      assert.strictEqual(Math.max.apply(null, pts), 100);
-      assert.strictEqual(Math.min.apply(null, pts), 0);
-      var distinct = {};
-      pts.forEach(function (p) { distinct[p] = 1; });
-      assert.ok(Object.keys(distinct).length > 5, 'sürekli dağılım');
-      for (var i = 0; i < all.results.length; i++) {
-        for (var j = 0; j < all.results.length; j++) {
-          if (all.results[i].D < all.results[j].D) assert.ok(all.results[i].points >= all.results[j].points);
+    for (var m = 0; m < modes.length; m++) {
+      var all = engine.scoreAllRows(modes[m], fxs[f].question, fxs[f].pool, true);
+      var tam = all.results.filter(function (r) { return r.tierId === 'tam'; }).length;
+      assert.ok(tam >= 1 && tam <= 3, 'TAM 1-3');
+      assert.ok(all.results.every(function (r) { return [100, 70, 50, 30, 10].indexOf(r.points) >= 0; }));
+      if (all.kind === 'combo') {
+        for (var i = 0; i < all.results.length; i++) for (var j = 0; j < all.results.length; j++) {
+          if (all.results[i].D < all.results[j].D - 1e-12) assert.ok(all.results[i].points >= all.results[j].points);
         }
       }
     }
   }
-  var one = engine.scoreAnswer({ modeId: 'klasik', question: tarayiciFx.question, pool: tarayiciFx.pool, rowIndex: 3, percent: true });
-  assert.ok(Number.isInteger(one.points));
-  var old = engine.scoreAllRows('klasik', tarayiciFx.question, tarayiciFx.pool);
-  assert.ok(old.results.every(function (r) { return [100, 70, 50, 30, 10].indexOf(r.points) >= 0; }));
 });
 
 // 7. PAS ve SÜRE DOLDU
