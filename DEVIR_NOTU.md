@@ -1,5 +1,5 @@
 ## UPDATE 2026-11-29 evening: plates
-- 72-plate set generated (B0-B5, ~154 credits, balance 4946.42). 60 new webp in v3/assets/paper/bg_PLATE.webp, v3/scenes/plates72.js generated (NOT yet wired: not in index.html, no q.scene per question, no motion upgrade, no plates72_test, no report).
+- 72-plate set generated (B0-B5, ~154 credits, balance 4946.42). 60 webp in v3/assets/paper. q.scene fields now written to q_demo/q_demo2 (72 questions) via v3/tools/paper/add_scene_field.js; plates72.js from register_plates.js (plate_f.json = foot lines). STILL TODO: load plates72.js in index.html + core.js setScene accepting new ids, mover cast, crossfade/parallax/idle drift, plates72_test, report. Until then game shows old plates or falls back.
 - Next: finish wiring per v3/rev/LEVHA72_PLAN.md (register in diorama/core, q.scene, crossfade/parallax/idle drift), generate ~10 missing mover sprites. Flags: bm_meydani, selimiye_edirne need review.
 - Source PNGs stay untracked in v3/shots/ai_bg/levha72/.
 
