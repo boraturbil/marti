@@ -180,6 +180,7 @@
 
   var memReports = [];
   var poolIndexCache = Object.create(null);
+  var siblingExactCache = Object.create(null);
   var loadingPools = Object.create(null);
 
   var state = {
@@ -751,17 +752,131 @@
   }
 
   // --- Eslestirme & Puanlama (engine.js / matcher.js ile veya fallback) ---
+  function getMergedInvalid(q) {
+    var base = (q && Array.isArray(q.invalid)) ? q.invalid : [];
+    var extMap = (global.PUSULLA_INVALID && typeof global.PUSULLA_INVALID === 'object') ? global.PUSULLA_INVALID : null;
+    var extra = (q && extMap && Array.isArray(extMap[q.id])) ? extMap[q.id] : [];
+    if (!extra.length) return base;
+    return base.concat(extra);
+  }
+
+  function foldExactKey(s) {
+    if (P.matcher && typeof P.matcher.normFold === 'function') return P.matcher.normFold(s);
+    return normText(s);
+  }
+
+  function compactExactKey(s) {
+    if (P.matcher && typeof P.matcher.compact === 'function') return P.matcher.compact(s);
+    return String(s || '').replace(/\s+/g, '');
+  }
+
+  function getSiblingExactMap(sibQ) {
+    if (!sibQ) return null;
+    var poolId = typeof sibQ.pool === 'string' ? sibQ.pool : null;
+    var rawPool = poolId ? getRawPool(poolId) : sibQ.pool;
+    var rows = null;
+    var cols = null;
+    if (Array.isArray(rawPool)) {
+      rows = rawPool;
+    } else if (rawPool && Array.isArray(rawPool.rows)) {
+      rows = rawPool.rows;
+      cols = rawPool.cols || null;
+    } else if (Array.isArray(sibQ.items)) {
+      rows = sibQ.items;
+    }
+    if (!rows || !rows.length) return null;
+
+    var cacheKey = (poolId || sibQ.id) + '|' + rows.length;
+    if (siblingExactCache[cacheKey]) return siblingExactCache[cacheKey];
+
+    var map = Object.create(null);
+    var c = cols || ['label', 'aliases', 'year', 'src', 'sl', 'f'];
+    var lblIdx = c.indexOf('label');
+    var aliIdx = c.indexOf('aliases');
+    var fIdx = c.indexOf('f');
+
+    function addKey(str) {
+      var k = foldExactKey(str);
+      if (!k) return;
+      map[k] = true;
+      var kc = compactExactKey(k);
+      if (kc && kc !== k) map[kc] = true;
+    }
+
+    for (var i = 0; i < rows.length; i++) {
+      var r = rows[i];
+      if (!r) continue;
+      if (Array.isArray(r)) {
+        var lbl = lblIdx >= 0 ? r[lblIdx] : r[0];
+        var ali = aliIdx >= 0 ? r[aliIdx] : r[1];
+        var flg = fIdx >= 0 ? (r[fIdx] || 0) : 0;
+        if (lbl) addKey(lbl);
+        if (!(flg & 8) && Array.isArray(ali)) {
+          for (var a = 0; a < ali.length; a++) addKey(ali[a]);
+        }
+      } else if (typeof r === 'object') {
+        if (r.label) addKey(r.label);
+        if (!(r.f & 8) && Array.isArray(r.aliases)) {
+          for (var a2 = 0; a2 < r.aliases.length; a2++) addKey(r.aliases[a2]);
+        }
+      }
+    }
+    siblingExactCache[cacheKey] = map;
+    return map;
+  }
+
+  function findSiblingHint(q, raw) {
+    if (!q || !q.id) return null;
+    var sibMap = global.PUSULLA_SIBLINGS;
+    if (!sibMap || typeof sibMap !== 'object') return null;
+    var sibIds = sibMap[q.id];
+    if (!Array.isArray(sibIds) || !sibIds.length) return null;
+
+    var qKey = foldExactKey(raw);
+    if (!qKey) return null;
+    var qComp = compactExactKey(qKey);
+
+    var all = getLoadedQuestions();
+    var byId = Object.create(null);
+    for (var i = 0; i < all.length; i++) {
+      if (all[i] && all[i].id) byId[all[i].id] = all[i];
+    }
+
+    for (var s = 0; s < sibIds.length; s++) {
+      var sid = sibIds[s];
+      if (!sid || sid === q.id) continue;
+      var sibQ = byId[sid];
+      if (!sibQ || !sibQ.subject) continue;
+      var exact = getSiblingExactMap(sibQ);
+      if (!exact) continue;
+      if (exact[qKey] || (qComp && exact[qComp])) {
+        var shown = String(raw || '').trim();
+        return {
+          status: 'gecersiz',
+          type: 'invalid',
+          siblingHint: true,
+          siblingId: sibQ.id,
+          siblingSubject: sibQ.subject,
+          reason: '\u201C' + shown + '\u201D bir ' + sibQ.subject + '; ' + (q.subject || '') + ' de\u011Fil.'
+        };
+      }
+    }
+    return null;
+  }
+
   function matchAnswer(q, raw) {
     var items = normalizePoolItems(q);
     var rawPool = typeof q.pool === 'string' ? getRawPool(q.pool) : q.pool;
+    var mergedInvalid = getMergedInvalid(q);
 
     // matcher.js entegrasyonu (createIndex + matchAnswer)
     if (P.matcher && typeof P.matcher.matchAnswer === 'function') {
       try {
-        var idxKey = q.id + '|' + (typeof q.pool === 'string' ? q.pool : 'inline');
+        var idxKey = q.id + '|' + (typeof q.pool === 'string' ? q.pool : 'inline') + '|' + mergedInvalid.length;
         var idx = poolIndexCache[idxKey];
         if (!idx && typeof P.matcher.createIndex === 'function') {
-          idx = P.matcher.createIndex(rawPool || items, q);
+          var qForIndex = mergedInvalid !== q.invalid ? Object.assign({}, q, { invalid: mergedInvalid }) : q;
+          idx = P.matcher.createIndex(rawPool || items, qForIndex);
           poolIndexCache[idxKey] = idx;
         }
         var mRes = idx
@@ -775,6 +890,10 @@
             var matchedItem = Object.assign({}, items[mRes.rowIndex], { _rowIndex: mRes.rowIndex });
             mRes.row = matchedItem;
           }
+          if (mRes.type === 'none') {
+            var sibRes = findSiblingHint(q, raw);
+            if (sibRes) return sibRes;
+          }
           return mRes;
         }
       } catch (e) {
@@ -787,9 +906,9 @@
     if (!n) return { type: 'invalid', reason: 'Bir şey yaz.' };
 
     // Gecersiz anahtarlar
-    if (Array.isArray(q.invalid)) {
-      for (var ii = 0; ii < q.invalid.length; ii++) {
-        var grp = q.invalid[ii];
+    if (mergedInvalid.length) {
+      for (var ii = 0; ii < mergedInvalid.length; ii++) {
+        var grp = mergedInvalid[ii];
         var aliases = grp.aliases || [];
         for (var ai = 0; ai < aliases.length; ai++) {
           if (normText(aliases[ai]) === n) {
@@ -816,6 +935,9 @@
     if (q.typos && q.typos[n]) {
       return { type: 'confirm', suggestion: q.typos[n], label: q.typos[n] };
     }
+
+    var sibFallback = findSiblingHint(q, raw);
+    if (sibFallback) return sibFallback;
 
     return { type: 'none', newerThanAsOf: false };
   }
@@ -1726,7 +1848,7 @@
       var res = matchAnswer(q, raw);
 
       if (res.type === 'invalid') {
-        bus.emit('answer:invalid', { raw: raw, reason: res.reason || 'Geçersiz cevap.' });
+        bus.emit('answer:invalid', { raw: res.siblingHint ? '' : raw, reason: res.reason || 'Geçersiz cevap.' });
         return;
       }
 
