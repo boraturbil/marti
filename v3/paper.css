@@ -550,3 +550,15 @@ body.paper .pu-scene { display: none; }
 .paper .day-sum .ds-row .pt small { font: 700 12px var(--font-body, sans-serif); color: var(--dim-strong, #8a7766); margin-left: 2px; }
 @media (max-width: 640px) { .paper .ds-title { font-size: 28px; } .paper .ds-big b { font-size: 34px; } .paper .psq i { width: 38px; font-size: 12px; } }
 @media (prefers-reduced-motion: reduce) { .paper .ds-spark { animation: none; } }
+
+/* ---------- PC büyütme 2: oyun/mod sonu kartı + cevap yazma bölümü (kullanıcı isteği 2026-11-29) ---------- */
+@media (min-width: 1280px) and (min-height: 1000px) {
+  .paper .sum.day-sum, .paper .sum.mode-board { zoom: 1.25; }
+}
+@media (min-width: 1900px) and (min-height: 1300px) {
+  .paper .sum.day-sum, .paper .sum.mode-board { zoom: 1.5; }
+}
+/* soru kartı (yazma sırasında) + cevap bölümü (qdock) */
+@media (min-width: 1280px) and (min-height: 700px) { .paper .qmain:not([data-sub="result"]) .qbody, .paper .qdock { zoom: 1.12; } }
+@media (min-width: 1600px) and (min-height: 900px) { .paper .qmain:not([data-sub="result"]) .qbody, .paper .qdock { zoom: 1.25; } }
+@media (min-width: 2200px) and (min-height: 1200px) { .paper .qmain:not([data-sub="result"]) .qbody, .paper .qdock { zoom: 1.4; } }
