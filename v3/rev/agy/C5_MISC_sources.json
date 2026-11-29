@@ -1,0 +1,1306 @@
+{
+  "worker": "C5_MISC",
+  "date": "2026-11-29",
+  "pools": {
+    "meslek": {
+      "sources": [
+        "https://tr.wikipedia.org/wiki/Meslekler_listesi",
+        "https://en.wikipedia.org/wiki/List_of_occupations"
+      ],
+      "rowsCount": 980,
+      "sizeKB": 54.2,
+      "configuredRemovals": [],
+      "configuredAddedRows": [
+        "Ressam",
+        "Heykeltıraş",
+        "Fotoğrafçı",
+        "Şoför",
+        "Taksici",
+        "Otobüs şoförü",
+        "Tır şoförü",
+        "Kondüktör",
+        "Manav",
+        "Bakkal",
+        "Noter",
+        "Büyükelçi",
+        "Profesör",
+        "Doçent",
+        "Hostes",
+        "Sigortacı",
+        "Kurye",
+        "Güvenlik görevlisi",
+        "Kapıcı",
+        "Tamirci",
+        "Boyacı",
+        "Demirci",
+        "Ayakkabıcı",
+        "Diyetisyen",
+        "Fizyoterapist",
+        "Ebe",
+        "Odyolog",
+        "Paramedik",
+        "Sosyal hizmet uzmanı",
+        "İnsan kaynakları uzmanı",
+        "Pazarlamacı",
+        "Satış danışmanı",
+        "YouTuber",
+        "Veri bilimci",
+        "Siber güvenlik uzmanı",
+        "Yapay zeka mühendisi",
+        "Oyun geliştirici",
+        "Balerin",
+        "Estetisyen",
+        "İmam",
+        "Belediye başkanı",
+        "Milletvekili",
+        "Bakan",
+        "Çilingir",
+        "Nalbur",
+        "Pastacı",
+        "Dönerci",
+        "Kebapçı",
+        "Simitçi",
+        "Çaycı",
+        "Halıcı",
+        "Döşemeci",
+        "Mobilyacı",
+        "Tornacı",
+        "Kaportacı",
+        "Lastikçi",
+        "Gümrük müşaviri",
+        "Nakliyeci",
+        "Vinç operatörü",
+        "Forklift operatörü",
+        "Vale",
+        "Resepsiyonist",
+        "Kameraman",
+        "Kurgucu",
+        "Ses mühendisi",
+        "Dövmeci",
+        "Palyaço",
+        "Bakırcı",
+        "Kalaycı",
+        "Nalbant",
+        "Değirmenci",
+        "Tellak",
+        "Esporcu",
+        "Metin yazarı",
+        "Çağrı merkezi çalışanı",
+        "Yönetici asistanı",
+        "Web tasarımcı",
+        "Endüstri mühendisi",
+        "Gıda mühendisi",
+        "Ziraat mühendisi",
+        "Çevre mühendisi",
+        "Harita mühendisi",
+        "Maden mühendisi",
+        "Mekatronik mühendisi",
+        "Hava trafik kontrolörü",
+        "Anaokulu öğretmeni",
+        "Rehber öğretmen",
+        "Dil ve konuşma terapisti",
+        "Ergoterapist",
+        "Bebek bakıcısı",
+        "Kişisel antrenör",
+        "Pilates eğitmeni",
+        "Yoga eğitmeni"
+      ],
+      "configuredExtraAliases": {
+        "Doktor": [
+          "Hekim",
+          "Tıp doktoru",
+          "Tabip"
+        ],
+        "Diş hekimi": [
+          "Dişçi",
+          "Diş doktoru"
+        ],
+        "tercüman": [
+          "Çevirmen",
+          "Mütercim"
+        ],
+        "tur rehberi": [
+          "Turist rehberi"
+        ],
+        "yazılım mühendisi": [
+          "Programcı",
+          "Yazılım geliştirici",
+          "Kodlayıcı",
+          "Developer"
+        ],
+        "Makyöz": [
+          "Makyaj sanatçısı"
+        ],
+        "Aşçı": [
+          "Şef",
+          "Aşçıbaşı"
+        ],
+        "Hakim": [
+          "Yargıç"
+        ],
+        "Veteriner": [
+          "Veteriner hekim"
+        ],
+        "Elektrikçi": [
+          "Elektrik teknisyeni"
+        ],
+        "tesisatçı": [
+          "Su tesisatçısı"
+        ],
+        "Polis": [
+          "Polis memuru"
+        ],
+        "Temizlikçi": [
+          "Temizlik görevlisi"
+        ],
+        "itfaiye": [
+          "İtfaiye eri"
+        ],
+        "Hemşire": [
+          "Sağlık memuru"
+        ],
+        "Berber": [
+          "Erkek kuaförü"
+        ],
+        "kuaför": [
+          "Kadın kuaförü"
+        ],
+        "Muhasebeci": [
+          "Mali müşavir",
+          "Serbest muhasebeci"
+        ],
+        "Eczacı": [
+          "Eczane teknisyeni"
+        ]
+      }
+    },
+    "insan_organi": {
+      "sources": [
+        "https://tr.wikipedia.org/wiki/Organ",
+        "https://tr.wikipedia.org/wiki/Organ_sistemi",
+        "https://en.wikipedia.org/wiki/List_of_organs_of_the_human_body"
+      ],
+      "rowsCount": 76,
+      "sizeKB": 4.2,
+      "configuredRemovals": [],
+      "configuredAddedRows": [
+        "Yemek borusu",
+        "Yutak",
+        "Gırtlak",
+        "Soluk borusu",
+        "Bronş",
+        "Diyafram",
+        "Omurilik",
+        "Beyincik",
+        "Beyin sapı",
+        "Hipofiz bezi",
+        "Hipotalamus",
+        "Epifiz bezi",
+        "Amigdala",
+        "Hipokampus",
+        "Talamus",
+        "Böbrek üstü bezi",
+        "Paratiroid bezi",
+        "Timus",
+        "Apandis",
+        "Rektum",
+        "Anüs",
+        "Onikiparmak bağırsağı",
+        "Ağız",
+        "Diş",
+        "Tükürük bezi",
+        "Bademcik",
+        "Geniz eti",
+        "Sinüs",
+        "Üreter",
+        "Üretra",
+        "Rahim",
+        "Yumurtalık",
+        "Fallop tüpü",
+        "Vajina",
+        "Plasenta",
+        "Testis",
+        "Prostat",
+        "Penis",
+        "Meme",
+        "Atardamar",
+        "Toplardamar",
+        "Kılcal damar",
+        "Lenf düğümü",
+        "Kemik iliği",
+        "Kemik",
+        "Kas",
+        "Eklem",
+        "Kıkırdak",
+        "Tendon",
+        "Bağ",
+        "Tırnak",
+        "Kornea",
+        "Retina",
+        "Kulak zarı",
+        "Periton",
+        "Plevra",
+        "Perikard",
+        "Mezenter"
+      ],
+      "configuredExtraAliases": {
+        "Kalp": [
+          "Heart"
+        ],
+        "Beyin": [
+          "Brain"
+        ],
+        "Akciğer": [
+          "Akciğerler",
+          "Lung"
+        ],
+        "Karaciğer": [
+          "Liver"
+        ],
+        "Böbrek": [
+          "Kidney"
+        ],
+        "Mide": [
+          "Stomach"
+        ],
+        "Göz": [
+          "Eye"
+        ],
+        "Deri": [
+          "Skin"
+        ],
+        "İnce bağırsak": [
+          "Small intestine"
+        ],
+        "Kalın bağırsak": [
+          "Large intestine"
+        ],
+        "Kulak": [
+          "Ear"
+        ],
+        "Pankreas": [
+          "Pancreas"
+        ],
+        "Dalak": [
+          "Spleen"
+        ],
+        "Dil": [
+          "Tongue"
+        ],
+        "Burun": [
+          "Nose"
+        ],
+        "Safra kesesi": [
+          "Gallbladder"
+        ],
+        "Mesane": [
+          "Bladder",
+          "İdrar torbası"
+        ],
+        "Tiroid bezi": [
+          "Thyroid"
+        ]
+      }
+    },
+    "muzik_aleti": {
+      "sources": [
+        "https://tr.wikipedia.org/wiki/M%C3%BCzik_%C3%A7alg%C4%B1lar%C4%B1_listesi",
+        "https://en.wikipedia.org/wiki/List_of_musical_instruments"
+      ],
+      "rowsCount": 88,
+      "sizeKB": 4.2,
+      "configuredRemovals": [],
+      "configuredAddedRows": [
+        "Bas gitar",
+        "Ukulele",
+        "Banjo",
+        "Mandolin",
+        "Arp",
+        "Viyola",
+        "Kontrbas",
+        "Lavta",
+        "Tanbur",
+        "Cümbüş",
+        "Kopuz",
+        "Tar",
+        "Santur",
+        "Sitar",
+        "Balalayka",
+        "Buzuki",
+        "Rebab",
+        "Lir",
+        "Çeng",
+        "Koto",
+        "Erhu",
+        "Klavsen",
+        "Org",
+        "Klavye",
+        "Melodika",
+        "Çelesta",
+        "Obua",
+        "Fagot",
+        "Korno",
+        "Trombon",
+        "Tuba",
+        "Pikolo",
+        "Mızıka",
+        "Kaval",
+        "Mey",
+        "Duduk",
+        "Tulum",
+        "Gayda",
+        "Sipsi",
+        "Pan flüt",
+        "Okarina",
+        "Didgeridoo",
+        "Kornet",
+        "Vuvuzela",
+        "Kazoo",
+        "Def",
+        "Bendir",
+        "Erbane",
+        "Kudüm",
+        "Zil",
+        "Trampet",
+        "Timpani",
+        "Ksilofon",
+        "Marimba",
+        "Vibrafon",
+        "Metalofon",
+        "Çan",
+        "Üçgen",
+        "Kastanyet",
+        "Marakas",
+        "Bongo",
+        "Konga",
+        "Cajon",
+        "Djembe",
+        "Gong",
+        "Kaşık",
+        "Kalimba",
+        "Handpan",
+        "Teremin",
+        "Şeykır"
+      ],
+      "configuredExtraAliases": {
+        "Gitar": [
+          "Guitar"
+        ],
+        "Piyano": [
+          "Piano"
+        ],
+        "Keman": [
+          "Keman çalgısı"
+        ],
+        "Bağlama": [
+          "Kısa sap bağlama",
+          "Uzun sap bağlama",
+          "Cura"
+        ],
+        "Bateri": [
+          "Drum kit"
+        ],
+        "Flüt": [
+          "Flute"
+        ],
+        "Klarnet": [
+          "Clarinet"
+        ],
+        "Ud": [
+          "Oud"
+        ],
+        "Kanun": [
+          "Qanun"
+        ],
+        "Saksafon": [
+          "Saxophone"
+        ],
+        "Trompet": [
+          "Trumpet"
+        ],
+        "Akordeon": [
+          "Accordion"
+        ]
+      }
+    },
+    "muzik_turu": {
+      "sources": [
+        "https://tr.wikipedia.org/wiki/M%C3%BCzik_tarzlar%C4%B1_ve_stilleri_listesi",
+        "https://tr.wikipedia.org/wiki/Elektronik_m%C3%BCzik_t%C3%BCrleri_listesi"
+      ],
+      "rowsCount": 100,
+      "sizeKB": 4.7,
+      "configuredRemovals": [],
+      "configuredAddedRows": [
+        "Fantezi müzik",
+        "Özgün müzik",
+        "Tasavvuf müziği",
+        "Mehter müziği",
+        "Türkçe pop",
+        "Türkçe rap",
+        "Bozlak",
+        "Oyun havası",
+        "Roman havası",
+        "Alternatif rock",
+        "Indie rock",
+        "Hard rock",
+        "Soft rock",
+        "Progresif rock",
+        "Saykedelik rock",
+        "Grunge",
+        "Post-punk",
+        "New wave",
+        "Pop rock",
+        "Folk rock",
+        "Garage rock",
+        "Glam rock",
+        "Shoegaze",
+        "Emo",
+        "Gotik rock",
+        "Thrash metal",
+        "Death metal",
+        "Black metal",
+        "Power metal",
+        "Nu metal",
+        "Senfonik metal",
+        "Doom metal",
+        "Metalcore",
+        "Trap",
+        "Drill",
+        "Lo-fi",
+        "Funk",
+        "Soul",
+        "Neo-soul",
+        "Disko",
+        "Synth-pop",
+        "Dream pop",
+        "Electro pop",
+        "J-Pop",
+        "Latin pop",
+        "Afrobeats",
+        "Reggaeton",
+        "Dancehall",
+        "Ska",
+        "Dub",
+        "Gospel",
+        "Trance",
+        "Dubstep",
+        "Drum and bass",
+        "Ambient",
+        "Chillout",
+        "Deep house",
+        "Tech house",
+        "Synthwave",
+        "Vaporwave",
+        "Endüstriyel müzik",
+        "Hardstyle",
+        "Phonk",
+        "Opera",
+        "Barok müzik",
+        "Oda müziği",
+        "Country",
+        "Folk",
+        "Flamenko",
+        "Tango",
+        "Bossa nova",
+        "Samba",
+        "Salsa",
+        "Fado",
+        "Rembetiko",
+        "Kelt müziği",
+        "Balkan müziği",
+        "Film müziği",
+        "New age",
+        "A cappella",
+        "Swing",
+        "Bebop"
+      ],
+      "configuredExtraAliases": {
+        "Klasik müzik": [
+          "Klasik",
+          "Classical"
+        ],
+        "Türk halk müziği": [
+          "Halk müziği"
+        ],
+        "Türk sanat müziği": [
+          "Sanat müziği"
+        ],
+        "Elektronik müzik": [
+          "Electronic"
+        ],
+        "Anadolu rock": [
+          "Anadolu rok"
+        ],
+        "K-Pop": [
+          "Kpop",
+          "Kore popu"
+        ]
+      }
+    },
+    "turk_markasi": {
+      "sources": [
+        "https://brandirectory.com/rankings/turkey/",
+        "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_%C5%9Firketler_listesi"
+      ],
+      "rowsCount": 373,
+      "sizeKB": 17.4,
+      "configuredRemovals": [
+        {
+          "label": "Legoland Discovery Centre",
+          "reason": "British theme park brand (Merlin Entertainments), not a Turkish brand"
+        },
+        {
+          "label": "Caffe Nero",
+          "reason": "British coffeehouse chain, not a Turkish brand"
+        },
+        {
+          "label": "Cos",
+          "reason": "Swedish fashion brand (H&M Group), not a Turkish brand"
+        },
+        {
+          "label": "Mavi Akım",
+          "reason": "Russia-Turkey underwater gas pipeline, not a Turkish brand"
+        },
+        {
+          "label": "CJ ENM Türkiye",
+          "reason": "South Korean conglomerate subsidiary, not a Turkish brand"
+        },
+        {
+          "label": "HSBC",
+          "reason": "British multinational bank, not a Turkish brand"
+        }
+      ],
+      "configuredAddedRows": [
+        "Tamek",
+        "Tat",
+        "Dardanel",
+        "Banvit",
+        "Beypiliç",
+        "Şenpiliç",
+        "Erpiliç",
+        "Keskinoğlu",
+        "Maret",
+        "Namet",
+        "Polonez",
+        "Apikoğlu",
+        "Cumhuriyet Sucukları",
+        "Yayla",
+        "Reis Gıda",
+        "Duru Bulgur",
+        "Filiz Makarna",
+        "Nuh'un Ankara Makarnası",
+        "Oba Makarna",
+        "Pastavilla",
+        "Selva",
+        "Söke Un",
+        "Sinangil",
+        "Kent Gıda",
+        "Şölen",
+        "Tadım",
+        "Peyman",
+        "Papağan Kuruyemiş",
+        "Koska",
+        "Kahve Dünyası",
+        "Kurukahveci Mehmet Efendi",
+        "Doğuş Çay",
+        "Doğadan",
+        "Ofçay",
+        "Uludağ İçecek",
+        "Beypazarı",
+        "Kızılay Maden Suyu",
+        "Sarıkız",
+        "Dimes",
+        "Erikli",
+        "Hayat Su",
+        "Hamidiye Su",
+        "Saka Su",
+        "İçim",
+        "Sek",
+        "Eker",
+        "Yörsan",
+        "Tahsildaroğlu",
+        "Muratbey",
+        "Bahçıvan",
+        "Altınkılıç",
+        "Yudum",
+        "Komili",
+        "Tariş",
+        "Orkide",
+        "Besler",
+        "Yeni Rakı",
+        "Tekirdağ Rakısı",
+        "Efe Rakı",
+        "Mado",
+        "Özsüt",
+        "Bolulu Hasan Usta",
+        "Hacı Bekir",
+        "Hafız Mustafa",
+        "Karaköy Güllüoğlu",
+        "Köfteci Yusuf",
+        "Baydöner",
+        "HD İskender",
+        "Tavuk Dünyası",
+        "Big Chefs",
+        "Midpoint",
+        "Nusr-Et",
+        "Espressolab",
+        "Komagene",
+        "Oses",
+        "Vakko",
+        "Beymen",
+        "Sarar",
+        "Kiğılı",
+        "Damat Tween",
+        "Altınyıldız",
+        "Hatemoğlu",
+        "Süvari",
+        "Ramsey",
+        "İpekyol",
+        "Twist",
+        "Network",
+        "Avva",
+        "Colin's",
+        "LTB",
+        "Loft",
+        "Kinetix",
+        "FLO",
+        "Greyder",
+        "Kemal Tanca",
+        "İnci Deri",
+        "Hotiç",
+        "Derimod",
+        "Desa",
+        "Bambi",
+        "Polaris",
+        "Lescon",
+        "Suwen",
+        "Dagi",
+        "Blackspade",
+        "Lufian",
+        "Tudors",
+        "Yargıcı",
+        "AdL",
+        "Boyner",
+        "Atasay",
+        "Altınbaş",
+        "Zen Pırlanta",
+        "Koçak Gold",
+        "Saat&Saat",
+        "İstikbal",
+        "Bellona",
+        "Mondi",
+        "Doğtaş",
+        "Kelebek Mobilya",
+        "Enza Home",
+        "Yataş",
+        "Alfemo",
+        "Çilek Mobilya",
+        "Koleksiyon",
+        "Nurus",
+        "Karaca",
+        "Korkmaz",
+        "Schafer",
+        "Emsan",
+        "Kütahya Porselen",
+        "Güral Porselen",
+        "Hisar",
+        "Bernardo",
+        "Jumbo",
+        "English Home",
+        "Madame Coco",
+        "Taç",
+        "Özdilek",
+        "Merinos",
+        "Saray Halı",
+        "Dinarsu",
+        "Koçtaş",
+        "Arzum",
+        "Sinbo",
+        "Kumtel",
+        "Regal",
+        "Altus",
+        "Profilo",
+        "Casper",
+        "Monster Notebook",
+        "Reeder",
+        "General Mobile",
+        "Sunny",
+        "Karel",
+        "Netaş",
+        "Logo Yazılım",
+        "Papara",
+        "Iyzico",
+        "Peak Games",
+        "Dream Games",
+        "Insider",
+        "Martı",
+        "BinBin",
+        "BiTaksi",
+        "Yemeksepeti",
+        "Sahibinden",
+        "N11",
+        "Çiçeksepeti",
+        "Dolap",
+        "Modanisa",
+        "e-Bebek",
+        "Gratis",
+        "Flormar",
+        "Pastel",
+        "Golden Rose",
+        "Farmasi",
+        "Duru",
+        "Arko",
+        "Selpak",
+        "Solo",
+        "Molped",
+        "Molfix",
+        "Sleepy",
+        "Bingo",
+        "Eyüp Sabri Tuncer",
+        "Atelier Rebul",
+        "Dalin",
+        "Hobby",
+        "Otacı",
+        "AJet",
+        "SunExpress",
+        "Corendon",
+        "Çelebi Havacılık",
+        "Otokar",
+        "Otokoç",
+        "Petlas",
+        "Lassa",
+        "Brisa",
+        "Mutlu Akü",
+        "İnci Akü",
+        "Kamil Koç",
+        "Pamukkale Turizm",
+        "Ulusoy",
+        "Varan",
+        "Metro Turizm",
+        "Yurtiçi Kargo",
+        "Aras Kargo",
+        "MNG Kargo",
+        "Sürat Kargo",
+        "PTT",
+        "HepsiJet",
+        "Kolay Gelsin",
+        "Aytemiz",
+        "Aygaz",
+        "İpragaz",
+        "Milangaz",
+        "Enerjisa",
+        "Astor Enerji",
+        "Alfa Solar",
+        "Kontrolmatik",
+        "Sasa",
+        "MKE",
+        "Kale Grubu",
+        "Canik",
+        "Tarım Kredi Kooperatif Market",
+        "File Market",
+        "Macrocenter",
+        "D&R",
+        "İdefix",
+        "Kitapyurdu",
+        "ETS Tur",
+        "Jolly Tur",
+        "Tatilbudur",
+        "Setur",
+        "Halkbank",
+        "Kuveyt Türk",
+        "Albaraka Türk",
+        "Türkiye Finans",
+        "Vakıf Katılım",
+        "Ziraat Katılım",
+        "Enpara",
+        "Şekerbank",
+        "Fibabanka",
+        "Ray Sigorta",
+        "Anadolu Sigorta",
+        "Aksigorta",
+        "Türkiye Sigorta",
+        "Memorial",
+        "Medical Park",
+        "Liv Hospital",
+        "Medipol",
+        "TRT",
+        "TV8",
+        "Exxen",
+        "BluTV",
+        "Gain",
+        "Tabii",
+        "Kanal D",
+        "Show TV",
+        "Star TV",
+        "ATV",
+        "NTV"
+      ],
+      "configuredExtraAliases": {
+        "Togg": [
+          "TOGG",
+          "Türkiye'nin Otomobili Girişim Grubu"
+        ],
+        "LC Waikiki": [
+          "LCW"
+        ],
+        "Anadolu Efes": [
+          "Efes",
+          "Efes Pilsen"
+        ],
+        "Türk Hava Yolları": [
+          "Turkish Airlines"
+        ],
+        "Türkiye Petrolleri Anonim Ortaklığı": [
+          "TP",
+          "Türkiye Petrolleri"
+        ],
+        "Türk Telekom": [
+          "TT"
+        ],
+        "Türkiye İş Bankası": [
+          "İşbankası"
+        ],
+        "BİM": [
+          "Bim Market"
+        ],
+        "Şok": [
+          "Şok Market"
+        ],
+        "A101": [
+          "A-101"
+        ],
+        "Migros": [
+          "Migros Türk"
+        ],
+        "Hepsiburada": [
+          "Hepsiburada.com"
+        ],
+        "Trendyol": [
+          "Trendyol.com"
+        ],
+        "Türk Ekonomi Bankası": [
+          "TEB Bankası"
+        ],
+        "Baykar": [
+          "Baykar Teknoloji",
+          "Bayraktar"
+        ],
+        "TUSAŞ": [
+          "TAI"
+        ],
+        "VitrA": [
+          "Vitra"
+        ]
+      }
+    },
+    "degerli_tas": {
+      "sources": [
+        "https://tr.wikipedia.org/wiki/De%C4%9Ferli_ta%C5%9F",
+        "https://tr.wikipedia.org/wiki/T%C3%BCrlerine_g%C3%B6re_de%C4%9Ferli_ta%C5%9Flar_listesi",
+        "https://en.wikipedia.org/wiki/List_of_gemstones_by_species"
+      ],
+      "rowsCount": 74,
+      "sizeKB": 3.8,
+      "configuredRemovals": [],
+      "configuredAddedRows": [
+        "Granat",
+        "Sitrin",
+        "Peridot",
+        "Tanzanit",
+        "Aleksandrit",
+        "Turmalin",
+        "Zirkon",
+        "Oniks",
+        "Aytaşı",
+        "Güneş taşı",
+        "Malakit",
+        "Mercan",
+        "Sedef",
+        "Kalsedon",
+        "Krizokol",
+        "Krizopraz",
+        "Labradorit",
+        "Amazonit",
+        "Rodokrozit",
+        "Rodonit",
+        "Sodalit",
+        "Azurit",
+        "Hematit",
+        "Kan taşı",
+        "Pirit",
+        "Flüorit",
+        "Kiyanit",
+        "Spinel",
+        "Morganit",
+        "Kunzit",
+        "Beril",
+        "Kedi gözü",
+        "Kaplan gözü",
+        "Şahin gözü",
+        "Aventurin",
+        "Jasper",
+        "Karnelyan",
+        "Ametrin",
+        "Dumanlı kuvars",
+        "Selenit",
+        "Apatit",
+        "Moldavit",
+        "Sultanit",
+        "Larimar",
+        "Çaroit",
+        "Sugilit",
+        "Nefrit",
+        "Jadeit",
+        "Korindon",
+        "İyolit",
+        "Kalsit",
+        "Havlit",
+        "Unakit",
+        "Necef taşı",
+        "Şungit",
+        "Jet"
+      ],
+      "configuredExtraAliases": {
+        "Elmas": [
+          "Diamond"
+        ],
+        "Zümrüt": [
+          "Emerald"
+        ],
+        "Safir": [
+          "Sapphire"
+        ],
+        "Ametist": [
+          "Amethyst"
+        ],
+        "Kuvars": [
+          "Quartz"
+        ],
+        "İnci": [
+          "Pearl"
+        ],
+        "Turkuaz": [
+          "Turquoise"
+        ],
+        "Akik": [
+          "Agate"
+        ],
+        "Obsidyen": [
+          "Obsidian"
+        ],
+        "Lapis lazuli": [
+          "Lapis"
+        ]
+      }
+    },
+    "dosya_uzantisi": {
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lists_of_filename_extensions",
+        "https://tr.wikipedia.org/wiki/Dosya_bi%C3%A7imleri_listesi"
+      ],
+      "rowsCount": 149,
+      "sizeKB": 6.3,
+      "configuredRemovals": [],
+      "configuredAddedRows": [
+        "WEBP",
+        "BMP",
+        "TIFF",
+        "ICO",
+        "HEIC",
+        "AVIF",
+        "RAW",
+        "CR2",
+        "NEF",
+        "DNG",
+        "PSD",
+        "AI",
+        "EPS",
+        "INDD",
+        "TGA",
+        "EXR",
+        "AVI",
+        "MKV",
+        "MOV",
+        "WMV",
+        "FLV",
+        "WEBM",
+        "M4V",
+        "3GP",
+        "MPEG",
+        "VOB",
+        "M3U8",
+        "SRT",
+        "VTT",
+        "ASS",
+        "WAV",
+        "FLAC",
+        "AAC",
+        "OGG",
+        "WMA",
+        "M4A",
+        "OPUS",
+        "AIFF",
+        "MIDI",
+        "AMR",
+        "M3U",
+        "RTF",
+        "ODT",
+        "ODS",
+        "ODP",
+        "EPUB",
+        "MOBI",
+        "AZW3",
+        "DJVU",
+        "MD",
+        "TEX",
+        "PAGES",
+        "NUMBERS",
+        "KEY",
+        "LOG",
+        "ICS",
+        "VCF",
+        "7Z",
+        "TAR",
+        "GZ",
+        "TGZ",
+        "BZ2",
+        "XZ",
+        "ISO",
+        "DMG",
+        "IMG",
+        "CAB",
+        "DEB",
+        "RPM",
+        "MSI",
+        "IPA",
+        "JAR",
+        "WAR",
+        "CSS",
+        "JS",
+        "TS",
+        "JSX",
+        "TSX",
+        "PY",
+        "JAVA",
+        "CPP",
+        "CS",
+        "PHP",
+        "RB",
+        "GO",
+        "RS",
+        "SWIFT",
+        "KT",
+        "SH",
+        "BAT",
+        "PS1",
+        "SQL",
+        "XML",
+        "YAML",
+        "TOML",
+        "INI",
+        "CFG",
+        "ENV",
+        "WASM",
+        "DART",
+        "LUA",
+        "VUE",
+        "SCSS",
+        "DLL",
+        "SO",
+        "SYS",
+        "BIN",
+        "DAT",
+        "DB",
+        "SQLITE",
+        "MDB",
+        "BAK",
+        "TMP",
+        "LNK",
+        "TORRENT",
+        "PEM",
+        "CRT",
+        "PFX",
+        "REG",
+        "OBJ",
+        "FBX",
+        "STL",
+        "GLB",
+        "GLTF",
+        "BLEND",
+        "DWG",
+        "DXF",
+        "TTF",
+        "OTF",
+        "WOFF",
+        "WOFF2"
+      ],
+      "configuredExtraAliases": {
+        "PDF": [
+          ".pdf"
+        ],
+        "MP3": [
+          ".mp3"
+        ],
+        "MP4": [
+          ".mp4"
+        ],
+        "JPG": [
+          ".jpg",
+          ".jpeg"
+        ],
+        "PNG": [
+          ".png"
+        ],
+        "ZIP": [
+          ".zip"
+        ],
+        "EXE": [
+          ".exe"
+        ],
+        "TXT": [
+          ".txt"
+        ],
+        "GIF": [
+          ".gif"
+        ],
+        "RAR": [
+          ".rar"
+        ],
+        "DOCX": [
+          ".docx",
+          ".doc"
+        ],
+        "XLSX": [
+          ".xlsx",
+          ".xls"
+        ],
+        "PPTX": [
+          ".pptx",
+          ".ppt"
+        ],
+        "HTML": [
+          ".html",
+          ".htm"
+        ],
+        "JSON": [
+          ".json"
+        ],
+        "APK": [
+          ".apk"
+        ],
+        "CSV": [
+          ".csv"
+        ],
+        "SVG": [
+          ".svg"
+        ]
+      }
+    },
+    "bilgisayar_donanimi": {
+      "sources": [
+        "https://tr.wikipedia.org/wiki/Bilgisayar_donan%C4%B1m%C4%B1",
+        "https://en.wikipedia.org/wiki/Computer_hardware"
+      ],
+      "rowsCount": 68,
+      "sizeKB": 4.5,
+      "configuredRemovals": [],
+      "configuredAddedRows": [
+        "Optik sürücü",
+        "Disket sürücü",
+        "Termal macun",
+        "BIOS pili",
+        "Yonga seti",
+        "ROM",
+        "Önbellek",
+        "Transistör",
+        "Kondansatör",
+        "Radyatör",
+        "HDMI kablosu",
+        "DisplayPort kablosu",
+        "Ethernet kablosu",
+        "SATA kablosu",
+        "Görüntü yakalama kartı",
+        "RAID kartı",
+        "Bluetooth adaptörü",
+        "Wi-Fi adaptörü",
+        "Kart okuyucu",
+        "SD kart",
+        "Harici disk",
+        "NAS",
+        "Batarya",
+        "Şarj adaptörü",
+        "Dokunmatik yüzey",
+        "Parmak izi okuyucu",
+        "Webcam",
+        "Mikrofon",
+        "Tarayıcı",
+        "Projeksiyon",
+        "Modem",
+        "Router",
+        "Switch",
+        "Access point",
+        "UPS",
+        "Oyun kolu",
+        "Direksiyon seti",
+        "Grafik tablet",
+        "Barkod okuyucu",
+        "USB hub",
+        "Docking station",
+        "KVM anahtarı",
+        "VR başlığı",
+        "Çizici",
+        "3D yazıcı",
+        "Sunucu",
+        "Soğutucu stant",
+        "Mouse pad",
+        "PCIe yuvası",
+        "M.2 yuvası"
+      ],
+      "configuredExtraAliases": {
+        "İşlemci": [
+          "Processor",
+          "Mikroişlemci"
+        ],
+        "Ekran kartı": [
+          "Graphics card",
+          "Video kartı"
+        ],
+        "RAM": [
+          "RAM bellek",
+          "Ana bellek"
+        ],
+        "SSD": [
+          "NVMe",
+          "M.2 SSD",
+          "NVMe SSD"
+        ],
+        "Sabit disk": [
+          "Hard drive"
+        ],
+        "Güç kaynağı": [
+          "Güç ünitesi"
+        ],
+        "Bilgisayar kasası": [
+          "Tower kasa"
+        ],
+        "Soğutucu fan": [
+          "Soğutucu",
+          "İşlemci fanı"
+        ],
+        "Ses kartı": [
+          "Sound card"
+        ],
+        "Ağ kartı": [
+          "NIC",
+          "Network kartı"
+        ],
+        "USB bellek": [
+          "USB",
+          "Flash disk",
+          "USB sürücü"
+        ]
+      }
+    }
+  }
+}
