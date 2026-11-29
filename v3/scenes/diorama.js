@@ -1,4 +1,4 @@
-/* PUSULLA — kağıt diorama sahnesi: arka plan levhası, kesme kağıt bulut/kuş/vapur ve kedi (kare kare).
+/* PUSULLA — kağıt diorama sahnesi: arka plan levhası, sahneye özel kesme kağıt bulut/kuş/araçlar ve kedi (kare kare).
  * Sahne seçimi ve yürüme zamanlaması scenes/core.js'te kalır; buradan yalnız P.scene.state() okunur.
  * ?bg=pixel eski piksel sahnelere döner. */
 (function (global) {
@@ -9,17 +9,36 @@
   P.paper = true;
 
   var DIR = 'assets/paper/', IW = 2688, IH = 1520;
-  // f: yolun (ayak çizgisi) görsel yüksekliğine oranı; water: vapur su hattı
-  var PLATES = {
-    bogaz: { f: 0.668, cloud: '#f29bb0', bird: '#3a2350', water: 0.535, boat: 'vapur' },
-    gobeklitepe: { f: 0.600, cloud: '#f0a0b4', bird: '#4a2c3c', smoke: { x: 0.737, y: 0.485 } },
-    misir: { f: 0.645, cloud: '#ffd9bd', bird: '#fff6e6', water: 0.552, boat: 'felucca' },
-    roma: { f: 0.610, cloud: '#fff1df', bird: '#fff6e6' },
-    cumhuriyet: { f: 0.722, cloud: '#ffe0d0', bird: '#fff6e6', water: 0.625, boat: 'vapur' },
-    uzay: { f: 0.612, cloud: '#6a63a8', bird: null, stars: true }
-  };
+  // f: yolun (ayak çizgisi) görsel yüksekliğine oranı
+  var PLATES = { bogaz: { f: 0.668 }, gobeklitepe: { f: 0.600 }, misir: { f: 0.645 }, roma: { f: 0.610 }, cumhuriyet: { f: 0.722 }, uzay: { f: 0.612 } };
   var ALIAS = { ay_inisi: 'uzay', mars: 'uzay', hattusa: 'gobeklitepe', ur_ziggurat: 'misir', babil: 'misir', truva: 'roma', atina: 'roma', antik: 'roma', tanzimat: 'cumhuriyet', canakkale: 'cumhuriyet', ikinci_dunya: 'cumhuriyet' };
   function plateId(theme) { return PLATES[theme] ? theme : (ALIAS[theme] || 'bogaz'); }
+
+  /* Her levhanın kendi gök ve araç kadrosu. y: ekran yüksekliğine oran (gök) | water: levha yüksekliğine oran (su).
+   * w: genişlik (levha yüksekliğine oran). v: hız px/sn (eksi = sola, görsel aynalanır). */
+  var CAST = {
+    bogaz: { clouds: ['bulut1', 'bulut2'], nClouds: 5, bird: { n: 4, w: 0.045, y: 0.24, v: 34, flap: 3.2 },
+      movers: [{ s: 'vapur', w: 0.15, water: 0.548, v: 16, bob: 1.6 }, { s: 'balikci', w: 0.062, water: 0.575, v: -6, bob: 2.6 }] },
+    gobeklitepe: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 3, w: 0.075, y: 0.22, v: 24, flap: 1.7 },
+      movers: [{ s: 'suru', w: 0.13, sky: 0.13, v: 15, bob: 5 }, { s: 'ceylan', w: 0.045, water: 0.505, v: 62, hop: 14, gap: 3.5 }],
+      smoke: { x: 0.737, y: 0.485 } },
+    misir: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 3, w: 0.072, y: 0.2, v: 28, flap: 2 },
+      movers: [{ s: 'felucca', w: 0.105, water: 0.562, v: 13, bob: 1.8 }, { s: 'kayik', w: 0.14, water: 0.588, v: -9, bob: 1.4 }], water: 0.552 },
+    roma: { clouds: ['bulut1', 'bulut2'], nClouds: 5, bird: { n: 4, w: 0.052, y: 0.26, v: 30, flap: 3 },
+      movers: [{ s: 'ucurtma', w: 0.085, sky: 0.27, v: 5, bob: 16, sway: 0.16 }, { s: 'yaprak', w: 0.12, sky: 0.38, v: 52, bob: 22, sway: 0.4 }] },
+    cumhuriyet: { clouds: ['bulut1', 'bulut2'], nClouds: 5, bird: { n: 5, w: 0.04, y: 0.27, v: 56, flap: 4.2 },
+      movers: [{ s: 'vapur', w: 0.15, water: 0.642, v: 15, bob: 1.4 }, { s: 'ucak', w: 0.12, sky: 0.2, v: 66, bob: 12, sway: 0.05, gap: 1.2 }], water: 0.625 },
+    uzay: { clouds: ['bulut1'], nClouds: 2, cloudAlpha: 0.55, bird: null, stars: true,
+      movers: [{ s: 'gezegen', w: 0.12, sky: 0.12, v: 3, bob: 6 }, { s: 'uydu', w: 0.085, sky: 0.3, v: 11, bob: 8, sway: 0.25 },
+        { s: 'astronot', w: 0.085, sky: 0.36, v: -9, bob: 14, sway: 0.35 }, { s: 'roket', w: 0.12, sky: 0.22, v: 90, bob: 5, gap: 1.6 },
+        { s: 'kuyruklu', w: 0.13, sky: 0.07, v: 210, bob: 0, tilt: 0.16, gap: 3 }] }
+  };
+  // kuş karelerinde gaga ucu (iki kare bu noktadan hizalanır): [x, y, genişlik, yükseklik]
+  var BEAK = {
+    bogaz_kusA: [414, 327, 416, 419], bogaz_kusB: [443, 42, 528, 305], gobeklitepe_kusA: [602, 288, 604, 489], gobeklitepe_kusB: [638, 34, 640, 345],
+    misir_kusA: [585, 315, 587, 489], misir_kusB: [634, 83, 636, 314], roma_kusA: [562, 289, 564, 593], roma_kusB: [608, 22, 610, 333],
+    cumhuriyet_kusA: [513, 311, 515, 454], cumhuriyet_kusB: [539, 35, 541, 380]
+  };
 
   // kare şeritleri: w,h kare boyu; ax,gy ayak merkezi; stand ayakta boy (px)
   var CAT = {
@@ -30,11 +49,20 @@
     shrug: { n: 4, w: 395, h: 606, ax: 203, gy: 603, stand: 591 }
   };
 
-  var el = {}, vw = 0, vh = 0, dpr = 1, reduced = false, imgs = {};
-  var react = null, reactT0 = 0, forceWalkUntil = 0, askedAt = 0, phase = '', catX = 0.5, lastT = 0, shown = ['', ''];
-  var clouds = [], birds = [], stars = [];
+  var el = {}, vw = 0, vh = 0, dpr = 1, reduced = false, imgs = {}, shown = ['', ''];
+  var react = null, reactT0 = 0, forceWalkUntil = 0, askedAt = 0, phase = '', lastT = 0;
+  var cat = { x: 0.5, face: 1, dir: 1, slide: false, clock: 0, walkUntil: 0, key: '' };
+  var sky = { cur: null, old: null, t0: 0 };
 
-  function rnd(seed) { return function () { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }; }
+  function img(path) {
+    var i = imgs[path];
+    if (!i) { i = imgs[path] = new global.Image(); i.src = DIR + path + '.webp'; if (i.decode) i.decode().catch(function () {}); }
+    return i;
+  }
+  function ready(i) { return i && i.complete && i.naturalWidth > 0; }
+  function rnd(seed) { seed = seed % 2147483647 || 1; return function () { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }; }
+  function hash(s) { var h = 7; for (var i = 0; i < s.length; i++) h = (h * 131 + s.charCodeAt(i)) % 2147483647; return h; }
+
   function geom(id) {
     var f = PLATES[id].f, ry = Math.round(vh * 0.64);
     var H = Math.max(ry / f, (vh - ry) / (1 - f), vw * 1.08 * IH / IW);
@@ -49,143 +77,165 @@
     return g;
   }
 
-  /* ---------- kesme kağıt çizimleri ---------- */
-  function shadow(c, on) {
-    c.shadowColor = on ? 'rgba(40,15,60,.32)' : 'transparent';
-    c.shadowBlur = on ? 3 * dpr : 0; c.shadowOffsetX = on ? 3 * dpr : 0; c.shadowOffsetY = on ? 5 * dpr : 0;
+  /* ---------- sahne kadrosu: tema adından türeyen dizilim ve renk ---------- */
+  function makeSet(theme) {
+    var id = plateId(theme), cast = CAST[id], R = rnd(hash(theme) + 17), i;
+    // kendi levhası olmayan temalar aynı levhayı paylaşır: bulut rengi ve yönü temaya göre değişir
+    var hue = theme === id ? 0 : Math.round(R() * 70 - 35);
+    var set = { theme: theme, id: id, cast: cast, hue: hue, wind: R() > 0.5 ? 1 : -1, clouds: [], birds: [], movers: [], stars: [], tint: {} };
+    var n = cast.nClouds + (R() > 0.55 ? 1 : 0);
+    for (i = 0; i < n; i++) set.clouds.push({ s: cast.clouds[(i + (R() > 0.5 ? 1 : 0)) % cast.clouds.length], x: (i + R() * 0.7) / n,
+      y: 0.05 + R() * 0.18, w: 0.085 + R() * 0.085, v: 4 + R() * 9, flip: R() > 0.5, delay: R() });
+    if (cast.bird) {
+      var cx = R(), cy = cast.bird.y + R() * 0.08, dir = R() > 0.35 ? 1 : -1;
+      for (i = 0; i < cast.bird.n; i++) set.birds.push({ x: cx + (R() - 0.5) * 0.26, y: cy + (R() - 0.5) * 0.12, s: 0.65 + R() * 0.55, v: cast.bird.v * (0.85 + R() * 0.3), dir: dir, ph: R() * 6, delay: R() });
+    }
+    cast.movers.forEach(function (m) { set.movers.push({ m: m, x: R(), dy: (R() - 0.5) * (m.sky ? 0.05 : 0), flipDir: (!m.water && R() > 0.6) ? -1 : 1, ph: R() * 6, delay: R() }); });
+    if (cast.stars) for (i = 0; i < 46; i++) set.stars.push({ x: R(), y: R() * 0.4, r: 1 + R() * 2.2, ph: R() * 6 });
+    // görselleri önden yükle
+    set.clouds.forEach(function (c) { img('props/' + id + '_' + c.s); });
+    set.movers.forEach(function (o) { img('props/' + id + '_' + o.m.s); });
+    if (cast.bird) { img('props/' + id + '_kusA'); img('props/' + id + '_kusB'); }
+    return set;
   }
-  function cloudSprite(color, seed) {
-    var R = rnd(seed), cv = doc.createElement('canvas');
-    cv.width = 360; cv.height = 150;
+  function tinted(set, name) {
+    var im = img('props/' + set.id + '_' + name);
+    if (!ready(im)) return null;
+    if (!set.hue) return im;
+    if (set.tint[name]) return set.tint[name];
+    var cv = doc.createElement('canvas'); cv.width = im.naturalWidth; cv.height = im.naturalHeight;
     var c = cv.getContext('2d');
-    function layer(dy, k, col) {
-      c.beginPath(); c.moveTo(20, 104 + dy);
-      var x = 20;
-      while (x < 330) {
-        var w = 36 + R() * 46, top = 104 + dy - (22 + R() * 52 * Math.sin(Math.PI * (x / 350))) * k;
-        c.quadraticCurveTo(x + w * 0.25, top - 14, x + w * 0.6, top);
-        c.quadraticCurveTo(x + w, top - 4, x + w, 96 + dy - R() * 14);
-        x += w;
+    if (typeof c.filter === 'string') c.filter = 'hue-rotate(' + set.hue + 'deg) saturate(1.08)';
+    c.drawImage(im, 0, 0);
+    return (set.tint[name] = cv);
+  }
+  function sprite(c, im, x, y, w, opt) {
+    var h = w * (im.height || im.naturalHeight) / (im.width || im.naturalWidth);
+    c.save(); c.translate(x, y);
+    if (opt && opt.rot) c.rotate(opt.rot);
+    if (opt && opt.flip) c.scale(-1, 1);
+    c.drawImage(im, -w / 2, opt && opt.bottom ? -h : -h / 2, w, h);
+    c.restore();
+  }
+  function wrap(v, span) { return ((v % span) + span) % span; }
+  function back(u) { var k = 1.5; u -= 1; return 1 + u * u * ((k + 1) * u + k); }
+
+  /* k: 0..1 giriş (1 = yerinde) ya da çıkış (leaving: 0 = yerinde, 1 = gitti) */
+  function drawSet(c, set, g, t, k, leaving) {
+    var s = Math.max(0.55, Math.min(1.35, vh / 860)), cast = set.cast;
+    function stage(delay) {
+      var u = Math.max(0, Math.min(1, (k - delay * 0.35) / 0.65));
+      if (leaving) return { a: 1 - u, off: u * u, pop: 1 - u * 0.25 };
+      var q = Math.floor(u * 9) / 9; // stop-motion basamakları
+      if (u >= 1) q = 1;
+      return { a: Math.min(1, u * 2.5), off: 1 - back(q), pop: 0.6 + 0.4 * back(q) };
+    }
+    set.stars.forEach(function (st) {
+      var e = stage(st.x);
+      c.globalAlpha = e.a * (0.35 + 0.65 * Math.abs(Math.sin(t * 0.7 + st.ph)));
+      c.fillStyle = '#fff2c4'; c.beginPath(); c.arc(st.x * vw, st.y * vh, st.r * s * e.pop, 0, 7); c.fill();
+    });
+    set.clouds.forEach(function (cl) {
+      var im = tinted(set, cl.s); if (!im) return;
+      var e = stage(cl.delay), w = cl.w * Math.max(vw, vh * 1.1) * 0.82, span = vw + w * 2;
+      var x = wrap(cl.x * span + t * cl.v * set.wind, span) - w;
+      c.globalAlpha = e.a * (cast.cloudAlpha || 0.94);
+      sprite(c, im, x, cl.y * vh + Math.sin(t * 0.35 + cl.delay * 9) * 4 - e.off * (vh * 0.38), w * e.pop, { flip: cl.flip });
+    });
+    set.movers.forEach(function (o) {
+      var m = o.m, im = img('props/' + set.id + '_' + m.s); if (!ready(im)) return;
+      var e = stage(o.delay), w = m.w * g.H * (m.sky ? s * 0.95 + 0.1 : 1), dir = (m.v < 0 ? -1 : 1) * o.flipDir;
+      var span = (vw + w * 2) * (1 + (m.gap || 0)), travel = wrap(o.x * (vw + w) + t * Math.abs(m.v), span) - w;
+      var x = dir > 0 ? travel : vw - travel, y, rot = (m.tilt || 0) * dir;
+      var step = Math.floor(t * 9) / 9;
+      if (m.water) {
+        y = g.y + (m.water + o.dy) * g.H + Math.sin(step * 2.1 + o.ph) * (m.bob || 0) + e.off * 40;
+        if (m.hop) { var j = (t * 1.5 + o.ph) % 1; y -= Math.sin(j * Math.PI) * m.hop; rot += (j - 0.5) * 0.22 * dir; }
+        else rot += Math.sin(step * 1.5 + o.ph) * 0.012;
+      } else {
+        y = (m.sky + o.dy) * vh + Math.sin(t * 0.9 + o.ph) * (m.bob || 0) - e.off * (vh * 0.4);
+        if (m.sway) rot += Math.sin(t * 0.8 + o.ph) * m.sway;
       }
-      c.quadraticCurveTo(352, 116 + dy, 316, 118 + dy);
-      for (var bx = 316; bx > 36; bx -= 28) c.lineTo(bx, 116 + dy + (R() - 0.5) * 7);
-      c.closePath();
-      c.shadowColor = 'rgba(40,15,60,.28)'; c.shadowBlur = 4; c.shadowOffsetY = 5;
-      c.fillStyle = col; c.fill();
-    }
-    layer(0, 1, color);
-    layer(12, 0.55, P.scene.util.mix(color, '#ffffff', 0.22));
-    c.shadowColor = 'transparent'; c.globalCompositeOperation = 'source-atop';
-    for (var i = 0; i < 900; i++) { c.fillStyle = R() > 0.5 ? 'rgba(255,255,255,.14)' : 'rgba(60,30,70,.09)'; c.fillRect(R() * 360, R() * 150, 1 + R() * 3, 1); }
-    return cv;
-  }
-  function seedSky() {
-    var R = rnd(77);
-    clouds = [];
-    for (var i = 0; i < 6; i++) clouds.push({ x: (i + R() * 0.6) / 6, y: 0.07 + R() * 0.2, s: 0.35 + R() * 0.5, v: 5 + R() * 11, i: i, cache: {} });
-    birds = [];
-    for (i = 0; i < 5; i++) birds.push({ x: R(), y: 0.2 + R() * 0.16, s: 0.7 + R() * 0.6, v: 22 + R() * 26, ph: R() * 6 });
-    stars = [];
-    for (i = 0; i < 38; i++) stars.push({ x: R(), y: R() * 0.34, r: 1 + R() * 2.4, ph: R() * 6 });
-  }
-  function poly(c, pts, col) {
-    c.beginPath(); c.moveTo(pts[0], pts[1]);
-    for (var i = 2; i < pts.length; i += 2) c.lineTo(pts[i], pts[i + 1]);
-    c.closePath(); c.fillStyle = col; c.fill();
-  }
-  function boat(c, type, x, y, s, dir) {
-    c.save(); c.translate(x, y); c.scale(dir * s, s); shadow(c, true);
-    if (type === 'felucca') {
-      poly(c, [-3, -6, -3, -86, 44, -20], '#fbefd6');
-      poly(c, [-8, -12, -8, -62, -32, -20], '#f1dcb8');
-      c.fillStyle = '#5a3524'; c.fillRect(-4, -90, 3, 84);
-      poly(c, [-48, -12, 54, -14, 36, 2, -34, 2], '#8a4a2a');
-      poly(c, [-44, -12, 50, -13, 46, -8, -41, -8], '#c9854a');
-    } else {
-      poly(c, [-64, -16, 70, -17, 56, 2, -56, 2], '#33415f');
-      poly(c, [-60, -17, 66, -18, 62, -12, -57, -11], '#c8493c');
-      poly(c, [-48, -34, 46, -35, 50, -18, -52, -17], '#fbf0da');
-      poly(c, [-32, -48, 28, -49, 32, -35, -35, -34], '#f3e2c4');
-      poly(c, [-8, -66, 8, -67, 10, -48, -9, -48], '#e8b23e');
-      poly(c, [-8, -67, 8, -68, 8.5, -61, -8.5, -60], '#2b2238');
-      shadow(c, false); c.fillStyle = '#ffd36b';
-      for (var i = -42; i <= 38; i += 10) c.fillRect(i, -29, 5, 6);
-      for (i = -27; i <= 22; i += 10) c.fillRect(i, -44, 5, 5);
-    }
-    c.restore();
-  }
-  function gull(c, x, y, s, flap, col) {
-    var lift = flap * 9;
-    c.save(); c.translate(x, y); c.scale(s, s); shadow(c, true);
-    poly(c, [0, 0, -8, -4 - lift * 0.6, -19, -1 - lift, -8, 0 - lift * 0.3, 0, 4], col);
-    poly(c, [0, 0, 8, -4 - lift * 0.6, 19, -1 - lift, 8, 0 - lift * 0.3, 0, 4], col);
-    c.restore();
-  }
-  function drawFx(id, g, t) {
-    var c = el.ctx, pl = PLATES[id], k = Math.max(0.55, Math.min(1.35, vh / 860)), i;
-    c.setTransform(dpr, 0, 0, dpr, 0, 0);
-    c.clearRect(0, 0, vw, vh);
-    if (pl.stars) for (i = 0; i < stars.length; i++) {
-      var s = stars[i];
-      c.globalAlpha = 0.35 + 0.65 * Math.abs(Math.sin(t * 0.7 + s.ph));
-      c.fillStyle = '#fff2c4'; c.beginPath(); c.arc(s.x * vw, s.y * vh, s.r * k, 0, 7); c.fill();
-    }
-    c.globalAlpha = 1;
-    for (i = 0; i < clouds.length; i++) {
-      var cl = clouds[i], sp = cl.cache[id] || (cl.cache[id] = cloudSprite(pl.cloud, 11 + i * 97));
-      var w = 270 * cl.s * k, h = w * sp.height / sp.width, span = vw + w * 2;
-      var x = ((cl.x * span + t * cl.v) % span) - w;
-      c.globalAlpha = pl.stars ? 0.6 : 0.88;
-      c.drawImage(sp, x, cl.y * vh + Math.sin(t * 0.35 + i) * 3, w, h);
-    }
-    c.globalAlpha = 1;
-    if (pl.bird) for (i = 0; i < birds.length; i++) {
-      var b = birds[i], bx = ((b.x * (vw + 200) + t * b.v) % (vw + 200)) - 100;
-      var flap = Math.sin(Math.floor(t * 10) * 0.9 + b.ph);
-      gull(c, bx, b.y * vh + Math.sin(t * 0.8 + b.ph) * 8, b.s * k, flap, pl.bird);
-    }
-    if (pl.boat) {
-      var wy = g.y + pl.water * g.H, bob = Math.sin(Math.floor(t * 8) / 8 * 2.2) * 1.6, bs = g.H / 1100;
-      var sp1 = vw + 400;
-      boat(c, pl.boat, ((t * 14 + vw * 0.72) % sp1) - 200, wy + bob, bs, 1);
-      boat(c, pl.boat, vw + 200 - ((t * 8 + vw * 0.55) % sp1), wy - g.H * 0.018 - bob, bs * 0.62, -1);
-    }
-    if (pl.smoke) {
-      var sx = g.x + pl.smoke.x * g.W, sy = g.y + pl.smoke.y * g.H;
+      c.globalAlpha = e.a;
+      sprite(c, im, x, y, w * e.pop, { flip: dir < 0, rot: rot, bottom: !!m.water });
+    });
+    if (cast.bird) set.birds.forEach(function (b) {
+      var e = stage(b.delay);
+      // kanat: iki kare + arada kısa süzülme
+      var cyc = (t * cast.bird.flap + b.ph) % 5, up = cyc < 3.4 ? (cyc % 1) < 0.5 : true;
+      var name = up ? 'kusA' : 'kusB', im = img('props/' + set.id + '_' + name); if (!ready(im)) return;
+      var a = BEAK[set.id + '_kusA'], bk = BEAK[set.id + '_' + name];
+      var size = cast.bird.w * g.H * b.s * s, sc = size / a[2];
+      var span = vw + 360, tr = wrap(b.x * span + t * b.v, span) - 180;
+      var x = (b.dir > 0 ? tr : vw - tr) - b.dir * e.off * vw * 0.45;
+      var y = b.y * vh + Math.sin(t * 0.8 + b.ph) * 9 - e.off * vh * 0.2;
+      c.globalAlpha = e.a;
+      c.save(); c.translate(x, y); c.scale(b.dir, 1);
+      c.drawImage(im, -bk[0] * sc + size / 2, -bk[1] * sc, bk[2] * sc, bk[3] * sc);
+      c.restore();
+    });
+    var i;
+    if (cast.smoke) {
+      var sx = g.x + cast.smoke.x * g.W, sy = g.y + cast.smoke.y * g.H;
+      c.shadowColor = 'rgba(40,15,60,.3)'; c.shadowBlur = 3 * dpr; c.shadowOffsetY = 4 * dpr;
       for (i = 0; i < 6; i++) {
         var q = (t * 0.22 + i / 6) % 1;
-        c.globalAlpha = (1 - q) * 0.75; c.fillStyle = '#f6e6dc'; shadow(c, true);
+        c.globalAlpha = (1 - q) * 0.75 * (leaving ? 1 - k : k); c.fillStyle = '#f6e6dc';
         c.beginPath(); c.arc(sx + Math.sin(q * 6 + i) * 9 * q + q * 20, sy - q * g.H * 0.11, 3 + q * 11, 0, 7); c.fill();
       }
-      c.globalAlpha = 1; shadow(c, false);
+      c.shadowColor = 'transparent'; c.shadowBlur = 0; c.shadowOffsetY = 0;
     }
-    // su ve pencere parıltısı yerine küçük kağıt pırıltılar
-    if (pl.water) for (i = 0; i < 16; i++) {
-      var a = Math.sin(t * 1.7 + i * 2.3);
-      if (a < 0.55) continue;
-      c.globalAlpha = (a - 0.55) * 1.8; c.fillStyle = '#ffe2a8';
-      c.fillRect(((i * 0.618) % 1) * vw, g.y + (pl.water - 0.03 + (i % 4) * 0.012) * g.H, 14, 2);
+    if (cast.water) for (i = 0; i < 16; i++) {
+      var tw = Math.sin(t * 1.7 + i * 2.3);
+      if (tw < 0.55) continue;
+      c.globalAlpha = (tw - 0.55) * 1.8 * (leaving ? 1 - k : k); c.fillStyle = '#ffe2a8';
+      c.fillRect(((i * 0.618) % 1) * vw, g.y + (cast.water - 0.01 + (i % 4) * 0.012) * g.H, 14, 2);
     }
     c.globalAlpha = 1;
   }
+  var OUT_MS = 520, IN_MS = 1000;
+  function drawSky(now, theme, t) {
+    if (!sky.cur) { sky.cur = makeSet(theme); sky.t0 = now - OUT_MS; }
+    else if (sky.cur.theme !== theme) { sky.old = sky.cur; sky.cur = makeSet(theme); sky.t0 = now; }
+    var c = el.ctx, dt = reduced ? 1e9 : now - sky.t0;
+    c.setTransform(dpr, 0, 0, dpr, 0, 0);
+    c.clearRect(0, 0, vw, vh);
+    if (sky.old) {
+      if (dt < OUT_MS) drawSet(c, sky.old, geom(sky.old.id), t, dt / OUT_MS, true);
+      else sky.old = null;
+    }
+    // yenisi, eskisi büyük ölçüde gittikten sonra girer
+    if (dt > OUT_MS * 0.75) drawSet(c, sky.cur, geom(sky.cur.id), t, Math.min(1, (dt - OUT_MS * 0.75) / IN_MS), false);
+  }
 
-  /* ---------- kedi ---------- */
-  function drawCat(name, frame, g, x, dir) {
+  /* ---------- kedi (tuvale çizilir: kare/animasyon değişirken asla boş kalmaz) ---------- */
+  function drawCat(name, frame, g, x, face) {
     var s = CAT[name], H = Math.max(110, Math.min(330, vh * 0.27)), k = H / s.stand;
-    var n = el.cat;
-    if (n.dataset.anim !== name) { n.dataset.anim = name; n.style.backgroundImage = 'url(' + DIR + 'cat_' + name + '.webp)'; }
-    n.style.width = (s.w * k) + 'px'; n.style.height = (s.h * k) + 'px';
-    n.style.backgroundSize = (s.w * s.n * k) + 'px ' + (s.h * k) + 'px';
-    n.style.backgroundPosition = (-frame * s.w * k) + 'px 0';
-    n.style.transformOrigin = (s.ax * k) + 'px ' + (s.gy * k) + 'px';
-    n.style.transform = 'translate3d(' + (x - s.ax * k) + 'px,' + (g.ry - s.gy * k) + 'px,0)' + (dir < 0 ? ' scaleX(-1)' : '');
+    var bw = Math.ceil(H * 1.1), bh = Math.ceil(H * 1.22), ox = bw / 2, oy = bh - Math.ceil(H * 0.03);
+    var cv = el.cat;
+    if (cv.width !== Math.round(bw * dpr) || cv.height !== Math.round(bh * dpr)) {
+      cv.width = Math.round(bw * dpr); cv.height = Math.round(bh * dpr); cv.style.width = bw + 'px'; cv.style.height = bh + 'px'; cat.key = '';
+    }
+    var im = img('cat_' + name);
+    // dönüş: kağıt figür kendi ekseninde çevrilir; genişlik hiçbir zaman sıfıra inmez
+    var sx = (face < 0 ? -1 : 1) * Math.max(0.34, Math.abs(face)), hop = (1 - Math.abs(face)) * H * 0.05;
+    var key = name + frame + ':' + sx.toFixed(2);
+    if (key !== cat.key && ready(im)) {
+      var c = el.catCtx;
+      c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, bw, bh);
+      c.translate(ox, oy); c.scale(sx, 1); c.imageSmoothingQuality = 'high';
+      c.drawImage(im, frame * s.w, 0, s.w, s.h, -s.ax * k, -s.gy * k, s.w * k, s.h * k);
+      cat.key = key;
+    }
+    cv.style.transform = 'translate3d(' + (x - ox) + 'px,' + (g.ry - oy - hop) + 'px,0)';
     el.shade.style.width = (H * 0.46) + 'px'; el.shade.style.height = (H * 0.055) + 'px';
     el.shade.style.transform = 'translate3d(' + (x - H * 0.23) + 'px,' + (g.ry - H * 0.027) + 'px,0)';
   }
+  function blink(now) { var m = now % 3600; return m > 3430 ? 2 : (m % 1800 < 900 ? 0 : 1); }
   function catPose(now, moving) {
-    if (moving) return ['walk', Math.floor(now / 100) % 8];
+    if (moving) return ['walk', Math.floor(cat.clock) % 8];
     if (react) {
-      var t = now - reactT0, i = Math.floor(t / 170);
+      var t = Math.max(0, now - reactT0), i = Math.floor(t / 170);
       if (react === 'happy') return t < 2040 ? ['happy', i % 4] : ['idle', blink(now)];
       return i < 3 ? ['shrug', i] : (t < 1700 ? ['shrug', 2] : ['shrug', 3]);
     }
@@ -195,44 +245,61 @@
     }
     return ['idle', blink(now)];
   }
-  function blink(now) { var m = now % 3600; return m > 3430 ? 2 : (m % 1800 < 900 ? 0 : 1); }
+  function updateCat(now, dt, w, g) {
+    var want = (phase === 'result' && vw >= 1100) ? 0.2 : 0.5;
+    if (reduced) {
+      cat.x = want;
+      drawCat(react === 'happy' ? 'happy' : react ? 'shrug' : 'idle', react ? 2 : 0, g, vw * cat.x, 1);
+      return;
+    }
+    var d = want - cat.x;
+    if (!cat.slide && Math.abs(d) > 0.025) cat.slide = true;
+    if (cat.slide) {
+      var step = Math.min(Math.abs(d), dt * Math.min(0.42, 0.12 + Math.abs(d) * 2.2));
+      cat.x += d < 0 ? -step : step;
+      if (Math.abs(want - cat.x) < 0.004) { cat.x = want; cat.slide = false; if (react) reactT0 = now; }
+    } else cat.x = want;
+    // yön tek yerden belirlenir: kayma > dönem yürüyüşü > son yürüyüş yönü; dururken sağa bakar
+    if (cat.slide) cat.dir = d < 0 ? -1 : 1;
+    else if (w) cat.dir = w.dir < 0 ? -1 : 1;
+    var wants = cat.slide || !!w || now < forceWalkUntil;
+    if (wants) cat.walkUntil = now + 180; // kısa boşluklarda dur-kalk titremesi olmasın
+    var moving = now < cat.walkUntil;
+    var target = moving ? cat.dir : 1;
+    if (!moving) cat.dir = 1;
+    cat.face += Math.max(-dt * 9, Math.min(dt * 9, target - cat.face));
+    if (moving) cat.clock += dt * 10; else cat.clock = 0;
+    var pose = catPose(now, moving);
+    drawCat(pose[0], pose[1], g, vw * cat.x, cat.face);
+  }
 
   function render(now) {
     var s = P.scene.state(), t = reduced ? 20 : now / 1000;
     phase = (doc.body.dataset && doc.body.dataset.phase) || '';
-    var w = s.walk, id = plateId(s.id), g, dir = s.dir || 1;
+    var w = s.walk, id = plateId(s.id), g;
     if (w && !reduced) {
       var p = Math.max(0, Math.min(1, w.p)), e = p * p * (3 - 2 * p);
-      var from = plateId(w.from), to = plateId(w.to);
-      dir = w.dir;
+      var from = plateId(w.from), to = plateId(w.to), dir = w.dir;
       if (from !== to) {
         place(0, from, -dir * e * vw * 0.12);
-        g = place(1, to, dir * (1 - e) * vw * 1.12);
+        place(1, to, dir * (1 - e) * vw * 1.12);
         el.plates[1].style.display = 'block';
         el.plates[1].classList.toggle('from-left', dir < 0);
-        if (e < 0.5) g = geom(from);
-        id = e < 0.5 ? from : to;
+        g = geom(e < 0.5 ? from : to);
       } else {
         g = place(0, from, -dir * Math.sin(p * Math.PI) * vw * 0.025);
         el.plates[1].style.display = 'none';
-        id = from;
       }
     } else {
       g = place(0, id, 0);
       el.plates[1].style.display = 'none';
     }
-    drawFx(id, g, t);
+    drawSky(now, (w && !reduced) ? w.to : s.id, t);
     var inGame = phase === 'question' || phase === 'result';
     el.cat.style.display = el.shade.style.display = inGame ? 'block' : 'none';
-    if (inGame) {
-      var want = (phase === 'result' && vw >= 1100) ? 0.2 : 0.5;
-      var dt = Math.min(0.05, (now - lastT) / 1000 || 0.016);
-      var sliding = Math.abs(want - catX) > 0.006;
-      catX = reduced ? want : catX + (want - catX) * Math.min(1, dt * 3.2);
-      var moving = !reduced && (!!w || now < forceWalkUntil || (sliding && !react));
-      var pose = reduced ? [react === 'happy' ? 'happy' : react ? 'shrug' : 'idle', react ? 2 : 0] : catPose(now, moving);
-      drawCat(pose[0], pose[1], g, vw * catX, moving && sliding && !w && want < catX ? -1 : (moving ? dir : 1));
-    }
+    var dt = Math.max(0, Math.min(0.05, (now - lastT) / 1000));
+    if (inGame) updateCat(now, dt, w, g);
+    else { cat.x = 0.5; cat.face = 1; cat.slide = false; cat.walkUntil = 0; }
     lastT = now;
   }
   var last = 0;
@@ -250,11 +317,12 @@
     el.fx.width = Math.round(vw * dpr); el.fx.height = Math.round(vh * dpr);
     el.fx.style.width = vw + 'px'; el.fx.style.height = vh + 'px';
     doc.documentElement.style.setProperty('--road-y', Math.round(vh * 0.64) + 'px');
-    shown = ['', ''];
+    shown = ['', '']; cat.key = '';
     render(global.performance.now());
   }
 
   function div(cls, parent) { var d = doc.createElement('div'); d.className = cls; parent.appendChild(d); return d; }
+  function canvas(cls, parent) { var d = doc.createElement('canvas'); d.className = cls; parent.appendChild(d); return d; }
   var baseMount = P.scene.mount;
   P.scene.mount = function (root) {
     baseMount(root);
@@ -262,15 +330,13 @@
     doc.body.classList.add('paper');
     el.root = doc.createElement('div'); el.root.className = 'dio'; el.root.setAttribute('aria-hidden', 'true');
     el.plates = [div('dio-plate', el.root), div('dio-plate dio-plate--in', el.root)];
-    el.fx = doc.createElement('canvas'); el.fx.className = 'dio-fx'; el.root.appendChild(el.fx);
-    el.ctx = el.fx.getContext('2d');
+    el.fx = canvas('dio-fx', el.root); el.ctx = el.fx.getContext('2d');
     el.shade = div('dio-shade', el.root);
-    el.cat = div('dio-cat', el.root);
+    el.cat = canvas('dio-cat', el.root); el.catCtx = el.cat.getContext('2d');
     root.insertBefore(el.root, root.firstChild);
-    Object.keys(PLATES).forEach(function (k) { var i = new global.Image(); i.src = DIR + 'bg_' + k + '.webp'; imgs[k] = i; });
-    Object.keys(CAT).forEach(function (k) { var i = new global.Image(); i.src = DIR + 'cat_' + k + '.webp'; imgs['cat_' + k] = i; });
+    Object.keys(PLATES).forEach(function (k) { img('bg_' + k); });
+    Object.keys(CAT).forEach(function (k) { img('cat_' + k); });
     try { reduced = global.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { reduced = false; }
-    seedSky();
     resize();
     global.addEventListener('resize', resize);
     global.requestAnimationFrame(loop);

@@ -93,9 +93,84 @@
   /* ---------- büyük gül ---------- */
   var LW = 268, LH = 204, CX = 134, CY = 100, RO = 76;
 
+  /* ---------- kağıt pusula: görsel kadran + vektör ibre, yön etiketleri ve tıklama dilimleri ---------- */
+  function createPaper(container) {
+    var R = 150, TAG = 188, wrap = doc.createElement('div');
+    wrap.className = 'rose rose--paper';
+    function xy(r, a) { var p = pol(r, a); return p[0].toFixed(1) + ',' + p[1].toFixed(1); }
+    var s = ['<img class="pc-dial" src="assets/paper/pusula.webp" alt="" draggable="false">',
+      '<svg class="pc-svg" viewBox="-236 -214 472 428" role="group" aria-label="Pusula: mod seç">'];
+    DIRS.forEach(function (d) {
+      var w = d.main ? 24 : 21;
+      s.push('<path class="hit" tabindex="0" role="button" data-id="' + d.id + '" aria-label="' + d.name + (d.main ? ' modu' : ' — karma mod') + '" d="M' + xy(34, d.ang - w) + ' L' + xy(R, d.ang - w) + ' A' + R + ' ' + R + ' 0 0 1 ' + xy(R, d.ang + w) + ' L' + xy(34, d.ang + w) + ' A34 34 0 0 0 ' + xy(34, d.ang - w) + 'Z"/>');
+    });
+    // ibre: kuzey ucu kırmızı, güney ucu çelik; iki yüzü farklı tonda katlanmış kağıt
+    s.push('<g class="pc-needle" pointer-events="none"><g class="pc-sway">' +
+      '<path d="M0 -124 L15 -22 L0 -8 L-15 -22 Z M0 100 L-13 22 L0 8 L13 22 Z" fill="none" stroke="#fff6df" stroke-width="5" stroke-linejoin="round"/>' +
+      '<path d="M0 -124 L-15 -22 L0 -8 Z" fill="#e5484d"/><path d="M0 -124 L15 -22 L0 -8 Z" fill="#a51f2d"/>' +
+      '<path d="M0 100 L-13 22 L0 8 Z" fill="#8a93a8"/><path d="M0 100 L13 22 L0 8 Z" fill="#4b5268"/></g></g>');
+    s.push('<g class="pc-hub"><circle r="35" fill="#8a6416"/><circle r="32" fill="#e8b84a"/><circle r="26" fill="#fbf0d6"/>' +
+      '<text class="pc-rota" y="-5">ROTA</text><text class="pc-total" y="12">0/20</text></g>');
+    s.push('<circle class="hit hit--center" tabindex="0" role="button" data-id="rota" aria-label="Günün rotası" cx="0" cy="0" r="35"/>');
+    DIRS.forEach(function (d) {
+      var q = pol(d.main ? TAG : TAG - 6, d.ang), w = d.main ? 82 : 64, h = d.main ? 36 : 22;
+      var g = '<g class="pc-tag' + (d.main ? ' main' : '') + '" data-id="' + d.id + '" transform="translate(' + q[0].toFixed(1) + ' ' + q[1].toFixed(1) + ')"><g class="pc-lift">' +
+        '<rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '" rx="7"/>' +
+        '<text y="' + (d.main ? -5 : 1) + '">' + d.name + '</text>';
+      if (d.main) for (var i = 0; i < 5; i++) g += '<circle class="pc-pip" cx="' + (-18 + i * 9) + '" cy="9" r="3"/>';
+      s.push(g + '</g></g>');
+    });
+    s.push('</svg>');
+    wrap.innerHTML = s.join('');
+    container.appendChild(wrap);
+    var needle = wrap.querySelector('.pc-needle'), st = { focus: null, ang: 0 };
+    function each(sel, fn) { Array.prototype.forEach.call(wrap.querySelectorAll(sel), fn); }
+    each('.pc-tag', function (tag) {
+      var hit = wrap.querySelector('.hit[data-id="' + tag.getAttribute('data-id') + '"]');
+      tag.addEventListener('mouseenter', function () { hit.dispatchEvent(new global.MouseEvent('mouseenter')); });
+      tag.addEventListener('click', function () { hit.dispatchEvent(new global.MouseEvent('click', { bubbles: true })); });
+    });
+    var api = { el: wrap };
+    api.setFocus = function (id) {
+      st.focus = id;
+      wrap.setAttribute('data-focus', id || '');
+      var d = byId[id], target = d ? d.ang : 0;
+      st.ang += ((target - st.ang) % 360 + 540) % 360 - 180;
+      needle.style.transform = 'rotate(' + st.ang + 'deg)';
+      each('.hit, .pc-tag', function (n) { n.classList.toggle('is-focus', n.getAttribute('data-id') === id); });
+    };
+    api.setProgress = function (prog) {
+      prog = prog || {};
+      var total = 0;
+      LEGS.forEach(function (id) {
+        var n = Math.max(0, Math.min(5, +prog[id] || 0)); total += n;
+        each('.pc-tag[data-id="' + id + '"] .pc-pip', function (p, i) { p.classList.toggle('on', i < n); });
+      });
+      wrap.querySelector('.pc-total').textContent = total + '/20';
+    };
+    api.focusEl = function (id) {
+      var el = wrap.querySelector('.hit[data-id="' + id + '"]');
+      if (el && typeof el.focus === 'function') { try { el.focus({ preventScroll: true }); } catch (e) { el.focus(); } }
+    };
+    api.current = function () { return st.focus; };
+    api.resume = function () {};
+    function fit() {
+      var w = container.clientWidth, h = container.clientHeight;
+      if (!w || !h) return;
+      var size = Math.max(240, Math.min(w, h * 472 / 428, 680));
+      wrap.style.width = size + 'px';
+      wrap.style.height = (size * 428 / 472) + 'px';
+    }
+    api.fit = fit;
+    global.addEventListener('resize', fit);
+    global.setTimeout(fit, 0);
+    return api;
+  }
+
   function create(container, opts) {
     opts = opts || {};
     if (opts.badge) return createBadge(container);
+    if (global.PUSULLA.paper) return createPaper(container);
     var wrap = doc.createElement('div');
     wrap.className = 'rose';
     var cv = doc.createElement('canvas');
@@ -115,15 +190,6 @@
       s.push('<path class="hit" tabindex="0" role="button" data-id="' + d.id + '" aria-label="' + d.name + (d.main ? ' modu' : ' — karma mod') + '" d="M' + f(o0) + ' A' + r1 + ' ' + r1 + ' 0 0 1 ' + f(o1) + ' L' + f(i1) + ' A' + r0 + ' ' + r0 + ' 0 0 0 ' + f(i0) + 'Z"/>');
     });
     s.push('<circle class="hit hit--center" tabindex="0" role="button" data-id="rota" aria-label="Günün rotası" cx="' + CX + '" cy="' + CY + '" r="21"/></svg>');
-    if (global.PUSULLA.paper) {
-      s[s.length - 1] = s[s.length - 1].replace('</svg>', '');
-      s.push('<g class="rose-needle" pointer-events="none" style="transform-origin:' + CX + 'px ' + CY + 'px"><path class="nn" d="M' + CX + ' ' + (CY - 31) + 'l5 14h-10z"/></g>');
-      DIRS.forEach(function (d) {
-        var q = pol((22 + RO + 26) / 2, d.ang);
-        s.push('<text class="rose-lbl' + (d.main ? ' main' : '') + '" data-id="' + d.id + '" x="' + (CX + q[0]).toFixed(1) + '" y="' + (CY + q[1]).toFixed(1) + '">' + d.name + '</text>');
-      });
-      s.push('<text class="rose-lbl center" x="' + CX + '" y="' + CY + '">Rota</text></svg>');
-    }
     wrap.insertAdjacentHTML('beforeend', s.join(''));
     container.appendChild(wrap);
 

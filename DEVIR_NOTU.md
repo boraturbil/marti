@@ -118,3 +118,10 @@ Opus kontrol/plan (alt ajan) → agy hydrogen/argon uygular (dosya sahipliğine 
 - Test: v2 868/868, match 22/22, score 9/9, game_smoke 9/9, `check.js --demo` eski 2 boyut hatası. Tarayıcıda 1280x800 ve 375x812: menü, soru, sonuç, özet, istatistik; konsol hatası yok. Kısa ekran/klavye açık hali ve üst pencereler denenmedi.
 - Sunucu notu: 5175 doluysa `serve` rastgele port açıyor (preview_logs'tan bakılır).
 - Wikipedia dökümü süzülüyor (`D:\wiki_dumps\process.sh`, log `part/*.log`, ilk dosyalarda bad=0). Bitince: `cd v3; PVWORK=D:/wiki_dumps node tools/harvest/81_dump_pv.js build`, sonra `node tools/harvest/85_share_emit.js` (yalnız önizleme, `--apply` YAPMA).
+
+## 2026-11-29 — kullanıcı geri bildirimi turu (cevap bölümü, pusula, kedi, sahne kadroları)
+- Cevap bölümü: defter yaprağı + kalem + bant, kağıt uçaklı bilet "Gönder" düğmesi (`v3/paper.css`).
+- Pusula: üretilen kağıt kadran (`assets/paper/pusula.webp`) + SVG ibre ve yön etiketleri (`ui/rose.js` `createPaper`).
+- Kedi: artık tuvale çiziliyor (görsel değişirken boş kalmıyor); yön tek yerden, dönüş genişliği 0'a inmiyor; kayarken yürüme karesi. Ölçüm: 820 karede boş/gizli 0.
+- Her levhanın kendi araç/kuş/bulut kadrosu var (`assets/paper/props/`, kesici `tools/paper/props.js`, kadro `CAST` `scenes/diorama.js`). Tema değişince eskisi çıkar, yenisi girer; levhasını paylaşan temalarda dizilim ve bulut rengi değişir.
+- 5175 başka sohbette doluyken `.claude/launch.json` `pusulla-v3-b` (5186) kullan.
