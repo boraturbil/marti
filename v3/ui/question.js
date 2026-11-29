@@ -39,13 +39,15 @@
     if (badge) badge.setMode(id);
   }
 
+  // katman sembolleri (üst şerit kareleri)
+  var PIP_SYM = { tam: '★', cokyakin: '◆', yakin: '●', uzak: '▲', zayif: '▼', pas: '–', sure: '–' };
   function renderPips() {
     U.clear(els.pips);
     for (var i = 0; i < st.total; i++) {
       var t = st.tiers[i];
       var cls = 'pip' + (t ? ' done' : '') + (!t && i === st.index ? ' now' : '');
       els.pips.appendChild(h('span', {
-        class: cls, role: 'listitem', style: t ? 'background:var(--tier-' + t + ')' : null,
+        class: cls, role: 'listitem', style: t ? 'background:var(--tier-' + t + ')' : null, text: t ? (PIP_SYM[t] || '') : '',
         'aria-label': (i + 1) + '. soru' + (t ? ': ' + U.tierLabel(t) : (i === st.index ? ' (şimdi)' : ''))
       }));
     }
@@ -154,7 +156,7 @@
     if (st.exitAsk) items = [[['↵'], 'menüye dön'], [['Esc'], 'devam et']];
     else if (st.sub === 'confirm') items = [[['↵'], 'evet'], [['Esc'], 'hayır, düzelt']];
     else if (st.sub === 'result') items = [[['↵'], st.index + 1 >= st.total ? (st.daily ? 'mod sonucu' : 'turu bitir') : 'sonraki soru'], [['Esc'], 'menü']];
-    else items = [[['↵'], 'gönder'], [['Tab'], 'düğmelere geç'], [['Esc'], 'menü']];
+    else items = []; // soru sırasında alt tuş etiketleri gösterilmez
     items.forEach(function (it) {
       els.keys.appendChild(h('span', null, it[0].map(U.kbd).concat([it[1]])));
     });

@@ -47,6 +47,17 @@
     }
     return row;
   }
+  // oyun sonu: karelerin üzerinde katman puanı (+100 … +10, geçilen 0)
+  var TIER_PTS = { tam: 100, cokyakin: 70, yakin: 50, uzak: 30, zayif: 10, pas: 0, sure: 0 };
+  function ptSquares(tiers, n) {
+    var m = U.cfg().TIER_MAP || {};
+    var row = h('span', { class: 'psq', 'aria-hidden': 'true' });
+    for (var i = 0; i < (n || 3); i++) {
+      var t = tiers[i], p = t ? ((m[t] && typeof m[t].points === 'number') ? m[t].points : (TIER_PTS[t] || 0)) : null;
+      row.appendChild(h('i', t ? { class: 'on t-' + t, style: 'background:var(--tier-' + t + ')', text: p ? '+' + p : '0' } : null));
+    }
+    return row;
+  }
   function tierText(t) { return (t === 'pas' || t === 'sure') ? 'var(--dim-strong)' : 'var(--tier-' + t + ')'; }
   function isRealAnswer(a) { return a && a.charAt(0) !== '(' && a !== '—'; }
 
@@ -214,8 +225,8 @@
       grid.appendChild(h('div', { class: 'ds-row', role: 'row' }, [
         h('span', { class: 'ar', style: 'color:var(--mode-' + L.modeId + ')', text: L.arrow || arrowOf(L.modeId) }),
         h('span', { class: 'nm', text: L.name || U.modeInfo(L.modeId).name }),
-        squares(L.tiers || [], 3),
-        h('span', { class: 'pt', text: String(L.score || 0) })
+        ptSquares(L.tiers || [], 3),
+        h('span', { class: 'pt' }, [String(L.score || 0), h('small', { text: '/' + (L.max || 300) })])
       ]));
     });
     grid.appendChild(h('div', { class: 'ds-total' }, [h('span', { class: 'over', text: 'Toplam' }), h('b', { text: String(d.score || 0) + ' / ' + (d.max || 2400) })]));
@@ -243,12 +254,13 @@
       right.push(pre);
     }
     U.append(box, [
-      h('div', { class: 'sum-head' }, [
+      h('div', { class: 'sum-head ds-gold' }, [
+        h('i', { class: 'ds-spark', 'aria-hidden': 'true', text: '✦' }), h('i', { class: 'ds-spark ds-spark--2', 'aria-hidden': 'true', text: '✦' }),
         h('div', null, [
-          h('div', { class: 'over', text: 'Günün oyunu tamam' + (d.dayNumber ? ' · #' + d.dayNumber : '') }),
-          h('div', { class: 'big-score' }, [String(d.score || 0), h('small', { text: ' / ' + (d.max || 2400) })]),
-          h('span', { class: 'streak', text: 'Seri ' + (d.streak || 0) + ' gün' })
-        ])
+          h('div', { class: 'over', text: 'Günün oyunu tamam' + (d.dayNumber ? ' · #' + d.dayNumber : '') + ' · seri ' + (d.streak || 0) + ' gün' }),
+          h('div', { class: 'ds-title', text: 'Günün sonucu' })
+        ]),
+        h('div', { class: 'ds-big' }, [h('b', { text: String(d.score || 0) }), h('small', { text: '/ ' + (d.max || 2400) + ' puan' })])
       ]),
       h('div', { class: 'ds-cols' }, [h('div', null, left), h('div', null, right)])
     ]);

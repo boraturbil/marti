@@ -101,10 +101,13 @@ body.paper .pu-scene { display: none; }
 .paper .mode-goal { font: 600 11.5px/1.2 var(--font-body); color: var(--muted); white-space: normal; overflow-wrap: anywhere; }
 .paper .daily-tag { background: var(--accent); color: var(--ink); border-radius: 4px; box-shadow: none; }
 .paper .pips { position: relative; gap: 16px; margin-top: 4px; padding: 7px 20px; background: var(--grain), #f8ecd2; border-radius: 22px 18px 24px 17px; box-shadow: 0 3px 0 #bfa274, 0 7px 10px rgba(30, 8, 46, .35); }
-.paper .pips::before { content: ""; position: absolute; left: 26px; right: 26px; top: 50%; border-top: 3px dotted #a8864f; }
-.paper .pip { position: relative; width: 15px; height: 15px; border: 3px solid #fff8e8; border-radius: 50%; background: #cdb188; box-shadow: 0 1px 3px rgba(30, 8, 46, .45); }
-.paper .pip.done { border-color: #fff8e8; }
-.paper .pip.now { border-color: #fff8e8; background: var(--red); border-radius: 50% 50% 50% 2px; rotate: -45deg; scale: 1.45; translate: 0 -3px; box-shadow: -2px 3px 4px rgba(30, 8, 46, .5); animation: pu-pin 1.6s ease-in-out infinite; }
+.paper .pips::before { content: none; }
+.paper .pips { --tier-tam: #dca62b; --tier-cokyakin: #6f9a3c; --tier-yakin: #3f7f96; --tier-uzak: #d2793f; --tier-zayif: #b54848; --tier-pas: #b3a593; --tier-sure: #b3a593; gap: 7px; padding: 7px 12px; }
+.paper .pip { position: relative; width: 34px; height: 30px; border-radius: 5px; background: #e6d8bb; display: grid; place-items: center; color: #fff; font: 800 17px/1 var(--font-display); box-shadow: inset 0 2px 0 rgba(60, 40, 20, .12); }
+.paper .pip.done { box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .2), 0 2px 0 rgba(60, 40, 20, .3); text-shadow: 0 1px 0 rgba(0, 0, 0, .25); }
+.paper .pip.done[style*='--tier-pas'], .paper .pip.done[style*='--tier-sure'] { color: #3b2d4a; text-shadow: none; }
+.paper .pip.now { background: #f3e8d0; outline: 3px dashed #3b2d4a; outline-offset: 2px; animation: pu-pipbob 1s steps(2, end) infinite; }
+@keyframes pu-pipbob { 50% { transform: translateY(-2px); } }
 @keyframes pu-pin { 0%, 100% { translate: 0 -3px; } 50% { translate: 0 -6px; } }
 .paper .qstats {
   position: relative; z-index: 1; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
@@ -150,8 +153,7 @@ body.paper .pu-scene { display: none; }
   .paper .modechip b { font-size: 13px; }
   .paper .mode-goal { font-size: 10.5px; line-height: 1.15; }
   .paper .pips { gap: 8px; padding: 6px 12px; }
-  .paper .pips::before { left: 16px; right: 16px; }
-  .paper .pip { width: 12px; height: 12px; border-width: 2px; }
+  .paper .pip { width: 26px; height: 24px; font-size: 14px; }
   .paper .qstats { min-width: 72px; padding: 6px 13px 7px; rotate: 1deg; }
   .paper .qstats .over { display: block; font-size: 10px; }
   .paper .qstats b { font-size: 36px; }
@@ -525,3 +527,26 @@ body.paper .pu-scene { display: none; }
 @media (min-width: 2200px) and (min-height: 1200px) {
   .paper .qmain[data-sub="result"] .qbody, .paper .qstats, .paper .modechip { zoom: 1.6; }
 }
+/* ============ oyun sonu: altın başlık, puanlı kareler (Toprak tonları) ============ */
+.paper .day-sum { --tier-tam: #dca62b; --tier-cokyakin: #6f9a3c; --tier-yakin: #3f7f96; --tier-uzak: #d2793f; --tier-zayif: #b54848; --tier-pas: #b3a593; --tier-sure: #b3a593; }
+.paper .day-sum .ds-gold { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  margin: -18px -22px 14px; padding: 14px 22px; border-radius: 6px 6px 0 0;
+  background: linear-gradient(90deg, #b8821a 0%, #e2ae36 35%, #f6d77a 70%, #fff0c2 100%); box-shadow: inset 0 -4px 0 rgba(120, 70, 0, .25); }
+.paper .day-sum .ds-gold .over { color: #5a3a00; text-shadow: none; }
+.paper .ds-title { font: 800 40px/1 var(--font-display); text-transform: uppercase; letter-spacing: .02em;
+  background: linear-gradient(#fff6dc, #ffe39a 55%, #e8b23e); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(2px 2px 0 #8a5a00); }
+.paper .ds-big { display: flex; flex-direction: column; align-items: flex-end; line-height: 1; }
+.paper .ds-big b { font: 800 48px/1 var(--font-display); color: #3b2400; }
+.paper .ds-big small { font-weight: 800; font-size: 13px; color: #5a3a00; margin-top: 2px; }
+.paper .ds-spark { position: absolute; font-style: normal; color: #fff; font-size: 13px; left: 46%; top: 8px; animation: ds-tw 1.6s steps(2) infinite; }
+.paper .ds-spark--2 { left: 60%; top: auto; bottom: 8px; animation-delay: .8s; }
+@keyframes ds-tw { 50% { opacity: .2; } }
+.paper .psq { display: flex; gap: 5px; }
+.paper .psq i { width: 46px; height: 28px; border-radius: 4px; display: grid; place-items: center; font: 800 13px/1 var(--font-display); font-style: normal;
+  color: #fff; background: #e6d8bb; box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .18), 0 2px 0 rgba(60, 40, 20, .25); }
+.paper .psq i.t-pas, .paper .psq i.t-sure { color: #3b2d4a; }
+.paper .day-sum .ds-row { grid-template-columns: 18px 92px auto 1fr; }
+.paper .day-sum .ds-row .pt { font: 800 20px/1 var(--font-display); }
+.paper .day-sum .ds-row .pt small { font: 700 12px var(--font-body, sans-serif); color: var(--dim-strong, #8a7766); margin-left: 2px; }
+@media (max-width: 640px) { .paper .ds-title { font-size: 28px; } .paper .ds-big b { font-size: 34px; } .paper .psq i { width: 38px; font-size: 12px; } }
+@media (prefers-reduced-motion: reduce) { .paper .ds-spark { animation: none; } }
