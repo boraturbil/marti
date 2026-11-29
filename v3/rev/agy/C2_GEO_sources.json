@@ -1,0 +1,76 @@
+{
+  "worker": "C2_GEO",
+  "verifiedAt": "2026-11-29",
+  "pools": {
+    "ulke": {
+      "status": "complete_195",
+      "sources": [
+        "https://www.un.org/en/about-us/member-states",
+        "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations"
+      ],
+      "notes": "193 UN member states + 2 UN observer states (Palestine, Vatican City) = 195. Broadened Turkish/English/ASCII aliases."
+    },
+    "baskent": {
+      "status": "complete_195_verified_2026",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_national_capitals",
+        "https://en.wikipedia.org/wiki/Ciudad_de_la_Paz",
+        "https://jakartaglobe.id/"
+      ],
+      "notes": "195 sovereign capitals verified current to 2026-11: Indonesia remains Jakarta (Cakarta) pending Presidential Decree for Nusantara; Equatorial Guinea moved to Ciudad de la Paz on 2026-01-02 (Malabo/Djibloho/Oyala kept as aliases). Broadened English/ASCII aliases."
+    },
+    "dunya_sehri": {
+      "status": "broadened_top_500_plus",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_largest_cities",
+        "https://en.wikipedia.org/wiki/List_of_cities_with_over_one_million_inhabitants"
+      ],
+      "notes": "All 195 capitals and 81 Turkish provincial capitals verified present; added missing million-plus cities and major Turkish/world tourist cities + ASCII/English aliases."
+    },
+    "takimyildiz": {
+      "status": "complete_88_IAU",
+      "sources": [
+        "https://www.iau.org/public/themes/constellations/",
+        "https://tr.wikipedia.org/wiki/Modern_tak%C4%B1my%C4%B1ld%C4%B1zlar_listesi"
+      ],
+      "notes": "All 88 official IAU modern constellations with Turkish Wikipedia names, spaced variants, and Latin names; set closed=true, expect=88."
+    },
+    "ada": {
+      "status": "broadened_common_head",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_islands_by_area",
+        "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_adalar_listesi"
+      ]
+    },
+    "dag": {
+      "status": "broadened_common_head",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_mountains_by_elevation",
+        "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_da%C4%9Flar_listesi"
+      ]
+    },
+    "nehir": {
+      "status": "broadened_common_head",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_river_systems_by_length",
+        "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_akarsular_listesi"
+      ]
+    },
+    "deniz_okyanus": {
+      "status": "broadened_common_head",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_seas_on_Earth",
+        "https://tr.wikipedia.org/wiki/Denizler_listesi"
+      ]
+    },
+    "dunya_harikasi": {
+      "status": "broadened_common_head",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Seven_Wonders_of_the_Ancient_World",
+        "https://en.wikipedia.org/wiki/New_7_Wonders_of_the_World",
+        "https://whc.unesco.org/en/list/"
+      ],
+      "notes": "All 7 Ancient Wonders + all 7 New7Wonders verified present; broadened with iconic world and Turkish monuments."
+    }
+  }
+}
