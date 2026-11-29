@@ -42,8 +42,17 @@
       var grp = dots.filter(function (x) { return x && x.tierId === t; });
       var ex = grp.filter(function (x) { return x.isPlayer; })[0] || null;
       if (!ex) {
+        // Katmanın EN İYİ cevabı gösterilir: motor sırası (rank) varsa o; yoksa moda göre
+        // (YENİ en yeni yıl, ESKİ en eski yıl, NADİR en düşük pay, diğerleri en yüksek pay).
+        var mode = d && d.modeId;
+        var num = function (v, dflt) { return (typeof v === 'number' && !isNaN(v)) ? v : dflt; };
         grp.slice().sort(function (a, b) {
-          var sa = (typeof a.share === 'number') ? a.share : -1, sb = (typeof b.share === 'number') ? b.share : -1;
+          var ra = num(a.rank, Infinity), rb = num(b.rank, Infinity);
+          if (ra !== rb) return ra - rb;
+          if (mode === 'yeni') return num(b.year, -Infinity) - num(a.year, -Infinity);
+          if (mode === 'eski') return num(a.year, Infinity) - num(b.year, Infinity);
+          var sa = num(a.share, -1), sb = num(b.share, -1);
+          if (mode === 'nadir') return (sa < 0 ? Infinity : sa) - (sb < 0 ? Infinity : sb);
           return ((b.isBest ? 1 : 0) - (a.isBest ? 1 : 0)) || (sb - sa) || ((b.sl || 0) - (a.sl || 0));
         }).slice(0, 1).forEach(function (x) { ex = x; });
       }
