@@ -19,11 +19,11 @@
 
 **User has NOT yet tried round 3** (boats, top pieces, compass size, cat walk).
 
-**Waiting on user:** generate own plates + casts for the missing eras? (~36 themes reuse one of 6 plates; most fall back to the Bosphorus, e.g. Tokyo/Dubai still show the Istanbul ferry.)
+**Scene plan, under discussion (nothing generated yet, wait for approval):** user asked whether to make a background per answer or per question. Counts: 72 questions/pools, 24,725 unique answers (25,461 rows); only 4 questions carry a `scene` field. Per answer is not feasible (about 50k credits; Higgsfield balance 5179.92; plates are 0.5-1.1 MB each, `assets/paper` is already 8.9 MB). Recommended: one scene per question (72; est. 290-430 credits, background only 150-220), pilot 6 first; optionally later extra scenes for the most common answers. Each new plate also needs water/ground bands measured for vehicle placement. Spent so far on this game: about 99 credits (balance 5278.92 -> 5179.92; the transactions tool errors out).
 
 **Not verified:** sounds/music never judged by ear; mobile keyboard open; overlay windows (how-to, about, reports) in paper style.
 
-**Wikipedia pageview job:** `D:wiki_dumpsprocess.sh` runs in the background of this session; 11 of 28 files done at note time. If the process is gone, check whether `process.sh` skips finished files before restarting it. When all are done: `cd v3; PVWORK=D:/wiki_dumps node tools/harvest/81_dump_pv.js build`, then `node tools/harvest/85_share_emit.js` (preview only, do NOT `--apply`). Earlier preview showed pageviews alone are a bad share proxy for capitals; suggestion: keep AI estimates for the top ~40, use pageviews for the long tail (user has not decided).
+**Wikipedia pageview job:** `D:wiki_dumpsprocess.sh` runs in the background of this session; 14 of 28 files done at 04:55 local on 2026-11-29 (all `bad=0`, about 4 files per 10 min, expected to finish around 05:30-05:40). It skips files that already have `part/<name>.tsv`, so restarting is safe. If the process is gone, check whether `process.sh` skips finished files before restarting it. When all are done: `cd v3; PVWORK=D:/wiki_dumps node tools/harvest/81_dump_pv.js build`, then `node tools/harvest/85_share_emit.js` (preview only, do NOT `--apply`). Earlier preview showed pageviews alone are a bad share proxy for capitals; suggestion: keep AI estimates for the top ~40, use pageviews for the long tail (user has not decided).
 
 ## Ne bu
 Türkçe, piksel sanat "çoğu insanın vereceği cevabı tahmin et" tarayıcı oyunu. Yalnız PC. Saf HTML/CSS/JS,
