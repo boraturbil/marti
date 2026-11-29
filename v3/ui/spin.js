@@ -15,7 +15,7 @@
   var sessionT = 0, pulseT = 0, stampT = 0, suppressT = 0, recUntil = 0, speedAt = 0, rpmShown = 0;
   var suppress = false, lastAng = undefined;
   var settleFrom = 0, settleTo = 0, settleT0 = 0;
-  var hoverIdleT = 0, launchT = 0, pendingId = null, hvShown = 0, hvTarget = 0, hvFrom = null;
+  var hoverIdleT = 0, launchT = 0, pendingId = null, hvShown = 0, hvTarget = 0, hvFrom = null, hvV = 0;
   var oynaBusy = false, oynaT = 0, oynaGo = null, oynaFrom = 0, oynaTo = 0, oynaT0 = 0, lastSegO = 0;
   var activeFn = null, launchFn = null;
   var lastText = {};
@@ -231,7 +231,7 @@
       mode = 'hover';
       global.clearTimeout(sessionT); sessionT = 0;
       rose.spinBegin();
-      hvShown = 0; hvTarget = 0; lastFrame = 0;
+      hvShown = 0; hvTarget = 0; hvV = 0; lastFrame = 0;
     }
     var reset = false;
     for (var i = 0; i < evs.length; i++) if (evs[i].type === 'hreset') reset = true;
@@ -242,7 +242,6 @@
       hoverIdleT = global.setTimeout(endHover, HOVER_IDLE_MS);
       hvTarget = core.spin; // iğne hedefe akıcı yaklaşır (tick)
       kick();
-      updateSpeed();
     }
     updateHud();
   }
@@ -342,7 +341,11 @@
     lastFrame = t;
     if (mode === 'hover' || mode === 'launch') {
       hvTarget = core.spin;
+      var hvPrev = hvShown;
       hvShown += (hvTarget - hvShown) * (1 - Math.exp(-dt * 16)); // akıcı takip
+      hvV = 0.85 * hvV + 0.15 * (Math.abs(hvShown - hvPrev) / dt); // iğne hızı (deg/sn)
+      rpmShown = mode === 'hover' ? Math.round(hvV / 360 * 60) : 0;
+      updateHud();
       if (Math.abs(hvTarget - hvShown) < 0.05) hvShown = hvTarget;
       rose.spinSet(hvShown);
       if (mode === 'hover' || hvShown !== hvTarget) kick(); else lastFrame = 0;
