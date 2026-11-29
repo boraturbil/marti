@@ -15,22 +15,24 @@
   function plateId(theme) { return PLATES[theme] ? theme : (ALIAS[theme] || 'bogaz'); }
 
   /* Her levhanın kendi gök ve araç kadrosu. y: ekran yüksekliğine oran (gök) | water: levha yüksekliğine oran (su).
-   * w: genişlik (levha yüksekliğine oran). v: hız px/sn (eksi = sola, görsel aynalanır). */
+   * w: genişlik (levha yüksekliğine oran). v: hız px/sn (eksi = sola, görsel aynalanır).
+ * Sudaki/yerdeki öğeler levha üzerinde ÖLÇÜLMÜŞ şeritlerde durur (water = teknenin alt çizgisi).
+ * front: öndeki korkuluk/rıhtımın üst çizgisi; sudaki hiçbir şey bunun altına çizilmez. xr: levha genişliğinde izinli aralık. */
   var CAST = {
-    bogaz: { clouds: ['bulut1', 'bulut2'], nClouds: 5, bird: { n: 4, w: 0.045, y: 0.24, v: 34, flap: 3.2 },
-      movers: [{ s: 'vapur', w: 0.15, water: 0.548, v: 16, bob: 1.6 }, { s: 'balikci', w: 0.062, water: 0.575, v: -6, bob: 2.6 }] },
-    gobeklitepe: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 3, w: 0.075, y: 0.22, v: 24, flap: 1.7 },
-      movers: [{ s: 'suru', w: 0.13, sky: 0.13, v: 15, bob: 5 }, { s: 'ceylan', w: 0.045, water: 0.505, v: 62, hop: 14, gap: 3.5 }],
+    bogaz: { clouds: ['bulut1', 'bulut2'], nClouds: 5, bird: { n: 4, w: 0.03, y: 0.24, v: 34, flap: 3.2 }, front: 0.5545,
+      movers: [{ s: 'vapur', w: 0.1, water: 0.5515, v: 11, bob: 0.8 }, { s: 'balikci', w: 0.048, water: 0.537, v: -4, bob: 1 }] },
+    gobeklitepe: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 3, w: 0.05, y: 0.22, v: 24, flap: 1.7 },
+      movers: [{ s: 'suru', w: 0.13, sky: 0.13, v: 15, bob: 5 }, { s: 'ceylan', w: 0.026, water: 0.452, v: 30, hop: 6, gap: 1.5, xr: [0.69, 0.97] }],
       smoke: { x: 0.737, y: 0.485 } },
-    misir: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 3, w: 0.072, y: 0.2, v: 28, flap: 2 },
-      movers: [{ s: 'felucca', w: 0.105, water: 0.562, v: 13, bob: 1.8 }, { s: 'kayik', w: 0.14, water: 0.588, v: -9, bob: 1.4 }], water: 0.552 },
-    roma: { clouds: ['bulut1', 'bulut2'], nClouds: 5, bird: { n: 4, w: 0.052, y: 0.26, v: 30, flap: 3 },
-      movers: [{ s: 'ucurtma', w: 0.085, sky: 0.27, v: 5, bob: 16, sway: 0.16 }, { s: 'yaprak', w: 0.12, sky: 0.38, v: 52, bob: 22, sway: 0.4 }] },
-    cumhuriyet: { clouds: ['bulut1', 'bulut2'], nClouds: 5, bird: { n: 5, w: 0.04, y: 0.27, v: 56, flap: 4.2 },
-      movers: [{ s: 'vapur', w: 0.15, water: 0.642, v: 15, bob: 1.4 }, { s: 'ucak', w: 0.12, sky: 0.2, v: 66, bob: 12, sway: 0.05, gap: 1.2 }], water: 0.625 },
+    misir: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 3, w: 0.048, y: 0.2, v: 28, flap: 2 }, front: 0.5885,
+      movers: [{ s: 'felucca', w: 0.07, water: 0.562, v: 9, bob: 1 }, { s: 'kayik', w: 0.098, water: 0.583, v: -6, bob: 0.8 }], water: 0.55 },
+    roma: { clouds: ['bulut1', 'bulut2'], nClouds: 5, bird: { n: 4, w: 0.038, y: 0.24, v: 30, flap: 3 },
+      movers: [{ s: 'ucurtma', w: 0.065, sky: 0.2, v: 5, bob: 14, sway: 0.16 }, { s: 'yaprak', w: 0.085, sky: 0.25, v: 52, bob: 18, sway: 0.4 }] },
+    cumhuriyet: { clouds: ['bulut1', 'bulut2'], nClouds: 5, bird: { n: 5, w: 0.028, y: 0.24, v: 56, flap: 4.2 }, front: 0.655,
+      movers: [{ s: 'vapur', w: 0.075, water: 0.653, v: 9, bob: 0.7 }, { s: 'ucak', w: 0.085, sky: 0.19, v: 66, bob: 10, sway: 0.05, gap: 1.2 }], water: 0.633 },
     uzay: { clouds: ['bulut1'], nClouds: 2, cloudAlpha: 0.55, bird: null, stars: true,
       movers: [{ s: 'gezegen', w: 0.12, sky: 0.12, v: 3, bob: 6 }, { s: 'uydu', w: 0.085, sky: 0.3, v: 11, bob: 8, sway: 0.25 },
-        { s: 'astronot', w: 0.085, sky: 0.36, v: -9, bob: 14, sway: 0.35 }, { s: 'roket', w: 0.12, sky: 0.22, v: 90, bob: 5, gap: 1.6 },
+        { s: 'astronot', w: 0.075, sky: 0.29, v: -9, bob: 14, sway: 0.35 }, { s: 'roket', w: 0.12, sky: 0.22, v: 90, bob: 5, gap: 1.6 },
         { s: 'kuyruklu', w: 0.13, sky: 0.07, v: 210, bob: 0, tilt: 0.16, gap: 3 }] }
   };
   // kuş karelerinde gaga ucu (iki kare bu noktadan hizalanır): [x, y, genişlik, yükseklik]
@@ -50,8 +52,8 @@
   };
 
   var el = {}, vw = 0, vh = 0, dpr = 1, reduced = false, imgs = {}, shown = ['', ''];
-  var react = null, reactT0 = 0, forceWalkUntil = 0, askedAt = 0, phase = '', lastT = 0;
-  var cat = { x: 0.5, face: 1, dir: 1, slide: false, clock: 0, walkUntil: 0, key: '' };
+  var react = null, reactT0 = 0, askedAt = 0, phase = '', lastT = 0;
+  var cat = { x: 0.5, face: 1, walk: null, clock: 0, key: '' };
   var sky = { cur: null, old: null, t0: 0 };
 
   function img(path) {
@@ -146,7 +148,14 @@
       var m = o.m, im = img('props/' + set.id + '_' + m.s); if (!ready(im)) return;
       var e = stage(o.delay), w = m.w * g.H * (m.sky ? s * 0.95 + 0.1 : 1), dir = (m.v < 0 ? -1 : 1) * o.flipDir;
       var span = (vw + w * 2) * (1 + (m.gap || 0)), travel = wrap(o.x * (vw + w) + t * Math.abs(m.v), span) - w;
-      var x = dir > 0 ? travel : vw - travel, y, rot = (m.tilt || 0) * dir;
+      var x = dir > 0 ? travel : vw - travel, y, rot = (m.tilt || 0) * dir, fade = 1;
+      if (m.xr) {
+        var x0 = g.x + m.xr[0] * g.W, len = Math.min(vw, g.x + m.xr[1] * g.W) - x0;
+        if (len <= w) return;
+        var u = wrap(o.x * len + t * Math.abs(m.v), len * (1 + (m.gap || 0)));
+        if (u > len) return;
+        x = dir > 0 ? x0 + u : x0 + len - u; fade = Math.min(1, u / 40, (len - u) / 40);
+      }
       var step = Math.floor(t * 9) / 9;
       if (m.water) {
         y = g.y + (m.water + o.dy) * g.H + Math.sin(step * 2.1 + o.ph) * (m.bob || 0) + e.off * 40;
@@ -156,8 +165,12 @@
         y = (m.sky + o.dy) * vh + Math.sin(t * 0.9 + o.ph) * (m.bob || 0) - e.off * (vh * 0.4);
         if (m.sway) rot += Math.sin(t * 0.8 + o.ph) * m.sway;
       }
-      c.globalAlpha = e.a;
+      c.globalAlpha = e.a * Math.max(0, fade);
+      c.save();
+      // sudakiler öndeki korkuluğun arkasında kalır
+      if (m.water && cast.front) { c.beginPath(); c.rect(0, 0, vw, g.y + cast.front * g.H); c.clip(); }
       sprite(c, im, x, y, w * e.pop, { flip: dir < 0, rot: rot, bottom: !!m.water });
+      c.restore();
     });
     if (cast.bird) set.birds.forEach(function (b) {
       var e = stage(b.delay);
@@ -219,6 +232,7 @@
     var im = img('cat_' + name);
     // dönüş: kağıt figür kendi ekseninde çevrilir; genişlik hiçbir zaman sıfıra inmez
     var sx = (face < 0 ? -1 : 1) * Math.max(0.34, Math.abs(face)), hop = (1 - Math.abs(face)) * H * 0.05;
+    cv.dataset.anim = name; cv.dataset.dir = face < 0 ? '-1' : '1';
     var key = name + frame + ':' + sx.toFixed(2);
     if (key !== cat.key && ready(im)) {
       var c = el.catCtx;
@@ -245,28 +259,34 @@
     }
     return ['idle', blink(now)];
   }
+  /* Yürüyüş TEK oturumdur: kenara kayma ile dönem geçişi birleşir, aynı anda başlar-biter;
+   * kedi bir kez yürür, bir kez durur. Yön oturum boyunca değişmez. */
   function updateCat(now, dt, w, g) {
     var want = (phase === 'result' && vw >= 1100) ? 0.2 : 0.5;
     if (reduced) {
-      cat.x = want;
+      cat.x = want; cat.walk = null;
       drawCat(react === 'happy' ? 'happy' : react ? 'shrug' : 'idle', react ? 2 : 0, g, vw * cat.x, 1);
       return;
     }
-    var d = want - cat.x;
-    if (!cat.slide && Math.abs(d) > 0.025) cat.slide = true;
-    if (cat.slide) {
-      var step = Math.min(Math.abs(d), dt * Math.min(0.42, 0.12 + Math.abs(d) * 2.2));
-      cat.x += d < 0 ? -step : step;
-      if (Math.abs(want - cat.x) < 0.004) { cat.x = want; cat.slide = false; if (react) reactT0 = now; }
+    var era = w ? Math.max(0, (1 - w.p) * w.dur * 1000) : 0; // süren dönem geçişinin kalanı
+    var o = cat.walk, far = Math.abs(want - cat.x) > 0.025;
+    var retarget = o && (o.x1 !== want || era > o.t0 + o.dur - now + 80);
+    if (retarget || (!o && (far || era > 250))) {
+      var slide = far ? 650 + Math.abs(want - cat.x) * 1800 : 0;
+      var dir = far ? (want < cat.x ? -1 : 1) : (o ? o.dir : (w.dir < 0 ? -1 : 1));
+      var dur = Math.max(slide, era, o && !far ? o.t0 + o.dur - now : 0, 1);
+      o = cat.walk = { t0: now, dur: dur, x0: cat.x, x1: want, dir: dir, flow: !!retarget };
+    }
+    var moving = false;
+    if (o) {
+      var u = Math.min(1, (now - o.t0) / o.dur);
+      // yürürken yeniden hedeflenirse yeniden hızlanma beklemesi olmasın
+      var e = o.flow ? 1 - (1 - u) * (1 - u) : u * u * (3 - 2 * u);
+      cat.x = o.x0 + (o.x1 - o.x0) * e;
+      if (u >= 1) { cat.x = o.x1; cat.walk = null; if (react) reactT0 = now; }
+      else moving = true;
     } else cat.x = want;
-    // yön tek yerden belirlenir: kayma > dönem yürüyüşü > son yürüyüş yönü; dururken sağa bakar
-    if (cat.slide) cat.dir = d < 0 ? -1 : 1;
-    else if (w) cat.dir = w.dir < 0 ? -1 : 1;
-    var wants = cat.slide || !!w || now < forceWalkUntil;
-    if (wants) cat.walkUntil = now + 180; // kısa boşluklarda dur-kalk titremesi olmasın
-    var moving = now < cat.walkUntil;
-    var target = moving ? cat.dir : 1;
-    if (!moving) cat.dir = 1;
+    var target = moving ? o.dir : 1; // dururken sağa bakar
     cat.face += Math.max(-dt * 9, Math.min(dt * 9, target - cat.face));
     if (moving) cat.clock += dt * 10; else cat.clock = 0;
     var pose = catPose(now, moving);
@@ -276,7 +296,7 @@
   function render(now) {
     var s = P.scene.state(), t = reduced ? 20 : now / 1000;
     phase = (doc.body.dataset && doc.body.dataset.phase) || '';
-    var w = s.walk, id = plateId(s.id), g;
+    var w = (s.walk && !s.walk.stroll) ? s.walk : null, id = plateId(s.id), g;
     if (w && !reduced) {
       var p = Math.max(0, Math.min(1, w.p)), e = p * p * (3 - 2 * p);
       var from = plateId(w.from), to = plateId(w.to), dir = w.dir;
@@ -300,7 +320,7 @@
     el.cat.style.display = el.shade.style.display = inGame ? 'block' : 'none';
     var dt = Math.max(0, Math.min(0.05, (now - lastT) / 1000));
     if (inGame) updateCat(now, dt, w, g);
-    else { cat.x = 0.5; cat.face = 1; cat.slide = false; cat.walkUntil = 0; }
+    else { cat.x = 0.5; cat.face = 1; cat.walk = null; }
     lastT = now;
   }
   var last = 0;
@@ -344,11 +364,11 @@
     (function bind(tries) {
       var ev = P.events;
       if (!ev || !ev.on) { if (tries < 60) global.setTimeout(function () { bind(tries + 1); }, 100); return; }
-      ev.on('question:show', function () { react = null; askedAt = global.performance.now(); forceWalkUntil = askedAt + 1500; });
+      ev.on('question:show', function () { react = null; askedAt = global.performance.now(); });
       ev.on('result:show', function (d) {
         var tier = (d && d.tierId) || 'zayif';
         react = (tier === 'tam' || tier === 'cokyakin' || tier === 'yakin') ? 'happy' : 'shrug';
-        reactT0 = global.performance.now(); forceWalkUntil = 0;
+        reactT0 = global.performance.now();
       });
       ev.on('answer:invalid', function () { react = 'shrug'; reactT0 = global.performance.now(); global.setTimeout(function () { if (phase === 'question') react = null; }, 1400); });
       ev.on('menu:show', function () { react = null; });

@@ -479,7 +479,7 @@
   }
 
   function state() {
-    return { id: cur, dir: walk ? walk.dir : walkDir, walk: walk ? { from: walk.fromId, to: walk.toId, dir: walk.dir, p: (now() - walk.t0) / (walk.dur * 1000) } : null };
+    return { id: cur, dir: walk ? walk.dir : walkDir, walk: walk ? { from: walk.fromId, to: walk.toId, dir: walk.dir, p: (now() - walk.t0) / (walk.dur * 1000), dur: walk.dur, stroll: !!walk.stroll } : null };
   }
 
   P.scene = {

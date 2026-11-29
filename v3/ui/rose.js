@@ -95,11 +95,11 @@
 
   /* ---------- kağıt pusula: görsel kadran + vektör ibre, yön etiketleri ve tıklama dilimleri ---------- */
   function createPaper(container) {
-    var R = 150, TAG = 188, wrap = doc.createElement('div');
+    var R = 150, TAG = 172, wrap = doc.createElement('div');
     wrap.className = 'rose rose--paper';
     function xy(r, a) { var p = pol(r, a); return p[0].toFixed(1) + ',' + p[1].toFixed(1); }
     var s = ['<img class="pc-dial" src="assets/paper/pusula.webp" alt="" draggable="false">',
-      '<svg class="pc-svg" viewBox="-236 -214 472 428" role="group" aria-label="Pusula: mod seç">'];
+      '<svg class="pc-svg" viewBox="-216 -194 432 388" role="group" aria-label="Pusula: mod seç">'];
     DIRS.forEach(function (d) {
       var w = d.main ? 24 : 21;
       s.push('<path class="hit" tabindex="0" role="button" data-id="' + d.id + '" aria-label="' + d.name + (d.main ? ' modu' : ' — karma mod') + '" d="M' + xy(34, d.ang - w) + ' L' + xy(R, d.ang - w) + ' A' + R + ' ' + R + ' 0 0 1 ' + xy(R, d.ang + w) + ' L' + xy(34, d.ang + w) + ' A34 34 0 0 0 ' + xy(34, d.ang - w) + 'Z"/>');
@@ -157,9 +157,9 @@
     function fit() {
       var w = container.clientWidth, h = container.clientHeight;
       if (!w || !h) return;
-      var size = Math.max(240, Math.min(w, h * 472 / 428, 680));
+      var size = Math.max(240, Math.min(w, h * 432 / 388, 820));
       wrap.style.width = size + 'px';
-      wrap.style.height = (size * 428 / 472) + 'px';
+      wrap.style.height = (size * 388 / 432) + 'px';
     }
     api.fit = fit;
     global.addEventListener('resize', fit);

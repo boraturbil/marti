@@ -1,25 +1,29 @@
 ﻿# Martı — Devir notu (güncelleme: 2026-11-23, akşam)
 
-## CURRENT STATE — read this first (2026-11-29, end of v3 paper-style work)
-**Branch:** `entegrasyon` (pushed, last code commit `ebe5348`). v3 ("Pusulla") is fully in the paper-cut diorama style. `?bg=pixel` shows the old pixel look (new sounds stay).
+## CURRENT STATE — read this first (2026-11-29, after v3 paper-style round 3)
+**Branch:** `entegrasyon` (pushed). v3 ("Pusulla") is fully in the paper-cut diorama style. `?bg=pixel` shows the old pixel look.
 
 **Run:** preview config `pusulla-v3-b` in `.claude/launch.json` (port 5186). `pusulla-v3` uses 5175; if another session holds it, `serve` silently picks a random port. `v3/index.html` also works from file://.
 
-**Done**
-- Scene: `v3/scenes/diorama.js` (6 plates, per-plate cast `CAST` of clouds/birds/vehicles, exit/enter on theme change, cat A drawn on canvas). The scene cast now swaps together with the plate (`w.p < 0.5`).
-- UI: `v3/paper.css`, paper logo, new paper compass (`ui/rose.js` `createPaper`, `assets/paper/pusula.webp`), answer area as a notebook page with paper-plane "Gönder" ticket.
-- Effects: `v3/ui/paperfx.js` (crumpled-ball question, toss/tear, confetti). `game.js` starts the timer after the intro (~1.35 s).
-- Audio: new ElevenLabs set (22 SFX + 3 music), `v3/tools/gen_audio.js`.
-- Asset tools: `v3/tools/paper/slice.js` (cat frames), `v3/tools/paper/props.js` (3x2 prop sheets + compass).
-- Tests: v2 check 868/868, match 22/22, score 9/9, game_smoke 9/9; `v3/tools/check.js --demo` has 2 known old size errors (video_oyunu pool, total data budget).
+**Map**
+- Scene: `v3/scenes/diorama.js` (6 plates; per-plate `CAST` of clouds/birds/vehicles in plate-measured coordinates; `front` = foreground railing line, water vehicles are clipped above it; `xr` = allowed plate x-range; cat on its own canvas).
+- UI: `v3/paper.css`, paper compass `v3/ui/rose.js` (`createPaper`), effects `v3/ui/paperfx.js`. Audio: `v3/tools/gen_audio.js`. Asset tools: `v3/tools/paper/slice.js`, `props.js`.
 
-**User feedback:** liked the paper style. Asked for: better answer area, a real high-quality compass (not a wheel), cat no longer stuttering/vanishing, per-scene sky/vehicles. All four implemented; the user has NOT tried this second round yet. Cat check: 0 blank/hidden frames in 820 sampled frames (smoothness of turning not judged by the user). The last sky/plate timing fix was not confirmed by a screenshot.
+**Round 3 (user feedback, done)**
+- Boats/ferries no longer float on the bridge/balustrade: water bands measured per plate, vehicles repositioned, resized and clipped behind the railing; gazelle limited to the far right plain.
+- Beige top bar removed: floating paper pieces (menu: calendar leaf, streak ribbon, tilted nav tags; question: luggage-tag mode chip, postage-stamp era tag, dotted route with map pin, brass score medallion). Bottom key bar is still beige (user did not ask about it).
+- Main-menu compass enlarged. Narrow desktop (901–1199 px): smaller nav tags/logo so they do not overlap.
+- Cat extra steps: side slide + era walk are now ONE walk session; in-place walk removed; core's question-time stroll is ignored. Measured at 1280x784: one walk segment per transition, including a forced era walk on the result screen (same time and 500 ms later; forced with `scene.walkTo`, not by typing a real answer).
 
-**Waiting on user:** generate own plates + casts for the missing eras? (~36 themes currently reuse one of 6 plates; most fall back to the Bosphorus, e.g. Tokyo/Dubai still show the Istanbul ferry.)
+**Checked:** screenshots at 1280x784, 1070x656, 375x812 (menu, question, result on mobile; statistics header at 1070x656); 920x656 by element rects only. Tests: v2 check 868/868, match 22/22, score 9/9, game_smoke 9/9; `v3/tools/check.js --demo` has 2 known old size errors (video_oyunu pool, total data budget).
 
-**Not verified:** sounds/music never judged by ear; short viewport / mobile keyboard open; overlay windows (how-to, about, reports) in paper style.
+**User has NOT yet tried round 3** (boats, top pieces, compass size, cat walk).
 
-**Wikipedia pageview job:** `D:\wiki_dumps\process.sh` was running in the background of this session; 8 of 28 files done at note time (all `bad=0`). If the process is gone, check whether `process.sh` skips finished files before restarting it. When all are done: `cd v3; PVWORK=D:/wiki_dumps node tools/harvest/81_dump_pv.js build`, then `node tools/harvest/85_share_emit.js` (preview only, do NOT `--apply`). Earlier API-based preview showed pageviews alone are a bad share proxy for capitals; suggestion: keep AI estimates for the top ~40, use pageviews for the long tail (user has not decided).
+**Waiting on user:** generate own plates + casts for the missing eras? (~36 themes reuse one of 6 plates; most fall back to the Bosphorus, e.g. Tokyo/Dubai still show the Istanbul ferry.)
+
+**Not verified:** sounds/music never judged by ear; mobile keyboard open; overlay windows (how-to, about, reports) in paper style.
+
+**Wikipedia pageview job:** `D:wiki_dumpsprocess.sh` runs in the background of this session; 11 of 28 files done at note time. If the process is gone, check whether `process.sh` skips finished files before restarting it. When all are done: `cd v3; PVWORK=D:/wiki_dumps node tools/harvest/81_dump_pv.js build`, then `node tools/harvest/85_share_emit.js` (preview only, do NOT `--apply`). Earlier preview showed pageviews alone are a bad share proxy for capitals; suggestion: keep AI estimates for the top ~40, use pageviews for the long tail (user has not decided).
 
 ## Ne bu
 Türkçe, piksel sanat "çoğu insanın vereceği cevabı tahmin et" tarayıcı oyunu. Yalnız PC. Saf HTML/CSS/JS,
@@ -63,7 +67,7 @@ klasik script (file:// açılır), harici kütüphane/API yok (tarandı: http/fe
 Opus kontrol/plan (alt ajan) → agy hydrogen/argon uygular (dosya sahipliğine göre en çok 3 paralel işçi) → Opus kontrol. DERS: paralel agy işçileri birbirinin dosyasını yedekten geri yüklememeli; brief'te dosya sahipliği ve "geri yükleme yok" yazılmalı, brief dosyaları benzersiz adlı olmalı.
 
 ## Kim ne yapıyor
-- 2026-11-29 Claude (Emir session), v3 paper style: no one is editing v3 files now; pushed to entegrasyon.
+- 2026-11-29 Claude (Emir session), v3 paper style round 3: finished and pushed to entegrasyon; no one is editing v3 files now.
 - `agy arkaplan` + `entegrasyon`: TAMAM (2026-11-23, dal `agy/arkaplan`). 36 yeni sahne (`v3/scenes/bg_a.js..bg_f.js`) + `PICK_BY_YEAR` (46 yıl sahnesi + `bogaz` = 47 tema), `walker.js` `ROADS` (47 palet), `index.html`, `game.js`/`ui/question.js` isteğe bağlı `scene` alanı, `q_demo.js`/`q_demo2.js` 4 soru `scene` etiketi, `v3/tools/scene_pick_test.js` eklendi.
   - Kontroller: `node --check` PASS, `scene_smoke.js --year-table` 47/47, `scene_pick_test.js` 46/46 PASS, `check.js --demo` 0 HATA, `match_test.js` 19/19, `score_test.js` 8/8, `v2/tools/check.js` 868/868, `shot_scenes.js --all --check` 12/12 sheet OK.
   - Tarayıcı duman testi (Edge headless + yerel HTTP 8123): `?scene=<id>` 36/36, `walkTo(-9000/537/1566/1915/2022)` 5/5, soru→sonuç turu (1988 → `berlin_duvari` / `BERLİN DUVARI`), 375×812 kare, 0 konsol/sayfa hatası.
