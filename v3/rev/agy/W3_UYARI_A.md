@@ -1,0 +1,9 @@
+# W3_UYARI_A — curated wrong-answer lists for questions in v3/data/q_demo.js
+Read COMMON.md. Your ONLY file: NEW v3/data/invalid_a.js (format below). Read v3/data/q_demo.js (questions: id, subject, text, pool, existing "invalid" groups) and the pool file v3/data/pool/<pool>.js of each question (valid answers + aliases) — read only, never edit them.
+For EVERY question in q_demo.js write 40-60 NEW wrong answers that real Turkish players would plausibly type, grouped with a short, friendly, correct Turkish reason (like the existing ones, e.g. “starlink” — "Bu bir yapay uydudur, doğal uydu değildir."). Typical kinds: same-category confusions (sebze vs meyve), the wrong level (city vs country, continent vs country), famous near-misses (Van Gölü for nehir), people/brands/products instead of the asked thing, fictional or historical mix-ups, things outside the question's scope (e.g. Türk kulübü for Avrupa kulübü if the pool excludes them — CHECK the pool first). Each group: 1-8 aliases (lowercase variants and common spellings with and without Turkish characters), one reason sentence (max ~90 chars), NO overlap with the question's valid answers or their aliases (check the pool rows!) and no duplicates of the existing q.invalid aliases. Do not insult; do not invent facts — if unsure, leave it out.
+Format:
+(function(r){ var o = (r.PUSULLA_INVALID = r.PUSULLA_INVALID || {});
+o["<question id>"] = [ { "aliases": ["…","…"], "reason": "…" }, … ];
+…
+})(typeof window !== 'undefined' ? window : globalThis);
+Then check your file loads: node -e "global.window=global;require('./v3/data/invalid_a.js');console.log(Object.keys(PUSULLA_INVALID).length)" (run from the repo root D:martı), and if v3/tools/invalid_test.js exists run node v3/tools/invalid_test.js. Size limit: keep the file under 220 KB.
