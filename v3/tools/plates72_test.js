@@ -66,8 +66,15 @@ plateIds.forEach(function (id) {
   if (c.nClouds && !(c.clouds || []).length) fail(id + ': nClouds>0 ama bulut listesi boş');
   (c.movers || []).forEach(function (m) {
     if (!m.src) fail(id + ': src olmayan mover');
+    else if (m.frames) { ['_a', '_b'].forEach(function (f) { if (!exists('props/' + m.src + f + '.webp')) fail(id + ': mover karesi yok props/' + m.src + f + '.webp'); }); }
     else if (!exists('props/' + m.src + '.webp')) fail(id + ': mover dosyası yok props/' + m.src + '.webp');
-    if (c.plates72 && m.water) fail(id + ': yeni levhada ölçülmemiş su şeridi mover ' + m.src);
+    // yeni levhada su/yol öğesi yalnız ölçülmüş şeritte (MEASURED) ve öndeki korkuluğun üstünde durur
+    if (c.plates72 && m.water) {
+      var ms = D.MEASURED && D.MEASURED[id];
+      if (!ms) fail(id + ': yeni levhada ölçülmemiş su şeridi mover ' + m.src);
+      else if (c.front && !(m.water <= c.front)) fail(id + ': ' + m.src + ' şeridi (' + m.water + ') korkuluğun (' + c.front + ') altında');
+      else if (!(m.water > 0.4 && m.water < pl.f)) fail(id + ': ' + m.src + ' şeridi ayak çizgisinin altında/üstünde şüpheli ' + m.water);
+    }
   });
   if (c.bird) {
     ['A', 'B'].forEach(function (f) { if (!exists('props/' + c.bird.src + f + '.webp')) fail(id + ': kuş karesi yok props/' + c.bird.src + f + '.webp'); });

@@ -111,10 +111,71 @@
   /* Yeni 60 levha: plates72 kadrosundan yalnız gök şeritleri (sky_far/sky/sky_low), bulut ve kuş.
    * Su/yol (water/mid) şeritleri levha üzerinde henüz ölçülmedi: sandal karada yüzmesin diye atlanır.
    * missing:true (sprite'ı olmayan) öğeler atlanır; yeni görsel üretilmez. */
+  /* Ortak hareketli kütüphanesi (assets/paper/props/lib/, tools/paper/lib_sprites.js ile kodla çizilmiş kesme kağıt).
+   * frames: 2 kare (<ad>_a / <ad>_b), flap: kare değişimi / sn. kind:'cloud' bulut şeridine girer. */
+  var LIB = {
+    kirlangic: { src: 'lib/kirlangic', frames: 2, flap: 7, w: 0.034, v: 48, bob: 5 },
+    yarasa: { src: 'lib/yarasa', frames: 2, flap: 8, w: 0.03, v: 30, bob: 6 },
+    kelebek: { src: 'lib/kelebek', frames: 2, flap: 6, w: 0.02, v: 12, bob: 9, sway: 0.18 },
+    balon: { src: 'lib/balon', w: 0.045, v: 4, bob: 6, sway: 0.03 },
+    kagit_ucak: { src: 'lib/kagit_ucak', w: 0.04, v: 24, bob: 8, sway: 0.1 },
+    fener: { src: 'lib/fener', w: 0.024, v: 5, bob: 8, sway: 0.08 },
+    pervaneli: { src: 'lib/pervaneli', w: 0.07, v: 46, bob: 4, gap: 1.2 },
+    bulut_ince: { src: 'lib/bulut_ince', kind: 'cloud' }
+  };
+  // su / yol öğeleri: kütüphane + eski levhaların ölçülü prop'ları (parametreler eski kadrodan)
+  var GROUND = {
+    yelkenli: { src: 'lib/yelkenli', w: 0.075, v: 6, bob: 0.7 }, kargo_gemisi: { src: 'lib/kargo_gemisi', w: 0.15, v: -5, bob: 0.4 },
+    otobus: { src: 'lib/otobus', w: 0.12, v: 26, bob: 0, gap: 0.8 }, araba: { src: 'lib/araba', w: 0.08, v: -38, bob: 0, gap: 1.1 },
+    tren: { src: 'lib/tren', w: 0.18, v: 40, bob: 0, gap: 1 },
+    vapur: { src: 'bogaz_vapur', w: 0.068, v: 10, bob: 0.6 }, balikci: { src: 'bogaz_balikci', w: 0.042, v: -4, bob: 0.7 },
+    kayik: { src: 'misir_kayik', w: 0.07, v: -6, bob: 0.6 }, buharli_gemi: { src: 'sanayi_buharli_gemi', w: 0.068, v: -11, bob: 0.5 },
+    tramvay: { src: 'stadyum_tramvay', w: 0.12, v: 30, bob: 0, gap: 0.6 }, sandal: { src: 'milli_park_sandal', w: 0.06, v: 6, bob: 0.8 },
+    ceylan: { src: 'gobeklitepe_ceylan', w: 0.026, v: 30, hop: 6, gap: 1.5 }
+  };
+  /* Yeni levhalarda ÖLÇÜLMÜŞ su/yol şeritleri (levha yüksekliğine oran; 2026-11-29, ızgaralı kontak sayfasından):
+   * lane: teknenin/aracın alt çizgisi, front: öndeki korkuluğun üstü (bunun altı kırpılır), xr: izinli yatay aralık,
+   * sc: boy çarpanı (uzak/küçük şeritler). Su/yol şeridi olmayan levhalar (bina önü, çit, çöl) burada yok: yalnız gök. */
+  var MEASURED = {
+    liman: { lane: 0.555, front: 0.565, xr: [0, 0.8], m: ['yelkenli', 'kargo_gemisi', 'balikci'] },
+    londra_nehri: { lane: 0.545, front: 0.565, m: ['buharli_gemi', 'yelkenli'] },
+    amazon: { lane: 0.54, front: 0.553, m: ['kayik'] },
+    tropik_ada: { lane: 0.53, front: 0.558, xr: [0.2, 1], m: ['yelkenli', 'kayik'] },
+    fiyort_teknoloji: { lane: 0.55, front: 0.568, m: ['yelkenli', 'kargo_gemisi'] },
+    amsterdam_kanal: { lane: 0.55, front: 0.575, m: ['kayik'] },
+    carsi_bulvari: { lane: 0.565, front: 0.575, m: ['otobus'] },
+    hongkong_finans: { lane: 0.555, front: 0.572, m: ['kargo_gemisi', 'balikci'] },
+    derbi_stadyum: { lane: 0.522, front: 0.527, sc: 0.8, m: ['vapur'] },
+    monaco: { lane: 0.54, front: 0.553, m: ['yelkenli'] },
+    sahil_spor: { lane: 0.455, front: 0.465, xr: [0.25, 0.66], sc: 0.55, m: ['yelkenli'] },
+    buenos_aires: { lane: 0.545, front: 0.556, m: ['balikci', 'vapur'] },
+    song_cin: { lane: 0.55, front: 0.572, m: ['kayik'] },
+    bm_meydani: { lane: 0.535, front: 0.552, m: ['kargo_gemisi'] },
+    lozan_1923: { lane: 0.545, front: 0.562, xr: [0.38, 0.67], m: ['buharli_gemi'] },
+    selimiye_edirne: { lane: 0.54, front: 0.553, m: ['kayik'] },
+    pastane_sokagi: { lane: 0.588, front: 0.596, m: ['tramvay'] },
+    paris_bulvar: { lane: 0.58, front: 0.59, m: ['otobus', 'araba'] },
+    otomobil_kenti: { lane: 0.588, front: 0.592, m: ['araba'] },
+    yesilcam: { lane: 0.598, front: 0.612, m: ['tramvay'] },
+    ankara: { lane: 0.525, xr: [0.37, 0.72], sc: 0.6, m: ['sandal'] },
+    savan: { lane: 0.552, front: 0.566, m: ['ceylan'] }
+  };
+  /* Ön plan parçaları (kedinin ÖNÜNDE, ekran kenarına yaslı; levha72 manifest fg alanı). Konum ekran oranı:
+   * x,y bağlantı noktası, w genişlik (vw) ya da h yükseklik (vh), ax/ay görselin bağlantı noktası, sw sallanma (derece). */
+  var FG = {
+    flama: [{ x: 0.24, y: 0, w: 0.5, ax: 0.5, ay: 0, sw: 1.2 }, { x: 0.76, y: 0, w: 0.5, ax: 0.5, ay: 0, sw: 1.2, flip: true }],
+    cim_tutam: [{ x: 0, y: 1, w: 0.15, ax: 0, ay: 1, sw: 2.5 }, { x: 1, y: 1, w: 0.13, ax: 1, ay: 1, sw: 2.5, flip: true }],
+    dal_sol: [{ x: 0, y: 0.07, w: 0.22, ax: 0, ay: 0, sw: 1.6 }],
+    perde: [{ x: 0, y: 0, w: 0.09, h: 1, ax: 0, ay: 0, sw: 0.4 }, { x: 1, y: 0, w: 0.09, h: 1, ax: 1, ay: 0, sw: 0.4, flip: true }],
+    sarmasik: [{ x: 1, y: 0.05, h: 0.75, ax: 1, ay: 0, sw: 1, flip: true }],
+    kaya_kenar: [{ x: 0, y: 1, w: 0.18, ax: 0, ay: 1, sw: 0 }, { x: 1, y: 1, w: 0.14, ax: 1, ay: 1, sw: 0, flip: true }]
+  };
+  function fgOf(id) { var c = P72.CAST && P72.CAST[id]; return (c && FG[c.fg]) ? c.fg : null; }
   function adaptCast(id, c) {
     var d = PLATES[id], interior = d.layout === 'interior', night = d.tod === 'night';
     var out = { clouds: [], nClouds: 0, bird: null, stars: !!c.stars, movers: [], particles: (c.particles || []).slice(), plates72: true };
     (c.movers || []).forEach(function (m) {
+      if (m && m.missing && LIB[m.lib]) m = Object.assign({ lane: m.lane }, LIB[m.lib], { missing: false, kind: LIB[m.lib].kind || 'mover' });
       if (!m || m.missing || !m.src) return;
       if (m.kind === 'cloud') { if (!interior && out.clouds.indexOf(m.src) < 0) out.clouds.push(m.src); return; }
       if (m.kind === 'bird') {
@@ -123,9 +184,21 @@
       }
       if (m.lane !== 'sky' && m.lane !== 'sky_far' && m.lane !== 'sky_low') return;
       var far = m.lane === 'sky_far';
-      out.movers.push({ src: m.src, w: (m.w || 0.08) * (far ? 0.8 : 1), sky: m.sky != null ? m.sky : 0.2, v: (m.v || 10) * (far ? 0.6 : 1),
-        bob: m.bob != null ? m.bob : 5, sway: m.sway, gap: m.gap, tilt: m.tilt, lane: m.lane, alpha: far ? 0.8 : 1 });
+      var near = m.lane === 'sky_low';
+      out.movers.push({ src: m.src, w: (m.w || 0.08) * (far ? 0.8 : 1), sky: m.sky != null ? m.sky : (far ? 0.12 : near ? 0.3 : 0.2), v: (m.v || 10) * (far ? 0.6 : 1),
+        bob: m.bob != null ? m.bob : 5, sway: m.sway, gap: m.gap, tilt: m.tilt, lane: m.lane, alpha: far ? 0.8 : 1, frames: m.frames, flap: m.flap });
     });
+    var ms = MEASURED[id];
+    if (ms) {
+      if (ms.front) out.front = ms.front;
+      ms.m.forEach(function (name, i) {
+        var gd = GROUND[name]; if (!gd) return;
+        // aynı şeritteki ikinci öğe biraz uzakta (yukarıda), küçük ve yavaş: derinlik + üst üste binmez
+        var k = (ms.sc || 1) * (i ? 0.86 : 1);
+        out.movers.push({ src: gd.src, w: gd.w * k, water: ms.lane - i * 0.006, v: gd.v * (i ? 0.8 : 1) * (i % 2 ? -1 : 1), bob: gd.bob, hop: gd.hop, gap: gd.gap,
+          xr: ms.xr, ground: true });
+      });
+    }
     out.nClouds = interior ? 0 : (c.nClouds || 0);
     if (out.nClouds && !out.clouds.length) out.clouds = ['bogaz_bulut1', 'bogaz_bulut2'];
     if (out.nClouds > 2 && out.clouds.length === 1) out.clouds.push(out.clouds[0] === 'bogaz_bulut1' ? 'bogaz_bulut2' : 'bogaz_bulut1');
@@ -229,7 +302,7 @@
   }
   function updateDrift(t) {
     if (reduced) { DR.dx = 0; DR.k = 1; return; }
-    DR.dx = Math.sin(t / 56 * 2 * Math.PI + 1.3) * 0.005 * vw;
+    DR.dx = Math.sin(t / 56 * 2 * Math.PI + 1.3) * 0.008 * vw; // derinlik farkı: gök 0.45-1.1, kedi ve ön plan 1
     DR.k = 1.012 + 0.012 * Math.sin(t / 64 * 2 * Math.PI + 0.4);
   }
   function place(i, id, dx) {
@@ -301,7 +374,7 @@
     });
     // görselleri önden yükle
     set.clouds.forEach(function (c) { img('props/' + c.s); });
-    set.movers.forEach(function (o) { img('props/' + o.m.src); });
+    set.movers.forEach(function (o) { if (o.m.frames) { img('props/' + o.m.src + '_a'); img('props/' + o.m.src + '_b'); } else img('props/' + o.m.src); });
     if (cast.bird) { img('props/' + cast.bird.src + 'A'); img('props/' + cast.bird.src + 'B'); }
     return set;
   }
@@ -379,10 +452,11 @@
     set.movers.forEach(function (o) {
       var m = o.m;
       if (m.water) return;
-      var im = img('props/' + m.src); if (!ready(im)) return;
+      // iki kareli (kanat çırpan) öğeler: kare, öğenin kendi evresiyle değişir
+      var im = img('props/' + m.src + (m.frames ? ((Math.floor(t * (m.flap || 6) + o.ph * 3) % 2) ? '_b' : '_a') : '')); if (!ready(im)) return;
       var e = stage(o.delay), w = m.w * g.H * (s * 0.95 + 0.1), dir = (m.v < 0 ? -1 : 1) * o.flipDir;
       var span = (vw + w * 2) * (1 + (m.gap || 0)), travel = wrap(o.x * (vw + w) + t * Math.abs(m.v), span) - w;
-      var x = (dir > 0 ? travel : vw - travel) + DR.dx * (m.lane === 'sky_far' ? 0.6 : 0.9);
+      var x = (dir > 0 ? travel : vw - travel) + DR.dx * (m.lane === 'sky_far' ? 0.45 : m.lane === 'sky_low' ? 1.1 : 0.8);
       var bob = Math.min(m.bob || 0, 6);
       var y = (o.laneY != null ? o.laneY : (m.sky + o.dy)) * vh + Math.sin(t * 0.9 + o.ph) * bob - e.off * (vh * 0.4);
       var rot = (m.tilt || 0) * dir;
@@ -443,6 +517,8 @@
     });
 
     // Su ve yol araçları: derinlik sırasıyla (uzaktan yakına) çizilir, korkuluk/rıhtım/köprü sınırında kırpılır.
+    // Soru kartının arkasına girenler ve birbirine değenler söner (asla üst üste binmez).
+    var placedLow = [];
     set.movers.forEach(function (o) {
       var m = o.m;
       if (!m.water) return;
@@ -464,6 +540,12 @@
       var y = g.y + (m.water + o.dy) * g.H + Math.sin(step * 2.1 + o.ph) * (m.bob || 0) + e.off * 40;
       if (m.hop) { var j = (t * 1.5 + o.ph) % 1; y -= Math.sin(j * Math.PI) * m.hop; rot += (j - 0.5) * 0.22 * dir; }
       else rot += Math.sin(step * 1.5 + o.ph) * 0.012;
+      var ih = w * e.pop * (im.height || im.naturalHeight) / (im.width || im.naturalWidth);
+      var lbox = { l: x - w * e.pop / 2, r: x + w * e.pop / 2, t: y - ih, b: y };
+      // kart testi yalnız gövdeyle (alt %40): yelken/baca ucu kartın arkasında kalabilir, kart her zaman önde
+      fade *= cardFade({ l: lbox.l, r: lbox.r, t: y - ih * 0.4, b: y }) * boxFade(lbox, placedLow);
+      if (e.a * fade <= 0.01) return;
+      placedLow.push(lbox);
       c.globalAlpha = e.a * Math.max(0, fade) * (m.alpha || 1);
       c.save();
       if (cast.front || m.xr) {
@@ -672,7 +754,46 @@
     var dt = Math.max(0, Math.min(0.05, (now - lastT) / 1000));
     if (inGame) updateCat(now, dt, w, g, want, dir);
     else { cat.x = 0.5; cat.face = 1; cat.walk = null; }
+    drawFg(vis.id, t, curDx || 0);
     lastT = now;
+  }
+  /* ön plan: levha değişince yeniden kurulur; her karede yalnız transform/opaklık güncellenir */
+  var fgState = { id: null, kind: null, nodes: [] };
+  function drawFg(id, t, dx) {
+    var kind = fgOf(id);
+    if (fgState.id !== id) {
+      fgState.nodes.forEach(function (n) { if (n.el.parentNode) n.el.parentNode.removeChild(n.el); });
+      fgState = { id: id, kind: kind, nodes: [] };
+      if (kind) FG[kind].forEach(function (sp, i) {
+        var im = doc.createElement('img'); im.className = 'dio-fg'; im.alt = ''; im.decoding = 'async';
+        im.src = DIR + 'props/lib/fg_' + kind + '.webp';
+        el.root.appendChild(im);
+        fgState.nodes.push({ el: im, sp: sp, ph: i * 1.7 + hash(id) % 7 });
+      });
+    }
+    var shown0 = phase === 'question' || phase === 'result' || phase === 'menu' || phase === 'summary';
+    fgState.nodes.forEach(function (n) {
+      var im = n.el, sp = n.sp;
+      if (!(im.naturalWidth > 0)) { im.style.opacity = '0'; return; }
+      var w0 = sp.w ? sp.w * vw : sp.h * vh * im.naturalWidth / im.naturalHeight;
+      w0 = Math.min(w0, vw * 0.62);
+      // perde gibi parçalar (w ve h birlikte) boyca gerilir; diğerleri oranını korur
+      var h0 = (sp.w && sp.h) ? sp.h * vh : w0 * im.naturalHeight / im.naturalWidth;
+      // soru kartına değmesin: değiyorsa parça köşesine doğru küçülür (en az %40), olmazsa söner
+      var k = 1, x, y, w, h, op = 0;
+      for (; k >= 0.4; k -= 0.05) {
+        w = w0 * k; h = (sp.w && sp.h) ? h0 : h0 * k;
+        x = sp.x * vw - sp.ax * w + DR.dx * 1.4 + dx * 1.2; y = sp.y * vh - sp.ay * h;
+        op = shown0 ? cardFade({ l: x, r: x + w, t: y, b: y + h }) : 0;
+        if (op > 0.98 || !shown0) break;
+      }
+      var rot = reduced ? 0 : Math.sin(t * 0.7 + n.ph) * (sp.sw || 0);
+      im.style.height = h + 'px';
+      im.style.width = w + 'px';
+      im.style.transformOrigin = (sp.flip ? 50 : sp.ax * 100) + '% ' + (sp.ay * 100) + '%'; // aynalanan parça yerinde kalsın diye ortadan çevrilir
+      im.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0) rotate(' + rot.toFixed(2) + 'deg)' + (sp.flip ? ' scaleX(-1)' : '');
+      im.style.opacity = String(op);
+    });
   }
   var last = 0;
   function loop(now) {
@@ -727,7 +848,7 @@
     })(0);
   };
   P.scene.prefetch = function (theme) { if (theme && hasPlate(theme)) { img('bg_' + plateId(theme)); trimPlates(); } };
-  P.scene.diorama = { plateId: plateId, hasPlate: hasPlate, ALIAS: ALIAS, PLATES: PLATES, CAST: CAST,
+  P.scene.diorama = { plateId: plateId, hasPlate: hasPlate, ALIAS: ALIAS, PLATES: PLATES, CAST: CAST, MEASURED: MEASURED, LIB: LIB,
     visible: function () { return { id: vis.id, from: vis.from }; },
     render: function () { render(global.performance.now()); } };
 })(typeof window !== 'undefined' ? window : globalThis);
