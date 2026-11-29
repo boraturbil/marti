@@ -213,7 +213,7 @@
     DAILY_PER_MODE: 3,
     DAILY_ROUTE: ['yaygin', 'gundem', 'yeni', 'kesif', 'nadir', 'antika', 'eski', 'klasik'],
     COMBO_MODES: ['klasik', 'gundem', 'antika', 'kesif'],
-    SKIP_AFTER: 10,
+    SKIP_AFTER: 5,
     WARN: 5,
     EPOCH: '2026-12-01', // §8.2-S5
     STORAGE_KEY: 'pusulla.v3',

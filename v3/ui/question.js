@@ -578,7 +578,7 @@
         els.fill.style.transform = 'scaleX(' + (left / d.total).toFixed(4) + ')';
         els.secs.textContent = String(Math.ceil(left));
         els.timer.classList.toggle('warn', left <= cfgNum('WARN', 5));
-        if (d.total - left >= cfgNum('SKIP_AFTER', 10)) openPass();
+        if (d.total - left >= cfgNum('SKIP_AFTER', 5)) openPass();
       },
       'answer:invalid': function (d) {
         d = d || {};
