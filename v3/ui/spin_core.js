@@ -36,7 +36,7 @@
     var MILES = opt.milestones || [5, 10, 20, 30, 50, 100];
     var ENGAGE_DEG = opt.engageDeg != null ? opt.engageDeg : 30;
     var ENGAGE_PX = opt.engagePx != null ? opt.engagePx : 6;
-    var REVERSE_DEG = opt.reverseDeg != null ? opt.reverseDeg : 140; // affedici: kısa geri dönüşler turu bozmaz
+    var REVERSE_DEG = opt.reverseDeg != null ? opt.reverseDeg : 90; // orta: küçük geri dönüşler bozmaz, belirgin yön değişimi sıfırlar
     var HOVER_TURNS = opt.hoverTurns != null ? opt.hoverTurns : 0; // 0: imleç turu oyunu BAŞLATMAZ (yalnız minigame: sayaç+efekt+ses)
     var HOVER_WINDOW = opt.hoverWindowMs || 12000;
 
@@ -45,7 +45,7 @@
     var x0 = 0, y0 = 0, prevA = null, gest = 0, net = 0, maxTurns = 0, lastDir = 0, rev = 0;
     var lastT = null, lastSeg = segIndex(0), ms = {}, recordDone = false;
     // imleç turu (hover): basılı tuş yok, daire çizen imleç
-    var hovering = false, launched = false, hvA = null, hvR = 0, hvStart = 0, hvPend = 0;
+    var hovering = false, launched = false, hvDev = 0, hvR0 = 0, hvA = null, hvR = 0, hvStart = 0, hvPend = 0;
     var hvX = 0, hvY = 0, hvHead = null, hvHd = 0;
     var HOVER_START_DEG = 30;
 
@@ -125,11 +125,17 @@
         if (Math.sqrt(hsx * hsx + hsy * hsy) >= 2) { var hdr = Math.atan2(hsy, hsx); if (hvHead !== null) hvHd += angDelta(hvHead, hdr) * D; hvHead = hdr; }
         if (hvA === null) { hvA = a; hvR = r; hvHead = null; hvHd = 0; return out; }
         // daire kontrolü: yarıçap %25'ten fazla oynarsa bu düz bir çizgi, tur sayma
-        if (Math.abs(r - hvR) > 0.5 * hvR) {
-          if (hovering) { hvA = a; hvR = 0.5 * hvR + 0.5 * r; return out; } // dönüş sürerken sapma: bozma, sadece atla
+        var hvRef = hovering ? hvR0 : hvR;
+        if (Math.abs(r - hvRef) > (hovering ? 0.6 : 0.5) * hvRef) {
+          if (hovering) {
+            hvA = a; hvR = 0.5 * hvR + 0.5 * r;
+            if (++hvDev > 30) { hovering = false; hvA = null; hvDev = 0; resetRun(); out.push({ type: 'hreset' }); } // uzun süre daire dışı: bitti
+            return out;
+          }
           hvA = a; hvR = r; hvPend = 0; hvHead = null; hvHd = 0;
           return out;
         }
+        hvDev = 0;
         hvR = 0.8 * hvR + 0.2 * r;
         var dd = angDelta(hvA, a) * D;
         hvA = a;
@@ -141,7 +147,7 @@
           if (Math.abs(hvPend) < HOVER_START_DEG || Math.abs(hvHd) < 0.5 * Math.abs(hvPend)) return out;
           hvHd = 0;
           dd = hvPend; hvPend = 0;
-          hovering = true; hvStart = tMs;
+          hovering = true; hvStart = tMs; hvR0 = hvR;
         }
         if (HOVER_TURNS > 0 && hvStart && tMs - hvStart > HOVER_WINDOW) { resetRun(); hvStart = tMs; }
         applySpin(dd, out);

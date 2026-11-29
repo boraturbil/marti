@@ -9,13 +9,13 @@
   if (!ui || !P.paper || !P.spinCore) return;
 
   var KEY = 'pusulla.v3.spin', SESSION_END_MS = 4000, SETTLE_MS = 380, REC_MS = 1200, MOBILE = '(max-width: 640px)';
-  var HOVER_IDLE_MS = 3200, LAUNCH_DELAY_MS = 350, OYNA_MS = 1300, OYNA_DELAY_MS = 300;
+  var HOVER_IDLE_MS = 1800, LAUNCH_DELAY_MS = 350, OYNA_MS = 1300, OYNA_DELAY_MS = 300;
   var core = null, rose = null, wrap = null, hud = null, nEl = null, sEl = null, rEl = null;
   var drag = null, mode = 'idle', raf = 0, lastFrame = 0;
   var sessionT = 0, pulseT = 0, stampT = 0, suppressT = 0, recUntil = 0, speedAt = 0, rpmShown = 0;
   var suppress = false, lastAng = undefined;
   var settleFrom = 0, settleTo = 0, settleT0 = 0;
-  var hoverIdleT = 0, launchT = 0, pendingId = null, hvShown = 0, hvTarget = 0, hvFrom = null, hvV = 0;
+  var hoverIdleT = 0, launchT = 0, pendingId = null, hvShown = 0, hvTarget = 0, hvFrom = null, hvV = 0, hvIdleSpin = 0;
   var oynaBusy = false, oynaT = 0, oynaGo = null, oynaFrom = 0, oynaTo = 0, oynaT0 = 0, lastSegO = 0;
   var activeFn = null, launchFn = null;
   var lastText = {};
@@ -231,15 +231,18 @@
       mode = 'hover';
       global.clearTimeout(sessionT); sessionT = 0;
       rose.spinBegin();
-      hvShown = 0; hvTarget = 0; hvV = 0; lastFrame = 0;
+      hvShown = 0; hvTarget = 0; hvV = 0; hvIdleSpin = 0; lastFrame = 0;
     }
     var reset = false;
     for (var i = 0; i < evs.length; i++) if (evs[i].type === 'hreset') reset = true;
     handle(evs);
     if (reset && mode === 'hover') { endHover(); return; }
     if (mode === 'hover') {
-      global.clearTimeout(hoverIdleT);
-      hoverIdleT = global.setTimeout(endHover, HOVER_IDLE_MS);
+      if (Math.abs(core.spin - hvIdleSpin) >= 3) { // sayaç yalnızca iğne gerçekten ilerlerse beklemeyi tazeler
+        hvIdleSpin = core.spin;
+        global.clearTimeout(hoverIdleT);
+        hoverIdleT = global.setTimeout(endHover, HOVER_IDLE_MS);
+      } else if (!hoverIdleT) hoverIdleT = global.setTimeout(endHover, HOVER_IDLE_MS);
       hvTarget = core.spin; // iğne hedefe akıcı yaklaşır (tick)
       kick();
     }
