@@ -8,7 +8,7 @@
   var U = ui.util, h = U.h, doc = global.document;
 
   var back = null, win = null, openName = null, returnTo = null, asOf = null, sessionReports = 0;
-  var FALLBACK_ATTR = 'Soru adayları Vikiveri (CC0), Vikipedi (CC BY-SA 4.0) ve GeoNames (CC BY 4.0) verilerinden derlenmiştir. Paylar yapay zekâ tahminidir.';
+  var FALLBACK_ATTR = 'Soru adayları Vikiveri (CC0), Vikipedi (CC BY-SA 4.0) ve GeoNames (CC BY 4.0) verilerinden derlenmiştir. KARMA modunda soru puanı 0–100 arası sürekli yüzdeliktir (en iyi cevap 100, en kötü 0). Paylar yapay zekâ tahminidir.';
   var KIND = { none: 'havuzda yok', fuzzy: 'yanlış eşleşme şüphesi', wrong: 'yanlış eşleşti' };
 
   function metaAttribution() {
