@@ -99,10 +99,13 @@ body.paper .pu-scene { display: none; }
 .paper .mode-goal { font: 600 11.5px/1.2 var(--font-body); color: var(--muted); white-space: normal; overflow-wrap: anywhere; }
 .paper .daily-tag { background: var(--accent); color: var(--ink); border-radius: 4px; box-shadow: none; }
 .paper .pips { position: relative; gap: 16px; margin-top: 4px; padding: 7px 20px; background: var(--grain), #f8ecd2; border-radius: 22px 18px 24px 17px; box-shadow: 0 3px 0 #bfa274, 0 7px 10px rgba(30, 8, 46, .35); }
-.paper .pips::before { content: ""; position: absolute; left: 26px; right: 26px; top: 50%; border-top: 3px dotted #a8864f; }
-.paper .pip { position: relative; width: 15px; height: 15px; border: 3px solid #fff8e8; border-radius: 50%; background: #cdb188; box-shadow: 0 1px 3px rgba(30, 8, 46, .45); }
-.paper .pip.done { border-color: #fff8e8; }
-.paper .pip.now { border-color: #fff8e8; background: var(--red); border-radius: 50% 50% 50% 2px; rotate: -45deg; scale: 1.45; translate: 0 -3px; box-shadow: -2px 3px 4px rgba(30, 8, 46, .5); animation: pu-pin 1.6s ease-in-out infinite; }
+.paper .pips::before { content: none; }
+.paper .pips { --tier-tam: #dca62b; --tier-cokyakin: #6f9a3c; --tier-yakin: #3f7f96; --tier-uzak: #d2793f; --tier-zayif: #b54848; --tier-pas: #b3a593; --tier-sure: #b3a593; gap: 7px; padding: 7px 12px; }
+.paper .pip { position: relative; width: 34px; height: 30px; border-radius: 5px; background: #e6d8bb; display: grid; place-items: center; color: #fff; font: 800 17px/1 var(--font-display); box-shadow: inset 0 2px 0 rgba(60, 40, 20, .12); }
+.paper .pip.done { box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .2), 0 2px 0 rgba(60, 40, 20, .3); text-shadow: 0 1px 0 rgba(0, 0, 0, .25); }
+.paper .pip.done[style*='--tier-pas'], .paper .pip.done[style*='--tier-sure'] { color: #3b2d4a; text-shadow: none; }
+.paper .pip.now { background: #f3e8d0; outline: 3px dashed #3b2d4a; outline-offset: 2px; animation: pu-pipbob 1s steps(2, end) infinite; }
+@keyframes pu-pipbob { 50% { transform: translateY(-2px); } }
 @keyframes pu-pin { 0%, 100% { translate: 0 -3px; } 50% { translate: 0 -6px; } }
 .paper .qstats {
   position: relative; z-index: 1; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
@@ -148,8 +151,7 @@ body.paper .pu-scene { display: none; }
   .paper .modechip b { font-size: 13px; }
   .paper .mode-goal { font-size: 10.5px; line-height: 1.15; }
   .paper .pips { gap: 8px; padding: 6px 12px; }
-  .paper .pips::before { left: 16px; right: 16px; }
-  .paper .pip { width: 12px; height: 12px; border-width: 2px; }
+  .paper .pip { width: 26px; height: 24px; font-size: 14px; }
   .paper .qstats { min-width: 72px; padding: 6px 13px 7px; rotate: 1deg; }
   .paper .qstats .over { display: block; font-size: 10px; }
   .paper .qstats b { font-size: 36px; }
