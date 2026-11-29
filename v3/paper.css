@@ -277,7 +277,7 @@ body.paper .pu-scene { display: none; }
 /* ---------- soru ekranı: üç bant (kart üstte, yol ve kedi ortada, cevap altta) ---------- */
 @keyframes pu-score { 0% { color: var(--on-accent-hi); transform: scale(1.24); } 55% { transform: scale(.96); } 100% { color: #fff8e8; transform: none; } }
 
-.paper .qmain[data-sub="input"], .paper .qmain[data-sub="confirm"] { justify-content: flex-start; padding-top: clamp(22px, 3.6vh, 44px); padding-bottom: 0; }
+.paper .qmain[data-sub="input"], .paper .qmain[data-sub="confirm"] { justify-content: flex-start; padding-top: clamp(8px, 1.1vh, 14px); padding-bottom: 0; }
 .qpin { display: none; }
 .paper .qbody, .paper .qmain.res-compact[data-sub="result"] .qbody {
   isolation: isolate; background: none; border: 0; box-shadow: none; overflow: visible;
@@ -480,7 +480,7 @@ body.paper .pu-scene { display: none; }
 
 /* ---------- dar ve kısa ekran ---------- */
 @media (max-height: 760px) {
-  .paper .qmain[data-sub="input"], .paper .qmain[data-sub="confirm"] { padding-top: 22px; }
+  .paper .qmain[data-sub="input"], .paper .qmain[data-sub="confirm"] { padding-top: 8px; }
   .paper .qmain[data-sub="input"] .qbody, .paper .qmain[data-sub="confirm"] .qbody { padding-top: var(--s4); padding-bottom: var(--s3); }
   .paper .q-line { font-size: 28px; }
   .paper .q-line.q-l { font-size: 24px; }
@@ -559,6 +559,15 @@ body.paper .pu-scene { display: none; }
   .paper .sum.day-sum, .paper .sum.mode-board { zoom: 1.5; }
 }
 /* soru kartı (yazma sırasında) + cevap bölümü (qdock) */
-@media (min-width: 1280px) and (min-height: 700px) { .paper .qmain:not([data-sub="result"]) .qbody, .paper .qdock { zoom: 1.12; } }
-@media (min-width: 1600px) and (min-height: 900px) { .paper .qmain:not([data-sub="result"]) .qbody, .paper .qdock { zoom: 1.25; } }
-@media (min-width: 2200px) and (min-height: 1200px) { .paper .qmain:not([data-sub="result"]) .qbody, .paper .qdock { zoom: 1.4; } }
+@media (min-width: 1280px) and (min-height: 700px) {
+  .paper .qdock { zoom: 1.12; }
+  .paper .qmain:not([data-sub="result"]) .qbody { zoom: 1.26; }
+}
+@media (min-width: 1600px) and (min-height: 900px) {
+  .paper .qdock { zoom: 1.25; }
+  .paper .qmain:not([data-sub="result"]) .qbody { zoom: 1.4; }
+}
+@media (min-width: 2200px) and (min-height: 1200px) {
+  .paper .qdock { zoom: 1.4; }
+  .paper .qmain:not([data-sub="result"]) .qbody { zoom: 1.56; }
+}

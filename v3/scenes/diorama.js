@@ -58,32 +58,32 @@
  * Sudaki/yerdeki öğeler levha üzerinde ÖLÇÜLMÜŞ şeritlerde durur (water = teknenin alt çizgisi).
  * front: öndeki korkuluk/rıhtımın üst çizgisi; sudaki hiçbir şey bunun altına çizilmez. xr: levha genişliğinde izinli aralık. */
   var CAST = {
-    bogaz: { clouds: ['bulut1', 'bulut2'], nClouds: 5, bird: { n: 4, w: 0.03, y: 0.24, v: 34, flap: 3.2 }, front: 0.5545,
-      movers: [{ s: 'vapur', w: 0.1, water: 0.5515, v: 11, bob: 0.8 }, { s: 'balikci', w: 0.048, water: 0.537, v: -4, bob: 1 }] },
+    bogaz: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 4, w: 0.03, y: 0.24, v: 34, flap: 3.2 }, front: 0.538,
+      movers: [{ s: 'balikci', w: 0.042, water: 0.522, v: -4, bob: 0.7 }, { s: 'vapur', w: 0.072, water: 0.535, v: 11, bob: 0.6 }] },
     gobeklitepe: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 3, w: 0.05, y: 0.22, v: 24, flap: 1.7 },
       movers: [{ s: 'suru', w: 0.13, sky: 0.13, v: 15, bob: 5 }, { s: 'ceylan', w: 0.026, water: 0.452, v: 30, hop: 6, gap: 1.5, xr: [0.69, 0.97] }],
       smoke: { x: 0.737, y: 0.485 } },
-    misir: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 3, w: 0.048, y: 0.2, v: 28, flap: 2 }, front: 0.5885,
-      movers: [{ s: 'felucca', w: 0.07, water: 0.562, v: 9, bob: 1 }, { s: 'kayik', w: 0.098, water: 0.583, v: -6, bob: 0.8 }], water: 0.55 },
-    roma: { clouds: ['bulut1', 'bulut2'], nClouds: 5, bird: { n: 4, w: 0.038, y: 0.24, v: 30, flap: 3 },
-      movers: [{ s: 'ucurtma', w: 0.065, sky: 0.2, v: 5, bob: 14, sway: 0.16 }, { s: 'yaprak', w: 0.085, sky: 0.25, v: 52, bob: 18, sway: 0.4 }] },
-    cumhuriyet: { clouds: ['bulut1', 'bulut2'], nClouds: 5, bird: { n: 5, w: 0.028, y: 0.24, v: 56, flap: 4.2 }, front: 0.655,
-      movers: [{ s: 'vapur', w: 0.075, water: 0.653, v: 9, bob: 0.7 }, { s: 'ucak', w: 0.085, sky: 0.19, v: 66, bob: 10, sway: 0.05, gap: 1.2 }], water: 0.633 },
+    misir: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 3, w: 0.048, y: 0.2, v: 28, flap: 2 }, front: 0.568,
+      movers: [{ s: 'felucca', w: 0.064, water: 0.552, v: 9, bob: 0.8 }, { s: 'kayik', w: 0.078, water: 0.565, v: -6, bob: 0.6 }], water: 0.55 },
+    roma: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 4, w: 0.038, y: 0.24, v: 30, flap: 3 },
+      movers: [{ s: 'ucurtma', w: 0.065, sky: 0.2, v: 5, bob: 8, sway: 0.16 }, { s: 'yaprak', w: 0.085, sky: 0.3, v: 52, bob: 8, sway: 0.4 }] },
+    cumhuriyet: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 4, w: 0.028, y: 0.24, v: 52, flap: 4.2 }, front: 0.622,
+      movers: [{ s: 'vapur', w: 0.062, water: 0.621, v: 9, bob: 0.5, xr: [0.02, 0.48] }, { s: 'ucak', w: 0.085, sky: 0.19, v: 66, bob: 6, sway: 0.05, gap: 1.2 }], water: 0.618 },
     uzay: { clouds: ['bulut1'], nClouds: 2, cloudAlpha: 0.55, bird: null, stars: true,
-      movers: [{ s: 'gezegen', w: 0.12, sky: 0.12, v: 3, bob: 6 }, { s: 'uydu', w: 0.085, sky: 0.3, v: 11, bob: 8, sway: 0.25 },
-        { s: 'astronot', w: 0.075, sky: 0.29, v: -9, bob: 14, sway: 0.35 }, { s: 'roket', w: 0.12, sky: 0.22, v: 90, bob: 5, gap: 1.6 },
-        { s: 'kuyruklu', w: 0.13, sky: 0.07, v: 210, bob: 0, tilt: 0.16, gap: 3 }] },
-    suleymaniye: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 4, w: 0.028, y: 0.22, v: 32, flap: 3.4 }, front: 0.628,
-      movers: [{ s: 'kayik', w: 0.068, water: 0.620, v: 10, bob: 0.8, xr: [0.64, 0.99] }, { s: 'kalyon', w: 0.085, water: 0.605, v: -6, bob: 0.6, xr: [0.65, 0.99] }] },
-    sanayi: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 3, w: 0.032, y: 0.20, v: 30, flap: 2.6 }, front: 0.640, water: 0.625,
-      movers: [{ s: 'buharli_tren', w: 0.24, water: 0.507, v: 26, bob: 0, gap: 0.6 }, { s: 'buharli_gemi', w: 0.11, water: 0.635, v: -14, bob: 0.7 }],
+      movers: [{ s: 'kuyruklu', w: 0.12, sky: 0.07, v: 210, bob: 0, tilt: 0.16, gap: 3 },
+        { s: 'gezegen', w: 0.11, sky: 0.18, v: 3, bob: 4 }, { s: 'roket', w: 0.11, sky: 0.25, v: 90, bob: 4, gap: 1.6 },
+        { s: 'uydu', w: 0.08, sky: 0.32, v: 11, bob: 5, sway: 0.22 }, { s: 'astronot', w: 0.07, sky: 0.38, v: -9, bob: 6, sway: 0.3 }] },
+    suleymaniye: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 4, w: 0.028, y: 0.22, v: 32, flap: 3.4 }, front: 0.618,
+      movers: [{ s: 'kalyon', w: 0.078, water: 0.600, v: -6, bob: 0.5, xr: [0.65, 0.99] }, { s: 'kayik', w: 0.064, water: 0.615, v: 10, bob: 0.6, xr: [0.64, 0.99] }] },
+    sanayi: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 3, w: 0.032, y: 0.20, v: 30, flap: 2.6 }, front: 0.622, water: 0.618,
+      movers: [{ s: 'buharli_tren', w: 0.20, water: 0.509, v: 26, bob: 0, gap: 0.6, xr: [0.33, 0.89] }, { s: 'buharli_gemi', w: 0.068, water: 0.621, v: -12, bob: 0.5, xr: [0.02, 0.37] }],
       smoke: { x: 0.225, y: 0.315 } },
     dijital: { clouds: ['bulut1', 'bulut2'], nClouds: 3, cloudAlpha: 0.5, bird: null, stars: true, water: 0.535,
-      movers: [{ s: 'yolcu_ucagi', w: 0.11, sky: 0.14, v: 52, bob: 4, gap: 1.4 }, { s: 'helikopter', w: 0.065, sky: 0.23, v: -28, bob: 8, sway: 0.06, gap: 1.0 }] },
-    stadyum: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 4, w: 0.030, y: 0.22, v: 34, flap: 3.2 }, front: 0.565,
-      movers: [{ s: 'tramvay', w: 0.13, water: 0.545, v: 32, bob: 0, gap: 0.5 }, { s: 'zeplin', w: 0.14, sky: 0.16, v: 9, bob: 5, gap: 0.8 }] },
-    milli_park: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 2, w: 0.045, y: 0.18, v: 24, flap: 1.6 }, front: 0.635,
-      movers: [{ s: 'sandal', w: 0.075, water: 0.625, v: 7, bob: 1.0, xr: [0.22, 0.62] }] },
+      movers: [{ s: 'yolcu_ucagi', w: 0.11, sky: 0.14, v: 52, bob: 4, gap: 1.4 }, { s: 'helikopter', w: 0.065, sky: 0.28, v: -28, bob: 5, sway: 0.06, gap: 1.0 }] },
+    stadyum: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 4, w: 0.030, y: 0.22, v: 34, flap: 3.2 }, front: 0.562,
+      movers: [{ s: 'tramvay', w: 0.13, water: 0.545, v: 32, bob: 0, gap: 0.5 }, { s: 'zeplin', w: 0.13, sky: 0.16, v: 9, bob: 4, gap: 0.8 }] },
+    milli_park: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 2, w: 0.045, y: 0.18, v: 24, flap: 1.6 }, front: 0.632,
+      movers: [{ s: 'sandal', w: 0.072, water: 0.625, v: 7, bob: 0.8, xr: [0.22, 0.62] }] },
     karadeniz: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 4, w: 0.034, y: 0.22, v: 36, flap: 3.0 },
       movers: [] }
   };
@@ -157,6 +157,37 @@
   // vis: ekrandaki levha; from: üstte sönen eski levha (soru değişiminde yumuşak geçiş)
   var vis = { id: null, theme: null, from: null, fromTheme: null, t0: 0 }, DR = { dx: 0, k: 1 };
   var FADE_MS = 600, FADE_MS_REDUCED = 300, bgOrder = [];
+  var cardZone = null, cardZoneAt = 0;
+
+  function refreshCardZone(now) {
+    if (phase !== 'question') { cardZone = null; return; }
+    if (now - cardZoneAt < 100 && cardZone) return;
+    cardZoneAt = now;
+    var node = doc.querySelector('.qmain:not([data-sub="result"]) .qbody');
+    if (!node) { cardZone = null; return; }
+    var r = node.getBoundingClientRect();
+    if (!(r.width > 0 && r.height > 0)) { cardZone = null; return; }
+    cardZone = { l: r.left - 24, r: r.right + 24, t: r.top - 28, b: r.bottom + 20 };
+  }
+  function cardFade(box) {
+    if (!cardZone) return 1;
+    if (box.b <= cardZone.t || box.t >= cardZone.b) return 1;
+    if (box.r > cardZone.l && box.l < cardZone.r) return 0;
+    var d = box.r <= cardZone.l ? (cardZone.l - box.r) : (box.l - cardZone.r);
+    return Math.max(0, Math.min(1, d / 64));
+  }
+  function boxFade(box, placed) {
+    var f = 1, minGap = 12, soft = 36;
+    for (var i = 0; i < placed.length; i++) {
+      var p = placed[i];
+      var gx = Math.max(box.l - p.r, p.l - box.r);
+      var gy = Math.max(box.t - p.b, p.t - box.b);
+      var gap = Math.max(gx, gy);
+      if (gap <= minGap) return 0;
+      if (gap < minGap + soft) f = Math.min(f, (gap - minGap) / soft);
+    }
+    return f;
+  }
 
   function img(path) {
     var i = imgs[path];
@@ -216,14 +247,52 @@
     var hue = theme === id ? 0 : Math.round(R() * 70 - 35);
     var filter = hue ? 'hue-rotate(' + hue + 'deg) saturate(1.08)' : tintFilter(id);
     var set = { theme: theme, id: id, cast: cast, hue: hue, filter: filter, wind: R() > 0.5 ? 1 : -1, clouds: [], birds: [], movers: [], stars: [], parts: [], tint: {} };
-    var n = (cast.nClouds && cast.clouds.length) ? cast.nClouds + (R() > 0.55 ? 1 : 0) : 0;
-    for (i = 0; i < n; i++) set.clouds.push({ s: cast.clouds[(i + (R() > 0.5 ? 1 : 0)) % cast.clouds.length], x: (i + R() * 0.7) / n,
-      y: 0.05 + R() * 0.18, w: 0.085 + R() * 0.085, v: 4 + R() * 9, flip: R() > 0.5, delay: R(), far: i % 3 === 0 });
-    if (cast.bird) {
-      var cx = R(), cy = cast.bird.y + R() * 0.08, dir = R() > 0.35 ? 1 : -1;
-      for (i = 0; i < cast.bird.n; i++) set.birds.push({ x: cx + (R() - 0.5) * 0.26, y: cy + (R() - 0.5) * 0.12, s: 0.65 + R() * 0.55, v: cast.bird.v * (0.85 + R() * 0.3), dir: dir, ph: R() * 6, delay: R() });
-    }
-    cast.movers.forEach(function (m) { set.movers.push({ m: m, x: R(), dy: (R() - 0.5) * (m.sky ? 0.05 : 0), flipDir: (!m.water && R() > 0.6) ? -1 : 1, ph: R() * 6, delay: R() }); });
+
+    // Gök şeritleri: her hareketli kendi dikey şeridinde; aynı şerittekiler aynı hızda ve eşit aralıklı.
+    var lanes = [];
+    var nCl = (cast.nClouds && cast.clouds.length) ? cast.nClouds : 0;
+    var nFar = nCl >= 3 ? Math.floor(nCl / 2) : nCl;
+    var nNear = nCl - nFar;
+    if (nFar > 0) lanes.push({ kind: 'cloud', far: true, n: nFar, pref: 0.11 });
+    if (nNear > 0) lanes.push({ kind: 'cloud', far: false, n: nNear, pref: 0.21 });
+    if (cast.bird) lanes.push({ kind: 'bird', pref: cast.bird.y || 0.25 });
+    var skyMovers = [], waterMovers = [];
+    cast.movers.forEach(function (m) {
+      if (m.water) waterMovers.push(m);
+      else skyMovers.push(m);
+    });
+    skyMovers.forEach(function (m) { lanes.push({ kind: 'mover', m: m, pref: m.sky != null ? m.sky : 0.22 }); });
+    lanes.sort(function (a, b) { return a.pref - b.pref; });
+    var yMin = lanes.length >= 5 ? 0.08 : 0.10, yMax = 0.30;
+    lanes.forEach(function (ln, idx) {
+      var ly = lanes.length === 1 ? 0.16 : (yMin + (yMax - yMin) * (idx / (lanes.length - 1)));
+      if (ln.kind === 'cloud') {
+        var ph0 = R(), spd = ln.far ? 5.5 : 9.5;
+        for (i = 0; i < ln.n; i++) {
+          set.clouds.push({
+            s: cast.clouds[(i + (ln.far ? 0 : 1)) % cast.clouds.length],
+            x: (ph0 + i / ln.n) % 1, y: ly,
+            w: (ln.far ? 0.072 : 0.094) * (0.94 + R() * 0.12),
+            v: spd, flip: R() > 0.5, delay: R(), far: ln.far
+          });
+        }
+      } else if (ln.kind === 'bird') {
+        var cx = R(), dir = R() > 0.35 ? 1 : -1, bn = cast.bird.n;
+        for (i = 0; i < bn; i++) {
+          set.birds.push({
+            x: (cx + i * 0.085) % 1, y: ly + ((i % 2) ? 0.008 : -0.008),
+            s: 0.78 + (i % 2) * 0.16, v: cast.bird.v, dir: dir, ph: R() * 6, delay: R()
+          });
+        }
+      } else if (ln.kind === 'mover') {
+        set.movers.push({ m: ln.m, x: R(), laneY: ly, dy: 0, flipDir: R() > 0.6 ? -1 : 1, ph: R() * 6, delay: R() });
+      }
+    });
+    waterMovers.sort(function (a, b) { return a.water - b.water; });
+    waterMovers.forEach(function (m) {
+      set.movers.push({ m: m, x: R(), dy: 0, flipDir: 1, ph: R() * 6, delay: R() });
+    });
+
     if (cast.stars) for (i = 0; i < 46; i++) set.stars.push({ x: R(), y: R() * 0.4, r: 1 + R() * 2.2, ph: R() * 6 });
     // kod ile çizilen mat kağıt parçacıklar (görsel yok): kar, yağmur, toz, ateşböceği, kıvılcım, kabarcık, yaprak
     (cast.particles || []).forEach(function (kind) {
@@ -302,55 +371,110 @@
       c.globalAlpha = e.a * (0.35 + 0.65 * Math.abs(Math.sin(t * 0.7 + st.ph)));
       c.fillStyle = '#fff2c4'; c.beginPath(); c.arc(st.x * vw, st.y * vh, st.r * s * e.pop, 0, 7); c.fill();
     });
-    set.clouds.forEach(function (cl) {
-      var im = tinted(set, cl.s); if (!im) return;
-      var e = stage(cl.delay), w = cl.w * Math.max(vw, vh * 1.1) * 0.82 * (cl.far ? 0.7 : 1), span = vw + w * 2;
-      // uzak bulutlar daha yavaş ve soluk; levha kaymasını 0.6 oranında izler (paralaks)
-      var x = wrap(cl.x * span + t * cl.v * set.wind * (cl.far ? 0.45 : 1), span) - w + DR.dx * (cl.far ? 0.6 : 0.8);
-      c.globalAlpha = e.a * (cast.cloudAlpha || 0.94) * (cl.far ? 0.75 : 1);
-      sprite(c, im, x, cl.y * vh + Math.sin(t * 0.35 + cl.delay * 9) * 4 - e.off * (vh * 0.38), w * e.pop, { flip: cl.flip });
-    });
+
+    // Gök öğeleri: çakışmayı önlemek için öncelik sırasıyla kutu hesapla (gök araçları -> kuşlar -> bulutlar),
+    // sonra arkadan öne çiz (bulutlar -> gök araçları -> kuşlar). Soru kartı üstüne hiçbiri gelmez.
+    var placed = [], skyDraws = [], cloudDraws = [], birdDraws = [];
+
     set.movers.forEach(function (o) {
-      var m = o.m, im = img('props/' + m.src); if (!ready(im)) return;
-      var e = stage(o.delay), w = m.w * g.H * (m.sky ? s * 0.95 + 0.1 : 1), dir = (m.v < 0 ? -1 : 1) * o.flipDir;
+      var m = o.m;
+      if (m.water) return;
+      var im = img('props/' + m.src); if (!ready(im)) return;
+      var e = stage(o.delay), w = m.w * g.H * (s * 0.95 + 0.1), dir = (m.v < 0 ? -1 : 1) * o.flipDir;
       var span = (vw + w * 2) * (1 + (m.gap || 0)), travel = wrap(o.x * (vw + w) + t * Math.abs(m.v), span) - w;
-      var x = (dir > 0 ? travel : vw - travel) + DR.dx * (m.water ? 1 : m.lane === 'sky_far' ? 0.6 : 0.9), y, rot = (m.tilt || 0) * dir, fade = 1;
-      if (m.xr) {
-        var x0 = g.x + m.xr[0] * g.W, len = Math.min(vw, g.x + m.xr[1] * g.W) - x0;
-        if (len <= w) return;
-        var u = wrap(o.x * len + t * Math.abs(m.v), len * (1 + (m.gap || 0)));
-        if (u > len) return;
-        x = dir > 0 ? x0 + u : x0 + len - u; fade = Math.min(1, u / 40, (len - u) / 40);
-      }
-      var step = Math.floor(t * 9) / 9;
-      if (m.water) {
-        y = g.y + (m.water + o.dy) * g.H + Math.sin(step * 2.1 + o.ph) * (m.bob || 0) + e.off * 40;
-        if (m.hop) { var j = (t * 1.5 + o.ph) % 1; y -= Math.sin(j * Math.PI) * m.hop; rot += (j - 0.5) * 0.22 * dir; }
-        else rot += Math.sin(step * 1.5 + o.ph) * 0.012;
-      } else {
-        y = (m.sky + o.dy) * vh + Math.sin(t * 0.9 + o.ph) * (m.bob || 0) - e.off * (vh * 0.4);
-        if (m.sway) rot += Math.sin(t * 0.8 + o.ph) * m.sway;
-      }
-      c.globalAlpha = e.a * Math.max(0, fade) * (m.alpha || 1);
-      c.save();
-      // sudakiler öndeki korkuluğun arkasında kalır
-      if (m.water && cast.front) { c.beginPath(); c.rect(0, 0, vw, g.y + cast.front * g.H); c.clip(); }
-      sprite(c, im, x, y, w * e.pop, { flip: dir < 0, rot: rot, bottom: !!m.water });
-      c.restore();
+      var x = (dir > 0 ? travel : vw - travel) + DR.dx * (m.lane === 'sky_far' ? 0.6 : 0.9);
+      var bob = Math.min(m.bob || 0, 6);
+      var y = (o.laneY != null ? o.laneY : (m.sky + o.dy)) * vh + Math.sin(t * 0.9 + o.ph) * bob - e.off * (vh * 0.4);
+      var rot = (m.tilt || 0) * dir;
+      if (m.sway) rot += Math.sin(t * 0.8 + o.ph) * m.sway;
+      var dw = w * e.pop, dh = dw * (im.height || im.naturalHeight) / (im.width || im.naturalWidth);
+      var box = { l: x - dw / 2, r: x + dw / 2, t: y - dh / 2, b: y + dh / 2 };
+      var fade = cardFade(box) * boxFade(box, placed);
+      var alpha = e.a * fade * (m.alpha || 1);
+      if (alpha <= 0.01) return;
+      placed.push(box);
+      skyDraws.push({ im: im, x: x, y: y, w: dw, alpha: alpha, flip: dir < 0, rot: rot });
     });
+
     if (cast.bird) set.birds.forEach(function (b) {
       var e = stage(b.delay);
-      // kanat: iki kare + arada kısa süzülme
       var cyc = (t * cast.bird.flap + b.ph) % 5, up = cyc < 3.4 ? (cyc % 1) < 0.5 : true;
       var name = up ? 'kusA' : 'kusB', im = img('props/' + cast.bird.src + (up ? 'A' : 'B')); if (!ready(im)) return;
       var a = BEAK[cast.bird.beak + '_kusA'], bk = BEAK[cast.bird.beak + '_' + name]; if (!a || !bk) return;
       var size = cast.bird.w * g.H * b.s * s, sc = size / a[2];
       var span = vw + 360, tr = wrap(b.x * span + t * b.v, span) - 180;
       var x = (b.dir > 0 ? tr : vw - tr) - b.dir * e.off * vw * 0.45;
-      var y = b.y * vh + Math.sin(t * 0.8 + b.ph) * 9 - e.off * vh * 0.2;
-      c.globalAlpha = e.a;
-      c.save(); c.translate(x, y); c.scale(b.dir, 1);
-      c.drawImage(im, -bk[0] * sc + size / 2, -bk[1] * sc, bk[2] * sc, bk[3] * sc);
+      var y = b.y * vh + Math.sin(t * 0.8 + b.ph) * 4 - e.off * vh * 0.2;
+      var bw = bk[2] * sc, bh = bk[3] * sc;
+      var box = { l: x - bw * 0.6, r: x + bw * 0.6, t: y - bh * 0.6, b: y + bh * 0.6 };
+      var alpha = e.a * cardFade(box) * boxFade(box, placed);
+      if (alpha <= 0.01) return;
+      placed.push(box);
+      birdDraws.push({ im: im, x: x, y: y, dir: b.dir, bk: bk, sc: sc, size: size, alpha: alpha });
+    });
+
+    set.clouds.forEach(function (cl) {
+      var im = tinted(set, cl.s); if (!im) return;
+      var e = stage(cl.delay), w = cl.w * Math.max(vw, vh * 1.1) * 0.82 * (cl.far ? 0.72 : 1), span = vw + w * 2;
+      var x = wrap(cl.x * span + t * cl.v * set.wind, span) - w + DR.dx * (cl.far ? 0.6 : 0.8);
+      var y = cl.y * vh + Math.sin(t * 0.35 + cl.delay * 9) * 3 - e.off * (vh * 0.38);
+      var dw = w * e.pop, dh = dw * (im.height || im.naturalHeight) / (im.width || im.naturalWidth);
+      var box = { l: x - dw / 2, r: x + dw / 2, t: y - dh / 2, b: y + dh / 2 };
+      var fade = cardFade(box) * boxFade(box, placed);
+      var alpha = e.a * fade * (cast.cloudAlpha || 0.94) * (cl.far ? 0.75 : 1);
+      if (alpha <= 0.01) return;
+      placed.push(box);
+      cloudDraws.push({ im: im, x: x, y: y, w: dw, alpha: alpha, flip: cl.flip });
+    });
+
+    cloudDraws.forEach(function (d) {
+      c.globalAlpha = d.alpha;
+      sprite(c, d.im, d.x, d.y, d.w, { flip: d.flip });
+    });
+    skyDraws.forEach(function (d) {
+      c.globalAlpha = d.alpha;
+      sprite(c, d.im, d.x, d.y, d.w, { flip: d.flip, rot: d.rot });
+    });
+    birdDraws.forEach(function (d) {
+      c.globalAlpha = d.alpha;
+      c.save(); c.translate(d.x, d.y); c.scale(d.dir, 1);
+      c.drawImage(d.im, -d.bk[0] * d.sc + d.size / 2, -d.bk[1] * d.sc, d.bk[2] * d.sc, d.bk[3] * d.sc);
+      c.restore();
+    });
+
+    // Su ve yol araçları: derinlik sırasıyla (uzaktan yakına) çizilir, korkuluk/rıhtım/köprü sınırında kırpılır.
+    set.movers.forEach(function (o) {
+      var m = o.m;
+      if (!m.water) return;
+      var im = img('props/' + m.src); if (!ready(im)) return;
+      var e = stage(o.delay), w = m.w * g.H, dir = (m.v < 0 ? -1 : 1) * o.flipDir;
+      var span = (vw + w * 2) * (1 + (m.gap || 0)), travel = wrap(o.x * (vw + w) + t * Math.abs(m.v), span) - w;
+      var x = (dir > 0 ? travel : vw - travel) + DR.dx, rot = (m.tilt || 0) * dir, fade = 1;
+      if (m.xr) {
+        var rx0 = g.x + m.xr[0] * g.W, rx1 = g.x + m.xr[1] * g.W;
+        var x0 = Math.max(0, rx0) + w * 0.45, x1 = Math.min(vw, rx1) - w * 0.45;
+        var len = x1 - x0;
+        if (len <= 20) return;
+        var u = wrap(o.x * len + t * Math.abs(m.v), len * (1 + (m.gap || 0)));
+        if (u > len) return;
+        x = dir > 0 ? x0 + u : x1 - u;
+        fade = Math.min(1, u / 48, (len - u) / 48);
+      }
+      var step = Math.floor(t * 9) / 9;
+      var y = g.y + (m.water + o.dy) * g.H + Math.sin(step * 2.1 + o.ph) * (m.bob || 0) + e.off * 40;
+      if (m.hop) { var j = (t * 1.5 + o.ph) % 1; y -= Math.sin(j * Math.PI) * m.hop; rot += (j - 0.5) * 0.22 * dir; }
+      else rot += Math.sin(step * 1.5 + o.ph) * 0.012;
+      c.globalAlpha = e.a * Math.max(0, fade) * (m.alpha || 1);
+      c.save();
+      if (cast.front || m.xr) {
+        var clipL = m.xr ? Math.max(0, g.x + m.xr[0] * g.W) : 0;
+        var clipR = m.xr ? Math.min(vw, g.x + m.xr[1] * g.W) : vw;
+        var clipB = cast.front ? (g.y + cast.front * g.H) : vh;
+        c.beginPath();
+        c.rect(clipL, 0, Math.max(0, clipR - clipL), Math.max(0, clipB));
+        c.clip();
+      }
+      sprite(c, im, x, y, w * e.pop, { flip: dir < 0, rot: rot, bottom: true });
       c.restore();
     });
     var i;
@@ -367,8 +491,10 @@
     if (cast.water) for (i = 0; i < 16; i++) {
       var tw = Math.sin(t * 1.7 + i * 2.3);
       if (tw < 0.55) continue;
+      var wy = g.y + (cast.water - 0.01 + (i % 4) * 0.012) * g.H;
+      if (cast.front && wy >= g.y + cast.front * g.H - 2) continue;
       c.globalAlpha = (tw - 0.55) * 1.8 * (leaving ? 1 - k : k); c.fillStyle = '#ffe2a8';
-      c.fillRect(((i * 0.618) % 1) * vw, g.y + (cast.water - 0.01 + (i % 4) * 0.012) * g.H, 14, 2);
+      c.fillRect(((i * 0.618) % 1) * vw, wy, 14, 2);
     }
     drawParticles(c, set, t, k, leaving);
     c.globalAlpha = 1;
@@ -539,6 +665,7 @@
       skyTheme = vis.theme || s.id;
     }
     // gök kadrosu levhayla birlikte değişir: yeni araçlar eski zeminde görünmesin
+    refreshCardZone(now);
     drawSky(now, skyTheme, t, oldDx, curDx);
     var inGame = phase === 'question' || phase === 'result';
     el.cat.style.display = el.shade.style.display = inGame ? 'block' : 'none';
@@ -562,7 +689,7 @@
     el.fx.width = Math.round(vw * dpr); el.fx.height = Math.round(vh * dpr);
     el.fx.style.width = vw + 'px'; el.fx.style.height = vh + 'px';
     doc.documentElement.style.setProperty('--road-y', Math.round(vh * 0.64) + 'px');
-    shown = ['', '']; cat.key = '';
+    shown = ['', '']; cat.key = ''; cardZone = null; cardZoneAt = 0;
     render(global.performance.now());
   }
 
@@ -588,14 +715,15 @@
     (function bind(tries) {
       var ev = P.events;
       if (!ev || !ev.on) { if (tries < 60) global.setTimeout(function () { bind(tries + 1); }, 100); return; }
-      ev.on('question:show', function () { react = null; askedAt = global.performance.now(); });
+      ev.on('question:show', function () { react = null; cardZone = null; cardZoneAt = 0; askedAt = global.performance.now(); });
       ev.on('result:show', function (d) {
         var tier = (d && d.tierId) || 'zayif';
         react = (tier === 'tam' || tier === 'cokyakin' || tier === 'yakin') ? 'happy' : 'shrug';
+        cardZone = null; cardZoneAt = 0;
         reactT0 = global.performance.now();
       });
       ev.on('answer:invalid', function () { react = 'shrug'; reactT0 = global.performance.now(); global.setTimeout(function () { if (phase === 'question') react = null; }, 1400); });
-      ev.on('menu:show', function () { react = null; });
+      ev.on('menu:show', function () { react = null; cardZone = null; cardZoneAt = 0; });
     })(0);
   };
   P.scene.prefetch = function (theme) { if (theme && hasPlate(theme)) { img('bg_' + plateId(theme)); trimPlates(); } };
