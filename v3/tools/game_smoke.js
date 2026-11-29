@@ -37,7 +37,6 @@ fs.readdirSync(path.join(V3, 'data', 'pool')).forEach(function (f) {
   if (/\.js$/.test(f)) require(path.join(V3, 'data', 'pool', f));
 });
 var P = globalThis.PUSULLA;
-P.config.DAILY_AUTOCHAIN = false;
 require(path.join(V3, 'game.js'));
 var bus = P.events;
 var ALL_Q = globalThis.PUSULLA_QUESTIONS.slice();
@@ -52,7 +51,7 @@ function test(name, fn) {
 // --- Olay kaydi
 var log = [];
 ['mode:start', 'question:show', 'result:show', 'round:end', 'day:complete', 'answer:timeout', 'answer:invalid',
- 'answer:valid', 'answer:confirm', 'answer:none', 'timer:tick', 'menu:show'].forEach(function (n) {
+ 'answer:valid', 'answer:confirm', 'answer:none', 'timer:tick', 'menu:show', 'daily:modeEnd'].forEach(function (n) {
   bus.on(n, function (d) { log.push({ n: n, d: d }); });
 });
 function evs(n, from) { return log.slice(from || 0).filter(function (e) { return e.n === n; }); }
@@ -80,8 +79,15 @@ function answerCurrent(labelOverride) {
   assert.strictEqual(P.state.get().phase, 'result', 'cevap sonuca gitmeli');
   return m;
 }
-function playLeg(legId) {
-  P.actions.startDailyLeg(legId);
+// Gunun oyunu: mevcut bacagin kalan sorularini cevapla (her cevaptan sonra next)
+function playLegQuestions(n) {
+  for (var i = 0; i < n; i++) {
+    answerCurrent();
+    P.actions.next();
+  }
+}
+function playRound(modeId) {
+  P.actions.selectMode(modeId);
   for (var i = 0; i < 5; i++) {
     answerCurrent();
     P.actions.next();
@@ -92,30 +98,35 @@ function storeDay() {
   return s.days[P.daily.getTodayKey()];
 }
 
-// 1. Ayaklar herhangi sirada ve KAYITLI
-test('ayaklar karisik sirada oynanir ve kaydedilir', function () {
+// 1. Gunun oyunu: 8 mod x 3 soru, sabit saat yonu
+test('gunun oyunu 8 mod x 3 soru sabit sirada oynanir ve kaydedilir', function () {
   resetAll();
+  var route = P.config.DAILY_ROUTE;
+  assert.strictEqual(route.length, 8);
   var m0 = mark();
-  playLeg('eski');
-  var re = evs('round:end', m0);
-  assert.strictEqual(re.length, 1);
-  assert.strictEqual(re[0].d.modeId, 'eski');
-  assert.strictEqual(re[0].d.nextLeg, 'yeni', 'eski sonrasi siradaki bitmemis ayak (basa sarar)');
-  assert.ok(storeDay().legs.eski.completed, 'eski kayitli');
-  assert.ok(!storeDay().legs.yaygin || !storeDay().legs.yaygin.completed);
-  var m1 = mark();
-  assert.strictEqual(evs('mode:start', m0)[0].d.daily, true);
-  playLeg('yeni');
-  playLeg('yaygin');
-  assert.strictEqual(evs('day:complete', m1).length, 0, 'gun daha bitmedi');
-  var m2 = mark();
-  playLeg('nadir');
-  var dc = evs('day:complete', m2);
+  P.actions.startDaily();
+  for (var leg = 0; leg < 8; leg++) {
+    var starts = evs('mode:start', m0);
+    assert.strictEqual(starts[starts.length - 1].d.modeId, route[leg], 'sira ' + leg);
+    assert.strictEqual(starts[starts.length - 1].d.daily, true);
+    assert.strictEqual(starts[starts.length - 1].d.total, 3);
+    playLegQuestions(3);
+    if (leg < 7) {
+      var me = evs('daily:modeEnd', m0);
+      assert.strictEqual(me.length, leg + 1, 'mod sonucu tablosu');
+      assert.strictEqual(me[leg].d.rows.length, 3);
+      assert.strictEqual(me[leg].d.nextModeId, route[leg + 1]);
+      assert.strictEqual(P.state.get().phase, 'summary');
+      P.actions.nextDailyMode();
+    }
+  }
+  var dc = evs('day:complete', m0);
   assert.strictEqual(dc.length, 1);
-  assert.ok(dc[0].d.legs && Object.keys(dc[0].d.legs).length === 4, 'day:complete legs');
-  assert.strictEqual(dc[0].d.rows.length, 20, 'day:complete rows');
-  assert.strictEqual(evs('round:end', m2)[0].d.nextLeg, null);
+  assert.strictEqual(dc[0].d.legs.length, 8, 'day:complete legs');
+  assert.strictEqual(dc[0].d.rows.length, 24, 'day:complete rows');
+  assert.strictEqual(dc[0].d.max, 2400);
   assert.ok(storeDay().completed);
+  assert.strictEqual(evs('round:end', m0).length, 0, 'gunluk bacak round:end yaymaz');
 });
 
 // 2. Biten gun tekrar oynanamaz
@@ -125,58 +136,62 @@ test('biten gun tekrar oynanamaz', function () {
   P.actions.startDaily();
   assert.strictEqual(evs('mode:start', m).length, 0, 'startDaily mode:start yaymamali');
   assert.strictEqual(evs('day:complete', m).length, 1, 'kayitli sonuc gosterilmeli');
-  P.actions.startDailyLeg('eski');
-  assert.strictEqual(evs('mode:start', m).length, 0, 'tamam ayak yeniden baslamaz');
   assert.strictEqual(JSON.stringify(P.store.read()), before, 'depo degismemeli');
-  assert.ok(storeDay().shareText && /\/2000/.test(storeDay().shareText));
-  assert.ok(/^PUSULLA #1 /.test(storeDay().shareText), 'EPOCH oncesi #1');
+  var share = storeDay().shareText;
+  assert.ok(share && /\/2400/.test(share));
+  assert.ok(/^PUSULLA #1 /.test(share), 'EPOCH oncesi #1');
+  assert.strictEqual(share.split('\n').length, 9, 'baslik + 8 satir');
 });
 
-// 3. Esc + yeniden giris: ayni index, cevaplanmis satirlar korunur; sure kalan korunur (reload dahil)
-test('Esc sonrasi ayni soruya doner, satirlar ve kalan sure korunur', function () {
+// 3. Esc + yeniden giris: kaldigi yerden devam
+test('Esc ve yeniden yukleme sonrasi kaldigi sorudan devam eder', function () {
   resetAll();
-  P.actions.startDailyLeg('nadir');
+  P.actions.startDaily();
   answerCurrent(); P.actions.next();
   answerCurrent(); P.actions.next();
   var qid = P.state.get().question.id;
+  var modeId = P.state.get().modeId;
   assert.strictEqual(P.state.get().index, 2);
   var scoreBefore = P.state.get().score;
   advance(10000);
   P.actions.toMenu();
-  advance(3000);
   var m = mark();
-  P.actions.startDailyLeg('nadir');
+  P.actions.startDaily();
   var st = P.state.get();
   assert.strictEqual(st.index, 2, 'ayni index');
   assert.strictEqual(st.question.id, qid, 'ayni soru');
+  assert.strictEqual(st.modeId, modeId);
   assert.strictEqual(st.score, scoreBefore, 'puan korunur');
-  assert.strictEqual(P.store.read().days[P.daily.getTodayKey()].legs.nadir.rows.length, 2, 'cevaplanmis satirlar korunur');
-  var tk = evs('timer:tick', m);
-  assert.ok(Math.abs(tk[0].d.left - 17) < 0.3, 'kalan sure ~17 (duvar saati): ' + tk[0].d.left);
-  assert.strictEqual(evs('mode:start', m)[0].d.daily, true);
-  // yeniden yukleme: bellek durumu sifirlanir, init pending'den surdurur
-  advance(5000);
+  assert.strictEqual(P.store.read().days[P.daily.getTodayKey()].legs[modeId].rows.length, 2, 'cevaplanmis satirlar korunur');
+  assert.strictEqual(evs('mode:start', m)[0].d.tiers.length, 2, 'mode:start onceki katmanlari tasir');
+  // yeniden yukleme: bellek durumu sifirlanir, menuye duser; OYNA kaldigi yerden surdurur
   P.actions.toMenu();
   var m2 = mark();
   P.game.init();
-  var st2 = P.state.get();
-  assert.strictEqual(st2.phase, 'question');
-  assert.strictEqual(st2.index, 2);
-  var tk2 = evs('timer:tick', m2);
-  assert.ok(Math.abs(tk2[0].d.left - 12) < 0.3, 'reload kalan sure ~12: ' + tk2[0].d.left);
-  // Sure dolarsa devam ederken 0 puanla biter
-  P.actions.toMenu();
-  advance(40000);
+  assert.strictEqual(P.state.get().phase, 'menu');
+  P.actions.startDaily();
+  assert.strictEqual(P.state.get().index, 2);
+  assert.strictEqual(P.state.get().question.id, qid);
+  assert.strictEqual(evs('question:show', m2).length, 1);
+  // Sure dolarsa 0 puanla biter
   var m3 = mark();
-  P.actions.startDailyLeg('nadir');
-  assert.strictEqual(evs('answer:timeout', m3).length, 1, 'sure dolmus soru zamanasimi olur');
+  advance(31000);
+  assert.strictEqual(evs('answer:timeout', m3).length, 1, 'sure dolunca zamanasimi');
   assert.strictEqual(P.state.get().phase, 'result');
+  // tablodayken cikis: tablo yeniden gelir
+  P.actions.next();
+  assert.strictEqual(P.state.get().phase, 'summary', 'mod sonucu tablosu');
+  P.actions.toMenu();
+  var m4 = mark();
+  P.actions.startDaily();
+  assert.strictEqual(evs('daily:modeEnd', m4).length, 1, 'tablo yeniden gelir');
+  assert.strictEqual(evs('mode:start', m4).length, 0);
 });
 
 // 4. Kisilmis sekme: 1 sn adimlarla yine 30 sn'de sure dolar
 test('1 sn adimli (kisilmis) tick ile 30 sn sonra sure dolar', function () {
   resetAll();
-  P.actions.startDailyLeg('yaygin');
+  P.actions.startDaily();
   var m = mark();
   advance(29000, 1000);
   assert.strictEqual(evs('answer:timeout', m).length, 0, '29 sn de dolmamali');
@@ -225,7 +240,7 @@ test('video_oyunu sorusunda pending JSON < 50 KB', function () {
   // gunluk ayakta da ayni sinir
   resetAll();
   onlyQuestions(['video_oyunu_01']);
-  P.actions.startDailyLeg('yaygin');
+  P.actions.startDaily();
   answerCurrent('Minecraft');
   assert.ok(JSON.stringify(P.store.read()).length < 50000, 'tum depo < 50 KB');
 });
@@ -258,23 +273,33 @@ test('oneri reddi yeniden yazmaya izin verir (0 puan yok)', function () {
   } finally { P.matcher.matchAnswer = origMatch; }
 });
 
-// 8. Otomatik gecis (varsayilan) hala calisir
-test('DAILY_AUTOCHAIN=true siradaki ayagi baslatir', function () {
+// 8. Mod sonucundan sonraki moda gecis; eski 4x5 bekleyen kayit temizlenir
+test('mod sonucundan sonraki moda gecilir, eski gunluk pending temizlenir', function () {
   resetAll();
-  P.config.DAILY_AUTOCHAIN = true;
-  try {
-    var m = mark();
-    playLeg('yeni');
-    var starts = evs('mode:start', m);
-    assert.strictEqual(starts[starts.length - 1].d.modeId, 'yaygin');
-    assert.strictEqual(P.state.get().phase, 'question');
-  } finally { P.config.DAILY_AUTOCHAIN = false; }
+  P.actions.startDaily();
+  playLegQuestions(3);
+  var m = mark();
+  P.actions.nextDailyMode();
+  var starts = evs('mode:start', m);
+  assert.strictEqual(starts.length, 1);
+  assert.strictEqual(starts[0].d.modeId, P.config.DAILY_ROUTE[1]);
+  assert.strictEqual(starts[0].d.routeIndex, 1);
+  assert.strictEqual(P.state.get().phase, 'question');
+  P.actions.nextDailyMode(); // soru fazinda etkisiz
+  assert.strictEqual(P.state.get().phase, 'question');
+  resetAll();
+  var raw = P.store.read();
+  raw.pending = { ref: true, daily: true, dayKey: P.daily.getTodayKey(), modeId: 'yaygin', questionIds: ['x'] };
+  P.store.write(raw);
+  P.game.init();
+  assert.strictEqual(P.store.read().pending, null, 'eski gunluk pending silinir');
+  assert.strictEqual(P.state.get().phase, 'menu');
 });
 
 // 9. Mod ortalamasi soru basi 0-100
 test('mod ortalamasi (modeTotals/modeCounts) <= 100, eski kayit onarilir', function () {
   resetAll();
-  playLeg('yaygin'); playLeg('eski');
+  playRound('yaygin'); playRound('eski');
   var st = P.store.read().stats;
   Object.keys(st.modeCounts).forEach(function (k) {
     var avg = st.modeTotals[k] / st.modeCounts[k];

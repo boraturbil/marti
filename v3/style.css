@@ -845,7 +845,7 @@ kbd {
 .mb-total .over { color: var(--dim); text-shadow: none; font-size: var(--fs-xs); }
 .mb-total b { display: block; font-size: var(--fs-h1); margin-top: var(--s1); color: var(--cream-hi); text-shadow: var(--outline-sm); }
 .mb-total b small { font-size: var(--fs-sm); color: var(--dim); text-shadow: none; }
-.mb-total > div + div { text-align: right; }
+
 .day-sum .sum-head { align-items: flex-start; }
 .ds-cols { display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--s5); margin-top: var(--s4); align-items: start; }
 .ds-grid { display: grid; gap: var(--s2); }

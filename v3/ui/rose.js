@@ -102,7 +102,7 @@
       '<svg class="pc-svg" viewBox="-216 -194 432 388" role="group" aria-label="Pusula: mod seç">'];
     DIRS.forEach(function (d) {
       var w = d.main ? 24 : 21;
-      s.push('<path class="hit" tabindex="0" role="button" data-id="' + d.id + '" aria-label="' + d.name + (d.main ? ' modu' : ' — karma mod') + '" d="M' + xy(34, d.ang - w) + ' L' + xy(R, d.ang - w) + ' A' + R + ' ' + R + ' 0 0 1 ' + xy(R, d.ang + w) + ' L' + xy(34, d.ang + w) + ' A34 34 0 0 0 ' + xy(34, d.ang - w) + 'Z"/>');
+      s.push('<path class="hit" tabindex="0" role="button" data-id="' + d.id + '" aria-label="' + d.name + ' modu" d="M' + xy(34, d.ang - w) + ' L' + xy(R, d.ang - w) + ' A' + R + ' ' + R + ' 0 0 1 ' + xy(R, d.ang + w) + ' L' + xy(34, d.ang + w) + ' A34 34 0 0 0 ' + xy(34, d.ang - w) + 'Z"/>');
     });
     // ibre: kuzey ucu kırmızı, güney ucu çelik; iki yüzü farklı tonda katlanmış kağıt
     s.push('<g class="pc-needle" pointer-events="none"><g class="pc-sway">' +
@@ -110,14 +110,14 @@
       '<path d="M0 -124 L-15 -22 L0 -8 Z" fill="#e5484d"/><path d="M0 -124 L15 -22 L0 -8 Z" fill="#a51f2d"/>' +
       '<path d="M0 100 L-13 22 L0 8 Z" fill="#8a93a8"/><path d="M0 100 L13 22 L0 8 Z" fill="#4b5268"/></g></g>');
     s.push('<g class="pc-hub"><circle r="35" fill="#8a6416"/><circle r="32" fill="#e8b84a"/><circle r="26" fill="#fbf0d6"/>' +
-      '<text class="pc-rota" y="-5">ROTA</text><text class="pc-total" y="12">0/20</text></g>');
-    s.push('<circle class="hit hit--center" tabindex="0" role="button" data-id="rota" aria-label="Günün rotası" cx="0" cy="0" r="35"/>');
+      '<text class="pc-rota" y="-5">OYNA</text><text class="pc-total" y="12">0/24</text></g>');
+    s.push('<circle class="hit hit--center" tabindex="0" role="button" data-id="rota" aria-label="Oyna: günün oyunu" cx="0" cy="0" r="35"/>');
     DIRS.forEach(function (d) {
-      var q = pol(d.main ? TAG : TAG - 6, d.ang), w = d.main ? 82 : 64, h = d.main ? 36 : 22;
+      var q = pol(d.main ? TAG : TAG - 6, d.ang), w = d.main ? 82 : 64, h = d.main ? 36 : 32;
       var g = '<g class="pc-tag' + (d.main ? ' main' : '') + '" data-id="' + d.id + '" transform="translate(' + q[0].toFixed(1) + ' ' + q[1].toFixed(1) + ')"><g class="pc-lift">' +
         '<rect x="' + (-w / 2) + '" y="' + (-h / 2) + '" width="' + w + '" height="' + h + '" rx="7"/>' +
-        '<text y="' + (d.main ? -5 : 1) + '">' + d.name + '</text>';
-      if (d.main) for (var i = 0; i < 5; i++) g += '<circle class="pc-pip" cx="' + (-18 + i * 9) + '" cy="9" r="3"/>';
+        '<text y="' + (d.main ? -5 : -4) + '">' + d.name + '</text>';
+      for (var i = 0; i < 3; i++) g += '<circle class="pc-pip" cx="' + (-9 + i * 9) + '" cy="' + (d.main ? 9 : 8) + '" r="3"/>';
       s.push(g + '</g></g>');
     });
     s.push('</svg>');
@@ -139,14 +139,14 @@
       needle.style.transform = 'rotate(' + st.ang + 'deg)';
       each('.hit, .pc-tag', function (n) { n.classList.toggle('is-focus', n.getAttribute('data-id') === id); });
     };
-    api.setProgress = function (prog) {
+    api.setProgress = function (prog, meta) {
       prog = prog || {};
       var total = 0;
       LEGS.forEach(function (id) {
-        var n = Math.max(0, Math.min(5, +prog[id] || 0)); total += n;
+        var n = Math.max(0, Math.min(3, +prog[id] || 0)); total += n;
         each('.pc-tag[data-id="' + id + '"] .pc-pip', function (p, i) { p.classList.toggle('on', i < n); });
       });
-      wrap.querySelector('.pc-total').textContent = total + '/20';
+      wrap.querySelector('.pc-total').textContent = (meta && meta.completed) ? 'TAMAM' : total + '/24';
     };
     api.focusEl = function (id) {
       var el = wrap.querySelector('.hit[data-id="' + id + '"]');

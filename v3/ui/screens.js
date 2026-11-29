@@ -189,7 +189,6 @@
     ]);
     if (rows.length) box.appendChild(rowsTable(rows, 'Mod sonucu'));
     box.appendChild(h('div', { class: 'mb-total' }, [
-      h('div', null, [h('span', { class: 'over', text: 'Mod puanı' }), h('b', null, [String(d.score || 0), h('small', { text: ' / ' + (d.max || 300) })])]),
       h('div', null, [h('span', { class: 'over', text: 'Gün puanı' }), h('b', null, [String(d.dayScore || 0), h('small', { text: ' / ' + (d.dayMax || 2400) })])])
     ]));
     var label = 'SONRAKİ MOD' + (d.nextModeName ? ': ' + U.upper(d.nextModeName) : '');
