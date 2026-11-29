@@ -172,7 +172,7 @@ function harc(c, out, from, to, stepDeg) {
 }
 
 test('hover: 3 saat yönü turu -> launch tam bir kez, combo 3, hovering', function () {
-  var c = fresh(), out = [];
+  var c = fresh({ hoverTurns: 3 }), out = [];
   harc(c, out, 0, 365, 10);
   harc(c, out, 365, 725, 10);
   harc(c, out, 725, 1085, 10);
@@ -201,8 +201,15 @@ test('hover: hoverStop progress sıfırlar; rekor (best) korunur', function () {
   eq(c.best >= 1, true, 'best en az 1');
 });
 
-test('hover: 3. tur sonrası yeni launch yok', function () {
+test('hover: varsayılan: imleç turu oyunu BAŞLATMAZ', function () {
   var c = fresh(), out = [];
+  harc(c, out, 0, 1500, 10);
+  eq(count(out, 'launch'), 0, 'launch yok');
+  eq(c.combo >= 4, true, 'turlar sayılmaya devam eder');
+});
+
+test('hover: 3. tur sonrası yeni launch yok', function () {
+  var c = fresh({ hoverTurns: 3 }), out = [];
   harc(c, out, 0, 1100, 10);
   var more = [];
   harc(c, more, 1100, 1500, 10);

@@ -9,7 +9,7 @@
   if (!ui || !P.paper || !P.spinCore) return;
 
   var KEY = 'pusulla.v3.spin', SESSION_END_MS = 2500, SETTLE_MS = 380, REC_MS = 1200, MOBILE = '(max-width: 640px)';
-  var HOVER_IDLE_MS = 1200, LAUNCH_DELAY_MS = 350, OYNA_MS = 1300, OYNA_DELAY_MS = 300;
+  var HOVER_IDLE_MS = 1800, LAUNCH_DELAY_MS = 350, OYNA_MS = 1300, OYNA_DELAY_MS = 300;
   var core = null, rose = null, wrap = null, hud = null, nEl = null, sEl = null, rEl = null;
   var drag = null, mode = 'idle', raf = 0, lastFrame = 0;
   var sessionT = 0, pulseT = 0, stampT = 0, suppressT = 0, recUntil = 0, speedAt = 0, rpmShown = 0;
@@ -62,7 +62,7 @@
     hud.classList.toggle('on', core.visible);
     var rec = now() < recUntil;
     var hoverNow = mode === 'hover' || mode === 'launch';
-    setText(nEl, 'n', hoverNow ? core.combo + '/3' : String(core.combo));
+    setText(nEl, 'n', String(core.combo));
     setText(rEl, 'r', rec ? 'REKOR!' : 'rekor ' + core.best);
     hud.classList.toggle('rec', rec);
     setText(sEl, 's', rpmShown > 0 ? rpmShown + ' dev/dk' : '');

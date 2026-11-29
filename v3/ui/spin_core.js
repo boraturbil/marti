@@ -37,7 +37,7 @@
     var ENGAGE_DEG = opt.engageDeg != null ? opt.engageDeg : 30;
     var ENGAGE_PX = opt.engagePx != null ? opt.engagePx : 6;
     var REVERSE_DEG = opt.reverseDeg != null ? opt.reverseDeg : 40;
-    var HOVER_TURNS = opt.hoverTurns || 3;
+    var HOVER_TURNS = opt.hoverTurns != null ? opt.hoverTurns : 0; // 0: imleç turu oyunu başlatmaz (yalnız minigame)
     var HOVER_WINDOW = opt.hoverWindowMs || 12000;
 
     var spin = 0, v = 0, combo = 0, sessionTurns = 0, best = +opt.best || 0;
@@ -120,17 +120,17 @@
         if (armed || launched) return out;
         var dx = x - cx, dy = y - cy, r = Math.sqrt(dx * dx + dy * dy);
         var a = Math.atan2(dy, dx);
-        if (r < rMin || r > rMax) { hvA = null; return out; }
+        if (r < rMin || r > rMax) { if (!hovering) hvA = null; return out; }
         var hsx = x - hvX, hsy = y - hvY; hvX = x; hvY = y;
         if (Math.sqrt(hsx * hsx + hsy * hsy) >= 2) { var hdr = Math.atan2(hsy, hsx); if (hvHead !== null) hvHd += angDelta(hvHead, hdr) * D; hvHead = hdr; }
         if (hvA === null) { hvA = a; hvR = r; hvHead = null; hvHd = 0; return out; }
         // daire kontrolü: yarıçap %25'ten fazla oynarsa bu düz bir çizgi, tur sayma
-        if (Math.abs(r - hvR) > 0.18 * hvR) {
+        if (Math.abs(r - hvR) > 0.5 * hvR) {
           if (hovering) { hovering = false; hvA = null; resetRun(); out.push({ type: 'hreset' }); }
           hvA = a; hvR = r; hvPend = 0; hvHead = null; hvHd = 0;
           return out;
         }
-        hvR = 0.9 * hvR + 0.1 * r;
+        hvR = 0.8 * hvR + 0.2 * r;
         var dd = angDelta(hvA, a) * D;
         hvA = a;
         if (dd === 0) return out;
@@ -146,7 +146,7 @@
         if (hvStart && tMs - hvStart > HOVER_WINDOW) { resetRun(); hvStart = tMs; }
         applySpin(dd, out);
         applyNet(dd, out);
-        if (combo >= HOVER_TURNS && !launched) { launched = true; out.push({ type: 'launch' }); }
+        if (HOVER_TURNS > 0 && combo >= HOVER_TURNS && !launched) { launched = true; out.push({ type: 'launch' }); }
         return out;
       },
       // imleç turu bitti (ayrıldı/duraksadı/tıkladı): sayaç sıfırlanır, iğne yaylanır (spin.js)
