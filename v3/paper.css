@@ -482,3 +482,27 @@ body.paper .pu-scene { display: none; }
   .paper .scr--menu .nav .lnk { padding: 3px 8px; font-size: 12.5px; }
 }
 @media (min-width: 901px) and (max-width: 1059px) { .paper .scr--menu .plogo span { font-size: 32px; } }
+
+/* ============ oyun sonu: altın başlık, puanlı kareler (Toprak tonları) ============ */
+.paper .day-sum { --tier-tam: #dca62b; --tier-cokyakin: #6f9a3c; --tier-yakin: #3f7f96; --tier-uzak: #d2793f; --tier-zayif: #b54848; --tier-pas: #b3a593; --tier-sure: #b3a593; }
+.paper .day-sum .ds-gold { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  margin: -18px -22px 14px; padding: 14px 22px; border-radius: 6px 6px 0 0;
+  background: linear-gradient(90deg, #b8821a 0%, #e2ae36 35%, #f6d77a 70%, #fff0c2 100%); box-shadow: inset 0 -4px 0 rgba(120, 70, 0, .25); }
+.paper .day-sum .ds-gold .over { color: #5a3a00; text-shadow: none; }
+.paper .ds-title { font: 800 40px/1 var(--font-display); text-transform: uppercase; letter-spacing: .02em;
+  background: linear-gradient(#fff6dc, #ffe39a 55%, #e8b23e); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(2px 2px 0 #8a5a00); }
+.paper .ds-big { display: flex; flex-direction: column; align-items: flex-end; line-height: 1; }
+.paper .ds-big b { font: 800 48px/1 var(--font-display); color: #3b2400; }
+.paper .ds-big small { font-weight: 800; font-size: 13px; color: #5a3a00; margin-top: 2px; }
+.paper .ds-spark { position: absolute; font-style: normal; color: #fff; font-size: 13px; left: 46%; top: 8px; animation: ds-tw 1.6s steps(2) infinite; }
+.paper .ds-spark--2 { left: 60%; top: auto; bottom: 8px; animation-delay: .8s; }
+@keyframes ds-tw { 50% { opacity: .2; } }
+.paper .psq { display: flex; gap: 5px; }
+.paper .psq i { width: 46px; height: 28px; border-radius: 4px; display: grid; place-items: center; font: 800 13px/1 var(--font-display); font-style: normal;
+  color: #fff; background: #e6d8bb; box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .18), 0 2px 0 rgba(60, 40, 20, .25); }
+.paper .psq i.t-pas, .paper .psq i.t-sure { color: #3b2d4a; }
+.paper .day-sum .ds-row { grid-template-columns: 18px 92px auto 1fr; }
+.paper .day-sum .ds-row .pt { font: 800 20px/1 var(--font-display); }
+.paper .day-sum .ds-row .pt small { font: 700 12px var(--font-body, sans-serif); color: var(--dim-strong, #8a7766); margin-left: 2px; }
+@media (max-width: 640px) { .paper .ds-title { font-size: 28px; } .paper .ds-big b { font-size: 34px; } .paper .psq i { width: 38px; font-size: 12px; } }
+@media (prefers-reduced-motion: reduce) { .paper .ds-spark { animation: none; } }
