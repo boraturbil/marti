@@ -27,7 +27,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 let last = 0;
 
 async function getJson(url) {
-  for (let attempt = 0; attempt < 6; attempt++) {
+  for (let attempt = 0; attempt < 40; attempt++) {
     const wait = last + DELAY - Date.now();
     if (wait > 0) await sleep(wait);
     last = Date.now();
@@ -37,8 +37,9 @@ async function getJson(url) {
       res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' }, signal: AbortSignal.timeout(30000) });
     } catch (e) { if (process.env.PVDBG) console.log("err", e.message, url); stats.retries++; await sleep(1000 * 2 ** attempt); continue; }
     if (res.status === 404) return { notFound: true };
-    if (res.status === 429 || res.status >= 500) { if (process.env.PVDBG) console.log("retry", res.status, url); stats.retries++; const ra = +res.headers.get("retry-after") || 0; await sleep(Math.max(ra * 1000 + 500, 2000 * 2 ** attempt)); continue; }
+    if (res.status === 429 || res.status >= 500) { if (process.env.PVDBG) console.log('retry', res.status, 'ra', res.headers.get('retry-after')); stats.retries++; const ra = +res.headers.get('retry-after') || 0; await sleep(Math.min(120000, Math.max(ra * 1000 + 1000, 3000))); continue; }
     if (!res.ok) { stats.failures++; return null; }
+    DELAY = Math.max(300, DELAY * 0.95);
     const jj = await res.json();
     if (jj && jj.error && jj.error.code === 'maxlag') { stats.retries++; await sleep(3000 * (attempt + 1)); continue; }
     return jj;
@@ -119,6 +120,8 @@ async function main() {
   const args = parseArgs(process.argv);
   fs.mkdirSync(OUT_DIR, { recursive: true });
   const pools = args.only ? [args.only] : fs.readdirSync(POOL_DIR).filter(f => f.endsWith('.js')).map(f => f.slice(0, -3));
+  const PRIO = ['sarki', 'meyve', 'sebze', 'corba', 'tatli', 'kahvaltilik', 'meslek', 'icat', 'uzay_sondasi', 'turk_dizisi', 'turk_filmi', 'prog_dili'];
+  pools.sort((a, b) => { const x = PRIO.indexOf(a), y = PRIO.indexOf(b); return (x < 0 ? 99 : x) - (y < 0 ? 99 : y); });
   for (const id of pools) {
     const pool = loadPool(id);
     if (!pool) { console.log(id + ': not loadable'); continue; }
@@ -126,14 +129,19 @@ async function main() {
     let qids = [...new Set(pool.rows.map(r => r[si]).filter(s => /^Q\d+$/.test(s)))];
     if (args.limit) qids = qids.slice(0, args.limit);
     const before = stats.requests;
-    await resolveBatch(qids, args.offline);
     const out = {};
-    const wds = {};
-    for (const q of qids) wds[q] = rd(path.join(CACHE, 'wd', q + '.json'));
-    const trv = await fetchViews('tr', qids.map(q => ({ qid: q, title: wds[q] && wds[q].tr })), args.offline);
-    const env = await fetchViews('en', qids.map(q => ({ qid: q, title: wds[q] && wds[q].en })), args.offline);
-    for (const q of qids) out[q] = { tr: trv[q] || 0, en: env[q] || 0, raw: 3 * (trv[q] || 0) + (env[q] || 0) };
-    wr(path.join(OUT_DIR, `pv_${id}.json`), out);
+    const outP = path.join(OUT_DIR, `pv_${id}.json`);
+    for (let c = 0; c < qids.length || c === 0; c += 100) {
+      const ch = qids.slice(c, c + 100);
+      await resolveBatch(ch, args.offline);
+      const wds = {};
+      for (const q of ch) wds[q] = rd(path.join(CACHE, 'wd', q + '.json'));
+      const trv = await fetchViews('tr', ch.map(q => ({ qid: q, title: wds[q] && wds[q].tr })), args.offline);
+      const env = await fetchViews('en', ch.map(q => ({ qid: q, title: wds[q] && wds[q].en })), args.offline);
+      for (const q of ch) out[q] = { tr: trv[q] || 0, en: env[q] || 0, raw: 3 * (trv[q] || 0) + (env[q] || 0) };
+      wr(outP, out); // incremental: partial results are on disk after every chunk
+      if (qids.length > 100) console.log(`  ${id} ${Math.min(c + 100, qids.length)}/${qids.length} req=${stats.requests}`);
+    }
     console.log(`${id}: ${qids.length} qids, ${stats.requests - before} requests`);
   }
   console.log(JSON.stringify(stats));

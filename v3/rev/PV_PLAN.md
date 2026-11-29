@@ -1,4 +1,5 @@
 # Plan: real-data popularity (pv) + pool expansion (approved by user 2026-11-29)
+CHANGE (W1b, 2026-11-29): pageviews now come from the MediaWiki action API (prop=pageviews, 50 titles/request, maxlag=5, last ~60 days) because the per-article REST endpoint is rate-limited. Window is 60 days, NOT 12 months: raw = 3*tr60d + en60d (wherever this plan says 12m/tr12m/en12m read 60d). Cache: out/cache/pv/{tr60,en60}/{qid}.json (old tr/en dirs = obsolete REST cache).
 Decisions: network OK (Wikimedia API, cached, ~10-30k req); size budget = lazy-load pool+share per question (W5, later); KARAR 9 stays.
 Python NOT installed: Node 18+ only (global fetch). Run from D:\martı\v3. After edits always run: node tools/match_test.js, node tools/score_test.js, node tools/check.js --demo (2 known size errors pre-exist). Workers own disjoint files; never edit others'. Do not commit (main session commits). Generic User-Agent only: `pusulla-harvest/1.0 (offline quiz data tool)`; no personal/project info.
 
@@ -7,7 +8,7 @@ Python NOT installed: Node 18+ only (global fetch). Run from D:\martı\v3. After
 - engine.js: NADIR (KARAR 9 ~line 336) = rows not on share list score TAM; combo modes (~361-379) use `sl` as popularity fallback (mostly ties -> time axis decides). ui/tiers.js (~43-45) example per tier = highest `sl` row.
 
 ## Score
-Source: Wikimedia Pageviews REST per-article monthly, last 12 months, tr.wikipedia + en.wikipedia (title via Wikidata wbgetentities sitelinks, redirects resolved). raw = 3*tr12m + en12m. pv = round(99*log10(1+raw)/log10(1+maxRawInPool)) (0-99). Store pv in the existing `sl` column (meaning changes; old sitelinks kept only in out/ cache). Curated Turkish manual rows: pv = max(pv, prior) with prior tiers A=80,B=60,C=40 recorded with a reason in data/manual/<pool>.js.
+Source: Wikimedia action-API prop=pageviews, last ~60 days (was REST monthly 12m), tr.wikipedia + en.wikipedia (title via Wikidata wbgetentities sitelinks, redirects resolved). raw = 3*tr12m + en12m. pv = round(99*log10(1+raw)/log10(1+maxRawInPool)) (0-99). Store pv in the existing `sl` column (meaning changes; old sitelinks kept only in out/ cache). Curated Turkish manual rows: pv = max(pv, prior) with prior tiers A=80,B=60,C=40 recorded with a reason in data/manual/<pool>.js.
 Share: w = raw^0.7; top K=200 by w; scale so sum = 65% (rest = implicit long tail). Emit data/share/<qid>.js as {"estimated":true,"by":"wiki-pageviews-2026-11","method":"tr*3+en, 12mo, ^0.7, top200->65%","list":[[label,pct],...]}. Old LLM share only as tiebreak for raw=0 rows, never averaged. UI text: "Paylar Wikipedia ilgisinden (tr+en sayfa görüntüleme) tahmin edilmiştir, gerçek oyuncu verisi değildir." (Turkish, verbatim).
 
 ## Tasks
