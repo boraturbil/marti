@@ -321,7 +321,7 @@
       line.appendChild(h('span', { class: 'res-ans', text: player.label }));
       var meta = [];
       if (player.year !== null && player.year !== undefined) meta.push(fy(player.year, player.approx));
-      if (player.share !== null && player.share !== undefined) meta.push('%' + player.share + ' tahmini pay');
+      if (player.share !== null && player.share !== undefined) meta.push('%' + player.share);
       else if (d.kind === 'pop' && d.modeId === 'nadir') meta.push('listede yok: çok nadir');
       if (meta.length) line.appendChild(h('span', { class: 'res-meta', text: meta.join(' · ') }));
     }
