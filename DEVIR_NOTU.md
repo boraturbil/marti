@@ -1,3 +1,8 @@
+## UPDATE 2026-11-29 evening: plates
+- 72-plate set generated (B0-B5, ~154 credits, balance 4946.42). 60 new webp in v3/assets/paper/bg_PLATE.webp, v3/scenes/plates72.js generated (NOT yet wired: not in index.html, no q.scene per question, no motion upgrade, no plates72_test, no report).
+- Next: finish wiring per v3/rev/LEVHA72_PLAN.md (register in diorama/core, q.scene, crossfade/parallax/idle drift), generate ~10 missing mover sprites. Flags: bm_meydani, selimiye_edirne need review.
+- Source PNGs stay untracked in v3/shots/ai_bg/levha72/.
+
 # Martı — Devir notu (güncelleme: 2026-11-29, öğleden sonra)
 
 ## LATEST (2026-11-29 afternoon session; supersedes older "no agents running" lines) — read first
