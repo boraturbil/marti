@@ -151,7 +151,7 @@
 
   function renderKeys() {
     U.clear(els.keys);
-    els.keys.classList.remove('keys--tl');
+    els.keys.classList.remove('keys--tl', 'tl-v-a');
     var items;
     if (st.exitAsk) items = [[['↵'], 'menüye dön'], [['Esc'], 'devam et']];
     else if (st.sub === 'confirm') items = [[['↵'], 'evet'], [['Esc'], 'hayır, düzelt']];
