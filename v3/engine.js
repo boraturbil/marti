@@ -539,18 +539,12 @@
       prevEntry = ent;
     }
     var TAM_COUNT = tamCount(modeId);
-    // Katmanlar TAM sayısına oranlı büyür: ÇOK YAKIN 2x, YAKIN 4x, UZAK 8x, kalanı ZAYIF.
-    // Havuz küçükse (her katmana yer yoksa) oranlar havuza göre küçültülür.
-    var mult = [2, 4, 8];
-    var want = TAM_COUNT * (2 + 4 + 8);
-    var rest = n - TAM_COUNT;
-    var scale = rest > 0 && want >= rest ? (rest * 0.75) / want : 1; // küçük havuzda ~%25 ZAYIF kalsın
+    // Kullanıcı kararı: TAM dışındaki cevaplar 4 katmana EŞİT bölünür (ÇOK YAKIN/YAKIN/UZAK/ZAYIF).
+    var maxRank = 0;
+    for (var mr = 0; mr < n; mr++) if (rank[mr] > maxRank) maxRank = rank[mr];
+    var rest = Math.max(0, maxRank - TAM_COUNT);
     var bounds = [];
-    var acc = TAM_COUNT;
-    for (var b = 0; b < 3; b++) {
-      acc += Math.max(1, Math.round(TAM_COUNT * mult[b] * scale));
-      bounds.push(acc);
-    }
+    for (var b = 1; b <= 3; b++) bounds.push(TAM_COUNT + Math.round(rest * b / 4));
     var order = ['cokyakin', 'yakin', 'uzak'];
     for (var j = 0; j < n; j++) {
       var tid;
