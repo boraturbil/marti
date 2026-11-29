@@ -819,7 +819,7 @@
           pool: rawPool || items,
           rowIndex: item && typeof item._rowIndex === 'number' ? item._rowIndex : -1,
           row: item,
-          percent: getConfig('COMBO_MODES', ['klasik', 'gundem', 'antika', 'kesif']).indexOf(modeId) >= 0
+          percent: false // tüm modlar sabit katman puanı: 100, 70, 50, 30, 10
         });
         if (eRes && typeof eRes.points === 'number') {
           return eRes;

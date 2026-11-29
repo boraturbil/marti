@@ -8,7 +8,7 @@
   var U = ui.util, h = U.h, doc = global.document;
 
   var back = null, win = null, openName = null, returnTo = null, asOf = null, sessionReports = 0;
-  var FALLBACK_ATTR = 'Soru adayları Vikiveri (CC0), Vikipedi (CC BY-SA 4.0) ve GeoNames (CC BY 4.0) verilerinden derlenmiştir. KARMA modunda soru puanı 0–100 arası sürekli yüzdeliktir (en iyi cevap 100, en kötü 0). Paylar yapay zekâ tahminidir.';
+  var FALLBACK_ATTR = 'Soru adayları Vikiveri (CC0), Vikipedi (CC BY-SA 4.0) ve GeoNames (CC BY 4.0) verilerinden derlenmiştir. Paylar yapay zekâ tahminidir.';
   var KIND = { none: 'havuzda yok', fuzzy: 'yanlış eşleşme şüphesi', wrong: 'yanlış eşleşti' };
 
   function metaAttribution() {
@@ -86,7 +86,7 @@
           h('div', { class: 'ov-tiers' }, tiers.map(function (t) {
             return h('div', null, [h('i', { style: 'background:var(--tier-' + t.id + ')' }), h('span', { text: t.label }), h('b', { text: String(t.points) })]);
           })),
-          h('p', { class: 'ov-small', text: 'Serbest tur 5 soru, en çok 500 puan; günün oyunu en çok 2400 puan (8 mod x 3 soru). KLASİK, GÜNDEM, ANTİKA ve KEŞİF modlarında soru puanı 0–100 arası sürekli yüzdeliktir (en iyi cevap 100, en kötü 0). Paylar yapay zekâ tahminidir.' })
+          h('p', { class: 'ov-small', text: 'Serbest tur 5 soru, en çok 500 puan; günün oyunu en çok 2400 puan (8 mod x 3 soru). Her modda soru puanı katmana göre sabittir: 100, 70, 50, 30, 10. Paylar yapay zekâ tahminidir.' })
         ])
       ]),
       h('div', { class: 'over', text: 'Klavye' }),
