@@ -1,0 +1,6 @@
+1. Completed the `C5_MISC` completeness pass across all 8 assigned open pools via deterministic, idempotent script [C5_MISC.js](file:///D:/mart%C4%B1/v3/tools/fix/C5_MISC.js) and logged sources in [C5_MISC_sources.json](file:///D:/mart%C4%B1/v3/rev/agy/C5_MISC_sources.json).
+2. Expanded pool coverage: `meslek` (888->980), `insan_organi` (18->76), `muzik_aleti` (18->88), `muzik_turu` (18->100), `turk_markasi` (116->373, removing 6 non-Turkish/non-brand entries), `degerli_tas` (18->74), `dosya_uzantisi` (18->149, all with dotted and non-dotted forms), and `bilgisayar_donanimi` (18->68).
+3. Coverage guard: `muzik_aleti_01` (1.0->0.2045) and `degerli_tas_01` (0.9444->0.2297) lost `yaygin`/`nadir` until new labels receive Trends shares; all unmeasured labels are listed in [C5_MISC_REPORT.md](file:///D:/mart%C4%B1/v3/rev/agy/C5_MISC_REPORT.md).
+4. Verified `node --check` on all edited files, idempotency on second run (0 changes), `alias_audit.js` (0 new collisions, 0 generic, 0 short), `match_test.js` (22/22), `score_test.js` (22/22), `game_smoke.js` (9/9), and `v2/tools/check.js` (868/868).
+5. Committed and pushed only `C5_MISC` files to `entegrasyon` as commit `b974774`.
+exit 0

@@ -1,0 +1,6 @@
+1. Broadened all 9 food/drink pools (`corba`, `kahvaltilik`, `tatli`, `meyve`, `sebze`, `turk_kebabi`, `peynir_cesidi`, `baharat`, `icecek`) from 1,802 to 2,256 rows (+454 rows, +883 aliases) via the deterministic, idempotent script [C3_FOOD.js](file:///D:/martı/v3/tools/fix/C3_FOOD.js).
+2. Preserved all existing labels and rows without writing share values, strictly respected `invalid` lists and scope (`ALKOLSÜZ İÇECEK` for `icecek`, kebabs + meat dishes for `turk_kebabi`), and kept every pool well under 245 KB (max `tatli.js` at 41.1 KB).
+3. Verified all acceptance tests: `v2/tools/check.js` (868/868), `v3/tools/game_smoke.js` (9/9), `v3/tools/score_test.js` (22/22), `v3/tools/match_test.js` (22/22), `node --check` on all edited JS files, and zero new collisions in `v3/tools/alias_audit.js`.
+4. Logged sources and all 454 unmeasured labels needing shares in [C3_FOOD_sources.json](file:///D:/martı/v3/rev/agy/C3_FOOD_sources.json) and documented coverage/mode shifts (`kahvaltilik_01`, `turk_kebabi_01`, `peynir_cesidi_01`, `baharat_01`, `icecek_01` temporarily dropping `yaygin`/`nadir` until shares are measured) in [C3_FOOD_REPORT.md](file:///D:/martı/v3/rev/agy/C3_FOOD_REPORT.md).
+5. Committed only the 12 `C3_FOOD` files as `a4626d0` and pushed to `origin/entegrasyon`.
+exit 0

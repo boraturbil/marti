@@ -1,0 +1,9 @@
+root agent idle; waiting for 1 background task(s) to finish
+I've applied the question-card CSS adjustments, the sky-lane/exclusion and water-depth fixes in `diorama.js`, and extended `shots2k.js`. The screenshot capture is currently running in the background; I'll inspect the frames as soon as it finishes.
+I tightened the sky lane lower bound to `0.30` so birds, clouds, and astronauts stay well above the cat and buildings, and added a readiness wait in `shots2k.js` so every `bogaz` frame captures the active question screen. Re-capturing `v3/shots/soru_ust/` now.
+1. Raised the question card (`padding-top: clamp(8px, 1.1vh, 14px)`) and scaled it ~11–12.5% larger on PC in [paper.css](file:///D:/martı/v3/paper.css) while keeping the top HUD, result card, and answer dock untouched.
+2. Added dedicated non-overlapping sky lanes (`y` in `[0.08..0.30]`), same-lane uniform speeds, live question-card bounding-rect fade exclusion (`cardFade`), and 12px sprite clearance (`boxFade`) in [diorama.js](file:///D:/martı/v3/scenes/diorama.js).
+3. Fixed water/road mover depth order and boundaries in [diorama.js](file:///D:/martı/v3/scenes/diorama.js): tightened `front` railing clip lines, sorted water movers back-to-front, and constrained `xr` bounds with horizontal clipping so ferries/boats/trains stay behind railings and off bridges.
+4. Extended [shots2k.js](file:///D:/martı/v3/tools/shots2k.js) to capture 5 question-screen frames 2s apart across `bogaz`, `cumhuriyet`, and `uzay` at `1920x1080` and `1366x768` (`v3/shots/soru_ust/`) and visually confirmed zero overlaps.
+5. Verified all checks (`check.js` 868/868, `game_smoke.js` 9/9, `score_test.js` 22/22, `match_test.js` 22/22, `node --check`), wrote [W1_UI_REPORT.md](file:///D:/martı/v3/rev/agy/W1_UI_REPORT.md), and pushed commit `109b87f` to `entegrasyon`.
+exit 0

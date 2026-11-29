@@ -1,0 +1,6 @@
+1. Completed the deterministic, idempotent completeness pass for all 7 owned pools via [C4_PEOPLE.js](file:///D:/martı/v3/tools/fix/C4_PEOPLE.js) with sources logged in [C4_PEOPLE_sources.json](file:///D:/martı/v3/rev/agy/C4_PEOPLE_sources.json).
+2. Expanded rows (before -> after): `f1_pilotu` 18 -> 94 (all World Champions 1950–2026 + full 2024–2026 grids incl. Cadillac), `savas_antlasma` 18 -> 78 (Turkish + world treaties with signing years), `bilim_insani` 18 -> 131, `klasik_besteci` 18 -> 89, `spor_dali` 282 -> 321 (46 added, 7 non-sport noise rows removed), `spor_ekipmani` 18 -> 93, and verified `cumhurbaskani` 12 -> 12 current to 2026-11.
+3. All acceptance tests passed: `v2/tools/check.js` (868/868), `v3/tools/game_smoke.js` (9/9), `v3/tools/score_test.js` (22/22), `v3/tools/match_test.js` (22/22), `node --check` on all edited JS files, and `alias_audit.js` (0 collisions, 0 new dups).
+4. Coverage guard & unmeasured labels needing Google Trends shares (which temporarily closed `yaygin`/`nadir` on the 5 expanded open pools) are documented in [C4_PEOPLE_REPORT.md](file:///D:/martı/v3/rev/agy/C4_PEOPLE_REPORT.md).
+5. Committed only the 10 owned files (`2f3ef36`) and pushed cleanly to `origin/entegrasyon`.
+exit 0

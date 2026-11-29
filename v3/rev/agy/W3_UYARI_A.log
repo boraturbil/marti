@@ -1,0 +1,6 @@
+1. Created [invalid_a.js](file:///D:/martı/v3/data/invalid_a.js) (49.7 KB, under the 220 KB limit) populating `PUSULLA_INVALID` for all 39 questions in [q_demo.js](file:///D:/martı/v3/data/q_demo.js).
+2. Added 48–56 curated Turkish wrong answers per question (2,017 aliases across 277 groups, 1–8 aliases per group, friendly Turkish reasons <= 74 chars).
+3. Verified zero overlaps with all 39 pools, zero duplicates with existing `q.invalid`, `node --check` pass, and `invalid_test.js` 9/9 pass.
+4. Ran repo checks: `v2/tools/check.js` 868/868, `game_smoke.js` 9/9, `match_test.js` 22/22 (`score_test.js` 16/17 due to concurrent edits in other files).
+5. Committed only `v3/data/invalid_a.js` (`ca63e2b`), pushed to `origin/entegrasyon`, and wrote [W3_UYARI_A_REPORT.md](file:///D:/martı/v3/rev/agy/W3_UYARI_A_REPORT.md).
+exit 0

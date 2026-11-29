@@ -1,0 +1,36 @@
+=== menu @ 1280x784 (keysVisible=true) ===
+  keys: [{"i":0,"text":"↑↓←→Yön seç","rect":{"x":437,"y":744,"r":610,"b":774,"w":173,"h":30}},{"i":1,"text":"SGünün rotası","rect":{"x":623,"y":744,"r":748,"b":774,"w":124,"h":29}},{"i":2,"text":"↵Başla","rect":{"x":761,"y":745,"r":843,"b":773,"w":82,"h":28}}]
+  overlaps: NONE
+=== menu @ 1070x656 (keysVisible=true) ===
+  keys: [{"i":0,"text":"↑↓←→Yön seç","rect":{"x":332,"y":616,"r":505,"b":646,"w":173,"h":30}},{"i":1,"text":"SGünün rotası","rect":{"x":518,"y":616,"r":643,"b":646,"w":124,"h":29}},{"i":2,"text":"↵Başla","rect":{"x":656,"y":617,"r":738,"b":645,"w":82,"h":28}}]
+  overlaps: NONE
+=== menu @ 920x656 (keysVisible=true) ===
+  keys: [{"i":0,"text":"↑↓←→Yön seç","rect":{"x":257,"y":616,"r":430,"b":646,"w":173,"h":30}},{"i":1,"text":"SGünün rotası","rect":{"x":443,"y":616,"r":568,"b":646,"w":124,"h":29}},{"i":2,"text":"↵Başla","rect":{"x":581,"y":617,"r":663,"b":645,"w":82,"h":28}}]
+  overlaps: NONE
+=== menu @ 375x812 (keysVisible=false) ===
+  keys: []
+  overlaps: NONE
+=== question @ 1280x784 (keysVisible=true) ===
+  keys: [{"i":0,"text":"↵gönder","rect":{"x":459,"y":745,"r":552,"b":773,"w":93,"h":29}},{"i":1,"text":"Tabdüğmelere geç","rect":{"x":565,"y":744,"r":714,"b":774,"w":148,"h":30}},{"i":2,"text":"Escmenü","rect":{"x":727,"y":745,"r":821,"b":773,"w":94,"h":28}}]
+  answer: {"x":290,"y":619,"r":990,"b":693,"w":700,"h":74}
+  qdock: {"x":290,"y":619,"r":990,"b":726,"w":700,"h":108}
+  cat: {"x":524,"y":250,"r":757,"b":509,"w":233,"h":259}
+  overlaps: NONE
+=== question @ 1070x656 (keysVisible=true) ===
+  keys: [{"i":0,"text":"↵gönder","rect":{"x":354,"y":617,"r":447,"b":645,"w":93,"h":29}},{"i":1,"text":"Tabdüğmelere geç","rect":{"x":460,"y":616,"r":609,"b":646,"w":148,"h":30}},{"i":2,"text":"Escmenü","rect":{"x":622,"y":617,"r":716,"b":645,"w":94,"h":28}}]
+  answer: {"x":185,"y":491,"r":885,"b":565,"w":700,"h":74}
+  qdock: {"x":185,"y":491,"r":885,"b":598,"w":700,"h":108}
+  cat: {"x":438,"y":209,"r":633,"b":426,"w":195,"h":217}
+  overlaps: NONE
+=== question @ 920x656 (keysVisible=true) ===
+  keys: [{"i":0,"text":"↵gönder","rect":{"x":279,"y":617,"r":372,"b":645,"w":93,"h":29}},{"i":1,"text":"Tabdüğmelere geç","rect":{"x":385,"y":616,"r":534,"b":646,"w":148,"h":30}},{"i":2,"text":"Escmenü","rect":{"x":547,"y":617,"r":641,"b":645,"w":94,"h":28}}]
+  answer: {"x":110,"y":491,"r":810,"b":565,"w":700,"h":74}
+  qdock: {"x":110,"y":491,"r":810,"b":598,"w":700,"h":108}
+  cat: {"x":363,"y":209,"r":558,"b":426,"w":195,"h":217}
+  overlaps: NONE
+=== question @ 375x812 (keysVisible=false) ===
+  keys: []
+  answer: {"x":8,"y":730,"r":367,"b":794,"w":359,"h":64}
+  qdock: {"x":8,"y":730,"r":367,"b":804,"w":359,"h":74}
+  cat: {"x":67,"y":259,"r":309,"b":527,"w":242,"h":268}
+  overlaps: NONE

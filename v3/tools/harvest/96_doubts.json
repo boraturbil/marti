@@ -37,12 +37,24 @@
   ],
   "kahvaltilik_01": [
    {
+    "answer": "yeşil zeytin",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
     "answer": "bal-kaymak",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "tereyağı",
     "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
    },
    {
     "answer": "tahin-pekmez",
     "reason": "tr: entity \"Tahini & Molasses [Food]\" may be a different sense, check"
+   },
+   {
+    "answer": "salatalık",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
    }
   ],
   "tatli_01": [
@@ -59,15 +71,15 @@
    {
     "answer": "Güney örümcek maymunu",
     "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
-   },
-   {
-    "answer": "Babun",
-    "reason": "tr: entity \"Huntsman spider [Animal]\" may be a different sense, check"
    }
   ],
   "meslek_01": [
    {
     "answer": "pratisyen hekimlik",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "yazar",
     "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
    },
    {
@@ -97,6 +109,10 @@
     "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
    },
    {
+    "answer": "atletizm",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
     "answer": "Bilardo",
     "reason": "tr: entity \"Cue sports [Sports]\" may be a different sense, check"
    },
@@ -105,8 +121,8 @@
     "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
    },
    {
-    "answer": "güreş",
-    "reason": "tr: entity \"Professional wrestling [Sports]\" may be a different sense, check"
+    "answer": "bisiklet sporu",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
    }
   ],
   "turk_markasi_01": [
@@ -117,6 +133,140 @@
    {
     "answer": "TUSAŞ",
     "reason": "tr: entity \"Turkish Aerospace Industries [Aerospace and defense company]\" may be a different sense, check"
+   }
+  ],
+  "havayolu_01": [
+   {
+    "answer": "Türk Hava Yolları",
+    "reason": "tr: entity \"Turkish Airlines [Airline]\" may be a different sense, check"
+   },
+   {
+    "answer": "Türk Hava Yolları",
+    "reason": "global: entity \"Turkish Airlines [Airline]\" may be a different sense, check"
+   }
+  ],
+  "turk_dizisi_01": [
+   {
+    "answer": "Fatmagül'ün Suçu Ne?",
+    "reason": "tr: entity \"What is Fatmagül's Fault? [Turkish television series]\" may be a different sense, check"
+   }
+  ],
+  "sarki_01": [
+   {
+    "answer": "Dağlar Dağlar",
+    "reason": "tr: entity \"Ses Verin Sesime Dağlar [Song by Sabahat Akkiraz]\" may be a different sense, check"
+   },
+   {
+    "answer": "Gülümse",
+    "reason": "tr: dominance cap, 28.9x the runner-up, capped at 3x"
+   }
+  ],
+  "super_lig_01": [
+   {
+    "answer": "Galatasaray",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Fenerbahçe",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   }
+  ],
+  "pixar_01": [
+   {
+    "answer": "Sevimli Canavarlar",
+    "reason": "global: entity \"Monsters, Inc. [2001 film]\" may be a different sense, check"
+   }
+  ],
+  "element_01": [
+   {
+    "answer": "altın",
+    "reason": "global: dominance cap, 4.0x the runner-up, capped at 3x"
+   }
+  ],
+  "gezegen_01": [
+   {
+    "answer": "Dünya",
+    "reason": "global: dominance cap, 10.0x the runner-up, capped at 3x"
+   }
+  ],
+  "cumhurbaskani_01": [
+   {
+    "answer": "Mustafa Kemal Atatürk",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Recep Tayyip Erdoğan",
+    "reason": "tr: dominance cap, 11.9x the runner-up, capped at 3x"
+   }
+  ],
+  "icat_01": [
+   {
+    "answer": "taş bıçak",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "ateş yakma",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "ot yatak",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "kemik iğne",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "çömlek",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "ekmek",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "ip",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "kayık",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "kil fırın",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "obsidyen ayna",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "yelkenli",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "kamış kalem",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "ustura",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "sabun",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "sandalye",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "cam kap",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Saat",
+    "reason": "tr: dominance cap, 9.1x the runner-up, capped at 3x"
    }
   ],
   "nehir_01": [

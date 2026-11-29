@@ -1,0 +1,56 @@
+  backoff 20s (Unexpected token 'L', "L><HEAD><m"... is not valid JSON)
+  backoff 60s (Unexpected token 'L', "L><HEAD><m"... is not valid JSON)
+ist_ilce_01 <tr> [topic] anchor Beyoğlu/Beykoz sig 30/30 fetched 1 :: Kadıköy 416.2, Esenyurt 308.2, Beylikdüzü 288.9, Maltepe 284.7, Beşiktaş 266.8
+tr_il_01 <tr> [topic] anchor Adana/Aydın sig 30/30 fetched 10 :: İstanbul 413.9, Ankara 299.9, İzmir 191.9, Bursa 139.3, Antalya 119.3
+ulke_01 <tr> [topic] anchor Türkiye/Almanya sig 30/30 fetched 0 :: Türkiye 100.0, Amerika Birleşik Devletleri 10.8, Almanya 9.4, Japonya 6.9, Rusya 5.9
+ulke_01 <global> [topic] anchor Türkiye/- sig 30/30 fetched 0 :: Amerika Birleşik Devletleri 396.1, Hindistan 365.4, Birleşik Krallık 267.7, Japonya 217.7, Fransa 172.6
+baskent_01 <tr> [topic] anchor Ankara/Paris sig 30/30 fetched 0 :: Ankara 100.0, Paris 3.2, Londra 2.9, Roma 2.2, Berlin 1.9
+baskent_01 <global> [topic] anchor Ankara/- sig 30/30 fetched 0 :: Paris 419.3, Londra 412.0, Tokyo 244.1, Madrid 241.0, Roma 239.1
+dunya_sehri_01 <global> [topic] anchor Moskova/- sig 25/25 fetched 1 :: New York 332.2, Londra 253.1, Singapur 203.7, Hong Kong 199.7, Dubai 197.0
+  backoff 20s (HTTP 429)
+  backoff 60s (HTTP 429)
+kahvaltilik_01 <tr> [topic] anchor kaşar peyniri/çökelek sig 21/25 fetched 8 :: çay 1132.9, yumurta 702.9, ekmek 678.0, domates 552.9, peynir 552.0
+tatli_01 <tr> [topic] anchor Çerez/Profiterol sig 23/25 fetched 2 :: Tatlı 136.4, Çikolata 128.3, Çerez 100.0, Dondurma 61.0, Baklava 37.0
+meyve_01 <tr> [topic] anchor Kiraz/Greyfurt sig 24/25 fetched 3 :: Limon 327.8, Elma 215.5, Üzüm 182.4, Muz 156.3, Karpuz 119.0
+sebze_01 <tr> [topic] anchor Salatalık/Brüksel lahanası sig 25/25 fetched 2 :: Patates 552.5, Domates 288.0, Soğan 241.0, Sarımsak 171.6, Nohut 163.1
+hayvan_01 <tr> [topic] anchor fil/Bal arısı sig 24/25 fetched 5 :: aslan 191.7, ayıgiller 181.7, Örümcek 101.3, fil 100.0, domuz 13.1
+meslek_01 <tr> [topic] anchor mühendis/Terzi sig 18/25 fetched 6 :: öğretmen 199.3, mühendis 100.0, şarkıcı 24.2, Aşçı 21.3, Berber 18.8
+spor_dali_01 <tr> [topic] anchor tenis/boks sig 21/25 fetched 11 :: futbol 550.5, basketbol 278.6, voleybol 250.4, satranç 130.3, Formula 1 126.0
+turk_markasi_01 <tr> [topic] anchor Beko/- sig 25/25 fetched 1 :: Türkiye Cumhuriyeti Ziraat Bankası 866.4, Türk Telekom 771.9, BİM 770.7, Garanti BBVA 691.1, Turkcell 568.0
+oyun_konsolu_01 <global> [topic] anchor Xbox Series X ve Series S/PlayStation Portable sig 19/25 fetched 11 :: Xbox One S 100.5, Xbox Series X ve Series S 100.0, Nintendo 3DS 100.0, PlayStation Portable 4.9, Wii 4.4
+  backoff 20s (Unexpected token '<', "<html lang"... is not valid JSON)
+  backoff 60s (Unexpected token '<', "<html lang"... is not valid JSON)
+prog_dili_01 <global> [topic] anchor SQL/Ruby sig 24/25 fetched 9 :: Python 259.1, Java 144.4, JavaScript 133.8, C 100.4, SQL 100.0
+video_oyunu_01 <tr> [topic] anchor League of Legends/Dota 2 sig 25/25 fetched 9 :: Minecraft 278.1, Roblox 216.4, Valorant 126.2, Brawl Stars 108.0, League of Legends 100.0
+video_oyunu_01 <global> [topic] anchor Valorant/God of War sig 25/25 fetched 8 :: Minecraft 633.2, Roblox 532.7, League of Legends 138.9, Grand Theft Auto V 107.9, Valorant 100.0
+otomobil_markasi_01 <tr> [topic] anchor Tesla/Chevrolet sig 24/25 fetched 8 :: BMW 323.2, Toyota 319.3, Mercedes 316.0, Honda 244.2, Ford Motor Company 213.5
+  backoff 20s (Unexpected token '<', "<html lang"... is not valid JSON)
+otomobil_markasi_01 <global> [topic] anchor Tesla/Mazda sig 24/25 fetched 7 :: Toyota 267.1, BMW 249.6, Honda 197.0, Mercedes 180.9, Audi 147.8
+havayolu_01 <tr> [topic] anchor AnadoluJet/Wizz Air sig 25/25 fetched 10 :: Türk Hava Yolları 316.8, Pegasus Hava Yolları 203.4, AnadoluJet 100.0, Emirates 7.8, Ryanair 5.9
+havayolu_01 <global> [topic] anchor AnadoluJet/Austrian Airlines sig 25/25 fetched 7 :: Ryanair 1465.6, Delta Air Lines 1431.8, American Airlines 1374.3, United Airlines 1154.9, Emirates 754.6
+turk_filmi_01 <tr> [topic] anchor Kış Uykusu/Susuz Yaz sig 25/25 fetched 9 :: Recep İvedik 731.4, Issız Adam 284.1, Organize İşler 277.6, G.O.R.A. 262.8, Kuru Otlar Üstüne 261.6
+film_01 <tr> [topic] anchor Forrest Gump/- sig 25/25 fetched 6 :: Yıldızlararası 363.9, Harry Potter ve Felsefe Taşı 344.4, Titanik 330.3, Baba 327.4, Matrix 313.5
+film_01 <global> [topic] anchor Forrest Gump/- sig 25/25 fetched 6 :: Yıldızlararası 245.8, Titanik 245.4, Oppenheimer 216.8, Avatar 186.5, Gladyatör 176.1
+turk_dizisi_01 <tr> [topic] anchor Aşk-ı Memnu/- sig 25/25 fetched 7 :: Kızılcık Şerbeti 706.4, Arka Sokaklar 417.1, Kurtlar Vadisi 310.0, Yalı Çapkını 303.4, Çukur 299.9
+  backoff 20s (Unexpected token '<', "<html lang"... is not valid JSON)
+  backoff 20s (Unexpected token '<', "<html lang"... is not valid JSON)
+sarki_01 <tr> [topic] anchor Viva La Vida/Just Dance sig 24/25 fetched 10 :: Gülümse 16193.6, Bangaranga 560.4, Someone Like You 179.8, Summertime Sadness 159.1, Judas 145.9
+super_lig_01 <tr> [topic] anchor Trabzonspor/Eyüpspor sig 16/18 fetched 6 :: Beşiktaş 274.5, Trabzonspor 100.0, Amedspor 37.7, Samsunspor 33.1, Konyaspor 26.8
+para_birimi_01 <tr> [topic] anchor Euro/Rus rublesi sig 30/30 fetched 15 :: Türk lirası 222.5, Amerikan doları 154.0, Euro 100.0, İngiliz sterlini 11.6, Rus rublesi 4.9
+para_birimi_01 <global> [topic] anchor İngiliz sterlini/- sig 30/30 fetched 9 :: Amerikan doları 617.6, Euro 381.5, Hindistan rupisi 137.7, Japon yeni 102.8, İngiliz sterlini 100.0
+pixar_01 <global> [topic] anchor Yukarı Bak/Hadi Gidelim sig 30/30 fetched 11 :: Ters Yüz 395.2, Ters Yüz 2 395.2, Oyuncak Hikâyesi 365.0, Arabalar 243.9, Sevimli Canavarlar 184.3
+element_01 <global> [topic] anchor demir/uranyum sig 30/30 fetched 10 :: altın 512.8, magnezyum 128.3, gümüş 126.7, demir 100.0, alüminyum 64.9
+gezegen_01 <global> [topic] anchor Dünya/Mars sig 12/13 fetched 6 :: Dünya 100.0, Mars 10.0, Jüpiter 7.0, Satürn 6.6, Venüs 6.5
+osmanli_padisahi_01 <tr> [topic] anchor Osman Gazi/- sig 30/30 fetched 9 :: II. Mehmed 423.5, Kanuni Sultan Süleyman 186.9, II. Abdülhamid 162.5, I. Selim 102.6, Osman Gazi 100.0
+cumhurbaskani_01 <tr> [topic] anchor Recep Tayyip Erdoğan/İsmet İnönü sig 11/12 fetched 5 :: Recep Tayyip Erdoğan 100.0, İsmet İnönü 8.4, Turgut Özal 7.1, Celâl Bayar 6.1, Süleyman Demirel 5.0
+dk_sampiyon_01 <tr> [topic] anchor Uruguay/- sig 8/8 fetched 1 :: İspanya 1623.2, Arjantin 1063.2, İngiltere 655.1, Almanya 640.6, Brezilya 456.5
+dk_sampiyon_01 <global> [topic] anchor Uruguay/- sig 8/8 fetched 1 :: Arjantin 619.8, Brezilya 535.3, Fransa 530.8, İspanya 444.0, İngiltere 377.6
+olimpiyat_sehri_01 <global> [topic] anchor Moskova/- sig 23/23 fetched 7 :: Paris 259.2, Londra 254.7, Tokyo 151.0, Roma 147.7, Berlin 140.0
+  backoff 20s (HTTP 429)
+icat_01 <tr> [topic] anchor Saat/Çamaşır makinesi sig 9/25 fetched 7 :: Saat 100.0, madeni para 11.0, Çamaşır makinesi 9.0, tekerlek 5.6, kilit 4.4
+  backoff 20s (Unexpected token 'l', "l lang="en"... is not valid JSON)
+  backoff 60s (Unexpected token 'l', "l lang="en"... is not valid JSON)
+  backoff 120s (Unexpected token 'l', "l lang="en"... is not valid JSON)
+  backoff 240s (Unexpected token 'l', "l lang="en"... is not valid JSON)
+  backoff 480s (Unexpected token 'l', "l lang="en"... is not valid JSON)
+EXIT 1

@@ -1,0 +1,6 @@
+1. Created [invalid_b.js](file:///D:/martı/v3/data/invalid_b.js) (41.4 KB) with curated Turkish wrong-answer groups for all 30 questions in [q_demo2.js](file:///D:/martı/v3/data/q_demo2.js) (1,609 new aliases, 51–56 per question, max 76-char reasons).
+2. Verified syntax, loader (`PUSULLA_INVALID` = 30 keys), and zero overlap with any valid pool row, alias, `matcher.js` valid match, or existing `q.invalid` entry.
+3. Passed `v2/tools/check.js` (868/868), `v3/tools/game_smoke.js` (9/9), and `v3/tools/match_test.js` (22/22); `v3/tools/invalid_test.js` reported 0 conflicts from `invalid_b.js` (remaining failures in `invalid_test.js` and `score_test.js` are pre-existing in other files).
+4. Wrote the detailed worker report to [W3_UYARI_B_REPORT.md](file:///D:/martı/v3/rev/agy/W3_UYARI_B_REPORT.md).
+5. Synced with `origin/entegrasyon` and pushed commit `c1c9e1d` containing only `v3/data/invalid_b.js` and `v3/rev/agy/W3_UYARI_B_REPORT.md`.
+exit 0

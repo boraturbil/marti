@@ -1,0 +1,7 @@
+Running the full test suite and syntax checks now — I'll review the results as soon as the command finishes.
+1. Added `MODE_FIT` (exact 69-question map from [mode_fit.json](file:///D:/mart%C4%B1/v3/rev/agy/mode_fit.json)) to [config.js](file:///D:/mart%C4%B1/v3/config.js) and updated `axesOf` in [engine.js](file:///D:/mart%C4%B1/v3/engine.js) to intersect with `MODE_FIT` (unlisted => `['yaygin','nadir']`) and `modesOff` on pool/question, recomputing `time`/`pop`/`combo`/`axis`.
+2. Fixed [engine.js](file:///D:/mart%C4%B1/v3/engine.js) `date` month regex (`/^-?\d{1,4}-(\d{2})/`), `normalizeRow` `date` mapping, multi-year `filterPool` range & `axesOf` distinct-year counts, and `scoreAnswer` `bestList` ordering (`points` desc, `rankAll` asc with `null` last, `sl` desc).
+3. Updated [daily.js](file:///D:/mart%C4%B1/v3/daily.js) to use `engine.axesOf(q, pool).modes` exclusively and fill combo-leg shortfalls with unused time/pop-eligible questions instead of repeating within a cycle.
+4. Expanded [score_test.js](file:///D:/mart%C4%B1/v3/tools/score_test.js) (22/22) and [daily_sim.js](file:///D:/mart%C4%B1/v3/tools/daily_sim.js) (real-data table: 46/69 eligible, 24.00 legs/day, 0 repeats/cycle; combo=1/day, pop=12/day, time=11/day); `v2/tools/check.js` 868/868, `game_smoke.js` 9/9, `match_test.js` 22/22, and all `node --check` passed.
+5. Wrote [M1_ENG_REPORT.md](file:///D:/mart%C4%B1/v3/rev/agy/M1_ENG_REPORT.md) and pushed commit `0b1994b` to `entegrasyon` touching only M1_ENG-owned files.
+exit 0
