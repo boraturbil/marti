@@ -158,8 +158,16 @@
 
   /* ---------------- katmanlar ve döngü ---------------- */
   var themes = {}, layers = [], front = 0, G = { W: 0, H: 0, S: 3 }, G2 = { W: 0, H: 0, S: 3 }, PAD = 0;
-  var cache = {}, cur = 'bogaz', forced = null, fading = false, fadeTimer = 0;
+  var cache = {}, cur = 'bogaz', curHome = null, forced = null, fading = false, fadeTimer = 0;
   var walkerCv = null, walkerCtx = null;
+
+  function dioHasPlate(id) {
+    var d = P.scene && P.scene.diorama;
+    return Boolean(id && d && typeof d.hasPlate === 'function' && d.hasPlate(id));
+  }
+  function validScene(id) {
+    return Boolean(id && (themes[id] || dioHasPlate(id)));
+  }
   var raf = 0, last = 0, t0 = 0, reduced = false, running = false;
   var isDebug = false, dbgLast = 0;
   try { isDebug = /(?:^|[?&])debug(?:=|$)/.test((global.location && global.location.search) || ''); } catch (e) { isDebug = false; }
@@ -360,7 +368,7 @@
     front = 1 - front; fading = false;
   }
   function show(id) {
-    if (!themes[id]) id = 'bogaz';
+    if (!validScene(id)) id = (curHome && validScene(curHome)) ? curHome : 'bogaz';
     if (!layers.length) { cur = id; return; }
     if (id === cur && !fading) return;
     if (fading) finishFade();
@@ -384,11 +392,19 @@
   function setScene(eraId, opts) {
     if (forced) { show(forced); return; }
     var yr = opts && opts.year;
-    var id = (opts && opts.scene && themes[opts.scene]) ? opts.scene : pick(eraId, yr);
     var hasYear = yr !== null && yr !== undefined && yr !== '' && !isNaN(+yr);
+    var ph = phaseName(), inGame = (ph === 'question' || ph === 'result');
+    var sc = (opts && opts.scene && validScene(opts.scene)) ? opts.scene : null;
+    if (sc) curHome = sc;
+    else if (eraId === 'simdi' && !hasYear && !(opts && opts.scene)) curHome = null;
+    // Soru levhası kilidi: sorunun kendi levhası varken (soru + sonuç fazı) yıl/dönem başka levhaya götürmez.
+    // Yalnız walkTo (geliştirici/test yürüyüşü) opts.free ile kilidi aşar.
+    if (!sc && !(opts && opts.free) && inGame && curHome && validScene(curHome)) sc = curHome;
+    var id = sc || pick(eraId, yr);
     var target = hasYear ? +yr : (id === 'bogaz' ? asOfYear() : (MID[id] !== undefined ? MID[id] : asOfYear()));
-    var ph = phaseName();
-    var canWalk = !reduced && eraId !== 'simdi' && (ph === 'question' || ph === 'result') && layers.length;
+    var canWalk = !reduced && eraId !== 'simdi' && inGame && layers.length;
+    // Levha değişimi (yeni soru) her zaman yumuşak geçiş: başka levhaya yürüyüş/kaydırma yok.
+    if (sc && id !== cur) canWalk = false;
 
     if (!canWalk) {
       if (walk) finishWalk();
@@ -436,7 +452,7 @@
       if (e.min === null || e.max === null || e.min === undefined || e.max === undefined) continue;
       if (y >= e.min && y <= e.max) { eraId = e.id; break; }
     }
-    setScene(eraId, { year: y });
+    setScene(eraId, { year: y, free: true });
   }
 
   function mount(root) {
@@ -464,7 +480,7 @@
     resize();
     start();
     var m = /[?&]scene=([a-z0-9_]+)/.exec((global.location && global.location.search) || '');
-    if (m && themes[m[1]]) { forced = m[1]; show(forced); }
+    if (m && validScene(m[1])) { forced = m[1]; show(forced); }
     (function bindStroll() {
       var tries = 0;
       (function tryBind() {
@@ -479,7 +495,7 @@
   }
 
   function state() {
-    return { id: cur, dir: walk ? walk.dir : walkDir, walk: walk ? { from: walk.fromId, to: walk.toId, dir: walk.dir, p: (now() - walk.t0) / (walk.dur * 1000), dur: walk.dur, t0: walk.t0, stroll: !!walk.stroll } : null };
+    return { id: cur, home: curHome, dir: walk ? walk.dir : walkDir, walk: walk ? { from: walk.fromId, to: walk.toId, dir: walk.dir, p: (now() - walk.t0) / (walk.dur * 1000), dur: walk.dur, t0: walk.t0, stroll: !!walk.stroll } : null };
   }
 
   P.scene = {

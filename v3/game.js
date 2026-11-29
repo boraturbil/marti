@@ -255,6 +255,11 @@
       // scene yoksa veya hata atarsa sessizce gec
     }
   }
+  function prefetchScene(nq) {
+    try {
+      if (nq && nq.scene && P.scene && typeof P.scene.prefetch === 'function') P.scene.prefetch(nq.scene);
+    } catch (e) { /* ön yükleme isteğe bağlı */ }
+  }
 
   function safeSetModeScene(modeId) {
     try {
@@ -959,6 +964,10 @@
     var items = normalizePoolItems(q);
     var pSize = q.poolSize || items.length || 0;
 
+    // Her soru kendi levhasını gösterir (q.scene); sonraki sorunun levhası önden ısıtılır.
+    if (q.scene) safeSetScene('simdi', { year: null, modeId: state.modeId, scene: q.scene });
+    prefetchScene(state.roundQuestions[state.index + 1]);
+
     bus.emit('question:show', {
       index: state.index,
       total: total,
@@ -1525,6 +1534,7 @@
       state.lastResult = pending.lastResult;
       state.locked = false;
       setBodyAttrs();
+      if (state.question && state.question.scene) safeSetScene('simdi', { year: null, modeId: state.modeId, scene: state.question.scene });
       bus.emit('result:show', pending.lastResult);
     } else {
       var dl = (pending.phase === 'question' && typeof pending.deadline === 'number') ? pending.deadline : 0;

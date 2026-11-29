@@ -41,6 +41,8 @@ body.paper .pu-scene { display: none; }
 .dio-plate--in::before { content: ""; position: absolute; top: 0; bottom: 0; left: -9px; width: 10px; background: var(--grain), #f6ead2;
   clip-path: polygon(100% 0, 30% 5%, 80% 11%, 0 19%, 70% 27%, 20% 36%, 90% 45%, 10% 54%, 60% 63%, 0 72%, 80% 81%, 30% 90%, 100% 100%); }
 .dio-plate--in.from-left::before { left: auto; right: -9px; transform: scaleX(-1); }
+.dio-plate--in.is-fade { box-shadow: none; }
+.dio-plate--in.is-fade::before { display: none; }
 .dio-fx { position: absolute; left: 0; top: 0; }
 .dio-cat { position: absolute; left: 0; top: 0; filter: drop-shadow(3px 4px 2px rgba(35, 12, 50, .4)); }
 .dio-shade { position: absolute; left: 0; top: 0; border-radius: 50%; background: radial-gradient(rgba(35, 12, 50, .45), rgba(35, 12, 50, 0) 70%); }

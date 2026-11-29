@@ -1,7 +1,9 @@
-## UPDATE 2026-11-29 evening: plates
-- 72-plate set generated (B0-B5, ~154 credits, balance 4946.42). 60 webp in v3/assets/paper. q.scene fields now written to q_demo/q_demo2 (72 questions) via v3/tools/paper/add_scene_field.js; plates72.js from register_plates.js (plate_f.json = foot lines). STILL TODO: load plates72.js in index.html + core.js setScene accepting new ids, mover cast, crossfade/parallax/idle drift, plates72_test, report. Until then game shows old plates or falls back.
-- Next: finish wiring per v3/rev/LEVHA72_PLAN.md (register in diorama/core, q.scene, crossfade/parallax/idle drift), generate ~10 missing mover sprites. Flags: bm_meydani, selimiye_edirne need review.
-- Source PNGs stay untracked in v3/shots/ai_bg/levha72/.
+## UPDATE 2026-11-29 night: 72 plates WIRED (branch entegrasyon)
+- Every question now shows its own plate (q.scene) through question + result; no era/year jumps (pass/timeout included). Plate change between questions = 600 ms crossfade; idle drift + light sky parallax; paper particles. Details: v3/rev/PLATES72_WIRING.md.
+- Files: scenes/core.js (curHome lock, eraWalk removed, walkTo = free dev walk), scenes/diorama.js (72 plates, NEW_ALIAS fallback, src-based CAST, sky-only movers on new plates), game.js (showQuestion sets scene + prefetch), paper.css, index.html, tools/plates72_test.js.
+- Tests: plates72_test 72/72 own plate (0 fallbacks), check.js 868/868, match/score/game_smoke/spin/scene_pick/scene_smoke pass. walk_sync_test fails, but it failed at HEAD too (menu click no longer enters question phase); needs a test fix.
+- Next: ~10 missing mover sprites (kirlangic, kelebek, balon, kagit_ucak, fener ...), measure water/mid lines on new plates, fg pieces, mobile check. Flags: bm_meydani, selimiye_edirne need review.
+- 72-plate set: B0-B5, ~154 credits, balance 4946.42. Source PNGs stay untracked in v3/shots/ai_bg/levha72/.
 
 # Martı — Devir notu (güncelleme: 2026-11-29, öğleden sonra)
 
