@@ -302,3 +302,76 @@ Scene: a Black Sea mountain village on a fresh misty morning, made of paper. The
 | `700edb6f-0ea5-4e77-bc6b-d29a8925b73f` | milli_park try 2 | STYLE2 + LAYOUT2 + AVOID2 exactly as above | **pass**: full bleed, clear cut layers, richer; road strip 0.68-0.78 (LAYOUT2 did not move it up) -> `pilot6/v2/bg_milli_park.png` |
 
 **Style mismatch to decide:** the new plates are clearly more cut-paper than the 6 approved v2 plates (bogaz, gobeklitepe, misir, roma, cumhuriyet, uzay), which are painted with paper grain. Mixed in one game the difference shows. The user should decide whether the v2 set is re-rolled later with these blocks (6 x 2 = 12 credits plus re-rolls).
+
+## Prompts v3 (match approved plates)
+Added 2026-11-29. User feedback on v2: "now they don't look like the old plates either; too paper-like". **v3 supersedes v2.** Target = the approved in-game plates (`shots/ai_bg/diorama/v2/bg_*.png`, `assets/paper/bg_*.webp`), not s4 and not a physical shadow box.
+
+### What differs (approved vs v1 pilot vs v2 test)
+| Trait | Approved v2 plates | v1 pilot | v2 test (too paper) |
+|---|---|---|---|
+| Edges | thin, delicate cut edges, barely visible | crisp vector edges | thick cardstock, torn/deckled, white core |
+| Layers | few, soft small shadows | almost none | 6-8 hard stacked layers, strong shadows |
+| Shading | soft painted shading on buildings | glossy digital shading | flat single colour per shape |
+| Saturation | rich but warm, harmonious | high, neon, emissive | flat, posterised |
+| Detail | fine: many small houses/trees | fine | very low, big simple shapes |
+| Sky | smooth blended gradient + strong paper grain | smooth gradient, no grain | hard paper bands |
+| Light | warm soft light, lamps as warm dots | real glow, bloom, reflections | flat studio light |
+| Composition | big sky, scenery strip on horizon, railing ~0.55, road ~0.60-0.68, plain wall below | similar | scenery fills frame, road low |
+
+### Call settings (all 6 plates)
+- model `gpt_image_2_6`, `16:9`, `2k`, `high`, `count` 1, `use_unlim` false; 2 credits per image.
+- `medias` = ONE approved plate as `image_references`, picked by time of day (its palette leaks in):
+  - dusk / night plates (dijital, stadyum): `dee92a64-ac11-4e82-9d32-41ef471780ac` = `v2/bg_bogaz.png` downscaled to 1344 px JPG
+  - day plates (suleymaniye, sanayi, milli_park, karadeniz): `7678521d-e4f9-4d20-9732-13e08c8ec897` = `v2/bg_cumhuriyet.png` downscaled to 1344 px JPG
+  - re-upload if rejected: `ffmpeg -i v3/shots/ai_bg/diorama/v2/bg_bogaz.png -vf scale=1344:-2 -q:v 2 ref_bogaz.jpg`, then `media_upload` -> curl PUT -> `media_confirm`.
+- Prompt = `STYLE3` (with the plate's "not its content" list) + `LAYOUT3` + `SCENE3` + `AVOID3`. For night plates add "and not its sunset colours" to STYLE3 and "orange sunset" to AVOID3 (try 1 of dijital copied bogaz's sunset).
+- Known: the model draws the scenery strip a bit smaller and lower than asked (landmarks top out at ~0.25-0.30 instead of 0.15-0.20). Road positions measured: dijital 0.62-0.68, milli_park 0.70-0.76 -> f about 0.66 and 0.73 (QA range 0.58-0.74).
+
+### Blocks
+`STYLE3` (replace the bracket per plate):
+```
+Match the reference image's look exactly: the same rendering, paper material, softness, colour handling, lighting, detail level and layer style. Copy only the look, not its content ([list of the reference's landmarks, e.g. no Bosphorus, no bridge, no mosque, no stone balustrade]). The look: a soft illustrated paper-craft diorama, gently layered cut-paper scenery with fine paper grain and subtle fibre texture over everything including the sky; smooth, softly blended colour transitions; delicate thin cut edges with small soft shadows between a few layers (not thick cardstock, not torn edges); warm soft light; rich but harmonious colours; fine detail with many small buildings; storybook feel. All matte paper; lit windows are warm coloured shapes, not glowing light.
+```
+`LAYOUT3`:
+```
+Composition like the reference, wide side-on view: sky in the top part; the scenery as a long strip whose tallest landmarks reach up to about 15 to 20 percent of the height and whose base sits at about 48 percent, filling the width; a simple railing at about 52 percent; a flat, empty walkway running perfectly horizontally across the full width from about 56 to 66 percent; below it a plain darker wall band down to the bottom edge with almost no detail. Left and right edges simple and continuous.
+```
+`AVOID3`:
+```
+Avoid: glossy digital vector art, neon glow, glow, bloom, light rays, reflections, 3D render, thick cardstock, torn paper edges, flat colour bands in the sky, picture frame, tabletop, text, letters, numbers, logos, crests, signs, people, animals, vehicles, boats, birds, clouds.
+```
+
+### SCENE3 per plate
+`suleymaniye` (ref cumhuriyet; content exclusion: no Galata tower, no bridge, no flags):
+```
+Scene: Ottoman Istanbul in the 16th century at bright midday. The walkway is a wide cream marble palace terrace with a low carved marble parapet. Behind it: a palace gate with two pointed towers, low domed pavilions with wide eaves and cobalt and turquoise tile panels, tall cypress trees and a tulip garden, and on a hill behind a grand classical mosque with a large central dome, cascading half domes and four slender minarets; on the right the calm blue Golden Horn with open water and soft distant hills. Below the terrace: a calm lower garden wall of cut stone blocks. Sky: clear turquoise fading to pale gold at the horizon.
+```
+`sanayi` (ref cumhuriyet; exclusion: no Galata tower, no mosque, no flags):
+```
+Scene: a 19th-century industrial and science city at late afternoon. The walkway is a cobblestone street with a cast-iron railing. Behind it: a calm canal with open dark water; red-brick factories with tall chimneys (no smoke); a cast-iron arched railway viaduct running straight across the middle distance with an empty track on top; a glass-and-iron exhibition hall; an observatory dome; a clock tower with a blank clock face; rows of terraced brick houses. Below the street: a calm canal-side stone wall. Sky: hazy warm grey-amber.
+```
+`dijital` (ref bogaz + night additions; tested, job 6a2ff958):
+```
+Scene: a late-1990s digital-age city at night. Behind the railing, a calm dark-blue river with open water; along the far bank a skyline of tall glass skyscrapers of varied heights with warm yellow and cool cyan windows, a tall slim TV tower, one blank billboard with only abstract magenta and cyan shapes, rooftop antennas and satellite dishes, an empty elevated monorail track running straight across in front of the buildings. Neon accents are thin pink and cyan paper trims. The walkway is smooth grey paving with a simple steel railing; below it a dark embankment wall. Sky: deep night indigo at the top to dusky violet near the horizon, a few tiny stars.
+```
+`stadyum` (ref bogaz + night additions):
+```
+Scene: a contemporary European football stadium on a match evening at blue hour. The walkway is a wide paved plaza with a low row of bollards along its back edge. Behind it: a large curved stadium bowl with layered stands visible over its rim, four tall floodlight masts with white lamp heads, plain red, white and blue bunting with no crests and no letters, an empty tram track along the middle distance, city apartment blocks with warm windows and a church spire behind, a few trees. Below the plaza: a calm low concrete wall and dark lawn. Sky: deep blue fading to soft violet at the horizon.
+```
+`milli_park` (ref cumhuriyet; exclusion: no city, no tower, no bridge, no mosque, no flags; tested, job 1091c373):
+```
+Scene: a Turkish mountain-lake national park on an autumn morning. Behind a simple wooden log fence, a narrow calm teal lake with open water; on the far shore tall pine and beech trees in deep green, orange and gold, a waterfall falling from grey rocks on the left, a small wooden footbridge, and close behind the forest large grey mountain peaks with a little snow. The walkway is a packed tan earth trail; below it a plain slope of moss with a few fallen leaves, darker toward the bottom. Sky: clear pale blue fading to warm peach near the peaks.
+```
+`karadeniz` (ref cumhuriyet; exclusion: no Galata tower, no bridge, no city):
+```
+Scene: a Black Sea mountain village on a fresh misty morning. The walkway is a stone-paved village lane with a low wooden balcony rail; on the far left, set back behind the rail, a small empty wooden breakfast terrace with a table under a checked cloth holding a copper tea kettle and tulip tea glasses (no people). Behind it: steep emerald hills with neat rows of tea terraces, traditional wooden houses with grey stone bases and tin roofs, a small mosque, an empty cable line across the middle distance, soft mist in the green river valley. Below the lane: a calm low stone retaining wall and grass. Sky: soft pale blue fading to cream.
+```
+
+### Test log v3 (2026-11-29, 4 images, 8 credits; balance 5147.92 -> 5139.92)
+| Job | Plate | Notes | File |
+|---|---|---|---|
+| `bd1925c6-2e04-4bc8-aeb1-5bffd076bf9b` | dijital try 1 | look matches approved; copied bogaz's orange sunset; scenery small | `pilot6/v3/bg_dijital_try1.png` |
+| `c84765f7-3144-4fae-b88b-f1124beba549` | milli_park try 1 | look matches; road 0.70-0.77 | `pilot6/v3/bg_milli_park_try1.png` |
+| `6a2ff958-e13b-4525-b382-19bbf1f66f35` | dijital try 2 | **chosen**: true night sky, matches grain/softness; road 0.62-0.68 | `pilot6/v3/bg_dijital.png` |
+| `1091c373-cdb3-48a2-92ae-4a06656ac71f` | milli_park try 2 | **chosen**: fuller forest, clean lower band; road 0.70-0.76 | `pilot6/v3/bg_milli_park.png` |
+Comparison sheet: `pilot6/v3/kiyas.jpg` (top: approved bogaz, cumhuriyet; bottom: v3 dijital, milli_park).
