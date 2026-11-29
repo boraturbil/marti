@@ -349,6 +349,7 @@
       els.dock = h('div', { class: 'qdock pane qinput' }, [els.exitBox, els.fbs, els.answer, els.aux]);
       els.keys = h('footer', { class: 'keys' });
       U.append(sec, [top, els.main, els.dock, els.keys]);
+      global.document.addEventListener('visibilitychange', function () { ui.root.classList.toggle('pu-hidden', global.document.hidden); });
       badge = ui.parts.rose.create(els.badgeWrap, { badge: true });
       renderKeys();
     },
@@ -405,6 +406,9 @@
         st.closed = !!d.closed;
         st.passOpen = false;
         if (st.exitAsk) setExitAsk(false);
+        els.main.classList.remove('enter');
+        void els.main.offsetWidth;
+        els.main.classList.add('enter');
         st.lastValid = null;
         st.lastTimeout = false;
         st.lastPass = false;
