@@ -1,5 +1,26 @@
 ﻿# Martı — Devir notu (güncelleme: 2026-11-23, akşam)
 
+## CURRENT STATE — read this first (2026-11-29, end of v3 paper-style work)
+**Branch:** `entegrasyon` (pushed, last code commit `ebe5348`). v3 ("Pusulla") is fully in the paper-cut diorama style. `?bg=pixel` shows the old pixel look (new sounds stay).
+
+**Run:** preview config `pusulla-v3-b` in `.claude/launch.json` (port 5186). `pusulla-v3` uses 5175; if another session holds it, `serve` silently picks a random port. `v3/index.html` also works from file://.
+
+**Done**
+- Scene: `v3/scenes/diorama.js` (6 plates, per-plate cast `CAST` of clouds/birds/vehicles, exit/enter on theme change, cat A drawn on canvas). The scene cast now swaps together with the plate (`w.p < 0.5`).
+- UI: `v3/paper.css`, paper logo, new paper compass (`ui/rose.js` `createPaper`, `assets/paper/pusula.webp`), answer area as a notebook page with paper-plane "Gönder" ticket.
+- Effects: `v3/ui/paperfx.js` (crumpled-ball question, toss/tear, confetti). `game.js` starts the timer after the intro (~1.35 s).
+- Audio: new ElevenLabs set (22 SFX + 3 music), `v3/tools/gen_audio.js`.
+- Asset tools: `v3/tools/paper/slice.js` (cat frames), `v3/tools/paper/props.js` (3x2 prop sheets + compass).
+- Tests: v2 check 868/868, match 22/22, score 9/9, game_smoke 9/9; `v3/tools/check.js --demo` has 2 known old size errors (video_oyunu pool, total data budget).
+
+**User feedback:** liked the paper style. Asked for: better answer area, a real high-quality compass (not a wheel), cat no longer stuttering/vanishing, per-scene sky/vehicles. All four implemented; the user has NOT tried this second round yet. Cat check: 0 blank/hidden frames in 820 sampled frames (smoothness of turning not judged by the user). The last sky/plate timing fix was not confirmed by a screenshot.
+
+**Waiting on user:** generate own plates + casts for the missing eras? (~36 themes currently reuse one of 6 plates; most fall back to the Bosphorus, e.g. Tokyo/Dubai still show the Istanbul ferry.)
+
+**Not verified:** sounds/music never judged by ear; short viewport / mobile keyboard open; overlay windows (how-to, about, reports) in paper style.
+
+**Wikipedia pageview job:** `D:\wiki_dumps\process.sh` was running in the background of this session; 8 of 28 files done at note time (all `bad=0`). If the process is gone, check whether `process.sh` skips finished files before restarting it. When all are done: `cd v3; PVWORK=D:/wiki_dumps node tools/harvest/81_dump_pv.js build`, then `node tools/harvest/85_share_emit.js` (preview only, do NOT `--apply`). Earlier API-based preview showed pageviews alone are a bad share proxy for capitals; suggestion: keep AI estimates for the top ~40, use pageviews for the long tail (user has not decided).
+
 ## Ne bu
 Türkçe, piksel sanat "çoğu insanın vereceği cevabı tahmin et" tarayıcı oyunu. Yalnız PC. Saf HTML/CSS/JS,
 klasik script (file:// açılır), harici kütüphane/API yok (tarandı: http/fetch yok). Referans analizi: `WONDERHOP_ANALIZ.md`
@@ -42,6 +63,7 @@ klasik script (file:// açılır), harici kütüphane/API yok (tarandı: http/fe
 Opus kontrol/plan (alt ajan) → agy hydrogen/argon uygular (dosya sahipliğine göre en çok 3 paralel işçi) → Opus kontrol. DERS: paralel agy işçileri birbirinin dosyasını yedekten geri yüklememeli; brief'te dosya sahipliği ve "geri yükleme yok" yazılmalı, brief dosyaları benzersiz adlı olmalı.
 
 ## Kim ne yapıyor
+- 2026-11-29 Claude (Emir session), v3 paper style: no one is editing v3 files now; pushed to entegrasyon.
 - `agy arkaplan` + `entegrasyon`: TAMAM (2026-11-23, dal `agy/arkaplan`). 36 yeni sahne (`v3/scenes/bg_a.js..bg_f.js`) + `PICK_BY_YEAR` (46 yıl sahnesi + `bogaz` = 47 tema), `walker.js` `ROADS` (47 palet), `index.html`, `game.js`/`ui/question.js` isteğe bağlı `scene` alanı, `q_demo.js`/`q_demo2.js` 4 soru `scene` etiketi, `v3/tools/scene_pick_test.js` eklendi.
   - Kontroller: `node --check` PASS, `scene_smoke.js --year-table` 47/47, `scene_pick_test.js` 46/46 PASS, `check.js --demo` 0 HATA, `match_test.js` 19/19, `score_test.js` 8/8, `v2/tools/check.js` 868/868, `shot_scenes.js --all --check` 12/12 sheet OK.
   - Tarayıcı duman testi (Edge headless + yerel HTTP 8123): `?scene=<id>` 36/36, `walkTo(-9000/537/1566/1915/2022)` 5/5, soru→sonuç turu (1988 → `berlin_duvari` / `BERLİN DUVARI`), 375×812 kare, 0 konsol/sayfa hatası.
