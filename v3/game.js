@@ -1488,7 +1488,7 @@
     var fresh = null;
     for (var k = 0; k < per; k++) {
       var qq = qMap[ids[k]];
-      if (!qq) {
+      if (!qq || !isEligibleForMode(qq, m)) {
         if (!fresh) fresh = selectFreeQuestions(m, per);
         qq = fresh[k % Math.max(1, fresh.length)];
       }
@@ -1657,9 +1657,13 @@
     for (var i = 0; i < all.length; i++) qMap[all[i].id] = all[i];
     var rQs = [];
     for (var j = 0; j < pending.questionIds.length; j++) {
-      if (qMap[pending.questionIds[j]]) rQs.push(qMap[pending.questionIds[j]]);
+      var pq = qMap[pending.questionIds[j]];
+      if (pq && isEligibleForMode(pq, pending.modeId)) rQs.push(pq);
     }
-    if (!rQs.length) return false;
+    if (!rQs.length) {
+      clearPending();
+      return false;
+    }
 
     state.modeId = pending.modeId;
     state.activeSubModeId = pending.activeSubModeId || pending.modeId;

@@ -273,7 +273,7 @@
           x.isPlayer ? h('span', { class: 'tag tag--you', text: 'Sen' }) : null,
           x.isBest ? h('span', { class: 'tag tag--best', text: '★ Hedef' }) : null
         ]),
-        h('span', { class: 'pr-bar' + (on ? '' : ' pr-bar--none') }, on ? [h('i', { style: 'width:' + w + '%' })] : [h('em', { text: 'listede yok · çok nadir' })]),
+        h('span', { class: 'pr-bar' + (on ? '' : ' pr-bar--none') }, on ? [h('i', { style: 'width:' + w + '%' })] : []),
         h('span', { class: 'pr-val', text: on ? fmtShare(x.share) : '' })
       ]);
       stagger(b, n, rows.length);

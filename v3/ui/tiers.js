@@ -76,7 +76,7 @@
       if (ex) {
         if ((kind === 'time' || kind === 'combo') && hasYear(ex.year)) meta.push(fy(ex.year, ex.approx));
         if ((kind === 'pop' || kind === 'combo') && ex.share !== null && ex.share !== undefined) meta.push(fshare(ex.share));
-        if (kind === 'pop' && (ex.share === null || ex.share === undefined)) meta.push('listede yok');      }
+      }
       tbl.appendChild(h('div', { class: 'tex-row' + (ex && ex.isPlayer ? ' is-you' : '') + (ex ? '' : ' is-empty'), role: 'row' }, [
         h('span', { class: 'tex-tier', style: 'color:' + tierText(t) }, [h('i', { style: 'background:var(--tier-' + t + ')' }), U.tierLabel(t)]),
         h('span', { class: 'tex-pts', text: '+' + tierPoints(t) }),

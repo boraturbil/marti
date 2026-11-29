@@ -214,21 +214,24 @@
 
     // Pay ekseni: ölçülmüş paya eşlenen satır sayısı ve havuz kapsamı (PUANLAMA_V2 §6)
     var lookup = buildShareLookup(q);
-    var knownCount = 0, knownWithYear = 0;
-    for (var j = 0; j < rows.length; j++) {
-      if (getShareEntry(lookup, rows[j])) {
-        knownCount++;
-        if (hasYear(rows[j])) knownWithYear++;
-      }
-    }
+    var knownCount = countCertain(rows, 'yaygin', lookup);
+    var knownWithYear = countCertain(rows, 'klasik', lookup);
     var coverage = rows.length > 0 ? knownCount / rows.length : 0;
     var hasPop = knownCount >= POP_MIN_KNOWN && coverage >= POP_MIN_COVERAGE;
     var hasCombo = hasTime && hasPop && knownWithYear >= COMBO_MIN_ROWS;
 
     var modes = [];
-    if (hasPop) modes.push('yaygin', 'nadir');
+    if (hasPop) {
+      if (countCertain(rows, 'yaygin', lookup) >= tamCount('yaygin') + 4) modes.push('yaygin');
+      if (countCertain(rows, 'nadir', lookup) >= tamCount('nadir') + 4) modes.push('nadir');
+    }
     if (hasTime) modes.push('eski', 'yeni');
-    if (hasCombo) modes.push('klasik', 'gundem', 'antika', 'kesif');
+    if (hasCombo) {
+      var combos = ['klasik', 'gundem', 'antika', 'kesif'];
+      for (var ci = 0; ci < combos.length; ci++) {
+        if (countCertain(rows, combos[ci], lookup) >= tamCount(combos[ci]) + 4) modes.push(combos[ci]);
+      }
+    }
 
     // (a) MODE_FIT kesişimi (kullanıcı kararı 2026-11-29): haritada yoksa yalnız yaygın/nadir
     if (CFG.MODE_FIT && typeof CFG.MODE_FIT === 'object') {
@@ -429,6 +432,21 @@
     }
   }
 
+  function isRowCertain(row, shape, shareLookup) {
+    if (shape.pop && !getShareEntry(shareLookup, row)) return false;
+    if (shape.time && !hasYear(row)) return false;
+    return true;
+  }
+
+  function countCertain(rows, modeId, shareLookup) {
+    var shape = modeShape(modeId);
+    var c = 0;
+    for (var i = 0; i < rows.length; i++) {
+      if (isRowCertain(rows[i], shape, shareLookup)) c++;
+    }
+    return c;
+  }
+
   // Satır başına: kesin mi (mod için gereken değer ölçülmüş mü), skor S ve ikincil anahtar
   function evalRow(row, modeId, shape, shareLookup, ps, ts) {
     var e = getShareEntry(shareLookup, row);
@@ -444,7 +462,7 @@
       S: 0,
       sec: 0
     };
-    if ((shape.pop && !e) || (shape.time && !yOk)) {
+    if (!isRowCertain(row, shape, shareLookup)) {
       out.certain = false;
       return out;
     }
@@ -545,10 +563,11 @@
         return ((rb.row.sl || 0) - (ra.row.sl || 0)) || (a - b);
       });
     }
-    var total = sp + (useUnc ? unc.length : 0);
+    var uncBase = Math.max(sp, T);
+    var total = useUnc ? (uncBase + unc.length) : sp;
     var rest = Math.max(0, total - T);
     var bands = ['cokyakin', 'yakin', 'uzak', 'zayif'];
-    var bandOf = function (slot) { return bands[Math.min(3, Math.floor((slot - T - 1) * 4 / Math.max(1, rest)))]; };
+    var bandOf = function (slot) { return bands[Math.max(0, Math.min(3, Math.floor((slot - T - 1) * 4 / Math.max(1, rest))))]; };
     for (var q2 = 0; q2 < cert.length; q2++) {
       var res = results[cert[q2]];
       var tid = isTam[q2] ? 'tam' : bandOf(Math.max(T + 1, slotOf[q2]));
@@ -558,12 +577,14 @@
       res.pinned = false;
     }
     var pinTid = PIN_TIER[modeId] || 'zayif';
+    if (pinTid === 'tam') pinTid = 'cokyakin';
     for (var u = 0; u < unc.length; u++) {
       var ru = results[unc[u]];
       var tu = pinTid;
       if (useUnc) {
-        var slotU = sp + u + 1;
-        tu = slotU <= T ? 'tam' : bandOf(slotU);
+        // Kesin olmayan satırlar ASLA TAM olamaz; dilimleri doldururken ÇOK YAKIN veya altından başlar.
+        var slotU = uncBase + u + 1;
+        tu = bandOf(slotU);
       }
       ru.tierId = tu;
       ru.points = tierById(tu).points;
