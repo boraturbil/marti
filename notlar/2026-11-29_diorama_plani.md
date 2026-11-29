@@ -1,46 +1,44 @@
-# 2026-11-29 — Kâğıt diorama planı (özet)
+# 2026-11-29 — Kâğıt diorama planı v2 (özet)
 
-Ayrıntılı plan: `v3/rev/DIORAMA_PLAN.md` (İngilizce). Bu dosya yalnız özet. Henüz kod yazılmadı, Higgsfield'da üretim yapılmadı (hâlâ durdurulmuş).
+Ayrıntılar `v3/rev/DIORAMA_PLAN.md` dosyasında, hazır üretim istemleri `v3/rev/DIORAMA_PROMPTS.md` dosyasında (ikisi de İngilizce). Henüz kod yazılmadı, üretim yapılmadı. Çalışmada frontend-design skill'i esas alındı.
 
-## Ana karar
-- Referans stil: `v3/shots/ai_bg/stiller/s4_kagit.png` (kâğıt kesme diorama).
-- Piksel tuval (yaklaşık 384x216, keskin büyütme) kâğıt dokusunu bozar. Bu yüzden asıl çizim yeni bir DOM katman yığınına (`scenes/diorama.js`) geçer. Eski piksel sahneler yedek olarak kalır (`?bg=pixel`, eksik/yüklenmeyen görsel).
-- UI2_PLAN'daki "640x360, 32-48 renk, <=90 KB/çağ, pixelated" kuralı İPTAL.
-- `core.js` beyin olarak kalır (pick, yürüyüş zamanlaması); yalnız `setRenderer` ve `onFrame` kancası eklenir.
+## Kullanıcı kararları (v2)
+- Yürüme yolu ekranın ORTASINDA: soru kartı üstte ortalı, cevap kutusu altta. Ortadaki yol bandında kedi yürür ve bu bant hep görünür.
+- Ana karakter: daha cilalı bir seyyah kedi. İki tasarım seçeneği üretilecek, kullanıcı birini seçecek.
+- Kredi artık sınır değil; öncelik kalite ve kareler arası tutarlılık.
+- Oyundaki her şey kâğıt, logo da. Başlık yazı tipi Baloo 2 (tek token: `--font-display`).
 
-## Sahne katmanları
-- Gökyüzü kodla çizilir (çağa göre renk, güneş, yıldız). AI plaka gökyüzü düz anahtar renkle üretilir ve şeffaflaştırılır. Böylece bulutlar minarelerin arkasından geçebilir.
-- Hareketliler ayrı sprite olarak üretilir (bulut, martı/kuş, vapur/kayık/gemi, araba/tramvay/kervan, uçak/roket). Bayrak, duman, su parıltısı ve yanan pencereler kodla çizilir (kredisiz).
-- Ön plan (rıhtım korkuluğu, kum, taş yol) tekrarlanan modüler parçalardan oluşur. Böylece karakter aynı çağ içinde de sürekli yürür.
-- Çağ değişince dikiş yok: yeni plaka yırtık kenarlı yeni bir kâğıt gibi üstten kayarak gelir.
-- Format: WebP, plaka yatay 1920x1086 ve dikey 1080x1520, plaka başına yaklaşık 220-380 KB. Kalite kapısı SSIM ≥ 0,95. İlk açılış yaklaşık 1,1 MB.
-- 47 sahne 14 aileye bölündü. 41 benzersiz plaka gerekiyor, 6 sahne kardeş plakayı renk farkıyla kullanır.
+## Yerleşim
+- Ekran üç banttan oluşur: üstte soru, ortada yol ve kedi, altta cevap kutusu.
+- Kısa ekranda önce orta bant daralır, sonra yazı küçülür. En sonda kedi, kartın köşesinde küçük bir çıkartmaya döner.
+- Telefonda klavye açılınca cevap kutusu klavyenin üstüne yapışır; yer kalırsa bant korunur.
+- Sonuç ekranında: üstte damgalı sonuç fişi, ortada kedinin tepkisi, altta kısa grafik ve "Sonraki soru". "Tüm cevaplar" açılınca kâğıt sayfa bandı bilerek kapatır.
+- Arka planlarda yol görüntünün %52-56 yüksekliğinde. Altı sakin bırakılır, çünkü arayüz oraya gelir.
 
-## Arayüz
-- Her öğe bir kâğıt nesnesi: soru kartı (krem karton), süre (kraft şerit), skor (etiket), sonuç (fiş + lastik damga), özet (pasaport sayfası), paylaşım (kartpostal), istatistik (çizgili defter).
-- Yazı tipleri: başlıkta Fraunces (yedek: Baloo 2), gövdede Atkinson Hyperlegible Next kalır, süs yazısında Caveat (isteğe bağlı). Her yazı tipi önce İ ı Ş ş Ğ ğ Ç ç Ö ö Ü ü Â â glif testinden geçer.
-- Hareket WAAPI ile ve küçük bir `ui/motion.js` yardımcısıyla yapılır. GSAP gerekmiyor.
+## Sahne
+- Her çağ için kâğıt boyalı gökyüzüyle (bulutsuz) bir plaka üretilir. Bu plaka sağa ve sola genişletilerek yaklaşık 3 kat genişlikte bir panoramaya çevrilir.
+- Aynı çağ içinde kedi yürürken panorama kayar. Çağ değişince yeni panorama yırtık kenarlı yeni bir kâğıt gibi gelir.
+- Bulut, kuş, vapur, araba gibi hareketliler ayrı sprite olarak eklenir. Bayrak, duman, su parıltısı ve pencere ışıkları kodla çizilir.
+- 47 sahnenin her biri kendi plakasını alır. MVP: Boğaz, Göbekli Tepe, Mısır, Roma, 1930 İstanbul ve uzay.
 
-## Buruşuk kâğıt top
-- Soru, soldan ve sağdan sırayla atılan buruşuk bir top olarak gelir. Top seker, sonra açılıp soru kartına dönüşür.
-- Teknik: tuvalde üçgen ağ (mesh) bükme. Kredi harcamaz, her top farklı görünür.
-- Açılma bitince gerçek DOM kart yerine geçer, yani metin hep keskin kalır.
-- Süre (yaklaşık): 0,52 sn uçuş, sekme, 0,48 sn açılma. Toplam yaklaşık 1,6 sn; hızlı modda yaklaşık 0,8 sn. Herhangi bir tuş animasyonu atlar.
-- Süre sayacı yalnız kart açılınca başlar. Bunun için `game.js`'e `cardReady` eklenir; arayüz olmadan çalışan testler için yedek süre de vardır.
-- Kart giderken: cevap iyiyse buruşturulup karşı tarafa atılır, kötüyse ortadan yırtılır. Bunun için 5 yeni kâğıt sesi eklenecek.
+## Kedi animasyonu
+- Seçilen yöntem poz sayfası: tek görselde 8 karelik yürüyüş döngüsü. Saniyede 10 kare oynatılır; stop-motion hissi bilinçli.
+- Düşünme, sevinç ve omuz silkme pozları için 4'er karelik ayrı sayfalar üretilir. Küçük nefes alma ve sallanma hareketleri kodla eklenir.
+- Video üretip kare çıkarma yöntemi bir kez deneme olarak test edilir.
+- Tutarlılık testi `frame_qa.js` ile yapılır: boy farkı ≤ %3, ayak çizgisi ≤ 2 px, renk farkı ΔE ≤ 6, kenarda anahtar renk sızıntısı yok. Ayrıca kontak sayfası ve döngü kullanıcıya gösterilir.
 
-## Kredi (tahmini)
-- Kullanılan yaklaşık 48, kalan yaklaşık 200 (önce gerçek bakiye okunacak).
-- MVP (Boğaz + 5 çağ, dokular, sprite'lar): yaklaşık 37 kredi; karakter de yapılırsa yaklaşık 43.
-- B katmanı (kalan 35 plaka + sprite): yaklaşık 115. Toplam yaklaşık 158.
+## Kâğıt top
+- Soru, yol hizasından fırlatılan buruşuk bir top olarak üst banda gelir, seker ve açılır (yaklaşık 1,6 sn; hızlı modda yaklaşık 0,8 sn).
+- Metin hep keskin kalır, çünkü açılma bitince gerçek kart yerine geçer.
+- Süre sayacı kart açılınca başlar (`game.js` → `cardReady`).
+- Kart giderken: iyi cevapta buruşturulup yola atılır ve yuvarlanarak çıkar; kötü cevapta ortadan yırtılır.
 
 ## Sıra
-- Önce yazı tipi testi ve araçlar, sonra kâğıt arayüz, süre düzeltmesi, sahne motoru ve kâğıt top. Bunların hepsi kredisiz yapılır.
-- Ardından kullanıcı onayıyla MVP üretimi; sonra sonuç, menü, karakter; en son B katmanı.
+- Yerleşim (L0), yazı tipi testi, araçlar, kâğıt arayüz, süre düzeltmesi, sahne motoru ve kâğıt top.
+- Ardından 1. üretim paketi: önce kedi tasarımı (kullanıcı seçer), sonra kedi kareleri ve 6 plaka. Plakalar L0 bittikten sonra üretilir.
+- Sonra kedi motoru, sonuç ekranı, menü ve sayfalar; en son kalan 41 plaka.
 
-## Kullanıcıya açık sorular
-1. Ana karakter ne olacak? Kedi şimdilik yalnız test; karar verilene kadar kodla çizilmiş bir kâğıt kâşif kullanılır.
-2. Higgsfield yeniden açılsın mı? MVP yaklaşık 37-43 kredi.
-3. Top animasyonu her soruda tam mı olsun, yoksa ilk soruda tam, sonra hızlı mı (öneri: ikincisi)?
-4. Logo piksel mi kalsın, kâğıt kesme mi olsun (öneri: kâğıt)?
-5. Başlık yazı tipi Fraunces mi, Baloo 2 mi?
+## Açık sorular
+1. Kedi tasarımı: A (keçe şapka) mı, B (fes ve pelerin) mi?
+2. Top animasyonu: ilk soruda tam, sonrakilerde hızlı mı olsun (öneri)?
+3. Sola yürürken ayna görüntüsü yeterli mi (pusula el değiştirir)?

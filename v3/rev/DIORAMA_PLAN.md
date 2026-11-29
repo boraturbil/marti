@@ -1,529 +1,552 @@
-# DIORAMA_PLAN: paper-cut diorama look for the whole game (v3)
+# DIORAMA_PLAN v2: everything in the game is paper (v3)
 
-Status: PLAN ONLY (2026-11-29). Nothing here has been built or generated. Higgsfield is **paused by the user**. Every generation step below waits for explicit user approval.
-Style reference: `v3/shots/ai_bg/stiller/s4_kagit.png`. It shows handmade paper layers with torn and deckled edges, visible fibre texture and soft drop shadows between layers. The palette is a warm sunset (plum sky, coral clouds, amber lights) and the city lights glow.
-Supersedes: `UI2_PLAN.md` line 8 (backgrounds: 640x360, 32-48 colour quantize, `image-rendering:pixelated`, <=90 KB per era). Those rules are **retired**, because they would destroy the paper texture. They must not be re-applied anywhere. UI2 tokens, layout and the motion principles stay valid unless this file overrides them.
+Status: PLAN ONLY (revised 2026-11-29, v2). Nothing has been built or generated. Higgsfield runs only when the user starts a batch. Ready prompts are in `v3/rev/DIORAMA_PROMPTS.md`.
+
+Style reference: `v3/shots/ai_bg/stiller/s4_kagit.png` (Higgsfield job 23e84cb8). It is handmade paper layers with torn and deckled edges, visible fibre and soft shadows between layers, in a dusk palette.
+
+User decisions in v2:
+- (1) The walking road sits in the **vertical middle** of the screen. The question card is at the top, the answer input at the bottom.
+- (2) The main character is a **polished seyyah (traveller) cat**.
+- (3) Generated stop-motion frames are welcome. Credits are no longer a constraint; quality and frame consistency are.
+- (4) **Everything is paper**, including the logo.
+- (5) The display font is **Baloo 2**.
+- The frontend-design skill (`.claude/skills/frontend-design/SKILL.md`) governs all of this work.
+
+Supersedes:
+- `UI2_PLAN.md` line 8 (640x360, 32-48 colours, `pixelated`, ≤ 90 KB per era). It is **retired** and must not be re-applied.
+- Plan v1's bottom-road layout, its sky keying, and its 250-credit tables.
 
 ---
 
-## 0. Core architecture decision (read first)
+## 0. Design stance (frontend-design pass)
 
-1. **A new DOM diorama stack replaces the pixel canvas as the primary renderer.** Today `scenes/core.js` paints a low-resolution canvas: `G.S = round(vh/250)`, so about 384x216 logical px on 1080p, upscaled with `imageSmoothingEnabled=false`. Paper fibre cannot survive that. The new renderer (`scenes/diorama.js`) is a stack of absolutely positioned `<div>`/`<img>` layers at full device resolution. Only `transform` and `opacity` are animated.
-2. **`core.js` stays the brain.** It keeps `pick()`, `PICK_BY_YEAR`, `setScene`, `stroll`, `walkTo`, the walk timing and the reduced-motion/visibility handling. It gains a renderer switch and a hook, and stops painting its canvas when the paper renderer is active. The diorama reads the walk state from the hook.
-3. **The pixel engine becomes the fallback** in four cases: a theme has no manifest entry, a plate fails to load or decode within 250 ms, `?bg=pixel` is set, or `PUSULLA.config.BG_MODE='pixel'`. The pixel canvas and the paper stack are never visible at the same time, except during the 200 ms cross-dissolve when a late plate arrives.
-4. `body[data-bg="paper"|"pixel"]` drives CSS. The pixel walker (`scenes/walker.js`) is hidden in paper mode. The paper character is its own swappable layer (section 4).
-5. Everything stays classic `<script>` with no build step and works from `file://` (see section 7 for the gotchas).
+**Subject:** a Turkish daily quiz where a traveller cat walks through 47 moments of history, from Göbekli Tepe to Mars. The player answers in free text and gets ranked by how popular the answer is. **Audience:** Turkish adults playing a daily game on PC and phone. **Primary job of the screen:** read one question, type one answer, and enjoy the journey in between.
+
+**Where the boldness goes (one place):** the **middle band**. The cat walks a paper road through a living paper diorama, and questions literally get **thrown into the world** as crumpled paper balls. Everything around that stays quiet: a small set of paper materials, no decorative motion that is not answering the player or the journey.
+
+**Defaults we deliberately avoid** (from the skill's calibration list):
+- *Flat cream page + serif display + terracotta accent.* Paper here is **textured, layered, shadowed cardstock**, never a flat cream fill. The accent is **İznik cobalt + saffron**, taken from the tiles and lamps of the scenes, not clay or terracotta. The display face is **Baloo 2**, a rounded, hand-cut-feeling sans, not a high-contrast serif.
+- *All-caps labels and buttons.* Buttons and labels become sentence case: "Geç", "Sonraki soru", "Turu bitir", "Menüye dön", "Devam et". The only caps allowed are on **rubber stamps** (tier words), because real stamps are caps; that is the vernacular, not chrome.
+- *Meta strings joined with middle dots* ("A · B · C"). Mode and era are shown as two separate paper labels instead.
+- *Fade-and-slide on everything, hover motion on every card.* There is one orchestrated moment (ball → card) and responsive feedback only. Mode tags don't swing on hover; the logo doesn't idle-spin.
+- *Identical rounded cards with the same grey shadow.* Hierarchy comes from **paper weight and layering**: a thick card, a thin slip, a sticky note and a stamp each have a different edge, thickness and shadow depth.
+
+**Base palette (named; full tokens in 1.3):**
+| Name | Hex | Role |
+|---|---|---|
+| Kâğıt (cardstock) | `#f2e6d0` + fibre texture | card surfaces; never shown as a flat fill |
+| Mürekkep (ink) | `#2a1d14` | all text on paper |
+| Çini (cobalt) | `#1f4f8f` | primary actions, focus, the player's own marks |
+| Safran (saffron) | `#e3a526` | highlights, compass, streak, TAM |
+| Kraft | `#b98d58` | strips, tags, timer ribbon, neutral chart bars |
+| Akşam (dusk board) | `#2c2035` | backing board, scrims, text-on-dark surfaces |
 
 ---
 
-## 1. Art direction
+## 1. Screen layout: the middle road band (new, governs everything)
 
-### 1.1 Materials (only these four, so the game reads as one craft box)
-| Material | Use | Look |
+### 1.1 Three bands
+```
+desktop 1440x900                         phone 375x812 (no keyboard)
++--------------------------------------+ +-----------------------+
+| [mode][era]          (score tag) ooo | | [mode][era]  (score)  |  top bar 48-56 px
+|  +--------------------------------+  | | +-------------------+ |
+|  |  QUESTION CARD (centered, max  |  | | |  QUESTION CARD    | |  TOP band
+|  |  720 wide, prompt ≤ 3 lines)   |  | | |  prompt ≤ 3 lines | |  (card + under-sheet)
+|  |  ~~~~~~~ timer ribbon ~~~~~~~  |  | | |  ~~~ ribbon ~~~   | |
+|  +--------------------------------+  | | +-------------------+ |
+|   sky / skyline / landmarks          | |  skyline              |
+|========== ROAD  (cat walks) =========| |===== ROAD  (cat) =====|  MIDDLE band (always visible)
+|   calm foreground (quay, plaza,      | |  calm foreground      |
+|   water, low detail, darker)         | | +-------------------+ |
+|  +--------------------------------+  | | | answer input   [↵]| |  BOTTOM band (dock)
+|  | answer input              [↵]  |  | | | Geç               | |
+|  +--------------------------------+  | | +-------------------+ |
++--------------------------------------+ +-----------------------+
+```
+- Alignment: everything is **centered on one vertical axis**: card, road focal point, cat and dock. The cat walks *along* the axis and stops on it.
+- CSS: `#app` becomes a 3-row grid `grid-template-rows: auto minmax(var(--band-min), 1fr) auto`. The middle row is **empty UI space**; the diorama behind it is fixed and positioned so the plate's road line sits at the middle row's centre.
+- Variables written by `diorama.js` on resize and on `visualViewport` resize:
+  - `--road-y`: px from the top of the viewport to the road centre, the middle row's centre.
+  - `--band-h`: the middle row's height.
+- Tokens: `--band-min` is 160 px desktop and 132 px phone. The cat's height is 0.62 × `--band-h`, clamped 84-190 px. The cat's feet sit at `--road-y + 0.18 × band-h`.
+
+### 1.2 Placing the background so the road lands in the band
+- Every plate is composed with the **road at 50-58% of the image height**. Above it is the scenery (landmarks 18-50%, sky 0-30%); below it, 62-100%, is calm, darker, low-detail foreground under the dock.
+- Fit: the plate is scaled to **cover**, then translated vertically so that `plate.roadY × scaledHeight` equals `--road-y`.
+- The plate needs **overscan**: 12% extra calm sky on top and 12% extra calm foreground at the bottom. These come with the panorama outpaint (3.3), so very tall phones and ultra-wide screens never show an edge.
+- Horizontal: the plate is a wide panorama (3.3). Its x offset follows the walk.
+
+### 1.3 Short viewports
+| Viewport height (CSS px) | Behaviour |
+|---|---|
+| ≥ 760 | full layout: prompt 36 px, card padding 24 |
+| 620-759 | compact: prompt 30 px, max 3 lines, card padding 16, top bar folds into the card's top edge (mode/era labels sit on the card), dock 56 px |
+| 520-619 (landscape laptops at zoom, small phones) | tight: prompt 26 px, max 3 lines, then smaller; the hint (i) is hidden behind a tap; `--band-min` 112 |
+| < 520 (landscape phone) | **band yields**: card and dock get priority. The road band shrinks to ≥ 72 px and the cat scales down. Below 72 px the cat moves into a 56 px **vignette sticker** on the card's top-left corner, still animated, and the scene stays as backdrop |
+
+Rule: the card and dock **never overlap the road line**. If the content cannot fit, the band shrinks first, then the card typography steps down, then the vignette mode is used.
+
+### 1.4 Mobile keyboard
+- Listen to `visualViewport` `resize`/`scroll`. When the keyboard opens, the dock sticks to the top of the keyboard (`bottom = innerHeight - vv.height - vv.offsetTop`).
+- The layout is recomputed against `vv.height`. A 375x812 phone with the keyboard open leaves about 420-460 px: top bar 48 + card ~180 + band ≥ 110 + dock 64 fits, so **the band is kept**, smaller.
+- If `vv.height < 400`, use the vignette mode from 1.3 while typing. After submit, the result phase usually closes the keyboard (blur is done on result), so the band returns for the cat's reaction.
+- Never `scrollIntoView` the input. Set `interactive-widget=resizes-content` in the viewport meta (Chrome Android). iOS uses the `visualViewport` path.
+
+### 1.5 Result and analysis without hiding the cat
+| Phase | Top band | Middle band | Bottom band |
+|---|---|---|---|
+| Question | question card | cat walks/thinks; scenery alive | answer input + "Geç" |
+| Result | the card becomes the **result slip**: the tier stamp lands on it; it shows your answer, the target and the points | **cat reacts** (happy/shrug), always visible: this is the payoff | the dock is replaced by the **analysis sheet**: chart strip (≤ 220 px desktop, ≤ 170 px phone) + "Sonraki soru" |
+| Chart expanded ("Tüm cevaplar") | slip stays | **covered on purpose**: the analysis sheet slides up over the band as a full paper sheet; the cat is hidden behind it | sheet |
+| Leg summary / day end / stats / help / share | full paper sheets (modal) over a dusk scrim; the band is covered, and that is fine outside play | | |
+
+The default result chart is **compact**: the top 5 bars plus the player's bar, horizontal paper strips. The long list is behind "Tüm cevaplar", so the band stays visible in the common case.
+
+---
+
+## 2. Art direction
+
+### 2.1 Materials (only these; hierarchy = weight)
+| Material | Thickness / shadow | Used for |
 |---|---|---|
-| **Cream cardstock** (`--paper`) | question card, result slip, overlays, inputs | warm off-white, fine fibre, deckled edge |
-| **Kraft** (`--kraft`) | timer strip, tags, chips, chart bars (neutral), menu board | brown, visible fibre, torn edges |
-| **Coloured construction paper** | buttons (accent), tier stamps, ribbons, mode tags | flat saturated colour with slight fibre |
-| **Dark backing board** (`--board`) | scrim behind modal sheets, the passport/summary book cover | deep plum-brown, low texture |
+| **Thick cardstock** | 2 layers, `--z2`, deckle edge | question card / result slip, sheets |
+| **Thin slip paper** | 1 layer, `--z1`, cut edge | answer strip, list rows, chart sheet |
+| **Kraft** | `--z1`, torn edge | timer ribbon, mode/era labels, progress strip, neutral bars, menu board |
+| **Construction paper** (cobalt, saffron, tier colours) | thick, `--z2`, cut edge with slight wobble | buttons, stamps' fills, tier bars, ribbons |
+| **Sticky note** (`#f4dc74`) | `--z1`, slight rotation | confirm prompts, toasts, hints |
+| **Dusk board** | flat | scrims, sheet backings, passport cover |
 
-Textures are 3 tileable WebP swatches, 512x512, about 25-40 KB each. They come from one generation (section 8) and are applied as `background-image` behind a colour. **Texture under text must be quiet:** the swatch luminance range under any text is at most ±4%. If it is stronger, lighten it with a cream overlay at 85% before use.
+- Textures: 4 tileable WebP swatches at 512², about 30 KB each (cardstock, slip, kraft, board). They are generated once (DIORAMA_PROMPTS (e)), or a CSS noise placeholder is used until then.
+- Under text, texture luminance must stay within ±4%; if needed, lighten with an 85% overlay.
+- Edges: code-generated SVG masks in `ui/paperkit.js`, seeded and cached per size. Presets: `deckle` ±1.5 px, `torn` ±4 px, `cut` ±0.5 px.
 
-Edges: deckle and torn edges come from **code-generated SVG masks**, not images. `ui/paperkit.js` builds a deterministic jagged path from a seed and sets it as a `mask-image` data URI. There are 3 roughness presets: `deckle` (±1.5 px), `torn` (±4 px), `cut` (straight with 0.5 px wobble). Masks are computed once per element size and cached by `w×h×preset`.
+### 2.2 Light, shadow, depth
+- One UI light from the **top-left**; shadows fall down-right, tinted `--shade #3b2533`, never black.
+- Depth tokens:
+  - `--z0`: `0 1px 0 shade/40`
+  - `--z1`: `1px 2px 0 shade/35, 2px 4px 6px shade/20`
+  - `--z2`: `2px 3px 0 shade/35, 4px 8px 14px shade/25`
+  - `--z3`: `3px 5px 0 shade/30, 8px 16px 24px shade/25`
+  - `--z4`: `4px 8px 0 shade/25, 14px 28px 40px shade/30`
+- Masked elements use a sibling `.paper-shadow` with the same mask and a **static** blur. The wrapper carries the transforms. Never animate `filter`, `box-shadow` or `mask`. To lift an element, cross-fade the opacity of a pre-built deeper shadow.
+- Thick cardstock has 1 under-sheet peeking 3-5 px at ±0.6°.
 
-### 1.2 Light, shadow, depth
-- One light source for all UI: **top-left**. All UI shadows fall down-right. Background plates keep their own baked light.
-- Shadows use 5 depth levels. Each is two stacked shadows: a hard contact shadow plus a soft ambient one, tinted with `--shade`, never pure black.
-
-| Token | Use | Value |
+### 2.3 Tokens
+**Stable UI (all eras):**
+| Token | Hex | Notes |
 |---|---|---|
-| `--z0` | flat on board (chips) | `0 1px 0 var(--shade-a40)` |
-| `--z1` | tags, inputs | `1px 2px 0 var(--shade-a35), 2px 4px 6px var(--shade-a20)` |
-| `--z2` | cards, buttons at rest | `2px 3px 0 var(--shade-a35), 4px 8px 14px var(--shade-a25)` |
-| `--z3` | hovered or lifted, result slip | `3px 5px 0 var(--shade-a30), 8px 16px 24px var(--shade-a25)` |
-| `--z4` | modal sheets, thrown ball | `4px 8px 0 var(--shade-a25), 14px 28px 40px var(--shade-a30)` |
+| `--paper` | `#f2e6d0` | always with texture |
+| `--paper-hi` | `#fbf4e6` | answer strip |
+| `--paper-lo` | `#e2d0ae` | under-sheets, dividers |
+| `--kraft` / `--kraft-lo` | `#b98d58` / `#8f6a3e` | |
+| `--ink` / `--ink-soft` | `#2a1d14` / `#5a4636` | ink about 13:1 on paper; ink-soft must be verified ≥ 4.5:1 |
+| `--cini` / `--cini-hi` | `#1f4f8f` / `#2d66b0` | primary button fill (text `--paper-hi`, verify ≥ 4.5:1), focus ring 3 px + 3 px offset, player marks |
+| `--safran` | `#e3a526` | decoration and TAM fill (ink text on it), never text on paper |
+| `--board` / `--on-board` | `#2c2035` / `#f6ecd8` | |
+| `--sticky` | `#f4dc74` | |
+| `--shade` | `#3b2533` | alpha variants `/20…/40` |
 
-- Masked (deckled) elements cannot use `box-shadow`, because it ignores the mask. Use a sibling `.paper-shadow` element with the same mask, `filter: blur(Npx)` and an offset. It is **static**: blur is never animated. The parent wrapper carries the transform, so the shadow moves with it for free.
-- Layered paper: important cards have 1-2 under-sheets peeking 3-6 px with a ±0.6° rotation, giving a stacked-paper look. These are CSS pseudo-elements, so they cost nothing.
-- Animated things never animate `box-shadow` or `filter`. To "lift" an element, animate the opacity of a pre-built larger shadow layer.
-
-### 1.3 Palette tokens
-
-**Stable UI colours (all eras):**
-| Token | Hex | Role |
+**Tier colours** (text ink on paper / stamp fill with ink text):
+| Tier | Text ink | Stamp fill |
 |---|---|---|
-| `--paper` | `#f3e6cc` | card base |
-| `--paper-hi` | `#fbf3e2` | input field, highlight |
-| `--paper-lo` | `#e4d2ae` | under-sheet, dividers |
-| `--kraft` | `#c49a64` | strips, tags |
-| `--kraft-lo` | `#9c7444` | kraft edge, pressed |
-| `--ink` | `#2a1d14` | primary text on paper (about 13:1 on `--paper`) |
-| `--ink-soft` | `#5a4636` | secondary text (verify ≥ 4.5:1) |
-| `--board` | `#2b1f2e` | modal backing, dark surfaces |
-| `--on-board` | `#f6ecd8` | text on board |
-| `--accent` | `#c8442f` | primary button (scarf red), CTA. Text on it is `--paper-hi` (verify ≥ 4.5:1) |
-| `--gold` | `#d9a441` | compass, stars, streak, decoration only (not for text on paper) |
-| `--shade` | `#3b2533` | shadow tint (with alpha variants `--shade-a20…a40`) |
-| `--focus` | `#1d5fa8` | focus ring (3 px solid + 3 px offset), visible on paper and plates |
-
-**Tier colours.** These are dark ink versions so they work as text on paper. Each tier also has a "stamp fill" lighter tone, which always carries ink text.
-| Tier | Text ink (on `--paper`) | Stamp fill (with `--ink` text) |
-|---|---|---|
-| tam | `#7f560c` | `#f2c25c` |
+| tam | `#7f560c` | `#e3a526` |
 | cokyakin | `#2f6b2c` | `#9fd39a` |
-| yakin | `#2a5690` | `#9fc0ec` |
+| yakin | `#1f4f8f` | `#9fc0ec` |
 | uzak | `#9a4620` | `#f0a673` |
 | zayif | `#9a2f2f` | `#ec9a9a` |
 | pas / sure | `#645649` | `#cfc3b3` |
 
-Rule: run `tools/contrast_check.js` (new, Node, WCAG formula) over every text/background pair in `:root`. A token pair below 4.5:1 for body text (3:1 for ≥ 24 px bold) fails the build checklist. The values above are starting points and must be verified.
+`tools/contrast_check.js` must pass: ≥ 4.5:1 body, ≥ 3:1 for 24 px bold. The values are starting points.
 
-**Per-era scene tokens.** These are set on `#diorama` by the manifest and are **not** used by UI text. Only the sky gradient, sun, haze, window glow, ribbon colour and the plate tint filter change per era.
-| Family (section 3.6) | sky-top | sky-mid | sky-low | sun/glow | haze | time of day |
-|---|---|---|---|---|---|---|
-| A Bosphorus | `#5b3a8c` | `#b0508a` | `#f39a5a` | `#ffcf6e` | `#e0899a55` | sunset |
-| B Neolithic/steppe | `#3d5a8a` | `#c98f6a` | `#f2c27a` | `#ffe0a0` | `#d8b48a55` | dawn |
-| C River & desert | `#3a6fa8` | `#e0a868` | `#f6d48e` | `#fff0b8` | `#f0d0a055` | noon-gold |
-| D Aegean antiquity | `#3f7fb8` | `#8fc0d8` | `#f3e2b8` | `#fff4cc` | `#c8e0e855` | morning |
-| E Classical empires | `#4a6a9a` | `#d49870` | `#f4c890` | `#ffd890` | `#e8b89055` | late afternoon |
-| F Medieval Anatolia | `#4b3b78` | `#a86a8a` | `#f0a070` | `#ffc870` | `#c890a055` | dusk |
-| G Sail & discovery | `#2f5a7a` | `#7aa8b8` | `#e8d8b0` | `#fff0c8` | `#b0c8d055` | overcast sea |
-| H Imperial East | `#2a2f5a` | `#7a4a7a` | `#e8906a` | `#ffb860` | `#a0708a55` | evening + lanterns |
-| I European revolutions | `#3a4a6a` | `#9a8a9a` | `#e8c8a0` | `#ffe0a8` | `#b8a8a855` | grey dawn |
-| J Steam & iron | `#3a3a4a` | `#8a7a6a` | `#d8b088` | `#ffcf80` | `#9a8a7a66` | smoggy dusk |
-| K Wars & republic | `#3a4a5a` | `#a08a70` | `#e8c890` | `#ffd890` | `#a8a08855` | clear morning |
-| L Mid-century & space | `#14183a` | `#2a3a6a` | `#5a6a9a` | `#fff6d8` | `#30406a55` | night (stars) |
-| M Neon late-20th | `#1a1438` | `#4a2a6a` | `#c04a7a` | `#ff7ab0` | `#6a3a7a55` | neon night |
-| N Contemporary | `#2a4a8a` | `#6a8ac8` | `#f0b088` | `#ffe8b0` | `#a8b8d855` | golden hour |
+**Per-era scene tokens** (no UI text uses them): per family, a `tint` filter class for sprites, `--glow` (window/lamp colour), `--haze` and `--ribbon` (the era label stripe). Their values are sampled from each finished plate by hand (picker tool, 3.7), not invented up front. Plates carry their own painted paper sky (3.3), so v1's code-gradient sky table is dropped.
 
-### 1.4 UI elements as paper objects
-| Element | Paper object | Notes |
+### 2.4 Every element is paper
+| Element | Paper object |
+|---|---|
+| **Logo** | "Pusulla" in Baloo 2 800, **cut from 3 stacked papers**: cobalt over saffron over kraft, offsets 2/4 px, each with its fibre texture via `background-clip:text` and its own torn-edge feel from the stroke layer. A paper **compass rose emblem** (AI-generated paper cut-out, no text) sits on a brass brad. The pixel logo is retired |
+| **Menu** | kraft map board. Mode **tags** pinned with brads (no hover swing; press only). "Oyna" is a thick cobalt construction-paper button. The diorama with the cat idling on the road stays visible in the middle band |
+| **Question card** | thick cardstock, deckled; arrives as a crumpled ball (5) |
+| **Answer input** | thin slip strip glued on the dock board; pencil underline; cobalt caret; square cobalt "↵" paper button |
+| **Timer** | kraft ribbon along the card's bottom edge, shrinking with `scaleX` from the right; last 5 s turns `--zayif` ink red with one 1.5° wiggle per second |
+| **Score** | kraft tag on a string at top-right, with split-flap paper digits |
+| **Progress** | 5 punched holes in a kraft strip; each answered hole is filled with that tier's stamp colour |
+| **Mode / era** | two separate torn kraft labels (no dot-joined string); the era label has a `--ribbon` stripe |
+| **Geç** | small paper flag button, sentence case |
+| **Result** | the card flips into a **result slip** (a receipt-style thin sheet slides out from under it); **rubber stamp** with the tier word |
+| **Analysis chart** | a slip sheet with horizontal **cut paper strips** (torn right ends). Kraft for others, tier colour for the player, cobalt outline marks "Sen". The axis is a pencil line, labels in ink |
+| **Compass needle** | paper needle on a brass brad |
+| **Leg summary / day end** | **passport** pages; each leg is a postage stamp with the era name and points |
+| **Overlays** (help, about) | thick sheets sliding up over the dusk scrim; 44 px paper-tab close; Esc and focus trap as today |
+| **Stats** | lined notebook sheet; histogram of paper strips; cobalt pencil "Sen" marker; 4 index cards |
+| **Share** | a postcard: the front is the result grid, the back has "Kopyala" and "Paylaş" as equal buttons |
+| **Confirm / toast** | sticky notes |
+| **Focus** | cobalt 3 px ring, always visible |
+
+### 2.5 Legibility rules
+1. No text directly on a plate; text sits on paper, board or sticky notes only.
+2. Body text ≥ 16 px; the smallest label is 12 px; Turkish casing via `toLocaleUpperCase('tr-TR')`, only for stamps.
+3. Movers never cross the card or dock rectangles. They live in the scenery and road band.
+4. Tier meaning is never colour-only: the stamp always carries the word.
+5. A bottom scrim (calm foreground → board at 50%) sits under the dock; plates already keep their bottom calm.
+
+---
+
+## 3. Fonts
+| Role | Font | Weights | Notes |
+|---|---|---|---|
+| Display (`--font-display`, single token) | **Baloo 2** (OFL, user-decided) | 600, 700, 800 | prompts, headings, logo, buttons, stamps, numbers (check `tnum`; else Atkinson 700 for numbers) |
+| Body | **Atkinson Hyperlegible Next** (kept, İ verified) | 400, 700 | everything else |
+| Accent (optional, sparing) | Caveat (OFL) | 600 | pencil notes only: "+12", "Sen". Drop it if the glyph gate fails |
+
+- Pixelify Sans leaves the game entirely, including the logo.
+- **Glyph gate (task F0):**
+  - Fetch via the Google Fonts CSS2 API with a generic modern browser User-Agent, taking the exact weights and only the `latin` and `latin-ext` woff2 files.
+  - `tools/font_glyph_check.js` parses the cmap (a browser `document.fonts.check` page is the fallback). It requires U+0130 İ, 0131 ı, 015E/015F Ş ş, 011E/011F Ğ ğ, 00C7/00E7 Ç ç, 00D6/00F6 Ö ö, 00DC/00FC Ü ü, 00C2/00E2 Â â.
+  - Specimen "İSTANBUL Iğdır Şişli Çorum Ödemiş Üsküdar" at 12, 16 and 36 px.
+- Files go in `v3/fonts/` with `OFL-*.txt`. Use `@font-face` + `unicode-range` like the existing Atkinson blocks, with `font-display: swap`. Verify preload on `file://` in Chrome and Firefox; drop the preload tags if they warn. Fonts total ≤ 220 KB.
+- Scale (desktop / ≤ 480):
+
+  | Token | Desktop | ≤ 480 |
+  |---|---|---|
+  | `--fs-hero` | 44/1.05 | 34 |
+  | `--fs-prompt` | 36/1.15 | 28 (Baloo 2 700) |
+  | `--fs-h1` | 28/1.2 | 24 |
+  | `--fs-h2` | 20/1.25 | 18 |
+  | `--fs-body` | 16/1.5 | 16 |
+  | `--fs-sm` | 14/1.45 | 14 |
+  | `--fs-xs` | 12/1.3 | 12 |
+  | `--fs-note` (Caveat) | 22 | 22 |
+
+- The prompt's measure is ≤ 34 characters per line at 36 px within 720 px, so it stays under the 80-character limit.
+
+---
+
+## 4. Scene: layers, motion, quality
+
+### 4.1 Architecture (unchanged from v1)
+- New DOM renderer `scenes/diorama.js`, using `<img>`/`<div>` layers at full resolution and animating only transform/opacity.
+- `scenes/core.js` keeps `pick`, `PICK_BY_YEAR`, `setScene`, `stroll`, `walkTo`, the walk timing, and the visibility/reduced-motion handling. It gains `S.setRenderer('paper'|'pixel')` and `S.onFrame(fn)` with `{t, cur, walk:{fromId,toId,dir,p,pan,stroll}|null}`, and skips `paint`/`paintPan` in paper mode.
+- The pixel engine is the fallback: no manifest entry, a plate not decoded within 250 ms, `?bg=pixel`, or `config.BG_MODE='pixel'`.
+- `body[data-bg]` switches the CSS. `scenes/walker.js` is hidden in paper mode.
+
+### 4.2 Layer stack (back → front, all in `#diorama`)
+| # | Layer | Source | Motion |
+|---|---|---|---|
+| L1 | **Panorama plate** (painted paper sky + skyline + road + calm foreground) | AI plate, outpainted wide (4.3) | x follows the walk; never drifts on its own |
+| L2 | Far clouds | cloud sprites | slow drift 4-10 px/s, only within `cloudBand` (above the skyline, so no occlusion is needed) |
+| L3 | Scenery movers | ferries, boats, caravans, birds behind, far cars | own speeds + parallax 0.6 |
+| L4 | Code life | flags, smoke, water shimmer, lit windows (manifest points) | CSS keyframes, transform/opacity |
+| L5 | **Cat** (road line) | stop-motion frames (5) | walk / idle / think / react |
+| L6 | Near movers | gulls crossing, a passer-by cart on the road (rare) | own speeds |
+| L7 | Bottom scrim | gradient | static |
+
+Why the sky is no longer keyed (change from v1): credits are not a constraint now and quality is the priority. A painted paper sky avoids key-colour fringing on fibrous edges and keeps the sunset light consistent with the reflections. Clouds are confined to the upper sky band, as hanging paper clouds in a real diorama would be. Plates are generated **without clouds**, and clouds come back as moving sprites.
+
+### 4.3 Plates as wide panoramas (no tiling, no strip kit)
+1. Generate the base plate at 16:9 with the composition rules in 1.2 and no movers (DIORAMA_PROMPTS (c)).
+2. **Outpaint** left and right with Higgsfield `outpaint_image` (check model and cost with an estimate first) to about **3× width**: about 8000x1520 in 2 steps per side. Also outpaint 12% top and bottom (overscan). Outpaint keeps the original pixels, so the centre stays exactly as approved.
+3. QA the seams at 100% (paper fibre direction, road perspective, light). Re-roll a failed side only.
+4. Ship as `img/paper/<id>.webp` (height 1200, width about 6300) and `<id>_s.webp` (height 720) for ≤ 640 px or `saveData`. Very wide WebP is fine (WebP max side is 16383).
+- Within an era, `stroll` pans the plate by about 0.3 viewport widths per question in the walk direction while the cat walks in place on the road line. The plate wraps by reversing direction at the panorama ends. Movers keep their own world positions, so they pass naturally.
+- Era change: the new panorama arrives as a **new paper sheet with a torn leading edge** (`mask-image` torn SVG + `--z3` shadow on the edge) sliding over the old one at road speed; the old sheet leaves underneath. Duration = `walk.dur`, smoothstep as today. The cat keeps walking through the change. v1's column alpha-ramp `paintPan` stays only in the pixel fallback.
+
+### 4.4 Movers: production and technique
+| Item | Produce | Animate |
 |---|---|---|
-| **Logo** "PUSULLA" | 3 stacked paper-cut letter layers (cream over red over kraft, offset 2/4 px), with the compass rose as a brad-pinned paper disc | SVG paths for the layers. Pixelify logo vs paper logo is open decision 4 |
-| **Menu** | a kraft "map board" with mode **tags** pinned by brass brads, swinging on hover. The OYNA button is a thick red construction-paper button | 2-col grid stays (1-col < 480) |
-| **Question card** | cream cardstock sheet, deckled, `--z2`, 1 under-sheet. It arrives as a crumpled ball (section 5) | DOM text, max width 720 desktop |
-| **Answer input** | a "paper-hi" strip glued under the card with a pencil-line underline. The caret colour is `--accent`. The enter button is a square red paper button | fixed bottom dock as in UI2 |
-| **Timer** | a kraft **paper ribbon** across the card bottom edge that shrinks with `scaleX` from the right. Last 5 s: it turns accent red and the warn wiggle runs once per second | never a moving gradient |
-| **Score** | a paper **tag** on a string, top-right, with split-flap digits (section 6) | tabular numbers |
-| **5-dot progress** | 5 punched holes in a kraft strip. A done hole is filled with that tier's stamp colour | |
-| **Mode/era chips** | small torn kraft labels. The era chip gets the per-era ribbon colour as a 3 px stripe | |
-| **GEÇ button** | a ghost button styled as a small paper flag "GEÇ" with a skip icon | appears after 10 s / first wrong, as UI2 |
-| **Result panel** | a **receipt slip** that slides out from under the card (`--z3`). The tier is shown by a **rubber stamp** | |
-| **Tier reveal** | stamp with ink colour = tier text ink, fill rough (SVG turbulence mask, static), rotation −6°..+4° | |
-| **Charts** | bars are cut paper strips (torn top edge), kraft for others and the tier fill colour for the player's answer. The axis is drawn as a pencil line | `ui/charts.js` keeps its data logic |
-| **Compass needle** (`needle()`) | paper needle on a brass brad | existing swing logic, new skin |
-| **Leg summary / day end** | a **passport page**: each leg is a postage stamp with its era name and points. The day total is a big handwritten-accent number | |
-| **Overlays** (help, stats, about) | cream sheet sliding up over a `--board` scrim (`rgba(43,31,46,.62)`, no blur), sticky header, 44 px close "×" paper tab | focus trap and Esc as today |
-| **Stats** | lined notebook page: the histogram is paper strips, a red pencil "SEN" marker, 4 tiles as index cards | |
-| **Share** | a **postcard**: the front is the emoji grid in text, the back is the copy button. The two buttons are equal width | text-only clipboard as today |
-| **Toasts/confirm (Esc)** | a sticky note (yellow paper `#f6e27a`, ink text), slight rotation | |
-| **Focus** | `--focus` 3 px ring and 3 px offset, always visible. Not a paper effect, for accessibility | |
+| Clouds (6 shapes) | AI sheet on a flat key colour, keyed offline | x drift, wrap; tint per era via a static CSS filter class |
+| Birds (gull, pigeon, crow, ibis, vulture, parrot) | AI sheet: 3 flap frames each | `steps(3)` background-position at 8 fps; sine path via one rAF loop |
+| Boats (vapur, kayık, yacht, felucca, reed boat, trireme, galley, longship, carrack, steamship, warship) | AI sheets, side view | x along `waterBand` + bob ±1.5 px / ±0.6°; `scaleX(-1)` for direction |
+| Land (cart, chariot, camel caravan, rider, carriage, tram, 50s car, 80s car, bus, modern car) | AI sheets | x along `roadLine` or far roads; rare on the main road so the cat's band stays clean |
+| Air (biplane, airliner, drone, kite, rocket, rover) | AI sheet | long rare paths (≥ 45 s apart) |
+| Flags, smoke, water shimmer, lit windows, stars | **code** (SVG paper shapes, glow images) | CSS keyframes |
 
-### 1.5 Contrast and legibility rules
-1. Text **never** sits directly on a plate. It always sits on paper, board or a sticky note.
-2. Body text ≥ 16 px, smallest label 12 px, and Turkish caps via `toLocaleUpperCase('tr-TR')` (`<html lang="tr">` is set, so CSS `text-transform` is also locale-correct).
-3. No text overlaps a moving element. Movers are confined to scene bands outside the card and dock rectangles, or they pass behind opaque paper.
-4. A bottom scrim (plate → `--board` at 55% over the bottom 30%) is always under the dock.
-5. Tier meaning is never colour-only: the stamp always carries the tier word.
-6. Textured backgrounds under text follow the ±4% luminance rule (1.1).
+**Keying pipeline** (`tools/paper/key.js`, Node + ffmpeg, no Python):
+- The key is `#00FF00` for warm or cream subjects (the cat, clouds, boats) and `#FF00FF` for green subjects (trees, parrots).
+- `colorkey` → alpha `erosion` 1 px → alpha `gblur 0.6` → `alphamerge`.
+- Despill: green uses ffmpeg `despill`. Magenta uses a Node pass on raw RGBA from `ffmpeg -f rawvideo -pix_fmt rgba` that pulls edge pixels toward their opaque neighbours.
+- Encode: WebP lossy alpha q82 / alpha_quality 90.
+- First check (free) whether `gpt_image_2_6` can output a transparent PNG directly. If yes, skip keying. Higgsfield `remove_background` is the fallback for hard edges.
+- `tools/paper/slice.js` finds connected alpha bounding boxes and writes the sprites plus `sprites.js`.
 
----
-
-## 2. Fonts
-
-Keep **Atkinson Hyperlegible Next** for body text (already in `v3/fonts/`, 400/700 latin + latin-ext, İ verified). **Pixelify Sans leaves the UI.** Whether it stays on the logo is open decision 4.
-
-The display and accent fonts need a soft, craft or storybook feel and full Turkish support. All candidates are OFL on Google Fonts and must pass the glyph gate before adoption.
-
-| Role | 1st choice | Fallback candidates | Weights | Use |
-|---|---|---|---|---|
-| Display | **Fraunces** (soft serif, SOFT/WONK axes give a hand-cut feel) | Baloo 2, Bricolage Grotesque | 700 (+600) | question prompt, tier word, headings, CTA |
-| Body | **Atkinson Hyperlegible Next** (kept) | none | 400, 700 | everything else |
-| Accent (optional) | **Caveat** | Patrick Hand, Kalam | 600 | scribbles only: "+12", "SEN", the day total, sticky notes. Never for answers or questions |
-
-**Glyph gate (mandatory, Haiku task F0).** Fetch via the Google Fonts CSS2 API with a generic modern browser User-Agent (no personal data), taking only the `latin` and `latin-ext` woff2 files for the exact weight requested. That keeps instanced files small. Then run `tools/font_glyph_check.js` (new, Node). It parses the woff2/woff `cmap`; if woff2 decoding is unavailable in Node, it falls back to a browser `document.fonts.check` + canvas width test page. It must find **U+0130 İ, U+0131 ı, U+015E Ş, U+015F ş, U+011E Ğ, U+011F ğ, U+00C7 Ç, U+00E7 ç, U+00D6 Ö, U+00F6 ö, U+00DC Ü, U+00FC ü, U+00C2 Â, U+00E2 â** in the union of the subsets. Any missing glyph means the next candidate. Also screenshot "İSTANBUL · Iğdır · Şişli · Çorum · Ödemiş · Üsküdar" at 12, 16 and 36 px.
-
-**Self-hosting.**
-- Files go in `v3/fonts/`: `fraunces-700-latin.woff2`, `fraunces-700-latin-ext.woff2`, `caveat-600-latin(-ext).woff2`, plus `OFL-*.txt`.
-- `@font-face` uses `unicode-range` exactly like the existing Atkinson blocks, with `font-display: swap`.
-- On `file://`, `@font-face url()` works in Chrome and Firefox. `<link rel=preload ... crossorigin>` on `file://` must be **verified in Chrome and Firefox**. If the preload yields a console warning or a double download, drop the preload tags (fonts still load via CSS).
-- Budget: all fonts together ≤ 220 KB. The current 74 KB includes Pixelify; removing Pixelify from the UI frees about 30 KB.
-
-**Type scale (px):**
-| Token | Desktop | ≤ 480 | Font |
-|---|---|---|---|
-| `--fs-hero` | 40/1.1 | 32 | Fraunces 700 |
-| `--fs-prompt` | 36/1.15 | 28 | Fraunces 700 (question, max 3 lines) |
-| `--fs-h1` | 28/1.2 | 24 | Fraunces 700 |
-| `--fs-h2` | 20/1.25 | 18 | Fraunces 600 |
-| `--fs-body` | 16/1.5 | 16 | Atkinson 400 |
-| `--fs-sm` | 14/1.45 | 14 | Atkinson 400/700 |
-| `--fs-xs` | 12/1.3 | 12 | Atkinson 700 (labels) |
-| `--fs-num` | per context | | Fraunces 700 `font-variant-numeric: tabular-nums lining-nums` (verify Fraunces supports `tnum`; else use Atkinson 700 for numbers) |
-| `--fs-scribble` | 22/1 | 20 | Caveat 600 |
-
-The display text effect is a paper-cut double shadow (`1px 1px 0 var(--paper-lo), 2px 2px 0 var(--shade-a35)`) on large headings only. No outlines.
-
----
-
-## 3. Scene layering and motion without quality loss
-
-### 3.1 Layer stack (back to front, all inside `#diorama`, `position:fixed; inset:0; overflow:hidden; z-index` below `#app` UI)
-| # | Layer | Source | Moves? |
-|---|---|---|---|
-| L0 | **Sky** | CSS linear gradient from the per-era tokens + `paper-sky.webp` texture at 35% (multiply) + sun/moon disc (code SVG, torn edge) + stars (code, L family only) | gradient static; sun sinks slowly (0.5 px/s) |
-| L1 | **Far clouds** | cloud sprites, small and pale | yes, slow |
-| L2 | **Plate** (era skyline + water/land) | AI plate with the **sky keyed out** (alpha) | parallax only |
-| L3 | **Movers, mid** | boats, ferries, cars on a bridge, caravans, birds behind the foreground | yes |
-| L4 | **Near clouds / birds** | larger cloud and bird sprites crossing the upper third | yes |
-| L5 | **Foreground strip** | modular family kit (quay railing, sand ridge, cobbles…) tiled horizontally | scrolls 1:1 when walking |
-| L6 | **Character** | paper puppet / cutout (section 4) | walk, poses |
-| L7 | **Near props** (optional) | 1-2 blurred-free foreground bits (lamp post, palm) that pass in front of the character during walks | scroll 1.3× |
-| L8 | **Scrim** | bottom gradient to `--board` | static |
-
-Why the sky is keyed out of the plate: clouds can then pass **behind** minarets and buildings with true occlusion, and the sky gradient and sun can be tuned per era for free. The plate is generated with the sky as a flat key colour (3.3), so the shipped plate is that one image with alpha. No edit and re-cut is needed, so there are no registration problems.
-
-Why the foreground is a separate tiled kit: it lets the character walk continuously within an era. That fixes the DEVIR open item "aynı dönem içinde sürekli kayan arka plan yok". It also hides plate bottoms and gives movers (ferries) a railing to pass behind.
-
-### 3.2 Moving item techniques
-| Item | Produce by | Animate by | Notes |
-|---|---|---|---|
-| Clouds | shared sprite sheet (6 shapes), AI on key colour | `translate3d` x drift, 6-18 px/s by depth; wrap off-screen; spawn y within the manifest `cloudBand` | tinted per era with a precomputed CSS `filter` class (static, never animated), e.g. `sepia(.3) hue-rotate(-20deg) brightness(1.05)` |
-| Birds (gull, crow/vulture, ibis, pigeon, parrot) | AI sheet: each species 3 flap frames on key | DOM `<div>` with `background-position` stepping 3 frames at 8 fps (`steps()`), path = gentle sine via rAF transform | flocks of 3-5, with a 20-40 s gap between flocks |
-| Ferry / boats | AI sheet, side view, both directions by `scaleX(-1)` | linear x across the `waterBand` y, 10-25 px/s, bob ±1.5 px / ±0.6° at 0.4 Hz | behind L5 railing; wake = 2 code paper strips that fade |
-| Cars / trams / carriages / caravans | AI sheets | linear x along the manifest `roadLine` (or the bridge deck), 20-60 px/s; caravans step-bob | on bridges these are 4-8 px tiny lit dots (code), not sprites |
-| Flags / banners | **code** SVG paper shape (torn edge, flat colour from the manifest) | 3 vertical strips with phase-shifted `skewY`/`scaleX` (CSS keyframes, 1.6 s) | attach points in the manifest |
-| Smoke / steam | **code**: 6 paper puff discs (deckled SVG), kraft-grey | rise + scale 0.6→1.4 + fade, 4-6 s cycle, staggered | chimneys/ships/fires; points in the manifest |
-| Water shimmer | **code**: 3-5 thin light paper strips (`--paper-hi` at 40%), `mix-blend-mode: soft-light` | slow x sway ±6 px, opacity breathe | only inside `waterBand`, so no text conflict |
-| Lit windows / lanterns | **code**: small rounded rects with radial glow (pre-rendered once into an `<img>` data URL) | random opacity flicker, 1 in 8 windows toggles every few seconds | positions authored in the manifest via the picker tool (3.7) |
-| Sun / moon / stars | code | sun sinks very slowly; stars twinkle by opacity | |
-| Kites, planes, drones, rockets | AI sheet (modern/misc) | long paths across the sky band; rocket = vertical rise + code smoke | rare events (≥ 45 s apart) |
-
-**Key colour and keying.** Use pure `#FF00FF` magenta for sky and sprites with lots of green or blue (nature, water), and `#00FF00` for everything else. Pipeline (`tools/paper/key.js`, Node + ffmpeg, no Python):
-1. `colorkey=<key>:0.22:0.06` → `alphaextract` → `erosion` (1 px) → light `gblur=sigma=0.6` on alpha → `alphamerge`.
-2. Despill: for green use ffmpeg `despill=type=green`. For magenta there is no built-in, so decode to raw RGBA via ffmpeg `-f rawvideo -pix_fmt rgba` and run a Node pass that pulls edge pixels (alpha < 255) toward their opaque neighbours' colour.
-3. Encode WebP (3.8).
-4. **Before keying, check (free) whether `gpt_image_2_6` can output a transparent PNG directly** (models_explore / estimate). If it can, sprites skip keying. Higgsfield `remove_background` is the fallback for hard cases; its **cost is unknown** and must be checked with an estimate before use.
-
-**Sprite sheets.** Ask for one sheet per family (6-10 objects on one 2688x1520 key-colour canvas, generous spacing, side view, same light), using `s4_kagit.png` (and the approved era plate) as a **style reference**. `tools/paper/slice.js` decodes raw RGBA via ffmpeg and finds connected alpha bounding boxes. It writes the individual WebPs plus `sprites.js`, a manifest of names and boxes, edited by hand once.
-
-### 3.3 Plates (one per era, clean by construction)
-- Prompt each plate as: paper-cut diorama, the s4 style reference, the era landmark composition, **"sky is a perfectly flat solid #FF00FF, no clouds, no birds, no boats, no vehicles, no people; lower 22% is plain water/ground with no railing"**. Movers and the foreground are added by code, so the plate is clean by construction.
-- The existing non-paper plates (`gobekli`, `sumer`, `misir`, `hitit`, `bogaz` + the 8 jobs sent before the pause: truva, atina, antik, cin_seddi, roma, ayasofya, bagdat, selcuklu) are **not paper style**. They are reused only as a **composition reference** (image-to-image "restyle as paper-cut diorama, keep layout, sky flat #FF00FF"), which costs the same 1 generation. They are not shipped.
-- **Do not** edit-then-cut. An edit model re-renders the whole image, so a sprite cut from version A will not register on version B. Sprites are always generated separately against the plate as a style reference.
-
-### 3.4 Parallax and walking
-- Parallax factors (fraction of character walk distance): sky 0, far clouds 0.05 (plus their own drift), plate 0.15, mid movers 0.15 (their own speed added), near clouds 0.3, foreground 1.0, near props 1.3.
-- The plate is rendered at viewport cover size + 6% overscan, so it never shows an edge within an era. Its offset is clamped to ±3% of its width; the foreground is what really scrolls.
-- **Within an era** (`stroll`, about 0.9 s per question): the foreground scrolls about 0.35 vw, the plate 0.05 vw, the character plays its walk. Direction follows the year (as today).
-- **Era change (`setScene` pan): no alpha-ramp seam.** The existing `paintPan` column ramp works only for code scenes and stays in the pixel fallback. In paper mode:
-  - The incoming plate is a new sheet with a **torn left (or right) edge mask** and a `--z3` shadow on that edge. It slides in over the old plate at plate speed, so it looks like a new paper sheet laid on top.
-  - The old plate slides out at the same speed and is removed at the end.
-  - At the same moment the foreground strip swaps its kit at a torn-edge "join piece", spawned just off-screen so it scrolls in naturally.
-  - Clouds and the sky gradient cross-fade over the pan (sky via two gradient layers and opacity).
-  - Duration = existing `walk.dur`, easing as today (smoothstep).
-- Pointer parallax on desktop (≤ 8 px) stays as in UI2, applied to L1-L4 only, rAF-throttled.
-
-### 3.5 Canvas vs DOM
-- **DOM, not canvas**, for the paper scene. The plate is an `<img>` decoded via `img.decode()` before display. Movers are `<div>`s with background sprites. One rAF loop in `diorama.js` writes `transform` strings for all movers, giving one timing source that core.js visibility/reduced-motion can pause.
-- **Canvas only for** the paper ball and the unfold mesh (section 5), plus optional confetti. These are short-lived, card-sized and created and removed per use.
-- Ownership: `scenes/core.js` adds `S.setRenderer('paper'|'pixel')` and `S.onFrame(fn)`, called with `{t, cur, walk: {fromId,toId,dir,p,pan,stroll} | null}`. In paper mode it skips `paint/paintPan` and leaves the canvases hidden. `pick`, `walk` and the timing code do not change.
-
-### 3.6 Per-era moving items (47 registered theme ids, 14 families)
-Sprite reuse: every family pulls from a shared library. Tinting comes from the family filter class; direction from `scaleX(-1)`; depth from scale 0.5-1.0.
-| Family | Theme ids | Movers (sprite = S, code = C) | Foreground kit |
-|---|---|---|---|
-| A Bosphorus | bogaz | clouds S, gulls S, **vapur** S, kayık S, small yacht S, bridge car lights C, flags C, water shimmer C, lit windows C | stone quay + railing |
-| B Neolithic / steppe | gobeklitepe, mogol | clouds S, vultures/cranes S, campfire smoke C, mogol: horse riders S, yurt smoke C, banners C | grass + stones |
-| C River & desert | ur_ziggurat, babil, misir, bagdat | sparse clouds S, ibis S, felucca / reed boat S, camel caravan S, smoke C, lanterns C (bagdat), river shimmer C | sand/reed bank |
-| D Aegean antiquity | hattusa, truva, atina, antik | clouds S, gulls S, trireme/galley S, banners C, altar smoke C, sea shimmer C | stone road |
-| E Classical empires | roma, cin_seddi, maya | clouds S, birds S (parrots for maya), chariot/cart S (roma), banners C, mist strips C (maya), smoke C | cobbles (roma), grass (cin_seddi, maya) |
-| F Medieval Anatolia/Byzantium | ayasofya, selcuklu, bursa, fetih, hacli | clouds S, pigeons S, caravan S (selcuklu), galley S (fetih, ayasofya), flags C, smoke C, lanterns C | cobbles |
-| G Sail & discovery | viking, kesif | clouds S, gulls S, longship S (viking), carrack/tall ship S (kesif), sea shimmer C | wooden pier |
-| H Imperial East | yasak_sehir, tac_mahal, suleymaniye, lale_devri | clouds S, birds S, kites S (yasak_sehir), kayık S (suleymaniye, lale_devri), lanterns C, water shimmer C | stone terrace |
-| I European revolutions | ronesans, abd_bagimsizlik, fransiz_devrimi | clouds S, pigeons S, carriage S, tall ship S (abd), flags C, smoke C | cobbles |
-| J Steam & iron | sanayi, tanzimat, londra, eyfel | clouds S (sooty tint), pigeons S, steamship S, horse tram/carriage S, chimney smoke C, gas lamps C | cobbles + iron railing |
-| K Wars & republic | canakkale, cumhuriyet, ikinci_dunya | clouds S, gulls S, steamer/warship S, biplane S (ikinci_dunya), flags C (Turkish flag for cumhuriyet, canakkale), smoke C | quay / road |
-| L Mid-century & space | bm_newyork, uzay, ay_inisi, mars | bm_newyork: clouds S, 50s cars S, flags C, lit windows C. uzay: rocket rise S + smoke C. ay_inisi: no clouds, stars C, Earth disc C. mars: dust clouds (tinted clouds) S, rover S, drone S | road / regolith |
-| M Neon late-20th | tokyo_80, berlin_duvari, dijital | 80s cars S, train/tram S, neon flicker C, lit windows C, clouds S (night tint) | road + kerb |
-| N Contemporary | silikon, kus_yuvasi, dubai, yeni_istanbul, metropol | modern cars/bus S, airliner/drone S, lit windows C, clouds S, ferry S (yeni_istanbul) | modern promenade |
-
-Shared sprite library = **11 sheets total** (section 8): clouds, birds A (gull, pigeon, crow), birds B (ibis, vulture, parrot, crane), boats A (vapur, kayık, yacht, felucca, reed boat), boats B (trireme, galley, longship, carrack, steamship, warship), land A (cart, chariot, camel caravan, horse rider), land B (carriage, horse tram, 50s car, 80s car, train), land C (modern car, bus), air (biplane, airliner, drone, kite, rocket, rover), and FG kit ×2 sheets.
-
-**Plate reuse to save credits** (open to veto): antik → atina plate with the D tint; bursa → selcuklu; fetih → ayasofya (+ siege flags); lale_devri → suleymaniye (+ lanterns, night tint); dijital → silikon; metropol → yeni_istanbul (night tint). That gives **41 unique plates** for 47 themes.
-
-### 3.7 Manifest and authoring
-- `scenes/paper_manifest.js` (classic script, registers `PUSULLA.paper.manifest`, **no JSON fetch**, because `fetch` fails on `file://`). Per theme:
-  ```js
-  bogaz: { family:'A', plate:{ L:'img/paper/bogaz_L.webp', P:'img/paper/bogaz_P.webp', focalX:.62 },
-    bands:{ cloud:[.04,.30], water:[.62,.78], road:null }, groundY:.86,
-    movers:['clouds','gulls','vapur','kayik','bridgeCars'], flags:[[.71,.41,'#c8442f']],
-    smoke:[], windows:[[.12,.55],[.13,.56]], fg:'quay', tint:'fA' }
-  ```
-- `tools/diorama_pick.html` (new, static page, opened via file://). Load a plate, click to add window, flag, smoke or band points, and copy the output as a JS snippet. Authoring the coordinates is a Haiku-safe mechanical task once the tool exists.
-
-### 3.8 Resolution, format and weight budget
-| Asset | Size | Format and settings | Expected weight |
-|---|---|---|---|
-| Plate landscape `_L` | 1920x1086 (from 2688x1520 via lanczos) | WebP lossy, alpha: `-c:v libwebp -quality 80 -alpha_quality 90 -compression_level 6 -preset picture` | 220-380 KB |
-| Plate portrait `_P` | 1080x1520 crop at `focalX` from the original | same | 180-320 KB |
-| Cloud/bird/vehicle sprite | longest side ≤ 640 (2x of the max on-screen size) | WebP lossy alpha q82 | 8-50 KB each |
-| Sky paper texture, UI textures | 512x512 tileable | WebP q80 | 25-40 KB each |
-| FG kit pieces | height ≤ 360 | WebP lossy alpha q82 | 20-60 KB each |
-
-- **Quality gate:** `tools/paper/ssim.js` runs ffmpeg `ssim` of each WebP against its source. SSIM must be ≥ 0.95, plus a visual 1:1 crop check of the fibre texture. If it fails, raise quality by 5.
-- **Payload:** first paint ≈ 1 plate (≤ 380 KB) + FG kit (≤ 150 KB) + visible sprites (≤ 250 KB) + textures (≤ 120 KB) + fonts (≤ 220 KB) **≈ 1.1 MB**. On disk, the full set is about 41 plates × ~600 KB + library ~1.5 MB ≈ **26 MB**, loaded lazily. This is acceptable for a web game. `tools/asset_budget.js` (new) fails if any single plate is > 420 KB or a sprite is > 80 KB.
-- **Choice of variant:** `matchMedia('(orientation: portrait)')` → `_P`, else `_L`. `devicePixelRatio` is ignored; slight upscaling of paper texture on DPR 3 phones is acceptable.
-- **Preload strategy** (`diorama.js`):
-  1. At boot, the current era plate (default `bogaz`) is loaded with `fetchpriority=high`.
-  2. On `question:show`, the plates of the previous and next `PICK_BY_YEAR` neighbours and of the next daily-leg era (if known from game state) load via `new Image()` + `decode()` in `requestIdleCallback`.
-  3. The decoded-image cache keeps at most 4 plates; the oldest is released (`src=''`).
-  4. If the plate is not decoded within 250 ms of `setScene`, the pixel fallback shows, and the plate cross-dissolves in when ready.
-- **Memory:** a decoded 1920x1086 RGBA is about 8 MB. 4 plates + sprites stay under about 60 MB.
-
-### 3.9 Performance limits
-- At most **14 simultaneously animated DOM movers** on desktop and **8** on ≤ 640 px or `hardwareConcurrency ≤ 4`, plus code flags, smoke and shimmer (CSS keyframes, transform/opacity only).
-- `will-change: transform` only on movers. No animated `filter`, `box-shadow`, `clip-path`, `mask` or layout properties.
-- The loop pauses on `visibilitychange` hidden and while overlays are fullscreen on mobile. Movers drop to half speed during the question phase, so they stay calm while the player reads.
-- Target 60 fps on a mid laptop. Haiku QA records a Chrome performance trace: no long frames > 20 ms during the ball intro or the era pan.
-
-### 3.10 Reduced motion and fallback
-- `prefers-reduced-motion: reduce`: static plate + static clouds (placed, no drift), no birds or movers, flags still, no parallax. The era change is a 200 ms cross-fade, the character shows a static pose, and the ball intro becomes a fade (5.6).
-- Fallback order: paper plate → paper plate without movers (sprite error) → pixel code scene. Errors log once to the console with the theme id. They never throw into the game.
-
----
-
-## 4. Character
-
-Requirement: a **separate, swappable layer** (L6). The design is **undecided** (open decision 1). The user said the cat was not what they meant.
-
-| Option | Pros | Cons |
+### 4.5 Families and MVP (47 theme ids)
+| Family | Theme ids | Movers |
 |---|---|---|
-| **Cut-out paper puppet rig** (8-10 parts: head, torso, upper/lower arm ×2, thigh/shin ×2, accessory such as the compass; pivots in a rig manifest; code-animated) | true paper feel (parts rotating rigidly is exactly how real cut-outs move); every pose (walk, think, happy, shrug, idle breathe) without new generations; swap the character = swap one parts sheet + pivot JSON | AI must produce a consistent **parts sheet** (1-3 tries); pivots authored by hand (about 1 h with the picker tool) |
-| Sprite sheet (AI frames) | simple playback | AI frame consistency is poor (the cat test needed cleanup); each pose = new generations; costs credits per character |
+| A Bosphorus | bogaz | clouds, gulls, vapur, kayık, yacht, bridge lights C, flags C, shimmer C, windows C |
+| B Neolithic / steppe | gobeklitepe, mogol | clouds, vultures/cranes, fire smoke C, riders (mogol) |
+| C River & desert | ur_ziggurat, babil, misir, bagdat | sparse clouds, ibis, felucca/reed boat, camel caravan, lamps C |
+| D Aegean antiquity | hattusa, truva, atina, antik | clouds, gulls, trireme/galley, banners C, smoke C |
+| E Classical empires | roma, cin_seddi, maya | clouds, birds/parrots, chariot/cart, banners C, mist C |
+| F Medieval Anatolia | ayasofya, selcuklu, bursa, fetih, hacli | clouds, pigeons, caravan, galley, flags C, lanterns C |
+| G Sail & discovery | viking, kesif | clouds, gulls, longship, carrack, shimmer C |
+| H Imperial East | yasak_sehir, tac_mahal, suleymaniye, lale_devri | clouds, birds, kites, kayık, lanterns C |
+| I European revolutions | ronesans, abd_bagimsizlik, fransiz_devrimi | clouds, pigeons, carriage, tall ship, flags C |
+| J Steam & iron | sanayi, tanzimat, londra, eyfel | sooty clouds, pigeons, steamship, horse tram, chimney smoke C, gas lamps C |
+| K Wars & republic | canakkale, cumhuriyet, ikinci_dunya | clouds, gulls, steamer/warship, vintage car, biplane, flags C (Turkish flag) |
+| L Mid-century & space | bm_newyork, uzay, ay_inisi, mars | 50s cars, rocket + smoke, stars C, Earth disc C, rover/drone (mars), dust clouds |
+| M Neon late-20th | tokyo_80, berlin_duvari, dijital | 80s cars, train, neon flicker C, windows C |
+| N Contemporary | silikon, kus_yuvasi, dubai, yeni_istanbul, metropol | modern cars/bus, airliner/drone, ferry (yeni_istanbul), windows C |
 
-**Recommendation: the puppet rig.** Phase it this way:
-- **Until the character is decided:** ship a **code-drawn SVG paper puppet** placeholder: a generic explorer silhouette with hat, scarf and compass, cut-paper fills, and torn-edge strokes. It costs 0 credits and uses the same rig format, so it proves the rig code.
-- **After the decision:** generate 1 front-and-side reference + 1 exploded parts sheet on key colour (about 3 generations with re-rolls) and author the pivots.
-- Poses (all code):
-  - **walk**: 0.9 s cycle; thighs ±22°, shins lag 0.25 cycle, arms counter ±15°, body bob 3 px at 2× frequency, paper "flap" = 1° body rotation.
-  - **think**: hand to chin, head tilt 6°, slow 2 s breathe.
-  - **happy** (tam / cokyakin): jump 18 px with squash 0.94/1.06, arms up.
-  - **shrug** (zayif / pas / sure): shoulders up 4 px, arms out 20°, head tilt −5°.
-  - **idle**: breathe scaleY 1.0↔1.012 at 3.5 s.
-- API: `PUSULLA.scene.puppet.set(rigId)`, `.pose(name)`, `.react(tierId)`. This maps to the existing walker contract (`walker.react(tierId)` from the integration plan).
-- Placement: centred horizontally at `groundY`, height ≈ 22% of the viewport on desktop and 18% on mobile. Hidden behind the question card if overlapping on ≤ 480 px; then only the reaction pose peeks in the result phase.
+- **MVP = bogaz, gobeklitepe, misir, roma, cumhuriyet (1930 Istanbul) and one space plate.** The space plate maps to `uzay` if the reference shows a launch site and to `ay_inisi` if it shows the Moon landing; look at reference 00204ff3 first. These are the eras with existing re-composable references.
+- With credits unconstrained, **all 47 themes get their own plate** (v1's reuse list is dropped). Reuse remains a fallback only if a plate fails QA twice.
+
+### 4.6 Weight and loading
+| Asset | Size | Format | Weight |
+|---|---|---|---|
+| Panorama `<id>.webp` | about 6300x1200 | WebP q80, `-preset picture -compression_level 6` | 0.9-1.4 MB |
+| Panorama `<id>_s.webp` | about 3800x720 | WebP q78 | 350-550 KB |
+| Sprites | longest side ≤ 640 | WebP alpha q82 | 8-50 KB |
+| Cat frames (atlas per pose, 5.4) | frame height 512 | WebP alpha q85 | walk atlas about 250-400 KB |
+| Textures | 512² | WebP q80 | about 30 KB each |
+
+- **Quality gate:** `tools/paper/ssim.js` (ffmpeg `ssim`) ≥ 0.95 against the source, plus a 1:1 fibre crop check by eye.
+- `tools/asset_budget.js` limits: panorama ≤ 1.6 MB, `_s` ≤ 600 KB, sprite ≤ 80 KB.
+- First paint is about 1.4 MB desktop and about 0.8 MB phone. The full game on disk is about 47 × 1.8 MB + about 3 MB ≈ **90 MB**, all lazy-loaded; acceptable for a web game, and this was confirmed as no longer a constraint. If it is ever hosted on a metered CDN, `_s` can serve everyone.
+- **Preload:**
+  1. Boot loads the current plate (`fetchpriority=high`) and the cat walk atlas.
+  2. On `question:show`, the `PICK_BY_YEAR` neighbours and the next daily-leg era load in `requestIdleCallback` with `img.decode()`.
+  3. The cache keeps at most 3 panoramas decoded (each about 30 MB RGBA at 6300x1200, so 3 is the cap). On phones it keeps 3 `_s` instead.
+  4. Over 250 ms not decoded → pixel fallback, then a 200 ms cross-dissolve when ready.
+- **Memory check:** Haiku QA confirms that Chrome task-manager memory stays under about 350 MB on desktop. If not, drop to 2 cached panoramas or tile the panorama into 3 `<img>` pieces and keep only the visible ones decoded.
+
+### 4.7 Performance, reduced motion, fallback
+- ≤ 12 animated movers on desktop and ≤ 7 on phones or `hardwareConcurrency ≤ 4`, plus code life. One rAF loop for movers and the cat. Pause on hidden tab, and during full-screen sheets on phones. Movers run at half speed while a question is open.
+- No animated filter, shadow, mask or layout. Perf trace target: no frame > 20 ms during the ball intro or the era change.
+- `prefers-reduced-motion`: static plate, clouds placed but still, no movers, cat in a still idle frame (no stop-motion loop), era change as a 200 ms cross-fade, and the ball replaced by a 120 ms fade.
+- Fallback chain: paper plate → paper plate without movers (sprite error) → pixel scene. Console logs once with the theme id; never throws.
+
+### 4.8 Manifest and authoring
+- `scenes/paper_manifest.js` is a classic script (no fetch, which fails on `file://`). Per theme: `plate:{src, srcS, w, h, roadY, focalX}`, `bands:{cloud:[y0,y1], water:[y0,y1]|null}`, `roadLine`, `movers:[…]`, `flags`, `smoke`, `windows`, `glow`, `haze`, `ribbon`, `tint`.
+- `tools/diorama_pick.html` is a static picker: load a plate, click to set roadY, bands, flags, smoke and windows, sample the glow and ribbon colours, and copy the JS snippet.
 
 ---
 
-## 5. Signature interaction: the crumpled paper ball
+## 5. Character: the seyyah cat
 
-### 5.1 Options compared
-| Option | Quality | Cost / risk | Verdict |
+### 5.1 Design target
+A polished traveller cat, more crafted than s4. Specifics are in DIORAMA_PROMPTS (a):
+- Silhouette readable at 90 px: a clear hat shape, a scarf tail and a tail curl.
+- Ottoman-era travel cues: a wide-brim felt hat or a fez-like cap option, a long travel coat (cepken/yelek) with tile-pattern trim in cobalt, a satchel with a rolled map, a brass compass on a chain, a walking staff optional (staff is off by default; it complicates the walk).
+- Built from clearly separable paper pieces.
+- 2 design variants to choose from.
+
+### 5.2 Animation production: options compared (honest)
+| Option | Frame-to-frame consistency | Motion quality | Main risks |
 |---|---|---|---|
-| CSS 3D folded facets (grid of divs rotating) | reads as origami folds, not crumple; many layers and 3D context cost; seams between facets visible | medium | no |
-| Pre-rendered frame strip / sprite sheet | can look great | AI frames are inconsistent; a heavy strip for 40+ frames; fixed size, so blurry on large screens; text can't be on it | no |
-| Video with alpha (WebM VP9 alpha) | realistic | no alpha on Safari (needs HEVC); generation is paid and unpredictable; fixed resolution | no |
-| **Canvas 2D mesh deformation** | convincing crumple/unfold with per-facet shading and creases; resolution-independent; seeded so every ball is unique; same mesh plays crumple-out and tear | about 250 lines in `ui/paperball.js`, no credits | **chosen** |
+| Per-frame full poses (one generation per frame, design as reference) | **Low-medium**: hat buckle, stripe count, scarf side, coat trim and scale drift between generations | good poses | visible "boiling" beyond charm; per-frame keying edges differ; needs heavy QA and many re-rolls |
+| **Pose sheet** (one generation = a whole cycle in a grid, design as reference) | **Medium-high**: one render pass keeps the palette, light and details consistent within the sheet | good; the model draws a coherent cycle | uneven cell spacing or scale; a wrong limb in 1-2 cells; cells touching (fixable by spacing in the prompt and re-rolls) |
+| Cut-out puppet rig (one parts sheet + code rotation) | **Perfect** (the same pixels every frame) | stiff unless animated carefully; joints can show | pivots by hand; AI parts sheets need 1-3 tries to get clean separated parts |
+| Video generation + frame extraction (image-to-video of the cat walking in place on key colour) | **High temporally**, but the identity drifts slowly over seconds | the most natural motion | camera drift or zoom; motion blur smears paper texture; compressed video makes keying worse; loop point mismatch; side-view walk-in-place is hard to prompt |
 
-### 5.2 How it works
-1. **Mesh:** a 9×7 vertex grid over the card rectangle (96 triangles). The flat state is the grid. The crumpled state comes from a seeded RNG: each vertex is pulled toward the centre to radius ≈ 0.16 × card width, with random 3D jitter (z ±0.5r) and neighbour folding. The seed is the question index.
-2. **Texture:** an offscreen canvas the size of the card (×DPR) holding the cardstock texture, the deckle edge, and the **question text drawn with `ctx.fillText` in the same fonts** (after `document.fonts.ready`). Text in the texture is only seen while moving.
-3. **Draw per frame:** for each triangle, interpolate the vertices (flat ↔ crumpled by `u`), set the affine `setTransform` from texture triangle to screen triangle, `clip`, `drawImage(texture)`, then overlay a fill `rgba(59,37,51,a)` where `a` comes from the facet normal (light from top-left, 0-0.35). Crease strokes run along triangle edges with alpha ∝ fold amount × 0.25. This is about 96 clipped draws per frame, fine at 60 fps.
-4. **Ball in flight:** render the mesh once at `u=1` (crumpled) to a small canvas (the ball sprite). Flight only transforms that canvas (`translate`/`rotate`/`scale`), so the handoff to the unfold is pixel-identical.
-5. **Crisp text guarantee:** the real DOM card (`.qcard`) exists from the start with `visibility:hidden`, final size and position. When the mesh reaches flat, the canvas is removed in the same frame `.qcard` becomes visible. Its background texture and deckle mask are the same assets, so the swap is invisible. The DOM text then gets a 140 ms **opacity-only** fade (from the canvas text). **No transform is ever applied to the DOM text node during the intro.**
-6. The answer dock and the timer are real DOM throughout.
+**Recommendation: pose sheets as the primary method, with a small rig for micro-motion, and a video test as a side experiment.**
+1. **Walk:** one sheet of **8 frames** (4×2 grid, the same scale, feet on one baseline drawn as a faint guideline), played at **10 fps**, held on twos. The small inter-frame variation reads as **stop-motion** on purpose; that is the papercraft vernacular. Generate 3-4 candidate sheets and pick the best, or mix cells from the same sheet only (never across sheets).
+2. **Think, happy, shrug:** one sheet each with 4 cells (think: 2 boil frames + 2 head-tilt; happy: crouch, jump, apex, land; shrug: neutral, rise, hold, fall). **Idle:** 3 boil frames of the neutral pose.
+3. **Rig assist (code):** a 2 px breathe and a small sway on the held frames; scarf flutter is a separate keyed scarf piece on the walk only if the sheet lacks it. This keeps idle alive without new frames.
+4. **Side experiment (1 try):** image-to-video from the chosen design walking in place on green, 4-5 s, extract 10 frames and compare in QA against the pose sheet. Adopt it only if it wins on the QA below.
+- Direction: the cat faces right. Walking left uses `scaleX(-1)`, which swaps the compass hand; that is accepted in paper puppetry. Generating a left-facing set is optional later.
 
-### 5.3 Timing (normal mode; landing point = card centre; side alternates L/R by question index)
+### 5.3 Consistency QA (mandatory for every frame set, `tools/paper/frame_qa.js` + human check)
+Automatic checks (Node on raw RGBA via ffmpeg). Each frame is cropped to its alpha bounding box, then registered by the **foot baseline** (lowest opaque row) and the **torso centroid**.
+
+| Check | Pass |
+|---|---|
+| Height variance (bbox height excluding tail and scarf, via the top-of-hat row to the baseline) | ≤ 3% across the set |
+| Baseline after registration | ≤ 2 px at 512 px frame height |
+| Torso-centroid horizontal jitter (walk) | ≤ 6 px |
+| Palette: mean Lab of 4 named regions (fur orange, coat, scarf, hat; sampled with fixed masks drawn once on frame 1) | ΔE ≤ 6 vs frame 1 |
+| Key-colour fringe: green/magenta-dominant pixels in the alpha 1-254 edge ring | < 0.5% of edge pixels |
+| Total opaque area variance | ≤ 8% (catches missing limbs or tail) |
+
+Human check, by **Haiku-generated** artefacts and a **user** look:
+- A contact sheet of all frames in a row plus an animated WebP/GIF loop at 10 fps at 100% and at the in-game size (120-190 px).
+- Checklist: hat buckle side, scarf side, stripe count on the tail (± 1), compass hand, coat trim pattern, eye shape, no extra limbs.
+- A frame failing any check is regenerated, or the whole sheet is.
+
+### 5.4 Runtime
+- `scenes/cat.js` uses per-pose atlases (`img/paper/cat_walk.webp` + `cat_frames.js` with frame boxes and registration offsets).
+- Drawn as one `<div>` whose `background-position` steps per frame, plus a wrapper for breathe/sway transforms and a static contact-shadow ellipse (paper-shade) under the feet.
+- API: `PUSULLA.scene.cat.pose('walk'|'idle'|'think'|'happy'|'shrug')`, `.react(tierId)`; `walker.react(tierId)` maps to it.
+- Behaviour:
+  - Question phase: walk during `stroll`, then **think** (looking up at the card).
+  - Result: TAM / cokyakin → happy; yakin → idle + a small nod (rig); uzak / zayif / pas / sure → shrug.
+  - Era change: walk throughout.
+- Swappable: a new character = new atlases + `cat_frames.js`; no code change.
+
+---
+
+## 6. Signature interaction: the crumpled paper ball
+
+### 6.1 Technique (unchanged choice: canvas 2D mesh)
+| Option | Verdict |
+|---|---|
+| CSS 3D facets | reads as origami, not crumple; seams |
+| Pre-rendered frames / video alpha | fixed resolution; no Safari alpha (WebM); can't carry the real question text |
+| **Canvas 2D mesh** (`ui/paperball.js`) | **chosen**: resolution-independent, seeded unique balls, carries the question text in its texture, reversible for crumple and tear |
+
+How it works:
+1. 9×7 vertex grid (96 triangles). Crumpled state: vertices pulled to radius 0.16 × card width with seeded 3D jitter and neighbour folding.
+2. The texture is an offscreen canvas holding the cardstock swatch, the deckle and the **question drawn with `fillText` in Baloo 2** after `document.fonts.ready`.
+3. Per triangle: affine `setTransform`, `clip`, `drawImage`, a facet shade from the normal (light top-left, alpha 0-0.35), and crease strokes ∝ fold.
+4. The flight uses a pre-rendered canvas of the crumpled state, so the handoff is pixel-identical.
+
+**Crisp text:** the real `.qcard` sits in the top band from the start with `visibility:hidden`. At flat it swaps in the same frame (same texture and mask), and the DOM text then gets a 140 ms **opacity-only** fade. The DOM text node is never transformed.
+
+### 6.2 Path and timing (normal mode; sides alternate L/R by question index)
+- The ball comes from the screen edge **at road height**, as if thrown from off-screen along the cat's road. It arcs **up** into the top band and lands at the card's centre.
+- It flies past the cat, and the cat's head follows it (think pose). The throw connects the three bands.
+
 | t (ms) | Event | Easing | Sound |
 |---|---|---|---|
-| 0 | ball spawns just off-screen left/right at 55% viewport height, scale 1, rotation 0 | | `paper_throw` |
-| 0-520 | flight: x to the landing point; y arc (peak 140 px above landing at t=220); rotate ±600° (sign by side) | x `cubic-bezier(.25,.6,.35,1)`; y up `cubic-bezier(.2,.7,.4,1)` 0-220, down `cubic-bezier(.55,0,.8,.45)` 220-520 (x and y on **two nested wrappers** so WAAPI handles them independently) | |
-| 520-580 | impact squash scaleX 1.14 / scaleY 0.86 | `ease-out` | `paper_bounce` |
-| 580-760 | hop 34 px up and back, +40° spin, 12 px drift toward centre | up `ease-out`, down `ease-in` | |
-| 760-860 | second touch, tiny squash 1.05/0.95, wobble ±6° damped | `--ease-settle` | `paper_bounce` (vol 0.5) |
-| 860-1340 | **unfold**: mesh `u` 1→0 while the canvas scales from ball size to card size | `cubic-bezier(.22,.9,.28,1)` | `paper_unfold` at 860 |
-| 1340-1440 | flatten pop: last 4% of `u` + card scale 1.02→1 | `--ease-back` | |
-| 1440 | swap canvas → DOM `.qcard` (same pixels) | | |
-| 1440-1580 | DOM text opacity 0→1 | linear | |
-| 1460-1700 | answer dock slides up 24 px + fade | `--ease-out` | |
-| **1580** | **timer arms** (`cardReady`), input focused | | |
+| 0 | spawn off-screen at `--road-y − 20 px` | | `paper_throw` |
+| 0-560 | flight: x to the card centre; y rises from the road to 80 px above the card centre (peak at 300), then drops onto the card position; rotate ±620° | x `cubic-bezier(.25,.6,.35,1)`; y up `(.2,.7,.4,1)` to 300, down `(.55,0,.8,.45)`; x and y on nested wrappers | |
+| 560-620 | squash 1.14 / 0.86 | ease-out | `paper_bounce` |
+| 620-780 | hop 30 px, +40°, 10 px drift to centre | out / in | |
+| 780-880 | touch 1.05 / 0.95, damped wobble ±6° | `--ease-settle` | `paper_bounce` vol 0.5 |
+| 880-1360 | **unfold** `u` 1→0, the canvas grows to card size | `--ease-paper` `(.22,.9,.28,1)` | `paper_unfold` |
+| 1360-1460 | flatten pop 1.02→1 | `--ease-back` | |
+| 1460 | swap to DOM `.qcard` | | |
+| 1460-1600 | text opacity 0→1 | linear | |
+| 1480-1720 | dock slides up 24 px | `--ease-out` | |
+| **1600** | **timer arms** (`cardReady`), input focus | | |
 
-- **Fast mode** (default for Q2+ of a leg, open decision 3): flight 300 ms, single squash 60 ms, no hop, unfold 300 ms, text 100 ms. Arms at about **780 ms**.
-- **Skip:** any key, click or tap during the intro jumps straight to the flat DOM card and arms the timer immediately. Typed characters are **not** passed to the input; the intro keystroke is swallowed, so the player cannot type blind before seeing the question.
-- **Reduced motion:** no ball. The card fades in for 120 ms and arms at 120 ms.
-- **Mobile ≤ 480 px:** the ball flies from the screen edge at 40% height, with a 22 px hop. Same timing.
+- **Fast mode** (Q2+ of a leg by default; menu setting "Animasyon: Tam / Hızlı / Kapalı"): flight 320, single squash 60, no hop, unfold 300, text 100. Arms at about 800 ms.
+- **Skip:** any key, click or tap jumps straight to the flat card and arms the timer. The keystroke is swallowed, not typed.
+- **Reduced motion:** 120 ms fade, arms at 120 ms.
+- **Short viewports / vignette mode:** the ball spawns from the screen edge at card height; same timing.
 
-### 5.4 Timer must start only after the unfold (`game.js` change, its own task G1)
-- Today `showQuestion()` (`game.js` about 943-986) sets `state.deadline = Date.now() + ROUND_SECONDS*1000` and calls `startTimer()`. The resume path (about 1399-1419) restores `pending.deadline`.
-- Change it as follows:
-  1. `showQuestion` sets `state.introPending = true` and `state.deadline = Date.now() + roundSec*1000 + INTRO_MAX_MS`, where `INTRO_MAX_MS = config.CARD_INTRO_MAX_MS || 2200`.
-  2. `actions.cardReady()`: if `introPending`, set `deadline = Date.now() + roundSec*1000`, clear `introPending`, and emit `timer:armed`.
-  3. **Headless safety:** if no UI ever calls `cardReady`, the timer still runs out at intro max + round, so `tools/game_smoke.js` (no DOM) keeps passing. Add a smoke case asserting that `cardReady` shortens the deadline and that the deadline is not doubled.
-  4. **Resume path:** `introPending=false` and the stored deadline is used as is. The intro delay is **never** added again on resume; a resumed question shows the flat card with no ball.
-  5. The UI timer ribbon reads the remaining time only after `timer:armed`. Before that it shows full.
-  6. Answers submitted while `introPending` are ignored (belt and braces; the UI also blocks them).
+### 6.3 Timer arms after the unfold (`game.js`, task G1)
+- Today `showQuestion()` (`game.js` about 943-986) sets the deadline and `startTimer()`. The resume path is at about 1399-1419.
+- New behaviour:
+  1. `showQuestion` sets `introPending=true` and `deadline = now + round + CARD_INTRO_MAX_MS` (default 2200).
+  2. `actions.cardReady()` sets `deadline = now + round`, clears `introPending` and emits `timer:armed`.
+  3. Headless: without UI, the deadline simply includes the intro max, so `game_smoke` still terminates.
+  4. **Resume:** `introPending=false`, and the stored deadline is used as is. The delay is never added twice. A resumed question shows the flat card with no ball.
+  5. Answers while `introPending` are ignored.
+  6. The timer ribbon shows full until `timer:armed`.
+  7. New smoke cases cover `cardReady` shortening the deadline, the headless timeout and the resume path.
 
-### 5.5 Outgoing transition (on `next`)
-- **Default (answered, any tier ≥ uzak):**
-  - The DOM text and the result slip are rebuilt into the mesh texture (result slip hidden first, 120 ms slide back under).
-  - Mesh `u` 0→1 crumple over 280 ms `cubic-bezier(.5,0,.75,.3)`, with `paper_crumple`.
-  - Then a toss off **to the side the next ball will not come from**: 360 ms arc up 80 px, `ease-in`, rotate ±400°.
-  - The next throw starts 200 ms into the toss.
-- **Wrong-ish (zayif, none, timeout, pas):** a **tear**. The mesh splits along a seeded jagged vertical line into two halves. They rotate ±12° apart and fall with gravity (y ease-in 420 ms), with `paper_tear`.
-- **TAM (stretch, phase D5):** the card folds into a paper plane (mesh keyframes flat → 2-fold → plane) and flies up-right in 700 ms.
-- Reduced motion: 120 ms fade out. Fast mode: crumple 180 ms + toss 240 ms.
+### 6.4 Outgoing
+- After the result, on "Sonraki soru":
+  - **Good tiers** (tam, cokyakin, yakin, uzak): the slip tucks under the card in 120 ms, the mesh **crumples** in 280 ms `(.5,0,.75,.3)` with `paper_crumple`, then the ball is **tossed down to the road** on the side the next ball will not come from. It bounces once on the road and rolls off-screen, 520 ms, and the cat may glance at it.
+  - **Weak tiers** (zayif, none, timeout, pas): the card **tears** along a seeded jagged line; the halves rotate ±12° and fall behind the dock with gravity, 420 ms, with `paper_tear`.
+  - **TAM (stretch):** the card folds into a paper plane and glides across the sky band, 800 ms.
+- The next throw starts 200 ms into the exit. Fast mode is about 0.55×; reduced motion is a 120 ms fade.
 
-### 5.6 Sound cues
-`sound.js` has no paper sounds today. Add **5 new SFX**: `paper_throw` (short whoosh), `paper_bounce` (soft paper tap), `paper_unfold` (crinkle open), `paper_crumple`, `paper_tear`.
-- Sourcing order: `F:\Desktop\YENİ DENEMELER\uzun_video\ses_kutuphane` (index.json) → earshot free bank / freely licensed (record in `sound/KAYNAK.md`) → ElevenLabs SFX **only with user approval** (this is not a video, so the per-video budget rule does not apply automatically).
-- Format: mp3 like the existing files, ≤ 25 KB each, loudness-matched to `ui_click` ±2 dB (measure with earshot `measure`).
-- `sound.js` changes:
-  - Add an optional volume argument `sfx(name, gap, vol)`.
-  - Bind the new bus events `card:throw`, `card:land` (`{n:1|2}`), `card:unfold`, `card:out` (`{kind:'crumple'|'tear'|'plane'}`), `stamp` and `timer:armed`. For `timer:armed`, play no sound; it only resets the warn state.
-  - Map `stamp` → existing tier sounds (`tam`, `cokyakin`…), so the stamp lands on the tier sound.
+### 6.5 Sound
+- 5 new SFX: `paper_throw`, `paper_bounce`, `paper_unfold`, `paper_crumple`, `paper_tear`.
+- Sourcing order: `ses_kutuphane` (index.json) → earshot free bank / freely licensed (logged in `sound/KAYNAK.md`) → ElevenLabs SFX with user approval.
+- Each ≤ 25 KB mp3, loudness within ±2 dB of `ui_click` (earshot `measure`).
+- `sound.js`: `sfx(name, gap, vol)`; events `card:throw`, `card:land {n}`, `card:unfold`, `card:out {kind}`, `stamp` (mapped to the existing tier sounds), `timer:armed` (resets the warn state, no sound).
 
 ---
 
-## 6. All other animations and effects
+## 7. Other motion (responses only, plus the journey)
 
-### 6.1 Motion tokens (`style.css :root`, mirrored in `ui/motion.js`)
-| Token | Value | Use |
-|---|---|---|
-| `--dur-xs` | 90ms | press, tiny state |
-| `--dur-s` | 160ms | hover lift, fades |
-| `--dur-m` | 280ms | slide/tear, stamp |
-| `--dur-l` | 520ms | flight, sheet slide |
-| `--dur-xl` | 900ms | era ribbon, passport reveal |
-| `--ease-out` | `cubic-bezier(.2,.8,.2,1)` | entrances |
-| `--ease-in` | `cubic-bezier(.55,0,.8,.45)` | exits, gravity |
-| `--ease-back` | `cubic-bezier(.3,1.4,.5,1)` | stamp, pop, reveal only |
-| `--ease-paper` | `cubic-bezier(.22,.9,.28,1)` | unfold, sheet slide (soft landing) |
-| `--ease-settle` | `cubic-bezier(.34,1.25,.64,1)` | damped wobble |
-| `--stagger` | 40ms | lists, digits, bars |
+Tokens (`style.css`, mirrored in `ui/motion.js` with `PUSULLA.motionScale` 1 / 0.55 / 0):
+| Token | Value |
+|---|---|
+| `--dur-xs` | 90ms |
+| `--dur-s` | 160ms |
+| `--dur-m` | 280ms |
+| `--dur-l` | 520ms |
+| `--dur-xl` | 900ms |
+| `--ease-out` | `cubic-bezier(.2,.8,.2,1)` |
+| `--ease-in` | `cubic-bezier(.55,0,.8,.45)` |
+| `--ease-back` | `cubic-bezier(.3,1.4,.5,1)` |
+| `--ease-paper` | `cubic-bezier(.22,.9,.28,1)` |
+| `--ease-settle` | `cubic-bezier(.34,1.25,.64,1)` |
+| `--stagger` | 40ms |
 
-`ui/motion.js` scales every duration by `PUSULLA.motionScale`: 1 normal, 0.55 fast, 0 reduced, where 0 means jump to the final state.
-
-### 6.2 Catalogue
 | Moment | Effect | Timing |
 |---|---|---|
-| Screen change (menu ↔ game ↔ summary) | **paper slide**: the new sheet slides up from the bottom with a deckled top edge and `--z4` shadow over the old screen; the old one sinks 8 px and dims to 85% | 360 ms `--ease-paper` |
-| Overlay open/close | the sheet slides up 100% → 0 with the scrim fading; close reverses, `--ease-in` | 320 / 220 ms |
-| Era change ribbon | a paper ribbon banner with the era name drops from the top on a string, swings ±3°, holds, then lifts | in 420 ms `--ease-back`, hold 900 ms, out 260 ms |
-| Valid answer submitted | a pencil tick draws under the input (SVG `stroke-dashoffset`) | 220 ms |
-| Invalid (not recognised) | input shake ±3 px for 3 frames + red pencil scribble underline that fades; calm cream, never a red box | 180 ms |
-| Confirm (fuzzy "did you mean") | a sticky note pops from the input's right edge, rotate −3° | 200 ms `--ease-back` |
-| Tier reveal | the **stamp** drops from scale 1.6 with opacity 0 to scale 1 and slight rotation, followed by an ink-bleed ring (pre-made SVG, opacity 0.4→0, scale 1→1.15) and 1 frame of slip "shake" 1 px | 260 ms `--ease-back` + 200 ms |
-| TAM extra | per-letter hop of the tier word (existing) + **paper confetti** (below) + puppet `happy` | |
-| Score count-up | **split-flap paper digits**: each changing digit flips (rotateX on the top-half element only, DOM text) | 120 ms per flip, 40 ms stagger, max 600 ms total |
-| Points "+12" | a Caveat scribble floats up 16 px and fades next to the score tag | 600 ms |
-| Needle | swing with overshoot-settle (existing 520 ms), paper skin | |
-| Chart bars | paper strips grow `scaleY` 0→1 from the baseline | 420 ms `--ease-out`, 50 ms stagger; the player bar last with a `--ease-back` overshoot |
-| Progress hole | the hole fills with the tier colour (scale 0→1) | 200 ms `--ease-back` |
-| Timer warn (last 5 s) | the ribbon turns accent; a ±1.5° wiggle each second | 120 ms |
-| Paper confetti | canvas particles: 24 (desktop) / 14 (mobile) paper scraps (rect/triangle, 5 paper colours). Gravity + drag; the flutter is a `scaleY` cos oscillation, so they flip like real paper | 1400 ms, then the canvas is removed. TAM and day end only |
-| Button hover (pointer) | lift −2 px, the shadow switches `--z2`→`--z3` (opacity crossfade of the pre-built shadow) | 160 ms |
-| Button press | translateY +2 px, shadow → `--z0` | 90 ms |
-| Mode tag hover | swing from the brad pin: rotate 0→2.5°→−1°→0 | 500 ms `--ease-settle` |
-| Menu idle | clouds and movers alive behind the board; the logo compass disc rotates ±4° every 6 s | |
-| Leg summary | passport page opens (2 sheets, the left page rotates from the spine, the only 3D in the UI, perspective 1200 px); stamps thump in one by one | 520 ms + 160 ms stagger |
-| Share / copy success | a "KOPYALANDI" stamp on the postcard | 260 ms |
+| Screen change (menu ↔ play ↔ summary) | the new sheet slides up with a deckled top and `--z4`; the old one dims to 85%. The diorama **does not** change; it is the continuous world behind every screen | 360 ms `--ease-paper` |
+| Overlay | sheet up / down | 320 / 220 ms |
+| Era change | the panorama sheet slides (4.3); the era label on the card gets the new name with a small stamp-in | `walk.dur`; label 260 ms |
+| Valid submit | pencil tick under the input (stroke-dashoffset) | 220 ms |
+| Invalid | input shake ±3 px + red pencil scribble that fades; never a red box | 180 ms |
+| Fuzzy confirm | sticky note pops at the input's right | 200 ms `--ease-back` |
+| Tier reveal | **stamp** scale 1.6→1, rotation −6..+4°, ink-bleed ring, slip jolt 1 px; **the cat reacts at the same moment** | 260 + 200 ms |
+| Score | split-flap digits | 120 ms per flip, 40 ms stagger, ≤ 600 ms |
+| "+12" | Caveat note floats 16 px and fades | 600 ms |
+| Chart strips | grow from the left, `scaleX` | 380 ms `--ease-out`, 50 ms stagger; the player's strip last, `--ease-back` |
+| Progress hole | fills | 200 ms `--ease-back` |
+| Timer warn | ribbon red + 1.5° wiggle per second (last 5 s) | 120 ms |
+| Paper confetti | canvas, 24 / 14 scraps, flip via `scaleY` cos | 1400 ms; TAM and day end only |
+| Button | press: translate 2 px + shadow → `--z0` (90 ms). Hover (pointer only): shadow cross-fades to `--z3`, no movement | 160 ms |
+| Passport (day end) | page opens from the spine (the only UI 3D), stamps thump in | 520 + 160 ms stagger |
+| Copy / share | a "KOPYALANDI" stamp on the postcard (button label "Kopyala" → stamp "Kopyalandı") | 260 ms |
 
-Animate only transform/opacity, except the stroke-dashoffset pencil lines (small SVGs, acceptable). Everything respects `pu-hidden` (tab hidden) and the motion scale.
+Removed versus v1, by the skill: mode-tag hover swing, the logo's idle rotation, the era ribbon banner drop (the era label stamp-in replaces it).
 
 ---
 
-## 7. Technical constraints
-- **No build step, classic scripts, `file://`, no runtime network.** New files are plain IIFEs registering under `window.PUSULLA`.
-- `file://` gotchas:
-  1. `fetch()`/XHR of JSON fails, so every manifest is a `.js` file.
-  2. Drawing a `file://` image onto a canvas **taints** it in Chrome. `drawImage` is fine, but `getImageData`/`toDataURL` throw. Never read pixels at runtime: tint via CSS `filter` classes, pre-tinted files, or `globalCompositeOperation` drawing (which needs no readback). All pixel analysis (slicing, despill) happens offline in `tools/` via ffmpeg + Node.
-  3. `img.decode()` works on `file://`.
-  4. Verify font preload on file:// in Chrome and Firefox (section 2).
-  5. `mask-image` with data-URI SVG works on file://; use the `-webkit-mask-image` prefix too for Safari.
-- **GSAP vs WAAPI: WAAPI, no library.** Everything here is a sequence of transform/opacity keyframes with promises (`animation.finished`), cancel on skip, and a global duration scale, which WAAPI covers. The parabolic arc uses two nested wrappers (x on the outer, y on the inner). A tiny `ui/motion.js` (about 120 lines: `seq`, `par`, `wait`, `cancelAll`, `scale`) covers sequencing. GSAP is free to use (standard no-charge licence) and would work vendored from file:// (about 70 KB). Its timeline and seek features are not needed for this, so it is not worth the dependency now. Revisit only if choreography grows beyond what `motion.js` handles.
-- The canvas work (mesh, confetti) is plain 2D context, with no WebGL.
+## 8. Technical constraints (unchanged)
+- No build step, classic IIFE scripts under `window.PUSULLA`, opens from `file://`, no runtime network.
+- `file://` rules:
+  - Manifests are `.js` (no fetch).
+  - `drawImage` of `file://` images taints the canvas, so there is never any `getImageData` or `toDataURL` at runtime; all pixel work is offline in `tools/` with ffmpeg + Node.
+  - `img.decode()` is fine.
+  - Use `-webkit-mask-image` together with `mask-image`.
+  - Verify font preload on file://.
+- **WAAPI + `ui/motion.js`** (about 120 lines: seq/par/wait/cancelAll/scale). No GSAP: everything is transform/opacity sequences with promises and cancel. GSAP (free licence, vendorable) is reconsidered only if choreography outgrows this.
+- The canvas work is plain 2D (ball mesh, confetti). No WebGL.
 
 ---
 
-## 8. Asset list, generations and credits
+## 9. Assets and generation counts (credits no longer capped; still logged)
+Every batch is run by the main session with a Haiku helper via Higgsfield MCP and logged in `v3/rev/KREDI_KAYDI.md` (prompt, job id, credits, chosen or rejected). The model is `gpt_image_2_6` at 16:9, 2k, quality high, about 2 credits per image. Outpaint cost is per estimate.
 
-### 8.1 Credit position (conservative)
-Used so far, estimated from DEVIR_NOTU:
-| Item | Estimate |
-|---|---|
-| 5 era backgrounds | about 10 |
-| 3 clean-plate edits | about 6 |
-| 8 era jobs sent before the pause | about 16 |
-| cat test (bg + sprites, with re-rolls) | about 6 |
-| 5 style tests | about 10 |
-| **Total** | **≈ 48** |
+| Batch | Assets | Generations (incl. expected re-rolls) |
+|---|---|---|
+| **1a** cat design | 2 variants × 2 tries | 4 |
+| **1b** cat animation | walk sheet ×4 candidates, think/happy/shrug/idle ×2 each, + 1 video experiment | 12 + 1 video |
+| **1c** MVP plates | 6 plates × 2 tries + outpaint (≈ 3 calls per plate incl. top/bottom) | 12 + ≈ 18 outpaints |
+| **1d** MVP sprites | clouds, birds A, boats A, land A, air (space) × 2 | 10 |
+| **1e** paper materials | texture swatch sheet, compass emblem for the logo, ink-bleed stamp ring (optional) | 4 |
+| **2** remaining 41 plates | 41 × 1.6 + outpaints | ≈ 66 + ≈ 120 outpaints |
+| **2** remaining sprites | birds B, boats B, land B, land C | 8 |
 
-That leaves about **200 of the 250 cap**. **First step before any generation:** read the real balance and transactions (free calls) and replace this estimate. Higgsfield stays **paused until the user approves tier MVP**.
-Cost basis: `gpt_image_2_6` 2688x1520 ≈ 2 credits. Re-roll overhead is planned at **1.4-1.5×**.
-
-### 8.2 Generation table
-| Tier | Asset | Gens (base) | × re-roll | Credits |
-|---|---|---|---|---|
-| **MVP** | Plates: bogaz, gobeklitepe, misir, atina, suleymaniye, cumhuriyet (one per period, families A/B/C/D/H/K) | 6 | 1.5 | **18** |
-| MVP | FG kit sheet 1 (quay+railing, sand bank, stone road, grass, cobbles as modular segments) | 1 | 1.5 | **3** |
-| MVP | Sprite sheets: clouds; birds A; boats A; land A (MVP atina/cumhuriyet use only code movers + gulls until boats B arrives in tier B) | 4 | 1.5 | **12** |
-| MVP | UI paper textures sheet (cardstock, kraft, dark board, sky paper; cut into tiles, seamlessness fixed offline) | 1 | 2 | **4** |
-| MVP | Character (only **after** decision 1): reference + parts sheet | 2 | 1.5 | **6** |
-| | **MVP subtotal** | | | **43** (37 without character) |
-| **B** | Remaining unique plates (41 − 6 MVP = 35) | 35 | 1.4 | **98** |
-| B | Sprite sheets: birds B, boats B, land B, land C, air | 5 | 1.4 | **14** |
-| B | FG kit sheet 2 (wooden pier, iron railing, terrace, modern promenade, regolith) | 1 | 1.5 | **3** |
-| | **Tier B subtotal** | | | **115** |
-| **C** (optional) | Own plates for the 6 reused themes (antik, bursa, fetih, lale_devri, dijital, metropol) | 6 | 1.4 | **17** |
-| | **Total MVP + B** | | | **≈ 158** (≤ about 200 left; about 40 buffer) |
-| | **Total incl. C** | | | **≈ 175** |
-
-- If the real balance is lower, cut tier B first by extending plate reuse within families (for example, 4 J themes → 2 plates with tint variants) and tag the cut themes "pixel fallback for now".
-- 0 credits: all flags, smoke, shimmer, windows, sun, stars, the paper ball, confetti, masks and the placeholder puppet (code).
-- Unknown cost: `remove_background` (estimate before use).
-- Each generation batch is run by the main session with a Haiku helper via Higgsfield MCP (agy has no MCP). It is logged in a credit ledger (`v3/rev/KREDI_KAYDI.md`, created by that task).
-- Prompt rules for every gen: the `s4_kagit.png` style reference; "handmade paper-cut diorama, layered cardstock with torn deckled edges, visible paper fibre, soft drop shadows between layers"; no text or letters; the key colour exact; the same light direction (warm side light from the left for plates, matching UI top-left).
+- Totals are about 116 image generations + about 140 outpaints + 1 video. The user said credits are not a constraint; the log is still kept.
+- **Order inside batch 1:** 1a, then the **user picks a design**, then 1b and 1c in parallel, then 1d and 1e. Prompts for 1a-1c are in `DIORAMA_PROMPTS.md`; 1d and 1e are sketched there as "next".
 
 ---
 
-## 9. Phased implementation
-
-Rules for all tasks:
-- `style.css`, `ui/question.js` and `scenes/core.js` are shared, so tasks touching them run **sequentially**. `style.css` and `question.js` are currently dirty in git; finish or commit the running UI2 work first.
+## 10. Phased implementation
+- **Shared-file rule:** `style.css`, `ui/question.js` and `scenes/core.js` are touched sequentially. They are currently dirty in git, so finish or commit the running UI2 work first.
 - Do not touch v1/v2, `matcher.js`, `engine.js` or `data/`.
-- **Tests that must stay green after every task:** `node tools/game_smoke.js`, `node tools/match_test.js`, `node tools/score_test.js`, `node tools/scene_smoke.js`, `node tools/scene_pick_test.js`, and `node tools/check.js --demo` (only the 2 known size errors allowed, which may only improve).
-- Each UI task also needs:
-  - screenshots at 375x812, 820x1180 and 1440x900 (menu, question mid-intro and settled, each tier result, summary, stats, one overlay, plus a reduced-motion set)
-  - no console errors on `file://` **and** on the preview server
+- **Green after every task:** `node tools/game_smoke.js`, `match_test.js`, `score_test.js`, `scene_smoke.js`, `scene_pick_test.js`, and `check.js --demo` (only the 2 known size errors).
+- **UI tasks additionally need:**
+  - screenshots at 375x812, 375x812 with the keyboard (emulated via a reduced `visualViewport` height of 430), 812x375 landscape, 820x1180, 1440x900 and 1440x640
+  - screens: menu, question mid-throw and settled, each tier result, expanded analysis, summary, stats, one overlay, plus a reduced-motion set
+  - no console errors on `file://` and on the preview server
   - no horizontal scroll at 375
   - tap targets ≥ 44 px
-- Per the user's agy rule, Sonnet-level tasks may be routed to the agy pipeline. The marks below are the required capability level.
+  - **the road line visible in every question and result screenshot except vignette mode**
+- Per the user's agy rule, Sonnet tasks may run on the agy pipeline.
 
-| ID | Task | Owner files | Who | Acceptance |
+| ID | Task | Files | Who | Acceptance |
 |---|---|---|---|---|
-| **F0** | Font fetch + glyph gate | `v3/fonts/*`, `tools/font_glyph_check.js` | Haiku (script written by Sonnet if needed) | all 14 Turkish glyphs present; specimen screenshot at 12/16/36 px; fonts ≤ 220 KB |
-| **T0** | Offline tools: `tools/paper/key.js`, `slice.js`, `ssim.js`, `tools/asset_budget.js`, `tools/contrast_check.js`, `tools/diorama_pick.html` | `tools/paper/*`, `tools/*.js` (new only) | Sonnet | key a sample from `shots/ai_bg/stiller/s4_kagit.png` regions; SSIM ≥ 0.95 at the chosen q; contrast script prints all pairs |
-| **P1** | Paper UI skin: tokens (1.3), textures (placeholder CSS noise until 8.2 textures exist), `ui/paperkit.js` masks and shadows, fonts swapped, `.pane/.btn` → paper; retire Pixelify in UI | `style.css`, `index.html` (font + script tags only), `ui/paperkit.js` | Sonnet | contrast_check passes; Turkish glyph screenshot; all tests green; old theme B selector removed or left inert |
-| **P2** | Diorama renderer: `scenes/diorama.js`, `scenes/paper_manifest.js`, core.js `setRenderer` + `onFrame`, layers L0-L8, era pan with torn edge, preload/decode/cache, fallback chain, reduced motion. Placeholder plate = keyed test from existing images until MVP plates arrive | `scenes/diorama.js`, `scenes/paper_manifest.js`, `scenes/core.js`, `index.html` (script tags) | Sonnet | `?bg=pixel` gives the old look exactly; a missing plate falls back without error; scene_smoke + scene_pick_test green; perf trace shows no frames > 20 ms during the pan; works from file:// |
-| **G1** | Timer arms after unfold: `introPending`, `actions.cardReady`, `timer:armed`, resume safe | `game.js`, `tools/game_smoke.js` | Sonnet | new smoke cases (cardReady shortens deadline; headless still times out; resume adds no delay); all tests green |
-| **P3** | Paper ball: `ui/motion.js`, `ui/paperball.js` (mesh, ball, unfold, crumple, tear), question.js integration (hidden `.qcard`, swap, skip, fast mode, alternate sides), sound.js events + `vol` arg | `ui/motion.js`, `ui/paperball.js`, `ui/question.js`, `sound.js`, `style.css` | Sonnet | timing within ±40 ms of 5.3 (performance marks logged under `?debug`); DOM text never transformed (assert in debug: computed transform of `.qcard .prompt` is `none` at every intro frame); skip works with key, click and tap; reduced motion = fade; timer bar full until `timer:armed` |
-| **S1** | Paper SFX sourcing (5 files) + KAYNAK.md | `sound/*.mp3`, `sound/KAYNAK.md` | Haiku (earshot rank/measure) | loudness within ±2 dB of `ui_click`; licence recorded; ≤ 25 KB each |
-| **A1** | **MVP generation** (user-gated): balance check → plates ×6, FG kit 1, sprites ×4, textures → key/slice/encode → manifest entries via the picker | `img/paper/*`, `scenes/paper_manifest.js`, `rev/KREDI_KAYDI.md` | Main session + Haiku (MCP calls, ffmpeg runs) | asset_budget passes; SSIM gate; no key-colour fringe visible at 200% zoom; spend ≤ approved budget |
-| **P4** | Result slip, tier stamp, split-flap score, chart strips, needle skin, confetti, progress holes, era ribbon | `ui/question.js`, `ui/tiers.js`, `ui/charts.js`, `style.css` | Sonnet | every tier screenshot; reduced-motion set; tests green |
-| **P5** | Menu board, overlays as sheets, stats notebook, passport summary, postcard share, logo (per decision 4), screen paper-slide transitions | `ui/menu.js`, `ui/overlay.js`, `ui/screens.js`, `ui/logo.js`, `style.css` | Sonnet | screenshots of all screens at 3 sizes; focus trap and Esc intact; tests green |
-| **P6** | Puppet rig: `scenes/puppet.js` + code SVG placeholder rig + poses + `react(tierId)`; hide the pixel walker in paper mode | `scenes/puppet.js`, `scenes/diorama.js` | Sonnet | walk/think/happy/shrug visible in screenshots; swap rig via manifest without code change |
-| **A2** | Tier B generation (user-gated) + manifest authoring for all 41 plates | `img/paper/*`, `scenes/paper_manifest.js` | Main + Haiku | every one of the 47 theme ids resolves to paper or an explicit fallback; asset_budget passes |
-| **Q1** | QA sweep: 3 sizes × all screens, reduced motion, file:// in Chrome + Firefox, perf trace, 1 full daily route played by hand | `rev/QA_DIORAMA.md` | Haiku | report with screenshot list; no console errors |
-| **D5** (stretch) | TAM paper-plane outro; passport page-turn polish | `ui/paperball.js`, `ui/screens.js` | Sonnet | as P3 |
+| **L0** | **Three-band layout** (1.1-1.5) with placeholders: grid, `--road-y`/`--band-h`, short-viewport steps, keyboard via visualViewport, result/analysis band rules; viewport meta | `style.css`, `index.html` (meta only), `ui/question.js` (layout hooks), `ui/core.js` | Sonnet | band screenshots at all 6 sizes; the road line drawn as a debug line under `?debug` never intersects the card or dock; tests green. **Must finish before batch 1c is prompted** so road geometry is confirmed (the prompts already use 50-58%) |
+| **F0** | Baloo 2 (+ optional Caveat) fetch + glyph gate | `v3/fonts/*`, `tools/font_glyph_check.js` | Haiku | 14 glyphs pass; specimens; fonts ≤ 220 KB |
+| **T0** | Offline tools: `tools/paper/key.js`, `slice.js`, `ssim.js`, `frame_qa.js`, `tools/asset_budget.js`, `tools/contrast_check.js`, `tools/diorama_pick.html` | `tools/paper/*`, new `tools/*` | Sonnet | frame_qa tested on `shots/ai_bg/test/cat_nobg.png`; SSIM and contrast scripts print reports |
+| **P1** | Paper UI skin: tokens, materials, `ui/paperkit.js`, Baloo 2 via `--font-display`, sentence-case copy, paper logo (code part), Pixelify removed | `style.css`, `index.html` (fonts/scripts), `ui/paperkit.js`, `ui/logo.js` | Sonnet | contrast passes; glyph screenshot; no all-caps buttons except stamps; tests green |
+| **G1** | Timer arms after the unfold | `game.js`, `tools/game_smoke.js` | Sonnet | 6.3 smoke cases; all tests green |
+| **P2** | Diorama renderer: `scenes/diorama.js`, `scenes/paper_manifest.js`, core.js hooks, panorama plate fit to `--road-y`, the torn-sheet era change, preload/decode/cache, fallback, reduced motion | scenes/*, `index.html` (scripts) | Sonnet | `?bg=pixel` gives the old look exactly; missing plate → fallback; perf trace OK; memory check; works from file:// |
+| **P3** | Paper ball: `ui/motion.js`, `ui/paperball.js`, question.js integration (hidden `.qcard`, swap, skip, fast mode, sides, outgoing crumple/tear), sound.js | as listed + `style.css` | Sonnet | timing ±40 ms (`?debug` performance marks); DOM text transform `none` on every intro frame (debug assert); skip works by key, click and tap; timer full until armed |
+| **S1** | 5 paper SFX | `sound/*`, `sound/KAYNAK.md` | Haiku | loudness and size gates; licences logged |
+| **A1** | **Batch 1** generation (`DIORAMA_PROMPTS.md`): 1a → user picks → 1b + 1c → 1d + 1e; key, slice, frame_qa, outpaint, encode, manifest via the picker | `img/paper/*`, `scenes/paper_manifest.js`, `scenes/cat_frames.js`, `rev/KREDI_KAYDI.md` | Main + Haiku | frame_qa passes; SSIM gate; no fringe at 200%; seams checked at 100%; asset_budget passes |
+| **P4** | Cat runtime `scenes/cat.js` (atlases, poses, react, rig assist), walker hidden in paper mode | scenes/* | Sonnet | walk/think/happy/shrug in screenshots; swap via manifest only |
+| **P5** | Result slip, stamp, split-flap score, compact + expanded analysis sheet, needle, confetti, progress holes | `ui/question.js`, `ui/tiers.js`, `ui/charts.js`, `style.css` | Sonnet | every tier screenshot; the band stays visible in compact result; reduced-motion set |
+| **P6** | Menu board, sheets for overlays, stats notebook, passport summary, postcard share, screen slides | `ui/menu.js`, `ui/overlay.js`, `ui/screens.js`, `style.css` | Sonnet | all screens at 6 sizes; focus trap and Esc intact |
+| **A2** | Batch 2: 41 plates + remaining sprites + manifest | `img/paper/*`, manifest | Main + Haiku | every one of the 47 ids resolves to paper (or an explicit, logged fallback) |
+| **Q1** | QA sweep incl. a full daily route by hand, file:// in Chrome + Firefox, perf + memory | `rev/QA_DIORAMA.md` | Haiku | report + screenshot list; no console errors |
+| D5 (stretch) | TAM paper plane; passport polish | `ui/paperball.js`, `ui/screens.js` | Sonnet | as P3 |
 
-Order: F0 ∥ T0 → P1 → G1 → P2 → P3 (+S1 in parallel) → [user approves] A1 → P4 → P5 → P6 → [user approves] A2 → Q1.
-P1-P3 deliver the full paper feel with **zero credits**: placeholder plates come from keyed existing images, and the ball, masks and puppet are code.
+Order: L0 → (F0 ∥ T0) → P1 → G1 → P2 → P3 (+S1) → A1 (1a can start as soon as the user wants; 1c waits for L0) → P4 → P5 → P6 → A2 → Q1.
 
 ---
 
-## 10. Open decisions (for the user)
-1. **Character:** what the main character should be. The cat stays a test. Until decided, a code-drawn paper explorer placeholder is used, and the rig layer is swappable either way.
-2. **Budget and resuming Higgsfield:** approve tier MVP (≈ 37 credits, 43 with character) after a real balance check. Tier B (≈ 115) is a separate approval.
-3. **Ball intro length:** full intro (≈ 1.6 s) on every question, or full on Q1 of each leg and fast (≈ 0.8 s) afterwards (recommended), plus a menu setting "Animasyon: Tam / Hızlı / Kapalı".
-4. **Logo:** keep the Pixelify pixel logo (a nod to the old look) or move to a paper-cut layered logo in the display font (recommended for consistency).
-5. **Display font:** Fraunces (storybook serif, recommended) vs Baloo 2 (rounded, playful), shown side by side after the glyph gate.
+## 11. Open decisions (user)
+1. **Cat design:** pick variant A or B from batch 1a.
+2. **Ball intro length:** full on every question, or full on Q1 of each leg and fast afterwards (recommended), plus the menu setting.
+3. **Left-facing cat:** accept the mirrored cat (compass changes hands; recommended) or generate a left-facing set too.

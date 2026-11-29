@@ -26,25 +26,28 @@ async function titles() {
   fs.mkdirSync(WD, { recursive: true });
   const need = [...new Set(pools().flatMap(p => p.keys))].filter(k => /^Q/.test(k) && !fs.existsSync(path.join(WD, k + '.json')));
   console.log('sitelinks to resolve:', need.length);
-  let delay = 500, failed = 0;
-  for (let i = 0; i < need.length; i += 50) {
-    const b = need.slice(i, i + 50);
-    const url = 'https://www.wikidata.org/w/api.php?action=wbgetentities&props=sitelinks&sitefilter=trwiki%7Cenwiki&format=json&ids=' + b.join('%7C');
+  // SPARQL: 400 ids per request instead of 50 (wbgetentities was rate limited to hours)
+  let failed = 0;
+  for (let i = 0; i < need.length; i += 400) {
+    const batch = need.slice(i, i + 400);
+    const q = 'SELECT ?i ?tr ?en WHERE { VALUES ?i {' + batch.map(x => 'wd:' + x).join(' ') + '} ' +
+      'OPTIONAL { ?a schema:about ?i; schema:isPartOf <https://tr.wikipedia.org/>; schema:name ?tr } ' +
+      'OPTIONAL { ?b schema:about ?i; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?en } }';
     let j = null;
     for (let a = 0; a < 8 && !j; a++) {
-      await new Promise(r => setTimeout(r, delay));
+      await new Promise(r => setTimeout(r, 1200));
       try {
-        const res = await fetch(url, { headers: { 'User-Agent': 'pusulla-harvest/1.0 (offline quiz data tool)' }, signal: AbortSignal.timeout(30000) });
+        const res = await fetch('https://query.wikidata.org/sparql', { method: 'POST', body: new URLSearchParams({ query: q }),
+          headers: { 'User-Agent': 'pusulla-harvest/1.0 (offline quiz data tool)', Accept: 'application/sparql-results+json' }, signal: AbortSignal.timeout(60000) });
         if (res.ok) j = await res.json();
-        else { const ra = +res.headers.get('retry-after') || 5 * (a + 1); delay = Math.min(5000, delay * 1.5); await new Promise(r => setTimeout(r, ra * 1000)); }
-      } catch { /* retried */ }
+        else { console.log('retry', res.status); await new Promise(r => setTimeout(r, (+res.headers.get('retry-after') || 10 * (a + 1)) * 1000)); }
+      } catch (e) { console.log('retry', e.message); }
     }
-    if (!j || !j.entities) { failed += b.length; continue; }
-    for (const q of b) {
-      const sl = (j.entities[q] && j.entities[q].sitelinks) || {};
-      fs.writeFileSync(path.join(WD, q + '.json'), JSON.stringify({ tr: sl.trwiki ? sl.trwiki.title : null, en: sl.enwiki ? sl.enwiki.title : null }));
-    }
-    if (i % 2500 === 0) console.log(i, '/', need.length);
+    if (!j) { failed += batch.length; continue; }
+    const found = {};
+    for (const x of j.results.bindings) found[x.i.value.split('/').pop()] = { tr: x.tr ? x.tr.value : null, en: x.en ? x.en.value : null };
+    for (const id of batch) fs.writeFileSync(path.join(WD, id + '.json'), JSON.stringify(found[id] || { tr: null, en: null }));
+    console.log(Math.min(i + 400, need.length), '/', need.length);
   }
   const want = { tr: new Set(), en: new Set() };
   for (const p of pools()) for (const k of p.keys) { const t = titlesOf(k); if (t) for (const w of ['tr', 'en']) if (t[w]) want[w].add(us(t[w])); }
