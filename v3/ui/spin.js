@@ -15,7 +15,7 @@
   var sessionT = 0, pulseT = 0, stampT = 0, suppressT = 0, recUntil = 0, speedAt = 0, rpmShown = 0;
   var suppress = false, lastAng = undefined;
   var settleFrom = 0, settleTo = 0, settleT0 = 0;
-  var hoverIdleT = 0, launchT = 0, pendingId = null;
+  var hoverIdleT = 0, launchT = 0, pendingId = null, hvShown = 0, hvTarget = 0, hvFrom = null;
   var oynaBusy = false, oynaT = 0, oynaGo = null, oynaFrom = 0, oynaTo = 0, oynaT0 = 0, lastSegO = 0;
   var activeFn = null, launchFn = null;
   var lastText = {};
@@ -231,6 +231,7 @@
       mode = 'hover';
       global.clearTimeout(sessionT); sessionT = 0;
       rose.spinBegin();
+      hvShown = 0; hvTarget = 0; lastFrame = 0;
     }
     var reset = false;
     for (var i = 0; i < evs.length; i++) if (evs[i].type === 'hreset') reset = true;
@@ -239,7 +240,8 @@
     if (mode === 'hover') {
       global.clearTimeout(hoverIdleT);
       hoverIdleT = global.setTimeout(endHover, HOVER_IDLE_MS);
-      rose.spinSet(core.spin);
+      hvTarget = core.spin; // iğne hedefe akıcı yaklaşır (tick)
+      kick();
       updateSpeed();
     }
     updateHud();
@@ -324,8 +326,9 @@
   /* ---------- dönüş animasyonu ---------- */
   function kick() { if (!raf) raf = global.requestAnimationFrame(tick); }
   function startSettle() {
+    var fromHover = mode === 'hover';
     mode = 'settle';
-    settleFrom = core.spin;
+    settleFrom = fromHover ? hvShown : core.spin;
     settleTo = core.settleTarget();
     settleT0 = now();
     kick();
@@ -337,6 +340,14 @@
     var t = now();
     var dt = lastFrame ? Math.min(0.05, (t - lastFrame) / 1000) : 1 / 60;
     lastFrame = t;
+    if (mode === 'hover' || mode === 'launch') {
+      hvTarget = core.spin;
+      hvShown += (hvTarget - hvShown) * (1 - Math.exp(-dt * 16)); // akıcı takip
+      if (Math.abs(hvTarget - hvShown) < 0.05) hvShown = hvTarget;
+      rose.spinSet(hvShown);
+      if (mode === 'hover' || hvShown !== hvTarget) kick(); else lastFrame = 0;
+      return;
+    }
     if (mode === 'coast') {
       var r = core.inertia(dt);
       handle(r.events);

@@ -201,8 +201,8 @@ test('hover: hoverStop progress sıfırlar; rekor (best) korunur', function () {
   eq(c.best >= 1, true, 'best en az 1');
 });
 
-test('hover: varsayılan: imleç turu oyunu BAŞLATMAZ', function () {
-  var c = fresh(), out = [];
+test('hover: hoverTurns:0 -> imleç turu oyunu başlatmaz', function () {
+  var c = fresh({ hoverTurns: 0 }), out = [];
   harc(c, out, 0, 1500, 10);
   eq(count(out, 'launch'), 0, 'launch yok');
   eq(c.combo >= 4, true, 'turlar sayılmaya devam eder');
