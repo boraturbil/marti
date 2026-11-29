@@ -260,7 +260,10 @@ test('GÜNDEM yapay zeka: ChatGPT > Gemini > Claude, ölçülmemiş satır TAM d
   assert.strictEqual(m.ChatGPT.tierId, 'tam');
   assert.strictEqual(m.Claude.tierId, 'tam');
   assert.strictEqual(m.Copilot.tierId, 'cokyakin');
-  ['DeepSeek', 'Midjourney', 'Sora', 'Grok'].forEach(function (l) { assert.strictEqual(m[l].tierId, 'zayif', l); });
+  // Kesin kural: her katman dolu olmalı; ölçülmemiş satırlar boş katmanları doldurabilir ama TAM olamaz
+  ['DeepSeek', 'Midjourney', 'Sora', 'Grok'].forEach(function (l) { assert.notStrictEqual(m[l].tierId, 'tam', l); });
+  var seen = {}; Object.keys(m).forEach(function (k) { seen[m[k].tierId] = 1; });
+  ['tam', 'cokyakin', 'yakin', 'uzak', 'zayif'].forEach(function (t) { assert.ok(seen[t], 'katman boş: ' + t); });
   assert.strictEqual(all.timeStats.tau, 13);
   // eski motor: Gemini ChatGPT'den iyiydi; artık değil
   assert.ok(m.ChatGPT.S > m.Gemini.S + 0.1);

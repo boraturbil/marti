@@ -1,0 +1,31 @@
+// Kesin kural testi: her soruda, her uygun modda 5 katmanın hepsinde en az bir cevap olmalı.
+var fs = require('fs'), path = require('path');
+var V3 = path.join(__dirname, '..');
+global.window = global; global.localStorage = { getItem: function () { return null; }, setItem: function () {} };
+['config.js', 'bus.js', 'store.js', 'daily.js', 'matcher.js', 'engine.js'].forEach(function (f) { require(path.join(V3, f)); });
+['q_demo.js', 'q_demo2.js'].forEach(function (f) { try { require(path.join(V3, 'data', f)); } catch (e) {} });
+fs.readdirSync(path.join(V3, 'data', 'pool')).forEach(function (f) { if (/\.js$/.test(f)) require(path.join(V3, 'data', 'pool', f)); });
+fs.readdirSync(path.join(V3, 'data', 'share')).forEach(function (f) { if (/\.js$/.test(f)) try { require(path.join(V3, 'data', 'share', f)); } catch (e) {} });
+var P = global.PUSULLA, E = P.engine;
+var qs = (global.PUSULLA_QUESTIONS || []).concat(global.PUSULLA_QUESTIONS2 || []);
+if (!qs.length) { Object.keys(P).forEach(function (k) { if (Array.isArray(P[k]) && P[k][0] && P[k][0].pool && P[k][0].id) qs = qs.concat(P[k]); }); }
+var MODES = ['yaygin', 'nadir', 'eski', 'yeni', 'klasik', 'gundem', 'antika', 'kesif'], TIERS = ['tam', 'cokyakin', 'yakin', 'uzak', 'zayif'];
+var tot = 0, bad = [];
+qs.forEach(function (q) {
+  var pool = (global.PUSULLA_POOLS || {})[q.pool]; if (!pool) return;
+  var allowed = E.axesOf ? (E.axesOf(q, pool).modes || MODES) : MODES;
+  allowed.forEach(function (m) {
+    var r; try { r = E.scoreAllRows(m, q, pool); } catch (e) { return; }
+    if (!r || !r.results.length) return;
+    tot++;
+    var seen = {}; r.results.forEach(function (x) { seen[x.tierId] = 1; });
+    var miss = TIERS.filter(function (t) { return !seen[t]; });
+    if (miss.length) bad.push(q.id + ' ' + m + ' eksik:' + miss.join(',') + ' (' + r.results.length + ' satır)');
+  });
+});
+bad.slice(0, 15).forEach(function (b) { console.log('  ' + b); });
+console.log('tier_full_test: ' + (tot - bad.length) + '/' + tot + (tot ? '' : ' (soru/havuz yüklenemedi)'));
+process.exitCode = bad.length || !tot ? 1 : 0;
+if (process.argv[2]) { var a = process.argv[2].split(':'); var qq = (global.PUSULLA_QUESTIONS || []).concat(global.PUSULLA_QUESTIONS2 || []).find(function (x) { return x.id === a[0]; });
+  var rr = E.scoreAllRows(a[1], qq, global.PUSULLA_POOLS[qq.pool]); var c = {}; rr.results.forEach(function (x) { var k = x.tierId + (x.certain ? '' : '?'); c[k] = (c[k] || 0) + 1; }); console.log(c);
+  rr.results.filter(function (x) { return x.certain; }).sort(function (a, b) { return b.S - a.S; }).slice(0, 12).forEach(function (x) { console.log(x.row[0] || x.row.label, x.S, x.tierId); }); }

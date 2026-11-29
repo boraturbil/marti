@@ -1,3 +1,15 @@
+## UPDATE 2026-11-29 ~21:30 (read first)
+- HARD USER RULE (permanent): every tier (TAM/ÇOK YAKIN/YAKIN/UZAK/ZAYIF) must contain >=1 answer in every question and mode. "bu katmanda cevap yok" must never appear.
+  - Enforced in engine.js applyRankTiers: dense tie groups; positional split when ties are too few; unknown rows fill bands when needed (never TAM).
+  - Tests: v3/tools/tier_full_test.js (103/103); usage `node v3/tools/tier_full_test.js qid:mode` dumps tiers. score_test 22/22.
+- Hybrid warnings DONE: W2 code (8b0c142) + sibling_map + invalid_test 9/9; W3B invalid_b.js (c1c9e1d); W3A invalid_a.js finished.
+- User complaints sent to the Opus audit agent (running, uses agy workers):
+  - pools incomplete/outdated (e.g. universities missing Bahçeşehir, Demokrasi → full YÖK list + short aliases);
+  - obscure rows shown as examples (CRT amusement device, St. Petersburg-Tampa Airboat Line, Djibouti Telecom, GullivAir, Baht TAM in ESKİ);
+  - wrong year semantics (Nokia 1865 = company founding, not first phone).
+- Sent to the data agent (running): ambiguous-term shares (Amazon #1 in nil because of the store) → topic entities + auto ambiguity detector for all pools; refresh shares after pools grow.
+- Still running: W1_UI agy (question card higher/bigger, movers no overlap, ferry behind railing).
+
 ## UPDATE 2026-11-29 late night (read first)
 - **Always merge origin/main** into entegrasyon on every pull (friend pushes to main). Done today (oyun sonu altın başlık, pip symbols).
 - **User rules (permanent, also in memory):** no AI-estimated shares (Google Trends only: TR terms, else EN TR/world; no source labels in UI); TAM per question fixed: YAYGIN 1, NADİR 2, ESKİ/YENİ 1, combos 3; other answers split EQUALLY into 4 bands; points 100/70/50/30/10 only; never change UI without asking; minimise Claude tokens → implementation via agy `gemini-4-neon-medium` workers (briefs in `v3/rev/agy/`, runner `v3/rev/agy/run.sh <ID>`).

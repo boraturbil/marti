@@ -521,11 +521,21 @@
     var sp = 0;
     for (var s1 = 0; s1 < cert.length; s1++) {
       var c1 = results[cert[s1]], p1 = s1 > 0 ? results[cert[s1 - 1]] : null;
-      if (p1 && c1.entry && c1.entry === p1.entry && Math.abs(p1.S - c1.S) <= 1e-9) slotOf[s1] = slotOf[s1 - 1];
+      // eşit S (ve aynı pay kaydı) tek grup: aynı katmana düşer; gruplar yoğun numaralanır
+      if (p1 && Math.abs(p1.S - c1.S) <= 1e-9 && isTam[s1] === isTam[s1 - 1]) slotOf[s1] = slotOf[s1 - 1];
       else slotOf[s1] = ++sp;
     }
     var unc = [];
     for (var u0 = 0; u0 < n; u0++) if (!results[u0].certain) unc.push(u0);
+    // Eşit gruplar 4 dilime yetmiyorsa (ör. çok satır S=0'da yığılı) TAM dışı satırlar
+    // ikincil anahtar sırasıyla (sec, sl) tek tek yerleştirilir: hiçbir katman boş kalmaz.
+    if ((sp - T) < 4 && (cert.length - T) >= 4) {
+      var tamSlots = 0;
+      for (var s2 = 0; s2 < cert.length; s2++) if (isTam[s2]) tamSlots = Math.max(tamSlots, slotOf[s2]);
+      var k2 = tamSlots;
+      for (var s3 = 0; s3 < cert.length; s3++) if (!isTam[s3]) slotOf[s3] = ++k2;
+      sp = k2;
+    }
     var useUnc = (sp - T) < 4 && unc.length > 0;
     if (useUnc) {
       unc.sort(function (a, b) {
