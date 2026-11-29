@@ -16,8 +16,7 @@
   }
   function fmtShare(s) {
     if (s === null || s === undefined) return '';
-    var n = +s;
-    return '%' + (n >= 10 ? Math.round(n) : (Math.round(n * 10) / 10)).toString().replace('.', ',');
+    return global.PUSULLA.ui.fmtShare(s);
   }
   var YEAR_KIND = {
     kurulus: 'kuruluş', 'ilk-genel-surum': 'ilk genel sürüm', vizyon: 'vizyon', 'ilk-yayin': 'ilk yayın',
@@ -68,7 +67,7 @@
         if (d.approx) yl.appendChild(h('span', { class: 'badge', text: 'yaklaşık' }));
         meta.push(yl);
       }
-      if (d.share !== null && d.share !== undefined) meta.push(h('span', null, [h('b', { text: fmtShare(d.share) }), ' pay ', h('span', { class: 'badge', text: 'tahmini' })]));
+      if (d.share !== null && d.share !== undefined) meta.push(h('span', null, [h('b', { text: fmtShare(d.share) }), ' pay']));
       else if (d.kindHint === 'pop') meta.push(h('span', { text: 'pay listesinde yok' }));
       if (meta.length) card.appendChild(h('div', { class: 'ic-meta' }, meta));
       if (d.info && d.info !== d.label) card.appendChild(h('p', { class: 'ic-info', text: String(d.info) }));
@@ -117,7 +116,7 @@
   function dotLabel(d) {
     var bits = [d.label || ''];
     if (d.year !== null && d.year !== undefined) bits.push(fmtYear(d.year, d.approx));
-    if (d.share !== null && d.share !== undefined) bits.push(fmtShare(d.share) + ' tahmini pay');
+    if (d.share !== null && d.share !== undefined) bits.push(fmtShare(d.share) + ' pay');
     if (d.isPlayer) bits.push('senin cevabın');
     if (d.isBest) bits.push('hedef');
     return bits.join(', ');

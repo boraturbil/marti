@@ -136,5 +136,46 @@
     show('menu');
   }
 
+  /* Pay biçimi (kullanıcı kuralı 2026-11-29, tüm oyun): yanındaki değerle aynı görünecekse
+     ekstra basamak eklenir (en çok 3); sıfır olmayan değer asla "%0" görünmez. */
+  function shareStr(n, d) { var s = d > 0 ? n.toFixed(d).replace(/.?0+$/, '') : String(Math.round(n)); return '%' + s.replace('.', ','); }
+  function shareDigits(n) {
+    if (!(n > 0)) return 0;
+    var d = n >= 10 ? 0 : 1;
+    while (d < 3 && +n.toFixed(d) === 0) d++;
+    return d;
+  }
+  ui.fmtShares = function (vals) {
+    var nums = vals.map(function (v) { return (v === null || v === undefined || v === '' || isNaN(+v)) ? null : +v; });
+    var dig = nums.map(function (n) { return n === null ? 0 : shareDigits(n); });
+    var changed = true, guard = 0;
+    while (changed && guard++ < 10) {
+      changed = false;
+      for (var i = 0; i < nums.length; i++) {
+        if (nums[i] === null) continue;
+        for (var j = 0; j < nums.length; j++) {
+          if (j === i || nums[j] === null || nums[i] === nums[j]) continue;
+          if (Math.abs(i - j) > 1 && nums.length > 2) {
+            // yalnız sıralamada komşu değerler karşılaştırılır
+            var lo = Math.min(nums[i], nums[j]), hi = Math.max(nums[i], nums[j]), between = false;
+            for (var k = 0; k < nums.length; k++) if (k !== i && k !== j && nums[k] !== null && nums[k] > lo && nums[k] < hi) between = true;
+            if (between) continue;
+          }
+          while (shareStr(nums[i], dig[i]) === shareStr(nums[j], dig[j]) && (dig[i] < 3 || dig[j] < 3)) {
+            var nd = Math.min(3, Math.max(dig[i], dig[j]) + 1); dig[i] = nd; dig[j] = nd;
+            changed = true;
+          }
+        }
+      }
+    }
+    return nums.map(function (n, i) {
+      if (n === null) return '';
+      if (n > 0 && n < 0.001) return '<%0,001';
+      return shareStr(n, dig[i]);
+    });
+  };
+  ui.fmtShare = function (v) { return ui.fmtShares([v])[0]; };
+  if (ui.util) { ui.util.fmtShares = ui.fmtShares; ui.util.fmtShare = ui.fmtShare; }
+
   P.ui = ui;
 })(typeof window !== 'undefined' ? window : globalThis);

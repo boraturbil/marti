@@ -25,8 +25,7 @@
     return c && c._fmtYear ? c._fmtYear(y, approx) : String(y);
   }
   function fshare(s) {
-    var n = +s;
-    return '%' + (n >= 10 ? Math.round(n) : Math.round(n * 10) / 10).toString().replace('.', ',');
+    return U.fmtShare(s);
   }
   function tierPoints(t) {
     var m = U.cfg().TIER_MAP;
@@ -70,12 +69,13 @@
     ]);
     box.appendChild(head);
     var tbl = h('div', { class: 'tex', role: 'table', 'aria-label': 'Katman başına örnek cevaplar' });
-    list.forEach(function (it) {
+    var shTxt = U.fmtShares(list.map(function (it) { return it.ex ? it.ex.share : null; }));
+    list.forEach(function (it, li) {
       var ex = it.ex, t = it.tier;
       var meta = [];
       if (ex) {
         if ((kind === 'time' || kind === 'combo') && hasYear(ex.year)) meta.push(fy(ex.year, ex.approx));
-        if ((kind === 'pop' || kind === 'combo') && ex.share !== null && ex.share !== undefined) meta.push(fshare(ex.share));
+        if ((kind === 'pop' || kind === 'combo') && ex.share !== null && ex.share !== undefined) meta.push(shTxt[li]);
       }
       tbl.appendChild(h('div', { class: 'tex-row' + (ex && ex.isPlayer ? ' is-you' : '') + (ex ? '' : ' is-empty'), role: 'row' }, [
         h('span', { class: 'tex-tier', style: 'color:' + tierText(t) }, [h('i', { style: 'background:var(--tier-' + t + ')' }), U.tierLabel(t)]),

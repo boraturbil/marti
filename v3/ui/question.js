@@ -323,7 +323,7 @@
       line.appendChild(h('span', { class: 'res-ans', text: player.label }));
       var meta = [];
       if (player.year !== null && player.year !== undefined) meta.push(fy(player.year, player.approx));
-      if (player.share !== null && player.share !== undefined) meta.push('%' + player.share);
+      if (player.share !== null && player.share !== undefined) meta.push(U.fmtShare(player.share));
       if (meta.length) line.appendChild(h('span', { class: 'res-meta', text: meta.join(' · ') }));
     }
     R.appendChild(line);
