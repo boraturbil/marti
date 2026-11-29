@@ -294,7 +294,8 @@
       g = place(0, id, 0);
       el.plates[1].style.display = 'none';
     }
-    drawSky(now, (w && !reduced) ? w.to : s.id, t);
+    // gök kadrosu levhayla birlikte değişir: yeni araçlar eski zeminde görünmesin
+    drawSky(now, (w && !reduced) ? (w.p < 0.5 ? w.from : w.to) : s.id, t);
     var inGame = phase === 'question' || phase === 'result';
     el.cat.style.display = el.shade.style.display = inGame ? 'block' : 'none';
     var dt = Math.max(0, Math.min(0.05, (now - lastT) / 1000));
