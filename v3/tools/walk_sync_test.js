@@ -292,8 +292,15 @@ async function main() {
       await sleep(100);
     }
 
-    // Enter question phase by clicking the primary menu button
-    await evalJs(cdp, '(function(){ var b = document.querySelector(".btn"); if (b) b.click(); })()');
+    // Enter question phase through the game action (menu markup changes broke the old button click)
+    await evalJs(cdp, 'PUSULLA.actions.startDaily()');
+    var phase = '';
+    for (var q = 0; q < 80; q++) {
+      phase = await evalJs(cdp, 'document.body.dataset.phase');
+      if (phase === 'question') break;
+      await sleep(100);
+    }
+    assert.strictEqual(phase, 'question', 'game did not reach question phase, got ' + phase);
     await sleep(400);
 
     // Wait for initial question walk (if any) to settle

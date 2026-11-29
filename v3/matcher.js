@@ -358,6 +358,7 @@
     var exactMap = new Map();
     var headMap = new Map(); // tür kelimesi atılmış kısa adlar (ek soymaya kapalı, < 5 harf)
     var invalidMap = new Map();
+    var strictInvalid = new Map(); // Türkçe harfli geçersiz yazımlar; katlamadan önce bakılır (kaş / Kas)
     var buckets = new Map(); // length -> [{ key, mask }]
     var seenFuzzyKey = new Set();
 
@@ -442,6 +443,8 @@
       if (!grp || !Array.isArray(grp.aliases)) continue;
       var reason = grp.reason || 'Bu cevap bu soru için geçerli değil.';
       for (var ai = 0; ai < grp.aliases.length; ai++) {
+        var iraw = normalize(grp.aliases[ai]);
+        if (iraw && iraw !== fold(iraw)) strictInvalid.set(iraw, reason);
         var ik = normFold(grp.aliases[ai]);
         if (ik) {
           invalidMap.set(ik, reason);
@@ -484,6 +487,7 @@
       headMap: headMap,
       firstWordMap: firstWordMap,
       invalidMap: invalidMap,
+      strictInvalid: strictInvalid,
       buckets: buckets,
       size: rows.length,
       poolId: (question && question.pool) || (!Array.isArray(pool) && pool && pool.id) || '',
@@ -818,6 +822,12 @@
     var qFold = fold(qNorm);
     if (!qFold) {
       return { status: 'yok', type: 'none', canReport: false };
+    }
+
+    // 0. Türkçe harfle yazılmış açık geçersiz kelime, katlanmış geçerli satıra düşmesin
+    var strictReason = (qNorm !== qFold && index.strictInvalid) ? index.strictInvalid.get(qNorm) : null;
+    if (strictReason) {
+      return { status: 'gecersiz', type: 'invalid', reason: strictReason };
     }
 
     // 1-3. Tam, invalid, ek soyma

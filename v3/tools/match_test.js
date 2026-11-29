@@ -33,6 +33,15 @@ test('39 İstanbul ilçesi tam eşleşme', function () {
   }
 });
 
+test('Türkçe harfli geçersiz kelime katlanıp geçerli satıra düşmez (kaş / Kas)', function () {
+  var idx = matcher.createIndex({ rows: [['Kas', [], 0]], cols: ['label', 'aliases', 'sl'] },
+    { id: 't', invalid: [{ aliases: ['Kaş'], reason: 'x' }] });
+  assert.strictEqual(matcher.matchAnswer('kaş', idx).type, 'invalid');
+  assert.strictEqual(matcher.matchAnswer('Kaş', idx).type, 'invalid');
+  assert.strictEqual(matcher.matchAnswer('kas', idx).type, 'valid');
+  assert.strictEqual(matcher.matchAnswer('Kas', idx).type, 'valid');
+});
+
 // 2. ASCII katlama ve büyük/küçük harf (İ/ı dahil)
 test('ASCII katlama ve Türkçe İ/ı', function () {
   var cases = [
