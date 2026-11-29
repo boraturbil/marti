@@ -31,6 +31,8 @@
     var info = U.modeInfo(id);
     ui.root.style.setProperty('--accent', 'var(--mode-' + id + ')');
     els.modeName.textContent = U.upper(info.name || id);
+    els.modeGoal.textContent = info.hint || '';
+    els.modeGoal.hidden = !info.hint;
     els.modeChip.title = info.hint || '';
     els.dailyTag.hidden = !st.daily;
     if (badge) badge.setMode(id === 'karma' ? null : id);
@@ -204,6 +206,61 @@
     return wrap;
   }
   function stopCount() { if (st.cuRaf) { global.cancelAnimationFrame(st.cuRaf); st.cuRaf = 0; } }
+
+  /* ---------- sarkaç fiziği (raptiye etrafında sönümlü salınım) ---------- */
+  var pend = { raf: 0, theta: 0, omega: 0, idleT: 0, lastTs: 0 };
+  var PEND_G_L = 4.2;   // omega0^2 ≈ 4.2 => T ≈ 3.07 s
+  var PEND_DAMP = 1.05; // sönümleme katsayısı
+  var PEND_MAX = 0.052; // ~3.0 derece (radyan)
+
+  function stopPendulum() {
+    if (pend.raf) { global.cancelAnimationFrame(pend.raf); pend.raf = 0; }
+    pend.lastTs = 0;
+  }
+
+  function resetPendulum() {
+    stopPendulum();
+    pend.theta = 0; pend.omega = 0; pend.idleT = 0;
+    if (els.body) els.body.style.transform = '';
+  }
+
+  function stepPendulum(ts) {
+    pend.raf = 0;
+    if (!els.body || !global.PUSULLA.paper || U.reducedMotion() || global.document.hidden || ui.screen !== 'question') {
+      if (U.reducedMotion() && els.body) els.body.style.transform = '';
+      return;
+    }
+    if (!pend.lastTs) pend.lastTs = ts;
+    var dt = Math.min(0.05, Math.max(0.001, (ts - pend.lastTs) / 1000));
+    pend.lastTs = ts;
+    // theta'' = -(g/L)*sin(theta) - c*theta'
+    var acc = -PEND_G_L * Math.sin(pend.theta) - PEND_DAMP * pend.omega;
+    pend.omega += acc * dt;
+    pend.theta += pend.omega * dt;
+    if (pend.theta > PEND_MAX) pend.theta = PEND_MAX;
+    else if (pend.theta < -PEND_MAX) pend.theta = -PEND_MAX;
+    pend.idleT += dt;
+    var idleDeg = 0.28 * Math.sin(pend.idleT * 1.9);
+    var deg = (pend.theta * 180 / Math.PI) + idleDeg;
+    els.body.style.transform = 'rotate(' + deg.toFixed(3) + 'deg)';
+    pend.raf = global.requestAnimationFrame(stepPendulum);
+  }
+
+  function startPendulum() {
+    if (!els.body || !global.PUSULLA.paper || U.reducedMotion() || global.document.hidden || ui.screen !== 'question') return;
+    if (!pend.raf) { pend.lastTs = 0; pend.raf = global.requestAnimationFrame(stepPendulum); }
+  }
+
+  function kickPendulum(deg) {
+    if (!global.PUSULLA.paper || U.reducedMotion()) {
+      if (els.body) els.body.style.transform = '';
+      return;
+    }
+    var rad = (deg || 2.4) * Math.PI / 180;
+    pend.theta = rad;
+    pend.omega = rad * 0.6;
+    startPendulum();
+  }
   // puan sayacı: 600ms, 12 adım (steps(12)); hareket azaltmada doğrudan son değer
   function countUp(node, target) {
     stopCount();
@@ -377,12 +434,18 @@
       els.badgeWrap = h('div', { class: 'mini', 'aria-hidden': 'true' });
       els.modeName = h('b');
       els.dailyTag = h('em', { class: 'daily-tag', text: 'GÜNÜN ROTASI', hidden: true });
-      els.modeChip = h('div', { class: 'modechip' }, [els.badgeWrap, els.modeName, els.dailyTag]);
-      els.eraTag = h('div', { class: 'era-tag', text: 'BOĞAZ · ŞİMDİ' });
+      els.modeGoal = h('span', { class: 'mode-goal' });
+      els.modeChip = h('div', { class: 'modechip' }, [
+        els.badgeWrap,
+        h('div', { class: 'mode-meta' }, [
+          h('div', { class: 'mode-head' }, [els.modeName, els.dailyTag]),
+          els.modeGoal
+        ])
+      ]);
       els.pips = h('div', { class: 'pips', role: 'list', 'aria-label': 'Tur ilerlemesi' });
       els.score = h('b', { text: '0' });
       var top = h('header', { class: 'qtop top' }, [
-        h('div', { class: 'qchips' }, [els.modeChip, els.eraTag]),
+        h('div', { class: 'qchips' }, [els.modeChip]),
         els.pips,
         h('div', { class: 'qstats' }, [h('span', { class: 'over', text: 'PUAN' }), els.score])
       ]);
@@ -406,11 +469,13 @@
       var send = h('button', { class: 'btn btn-primary btn-sq', type: 'button', 'aria-label': 'Gönder', title: 'Gönder (Enter)', onclick: function () { submit(); } }, [ico('enter')]);
       els.answer = h('div', { class: 'answer' }, [els.input, send]);
       els.pass = h('button', { class: 'btn-text', type: 'button', hidden: true, onclick: function () { U.act('pass'); } }, [ico('skip', 'ico--sm'), 'GEÇ']);
-      els.aux = h('div', { class: 'aux' }, [els.pass, h('span', { class: 'hint', text: 'Türkçe karakter şart değil' })]);
+      els.aux = h('div', { class: 'aux' }, [els.pass]);
       els.exitBox = h('div', { class: 'fb fb--exit', role: 'alertdialog', 'aria-live': 'assertive', hidden: true });
       els.fbs = h('div', { class: 'fbs', 'aria-live': 'polite' });
       els.result = h('div', { class: 'result', 'aria-live': 'polite' });
+      els.pin = h('span', { class: 'qpin', 'aria-hidden': 'true' });
       els.body = h('div', { class: 'qbody' }, [
+        els.pin,
         h('div', { class: 'q' }, [h('div', { class: 'qrow' }, [els.qline, els.info]), els.scope]),
         els.timer,
         els.result
@@ -419,7 +484,11 @@
       els.dock = h('div', { class: 'qdock pane qinput' }, [els.exitBox, els.fbs, els.answer, els.aux]);
       els.keys = h('footer', { class: 'keys' });
       U.append(sec, [top, els.main, els.dock, els.keys]);
-      global.document.addEventListener('visibilitychange', function () { ui.root.classList.toggle('pu-hidden', global.document.hidden); });
+      global.document.addEventListener('visibilitychange', function () {
+        ui.root.classList.toggle('pu-hidden', global.document.hidden);
+        if (global.document.hidden) stopPendulum();
+        else if (ui.screen === 'question') startPendulum();
+      });
       badge = ui.parts.rose.create(els.badgeWrap, { badge: true });
       renderKeys();
     },
@@ -428,9 +497,10 @@
       els.main.classList.remove('enter');
       void els.main.offsetWidth;
       els.main.classList.add('enter');
+      kickPendulum(2.5);
       if (st.sub === 'input') focusInput();
     },
-    onHide: function () { endFly(); stopCount(); },
+    onHide: function () { endFly(); stopCount(); resetPendulum(); },
     eraLabel: function (id, year, scene) { return eraName(id, year, scene); },
     onKey: function (e) {
       var tag = e.target && e.target.tagName;
@@ -498,6 +568,7 @@
         renderPips();
         renderScore();
         setSub('input');
+        kickPendulum(2.5);
         if (ui.screen !== 'question') ui.show('question'); else focusInput();
       },
       'timer:tick': function (d) {
@@ -568,6 +639,7 @@
     if (st.sub !== 'input') return;
     var v = els.input.value;
     if (!String(v).trim()) { focusInput(); return; }
+    kickPendulum(-2.1);
     U.act('submit', v);
   }
 })(typeof window !== 'undefined' ? window : globalThis);
