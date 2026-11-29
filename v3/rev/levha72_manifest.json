@@ -60,6 +60,17 @@
       "media_id": "UPLOAD_TBD",
       "file": "shots/ai_bg/diorama/pilot6/v3/bg_dijital.png",
       "not": "no river skyline of glass towers, no TV tower, no monorail"
+    },
+    "PAPER_BOGAZ_v2": {
+      "media_id": "dee92a64-ac11-4e82-9d32-41ef471780ac",
+      "file": "shots/ai_bg/diorama/v2/bg_bogaz.png",
+      "note": "approved v2 paper plate; media reused from earlier IST_DUSK upload (same file)"
+    },
+    "PAPER_KARADENIZ_v3": {
+      "media_id": "c498c38c-5d6f-4630-a33c-d1cc9f84b3dd",
+      "file": "shots/ai_bg/diorama/pilot6/bg_karadeniz.png",
+      "local_ref": "shots/ai_bg/levha72/refs/ref_PAPER_KARADENIZ_v3.jpg",
+      "note": "approved pilot6 v3 paper plate, 1344 px JPG"
     }
   },
   "sheet_prompt": "{STYLE3 look, reference = the day plate ref} Sprite sheet of separate paper-cut props in the same soft paper-craft look, all in side view facing right, evenly spaced in a loose grid with wide empty gaps, no overlap, each fully inside the frame: {ITEMS}. For 2-frame items draw both frames side by side at the same size and same anchor (frame a: wings up, frame b: wings down). Background: perfectly flat pure #00FF00 green, uniform, no shadows on the background, no green on the props. No text.",
@@ -5893,5 +5904,9 @@
       "prompt_full": "Match the reference image's look exactly: the same rendering, paper material, softness, colour handling, lighting, detail level and layer style. Copy only the look, not its content (no pine-and-beech lake forest, no waterfall, no wooden log fence, no Bosphorus, no Galata tower, no minarets, no Ottoman domes, no suspension bridge). The look: a soft illustrated paper-craft diorama, gently layered cut-paper scenery with fine paper grain and subtle fibre texture over everything including the sky; smooth, softly blended colour transitions; delicate thin cut edges with small soft shadows between a few layers (not thick cardstock, not torn edges); warm soft light; rich but harmonious colours; fine detail with many small elements; storybook feel. All matte paper; lit windows and lamps are warm coloured shapes, not glowing light.\n\nComposition like the reference, wide side-on view: sky in the top part; the scenery as a long strip whose tallest landmarks reach up to about 15 to 20 percent of the height and whose base sits at about 48 percent, filling the width; a simple railing or low edge at about 52 percent; a flat, empty walkway running perfectly horizontally across the full width from about 56 to 66 percent; below it a plain darker wall band down to the bottom edge with almost no detail. Left and right edges simple and continuous.\n\nScene: a university campus in early autumn on a sunny day. Behind a low hedge: an old stone faculty building with a clock tower (blank face), a modern library with big windows, concrete lecture halls, a small lake with open water, lawns and a forest of pines and golden trees behind. The walkway is a smooth campus path; below it a plain darker stone wall. Sky: clear blue fading to cream.\n\nAvoid: glossy digital vector art, neon glow, glow, bloom, light rays, reflections, 3D render, thick cardstock, torn paper edges, flat colour bands in the sky, picture frame, tabletop, text, letters, numbers, logos, crests, signs, people, animals, vehicles, boats, birds, clouds.",
       "out_png": "shots/ai_bg/levha72/B5/bg_kampus.png"
     }
-  ]
+  ],
+  "paper_suffix": "Handmade paper-cut diorama photographed straight on: the scenery is built from at least three clearly separate stacked cut-paper layers, each layer a flat paper silhouette with thick jagged torn deckled edges, each casting a dark soft real drop shadow onto the layer behind it; the walkway and wall band are separate cut paper strips with visible shadow edges; visible paper fibre, grain and slight fold creases; flat matte construction-paper colours, no painted shading, no smooth gradients, no photoreal or digital painting look. Copy the look of the two paper references only, not their content. All matte paper; lit windows and lamps are warm coloured paper shapes, not glowing light.",
+  "paper_suffix_status": "B0v2 round 2 (winner, 2026-11-29): round 1 judged smooth illustration on 6/6; round 2 adds the stacked-layer and shadow sentence. Verdicts in LEVHA72_PLAN.md log.",
+  "paper_suffix_soft": "Handmade paper-craft diorama photographed straight on: the scenery is built from soft layered cut-paper depth, separate paper layers with subtle deckled edges and soft drop shadows between them; gentle visible paper fibre and grain; rich saturated colours, warm glowing sunset light and atmospheric depth like the approved Bosphorus plate; walkway and wall band as soft separate paper strips. Use the PAPER_BOGAZ_v2 reference for the look only, not its content.",
+  "paper_suffix_soft_status": "2026-11-29 coordinator direction: softened from paper_suffix (B0v2 too paper-cut). Target look = bg_bogaz v2. Main style ref = PAPER_BOGAZ_v2 only."
 }

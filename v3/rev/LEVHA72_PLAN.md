@@ -299,3 +299,10 @@ The same plates are used; `geom()` already covers portrait by height. Mobile get
 - QA (visual, small scale): PASS 6/6, 0 re-rolls. Walkways horizontal and empty, no text or people, no Istanbul landmark on non-Istanbul plates, look matches v2 set. Havalimani job prompt added "Also avoid: orange sunset" (not in manifest; deviation noted).
 - Credits: 12 spent (2 x 6). Balance 5100.42 -> 5088.42. Measured f not yet checked numerically.
 - Stopped after B0. B1 not started; waiting for user review of B0.
+
+### Log B0v2 (2026-11-29, paper-look fix)
+- User feedback: B0 looked like smooth illustrations, not paper. Refs changed to approved paper plates only: PAPER_BOGAZ_v2 + PAPER_KARADENIZ_v3 (old CITY/NATURE/NIGHT refs not used). Winning prompt wording = manifest `paper_suffix`.
+- Round 1 (12 credits): all 6 judged smooth illustration (fail).
+- Round 2 (12 credits, last allowed round): kristal_maden YES (layered torn cavern walls, shadows); havalimani YES (torn sky band, layered terminal); liman YES-PARTIAL (layered cliffs, torn water edge); laboratuvar PARTIAL (torn back wall, floor still painterly); manav PARTIAL (layered stalls and torn sky, walls smooth); konser_salonu NO (smooth painted hall, no visible torn layers).
+- Files: v3/shots/ai_bg/levha72/B0v2/bg_<plate>.png (round 2), r1/ holds round 1. Contact sheet: B0v2/contact_B0v2_r2.jpg (incl. approved bg_bogaz v2 and bg_karadeniz refs).
+- Credits: 24 spent this log, balance 5064.42. Not yet wired into game; konser_salonu needs a new idea before B1.
