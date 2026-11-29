@@ -1,3 +1,13 @@
+## UPDATE 2026-11-29 gece: bitiş ekranı (dal `claude/bitis-ekrani`, read first)
+- GÖREV 1 DONE: mod sonucu + günün sonucu yeniden yapıldı (`v3/ui/screens.js`, `v3/paper.css` sonundaki blok).
+  - Mod sonucu satırları soru sonuç kartındaki katman satırı stili (renkli kare + katman adı, +puan, konu + cevap); üstte puanlı kareler.
+  - Günün sonucu tek sütun; "Paylaşım (cevaplar gizli)", "Bugünün en iyi cevapların", "YENİ GÜN (dev)" kaldırıldı (dev eylemi `resetDaily` kodda duruyor).
+  - Okunurluk: satırlar 17-24 px, koyu mürekkep renkleri; 1366x768'de kart ekrana sığıyor.
+  - PAYLAŞ = 1080x1920 Instagram hikâyesi görseli, yeni `v3/ui/story.js`: Boğaz levhası, `cat_happy.webp` 3. kare (zıplayan kedi, YENİ GÖRSEL/KREDİ YOK), pusula + kağıt harfli logo, puan kartı, 8x3 katman kareleri (cevaplar gizli), "Sen de oyna: pusulla.io". İçerik Instagram üst/alt arayüz bantlarının dışında. Önizleme penceresi: PAYLAŞ (Web Share dosya desteği varsa) / İNDİR / KAPAT. file:// altında tuval kilitli olduğundan indirme yok, uyarı yazıyor.
+  - 204 hatası: sebep KARMA'dan kalan yüzdelik puan (çapraz modlarda satır 64 gibi puan alıyor, kare ise katman puanını 50 gösteriyordu). main'deki ae5d0fa yüzdeliği kapatmıştı; ek olarak game.js yedek puanlayıcısı katman puanına sabitlendi, mod/gün toplamı her zaman satırların toplamı (`sumLegScore`), ekran da toplamı satırlardan hesaplıyor. Testler: game_smoke (mod toplamı = satır toplamı, satır puanı = katman puanı), tier_full_test (her satır katman puanında).
+  - Ekran görüntüleri (repo dışı): oturum klasörü `bitis-ekrani/`.
+- BULGU (GÖREV 3 kararını bekliyor): `engine.axesOf` ile 69 sorudan 39'u hiçbir moda uygun değil; yaygın 8, nadir 8, eski 23, yeni 24, ÇAPRAZ MODLAR (klasik/gündem/antika/keşif) 0 soru. selectFreeQuestions uygun soru yoksa tüm sorulara düşüyor; bu yüzden çapraz modlarda TAM katmanı boş ("bu katmanda cevap yok") görünüyor.
+
 ## UPDATE 2026-11-29 final repair (read first; the older "RUNNING" sections are stale)
 - No agents or agy workers are running. agy quota resets about 00:20.
 - Repair script: `v3/tools/fix/FINAL_FIX.js` (re-runnable; sources `v3/rev/agy/FINAL_FIX_sources.json`). Re-running the older C*/Q_* worker scripts can undo it; do not run them (C7b used Vertebrata Q25241 as "Animalia").
@@ -151,6 +161,7 @@ klasik script (file:// açılır), harici kütüphane/API yok (tarandı: http/fe
 Opus kontrol/plan (alt ajan) → agy hydrogen/argon uygular (dosya sahipliğine göre en çok 3 paralel işçi) → Opus kontrol. DERS: paralel agy işçileri birbirinin dosyasını yedekten geri yüklememeli; brief'te dosya sahipliği ve "geri yükleme yok" yazılmalı, brief dosyaları benzersiz adlı olmalı.
 
 ## Kim ne yapıyor
+- 2026-11-29 Claude (bitiş ekranı + arka plan oturumu, dal `claude/bitis-ekrani`): düzenliyor: `v3/ui/screens.js`, yeni `v3/ui/story.js`, `v3/style.css` + `v3/paper.css` (yalnız özet/mod sonucu blokları), `v3/game.js` (günlük skor tutarlılığı), `v3/index.html` (script etiketi), `v3/tools/tier_full_test.js`; sonra GÖREV 2'de `v3/scenes/diorama.js`.
 - 2026-11-29 Claude (Emir session): stopped at the user's request; everything pushed to entegrasyon; no one is editing v3 files now.
 - `agy arkaplan` + `entegrasyon`: TAMAM (2026-11-23, dal `agy/arkaplan`). 36 yeni sahne (`v3/scenes/bg_a.js..bg_f.js`) + `PICK_BY_YEAR` (46 yıl sahnesi + `bogaz` = 47 tema), `walker.js` `ROADS` (47 palet), `index.html`, `game.js`/`ui/question.js` isteğe bağlı `scene` alanı, `q_demo.js`/`q_demo2.js` 4 soru `scene` etiketi, `v3/tools/scene_pick_test.js` eklendi.
   - Kontroller: `node --check` PASS, `scene_smoke.js --year-table` 47/47, `scene_pick_test.js` 46/46 PASS, `check.js --demo` 0 HATA, `match_test.js` 19/19, `score_test.js` 8/8, `v2/tools/check.js` 868/868, `shot_scenes.js --all --check` 12/12 sheet OK.

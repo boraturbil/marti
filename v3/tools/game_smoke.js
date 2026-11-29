@@ -115,6 +115,12 @@ test('gunun oyunu 8 mod x 3 soru sabit sirada oynanir ve kaydedilir', function (
       var me = evs('daily:modeEnd', m0);
       assert.strictEqual(me.length, leg + 1, 'mod sonucu tablosu');
       assert.strictEqual(me[leg].d.rows.length, 3);
+      // mod toplamı = görünen satır puanlarının toplamı (GÜNDEM 50+70+70 ≠ 204 hatası)
+      var rs = me[leg].d.rows.reduce(function (t, r) { return t + (r.points || 0); }, 0);
+      assert.strictEqual(me[leg].d.score, rs, 'mod toplamı satır toplamına eşit');
+      me[leg].d.rows.forEach(function (r) {
+        assert.strictEqual(r.points, P.config.TIER_MAP[r.tierId] ? P.config.TIER_MAP[r.tierId].points : 0, 'satır puanı katman puanı: ' + r.tierId + ' ' + r.points);
+      });
       assert.strictEqual(me[leg].d.nextModeId, route[leg + 1]);
       assert.strictEqual(P.state.get().phase, 'summary');
       P.actions.nextDailyMode();
@@ -125,6 +131,13 @@ test('gunun oyunu 8 mod x 3 soru sabit sirada oynanir ve kaydedilir', function (
   assert.strictEqual(dc[0].d.legs.length, 8, 'day:complete legs');
   assert.strictEqual(dc[0].d.rows.length, 24, 'day:complete rows');
   assert.strictEqual(dc[0].d.max, 2400);
+  var legSum = dc[0].d.legs.reduce(function (t, L) { return t + L.score; }, 0);
+  var rowSum = dc[0].d.rows.reduce(function (t, r) { return t + (r.points || 0); }, 0);
+  assert.strictEqual(dc[0].d.score, legSum, 'gün toplamı = mod toplamları');
+  assert.strictEqual(dc[0].d.score, rowSum, 'gün toplamı = satır toplamı');
+  dc[0].d.legs.forEach(function (L) {
+    assert.strictEqual(L.score, L.points.reduce(function (t, p) { return t + p; }, 0), L.modeId + ' kare puanları toplamı');
+  });
   assert.ok(storeDay().completed);
   assert.strictEqual(evs('round:end', m0).length, 0, 'gunluk bacak round:end yaymaz');
 });

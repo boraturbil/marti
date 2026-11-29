@@ -27,6 +27,9 @@ qs.forEach(function (q) {
     if (miss.length) bad.push(q.id + ' ' + m + ' eksik:' + miss.join(',') + ' (' + r.results.length + ' satır)');
     var uncTam = r.results.filter(function (x) { return !x.certain && x.tierId === 'tam'; }).length;
     if (uncTam) bad.push(q.id + ' ' + m + ' belirsiz TAM:' + uncTam);
+    // sabit puan kuralı: satır puanı her zaman katmanının puanı (100/70/50/30/10), yüzdelik yok
+    var offPts = r.results.filter(function (x) { var t = P.config.TIER_MAP[x.tierId]; return !t || x.points !== t.points; });
+    if (offPts.length) bad.push(q.id + ' ' + m + ' katman dışı puan: ' + offPts[0].tierId + ' ' + offPts[0].points);
   });
   // Ek kesin kural: uygun olmayan modlarda bile belirsiz satır ASLA TAM olamaz
   MODES.forEach(function (m) {

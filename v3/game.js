@@ -1021,6 +1021,8 @@
     else if (points >= 50) tierId = 'yakin';
     else if (points >= 30) tierId = 'uzak';
     else tierId = 'zayif';
+    // gösterilen katman ile sayılan puan hep aynı olsun: puan katmanın sabit puanıdır (100/70/50/30/10)
+    points = { tam: 100, cokyakin: 70, yakin: 50, uzak: 30, zayif: 10 }[tierId];
 
     return { points: points, tierId: tierId };
   }
@@ -1402,7 +1404,7 @@
     var t = 0;
     for (var i = 0; i < route.length; i++) {
       var leg = rec.legs && rec.legs[route[i]];
-      t += leg ? (leg.score || sumLegScore(leg)) : 0;
+      t += leg ? sumLegScore(leg) : 0;
     }
     return t;
   }
@@ -1546,7 +1548,7 @@
       routeIndex: leg,
       routeTotal: route.length,
       rows: (L.rows || []).slice(),
-      score: L.score || sumLegScore(L),
+      score: sumLegScore(L), // satırların toplamı: tabloda görünen puanlarla hep tutarlı
       max: getConfig('MODE_DAILY_MAX', 300),
       dayScore: rec.totalScore || 0,
       dayMax: getConfig('DAY_MAX', 2400),
@@ -1569,7 +1571,8 @@
         name: modeName(m),
         arrow: modeArrow(m),
         tiers: lr.map(function (r) { return r.tierId; }),
-        score: L.score || sumLegScore({ rows: lr }),
+        points: lr.map(function (r) { return r.points || 0; }),
+        score: sumLegScore({ rows: lr }),
         max: getConfig('MODE_DAILY_MAX', 300)
       });
       for (var r = 0; r < lr.length; r++) {
@@ -1584,7 +1587,7 @@
     state.dailyScore = rec.totalScore || 0;
     setBodyAttrs();
     bus.emit('day:complete', {
-      score: rec.totalScore || 0,
+      score: sumDayScore(rec),
       max: getConfig('DAY_MAX', 2400),
       streak: (s && s.stats && s.stats.streak) || 1,
       shareText: rec.shareText || '',

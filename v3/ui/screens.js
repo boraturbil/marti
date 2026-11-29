@@ -49,11 +49,11 @@
   }
   // oyun sonu: karelerin üzerinde katman puanı (+100 … +10, geçilen 0)
   var TIER_PTS = { tam: 100, cokyakin: 70, yakin: 50, uzak: 30, zayif: 10, pas: 0, sure: 0 };
-  function ptSquares(tiers, n) {
+  function ptSquares(tiers, n, pts) {
     var m = U.cfg().TIER_MAP || {};
     var row = h('span', { class: 'psq', 'aria-hidden': 'true' });
     for (var i = 0; i < (n || 3); i++) {
-      var t = tiers[i], p = t ? ((m[t] && typeof m[t].points === 'number') ? m[t].points : (TIER_PTS[t] || 0)) : null;
+      var t = tiers[i], p = t ? ((pts && typeof pts[i] === 'number') ? pts[i] : ((m[t] && typeof m[t].points === 'number') ? m[t].points : (TIER_PTS[t] || 0))) : null;
       row.appendChild(h('i', t ? { class: 'on t-' + t, style: 'background:var(--tier-' + t + ')', text: p ? '+' + p : '0' } : null));
     }
     return row;
@@ -154,30 +154,23 @@
     startIntro(eraTitle() || modeLabel(id), d.score || 0, d.max || 500);
   }
 
-  /* ---------- panoya kopyalama: yalnız gerçekten kopyalandıysa "kopyalandı" yaz ---------- */
-  function selectNode(node) {
-    try {
-      var sel = global.getSelection && global.getSelection();
-      if (!sel) return false;
-      var r = global.document.createRange();
-      r.selectNodeContents(node);
-      sel.removeAllRanges(); sel.addRange(r);
-      return true;
-    } catch (e) { return false; }
-  }
-  function copyText(text, pre, status) {
-    function ok() { status.textContent = 'Panoya kopyalandı.'; }
-    function fail() { selectNode(pre); status.textContent = 'Kopyalanamadı — metni seçtim, Ctrl+C ile kopyala.'; }
-    function legacy() {
-      selectNode(pre);
-      var done = false;
-      try { done = !!global.document.execCommand('copy'); } catch (e) { done = false; }
-      if (done) ok(); else fail();
-    }
-    var nav = global.navigator;
-    if (nav && nav.clipboard && typeof nav.clipboard.writeText === 'function') {
-      try { nav.clipboard.writeText(text).then(ok, legacy); } catch (e) { legacy(); }
-    } else legacy();
+  function sumPts(rows) { return rows.reduce(function (t, r) { return t + (r.points || 0); }, 0); }
+
+  // soru sonuç kartındaki katman satırı stili: renkli kare + katman adı, puan, konu ve cevap
+  function tierRows(rows, label) {
+    var box = h('div', { class: 'tex sum-tex', role: 'table', 'aria-label': label });
+    rows.forEach(function (r, i) {
+      var t = r.tierId || 'zayif';
+      box.appendChild(h('div', { class: 'tex-row', role: 'row', style: '--i:' + i }, [
+        h('span', { class: 'tex-tier', role: 'cell', style: 'color:' + tierText(t) }, [h('i', { style: 'background:var(--tier-' + t + ')' }), U.tierLabel(t)]),
+        h('span', { class: 'tex-pts', role: 'cell', text: '+' + (r.points || 0) }),
+        h('span', { class: 'tex-ans', role: 'cell' }, [
+          h('small', { class: 'tex-subj', text: r.subject || '' }),
+          isRealAnswer(r.answer) ? h('b', { text: r.answer }) : h('em', { text: (t === 'sure' ? 'süre doldu' : 'geçildi') })
+        ])
+      ]));
+    });
+    return box;
   }
 
   /* ---------- mod sonuç tablosu (günün oyunu, her 3 sorudan sonra) ---------- */
@@ -189,25 +182,27 @@
     var id = d.modeId || cur.modeId || 'rota';
     ui.root.style.setProperty('--accent', 'var(--mode-' + id + ')');
     var rows = d.rows || [];
+    var score = rows.length ? sumPts(rows) : (d.score || 0); // tablo ve toplam hep aynı kaynaktan
     U.append(box, [
       h('div', { class: 'sum-head' }, [
         h('div', null, [
-          h('div', { class: 'over', style: 'color:var(--mode-' + id + ')', text: (arrowOf(id) ? arrowOf(id) + ' ' : '') + modeLabel(id) + ' · ' + ((d.routeIndex || 0) + 1) + '/' + (d.routeTotal || 8) + ' tamam' }),
-          h('div', { class: 'big-score' }, [String(d.score || 0), h('small', { text: ' / ' + (d.max || 300) })])
+          h('div', { class: 'over mb-mode', style: 'color:var(--mode-' + id + ')', text: (arrowOf(id) ? arrowOf(id) + ' ' : '') + modeLabel(id) }),
+          h('div', { class: 'mb-step', text: 'Mod ' + ((d.routeIndex || 0) + 1) + ' / ' + (d.routeTotal || 8) }),
+          h('div', { class: 'big-score' }, [String(score), h('small', { text: ' / ' + (d.max || 300) })])
         ]),
-        squares(rows.map(function (r) { return r.tierId || 'zayif'; }), 3)
+        ptSquares(rows.map(function (r) { return r.tierId || 'zayif'; }), 3, rows.map(function (r) { return r.points || 0; }))
       ])
     ]);
-    if (rows.length) box.appendChild(rowsTable(rows, 'Mod sonucu'));
+    if (rows.length) box.appendChild(tierRows(rows, 'Mod sonucu'));
     box.appendChild(h('div', { class: 'mb-total' }, [
-      h('div', null, [h('span', { class: 'over', text: 'Gün puanı' }), h('b', null, [String(d.dayScore || 0), h('small', { text: ' / ' + (d.dayMax || 2400) })])])
+      h('span', { text: 'Gün puanı' }), h('b', null, [String(d.dayScore || 0), h('small', { text: ' / ' + (d.dayMax || 2400) })])
     ]));
     var label = 'SONRAKİ MOD' + (d.nextModeName ? ': ' + U.upper(d.nextModeName) : '');
     box.appendChild(h('div', { class: 'acts' }, [
       btn('btn-primary', label, '↵', function () { U.act('nextDailyMode'); }),
       btn('btn-ghost', 'MENÜ', 'Esc', function () { U.act('toMenu'); })
     ]));
-    startIntro(modeLabel(id), d.score || 0, d.max || 300);
+    startIntro(modeLabel(id), score, d.max || 300);
   }
 
   /* ---------- günün sonucu (8 mod x 3 soru) ---------- */
@@ -218,69 +213,44 @@
     box.classList.add('day-sum');
     ui.root.style.setProperty('--accent', 'var(--mode-rota)');
     var status = h('span', { class: 'note', role: 'status', 'aria-live': 'polite' });
-    var pre = null;
     var legs = d.legs || [];
     var grid = h('div', { class: 'ds-grid', role: 'table', 'aria-label': 'Günün sonucu' });
+    var total = 0;
     legs.forEach(function (L) {
+      var pts = L.points || null;
+      var sc = pts ? pts.reduce(function (t, p) { return t + p; }, 0) : (L.score || 0);
+      total += sc;
       grid.appendChild(h('div', { class: 'ds-row', role: 'row' }, [
         h('span', { class: 'ar', style: 'color:var(--mode-' + L.modeId + ')', text: L.arrow || arrowOf(L.modeId) }),
         h('span', { class: 'nm', text: L.name || U.modeInfo(L.modeId).name }),
-        ptSquares(L.tiers || [], 3),
-        h('span', { class: 'pt' }, [String(L.score || 0), h('small', { text: '/' + (L.max || 300) })])
+        ptSquares(L.tiers || [], 3, pts),
+        h('span', { class: 'pt' }, [String(sc), h('small', { text: ' / ' + (L.max || 300) })])
       ]));
     });
-    grid.appendChild(h('div', { class: 'ds-total' }, [h('span', { class: 'over', text: 'Toplam' }), h('b', { text: String(d.score || 0) + ' / ' + (d.max || 2400) })]));
-    var best = (d.rows || []).filter(function (r) { return isRealAnswer(r.answer); })
-      .sort(function (a, b) { return (b.points || 0) - (a.points || 0); }).slice(0, 3);
-    var left = [grid];
-    if (best.length) {
-      left.push(h('div', { class: 'over over--dim', text: 'Bugünün en iyi cevapların' }));
-      var list = h('div', { class: 'best-list' });
-      best.forEach(function (r) {
-        var t = r.tierId || 'tam';
-        list.appendChild(h('div', { class: 'best' }, [
-          h('i', { style: 'background:var(--tier-' + t + ')' }),
-          h('span', { class: 'b-subj', text: r.subject || '' }),
-          h('b', { text: r.answer || '' }),
-          h('span', { class: 'b-p', text: '+' + (r.points || 0) })
-        ]));
-      });
-      left.push(list);
-    }
-    var right = [];
-    if (d.shareText) {
-      right.push(h('div', { class: 'over over--dim', text: 'Paylaşım (cevaplar gizli)' }));
-      pre = h('pre', { class: 'share', tabindex: '0', text: String(d.shareText) });
-      right.push(pre);
-    }
+    if (!legs.length) total = d.score || 0;
+    grid.appendChild(h('div', { class: 'ds-total' }, [h('span', { text: 'Toplam' }), h('b', { text: String(total) + ' / ' + (d.max || 2400) })]));
     U.append(box, [
       h('div', { class: 'sum-head ds-gold' }, [
         h('i', { class: 'ds-spark', 'aria-hidden': 'true', text: '✦' }), h('i', { class: 'ds-spark ds-spark--2', 'aria-hidden': 'true', text: '✦' }),
         h('div', null, [
-          h('div', { class: 'over', text: 'Günün oyunu tamam' + (d.dayNumber ? ' · #' + d.dayNumber : '') + ' · seri ' + (d.streak || 0) + ' gün' }),
+          h('div', { class: 'over', text: 'Günün oyunu' + (d.dayNumber ? ' #' + d.dayNumber : '') + ' · seri ' + (d.streak || 0) + ' gün' }),
           h('div', { class: 'ds-title', text: 'Günün sonucu' })
         ]),
-        h('div', { class: 'ds-big' }, [h('b', { text: String(d.score || 0) }), h('small', { text: '/ ' + (d.max || 2400) + ' puan' })])
+        h('div', { class: 'ds-big' }, [h('b', { text: String(total) }), h('small', { text: '/ ' + (d.max || 2400) + ' puan' })])
       ]),
-      h('div', { class: 'ds-cols' }, [h('div', null, left), h('div', null, right)])
+      grid
     ]);
-    var devBtn = d.dev ? btn('btn-ghost', 'YENİ GÜN (dev)', null, function () { U.act('resetDaily'); }) : null;
-    if (pre) {
-      var nav0 = global.navigator;
-      var copyBtn = h('button', { class: 'btn btn-primary', type: 'button', onclick: function () { copyText(String(d.shareText), pre, status); } }, [ico('copy'), 'KOPYALA', U.kbd('↵')]);
-      var shareBtn = h('button', { class: 'btn btn-primary', type: 'button', onclick: function () {
-        // Web Share varsa paylaşım sayfası; yoksa ya da hata olursa panoya kopyalama yedeği
-        if (nav0 && typeof nav0.share === 'function') {
-          try { nav0.share({ text: String(d.shareText) }).catch(function (e) { if (!e || e.name !== 'AbortError') copyText(String(d.shareText), pre, status); }); }
-          catch (e) { copyText(String(d.shareText), pre, status); }
-        } else copyText(String(d.shareText), pre, status);
-      } }, [ico('share'), 'PAYLAŞ']);
-      box.appendChild(h('div', { class: 'acts acts--two' }, [copyBtn, shareBtn]));
-      box.appendChild(h('div', { class: 'acts acts--menu' }, [btn('btn-ghost', 'MENÜ', 'Esc', function () { U.act('toMenu'); }), devBtn, status]));
-    } else {
-      box.appendChild(h('div', { class: 'acts' }, [btn('btn-primary', 'MENÜ', '↵', function () { U.act('toMenu'); }), devBtn, status]));
+    var story = ui.parts.story;
+    var acts = [];
+    if (story) {
+      acts.push(h('button', { class: 'btn btn-primary', type: 'button', onclick: function () {
+        story.open({ score: total, max: d.max || 2400, dayNumber: d.dayNumber, streak: d.streak, legs: legs, shareText: d.shareText }, status);
+      } }, [ico('share'), 'PAYLAŞ', U.kbd('↵')]));
     }
-    startIntro('GÜNÜN OYUNU TAMAM', d.score || 0, d.max || 2400);
+    acts.push(btn(story ? 'btn-ghost' : 'btn-primary', 'MENÜ', story ? 'Esc' : '↵', function () { U.act('toMenu'); }));
+    acts.push(status);
+    box.appendChild(h('div', { class: 'acts' }, acts));
+    startIntro('GÜNÜN OYUNU TAMAM', total, d.max || 2400);
   }
 
   /* ---------- istatistik ---------- */
