@@ -306,3 +306,35 @@ The same plates are used; `geom()` already covers portrait by height. Mobile get
 - Round 2 (12 credits, last allowed round): kristal_maden YES (layered torn cavern walls, shadows); havalimani YES (torn sky band, layered terminal); liman YES-PARTIAL (layered cliffs, torn water edge); laboratuvar PARTIAL (torn back wall, floor still painterly); manav PARTIAL (layered stalls and torn sky, walls smooth); konser_salonu NO (smooth painted hall, no visible torn layers).
 - Files: v3/shots/ai_bg/levha72/B0v2/bg_<plate>.png (round 2), r1/ holds round 1. Contact sheet: B0v2/contact_B0v2_r2.jpg (incl. approved bg_bogaz v2 and bg_karadeniz refs).
 - Credits: 24 spent this log, balance 5064.42. Not yet wired into game; konser_salonu needs a new idea before B1.
+
+### Log B1 (2026-11-29)
+- 13 final plates in v3/shots/ai_bg/levha72/B1/bg_<plate>.png (12 batch plates + konser_salonu redo). Contact sheets: B1/contact_B1.jpg (first round, hard vs soft), B1/contact_B1_reroll.jpg (old vs new for re-rolled plates).
+- Prompt: manifest prompt_full with the hard paper_suffix removed, then softened wording (`paper_suffix_soft`, coordinator direction 2026-11-29: target = bg_bogaz v2, rich warm light, gentle paper). Hard round used paper_suffix; soft round and re-roll used paper_suffix_soft with PAPER_BOGAZ_v2 as the only ref.
+- Verdicts (final file): kis_pazari PASS (soft); pastane_sokagi PASS (soft); alp_mandira PASS-partial (soft, mountain village, paper layering weak); konser_salonu PASS-partial (soft, stacked curtains and balconies visible, painterly); dunya_fuari PASS (re-roll; first soft try was a London skyline, FAIL); and_teraslari PASS (re-roll, warm, empty walkway); himalaya PASS (re-roll, golden hour; hard try had grey plinth); amazon PASS (re-roll, dusk); ocakbasi, baharat_carsisi, kahve_tepeleri, paris_bulvar, londra_nehri PASS (hard round, warm and saturated, closest to bogaz v2 in colour).
+- Overall: the layered paper-cut look is weak in all 13. Colour and warmth are close to bogaz v2; the stacked-layer effect is faint. Judged acceptable under the softened target, not a hard paper-cut match.
+- Credits: 34 spent (16 hard + 10 soft + 8 re-roll). Balance 5064.42 -> 5030.42. Stopped after B1; B2 not started.
+
+### Log B2 (2026-11-29)
+- Recipe: manifest prompt_full + paper_suffix_soft (hard suffix not used), thick cardstock/torn edges phrases removed from the avoid list; PAPER_BOGAZ_v2 as the only ref (role image_references).
+- 12 plates generated in v3/shots/ai_bg/levha72/B2/bg_<plate>.png (2688x1520). Contact sheet: B2/contact_B2.jpg (first tile = bg_bogaz v2).
+- QA (visual, small scale): PASS 12/12, 0 re-rolls. Warm saturated colours close to bogaz v2, empty horizontal walkway, no text or people, scene matches each question. Layered paper depth is weak, as in B1.
+- Rate limit: 4 submissions rejected at 8 concurrent jobs; resubmitted after 4 slots freed, no duplicate jobs.
+- Credits: 24 spent. Balance 5030.42 -> 5006.42. Stopped after B2 (no B3).
+
+### Log B3 (2026-11-29)
+- 12 plates in v3/shots/ai_bg/levha72/B3/bg_<plate>.png (2688x1520). Contact sheet: B3/contact_B3.jpg (first tile = bg_bogaz v2).
+- Recipe: manifest prompt_full + paper_suffix_soft, cardstock/torn-edge phrases removed, PAPER_BOGAZ_v2 as the only ref.
+- QA (visual, small scale): PASS 12/12, 0 re-rolls. Warm saturated colours, empty horizontal walkways, no text or people. Paper depth weak, as in B1/B2.
+- Credits: 24 spent. Balance 5006.42 -> 4982.42. Submitted 8 + 4 (concurrency cap).
+
+### Log B4 (2026-11-29)
+- 12 plates in v3/shots/ai_bg/levha72/B4/bg_<plate>.png (2688x1520). Contact sheet: B4/contact_B4.jpg (first tile = bg_bogaz v2).
+- Recipe: as B3 (prompt_full + paper_suffix_soft, PAPER_BOGAZ_v2 only ref).
+- QA (visual, small scale): PASS 12/12, 0 re-rolls. Walkways horizontal and empty, no text or people. Bunting and flags are plain colour (bm_meydani flags too small to confirm emblem-free at this scale, worth a close look). Paper depth weak, as in B1-B3.
+- Credits: 24 spent. Balance 4982.42 -> 4958.42 (confirm with balance).
+
+### Log B5 (2026-11-29)
+- 6 plates in v3/shots/ai_bg/levha72/B5/bg_<plate>.png. Contact sheet: B5/contact_B5.jpg (first tile = bg_bogaz v2).
+- QA (visual): PASS 6/6, 0 re-rolls. Note: selimiye_edirne shows an Ottoman mosque with four minarets and a long arched bridge, close to an Istanbul silhouette (rule 4 risk). Judged as the question's own subject (Selimiye, Edirne), not a copied landmark. Flagged for the user to confirm.
+- Credits: 12 spent. Balance 4958.42 -> 4946.42.
+- After B5: all 60 new plates exist on disk (B0v2..B5). konser_salonu exists in B0v2 and B1; the B1 redo is the one in use. No question is left without a plate.

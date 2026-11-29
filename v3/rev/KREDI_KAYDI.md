@@ -17,3 +17,34 @@
 - Round 1 (6 jobs, 12 credits): 73346f07 lab, 82e769c6 kristal, a4fc9d65 manav, 91c3478e havalimani, e2db57e3 konser, b95862e1 liman. Verdict: smooth illustration, 6/6 fail. Files moved to shots/ai_bg/levha72/B0v2/r1/.
 - Round 2 (6 jobs, 12 credits, re-roll with stacked-layer and shadow sentence): 120efbd1 lab, b1c79bdd kristal, 046e01e1 manav, 3f4ad747 havalimani, 896ac44f konser, 207d0d92 liman. Files shots/ai_bg/levha72/B0v2/bg_<plate>.png; sheet contact_B0v2_r2.jpg.
 - Total B0v2 spend 24 credits (2 re-roll rounds, cap reached). Balance 5088.42 -> 5064.42.
+
+## LEVHA72 B1 (2026-11-29, 13 plates incl. konser_salonu redo)
+- Model gpt_image_2_6, 16:9, 2k, high, count 1, 2 credits/image (estimate_image_cost confirmed 2). Refs: PAPER_BOGAZ_v2 dee92a64 (+ PAPER_KARADENIZ_v3 c498c38c on hard round only).
+- Hard round (8 jobs, 16 credits): ocakbasi, baharat_carsisi, kahve_tepeleri, paris_bulvar, londra_nehri (+ and_teraslari, amazon, himalaya, later replaced by reroll). Files B1/hard/.
+- Soft round (5 jobs, 10 credits, softened paper wording, PAPER_BOGAZ_v2 only): kis_pazari, pastane_sokagi, alp_mandira, dunya_fuari (wrong scene: London skyline, FAIL), konser_salonu. Files B1/soft/.
+- Re-roll (4 jobs, 8 credits, soft wording): dunya_fuari, and_teraslari, himalaya, amazon. Files B1/reroll/.
+- Submission note: first 8-job submit hit the concurrency cap (max 8); 4 jobs were resubmitted after the first 8 finished, no extra charge.
+- Total B1 spend 34 credits (cap 48 for this task). Balance 5064.42 -> 5030.42.
+
+## Level 72 B2 (2026-11-29, background plates, soft recipe)
+- 12 plates via gpt_image_2_6, 16:9, 2k, high, ref PAPER_BOGAZ_v2 only. Jobs: 12 completed, 0 failed. 4 submissions were rejected by the 8-concurrent limit (no job created, 0 credits) and resubmitted.
+- Credits: 24 spent (12 x 2). Balance 5030.42 -> 5006.42. No re-roll used.
+- Files: v3/shots/ai_bg/levha72/B2/bg_<plate>.png (2688x1520), contact sheet B2/contact_B2.jpg.
+
+## LEVHA72 B3 (2026-11-29, 12 plates, soft recipe)
+- Model gpt_image_2_6, 16:9, 2k, high, count 1, 2 credits/image (estimate_image_cost confirmed 2). Ref PAPER_BOGAZ_v2 dee92a64 only. Prompt = manifest prompt_full + paper_suffix_soft, cardstock/torn-edge phrases removed.
+- Jobs: ofis_kuleleri 19d79a56, hollywood_1950 f1acc19c, yesilcam b60f77ee, dizi_seti 9e45ceeb, acik_konser ce24df90, oyuncak_kasaba 8f4f6ee4, cremona_atolye 6ee0d744, havana_sokak a07b745f, amfi_tiyatro cdef5758, spor_parki 9ef7332a, derbi_stadyum 1f58cea8, chicago_kort aac8aea5.
+- Submitted as 8 + 4 (concurrency cap 8). 0 failed, 0 re-rolls.
+- Credits: 24 spent. Balance 5006.42 -> 4982.42. Files v3/shots/ai_bg/levha72/B3/bg_<plate>.png, sheet B3/contact_B3.jpg.
+
+## LEVHA72 B4 (2026-11-29, 12 plates, soft recipe)
+- Model gpt_image_2_6, 16:9, 2k, high, count 1, 2 credits/image. Ref PAPER_BOGAZ_v2 dee92a64 only. Prompt = manifest prompt_full + paper_suffix_soft, cardstock/torn-edge phrases removed.
+- Jobs: monaco 97036759, sahil_spor 7409c118, buenos_aires d75cad91, barselona_1992 99a410dd, savan 592041a4, kasaba_meydani 1284f334, rasathane 4bb98003, buz_uydu 09e11a52, col_gecesi c5d7194c, bilim_muzesi 1b503721, song_cin fa2dfb78, bm_meydani 85dde935.
+- Submitted as 8 + 4 (second group sent while first group had 4 active, under the cap of 8). 0 failed, 0 re-rolls.
+- Credits: 24 spent. Files v3/shots/ai_bg/levha72/B4/bg_<plate>.png, sheet B4/contact_B4.jpg.
+
+## LEVHA72 B5 (2026-11-29, 6 plates, soft recipe)
+- Model gpt_image_2_6, 16:9, 2k, high, count 1, 2 credits/image. Ref PAPER_BOGAZ_v2 dee92a64 only. Same recipe as B3/B4.
+- Jobs: lozan_1923 e1c196e2, anadolu_sehri 69f41f18, selimiye_edirne fe96ac57, arkeoloji_bahcesi ea9ab70f, ankara d8e6f368, kampus 329bc4c8. 6 submitted in one call, 0 failed, 0 re-rolls.
+- Credits: 12 spent. Balance 4958.42 -> 4946.42. Files v3/shots/ai_bg/levha72/B5/bg_<plate>.png, sheet B5/contact_B5.jpg.
+- Task total B3-B5: 60 credits (cap 130). Background job total ~154 (94 before + 60).
