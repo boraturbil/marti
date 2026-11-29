@@ -18,14 +18,6 @@
     TIER_MAP[TIERS[ti].id] = TIERS[ti];
   }
 
-  var TIER_THRESHOLDS = {
-    timeClosed: { exactRank: 1, cokyakin: 0.10, yakin: 0.25, uzak: 0.50 },
-    timeOpen:   { exactDiff: 0, cokyakin: 0.03, yakin: 0.10, uzak: 0.30 },
-    popYaygin:  { exactRank: 1, cokyakin: 0.10, yakin: 0.25, uzak: 0.50 },
-    popNadir:   { tam: 0.5, cokyakin: 1.5, yakin: 4, uzak: 10, tailPoints: 100 },
-    combo:      { exactDelta: 0, cokyakin: 0.10, yakin: 0.25, uzak: 0.45 }
-  };
-
   // 9 giriş: 8 bağımsız yön modu (4 ana + 4 çapraz) + OYNA (günün oyunu)
   var MODES = {
     yaygin: {
@@ -236,8 +228,16 @@
     KEYMAP: KEYMAP,
     TIERS: TIERS,
     TIER_MAP: TIER_MAP,
-    TIER_THRESHOLDS: TIER_THRESHOLDS,
     TAM_BY_MODE: { yaygin: 1, nadir: 2, eski: 1, yeni: 1, klasik: 3, gundem: 3, antika: 3, kesif: 3 },
+    // Puanlama v2 (v3/rev/PUANLAMA_V2.md): karma ağırlıklar [pay, zaman], zaman ölçeği tabanı,
+    // veri eksik satırların sabit katmanı ve mod uygunluk kapıları.
+    COMBO_WEIGHTS: { klasik: [0.7, 0.3], gundem: [0.7, 0.3], antika: [0.5, 0.5], kesif: [0.5, 0.5] },
+    TIME_TAU_MIN: 10,
+    PIN_TIER: { yaygin: 'zayif', nadir: 'yakin', klasik: 'zayif', gundem: 'zayif', antika: 'uzak', kesif: 'uzak', eski: 'zayif', yeni: 'zayif' },
+    POP_MIN_KNOWN: 8,
+    POP_MIN_COVERAGE: 0.6,
+    COMBO_MIN_ROWS: 8,
+    TIME_MIN_DISTINCT_YEARS: 4,
     PASS_TIER: T('pas', 'PAS', 0, '⬜', '--tier-pas'),
     TIMEOUT_TIER: T('sure', 'SÜRE DOLDU', 0, '⬜', '--tier-sure'),
     ERAS: ERAS

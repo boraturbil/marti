@@ -22,16 +22,6 @@
   var PASS_TIER = CFG.PASS_TIER || { id: 'pas', label: 'PAS', points: 0, emoji: '⬜', cssVar: '--tier-pas' };
   var TIMEOUT_TIER = CFG.TIMEOUT_TIER || { id: 'sure', label: 'SÜRE DOLDU', points: 0, emoji: '⬜', cssVar: '--tier-sure' };
 
-  var MIN_POP_LIST = CFG.MIN_POP_LIST || 5; // min answers with real share > 0 for yaygin/nadir modes
-
-  var THRESH = CFG.TIER_THRESHOLDS || {
-    timeClosed: { exactRank: 1, cokyakin: 0.10, yakin: 0.25, uzak: 0.50 },
-    timeOpen:   { exactDiff: 0, cokyakin: 0.03, yakin: 0.10, uzak: 0.30 },
-    popYaygin:  { exactRank: 1, cokyakin: 0.10, yakin: 0.25, uzak: 0.50 },
-    popNadir:   { tam: 0.5, cokyakin: 1.5, yakin: 4, uzak: 10, tailPoints: 100 },
-    combo:      { exactDelta: 0, cokyakin: 0.10, yakin: 0.25, uzak: 0.45 }
-  };
-
   var ERAS = CFG.ERAS || [
     { id: 'antik',        name: 'Antik Çağ',    min: -Infinity, max: 499 },
     { id: 'ortacag',      name: 'Orta Çağ',     min: 500,       max: 1449 },
@@ -51,6 +41,7 @@
         label: row.label,
         aliases: row.aliases || [],
         year: row.year !== undefined ? row.year : null,
+        years: Array.isArray(row.years) ? row.years : null,
         date: row.date || null,
         src: row.src || null,
         sl: typeof row.sl === 'number' ? row.sl : 0,
@@ -65,6 +56,7 @@
       label: null,
       aliases: [],
       year: null,
+      years: null,
       date: null,
       src: null,
       sl: 0,
@@ -137,58 +129,109 @@
     return eraInfo(year).id;
   }
 
+  // ---------------------------------------------------------------------------
+  // Puanlama v2 (v3/rev/PUANLAMA_V2.md, kullanıcı onayı 2026-11-29).
+  // Pay listesindeki her kayıt ölçülmüş gerçek veri kabul edilir (kullanıcı kararı: kaynak etiketi yok).
+  // real === false olan liste (EST/C eski yer tutucular) hiç kullanılmaz.
+  // ---------------------------------------------------------------------------
+  var POP_MIN_KNOWN = CFG.POP_MIN_KNOWN || 8;
+  var POP_MIN_COVERAGE = CFG.POP_MIN_COVERAGE !== undefined ? CFG.POP_MIN_COVERAGE : 0.6;
+  var COMBO_MIN_ROWS = CFG.COMBO_MIN_ROWS || 8;
+  var TIME_MIN_DISTINCT_YEARS = CFG.TIME_MIN_DISTINCT_YEARS || 4;
+  var TIME_TAU_MIN = CFG.TIME_TAU_MIN || 10;
+  var COMBO_WEIGHTS = CFG.COMBO_WEIGHTS || { klasik: [0.7, 0.3], gundem: [0.7, 0.3], antika: [0.5, 0.5], kesif: [0.5, 0.5] };
+  var PIN_TIER = CFG.PIN_TIER || { yaygin: 'zayif', nadir: 'yakin', klasik: 'zayif', gundem: 'zayif', antika: 'uzak', kesif: 'uzak', eski: 'zayif', yeni: 'zayif' };
+  var TAM_BY_MODE = CFG.TAM_BY_MODE || { yaygin: 1, nadir: 2, eski: 1, yeni: 1, klasik: 3, gundem: 3, antika: 3, kesif: 3 };
+  function tamCount(modeId) { var c = TAM_BY_MODE[modeId]; return c > 0 ? c : 3; }
+
+  // Çok yıllı cevaplar (ör. Olimpiyat: Paris 1900/1924/2024): isteğe bağlı havuz sütunu `years`.
+  // ESKİ yönünde en küçük yıl, YENİ yönünde asOf'u aşmayan en büyük yıl kullanılır; yoksa `year`.
+  function rowYears(row) {
+    if (!row) return [];
+    var out = [];
+    if (Array.isArray(row.years)) {
+      for (var i = 0; i < row.years.length; i++) {
+        if (typeof row.years[i] === 'number' && !isNaN(row.years[i])) out.push(row.years[i]);
+      }
+    }
+    if (!out.length && typeof row.year === 'number' && !isNaN(row.year)) out.push(row.year);
+    return out;
+  }
+  function isMultiYear(row) {
+    return Array.isArray(row.years) && rowYears(row).length > 1;
+  }
+  function hasYear(row) {
+    return rowYears(row).length > 0;
+  }
+  function effYear(row, dir, asOfYear) {
+    var ys = rowYears(row);
+    if (!ys.length) return null;
+    var lo = Math.min.apply(null, ys);
+    if (dir !== 'yeni') return lo;
+    var best = null;
+    for (var i = 0; i < ys.length; i++) {
+      if (ys[i] <= asOfYear && (best === null || ys[i] > best)) best = ys[i];
+    }
+    return best === null ? lo : best;
+  }
+
+  function shareListUsable(shareObj) {
+    if (!shareObj || !Array.isArray(shareObj.list)) return false;
+    if (shareObj.real === true) return true;
+    // eski fikstürler: real alanı yok, estimated === true
+    return shareObj.real === undefined && shareObj.estimated === true;
+  }
+
   function axesOf(q, pool) {
     var rows = filterPool(pool, q);
     var closed = Boolean((q && q.closed !== undefined) ? q.closed : (pool && pool.closed));
     var yearKind = (q && q.yearKind !== undefined) ? q.yearKind : ((pool && pool.yearKind) || null);
 
     var withYear = 0;
+    var distinct = Object.create(null);
+    var nDistinct = 0;
     for (var i = 0; i < rows.length; i++) {
-      if (typeof rows[i].year === 'number' && !isNaN(rows[i].year)) {
+      if (hasYear(rows[i])) {
         withYear++;
+        var dy0 = rowYears(rows[i])[0];
+        if (!distinct[dy0]) { distinct[dy0] = true; nDistinct++; }
       }
     }
     var yearRatio = rows.length > 0 ? (withYear / rows.length) : 0;
-    var hasTime = Boolean(yearKind) && rows.length > 0 && (closed ? (withYear === rows.length) : (yearRatio >= 0.90));
+    var hasTime = Boolean(yearKind) && rows.length > 0 && (closed ? (withYear === rows.length) : (yearRatio >= 0.90)) &&
+      nDistinct >= TIME_MIN_DISTINCT_YEARS;
 
-    var shareObj = q && q.share;
-    var hasPop = false;
-    // Share v2 (2026-11-29): lists hold only answers with a real measured signal (Trends / survey);
-    // valid pool answers missing from the list are unranked (yaygin 10 pts, nadir tam, KARAR 9).
-    if (shareObj && (shareObj.real === true || shareObj.estimated === true) && Array.isArray(shareObj.list)) {
-      var listLen = shareObj.list.length;
-      var sum = 0, posCount = 0;
-      for (var j = 0; j < listLen; j++) {
-        var item = shareObj.list[j];
-        var val = Array.isArray(item) ? item[1] : (item && item.share);
-        if (typeof val === 'number' && !isNaN(val)) { sum += val; if (val > 0) posCount++; }
-      }
-      var lenOk = posCount >= MIN_POP_LIST;
-      if (lenOk) {
-        if (sum >= 99 && sum <= 101) {
-          hasPop = true;
-        }
+    // Pay ekseni: ölçülmüş paya eşlenen satır sayısı ve havuz kapsamı (PUANLAMA_V2 §6)
+    var lookup = buildShareLookup(q);
+    var knownCount = 0, knownWithYear = 0;
+    for (var j = 0; j < rows.length; j++) {
+      if (getShareEntry(lookup, rows[j])) {
+        knownCount++;
+        if (hasYear(rows[j])) knownWithYear++;
       }
     }
+    var coverage = rows.length > 0 ? knownCount / rows.length : 0;
+    var hasPop = knownCount >= POP_MIN_KNOWN && coverage >= POP_MIN_COVERAGE;
+    var hasCombo = hasTime && hasPop && knownWithYear >= COMBO_MIN_ROWS;
 
-    var axis = (hasTime && hasPop) ? 'B' : (hasTime ? 'T' : (hasPop ? 'P' : null));
+    // axis 'B' = karma modlara uygun (günlük rota B'yi karma bacaklarına verir)
+    var axis = hasCombo ? 'B' : (hasTime ? 'T' : (hasPop ? 'P' : null));
     var modes = [];
-    if (hasPop) {
-      modes.push('yaygin', 'nadir');
-    }
-    if (hasTime) {
-      modes.push('eski', 'yeni');
-    }
-    if (hasTime && hasPop) {
-      modes.push('klasik', 'gundem', 'antika', 'kesif');
-    }
+    if (hasPop) modes.push('yaygin', 'nadir');
+    if (hasTime) modes.push('eski', 'yeni');
+    if (hasCombo) modes.push('klasik', 'gundem', 'antika', 'kesif');
 
     return {
       time: hasTime,
       pop: hasPop,
+      combo: hasCombo,
       axis: axis,
       modes: modes,
-      yearRatio: yearRatio
+      yearRatio: yearRatio,
+      distinctYears: nDistinct,
+      knownCount: knownCount,
+      knownWithYear: knownWithYear,
+      coverage: coverage
     };
   }
 
@@ -211,8 +254,9 @@
     return m ? parseInt(m[1], 10) : 2026;
   }
 
+  // a, b: { y: etkin yıl, date }
   function compareTimeAsc(a, b) {
-    if (a.year !== b.year) return a.year - b.year;
+    if (a.y !== b.y) return a.y - b.y;
     if (a.date && b.date && a.date !== b.date) {
       return a.date < b.date ? -1 : 1;
     }
@@ -221,13 +265,15 @@
 
   function buildShareLookup(q) {
     var map = Object.create(null);
-    var list = (q && q.share && Array.isArray(q.share.list)) ? q.share.list : [];
+    var shareObj = q && q.share;
+    var list = shareListUsable(shareObj) ? shareObj.list : [];
     var entries = [];
     for (var i = 0; i < list.length; i++) {
       var item = list[i];
       var lbl = Array.isArray(item) ? item[0] : (item && item.label);
       var sh = Array.isArray(item) ? item[1] : (item && item.share);
-      if (lbl != null && typeof sh === 'number' && !isNaN(sh)) {
+      // pay <= 0 ölçülmüş sinyal sayılmaz (log ölçeği)
+      if (lbl != null && typeof sh === 'number' && isFinite(sh) && sh > 0) {
         entries.push({ label: String(lbl), key: String(lbl).toLocaleLowerCase('tr-TR'), share: sh });
       }
     }
@@ -237,7 +283,7 @@
         if (entries[k].share > entries[j].share) rank++;
       }
       entries[j].rankP = rank;
-      map[entries[j].key] = entries[j];
+      if (!map[entries[j].key]) map[entries[j].key] = entries[j];
     }
     return { map: map, count: entries.length };
   }
@@ -247,342 +293,235 @@
     return lookup.map[String(row.label).toLocaleLowerCase('tr-TR')] || null;
   }
 
-  function computeTimeStats(rows, q, pool) {
+  function timePoint(row, dir, asOfYear) {
+    var y = effYear(row, dir, asOfYear);
+    if (y === null) return null;
+    return { y: y, date: isMultiYear(row) ? null : (row.date || null) };
+  }
+
+  function fracYear(row, dir, asOfYear) {
+    var y = effYear(row, dir, asOfYear);
+    if (y > asOfYear) return asOfYear;
+    var m = (!isMultiYear(row) && row.date) ? String(row.date).match(/^-?d{1,4}-(d{2})/) : null;
+    if (m) {
+      var mo = parseInt(m[1], 10);
+      if (mo >= 1 && mo <= 12) y += (mo - 0.5) / 12;
+    }
+    return y;
+  }
+
+  // dir: zaman yönü ('eski' | 'yeni'); çok yıllı satırların etkin yılı yöne göre seçilir
+  function computeTimeStats(rows, q, pool, dir) {
     var closed = Boolean((q && q.closed !== undefined) ? q.closed : (pool && pool.closed));
     var asOfYear = parseAsOfYear(q, pool);
-    var validRows = [];
-    var ymin = Infinity;
-    var ymax = -Infinity;
-
+    var d = dir === 'yeni' ? 'yeni' : 'eski';
+    var points = [];
+    var ys = [];
     for (var i = 0; i < rows.length; i++) {
-      var y = rows[i].year;
-      if (typeof y === 'number' && !isNaN(y)) {
-        validRows.push(rows[i]);
-        if (y < ymin) ymin = y;
-        var capped = y > asOfYear ? asOfYear : y;
-        if (capped > ymax) ymax = capped;
+      if (hasYear(rows[i])) {
+        points.push(timePoint(rows[i], d, asOfYear));
+        ys.push(fracYear(rows[i], d, asOfYear));
       }
     }
+    ys.sort(function (a, b) { return a - b; });
+    var n = ys.length;
+    function pct(f) { return ys[Math.max(0, Math.ceil(f * n) - 1)]; }
+    var tau = n ? Math.max(TIME_TAU_MIN, pct(0.95) - pct(0.05)) : TIME_TAU_MIN;
     return {
       closed: closed,
       asOfYear: asOfYear,
-      validRows: validRows,
-      ymin: ymin,
-      ymax: ymax
+      dir: d,
+      points: points,
+      ymin: n ? ys[0] : Infinity,
+      ymax: n ? ys[n - 1] : -Infinity,
+      tau: tau
     };
   }
 
-  function rankTime(row, validRows, dir) {
-    if (typeof row.year !== 'number' || isNaN(row.year)) return null;
+  function rankTime(row, ts) {
+    var me = timePoint(row, ts.dir, ts.asOfYear);
+    if (!me) return null;
     var rank = 1;
-    for (var i = 0; i < validRows.length; i++) {
-      var cmp = compareTimeAsc(validRows[i], row);
-      if (dir === 'eski' && cmp < 0) rank++;
-      if (dir === 'yeni' && cmp > 0) rank++;
+    for (var i = 0; i < ts.points.length; i++) {
+      var cmp = compareTimeAsc(ts.points[i], me);
+      if (ts.dir === 'eski' && cmp < 0) rank++;
+      if (ts.dir === 'yeni' && cmp > 0) rank++;
     }
     return rank;
   }
 
-  function scoreTimeRow(row, dir, timeStats) {
-    if (typeof row.year !== 'number' || isNaN(row.year)) {
-      return {
-        points: 10,
-        tierId: 'zayif',
-        rankT: null,
-        noYear: true,
-        message: 'Geçerli ama yılsız kayıt'
-      };
-    }
-
-    var n = timeStats.validRows.length;
-    var r = rankTime(row, timeStats.validRows, dir);
-
-    if (timeStats.closed) {
-      if (n <= 1 || r === 1) {
-        return { points: 100, tierId: 'tam', rankT: r, noYear: false };
-      }
-      var d = (r - 1) / (n - 1);
-      var tc = THRESH.timeClosed;
-      var tierId = d <= tc.cokyakin ? 'cokyakin' : (d <= tc.yakin ? 'yakin' : (d <= tc.uzak ? 'uzak' : 'zayif'));
-      return { points: tierById(tierId).points, tierId: tierId, rankT: r, noYear: false };
-    }
-
-    // Açık küme: hedef yıl y*
-    var yTarget = dir === 'eski' ? timeStats.ymin : timeStats.ymax;
-    var span = timeStats.ymax - timeStats.ymin;
-    var yVal = row.year > timeStats.asOfYear ? timeStats.asOfYear : row.year;
-    if (span <= 0 || yVal === yTarget) {
-      return { points: 100, tierId: 'tam', rankT: r, noYear: false };
-    }
-    var dy = Math.abs(yVal - yTarget) / span;
-    var to = THRESH.timeOpen;
-    var tid = dy <= to.cokyakin ? 'cokyakin' : (dy <= to.yakin ? 'yakin' : (dy <= to.uzak ? 'uzak' : 'zayif'));
-    return { points: tierById(tid).points, tierId: tid, rankT: r, noYear: false };
-  }
-
-  function scorePopRow(row, dir, shareLookup) {
-    var entry = getShareEntry(shareLookup, row);
-    if (dir === 'yaygin') {
-      if (!entry) {
-        return { points: 10, tierId: 'zayif', rankP: null, share: null };
-      }
-      var n = shareLookup.count;
-      if (n <= 1 || entry.rankP === 1) {
-        return { points: 100, tierId: 'tam', rankP: entry.rankP, share: entry.share };
-      }
-      var d = (entry.rankP - 1) / (n - 1);
-      var py = THRESH.popYaygin;
-      var tid = d <= py.cokyakin ? 'cokyakin' : (d <= py.yakin ? 'yakin' : (d <= py.uzak ? 'uzak' : 'zayif'));
-      return { points: tierById(tid).points, tierId: tid, rankP: entry.rankP, share: entry.share };
-    }
-
-    // NADİR: KARAR 9 — havuzda olup pay listesinde bulunmayan geçerli cevap = TAM PUAN (100)
-    if (!entry) {
-      return { points: 100, tierId: 'tam', rankP: null, share: null, tailTam: true };
-    }
-    var pn = THRESH.popNadir;
-    var sh = entry.share;
-    var nTid = sh <= pn.tam ? 'tam' : (sh <= pn.cokyakin ? 'cokyakin' : (sh <= pn.yakin ? 'yakin' : (sh <= pn.uzak ? 'uzak' : 'zayif')));
-    return { points: tierById(nTid).points, tierId: nTid, rankP: entry.rankP, share: sh };
-  }
-
-  function comboDirections(modeId) {
-    switch (modeId) {
-      case 'klasik': return { timeDir: 'eski', popDir: 'yaygin' };
-      case 'gundem': return { timeDir: 'yeni', popDir: 'yaygin' };
-      case 'antika': return { timeDir: 'eski', popDir: 'nadir' };
-      case 'kesif':  return { timeDir: 'yeni', popDir: 'nadir' };
-      default:       return { timeDir: 'eski', popDir: 'yaygin' };
-    }
-  }
-
-  function computeComboDistances(rows, modeId, q, pool, shareLookup, timeStats) {
-    var dirs = comboDirections(modeId);
-    var n = rows.length;
-    var nTime = timeStats.validRows.length;
-
-    // Popülerlik ekseni dp: PAY DEĞERİNİN log ölçeğinden türetilir (havuz sırası DEĞİL).
-    // Yaygın: en yüksek pay = 0, en düşük pay = 1. Nadir: en düşük pay = 0, en yüksek pay = 1.
-    // Pay listesinde olmayan (veya pay<=0) satırlar kuyruktur: yaygında dp = 1 + TAIL_SPAN*(sl'ye göre),
-    // nadirde dp = TAIL_SPAN*(sl'ye göre); sl ikincil anahtar (yaygında yüksek sl yakın, nadirde düşük sl önce).
-    var TAIL_SPAN = 0.5;
-    var maxS = -Infinity;
-    var minS = Infinity;
-    var shareKeys = Object.keys(shareLookup.map);
-    for (var k = 0; k < shareKeys.length; k++) {
-      var sv = shareLookup.map[shareKeys[k]].share;
-      if (sv > 0 && isFinite(sv)) {
-        if (sv > maxS) maxS = sv;
-        if (sv < minS) minS = sv;
-      }
-    }
-    var logSpan = (maxS > minS && minS > 0) ? Math.log(maxS / minS) : 0;
-    var isYaygin = dirs.popDir === 'yaygin';
-
-    var dpOf = new Array(n);
-    var tailIdx = [];
-    for (var i = 0; i < n; i++) {
+  // Eksen iyilikleri [0,1] (PUANLAMA_V2 §3)
+  function popStats(rows, shareLookup) {
+    var smax = -Infinity, smin = Infinity;
+    for (var i = 0; i < rows.length; i++) {
       var e = getShareEntry(shareLookup, rows[i]);
-      if (e && e.share > 0 && isFinite(e.share)) {
-        var v;
-        if (logSpan <= 0) {
-          v = 0; // tek satır ya da tüm paylar eşit: popülerlik ayrımı yok
-        } else if (isYaygin) {
-          v = Math.log(maxS / e.share) / logSpan;
-        } else {
-          v = Math.log(e.share / minS) / logSpan;
-        }
-        dpOf[i] = Math.min(1, Math.max(0, v));
-      } else {
-        dpOf[i] = null;
-        tailIdx.push(i);
+      if (e) {
+        if (e.share > smax) smax = e.share;
+        if (e.share < smin) smin = e.share;
       }
     }
-    // Kuyruk tie-break: sl'ye göre sıra (en düşük sl = ilk)
-    tailIdx.sort(function (a, b) {
-      var sa = typeof rows[a].sl === 'number' ? rows[a].sl : 0;
-      var sb = typeof rows[b].sl === 'number' ? rows[b].sl : 0;
-      return sa - sb;
-    });
-    var m = tailIdx.length;
-    for (var t = 0; t < m; t++) {
-      var frac = m <= 1 ? 0 : t / (m - 1); // 0 = en düşük sl, 1 = en yüksek sl
-      dpOf[tailIdx[t]] = isYaygin ? 1 + TAIL_SPAN * (1 - frac) : TAIL_SPAN * frac;
-    }
-
-    var ds = new Array(n);
-    var dMin = Infinity;
-    var dMax = -Infinity;
-
-    for (var idx = 0; idx < n; idx++) {
-      var row = rows[idx];
-      var dt = 1;
-      var rt = rankTime(row, timeStats.validRows, dirs.timeDir);
-      if (rt !== null) {
-        dt = nTime <= 1 ? 0 : (rt - 1) / (nTime - 1);
-      }
-
-      var dp = dpOf[idx];
-      var D = Math.sqrt(dt * dt + dp * dp) / Math.SQRT2;
-      ds[idx] = { D: D, dt: dt, dp: dp, rankT: rt, entry: getShareEntry(shareLookup, row) };
-      if (D < dMin) dMin = D;
-      if (D > dMax) dMax = D;
-    }
-
-    return { items: ds, dMin: dMin, dMax: dMax };
+    return { smax: smax, smin: smin };
+  }
+  function goodPop(s, ps) {
+    return 1 + Math.log(s / ps.smax) / Math.log(ps.smax / (ps.smin / 2));
+  }
+  function goodRare(s, ps) {
+    return Math.log(2 * ps.smax / s) / Math.log(2 * ps.smax / ps.smin);
+  }
+  function goodTime(row, dir, ts) {
+    var y = fracYear(row, dir, ts.asOfYear);
+    var target = dir === 'eski' ? ts.ymin : ts.ymax;
+    return Math.max(0, 1 - Math.abs(target - y) / ts.tau);
   }
 
-  // KARMA modu: surekli yuzdelik puan. En iyi satir (dMin) = 100, en kotu satir (dMax) = 0, arasi dogrusal, tam sayi.
-  function comboPercentPoints(D, dMin, dMax) {
-    var span = dMax - dMin;
-    if (span <= 1e-12) return 100;
-    var pts = Math.round(100 * (dMax - D) / span);
-    return Math.max(0, Math.min(100, pts));
+  function modeShape(modeId) {
+    switch (modeId) {
+      case 'yaygin': return { pop: 'yaygin', time: null };
+      case 'nadir':  return { pop: 'nadir', time: null };
+      case 'eski':   return { pop: null, time: 'eski' };
+      case 'yeni':   return { pop: null, time: 'yeni' };
+      case 'klasik': return { pop: 'yaygin', time: 'eski' };
+      case 'gundem': return { pop: 'yaygin', time: 'yeni' };
+      case 'antika': return { pop: 'nadir', time: 'eski' };
+      case 'kesif':  return { pop: 'nadir', time: 'yeni' };
+      default:       return { pop: 'yaygin', time: null };
+    }
   }
 
-  function percentTierId(points) {
-    if (points >= 100) return 'tam';
-    if (points >= 70) return 'cokyakin';
-    if (points >= 50) return 'yakin';
-    if (points >= 30) return 'uzak';
-    return 'zayif';
-  }
-
-  function scoreComboRow(rowIndex, comboData, percent) {
-    var item = comboData.items[rowIndex];
-    var delta = item.D - comboData.dMin;
-    if (percent) {
-      var pp = comboPercentPoints(item.D, comboData.dMin, comboData.dMax);
-      return {
-        points: pp,
-        tierId: percentTierId(pp),
-        D: item.D,
-        dMin: comboData.dMin,
-        rankT: item.rankT,
-        rankP: item.entry ? item.entry.rankP : null,
-        share: item.entry ? item.entry.share : null
-      };
-    }
-    var cb = THRESH.combo;
-    var tid;
-    if (delta <= 1e-9) {
-      tid = 'tam';
-    } else if (delta <= cb.cokyakin) {
-      tid = 'cokyakin';
-    } else if (delta <= cb.yakin) {
-      tid = 'yakin';
-    } else if (delta <= cb.uzak) {
-      tid = 'uzak';
-    } else {
-      tid = 'zayif';
-    }
-    return {
-      points: tierById(tid).points,
-      tierId: tid,
-      D: item.D,
-      dMin: comboData.dMin,
-      rankT: item.rankT,
-      rankP: item.entry ? item.entry.rankP : null,
-      share: item.entry ? item.entry.share : null
+  // Satır başına: kesin mi (mod için gereken değer ölçülmüş mü), skor S ve ikincil anahtar
+  function evalRow(row, modeId, shape, shareLookup, ps, ts) {
+    var e = getShareEntry(shareLookup, row);
+    var yOk = hasYear(row);
+    var out = {
+      share: e ? e.share : null,
+      rankP: e ? e.rankP : null,
+      rankT: yOk ? rankTime(row, ts) : null,
+      // puanlanan (gösterilecek) yıl: çok yıllı satırda moda göre seçilen yıl
+      year: yOk ? effYear(row, shape.time || 'eski', ts.asOfYear) : null,
+      entry: e,
+      certain: true,
+      S: 0,
+      sec: 0
     };
+    if ((shape.pop && !e) || (shape.time && !yOk)) {
+      out.certain = false;
+      return out;
+    }
+    var gPop = shape.pop ? (shape.pop === 'yaygin' ? goodPop(e.share, ps) : goodRare(e.share, ps)) : 0;
+    var gT = shape.time ? goodTime(row, shape.time, ts) : 0;
+    var yv = yOk ? fracYear(row, ts.dir, ts.asOfYear) : null;
+    if (shape.pop && shape.time) {
+      var w = COMBO_WEIGHTS[modeId] || [0.5, 0.5];
+      out.S = w[0] * gPop + w[1] * gT;
+      // ikincil (yalnız TAM sınırındaki eşitlikte belirleyici): ortak karmalarda yüksek pay,
+      // antika daha eski, keşif daha yeni yıl
+      if (shape.pop === 'yaygin') out.sec = e.share;
+      else out.sec = shape.time === 'eski' ? -yv : yv;
+    } else if (shape.pop) {
+      out.S = gPop;
+      // yaygın: daha yeni yıl; nadir: daha düşük sl
+      out.sec = shape.pop === 'yaygin' ? (yOk ? yv : -Infinity) : -(typeof row.sl === 'number' ? row.sl : 0);
+    } else {
+      out.S = gT;
+      out.sec = e ? e.share : -1; // yüksek ölçülmüş pay önce, sonra sl
+    }
+    out.gPop = gPop;
+    out.gT = gT;
+    return out;
   }
 
-  // Kullanıcı kuralı (2026-11-29): her modda yalnız en iyi 3 cevap TAM İSABET;
-  // kalanlar sıraya göre 4 eşit dilime bölünür: ÇOK YAKIN / YAKIN / UZAK / ZAYIF.
-  // Eşit anahtarlarda havuz sırası belirler; böylece TAM hiçbir zaman 3'ü geçmez.
-  // Kullanıcı kararı (kalıcı): YAYGIN 1, NADİR 2, ikili (karma) modlar 3; ESKİ/YENİ 1.
-  var TAM_BY_MODE = CFG.TAM_BY_MODE || { yaygin: 1, nadir: 2, eski: 1, yeni: 1, klasik: 3, gundem: 3, antika: 3, kesif: 3 };
-  function tamCount(modeId) { var c = TAM_BY_MODE[modeId]; return c > 0 ? c : 3; }
-  function rankKey(res, i, modeId, isTime, isPop, shareLookup, timeStats, comboData) {
-    var row = res.row;
-    var sl = typeof row.sl === 'number' ? row.sl : 0;
-    if (isPop) {
-      var e = getShareEntry(shareLookup, row);
-      var sh = e && e.share > 0 ? e.share : 0;
-      // yaygın: yüksek pay önce, paysızlar sonda (yüksek sl önce); nadir: paysızlar önce (düşük sl önce), sonra düşük pay
-      return modeId === 'yaygin' ? [sh > 0 ? 0 : 1, -sh, -sl] : [sh > 0 ? 1 : 0, sh, sl];
-    }
-    if (isTime) {
-      var r = (typeof row.year === 'number' && !isNaN(row.year)) ? rankTime(row, timeStats.validRows, modeId) : null;
-      return [r === null ? 1 : 0, r === null ? 0 : r, 0];
-    }
-    return [0, comboData.items[i].D, 0];
-  }
-  function cmpKey(a, b) {
-    for (var k = 0; k < a.length; k++) {
-      if (Math.abs(a[k] - b[k]) > 1e-12) return a[k] - b[k];
-    }
-    return 0;
-  }
-  function applyRankTiers(results, modeId, isTime, isPop, shareLookup, timeStats, comboData) {
+  // Kullanıcı kuralı: TAM sayısı TAM_BY_MODE; kalan kesin satırlar 4 EŞİT dilime bölünür
+  // (ÇOK YAKIN / YAKIN / UZAK / ZAYIF). Kesin olmayan satırlar PIN_TIER'e sabitlenir, dilim tüketmez.
+  // Eşit S = eşit sıra (yarışma sıralaması); TAM sınırını aşan eşitlik ikincil anahtarla kesilir.
+  function applyRankTiers(results, modeId) {
     var n = results.length;
     if (!n) return;
-    var idx = [];
-    var keys = new Array(n);
-    for (var i = 0; i < n; i++) {
-      keys[i] = rankKey(results[i], i, modeId, isTime, isPop, shareLookup, timeStats, comboData);
-      idx.push(i);
-    }
-    idx.sort(function (a, b) { return cmpKey(keys[a], keys[b]) || a - b; });
-    var rank = new Array(n);
-    // Kesin sıra: eşitlikte havuz sırası. Aynı pay kaydına düşen satırlar (Google Chrome / Chrome)
-    // aynı cevaptır, aynı sırayı paylaşır ve tek yer kaplar.
-    var slot = 0;
-    var prevEntry = null;
-    for (var p = 0; p < n; p++) {
-      var ent = (isTime || !shareLookup) ? null : getShareEntry(shareLookup, results[idx[p]].row);
-      if (p > 0 && ent && ent === prevEntry && cmpKey(keys[idx[p]], keys[idx[p - 1]]) === 0) {
-        rank[idx[p]] = slot;
-      } else {
-        rank[idx[p]] = ++slot;
+    var cert = [];
+    for (var i = 0; i < n; i++) if (results[i].certain) cert.push(i);
+    cert.sort(function (a, b) {
+      var ra = results[a], rb = results[b];
+      if (Math.abs(ra.S - rb.S) > 1e-9) return rb.S - ra.S;
+      if (ra.sec !== rb.sec) return (rb.sec > ra.sec) ? 1 : -1;
+      var sa = ra.row.sl || 0, sb = rb.row.sl || 0;
+      if (sa !== sb) return sb - sa;
+      return a - b;
+    });
+    var T = tamCount(modeId);
+    var pos = 0;
+    var ranks = new Array(cert.length);
+    var isTam = new Array(cert.length);
+    for (var p = 0; p < cert.length; p++) {
+      var cur = results[cert[p]];
+      var prev = p > 0 ? results[cert[p - 1]] : null;
+      var tieS = prev && Math.abs(prev.S - cur.S) <= 1e-9;
+      // Aynı pay kaydına düşen satırlar (Chrome / Google Chrome) aynı cevaptır: tek yer kaplar
+      if (tieS && cur.entry && cur.entry === prev.entry) {
+        ranks[p] = ranks[p - 1];
+        isTam[p] = isTam[p - 1];
+        continue;
       }
-      prevEntry = ent;
+      pos++;
+      if (pos <= T) {
+        ranks[p] = tieS ? ranks[p - 1] : pos;
+        isTam[p] = true;
+      } else if (pos === T + 1) {
+        ranks[p] = T + 1;
+        isTam[p] = false;
+      } else {
+        ranks[p] = (tieS && !isTam[p - 1]) ? ranks[p - 1] : pos;
+        isTam[p] = false;
+      }
     }
-    var TAM_COUNT = tamCount(modeId);
-    // Kullanıcı kararı: TAM dışındaki cevaplar 4 katmana EŞİT bölünür (ÇOK YAKIN/YAKIN/UZAK/ZAYIF).
-    var maxRank = 0;
-    for (var mr = 0; mr < n; mr++) if (rank[mr] > maxRank) maxRank = rank[mr];
-    var rest = Math.max(0, maxRank - TAM_COUNT);
-    var bounds = [];
-    for (var b = 1; b <= 3; b++) bounds.push(TAM_COUNT + Math.round(rest * b / 4));
-    var order = ['cokyakin', 'yakin', 'uzak'];
-    for (var j = 0; j < n; j++) {
+    var nSlots = pos;
+    var rest = nSlots - T;
+    var bands = ['cokyakin', 'yakin', 'uzak', 'zayif'];
+    for (var q2 = 0; q2 < cert.length; q2++) {
+      var res = results[cert[q2]];
       var tid;
-      if (rank[j] <= TAM_COUNT) {
+      if (isTam[q2]) {
         tid = 'tam';
       } else {
-        tid = 'zayif';
-        for (var k = 0; k < 3; k++) { if (rank[j] <= bounds[k]) { tid = order[k]; break; } }
+        tid = bands[Math.min(3, Math.floor((ranks[q2] - T - 1) / Math.max(1, rest) * 4))];
       }
-      results[j].tierId = tid;
-      results[j].points = tierById(tid).points;
-      results[j].rankAll = rank[j];
+      res.tierId = tid;
+      res.points = tierById(tid).points;
+      res.rankAll = ranks[q2];
+      res.pinned = false;
+    }
+    var pinTid = PIN_TIER[modeId] || 'zayif';
+    for (var u = 0; u < n; u++) {
+      if (results[u].certain) continue;
+      results[u].tierId = pinTid;
+      results[u].points = tierById(pinTid).points;
+      results[u].rankAll = null;
+      results[u].pinned = true;
     }
   }
 
-  function scoreAllRows(modeId, q, pool, percent) {
+  function scoreAllRows(modeId, q, pool) {
     var rows = filterPool(pool, q);
     var shareLookup = buildShareLookup(q);
-    var timeStats = computeTimeStats(rows, q, pool);
-    var isTime = modeId === 'eski' || modeId === 'yeni';
-    var isPop = modeId === 'yaygin' || modeId === 'nadir';
-    var comboData = (!isTime && !isPop) ? computeComboDistances(rows, modeId, q, pool, shareLookup, timeStats) : null;
+    var shape = modeShape(modeId);
+    var timeStats = computeTimeStats(rows, q, pool, shape.time || 'eski');
+    var ps = popStats(rows, shareLookup);
+    var isTime = !shape.pop;
+    var isPop = !shape.time;
 
     var results = new Array(rows.length);
     for (var i = 0; i < rows.length; i++) {
-      var res;
-      if (isTime) {
-        res = scoreTimeRow(rows[i], modeId, timeStats);
-      } else if (isPop) {
-        res = scorePopRow(rows[i], modeId, shareLookup);
-      } else {
-        res = scoreComboRow(i, comboData, percent);
+      var res = evalRow(rows[i], modeId, shape, shareLookup, ps, timeStats);
+      if (isTime && !hasYear(rows[i])) {
+        res.noYear = true;
+        res.message = 'Geçerli ama yılsız kayıt';
+      } else if (isTime) {
+        res.noYear = false;
       }
       res.row = rows[i];
       res.rowIndex = i;
       results[i] = res;
     }
-    applyRankTiers(results, modeId, isTime, isPop, shareLookup, timeStats, comboData);
+    applyRankTiers(results, modeId);
+    for (var k = 0; k < results.length; k++) delete results[k].entry;
     return {
       rows: rows,
       results: results,
@@ -603,7 +542,7 @@
 
     var q = opts.question || {};
     var pool = opts.pool;
-    var all = scoreAllRows(modeId, q, pool, Boolean(opts.percent));
+    var all = scoreAllRows(modeId, q, pool);
     var rows = all.rows;
 
     var playerIdx = typeof opts.rowIndex === 'number' ? opts.rowIndex : -1;
@@ -630,7 +569,7 @@
     var bestTop = bestList.slice(0, 3).map(function (item) {
       return {
         label: item.row.label,
-        year: item.row.year,
+        year: item.year !== undefined && item.year !== null ? item.year : item.row.year,
         share: item.share !== undefined ? item.share : null,
         points: item.points,
         tierId: item.tierId
@@ -646,7 +585,10 @@
       var r = item.row;
       return {
         label: r.label,
-        year: r.year,
+        year: item.year !== undefined && item.year !== null ? item.year : r.year,
+        years: r.years || null,
+        // mod sıralamasındaki yer (yarışma sırası); veri eksik (sabit katman) satırda null
+        rank: item.rankAll !== undefined ? item.rankAll : null,
         approx: Boolean(r.f & 1),
         share: item.share !== undefined ? item.share : null,
         info: r.info || null,
@@ -670,7 +612,8 @@
       message: playerRes.message || null,
       player: {
         label: playerRes.row.label,
-        year: playerRes.row.year,
+        year: playerRes.year !== undefined && playerRes.year !== null ? playerRes.year : playerRes.row.year,
+        years: playerRes.row.years || null,
         share: playerRes.share !== undefined ? playerRes.share : null,
         rankT: playerRes.rankT !== undefined ? playerRes.rankT : null,
         rankP: playerRes.rankP !== undefined ? playerRes.rankP : null

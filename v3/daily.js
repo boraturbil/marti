@@ -73,7 +73,7 @@
 
   function axisOf(q) {
     if (!q || typeof q !== 'object') return 'B';
-    if (q.axis === 'T' || q.axis === 'P' || q.axis === 'B') return q.axis;
+    if (q.axis === 'T' || q.axis === 'P' || q.axis === 'B' || q.axis === 'N') return q.axis;
     if (q.axes === 'T' || q.axes === 'P' || q.axes === 'B') return q.axes;
     var hasT = Boolean(q.hasTime);
     var hasP = Boolean(q.hasPop);
@@ -159,6 +159,7 @@
     for (var i = 0; i < N; i++) {
       var q = sortedQuestions[i];
       var ax = axisOf(q);
+      if (ax === 'N') continue; // hiçbir moda uygun değil
       if (ax === 'T') tList.push(q);
       else if (ax === 'P') pList.push(q);
       else bList.push(q);
@@ -385,9 +386,11 @@
     var popBase = pList.concat(bRest);
     var pop = popBase.slice(0, popNeed);
 
-    combo = fillTo(combo, comboNeed, bList.concat(allShuf));
-    time = fillTo(time, timeNeed, tList.concat(bList, allShuf));
-    pop = fillTo(pop, popNeed, pList.concat(bList, allShuf));
+    // Puanlama v2: eksik bacak yalnız o moda uygun sorularla (gerekirse tekrar ederek) doldurulur;
+    // uygun olmayan soru (tüm satırları veri-yok katmanında) bacağa girmez.
+    combo = fillTo(combo, comboNeed, bList);
+    time = fillTo(time, timeNeed, tList.concat(bList));
+    pop = fillTo(pop, popNeed, pList.concat(bList));
 
     function spread(list, perDay) {
       var buckets = [];
@@ -415,6 +418,7 @@
     var tList = [], pList = [], bList = [];
     for (var i = 0; i < n; i++) {
       var ax = axisOf(qs[i]);
+      if (ax === 'N') continue; // hiçbir moda uygun değil
       if (ax === 'T') tList.push(qs[i]);
       else if (ax === 'P') pList.push(qs[i]);
       else bList.push(qs[i]);

@@ -35,49 +35,79 @@ test('eraOf sınır yılları ve null', function () {
   assert.strictEqual(engine.eraOf(undefined), 'simdi');
 });
 
-// 2. axesOf testleri
-test('axesOf kapalı küme ve açık küme', function () {
+// --- Puanlama v2 (v3/rev/PUANLAMA_V2.md) yardımcıları ---
+var CFG = require('../config.js');
+var TAM_BY_MODE = CFG.TAM_BY_MODE;
+var ALL_MODES = ['yaygin', 'nadir', 'eski', 'yeni', 'klasik', 'gundem', 'antika', 'kesif'];
+var COLS = ['label', 'aliases', 'year', 'src', 'sl', 'f'];
+function mkPool(rows, extra) {
+  var p = { id: 'fx', closed: false, yearKind: 'yil', cols: COLS.slice(), rows: rows };
+  return Object.assign(p, extra || {});
+}
+function mkQ(list, extra) {
+  return Object.assign({ closed: false, yearKind: 'yil', share: { real: true, list: list } }, extra || {});
+}
+function byLabel(all) {
+  var m = {};
+  all.results.forEach(function (r) { m[r.row.label] = r; });
+  return m;
+}
+var BAND_ORDER = ['tam', 'cokyakin', 'yakin', 'uzak', 'zayif'];
+
+// 2. axesOf testleri (kapılar: pay >= 8 ölçülmüş satır ve >= %60 kapsam; karma >= 8 yıl+pay satırı)
+test('axesOf kapalı küme, açık küme ve kapsam kapısı', function () {
   var axIlce = engine.axesOf(ilceFx.question, ilceFx.pool);
   assert.strictEqual(axIlce.time, true);
   assert.strictEqual(axIlce.pop, true);
   assert.strictEqual(axIlce.axis, 'B');
+  assert.deepStrictEqual(axIlce.modes, ALL_MODES);
 
   var axTarayici = engine.axesOf(tarayiciFx.question, tarayiciFx.pool);
-  assert.strictEqual(axTarayici.time, true);
-  assert.strictEqual(axTarayici.pop, true);
+  assert.strictEqual(axTarayici.pop, true, '11/15 kapsam >= 0.6');
   assert.strictEqual(axTarayici.axis, 'B');
 
+  // 5000 satırlık havuzda 40 pay: kapsam < 0.6 -> pay modları yok, yalnız zaman
   var axOpen = engine.axesOf(openFx.question, openFx.pool);
   assert.strictEqual(axOpen.time, true);
-  assert.strictEqual(axOpen.pop, true);
-  assert.strictEqual(axOpen.axis, 'B');
+  assert.strictEqual(axOpen.pop, false);
+  assert.strictEqual(axOpen.axis, 'T');
+  assert.deepStrictEqual(axOpen.modes, ['eski', 'yeni']);
 
-  // Yıl oranı < %90 ise açık kümede zaman ekseni kapalı
   var qNoTime = Object.assign({}, tarayiciFx.question, { yearKind: null });
   var axNoTime = engine.axesOf(qNoTime, tarayiciFx.pool);
   assert.strictEqual(axNoTime.time, false);
   assert.strictEqual(axNoTime.pop, true);
   assert.strictEqual(axNoTime.axis, 'P');
+
+  // < 8 ölçülmüş satır -> pay yok; real === false liste kullanılmaz
+  var rows = [];
+  for (var i = 0; i < 10; i++) rows.push(['R' + i, [], 2000 + i, '', 0, 0]);
+  var few = engine.axesOf(mkQ([['R0', 5], ['R1', 4], ['R2', 3], ['R3', 2], ['R4', 1], ['R5', 1], ['R6', 1]]), mkPool(rows));
+  assert.strictEqual(few.pop, false);
+  var list8 = rows.slice(0, 8).map(function (r, k) { return [r[0], 10 - k]; });
+  assert.strictEqual(engine.axesOf(mkQ(list8), mkPool(rows)).pop, true);
+  assert.strictEqual(engine.axesOf(mkQ(list8, { share: { real: false, list: list8 } }), mkPool(rows)).pop, false);
+  // 99-101 toplam kontrolü kalktı: toplam 52 olan liste geçerli
+  assert.strictEqual(engine.axesOf(mkQ(list8), mkPool(rows)).combo, true);
+  // < 4 farklı yıl -> zaman yok
+  var flat = rows.map(function (r, k) { return [r[0], [], 2000 + (k % 3), '', 0, 0]; });
+  assert.strictEqual(engine.axesOf(mkQ(list8), mkPool(flat)).time, false);
 });
 
 // 3. Kapalı küme zaman puanlaması (eski/yeni + date eşitlik bozma)
 test('Kapalı küme zaman: eski/yeni ve ters kutup', function () {
-  var allEski = engine.scoreAllRows('eski', ilceFx.question, ilceFx.pool);
-  var has100 = allEski.results.some(function (r) { return r.points === 100; });
-  assert.strictEqual(has100, true, 'En az 1 satır 100 almalı');
-
-  // Adalar (1923) en eski -> 100
   var adalarRes = engine.scoreAnswer({ modeId: 'eski', question: ilceFx.question, pool: ilceFx.pool, rowIndex: 0 });
-  assert.strictEqual(adalarRes.points, 100);
-  assert.strictEqual(adalarRes.tierId, 'tam');
-
-  // 2008 ilçeleri (Arnavutköy, idx 1) en yeni -> eski modunda <= 30
+  assert.strictEqual(adalarRes.tierId, 'tam', 'Adalar (1923) en eski');
   var arnRes = engine.scoreAnswer({ modeId: 'eski', question: ilceFx.question, pool: ilceFx.pool, rowIndex: 1 });
   assert.ok(arnRes.points <= 30, 'Ters kutup <= 30 olmalı, gelen: ' + arnRes.points);
 
-  // Yeni modunda 2008 -> 100, Adalar (1923) -> <= 30
+  // YENİ: 2008 ilçeleri eşit; TAM_BY_MODE.yeni = 1 -> biri TAM, diğerleri ÇOK YAKIN
+  var allYeni = engine.scoreAllRows('yeni', ilceFx.question, ilceFx.pool);
+  var tams = allYeni.results.filter(function (r) { return r.tierId === 'tam'; });
+  assert.strictEqual(tams.length, 1);
+  assert.strictEqual(tams[0].row.year, 2008);
   var arnYeni = engine.scoreAnswer({ modeId: 'yeni', question: ilceFx.question, pool: ilceFx.pool, rowIndex: 1 });
-  assert.strictEqual(arnYeni.points, 100);
+  assert.ok(arnYeni.points >= 70);
   var adalarYeni = engine.scoreAnswer({ modeId: 'yeni', question: ilceFx.question, pool: ilceFx.pool, rowIndex: 0 });
   assert.ok(adalarYeni.points <= 30);
 });
@@ -102,27 +132,21 @@ test('Kapalı küme zaman: aynı yıl eşitlik ve date (YYYY-MM) ayrımı', func
   var rC = engine.scoreAnswer({ modeId: 'eski', question: q, pool: tiePool, rowIndex: 2 });
   var rD = engine.scoreAnswer({ modeId: 'eski', question: q, pool: tiePool, rowIndex: 3 });
   assert.strictEqual(rC.player.rankT, rD.player.rankT, 'Aynı yıl ve datesiz eşit sıra almalı');
+  assert.strictEqual(rC.tierId, rD.tierId, 'Aynı yıl aynı katman');
 });
 
 // 4. Açık küme zaman puanlaması + yılsız satır
 test('Açık küme zaman puanlaması ve yılsız satır 10 puan', function () {
-  // WorldWideWeb (1990) -> eski modunda 100
   var www = engine.scoreAnswer({ modeId: 'eski', question: tarayiciFx.question, pool: tarayiciFx.pool, rowIndex: 0 });
   assert.strictEqual(www.points, 100);
-
-  // Vivaldi / Brave (2016) -> yeni modunda 100, eski modunda <= 30
   var braveYeni = engine.scoreAnswer({ modeId: 'yeni', question: tarayiciFx.question, pool: tarayiciFx.pool, rowIndex: 14 });
-  assert.ok(braveYeni.points >= 70); // yeni kural: YENİ modunda 1 TAM, eşit yılda diğeri ÇOK YAKIN
+  assert.ok(braveYeni.points >= 70);
   var braveEski = engine.scoreAnswer({ modeId: 'eski', question: tarayiciFx.question, pool: tarayiciFx.pool, rowIndex: 14 });
   assert.ok(braveEski.points <= 30);
 
-  // Yılsız satır açık havuzda 10 puan + noYear: true
   var noYearIdx = -1;
   for (var i = 0; i < openFx.pool.rows.length; i++) {
-    if (openFx.pool.rows[i][2] === null) {
-      noYearIdx = i;
-      break;
-    }
+    if (openFx.pool.rows[i][2] === null) { noYearIdx = i; break; }
   }
   assert.ok(noYearIdx >= 0);
   var nyRes = engine.scoreAnswer({ modeId: 'eski', question: openFx.question, pool: openFx.pool, rowIndex: noYearIdx });
@@ -130,77 +154,218 @@ test('Açık küme zaman puanlaması ve yılsız satır 10 puan', function () {
   assert.strictEqual(nyRes.noYear, true);
 });
 
-// 5. YAYGIN & NADİR puanlaması (KARAR 9 dahil)
-test('YAYGIN ve NADİR (pay listesi dışı = 100 TAM PUAN)', function () {
-  // Tarayıcı: Chrome (30.0) yaygın 100, nadir 10
+// 5. YAYGIN & NADİR: pay listesi dışı satır sabit katman (YAYGIN ZAYIF, NADİR YAKIN), sıralanmaz
+test('YAYGIN ve NADİR: ölçülmemiş satır YAYGIN ZAYIF, NADİR YAKIN', function () {
   var chromeIdx = 11;
   var chYaygin = engine.scoreAnswer({ modeId: 'yaygin', question: tarayiciFx.question, pool: tarayiciFx.pool, rowIndex: chromeIdx });
   assert.strictEqual(chYaygin.points, 100);
   var chNadir = engine.scoreAnswer({ modeId: 'nadir', question: tarayiciFx.question, pool: tarayiciFx.pool, rowIndex: chromeIdx });
   assert.strictEqual(chNadir.points, 10);
 
-  // WorldWideWeb (idx 0) pay listesinde YOK -> YAYGIN'da 10, NADİR'de 100 (KARAR 9!)
   var wwwYaygin = engine.scoreAnswer({ modeId: 'yaygin', question: tarayiciFx.question, pool: tarayiciFx.pool, rowIndex: 0 });
-  assert.strictEqual(wwwYaygin.points, 10);
+  assert.strictEqual(wwwYaygin.tierId, 'zayif');
   var wwwNadir = engine.scoreAnswer({ modeId: 'nadir', question: tarayiciFx.question, pool: tarayiciFx.pool, rowIndex: 0 });
-  assert.ok(wwwNadir.points >= 70); // KARAR 9 kalktı: NADİR'de en çok 2 TAM
+  assert.strictEqual(wwwNadir.tierId, 'yakin');
+  var wwwDot = wwwNadir.dots[0];
+  assert.strictEqual(wwwDot.rank, null, 'sabit katmanlı satırın sırası yok');
 
-  // İlçeler: Çatalca (0.3 <= 0.5) -> nadir 100
-  var catalcaIdx = 14;
-  var catNadir = engine.scoreAnswer({ modeId: 'nadir', question: ilceFx.question, pool: ilceFx.pool, rowIndex: catalcaIdx });
+  var catNadir = engine.scoreAnswer({ modeId: 'nadir', question: ilceFx.question, pool: ilceFx.pool, rowIndex: 14 });
   assert.ok(catNadir.points >= 50);
 });
 
-// 6. Karma modlar (klasik, gundem, antika, kesif)
-test('Karma modlarda her alt mod için >=1 satır 100 ve Dmin tutarlılığı', function () {
-  var karmaModes = ['klasik', 'gundem', 'antika', 'kesif'];
-  for (var m = 0; m < karmaModes.length; m++) {
-    var modeId = karmaModes[m];
-    var all = engine.scoreAllRows(modeId, tarayiciFx.question, tarayiciFx.pool);
-    var count100 = all.results.filter(function (r) { return r.points === 100; }).length;
-    var hasLow = all.results.some(function (r) { return r.points <= 30; });
-    assert.ok(count100 >= 1, modeId + ' için en az 1 satır 100 almalı');
-    assert.strictEqual(hasLow, true, modeId + ' için düşük puanlı satır olmalı');
-  }
-});
-
-// 6b. W3: pv (sl) = ikincil anahtar; pv 0 eski/pay-dışı satır klasikte TAM olmaz
-test('Klasik: pv 0 pay-dışı eski satır, bilinen satır varken TAM almaz', function () {
-  var pool = JSON.parse(JSON.stringify(tarayiciFx.pool));
-  var cols = pool.cols, slI = cols.indexOf('sl');
-  var www = pool.rows[0]; // WorldWideWeb 1990, pay listesinde yok
-  assert.strictEqual(www[0], 'WorldWideWeb');
-  www[slI] = 0;
-  var all = engine.scoreAllRows('klasik', tarayiciFx.question, pool);
-  var r0 = all.results[0];
-  assert.notStrictEqual(r0.tierId, 'tam', 'pv 0 satır TAM olmamalı');
-  assert.ok(all.results.some(function (r) { return r.tierId === 'tam'; }), 'bir TAM satır olmalı');
-  // pay-dışı satırlar arasında yüksek pv, düşük pv'den iyi (veya eşit) puan alır
-  var lynx = pool.rows[1], lynxSl0 = lynx[slI];
-  lynx[slI] = 99;
-  var all2 = engine.scoreAllRows('klasik', tarayiciFx.question, pool);
-  assert.ok(all2.results[1].points >= all2.results[0].points, 'yüksek pv >= düşük pv');
-  lynx[slI] = lynxSl0;
-});
-
-// 6c. Karma yuzdelik puan: en iyi 100, en kotu 0, arasi dogrusal tam sayi
-test('Tüm modlar: en çok 3 TAM, kalan 4 dilim, puan kademeli, D ile azalan', function () {
-  var modes = ['yaygin', 'nadir', 'klasik', 'gundem', 'antika', 'kesif'];
+// 6. Tüm modlar: TAM sayısı = TAM_BY_MODE, kalan 4 dilim, S sırayla azalan, eşitler bölünmez
+test('Tüm modlar: TAM = TAM_BY_MODE, S sırayla monoton, eşit S aynı katman', function () {
   var fxs = [tarayiciFx, ilceFx];
   for (var f = 0; f < fxs.length; f++) {
-    for (var m = 0; m < modes.length; m++) {
-      var all = engine.scoreAllRows(modes[m], fxs[f].question, fxs[f].pool, true);
+    for (var m = 0; m < ALL_MODES.length; m++) {
+      var modeId = ALL_MODES[m];
+      var all = engine.scoreAllRows(modeId, fxs[f].question, fxs[f].pool);
+      var cert = all.results.filter(function (r) { return !r.pinned; });
       var tam = all.results.filter(function (r) { return r.tierId === 'tam'; }).length;
-      var want = { yaygin: 1, nadir: 2 }[modes[m]] || 3;
-      assert.ok(tam === Math.min(want, all.results.length), 'TAM sayısı ' + modes[m]);
+      assert.strictEqual(tam, Math.min(TAM_BY_MODE[modeId], cert.length), 'TAM sayısı ' + modeId);
       assert.ok(all.results.every(function (r) { return [100, 70, 50, 30, 10].indexOf(r.points) >= 0; }));
-      if (all.kind === 'combo') {
-        for (var i = 0; i < all.results.length; i++) for (var j = 0; j < all.results.length; j++) {
-          if (all.results[i].D < all.results[j].D - 1e-12) assert.ok(all.results[i].points >= all.results[j].points);
+      for (var i = 0; i < cert.length; i++) {
+        for (var j = 0; j < cert.length; j++) {
+          var a = cert[i], b = cert[j];
+          if (a.S > b.S + 1e-9) {
+            assert.ok(a.rankAll <= b.rankAll, modeId + ' S yüksek olan önde');
+            assert.ok(BAND_ORDER.indexOf(a.tierId) <= BAND_ORDER.indexOf(b.tierId), modeId + ' katman monoton');
+          }
+          if (Math.abs(a.S - b.S) <= 1e-9 && a.tierId !== 'tam' && b.tierId !== 'tam') {
+            assert.strictEqual(a.tierId, b.tierId, modeId + ' eşit S farklı katmana düştü: ' + a.row.label + '/' + b.row.label);
+          }
         }
       }
     }
   }
+});
+
+// 6b. Karma: pay-dışı satır sabit ZAYIF (klasik/gundem) / UZAK (antika/kesif), TAM olmaz
+test('Karma: ölçülmemiş satır sabitlenir, TAM olmaz', function () {
+  var pins = { klasik: 'zayif', gundem: 'zayif', antika: 'uzak', kesif: 'uzak' };
+  Object.keys(pins).forEach(function (modeId) {
+    var all = engine.scoreAllRows(modeId, tarayiciFx.question, tarayiciFx.pool);
+    var www = all.results[0];
+    assert.strictEqual(www.row.label, 'WorldWideWeb');
+    assert.strictEqual(www.pinned, true);
+    assert.strictEqual(www.tierId, pins[modeId], modeId);
+    assert.strictEqual(www.rankAll, null);
+  });
+});
+
+// 6c. Sabit satırlar dilim tüketmez: aynı soruya ölçülmemiş satır eklemek kesin satırların katmanını değiştirmez
+test('Sabit (veri yok) satırlar dilim tüketmez', function () {
+  var rows = [], list = [];
+  for (var i = 0; i < 12; i++) { rows.push(['K' + i, [], 1990 + 2 * i, '', 0, 0]); list.push(['K' + i, 60 / (i + 1)]); }
+  var base = mkPool(rows);
+  var more = mkPool(rows.concat([['U1', [], null, '', 50, 0], ['U2', [], null, '', 0, 0], ['U3', [], null, '', 0, 0]]));
+  ALL_MODES.forEach(function (modeId) {
+    var a = byLabel(engine.scoreAllRows(modeId, mkQ(list), base));
+    var b = byLabel(engine.scoreAllRows(modeId, mkQ(list), more));
+    for (var k = 0; k < 12; k++) {
+      var lbl = 'K' + k;
+      assert.strictEqual(b[lbl].tierId, a[lbl].tierId, modeId + ' ' + lbl);
+    }
+    ['U1', 'U2', 'U3'].forEach(function (u) { assert.notStrictEqual(b[u].tierId, 'tam'); assert.strictEqual(b[u].pinned, true); });
+  });
+});
+
+// 7a. Yapay zeka GÜNDEM (ölçülmüş: ChatGPT 61.03, Gemini 12.73, Claude 2.49, Copilot 2.39, Perplexity 1.37)
+test('GÜNDEM yapay zeka: ChatGPT > Gemini > Claude, ölçülmemiş satır TAM değil', function () {
+  var rows = [
+    ['ChatGPT', [], 2022, '', 90, 0], ['Gemini', [], 2023, '', 70, 0], ['Claude', [], 2023, '', 50, 0],
+    ['Copilot', [], 2021, '', 50, 0], ['Perplexity', [], 2022, '', 40, 0], ['Siri', [], 2011, '', 60, 0],
+    ['Alexa', [], 2014, '', 50, 0], ['Google Asistan', [], 2016, '', 50, 0], ['Midjourney', [], 2022, '', 50, 0],
+    ['DeepSeek', [], 2023, '', 50, 0], ['Grok', [], 2023, '', 40, 0], ['Sora', [], 2024, '', 40, 0],
+    ['DALL-E', [], 2021, '', 40, 0], ['Stable Diffusion', [], 2022, '', 30, 0], ['Llama', [], 2023, '', 30, 0],
+    ['Mistral', [], 2023, '', 20, 0], ['Cursor', [], 2023, '', 20, 0], ['Character.AI', [], 2022, '', 20, 0]
+  ];
+  var q = mkQ([['ChatGPT', 61.03], ['Gemini', 12.73], ['Claude', 2.49], ['Copilot', 2.39], ['Perplexity', 1.37]]);
+  var all = engine.scoreAllRows('gundem', q, mkPool(rows));
+  var m = byLabel(all);
+  assert.strictEqual(m.ChatGPT.rankAll, 1);
+  assert.strictEqual(m.Gemini.rankAll, 2);
+  assert.strictEqual(m.Claude.rankAll, 3);
+  assert.strictEqual(m.ChatGPT.tierId, 'tam');
+  assert.strictEqual(m.Claude.tierId, 'tam');
+  assert.strictEqual(m.Copilot.tierId, 'cokyakin');
+  ['DeepSeek', 'Midjourney', 'Sora', 'Grok'].forEach(function (l) { assert.strictEqual(m[l].tierId, 'zayif', l); });
+  assert.strictEqual(all.timeStats.tau, 13);
+  // eski motor: Gemini ChatGPT'den iyiydi; artık değil
+  assert.ok(m.ChatGPT.S > m.Gemini.S + 0.1);
+});
+
+// 7b. Yoğun yıllar (tümü 2 yıl içinde): ortak karmalarda sıra = YAYGIN sırası
+test('Yoğun yıllar: klasik/gundem sırası YAYGIN sırasıyla aynı', function () {
+  var rows = [], list = [], shares = [50, 20, 8, 3, 1.2, 0.5, 0.2, 0.08];
+  for (var i = 0; i < shares.length; i++) {
+    rows.push(['D' + i, [], 2020 + ((i * 7) % 3), '', 0, 0]);
+    list.push(['D' + i, shares[i]]);
+  }
+  var q = mkQ(list);
+  var yay = byLabel(engine.scoreAllRows('yaygin', q, mkPool(rows)));
+  ['klasik', 'gundem'].forEach(function (modeId) {
+    var c = byLabel(engine.scoreAllRows(modeId, q, mkPool(rows)));
+    for (var k = 0; k < shares.length; k++) assert.strictEqual(c['D' + k].rankAll, yay['D' + k].rankAll, modeId + ' D' + k);
+  });
+});
+
+// 7c. Pareto: her iki eksende kesin üstün satır asla geride değil (rastgele havuzlar)
+test('Pareto: iki eksende üstün satır karma modda geride kalmaz', function () {
+  var seed = 12345;
+  function rnd() { seed = (seed * 1103515245 + 12345) & 0x7fffffff; return seed / 0x7fffffff; }
+  var dirs = { klasik: ['yaygin', 'eski'], gundem: ['yaygin', 'yeni'], antika: ['nadir', 'eski'], kesif: ['nadir', 'yeni'] };
+  for (var t = 0; t < 40; t++) {
+    var rows = [], list = [], n = 8 + Math.floor(rnd() * 20);
+    for (var i = 0; i < n; i++) {
+      rows.push(['P' + i, [], 1900 + Math.floor(rnd() * 120), '', 0, 0]);
+      list.push(['P' + i, Math.round((0.1 + rnd() * 40) * 100) / 100]);
+    }
+    var q = mkQ(list), pool = mkPool(rows);
+    Object.keys(dirs).forEach(function (modeId) {
+      var res = engine.scoreAllRows(modeId, q, pool).results;
+      for (var a = 0; a < n; a++) {
+        for (var b = 0; b < n; b++) {
+          var sa = list[a][1], sb = list[b][1], ya = rows[a][2], yb = rows[b][2];
+          var popBetter = dirs[modeId][0] === 'yaygin' ? sa > sb : sa < sb;
+          var timeBetter = dirs[modeId][1] === 'eski' ? ya < yb : ya > yb;
+          if (popBetter && timeBetter) {
+            assert.ok(res[a].rankAll <= res[b].rankAll, modeId + ' Pareto ihlali');
+            assert.ok(BAND_ORDER.indexOf(res[a].tierId) <= BAND_ORDER.indexOf(res[b].tierId), modeId + ' katman Pareto ihlali');
+          }
+        }
+      }
+    });
+  }
+});
+
+// 7d. τ tabanı: 2020–2023 yılları -> τ = 10
+test('Zaman ölçeği τ en az 10 yıl', function () {
+  var rows = [['A', [], 2020, '', 0, 0], ['B', [], 2021, '', 0, 0], ['C', [], 2022, '', 0, 0], ['D', [], 2023, '', 0, 0]];
+  var all = engine.scoreAllRows('yeni', mkQ([]), mkPool(rows));
+  assert.strictEqual(all.timeStats.tau, 10);
+  var all2 = engine.scoreAllRows('gundem', mkQ([['A', 3], ['B', 2], ['C', 1], ['D', 1]]), mkPool(rows));
+  assert.strictEqual(all2.timeStats.tau, 10);
+});
+
+// 7e. TAM sayısı mod başına (yaygın 1, nadir 2, eski/yeni 1, karma 3)
+test('TAM sayısı mod başına TAM_BY_MODE', function () {
+  assert.deepStrictEqual(TAM_BY_MODE, { yaygin: 1, nadir: 2, eski: 1, yeni: 1, klasik: 3, gundem: 3, antika: 3, kesif: 3 });
+  var rows = [], list = [];
+  for (var i = 0; i < 20; i++) { rows.push(['T' + i, [], 1950 + 3 * i, '', 0, 0]); list.push(['T' + i, 1 + ((i * 7) % 20)]); }
+  ALL_MODES.forEach(function (modeId) {
+    var all = engine.scoreAllRows(modeId, mkQ(list), mkPool(rows));
+    var tam = all.results.filter(function (r) { return r.tierId === 'tam'; }).length;
+    assert.strictEqual(tam, TAM_BY_MODE[modeId], modeId);
+    // kalan 17-19 satır 4 dilime: her dilim dolu
+    ['cokyakin', 'yakin', 'uzak', 'zayif'].forEach(function (b) {
+      assert.ok(all.results.some(function (r) { return r.tierId === b; }), modeId + ' boş dilim ' + b);
+    });
+  });
+});
+
+// 7f. Çok yıllı cevaplar (years sütunu): ESKİ en küçük yıl, YENİ asOf'u aşmayan en büyük yıl
+test('Çok yıllı cevap: Olimpiyat Paris YENİ 2024 TAM, ESKİ Atina 1896 TAM', function () {
+  var pool = {
+    id: 'fx_oli', closed: false, yearKind: 'ev-sahipligi',
+    cols: ['label', 'aliases', 'year', 'src', 'sl', 'f', 'years'],
+    rows: [
+      ['Atina', [], 1896, '', 50, 0, [1896, 2004]],
+      ['Paris', [], 1900, '', 60, 0, [1900, 1924, 2024]],
+      ['Londra', [], 1908, '', 60, 0, [1908, 1948, 2012]],
+      ['Tokyo', [], 1964, '', 50, 0, [1964, 2020]],
+      ['Los Angeles', [], 1932, '', 40, 0, [1932, 1984, 2028]],
+      ['Rio de Janeiro', [], 2016, '', 30, 0],
+      ['Pekin', [], 2008, '', 30, 0],
+      ['Roma', [], 1960, '', 30, 0]
+    ]
+  };
+  var q = { closed: false, yearKind: 'ev-sahipligi', asOf: '2026-11' };
+  var yeni = engine.scoreAllRows('yeni', q, pool);
+  var tamY = yeni.results.filter(function (r) { return r.tierId === 'tam'; });
+  assert.strictEqual(tamY.length, 1);
+  assert.strictEqual(tamY[0].row.label, 'Paris');
+  assert.strictEqual(tamY[0].year, 2024);
+  assert.strictEqual(byLabel(yeni)['Los Angeles'].year, 1984, '2028 asOf sonrası, sayılmaz');
+  var eski = engine.scoreAllRows('eski', q, pool);
+  var tamE = eski.results.filter(function (r) { return r.tierId === 'tam'; });
+  assert.strictEqual(tamE[0].row.label, 'Atina');
+  assert.strictEqual(byLabel(eski).Paris.year, 1900);
+  var ans = engine.scoreAnswer({ modeId: 'yeni', question: q, pool: pool, rowIndex: 1 });
+  assert.strictEqual(ans.player.year, 2024);
+  assert.strictEqual(ans.dots[1].year, 2024);
+  assert.strictEqual(ans.dots[1].rank, 1);
+  assert.strictEqual(engine.scoreAnswer({ modeId: 'eski', question: q, pool: pool, rowIndex: 1 }).dots[1].year, 1900);
+  // gerçek havuz (veri ajanı years sütunu ekledi)
+  require('../data/pool/olimpiyat_sehri.js');
+  require('../data/q_demo.js');
+  var rq = globalThis.PUSULLA_QUESTIONS.filter(function (x) { return x.id === 'olimpiyat_sehri_01'; })[0];
+  var rp = globalThis.PUSULLA_POOLS[rq.pool];
+  var ry = engine.scoreAllRows('yeni', rq, rp).results.filter(function (r) { return r.tierId === 'tam'; })[0];
+  assert.strictEqual(ry.row.label, 'Paris');
+  assert.strictEqual(ry.year, 2024);
+  var re = engine.scoreAllRows('eski', rq, rp).results.filter(function (r) { return r.tierId === 'tam'; })[0];
+  assert.strictEqual(re.row.label, 'Atina');
 });
 
 // 7. PAS ve SÜRE DOLDU
@@ -214,30 +379,16 @@ test('PAS ve SÜRE DOLDU 0 puan', function () {
   assert.strictEqual(sure.tierId, 'sure');
 });
 
-// 8. Karma popülerlik ekseni: pay değerine göre (havuz sırası değil). havayolu_01 klasik:
-// THY (pay %26.9) TAM olmalı; British Airways (%4.6) THY'den iyi olmamalı.
-test('Karma klasik havayolu_01: THY tam, BA THY den iyi değil', function () {
-  require('../data/q_demo.js');
-  require('../data/pool/havayolu.js');
-  var q = globalThis.PUSULLA_QUESTIONS.filter(function (x) { return x.id === 'havayolu_01'; })[0];
-  var pool = globalThis.PUSULLA_POOLS.havayolu;
-  var all = engine.scoreAllRows('klasik', q, pool);
-  var byLabel = {};
-  all.results.forEach(function (r) { byLabel[r.row.label] = r; });
-  assert.strictEqual(byLabel['Türk Hava Yolları'].tierId, 'tam');
-  assert.ok(byLabel['British Airways'].points <= byLabel['Türk Hava Yolları'].points, 'BA THY den iyi olmamalı');
-  assert.notStrictEqual(byLabel['British Airways'].tierId, 'tam');
-});
-
-// 9. Kenar durumlar: tek satırlık / eşit paylı pay listesi NaN üretmemeli
+// 9. Kenar durumlar: tek satırlık / eşit paylı pay listesi NaN üretmemeli (smax == smin -> g = 1)
 test('Karma popülerlik: tek pay ve eşit paylar NaN üretmez', function () {
-  var q1 = { closed: false, share: { list: [['A', 5]] } };
+  var q1 = { closed: false, share: { real: true, list: [['A', 5]] } };
   var pool1 = { id: 'p', rows: [['A', [], 1990, '', 0, 0], ['B', [], 1980, '', 0, 0]], cols: ['label', 'aliases', 'year', 'src', 'sl', 'f'] };
   var a = engine.scoreAllRows('klasik', q1, pool1);
-  a.results.forEach(function (r) { assert.ok(!isNaN(r.D), 'D sayı olmalı'); });
-  var q2 = { closed: false, share: { list: [['A', 5], ['B', 5]] } };
+  a.results.forEach(function (r) { assert.ok(isFinite(r.S), 'S sonlu olmalı'); });
+  assert.strictEqual(a.results[0].tierId, 'tam');
+  var q2 = { closed: false, share: { real: true, list: [['A', 5], ['B', 5]] } };
   var b = engine.scoreAllRows('antika', q2, pool1);
-  b.results.forEach(function (r) { assert.ok(!isNaN(r.D) && isFinite(r.D), 'D sonlu olmalı'); });
+  b.results.forEach(function (r) { assert.ok(isFinite(r.S), 'S sonlu olmalı'); });
 });
 
 console.log('score_test.js: ' + passed + '/' + total + ' test geçti.');

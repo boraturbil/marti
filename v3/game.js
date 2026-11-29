@@ -289,8 +289,9 @@
         try {
           var pool = typeof q.pool === 'string' ? getRawPool(q.pool) : q.pool;
           var axInfo = P.engine.axesOf(q, pool);
-          if (axInfo && axInfo.axis) {
-            q.axis = axInfo.axis;
+          if (axInfo) {
+            // 'N' = hiçbir moda uygun değil (pay kapsamı ve yıl verisi yetersiz): günlük rotaya girmez
+            q.axis = axInfo.axis || 'N';
             q.hasTime = Boolean(axInfo.time);
             q.hasPop = Boolean(axInfo.pop);
           }
@@ -675,6 +676,14 @@
   }
 
   function isEligibleForMode(q, modeId) {
+    // Puanlama v2: mod uygunluğu engine.axesOf().modes listesinden (pay kapsamı / karma kapıları)
+    if (P.engine && typeof P.engine.axesOf === 'function') {
+      try {
+        var axPool = typeof q.pool === 'string' ? getRawPool(q.pool) : q.pool;
+        var axRes = P.engine.axesOf(q, axPool);
+        if (axRes && Array.isArray(axRes.modes)) return axRes.modes.indexOf(modeId) >= 0;
+      } catch (e) { /* fallback */ }
+    }
     var ax = getAxesOf(q);
     if (modeId === 'yaygin' || modeId === 'nadir') return ax === 'P' || ax === 'B';
     if (modeId === 'eski' || modeId === 'yeni') return ax === 'T' || ax === 'B';
@@ -711,7 +720,7 @@
     for (var i = 0; i < all.length; i++) {
       if (isEligibleForMode(all[i], modeId)) eligible.push(all[i]);
     }
-    if (eligible.length < count) eligible = all.slice();
+    if (!eligible.length) eligible = all.slice();
 
     var fresh = [];
     var fallback = [];
@@ -823,8 +832,7 @@
           question: q,
           pool: rawPool || items,
           rowIndex: item && typeof item._rowIndex === 'number' ? item._rowIndex : -1,
-          row: item,
-          percent: false // tüm modlar sabit katman puanı: 100, 70, 50, 30, 10
+          row: item
         });
         if (eRes && typeof eRes.points === 'number') {
           return eRes;
