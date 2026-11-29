@@ -7,6 +7,7 @@
   sources: ["manual"],
   license: [],
   cols: ["label","aliases","year","src","sl","f"],
+  modesOff: ["eski","yeni","klasik","gundem","antika","kesif"],
   rows: [
     ["taş bıçak",["bıçak","kesici taş alet"],-5000,"m",0,7],
     ["ateş yakma",["ateş","ocak"],-5000,"m",0,7],

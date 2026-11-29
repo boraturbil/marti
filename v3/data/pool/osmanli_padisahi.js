@@ -6,13 +6,13 @@
   yearKind: "tahta-cikis",
   sources: ["wikidata","manual"],
   license: ["CC0"],
-  cols: ["label","aliases","year","src","sl","f"],
+  cols: ["label","aliases","year","src","sl","f","years"],
   rows: [
     ["Osman Gazi",["I. Osman","Osman Bey","Otman Bey"],1299,"Q83100",103,4],
     ["I. Murad",[],1362,"Q96261",77,4],
     ["I. Ahmed",[],1603,"Q114749",74,4],
     ["I. Bayezid",["Yıldırım Beyazıt","Bayezid I","Beyazıd I","I. Bayazit","I. Bayezit","I. Beyazıt","Sultan Yıldırım Bayezit","Yıldırım Bayezid","Yıldırım Bayezit","Yıldırım Beyazid"],1389,"Q128358",85,4],
-    ["II. Murat",["II. Murad","Murad II.","Murat II","Sultan II. Murat"],1421,"Q131394",81,5],
+    ["II. Murat",["II. Murad","Murad II.","Murat II","Sultan II. Murat"],1421,"Q131394",81,5,[1421,1446]],
     ["Orhan",["I. Orhan","Orhan Bey","Orhan Gâzi","Sultan Orhan"],1326,"Q133168",85,4],
     ["II. Abdülhamid",["II. Abdulhamit","İkinci Abdülhamid","İkinci Abdülhamit","Abdülhamid"],1876,"Q134817",104,4],
     ["V. Mehmed",["Mehmed V","Mehmet Reşat","Mehmet V. Reşad","Sultan Mehmet Reşat","Sultan Reşad","Sultan Reşat","V. Mehmed Reşad","V. Mehmet","V. Mehmet Reşat","Beşinci Mehmet","Mehmed Reşad"],1909,"Q151494",73,4],
@@ -31,7 +31,7 @@
     ["IV. Murad",["Dördüncü Murat","IV Murat","Murad IV","Sultan 4. Murat","Sultan Dördüncü Murat"],1623,"Q174762",75,4],
     ["Abdülmecid",["Abdulmecit","I. Abdülmecid","I. Abdülmecit","Sultan Abdülmecid","Sultan Abdülmecit","Sultan Birinci ABDÜLMECİD"],1839,"Q174772",74,4],
     ["II. Mahmud",["Ii. mahmut","İkinci Mahmud","İkinci Mahmut","Mahmud II","Mahmut II.","Sultan II. Mahmud","Sultan II. Mahmut"],1808,"Q174791",79,4],
-    ["I. Mustafa",["Birinci Mustafa","Sultan Birinci Mustafa"],1617,"Q174798",72,5],
+    ["I. Mustafa",["Birinci Mustafa","Sultan Birinci Mustafa"],1617,"Q174798",72,5,[1617,1622]],
     ["III. Ahmed",["Ahmed III","III. Ahmet","Üçüncü Ahmet"],1703,"Q199482",72,4],
     ["I. Mahmud",["Birinci Mahmut","I. Mahmut","Sultan Mahmut"],1730,"Q199481",69,4],
     ["III. Mustafa",["Üçüncü Mustafa"],1757,"Q199484",69,4],
@@ -43,6 +43,6 @@
     ["IV. Mustafa",["Dördüncü Mustafa"],1807,"Q199830",65,4],
     ["I. Selim",["Sultan Selim","Yavuz Sultan Selim","Şehzade Selim","Selim I","Yavuz"],1512,"Q494660",90,4],
     ["Kanuni Sultan Süleyman",["Kanuni","Sultan Süleyman","Birinci Süleyman","Muhibbi","I. Süleyman"],1520,"Q8474",154,4],
-    ["II. Mehmed",["FSM","Fatih Sultan Mehmet","Fatih Sultan Mehmed","II. Mehmet","Avni","Fatih Sultan Muhammed","Gazi Hünkâr","İkinci Mehmet","Mehmed II","Mehmet Sani","Mehmet Thani","Muhammed bin Murad","Muhammed Sani","Muhammed Thani","Fatih"],1444,"Q34503",122,5]
+    ["II. Mehmed",["FSM","Fatih Sultan Mehmet","Fatih Sultan Mehmed","II. Mehmet","Avni","Fatih Sultan Muhammed","Gazi Hünkâr","İkinci Mehmet","Mehmed II","Mehmet Sani","Mehmet Thani","Muhammed bin Murad","Muhammed Sani","Muhammed Thani","Fatih"],1444,"Q34503",122,5,[1444,1451]]
   ]
 }; })(typeof window!=='undefined'?window:globalThis);

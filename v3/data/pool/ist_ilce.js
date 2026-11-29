@@ -7,6 +7,7 @@
   sources: ["wikidata","manual"],
   license: ["CC0"],
   cols: ["label","aliases","year","src","sl","f"],
+  modesOff: ["eski","yeni","klasik","gundem","antika","kesif"],
   rows: [
     ["Zeytinburnu",[],1957,"Q197095",37,4],
     ["Beyoğlu",[],1926,"Q217411",58,4],

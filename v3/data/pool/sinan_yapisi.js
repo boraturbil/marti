@@ -20,7 +20,6 @@
     ["Karagöz Bey Camii",[],1557,"Q1729060",25,4],
     ["Cuma Han Camii",["Han Camii"],1564,"Q2390721",25,4],
     ["Sinan Paşa Camii",["Sinan Paşa Camisi"],1554,"Q1572395",23,4],
-    ["Aksungur Camii",["Aksungur Cami"],1347,"Q622784",22,5],
     ["Kılıç Ali Paşa Camii",[],1578,"Q862848",21,4],
     ["Zal Mahmud Paşa Camii",[],1590,"Q1572457",20,4],
     ["Haseki Külliyesi",[],1538,"Q19363506",19,4],

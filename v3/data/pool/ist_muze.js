@@ -7,6 +7,7 @@
   sources: ["wikidata","manual"],
   license: ["CC0"],
   cols: ["label","aliases","year","src","sl","f"],
+  modesOff: ["eski","yeni","klasik","gundem","antika","kesif"],
   rows: [
     ["Ayasofya",["Aya Sofya","Ayasofya Bazilikası","Ayasofya Camii","Ayasofya Katedrali","Ayasofya Kilisesi","Ayasofya Müzesi","Ayasofya-i Kebir Camii","Azize Sofya Kilisesi","Büyük Ayasofya Camii","Kalın Minareler","Kutsal Bilgelik Kilisesi"],532,"Q12506",152,5],
     ["Topkapı Sarayı",["Saray-ı Cedide-i Amire","Saray-ı Hümayun","Topkapı Müzesi","Topkapı Sarayı Müzesi"],1460,"Q170495",79,4],

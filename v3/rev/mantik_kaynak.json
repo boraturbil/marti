@@ -1,0 +1,728 @@
+[
+  {
+    "pool": "dk_sampiyon",
+    "label": "Uruguay",
+    "change": "set years=[1930,1950]",
+    "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+  },
+  {
+    "pool": "dk_sampiyon",
+    "label": "İtalya",
+    "change": "set years=[1934,1938,1982,2006]",
+    "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+  },
+  {
+    "pool": "dk_sampiyon",
+    "label": "Almanya",
+    "change": "set years=[1954,1974,1990,2014]",
+    "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+  },
+  {
+    "pool": "dk_sampiyon",
+    "label": "Brezilya",
+    "change": "set years=[1958,1962,1970,1994,2002]",
+    "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+  },
+  {
+    "pool": "dk_sampiyon",
+    "label": "İngiltere",
+    "change": "set years=[1966]",
+    "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+  },
+  {
+    "pool": "dk_sampiyon",
+    "label": "Arjantin",
+    "change": "set years=[1978,1986,2022]",
+    "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+  },
+  {
+    "pool": "dk_sampiyon",
+    "label": "Fransa",
+    "change": "set years=[1998,2018]",
+    "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+  },
+  {
+    "pool": "dk_sampiyon",
+    "label": "İspanya",
+    "change": "set years=[2010,2026]",
+    "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+  },
+  {
+    "pool": "super_lig",
+    "label": "Antalyaspor",
+    "change": "removed relegated club (2025-26 -> 2026-27)",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_S%C3%BCper_Lig"
+  },
+  {
+    "pool": "super_lig",
+    "label": "Kayserispor",
+    "change": "removed relegated club (2025-26 -> 2026-27)",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_S%C3%BCper_Lig"
+  },
+  {
+    "pool": "super_lig",
+    "label": "Fatih Karagümrük",
+    "change": "removed relegated club (2025-26 -> 2026-27)",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_S%C3%BCper_Lig"
+  },
+  {
+    "pool": "super_lig",
+    "label": "İstanbul Başakşehir",
+    "change": "fixed founding year 2014 -> 1990 (founded as İstanbul BB Spor)",
+    "url": "https://en.wikipedia.org/wiki/%C4%B0stanbul_Ba%C5%9Fak%C5%9Fehir_F.K."
+  },
+  {
+    "pool": "super_lig",
+    "label": "Erzurumspor",
+    "change": "added 2026-27 promoted club (year 2005)",
+    "url": "https://en.wikipedia.org/wiki/Erzurumspor_F.K."
+  },
+  {
+    "pool": "super_lig",
+    "label": "Amedspor",
+    "change": "added 2026-27 promoted club (year 1972)",
+    "url": "https://en.wikipedia.org/wiki/Amed_S.K."
+  },
+  {
+    "pool": "super_lig",
+    "label": "Çorum FK",
+    "change": "added 2026-27 promoted club (year 1997)",
+    "url": "https://en.wikipedia.org/wiki/%C3%87orum_F.K."
+  },
+  {
+    "pool": "super_lig",
+    "label": "*",
+    "change": "added modesOff=[\"eski\",\"yeni\",\"klasik\",\"gundem\",\"antika\",\"kesif\"]",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_S%C3%BCper_Lig"
+  },
+  {
+    "pool": "osmanli_padisahi",
+    "label": "II. Murat",
+    "change": "set years=[1421,1446]",
+    "url": "https://en.wikipedia.org/wiki/Murad_II"
+  },
+  {
+    "pool": "osmanli_padisahi",
+    "label": "I. Mustafa",
+    "change": "set years=[1617,1622]",
+    "url": "https://en.wikipedia.org/wiki/Mustafa_I"
+  },
+  {
+    "pool": "osmanli_padisahi",
+    "label": "II. Mehmed",
+    "change": "set years=[1444,1451]",
+    "url": "https://en.wikipedia.org/wiki/Mehmed_II"
+  },
+  {
+    "pool": "pixar",
+    "label": "Oyuncak Hikâyesi 5",
+    "change": "added Toy Story 5 (2026-06-19 release); expect 30 -> 31",
+    "url": "https://au.variety.com/2026/film/box-office/toy-story-5-box-office-opening-weekend-record-franchise-37852/"
+  },
+  {
+    "pool": "para_birimi",
+    "label": "Yatırım olarak gümüş",
+    "change": "deleted non-currency commodity row (-3000 placeholder); expect 158 -> 157",
+    "url": "https://en.wikipedia.org/wiki/Silver_as_an_investment"
+  },
+  {
+    "pool": "sinan_yapisi",
+    "label": "Aksungur Camii",
+    "change": "removed row (1347 Bahri Mamluk mosque in Cairo, not built by Mimar Sinan)",
+    "url": "https://en.wikipedia.org/wiki/Mosque_of_Aqsunqur"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Martı",
+    "change": "ensured common Turkish animal row exists",
+    "url": "https://tr.wikipedia.org/wiki/Mart%C4%B1giller"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Horoz",
+    "change": "ensured common Turkish animal row exists",
+    "url": "https://tr.wikipedia.org/wiki/Horoz"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Ördek",
+    "change": "ensured common Turkish animal row exists",
+    "url": "https://tr.wikipedia.org/wiki/%C3%96rdek"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Kaz",
+    "change": "ensured common Turkish animal row exists",
+    "url": "https://tr.wikipedia.org/wiki/Kaz"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Güvercin",
+    "change": "ensured common Turkish animal row exists",
+    "url": "https://tr.wikipedia.org/wiki/G%C3%BCvercin"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Karga",
+    "change": "ensured common Turkish animal row exists",
+    "url": "https://tr.wikipedia.org/wiki/Karga"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Şahin",
+    "change": "ensured common Turkish animal row exists",
+    "url": "https://tr.wikipedia.org/wiki/%C5%9Eahin"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Baykuş",
+    "change": "ensured common Turkish animal row exists",
+    "url": "https://tr.wikipedia.org/wiki/Bayku%C5%9F"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Sincap",
+    "change": "ensured common Turkish animal row exists",
+    "url": "https://tr.wikipedia.org/wiki/Sincap"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Fare",
+    "change": "ensured common Turkish animal row exists",
+    "url": "https://tr.wikipedia.org/wiki/Fare"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Ahtapot",
+    "change": "ensured common Turkish animal row exists",
+    "url": "https://tr.wikipedia.org/wiki/Ahtapot"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Karınca",
+    "change": "ensured common Turkish animal row exists",
+    "url": "https://tr.wikipedia.org/wiki/Kar%C4%B1nca"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Sinek",
+    "change": "ensured common Turkish animal row exists",
+    "url": "https://tr.wikipedia.org/wiki/Sinek"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Yıldız çiçeği",
+    "change": "removed over-broad alias \"Dalya\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "İnsansılar",
+    "change": "removed over-broad alias \"Ape\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Çemen otu",
+    "change": "removed over-broad alias \"Çemen\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Çapak balığı",
+    "change": "removed over-broad alias \"Çapak\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Çiğdem",
+    "change": "removed over-broad alias \"Sakarca\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Kızılcık",
+    "change": "removed over-broad alias \"Ergen\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Kafur ağacı",
+    "change": "removed over-broad alias \"Kafur\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Ökse otu",
+    "change": "removed over-broad alias \"burç\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Ökse otu",
+    "change": "removed over-broad alias \"Gökçe\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Koka ağacı",
+    "change": "removed over-broad alias \"Koka\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Orchis",
+    "change": "removed over-broad alias \"salep\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Bromus",
+    "change": "removed over-broad alias \"Brom\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Festuca",
+    "change": "removed over-broad alias \"Yumak\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Chenopodium",
+    "change": "removed over-broad alias \"Kazayağı\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Lolium",
+    "change": "removed over-broad alias \"Çim\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Sylvia",
+    "change": "removed over-broad alias \"Ötleğen\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Spiraea",
+    "change": "removed over-broad alias \"İspir\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Zantedeschia",
+    "change": "removed over-broad alias \"Kala\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Epipactis helleborine",
+    "change": "removed over-broad alias \"bindallı\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Karabaş otu",
+    "change": "removed over-broad alias \"Karabaş\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Iberis",
+    "change": "removed over-broad alias \"İberya\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Polyphylla Fullo",
+    "change": "removed over-broad alias \"Manas\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "hayvan",
+    "label": "Işgın",
+    "change": "removed over-broad alias \"Aşkın\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "VietJet Air",
+    "change": "removed over-broad alias \"VietJet\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "United Airlines",
+    "change": "removed over-broad alias \"United\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "United Airlines",
+    "change": "removed over-broad alias \"Continental\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Delta Air Lines",
+    "change": "removed over-broad alias \"Delta\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Qatar Airways",
+    "change": "removed over-broad alias \"QATARI\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Austrian Airlines",
+    "change": "removed over-broad alias \"Austrian\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Thai Airways International",
+    "change": "removed over-broad alias \"THAI\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Swiss International Air Lines",
+    "change": "removed over-broad alias \"Swiss\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Finnair",
+    "change": "removed over-broad alias \"Aero\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Ethiopian Airlines",
+    "change": "removed over-broad alias \"Ethiopian\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Southwest Airlines",
+    "change": "removed over-broad alias \"Southwest\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "China Airlines",
+    "change": "removed over-broad alias \"Dynasty\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Aegean Airlines",
+    "change": "removed over-broad alias \"Aegean\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Air Serbia",
+    "change": "removed over-broad alias \"ASL\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Icelandair",
+    "change": "removed over-broad alias \"ICE\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Özbekistan Hava Yolları",
+    "change": "removed over-broad alias \"UZBEK\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Copa Airlines",
+    "change": "removed over-broad alias \"Copa\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Middle East Airlines",
+    "change": "removed over-broad alias \"Middle East\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Rossiya Airlines",
+    "change": "removed over-broad alias \"Rossiya\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Air Algérie",
+    "change": "removed over-broad alias \"CAT\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Tunisair",
+    "change": "removed over-broad alias \"TAR\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Ural Airlines",
+    "change": "removed over-broad alias \"Ural\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Azul Brezilyalı Havayolları",
+    "change": "removed over-broad alias \"AZUL\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Arik Air",
+    "change": "removed over-broad alias \"Arik\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Xiamen Air",
+    "change": "removed over-broad alias \"Xiamen\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Sichuan Airlines",
+    "change": "removed over-broad alias \"Sichuan\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Air France Hop",
+    "change": "removed over-broad alias \"HOP\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Air France Hop",
+    "change": "removed over-broad alias \"HOPǃ\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "TUI fly Deutschland",
+    "change": "removed over-broad alias \"TUI\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Cubana de Aviación",
+    "change": "removed over-broad alias \"Cubana\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Lufthansa CityLine",
+    "change": "removed over-broad alias \"CityLine\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Mandarin Airlines",
+    "change": "removed over-broad alias \"Mandarin\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Shandong Airlines",
+    "change": "removed over-broad alias \"Shandong\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Atlas Air",
+    "change": "removed over-broad alias \"GIANT\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Caspian Airlines",
+    "change": "removed over-broad alias \"CASPIAN\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Portugália Airlines",
+    "change": "removed over-broad alias \"Portugalia\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Portugália Airlines",
+    "change": "removed over-broad alias \"Portugália\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Dana Air",
+    "change": "removed over-broad alias \"Dana\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Peach Aviation",
+    "change": "removed over-broad alias \"Peach\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "LATAM Airlines Paraguay",
+    "change": "removed over-broad alias \"LATAM\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Kalitta Air",
+    "change": "removed over-broad alias \"CONNIE\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Joy Air",
+    "change": "removed over-broad alias \"JOY\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Regent Airways",
+    "change": "removed over-broad alias \"REGENT\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Aserca Airlines",
+    "change": "removed over-broad alias \"Ser\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Lauda Europe Ltd",
+    "change": "removed over-broad alias \"Lauda\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Lauda Europe Ltd",
+    "change": "removed over-broad alias \"BEAUFORT\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Transporte Aéreo Militar",
+    "change": "removed over-broad alias \"TAM\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "EcoJet",
+    "change": "removed over-broad alias \"ECO\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Hahn Air",
+    "change": "removed over-broad alias \"Hahn\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "Daily Air",
+    "change": "removed over-broad alias \"Daily\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "havayolu",
+    "label": "DHL de Guatemala",
+    "change": "removed over-broad alias \"DHL\"",
+    "url": "internal:alias-hygiene"
+  },
+  {
+    "pool": "ist_ilce",
+    "label": "*",
+    "change": "set modesOff=[\"eski\",\"yeni\",\"klasik\",\"gundem\",\"antika\",\"kesif\"]",
+    "url": "internal:MANTIK_DENETIM-s3"
+  },
+  {
+    "pool": "ankara_ilce",
+    "label": "*",
+    "change": "set modesOff=[\"eski\",\"yeni\",\"klasik\",\"gundem\",\"antika\",\"kesif\"]",
+    "url": "internal:MANTIK_DENETIM-s3"
+  },
+  {
+    "pool": "avrupa_kulubu",
+    "label": "*",
+    "change": "set modesOff=[\"eski\",\"yeni\",\"klasik\",\"gundem\",\"antika\",\"kesif\"]",
+    "url": "internal:MANTIK_DENETIM-s3"
+  },
+  {
+    "pool": "turk_universitesi",
+    "label": "*",
+    "change": "set modesOff=[\"eski\",\"yeni\",\"klasik\",\"gundem\",\"antika\",\"kesif\"]",
+    "url": "internal:MANTIK_DENETIM-s3"
+  },
+  {
+    "pool": "milli_park_tr",
+    "label": "*",
+    "change": "set modesOff=[\"eski\",\"yeni\",\"klasik\",\"gundem\",\"antika\",\"kesif\"]",
+    "url": "internal:MANTIK_DENETIM-s3"
+  },
+  {
+    "pool": "nba_takimi",
+    "label": "*",
+    "change": "set modesOff=[\"eski\",\"yeni\",\"klasik\",\"gundem\",\"antika\",\"kesif\"]",
+    "url": "internal:MANTIK_DENETIM-s3"
+  },
+  {
+    "pool": "turk_muzik_grubu",
+    "label": "*",
+    "change": "set modesOff=[\"eski\",\"yeni\",\"klasik\",\"gundem\",\"antika\",\"kesif\"]",
+    "url": "internal:MANTIK_DENETIM-s3"
+  },
+  {
+    "pool": "icat",
+    "label": "*",
+    "change": "set modesOff=[\"eski\",\"yeni\",\"klasik\",\"gundem\",\"antika\",\"kesif\"]",
+    "url": "internal:MANTIK_DENETIM-s3"
+  },
+  {
+    "pool": "ist_muze",
+    "label": "*",
+    "change": "set modesOff=[\"eski\",\"yeni\",\"klasik\",\"gundem\",\"antika\",\"kesif\"]",
+    "url": "internal:MANTIK_DENETIM-s3"
+  },
+  {
+    "pool": "element",
+    "label": "*",
+    "change": "set modesOff=[\"eski\",\"klasik\",\"antika\"]",
+    "url": "internal:MANTIK_DENETIM-s3"
+  },
+  {
+    "pool": "gezegen",
+    "label": "*",
+    "change": "set modesOff=[\"eski\",\"klasik\",\"antika\"]",
+    "url": "internal:MANTIK_DENETIM-s3"
+  },
+  {
+    "pool": "antik_uygarlik",
+    "label": "*",
+    "change": "set modesOff=[\"yeni\",\"gundem\",\"kesif\"]",
+    "url": "internal:MANTIK_DENETIM-s3"
+  }
+]

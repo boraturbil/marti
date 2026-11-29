@@ -7,6 +7,7 @@
   sources: ["wikidata","manual"],
   license: ["CC0"],
   cols: ["label","aliases","year","src","sl","f"],
+  modesOff: ["eski","klasik","antika"],
   rows: [
     ["hidrojen",["element 1"],1766,"Q556",238,4],
     ["Helyum",[],1868,"Q560",209,4],

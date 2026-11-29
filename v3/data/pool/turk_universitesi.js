@@ -1,4 +1,4 @@
-(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["turk_universitesi"]={id:"turk_universitesi",asOf:"2026-11",closed:false,expect:null,yearKind:"kurulus",sources:["manual"],license:["CC0"],cols:["label","aliases","year","src","sl","f"],rows:[
+(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["turk_universitesi"]={id:"turk_universitesi",asOf:"2026-11",closed:false,expect:null,yearKind:"kurulus",sources:["manual"],license:["CC0"],cols:["label","aliases","year","src","sl","f"],modesOff:["eski","yeni","klasik","gundem","antika","kesif"],rows:[
 ["Orta Doğu Teknik Üniversitesi",["ODTÜ","ODTU","METU"],1956,"m",98,6],
 ["Boğaziçi Üniversitesi",["Boğaziçi","Bogazici","BOÜN"],1971,"m",96,6],
 ["İstanbul Teknik Üniversitesi",["İTÜ","ITU","Teknik Üniversite"],1773,"m",95,7],

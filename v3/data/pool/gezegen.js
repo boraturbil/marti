@@ -7,6 +7,7 @@
   sources: ["manual"],
   license: [],
   cols: ["label","aliases","year","src","sl","f"],
+  modesOff: ["eski","klasik","antika"],
   rows: [
     ["Merkür",[],-3000,"m",0,7],
     ["Venüs",["Çoban Yıldızı"],-3000,"m",0,7],

@@ -1,4 +1,4 @@
-(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["ankara_ilce"]={id:"ankara_ilce",asOf:"2026-11",closed:true,expect:25,yearKind:"kurulus",sources:["manual"],license:["CC0"],cols:["label","aliases","year","src","sl","f"],rows:[
+(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["ankara_ilce"]={id:"ankara_ilce",asOf:"2026-11",closed:true,expect:25,yearKind:"kurulus",sources:["manual"],license:["CC0"],cols:["label","aliases","year","src","sl","f"],modesOff:["eski","yeni","klasik","gundem","antika","kesif"],rows:[
 ["Çankaya",["Çankaya İlçesi","Cankaya"],1936,"m",95,6],
 ["Keçiören",["Keçiören İlçesi","Kecioren"],1983,"m",90,6],
 ["Yenimahalle",["Yeni Mahalle"],1957,"m",88,6],

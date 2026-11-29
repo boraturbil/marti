@@ -1,4 +1,4 @@
-(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["antik_uygarlik"]={id:"antik_uygarlik",asOf:"2026-11",closed:false,expect:null,yearKind:"kurulus",sources:["manual"],license:["CC0"],cols:["label","aliases","year","src","sl","f"],rows:[
+(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["antik_uygarlik"]={id:"antik_uygarlik",asOf:"2026-11",closed:false,expect:null,yearKind:"kurulus",sources:["manual"],license:["CC0"],cols:["label","aliases","year","src","sl","f"],modesOff:["yeni","gundem","kesif"],rows:[
 ["Osmanlı İmparatorluğu",["Osmanlı","Osmanli","Osmanlı Devleti"],1299,"m",99,6],
 ["Roma İmparatorluğu",["Roma","Antik Roma"],-27,"m",98,6],
 ["Sümerler",["Sümer","Sumerler"],-4000,"m",97,7],

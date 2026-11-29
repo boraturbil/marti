@@ -7,6 +7,7 @@
   sources: ["wikidata","manual"],
   license: ["CC0"],
   cols: ["label","aliases","year","src","sl","f"],
+  modesOff: ["eski","yeni","klasik","gundem","antika","kesif"],
   rows: [
     ["Beşiktaş",["B.Jimnastik","Beşiktaş Futbol Takımı","Beşiktaş J.K","Besiktas Jimnastik Kulubu","Beşiktaş Kulübü","BeşiktaşJK","BJK","Karakartal"],1903,"Q172567",86,4],
     ["Eyüpspor",[],1919,"Q118919",24,4],
@@ -16,15 +17,15 @@
     ["Konyaspor",["Atiker Konyaspor","İttifak Holding Konyaspor","Torku Konyaspor","Tümosan Konyaspor"],1922,"Q513840",48,4],
     ["Çaykur Rizespor",["Atmacalar","Ç.Rizespor","Çaykur Rize","Rizespor"],1953,"Q272712",41,4],
     ["Samsunspor",["Reeder Samsunspor","Samsunspor Futbol Kulübü","Yılport Samsunspor"],1965,"Q430107",42,4],
-    ["Kayserispor",[],1966,"Q608122",45,4],
     ["Gaziantep FK",["Gaziantep Futbol Kulübü","Gaziantep"],1988,"Q824850",40,4],
     ["Alanyaspor",[],1948,"Q1636019",39,4],
     ["Fenerbahçe",["Fenerbahçe Futbol"],1907,"Q6601875",92,4],
-    ["Antalyaspor",["Akrepler"],1966,"Q43710",44,4],
     ["Kasımpaşa",[],1921,"Q138230",0,6],
-    ["Fatih Karagümrük",["Karagümrük"],1926,"Q1398111",0,6],
     ["Göztepe",[],1925,"Q1423118",0,6],
     ["Gençlerbirliği",[],1923,"Q641373",0,6],
-    ["İstanbul Başakşehir",["Başakşehir"],2014,"Q857938",0,6]
+    ["İstanbul Başakşehir",["Başakşehir"],1990,"Q857938",0,6],
+    ["Erzurumspor",["Erzurum FK","BB Erzurumspor"],2005,"m",0,0],
+    ["Amedspor",["Amed SFK","Amed Sportif","Amed"],1972,"m",0,0],
+    ["Çorum FK",["Çorumspor","Çorum"],1997,"m",0,0]
   ]
 }; })(typeof window!=='undefined'?window:globalThis);

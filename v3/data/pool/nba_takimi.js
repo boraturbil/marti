@@ -1,4 +1,4 @@
-(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["nba_takimi"]={id:"nba_takimi",asOf:"2026-11",closed:true,expect:30,yearKind:"kurulus",sources:["manual"],license:["CC0"],cols:["label","aliases","year","src","sl","f"],rows:[
+(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["nba_takimi"]={id:"nba_takimi",asOf:"2026-11",closed:true,expect:30,yearKind:"kurulus",sources:["manual"],license:["CC0"],cols:["label","aliases","year","src","sl","f"],modesOff:["eski","yeni","klasik","gundem","antika","kesif"],rows:[
 ["Los Angeles Lakers",["Lakers","LA Lakers"],1947,"m",99,6],
 ["Golden State Warriors",["Warriors","GSW"],1946,"m",97,6],
 ["Chicago Bulls",["Bulls"],1966,"m",96,6],

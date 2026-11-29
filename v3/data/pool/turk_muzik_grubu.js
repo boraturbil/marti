@@ -1,4 +1,4 @@
-(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["turk_muzik_grubu"]={id:"turk_muzik_grubu",asOf:"2026-11",closed:false,expect:null,yearKind:"kurulus",sources:["manual"],license:["CC0"],cols:["label","aliases","year","src","sl","f"],rows:[
+(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["turk_muzik_grubu"]={id:"turk_muzik_grubu",asOf:"2026-11",closed:false,expect:null,yearKind:"kurulus",sources:["manual"],license:["CC0"],cols:["label","aliases","year","src","sl","f"],modesOff:["eski","yeni","klasik","gundem","antika","kesif"],rows:[
 ["Duman",["Duman Grubu"],1999,"m",99,6],
 ["Mor ve Ötesi",["Mor ve Otesi","MVÖ"],1995,"m",98,6],
 ["maNga",["Manga"],2001,"m",97,6],

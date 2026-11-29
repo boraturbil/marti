@@ -1,4 +1,4 @@
-(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["milli_park_tr"]={id:"milli_park_tr",asOf:"2026-11",closed:false,expect:null,yearKind:"kurulus",sources:["manual"],license:["CC0"],cols:["label","aliases","year","src","sl","f"],rows:[
+(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["milli_park_tr"]={id:"milli_park_tr",asOf:"2026-11",closed:false,expect:null,yearKind:"kurulus",sources:["manual"],license:["CC0"],cols:["label","aliases","year","src","sl","f"],modesOff:["eski","yeni","klasik","gundem","antika","kesif"],rows:[
 ["Uludağ Milli Parkı",["Uludağ","Uludag"],1961,"m",96,6],
 ["Yedigöller Milli Parkı",["Yedigöller","Yedigoller"],1965,"m",95,6],
 ["Kazdağı Milli Parkı",["Kazdağları","Kazdağı","Kazdagi"],1994,"m",92,6],

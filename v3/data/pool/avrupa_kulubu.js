@@ -1,4 +1,4 @@
-(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["avrupa_kulubu"]={id:"avrupa_kulubu",asOf:"2026-11",closed:false,expect:null,yearKind:"kurulus",sources:["manual"],license:["CC0"],cols:["label","aliases","year","src","sl","f"],rows:[
+(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["avrupa_kulubu"]={id:"avrupa_kulubu",asOf:"2026-11",closed:false,expect:null,yearKind:"kurulus",sources:["manual"],license:["CC0"],cols:["label","aliases","year","src","sl","f"],modesOff:["eski","yeni","klasik","gundem","antika","kesif"],rows:[
 ["Real Madrid",["Real Madrid CF"],1902,"m",99,6],
 ["Barcelona",["FC Barcelona","Barça","Barca"],1899,"m",98,6],
 ["Manchester United",["Man United","Man Utd"],1878,"m",97,6],

@@ -2,7 +2,7 @@
   id: "pixar",
   asOf: "2026-11",
   closed: true,
-  expect: 30,
+  expect: 31,
   yearKind: "vizyon",
   sources: ["wikidata","manual"],
   license: ["CC0"],
@@ -37,6 +37,7 @@
     ["Ters Yüz 2",["İçimdekiler 2","Inside Out 2"],2024,"Q113877606",52,4],
     ["Elio (film)",["Elio"],2025,"Q113879962",41,4],
     ["Hoplayanlar",["Hoppers"],2026,"Q128798957",37,4],
-    ["Cesur",["Brave"],2012,"m",0,6]
+    ["Cesur",["Brave"],2012,"m",0,6],
+    ["Oyuncak Hikâyesi 5",["Toy Story 5"],2026,"m",0,0]
   ]
 }; })(typeof window!=='undefined'?window:globalThis);
