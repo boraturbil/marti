@@ -236,6 +236,7 @@
     PIN_TIER: { yaygin: 'zayif', nadir: 'yakin', klasik: 'zayif', gundem: 'zayif', antika: 'uzak', kesif: 'uzak', eski: 'zayif', yeni: 'zayif' },
     POP_MIN_KNOWN: 8,
     POP_MIN_COVERAGE: 0.6,
+    POP_GATE_TOP: 30, // kapsam en bilinen 30 satır üzerinden ölçülür (kullanıcı kararı 2026-11-29)
     COMBO_MIN_ROWS: 8,
     TIME_MIN_DISTINCT_YEARS: 4,
     // Kullanıcı kararı 2026-11-29: her soru için izin verilen modlar açıkça onaylanır (v3/rev/agy/mode_fit.json).

@@ -145,6 +145,7 @@
   var POP_MIN_KNOWN = CFG.POP_MIN_KNOWN || 8;
   var POP_MIN_COVERAGE = CFG.POP_MIN_COVERAGE !== undefined ? CFG.POP_MIN_COVERAGE : 0.6;
   var COMBO_MIN_ROWS = CFG.COMBO_MIN_ROWS || 8;
+  var POP_GATE_TOP = CFG.POP_GATE_TOP || 30;
   var TIME_MIN_DISTINCT_YEARS = CFG.TIME_MIN_DISTINCT_YEARS || 4;
   var TIME_TAU_MIN = CFG.TIME_TAU_MIN || 10;
   var COMBO_WEIGHTS = CFG.COMBO_WEIGHTS || { klasik: [0.7, 0.3], gundem: [0.7, 0.3], antika: [0.5, 0.5], kesif: [0.5, 0.5] };
@@ -221,7 +222,10 @@
     var lookup = buildShareLookup(q);
     var knownCount = countCertain(rows, 'yaygin', lookup);
     var knownWithYear = countCertain(rows, 'klasik', lookup);
-    var coverage = rows.length > 0 ? knownCount / rows.length : 0;
+    // Kapsam yalnız en bilinen (sl) POP_GATE_TOP satır üzerinden (kullanıcı kararı 2026-11-29): havuz büyüyünce
+    // ölçülmemiş nadir satırlar modu kapatmaz; onlar geçerli kalır ama belirsizdir (asla TAM olmaz).
+    var topRows = rows.slice().sort(function (a, b) { return (b.sl || 0) - (a.sl || 0); }).slice(0, POP_GATE_TOP);
+    var coverage = topRows.length > 0 ? countCertain(topRows, 'yaygin', lookup) / topRows.length : 0;
     var hasPop = knownCount >= POP_MIN_KNOWN && coverage >= POP_MIN_COVERAGE;
     var hasCombo = hasTime && hasPop && knownWithYear >= COMBO_MIN_ROWS;
 
