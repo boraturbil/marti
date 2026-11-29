@@ -203,7 +203,10 @@
     dubai:           ['#b8a07a', '#d8c09a', '#88704e'],
     yeni_istanbul:   ['#5e6068', '#7e8088', '#3c3e44'],
     mars:            ['#9a4e36', '#ba6e52', '#6a3222'],
-    metropol:        ['#363a46', '#d8dce6', '#1e2028']
+    metropol:        ['#363a46', '#d8dce6', '#1e2028'],
+    stadyum:         ['#5c5264', '#86788e', '#3a3240'],
+    milli_park:      ['#98744e', '#ba9266', '#684e32'],
+    karadeniz:       ['#7c6254', '#9e8070', '#523e34']
   };
 
   function road(ctx, G, y, offset, themeId, mixToId, mixT) {

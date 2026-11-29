@@ -450,4 +450,52 @@
       u.px(c, px0, Math.round(G.H * 0.08), 4, 1, '#e8e0f0'); if (Math.floor(t * 3) % 2) u.px(c, px0 + 4, Math.round(G.H * 0.08), 1, 1, '#ff5d5d');
     }
   });
+
+  /* ================= 11) STADYUM (Avrupa futbol stadyumu) ================= */
+  S.register('stadyum', {
+    build: function (c, G, u) {
+      var W = G.W, H = G.H, g = gy(G);
+      u.bands(c, ['#18265c', '#2a3c7e', '#564c8c', '#8a6494'], 0, g, W, 10);
+      u.bands(c, ['#4a4052', '#342c3c'], g, H, W, 4);
+      u.px(c, Math.round(W * 0.28), g - 26, Math.round(W * 0.44), 26, '#3a3454');
+      u.px(c, Math.round(W * 0.30), g - 22, Math.round(W * 0.40), 10, '#c84848');
+      return { clouds: u.makeClouds(u.rng(71), 4, W, H, 0.06, 0.25) };
+    },
+    frame: function (c, G, t, st, u) {
+      u.drawClouds(c, st.clouds, t, G.W, ['#484478', '#685c94', '#8e7cb0', '#b8a8d0']);
+      u.birds(c, t, G.W, G.H, 3, '#d8d0e8', 0.22);
+    }
+  });
+
+  /* ================= 12) MİLLİ PARK (Anadolu dağ gölü) ================= */
+  S.register('milli_park', {
+    build: function (c, G, u) {
+      var W = G.W, H = G.H, g = gy(G);
+      u.bands(c, ['#3e84b8', '#6aa8d0', '#b8d4dc', '#f4d4b4'], 0, g, W, 10);
+      u.profile(c, 0, W, function (x) { return g - 24 - 14 * Math.sin(x / 37) - 6 * Math.cos(x / 17); }, g, '#6e7a8a', '#dce6ec');
+      u.bands(c, ['#3a888e', '#2c6e76'], g - 12, g, W, 3);
+      u.bands(c, ['#8e6a46', '#664c32'], g, H, W, 4);
+      return { clouds: u.makeClouds(u.rng(73), 4, W, H, 0.05, 0.22) };
+    },
+    frame: function (c, G, t, st, u) {
+      u.drawClouds(c, st.clouds, t, G.W, ['#b8c8d8', '#dce4ec', '#f4f0e8', '#fffaf4']);
+      u.birds(c, t, G.W, G.H, 2, '#4a3a34', 0.18);
+    }
+  });
+
+  /* ================= 13) KARADENİZ (yayla sabahı) ================= */
+  S.register('karadeniz', {
+    build: function (c, G, u) {
+      var W = G.W, H = G.H, g = gy(G);
+      u.bands(c, ['#5c94b8', '#8ebcd4', '#cce0e4', '#f4ebd8'], 0, g, W, 10);
+      u.profile(c, 0, W, function (x) { return g - 20 - 12 * Math.sin(x / 43 + 1); }, g, '#467458', '#64966e');
+      u.profile(c, 0, W, function (x) { return g - 10 - 8 * Math.cos(x / 29); }, g, '#345e42', '#4c7e58');
+      u.bands(c, ['#7c6454', '#584438'], g, H, W, 4);
+      return { clouds: u.makeClouds(u.rng(79), 4, W, H, 0.06, 0.24) };
+    },
+    frame: function (c, G, t, st, u) {
+      u.drawClouds(c, st.clouds, t, G.W, ['#b4c8d4', '#dce6ec', '#f2f4f0', '#ffffff']);
+      u.birds(c, t, G.W, G.H, 3, '#f6f2ec', 0.22);
+    }
+  });
 })(typeof window !== 'undefined' ? window : globalThis);

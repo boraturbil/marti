@@ -10,8 +10,14 @@
 
   var DIR = 'assets/paper/', IW = 2688, IH = 1520;
   // f: yolun (ayak çizgisi) görsel yüksekliğine oranı
-  var PLATES = { bogaz: { f: 0.668 }, gobeklitepe: { f: 0.600 }, misir: { f: 0.645 }, roma: { f: 0.610 }, cumhuriyet: { f: 0.722 }, uzay: { f: 0.612 } };
-  var ALIAS = { ay_inisi: 'uzay', mars: 'uzay', hattusa: 'gobeklitepe', ur_ziggurat: 'misir', babil: 'misir', truva: 'roma', atina: 'roma', antik: 'roma', tanzimat: 'cumhuriyet', canakkale: 'cumhuriyet', ikinci_dunya: 'cumhuriyet' };
+  var PLATES = { bogaz: { f: 0.668 }, gobeklitepe: { f: 0.600 }, misir: { f: 0.645 }, roma: { f: 0.610 }, cumhuriyet: { f: 0.722 }, uzay: { f: 0.612 },
+    suleymaniye: { f: 0.725 }, sanayi: { f: 0.720 }, dijital: { f: 0.652 }, stadyum: { f: 0.660 }, milli_park: { f: 0.722 }, karadeniz: { f: 0.718 } };
+  var ALIAS = { ay_inisi: 'uzay', mars: 'uzay', hattusa: 'gobeklitepe', ur_ziggurat: 'misir', babil: 'misir', truva: 'roma', atina: 'roma', antik: 'roma',
+    tanzimat: 'cumhuriyet', canakkale: 'cumhuriyet', ikinci_dunya: 'cumhuriyet',
+    fetih: 'suleymaniye', lale_devri: 'suleymaniye', bursa: 'suleymaniye',
+    londra: 'sanayi', eyfel: 'sanayi',
+    silikon: 'dijital', tokyo_80: 'dijital', berlin_duvari: 'dijital',
+    metropol: 'stadyum' };
   function plateId(theme) { return PLATES[theme] ? theme : (ALIAS[theme] || 'bogaz'); }
 
   /* Her levhanın kendi gök ve araç kadrosu. y: ekran yüksekliğine oran (gök) | water: levha yüksekliğine oran (su).
@@ -33,13 +39,31 @@
     uzay: { clouds: ['bulut1'], nClouds: 2, cloudAlpha: 0.55, bird: null, stars: true,
       movers: [{ s: 'gezegen', w: 0.12, sky: 0.12, v: 3, bob: 6 }, { s: 'uydu', w: 0.085, sky: 0.3, v: 11, bob: 8, sway: 0.25 },
         { s: 'astronot', w: 0.075, sky: 0.29, v: -9, bob: 14, sway: 0.35 }, { s: 'roket', w: 0.12, sky: 0.22, v: 90, bob: 5, gap: 1.6 },
-        { s: 'kuyruklu', w: 0.13, sky: 0.07, v: 210, bob: 0, tilt: 0.16, gap: 3 }] }
+        { s: 'kuyruklu', w: 0.13, sky: 0.07, v: 210, bob: 0, tilt: 0.16, gap: 3 }] },
+    suleymaniye: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 4, w: 0.028, y: 0.22, v: 32, flap: 3.4 }, front: 0.628,
+      movers: [{ s: 'kayik', w: 0.068, water: 0.620, v: 10, bob: 0.8, xr: [0.64, 0.99] }, { s: 'kalyon', w: 0.085, water: 0.605, v: -6, bob: 0.6, xr: [0.65, 0.99] }] },
+    sanayi: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 3, w: 0.032, y: 0.20, v: 30, flap: 2.6 }, front: 0.640, water: 0.625,
+      movers: [{ s: 'buharli_tren', w: 0.24, water: 0.507, v: 26, bob: 0, gap: 0.6 }, { s: 'buharli_gemi', w: 0.11, water: 0.635, v: -14, bob: 0.7 }],
+      smoke: { x: 0.225, y: 0.315 } },
+    dijital: { clouds: ['bulut1', 'bulut2'], nClouds: 3, cloudAlpha: 0.5, bird: null, stars: true, water: 0.535,
+      movers: [{ s: 'yolcu_ucagi', w: 0.11, sky: 0.14, v: 52, bob: 4, gap: 1.4 }, { s: 'helikopter', w: 0.065, sky: 0.23, v: -28, bob: 8, sway: 0.06, gap: 1.0 }] },
+    stadyum: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 4, w: 0.030, y: 0.22, v: 34, flap: 3.2 }, front: 0.565,
+      movers: [{ s: 'tramvay', w: 0.13, water: 0.545, v: 32, bob: 0, gap: 0.5 }, { s: 'zeplin', w: 0.14, sky: 0.16, v: 9, bob: 5, gap: 0.8 }] },
+    milli_park: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 2, w: 0.045, y: 0.18, v: 24, flap: 1.6 }, front: 0.635,
+      movers: [{ s: 'sandal', w: 0.075, water: 0.625, v: 7, bob: 1.0, xr: [0.22, 0.62] }] },
+    karadeniz: { clouds: ['bulut1', 'bulut2'], nClouds: 4, bird: { n: 4, w: 0.034, y: 0.22, v: 36, flap: 3.0 },
+      movers: [] }
   };
   // kuş karelerinde gaga ucu (iki kare bu noktadan hizalanır): [x, y, genişlik, yükseklik]
   var BEAK = {
     bogaz_kusA: [414, 327, 416, 419], bogaz_kusB: [443, 42, 528, 305], gobeklitepe_kusA: [602, 288, 604, 489], gobeklitepe_kusB: [638, 34, 640, 345],
     misir_kusA: [585, 315, 587, 489], misir_kusB: [634, 83, 636, 314], roma_kusA: [562, 289, 564, 593], roma_kusB: [608, 22, 610, 333],
-    cumhuriyet_kusA: [513, 311, 515, 454], cumhuriyet_kusB: [539, 35, 541, 380]
+    cumhuriyet_kusA: [513, 311, 515, 454], cumhuriyet_kusB: [539, 35, 541, 380],
+    suleymaniye_kusA: [349, 193, 351, 365], suleymaniye_kusB: [390, 44, 392, 295],
+    sanayi_kusA: [354, 164, 356, 296], sanayi_kusB: [377, 36, 379, 227],
+    stadyum_kusA: [395, 206, 397, 421], stadyum_kusB: [465, 48, 467, 328],
+    milli_park_kusA: [357, 264, 359, 405], milli_park_kusB: [389, 58, 391, 263],
+    karadeniz_kusA: [285, 189, 287, 280], karadeniz_kusB: [288, 40, 290, 239]
   };
 
   // kare şeritleri: w,h kare boyu; ax,gy ayak merkezi; stand ayakta boy (px)

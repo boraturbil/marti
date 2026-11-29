@@ -501,7 +501,8 @@
       tanzimat:'TANZİMAT', londra:'VİKTORYA LONDRASI', eyfel:'BELLE ÉPOQUE PARİS', canakkale:'ÇANAKKALE 1915',
       cumhuriyet:'CUMHURİYET DÖNEMİ', ikinci_dunya:'II. DÜNYA SAVAŞI', bm_newyork:'SAVAŞ SONRASI NEW YORK', uzay:'UZAY ÇAĞI',
       ay_inisi:"AY'A İNİŞ", tokyo_80:"TOKYO 80'LER", berlin_duvari:'BERLİN DUVARI', dijital:'DİJİTAL ÇAĞ', silikon:'WEB 2.0',
-      kus_yuvasi:'PEKİN 2008', dubai:'DUBAİ', yeni_istanbul:'YENİ İSTANBUL', mars:'MARS ÇAĞI', metropol:'AKILLI ÇAĞ' },
+      kus_yuvasi:'PEKİN 2008', dubai:'DUBAİ', yeni_istanbul:'YENİ İSTANBUL', mars:'MARS ÇAĞI', metropol:'AKILLI ÇAĞ',
+      stadyum:'AVRUPA STADYUMU', milli_park:'MİLLİ PARK', karadeniz:'KARADENİZ YAYLASI' },
     show: show,
     themes: themes,
     util: util
