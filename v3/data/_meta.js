@@ -20,7 +20,7 @@
     'turkiye':   { id: 'turkiye',   name: 'Türkiye',       pools: ['ist_ilce', 'tr_il', 'super_lig', 'osmanli_padisahi', 'cumhurbaskani', 'turk_markasi', 'turk_filmi', 'turk_dizisi', 'sinan_yapisi', 'ist_muze'] },
     'cografya':  { id: 'cografya',  name: 'Coğrafya',      pools: ['ulke', 'baskent', 'dunya_sehri'] },
     'mutfak':    { id: 'mutfak',    name: 'Mutfak',        pools: ['corba', 'kahvaltilik', 'tatli', 'meyve', 'sebze'] },
-    'doga':      { id: 'doga',      name: 'Doğa & Bilim',  pools: ['hayvan', 'element', 'gezegen', 'gunes_uydu'] },
+    'doga':      { id: 'doga',      name: 'Doğa & Bilim',  pools: ['hayvan', 'element', 'gezegen'] },
     'teknoloji': { id: 'teknoloji', name: 'Teknoloji',     pools: ['tarayici', 'isletim_sistemi', 'oyun_konsolu', 'prog_dili', 'sosyal_medya', 'icat'] },
     'kultur':    { id: 'kultur',    name: 'Kültür & Sanat', pools: ['video_oyunu', 'film', 'sarki', 'pixar'] },
     'marka':     { id: 'marka',     name: 'Marka & Ekonomi', pools: ['telefon_markasi', 'otomobil_markasi', 'havayolu', 'para_birimi'] },
