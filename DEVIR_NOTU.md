@@ -1,4 +1,5 @@
 ## UPDATE 2026-11-29 ~21:30 (read first)
+- Skip (pass) button now appears after 5 s (25 s left), user decision: config.js SKIP_AFTER 5 (6c55082, done by agy neon).
 - HARD USER RULE (permanent): every tier (TAM/ÇOK YAKIN/YAKIN/UZAK/ZAYIF) must contain >=1 answer in every question and mode. "bu katmanda cevap yok" must never appear.
   - Enforced in engine.js applyRankTiers: dense tie groups; positional split when ties are too few; unknown rows fill bands when needed (never TAM).
   - Tests: v3/tools/tier_full_test.js (103/103); usage `node v3/tools/tier_full_test.js qid:mode` dumps tiers. score_test 22/22.
