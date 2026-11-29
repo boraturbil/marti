@@ -1,0 +1,89 @@
+{
+  "worker": "C4_PEOPLE",
+  "date": "2026-11-29",
+  "pools": {
+    "f1_pilotu": {
+      "sources": [
+        {
+          "title": "List of Formula One World Drivers' Champions (1950-2025)",
+          "url": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions",
+          "notes": "Verified all 35 champions 1950-2025 incl. Lando Norris (2025)."
+        },
+        {
+          "title": "2024 Formula One World Championship",
+          "url": "https://en.wikipedia.org/wiki/2024_Formula_One_World_Championship",
+          "notes": "All 24 drivers who raced in 2024."
+        },
+        {
+          "title": "2025 Formula One World Championship",
+          "url": "https://en.wikipedia.org/wiki/2025_Formula_One_World_Championship",
+          "notes": "All 21 drivers who raced in 2025 incl. Antonelli, Hadjar, Bearman, Bortoleto, Doohan, Colapinto."
+        },
+        {
+          "title": "2026 Formula One World Championship & Cadillac F1 Team",
+          "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+          "notes": "Full 11-team, 22-driver 2026 grid incl. Cadillac (Sergio Pérez, Valtteri Bottas), Arvid Lindblad (Racing Bulls), Ryo Hirakawa (sub), and 2026 champion Andrea Kimi Antonelli."
+        }
+      ]
+    },
+    "cumhurbaskani": {
+      "sources": [
+        {
+          "title": "List of presidents of Turkey",
+          "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Turkey",
+          "notes": "Verified 12 presidents current as of 2026-11; Recep Tayyip Erdoğan incumbent since 2014."
+        }
+      ]
+    },
+    "savas_antlasma": {
+      "sources": [
+        {
+          "title": "Osmanlı İmparatorluğu'nun antlaşmaları listesi (Vikipedi)",
+          "url": "https://tr.wikipedia.org/wiki/Osmanl%C4%B1_%C4%B0mparatorlu%C4%9Fu%27nun_antla%C5%9Fmalar%C4%B1_listesi",
+          "notes": "Verified signing years for Ottoman and Turkish history treaties (1444 Edirne-Segedin through 1959 Zürich/London)."
+        },
+        {
+          "title": "List of treaties (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/List_of_treaties",
+          "notes": "Verified signing years for major world history treaties (628 Hudaybiyyah through 2015 Paris Agreement)."
+        }
+      ]
+    },
+    "bilim_insani": {
+      "sources": [
+        {
+          "title": "List of Nobel laureates & notable scientists (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/List_of_scientists",
+          "notes": "Curated common head of world, Turkish, and Islamic Golden Age scientists plus 2024 Nobel laureates (Geoffrey Hinton, John Hopfield, Demis Hassabis, Daron Acemoğlu)."
+        }
+      ]
+    },
+    "klasik_besteci": {
+      "sources": [
+        {
+          "title": "List of classical music composers by era (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/List_of_classical_music_composers_by_era",
+          "notes": "Curated common head of Baroque, Classical, Romantic, Modern, and Turkish classical/polyphonic composers (Türk Beşleri, Dede Efendi, Itri)."
+        }
+      ]
+    },
+    "spor_dali": {
+      "sources": [
+        {
+          "title": "List of sports (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/List_of_sports",
+          "notes": "Added missing common sports (beyzbol, Amerikan futbolu, binicilik, dalış, dağcılık, pilates, yoga, crossfit, kano, dart, snooker, etc.), added Turkish/English aliases, removed 7 non-sport Wikidata noise rows without shares."
+        }
+      ]
+    },
+    "spor_ekipmani": {
+      "sources": [
+        {
+          "title": "Sports equipment (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Sports_equipment",
+          "notes": "Broadened common Turkish sports equipment head (gym, ball sports, combat, water/winter/outdoor, athletics, fencing)."
+        }
+      ]
+    }
+  }
+}
