@@ -375,3 +375,13 @@ Scene: a Black Sea mountain village on a fresh misty morning. The walkway is a s
 | `6a2ff958-e13b-4525-b382-19bbf1f66f35` | dijital try 2 | **chosen**: true night sky, matches grain/softness; road 0.62-0.68 | `pilot6/v3/bg_dijital.png` |
 | `1091c373-cdb3-48a2-92ae-4a06656ac71f` | milli_park try 2 | **chosen**: fuller forest, clean lower band; road 0.70-0.76 | `pilot6/v3/bg_milli_park.png` |
 Comparison sheet: `pilot6/v3/kiyas.jpg` (top: approved bogaz, cumhuriyet; bottom: v3 dijital, milli_park).
+
+## Generation log v3
+2026-11-29, 4 plates, 0 re-rolls, 8 credits (balance 5139.92 -> 5131.92). Model gpt_image_2_6, 16:9, 2k, high. Refs: day = cumhuriyet 7678521d..., night (stadyum) = bogaz dee92a64...
+| Job | Plate | Result | File |
+|---|---|---|---|
+| `64fb4da9-fed8-415f-ba0b-99f5a21d26a6` | suleymaniye | pass (first try) | `pilot6/v3/bg_suleymaniye.png` |
+| `d327415e-3b8e-4a69-ab78-b627e0b38a1d` | sanayi | pass (first try) | `pilot6/v3/bg_sanayi.png` |
+| `fd804f5b-e05b-4623-8749-3654357031ba` | stadyum | pass (first try) | `pilot6/v3/bg_stadyum.png` |
+| `aa39242f-54a9-4715-afaa-d681d367b29e` | karadeniz | pass (first try) | `pilot6/v3/bg_karadeniz.png` |
+Contact sheet: `pilot6/v3/kontak6.jpg` (dijital, milli_park, and the 4 new plates). Weak point: suleymaniye and karadeniz slightly more saturated than the approved plates; road bands visually about 0.58-0.74.
