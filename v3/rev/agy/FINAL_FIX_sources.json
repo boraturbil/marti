@@ -3178,5 +3178,36 @@
   "Delikliler",
   "Dinoflagellata",
   "Işınlılar"
- ]
+ ],
+ "turkishCities": [
+  "Akhisar",
+  "Alaşehir",
+  "Bandırma",
+  "Bergama",
+  "Beşiktaş",
+  "Ceyhan",
+  "Cizre",
+  "Edremit",
+  "Ereğli",
+  "Girne",
+  "Kadirli",
+  "Kadıköy",
+  "Kozan",
+  "Kuzey Lefkoşa",
+  "Körfez",
+  "Lüleburgaz",
+  "Menemen",
+  "Nazilli",
+  "Nizip",
+  "Patnos",
+  "Polatlı",
+  "Siverek",
+  "Viranşehir",
+  "Çorlu",
+  "Ödemiş",
+  "Ünye",
+  "Üsküdar",
+  "İnegöl"
+ ],
+ "turkishCitiesMethod": "Wikidata P17 = Q43 or Q23681 for flagged dunya_sehri Q-ids, queried 2026-11-29"
 }

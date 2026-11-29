@@ -65,7 +65,7 @@
     ["Sokollu Mehmed Paşa külliyesi",[],1569,"Q55701133",1,5],
     ["Rüstem Paşa Külliyesi",[],1551,"Q126015438",0,4],
     ["Büyükçekmece Köprüsü",["Mimar Sinan Köprüsü"],1567,"m",0,6],
-    ["Haseki Hürrem Sultan Hamamı",["Hürrem Sultan Hamamı"],1556,"m",0,6],
+    ["Hürrem Sultan Hamamı",["Haseki Hürrem Sultan Hamamı"],1556,"m",0,6],
     ["Azapkapı Sokollu Camii",[],1578,"m",0,6],
     ["Zeyrek Çinili Hamam",[],1546,"m",0,22],
     ["Lala Mustafa Paşa Camii",[],1577,"m",0,6],
@@ -75,7 +75,7 @@
     ["Kanuni Sultan Süleyman Türbesi",["Kanuni Türbesi"],1566,"m",100,6],
     ["Kırkçeşme Su Yolları",["Kırkçeşme"],1563,"m",100,22],
     ["Tekirdağ Rüstem Paşa Camii",[],1553,"m",100,6],
-    ["Atik Valide Nurbanu Sultan Camii",["Atik Valide Camii","Atik Valide","Validei Atik Camii","Eski Valide Camii","Atik Valide Külliyesi","Eski Valide Cami","Eski Valide Camisi","Toptaşı Camii","Valide-i Atik Camii"],1579,"m",0,0],
+    ["Eski Valide Camii",["Atik Valide Nurbanu Sultan Camii","Atik Valide Camii","Atik Valide","Validei Atik Camii","Atik Valide Külliyesi","Eski Valide Cami","Eski Valide Camisi","Toptaşı Camii","Valide-i Atik Camii"],1579,"m",0,0],
     ["Edirnekapı Mihrimah Sultan Camii",["Mihrimah Sultan Camii Edirnekapı","Edirnekapı Mihrimah Camii"],1565,"m",0,0],
     ["Kadırga Sokollu Mehmed Paşa Külliyesi",["Kadırga Sokollu Külliyesi"],1571,"m",0,0]
   ]

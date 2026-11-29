@@ -152,8 +152,7 @@ var STALE = {
   super_lig_01: ['Kayserispor', 'Antalyaspor', 'Fatih Karagümrük'],
   para_birimi_01: ['Yatırım olarak gümüş'],
   spor_dali_01: ['sanat'],
-  havayolu_01: ['AnadoluJet'],
-  sinan_yapisi_01: ['Hürrem Sultan Hamamı', 'Eski Valide Camii']
+  havayolu_01: ['AnadoluJet']
 };
 var EXPECT = { para_birimi_01: 163, pixar_01: 31 };
 ['q_demo.js', 'q_demo2.js'].forEach(function (f) {
@@ -235,3 +234,39 @@ editPool('turk_universitesi', function (p) {
     if (it && it.row[1].indexOf(x[1]) >= 0) { it.row[1] = it.row[1].filter(function (a) { return a !== x[1]; }); it.dirty = true; }
   });
 });
+
+// ---------- 9. Turkish / KKTC towns in dunya_sehri are never hidden (Wikidata P17, see sources) ----------
+var trTown = {};
+(SRC.turkishCities || []).forEach(function (n) { trTown[n] = 1; });
+editPool('dunya_sehri', function (p) { p.unflag(function (r) { return trTown[r[0]] === 1; }); });
+
+// ---------- 10. sinan_yapisi: labels are share keys, restore the two measured HEAD labels ----------
+editPool('sinan_yapisi', function (p) {
+  [['Haseki Hürrem Sultan Hamamı', 'Hürrem Sultan Hamamı'], ['Atik Valide Nurbanu Sultan Camii', 'Eski Valide Camii']].forEach(function (x) {
+    var it = p.find(x[0]);
+    if (!it) return;
+    it.row[1] = [x[0]].concat(it.row[1].filter(function (a) { return a !== x[1]; }));
+    it.row[0] = x[1];
+    it.dirty = true;
+  });
+});
+// put the two measured entries back, taken verbatim from the base commit (no value is changed)
+(function () {
+  var wanted = ['Hürrem Sultan Hamamı', 'Eski Valide Camii'];
+  var file = path.join(V3, 'data');
+  ['q_demo.js', 'q_demo2.js'].forEach(function (f) {
+    var raw = fs.readFileSync(path.join(file, f), 'utf8');
+    var base = cp.execFileSync('git', ['show', BASE + ':v3/data/' + f], { cwd: V3, maxBuffer: 1 << 26 }).toString('utf8');
+    function lineOf(t) { return t.split('\n').find(function (l) { return l.indexOf('"id":"sinan_yapisi_01"') >= 0; }); }
+    var cur = lineOf(raw), old = lineOf(base);
+    if (!cur || !old) return;
+    var re = /^(.*?\.push\()(\{.*\})(\);\s*)$/;
+    var m = cur.match(re), q = JSON.parse(m[2]), h = JSON.parse(old.match(re)[2]);
+    // base order is preserved: the whole list equals the base list
+    q.share.list = h.share.list.filter(function (e) {
+      return wanted.indexOf(e[0]) >= 0 || q.share.list.some(function (c) { return c[0] === e[0]; });
+    });
+    var next = raw.replace(cur, function () { return m[1] + JSON.stringify(q) + m[3]; });
+    if (next !== raw) { fs.writeFileSync(path.join(file, f), next); console.log('wrote ' + f); }
+  });
+})();
