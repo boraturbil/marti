@@ -190,8 +190,14 @@
     svg.setAttribute('class', 'res-needle');
     svg.style.setProperty('--a', (tier ? NEEDLE_DEG[tier] : 180) + 'deg');
     var p = d.createElementNS(NS, 'path');
-    p.setAttribute('d', 'M6 2h2v1h1v3H5V3h1zM5 8h4v3H8v1H6v-1H5z');
+    p.setAttribute('d', 'M6 1h2v1h1v1h1v4H4V3h1V2h1z');
     p.setAttribute('fill', 'currentColor');
+    var p2 = d.createElementNS(NS, 'path');
+    p2.setAttribute('d', 'M4 8h6v3H9v1H8v1H6v-1H5v-1H4z');
+    p2.setAttribute('fill', 'currentColor');
+    p2.setAttribute('opacity', '.45');
+    p2.setAttribute('shape-rendering', 'crispEdges');
+    svg.appendChild(p2);
     p.setAttribute('shape-rendering', 'crispEdges');
     svg.appendChild(p);
     wrap.appendChild(svg);
