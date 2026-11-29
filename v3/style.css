@@ -51,7 +51,7 @@
   --accent-12: rgba(242, 183, 102, .12);
   --accent-16: rgba(242, 183, 102, .16);
   --accent-glow: rgba(242, 183, 102, .55);
-  --on-accent-hi: var(--on-accent-hi);
+  --on-accent-hi: #fff2cf;
   --scrim: rgba(18, 12, 28, .6);
   --bevel-dark: rgba(10, 6, 18, .55);
   --drop-c: #0008;
@@ -79,13 +79,13 @@
 
   --ok: var(--tier-cokyakin);
   --bad: var(--tier-zayif);
-  --mid: var(--mid);
-  --paper: var(--paper);
-  --paper-ink: var(--paper-ink);
-  --paper-edge: var(--paper-edge);
-  --flag: var(--flag);
-  --gold-lo: var(--gold-lo);
-  --gold-hi: var(--gold-hi);
+  --mid: var(--dim);
+  --paper: #e8dcc0;
+  --paper-ink: #2a2010;
+  --paper-edge: #b9a77d;
+  --flag: var(--accent-2);
+  --gold-lo: #c9973f;
+  --gold-hi: #ffe3a3;
 
   --font-display: "Pixelify Sans", "Segoe UI", system-ui, sans-serif;
   --font-body: "Atkinson Hyperlegible Next", "Segoe UI", system-ui, -apple-system, Roboto, "Noto Sans", sans-serif;

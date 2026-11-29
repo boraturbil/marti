@@ -177,20 +177,82 @@
     var c = ui.parts.charts;
     return c && c._fmtYear ? c._fmtYear(y, approx) : String(y);
   }
+  var TIER_ORDER = ['tam', 'cokyakin', 'yakin', 'uzak', 'zayif'];
+  var NEEDLE_DEG = { tam: 0, cokyakin: 28, yakin: 62, uzak: 105, zayif: 150 };
+  // küçük pusula: sabit halka + ibre; ibre -80°'den hedefe fırlar, aşar ve oturur (520ms)
+  function needle(tier) {
+    var NS = 'http://www.w3.org/2000/svg', d = global.document;
+    var wrap = d.createElement('span');
+    wrap.className = 'res-compass';
+    wrap.setAttribute('aria-hidden', 'true');
+    var svg = d.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 14 14');
+    svg.setAttribute('class', 'res-needle');
+    svg.style.setProperty('--a', (tier ? NEEDLE_DEG[tier] : 180) + 'deg');
+    var p = d.createElementNS(NS, 'path');
+    p.setAttribute('d', 'M6 2h2v1h1v3H5V3h1zM5 8h4v3H8v1H6v-1H5z');
+    p.setAttribute('fill', 'currentColor');
+    p.setAttribute('shape-rendering', 'crispEdges');
+    svg.appendChild(p);
+    wrap.appendChild(svg);
+    return wrap;
+  }
+  function stopCount() { if (st.cuRaf) { global.cancelAnimationFrame(st.cuRaf); st.cuRaf = 0; } }
+  // puan sayacı: 600ms, 12 adım (steps(12)); hareket azaltmada doğrudan son değer
+  function countUp(node, target) {
+    stopCount();
+    node.textContent = '+' + target;
+    if (U.reducedMotion() || !(target > 0)) return;
+    node.textContent = '+0';
+    var delay = 240, dur = 600, t0 = null;
+    function frame(ts) {
+      if (t0 === null) t0 = ts;
+      var el = ts - t0 - delay;
+      if (el < 0) { st.cuRaf = global.requestAnimationFrame(frame); return; }
+      var p = Math.min(1, el / dur);
+      node.textContent = '+' + Math.round(target * Math.floor(p * 12) / 12);
+      if (p < 1) st.cuRaf = global.requestAnimationFrame(frame);
+      else { st.cuRaf = 0; node.textContent = '+' + target; }
+    }
+    st.cuRaf = global.requestAnimationFrame(frame);
+  }
   function renderResult(d) {
     var R = U.clear(els.result);
     var tier = d.tierId || 'zayif';
     var pts = +d.points || 0;
     var player = d.player || {};
     var timedOut = st.lastTimeout, passed = st.lastPass;
+    var skipped = timedOut || passed;
+    var shownTier = timedOut ? 'sure' : (passed ? 'pas' : tier);
+    var isTam = tier === 'tam' && !skipped;
+    var labelText = timedOut ? 'SÜRE DOLDU' : (passed ? 'GEÇİLDİ' : U.tierLabel(tier));
+    var lit = skipped ? 0 : Math.max(0, TIER_ORDER.length - Math.max(0, TIER_ORDER.indexOf(tier)));
+    // (a) katman şeridi yanar
+    var strip = h('div', { class: 'res-strip', 'aria-hidden': 'true', style: '--c:var(--tier-' + shownTier + ')' });
+    for (var si = 0; si < TIER_ORDER.length; si++) {
+      strip.appendChild(h('i', { class: si < lit ? 'on' : '', style: '--i:' + si }));
+    }
+    R.appendChild(strip);
+    // (b) etiket pop + pusula ibresi + puan sayacı
+    var labelNode = h('span', { class: 'res-label' });
+    if (isTam) {
+      labelText.split('').forEach(function (ch, i) {
+        labelNode.appendChild(h('span', { class: 'hop', style: '--i:' + i, text: ch === ' ' ? ' ' : ch }));
+      });
+    } else labelNode.textContent = labelText;
+    var ptsNum = h('span', { class: 'res-num', text: '+' + pts });
     var head = h('div', { class: 'res-head' }, [
-      h('div', { class: 'res-tier' + (tier === 'tam' && !timedOut ? ' res-tier-tam' : ''), style: 'color:' + tierText(timedOut ? 'sure' : (passed ? 'pas' : tier)) }, [
-        h('span', { class: 'res-dot', style: 'background:var(--tier-' + tier + ')' }),
-        timedOut ? 'SÜRE DOLDU' : (passed ? 'GEÇİLDİ' : U.tierLabel(tier))
+      h('div', { class: 'res-tier' + (isTam ? ' res-tier-tam' : ''), style: 'color:' + tierText(shownTier) }, [
+        needle(skipped ? null : tier),
+        labelNode
       ]),
-      h('div', { class: 'res-pts' }, ['+' + pts, h('small', { text: ' puan' })])
+      h('div', { class: 'res-pts' }, [ptsNum, h('small', { text: ' puan' })])
     ]);
     R.appendChild(head);
+    countUp(ptsNum, pts);
+    var body = h('div', { class: 'res-body' });
+    var topR = R;
+    R = body;
 
     var line = h('p', { class: 'res-line' });
     if (timedOut || passed || !player.label || player.label === '—') {
@@ -239,11 +301,13 @@
     els.main.classList.toggle('res-compact', !!tlist);
     var last = st.index + 1 >= st.total;
     var nextBtn = h('button', { class: 'btn btn-primary', type: 'button', onclick: function () { U.act('next'); } }, [last ? 'TURU BİTİR' : 'SONRAKİ', U.kbd('↵')]);
-    R.appendChild(h('div', { class: 'res-acts' }, [
-      nextBtn,
-      !tlist && d.poolSize ? h('span', { class: 'res-pool', text: 'havuzda ' + d.poolSize + ' aday' }) : null,
-      tlist ? h('span', { class: 'res-pool' }, [U.kbd('Esc'), 'menü']) : null
-    ]));
+    // havuz boyutu yalnız grafik/katman başlığındaki alt yazıda geçer (burada tekrar yok)
+    R.appendChild(h('div', { class: 'res-acts' }, [nextBtn]));
+    topR.appendChild(body);
+    els.main.classList.remove('enter');
+    els.main.classList.remove('res-in');
+    void els.main.offsetWidth;
+    els.main.classList.add('res-in');
     setSub('result');
     if (tlist) ui.parts.tiers.timeline(els.keys, d, tlist, st.era, st.eraYear);
     try { nextBtn.focus({ preventScroll: true }); } catch (e) { nextBtn.focus(); }
@@ -360,7 +424,8 @@
       els.main.classList.add('enter');
       if (st.sub === 'input') focusInput();
     },
-    onHide: function () { endFly(); },
+    onHide: function () { endFly(); stopCount(); },
+    eraLabel: function (id, year, scene) { return eraName(id, year, scene); },
     onKey: function (e) {
       var tag = e.target && e.target.tagName;
       var enter = e.key === 'Enter' || e.code === 'NumpadEnter';
@@ -406,6 +471,8 @@
         st.closed = !!d.closed;
         st.passOpen = false;
         if (st.exitAsk) setExitAsk(false);
+        stopCount();
+        els.main.classList.remove('res-in');
         els.main.classList.remove('enter');
         void els.main.offsetWidth;
         els.main.classList.add('enter');
