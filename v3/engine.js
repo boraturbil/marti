@@ -357,36 +357,53 @@
     var n = rows.length;
     var nTime = timeStats.validRows.length;
 
-    // Pop sıralama anahtarı (küçük değer = hedef kutba daha yakın)
-    var popMetrics = new Array(n);
-    for (var i = 0; i < n; i++) {
-      var r = rows[i];
-      var e = getShareEntry(shareLookup, r);
-      var sl = typeof r.sl === 'number' ? r.sl : 0;
-      if (dirs.popDir === 'yaygin') {
-        popMetrics[i] = {
-          inList: Boolean(e),
-          primary: e ? -e.share : 1,
-          secondary: -sl
-        };
-      } else {
-        // Nadir: pay listesinde olmayanlar (en düşük sl en nadir) önce, sonra pay listesi (düşük share önce)
-        popMetrics[i] = {
-          inList: Boolean(e),
-          primary: e ? e.share : -1,
-          secondary: e ? -sl : sl
-        };
+    // Popülerlik ekseni dp: PAY DEĞERİNİN log ölçeğinden türetilir (havuz sırası DEĞİL).
+    // Yaygın: en yüksek pay = 0, en düşük pay = 1. Nadir: en düşük pay = 0, en yüksek pay = 1.
+    // Pay listesinde olmayan (veya pay<=0) satırlar kuyruktur: yaygında dp = 1 + TAIL_SPAN*(sl'ye göre),
+    // nadirde dp = TAIL_SPAN*(sl'ye göre); sl ikincil anahtar (yaygında yüksek sl yakın, nadirde düşük sl önce).
+    var TAIL_SPAN = 0.5;
+    var maxS = -Infinity;
+    var minS = Infinity;
+    var shareKeys = Object.keys(shareLookup.map);
+    for (var k = 0; k < shareKeys.length; k++) {
+      var sv = shareLookup.map[shareKeys[k]].share;
+      if (sv > 0 && isFinite(sv)) {
+        if (sv > maxS) maxS = sv;
+        if (sv < minS) minS = sv;
       }
     }
+    var logSpan = (maxS > minS && minS > 0) ? Math.log(maxS / minS) : 0;
+    var isYaygin = dirs.popDir === 'yaygin';
 
-    function cmpPop(a, b) {
-      if (a.inList !== b.inList) {
-        if (dirs.popDir === 'yaygin') return a.inList ? -1 : 1;
-        return a.inList ? 1 : -1;
+    var dpOf = new Array(n);
+    var tailIdx = [];
+    for (var i = 0; i < n; i++) {
+      var e = getShareEntry(shareLookup, rows[i]);
+      if (e && e.share > 0 && isFinite(e.share)) {
+        var v;
+        if (logSpan <= 0) {
+          v = 0; // tek satır ya da tüm paylar eşit: popülerlik ayrımı yok
+        } else if (isYaygin) {
+          v = Math.log(maxS / e.share) / logSpan;
+        } else {
+          v = Math.log(e.share / minS) / logSpan;
+        }
+        dpOf[i] = Math.min(1, Math.max(0, v));
+      } else {
+        dpOf[i] = null;
+        tailIdx.push(i);
       }
-      if (a.primary !== b.primary) return a.primary - b.primary;
-      if (a.secondary !== b.secondary) return a.secondary - b.secondary;
-      return 0;
+    }
+    // Kuyruk tie-break: sl'ye göre sıra (en düşük sl = ilk)
+    tailIdx.sort(function (a, b) {
+      var sa = typeof rows[a].sl === 'number' ? rows[a].sl : 0;
+      var sb = typeof rows[b].sl === 'number' ? rows[b].sl : 0;
+      return sa - sb;
+    });
+    var m = tailIdx.length;
+    for (var t = 0; t < m; t++) {
+      var frac = m <= 1 ? 0 : t / (m - 1); // 0 = en düşük sl, 1 = en yüksek sl
+      dpOf[tailIdx[t]] = isYaygin ? 1 + TAIL_SPAN * (1 - frac) : TAIL_SPAN * frac;
     }
 
     var ds = new Array(n);
@@ -400,11 +417,7 @@
         dt = nTime <= 1 ? 0 : (rt - 1) / (nTime - 1);
       }
 
-      var rpCombo = 1;
-      for (var j = 0; j < n; j++) {
-        if (cmpPop(popMetrics[j], popMetrics[idx]) < 0) rpCombo++;
-      }
-      var dp = n <= 1 ? 0 : (rpCombo - 1) / (n - 1);
+      var dp = dpOf[idx];
       var D = Math.sqrt(dt * dt + dp * dp) / Math.SQRT2;
       ds[idx] = { D: D, dt: dt, dp: dp, rankT: rt, entry: getShareEntry(shareLookup, row) };
       if (D < dMin) dMin = D;

@@ -195,6 +195,32 @@ test('PAS ve SÜRE DOLDU 0 puan', function () {
   assert.strictEqual(sure.tierId, 'sure');
 });
 
+// 8. Karma popülerlik ekseni: pay değerine göre (havuz sırası değil). havayolu_01 klasik:
+// THY (pay %26.9) TAM olmalı; British Airways (%4.6) THY'den iyi olmamalı.
+test('Karma klasik havayolu_01: THY tam, BA THY den iyi değil', function () {
+  require('../data/q_demo.js');
+  require('../data/pool/havayolu.js');
+  var q = globalThis.PUSULLA_QUESTIONS.filter(function (x) { return x.id === 'havayolu_01'; })[0];
+  var pool = globalThis.PUSULLA_POOLS.havayolu;
+  var all = engine.scoreAllRows('klasik', q, pool);
+  var byLabel = {};
+  all.results.forEach(function (r) { byLabel[r.row.label] = r; });
+  assert.strictEqual(byLabel['Türk Hava Yolları'].tierId, 'tam');
+  assert.ok(byLabel['British Airways'].points <= byLabel['Türk Hava Yolları'].points, 'BA THY den iyi olmamalı');
+  assert.notStrictEqual(byLabel['British Airways'].tierId, 'tam');
+});
+
+// 9. Kenar durumlar: tek satırlık / eşit paylı pay listesi NaN üretmemeli
+test('Karma popülerlik: tek pay ve eşit paylar NaN üretmez', function () {
+  var q1 = { closed: false, share: { list: [['A', 5]] } };
+  var pool1 = { id: 'p', rows: [['A', [], 1990, '', 0, 0], ['B', [], 1980, '', 0, 0]], cols: ['label', 'aliases', 'year', 'src', 'sl', 'f'] };
+  var a = engine.scoreAllRows('klasik', q1, pool1);
+  a.results.forEach(function (r) { assert.ok(!isNaN(r.D), 'D sayı olmalı'); });
+  var q2 = { closed: false, share: { list: [['A', 5], ['B', 5]] } };
+  var b = engine.scoreAllRows('antika', q2, pool1);
+  b.results.forEach(function (r) { assert.ok(!isNaN(r.D) && isFinite(r.D), 'D sonlu olmalı'); });
+});
+
 console.log('score_test.js: ' + passed + '/' + total + ' test geçti.');
 if (passed !== total) {
   process.exit(1);
