@@ -79,13 +79,13 @@ test('saat yönünün tersi de tur sayar', function () {
   eq(c.combo, 3, 'combo');
 });
 
-test('ters yön: 2.5 tur, 60 derece geri -> combo 0; sonra 2 tur geri -> combo 2, show tekrar yok', function () {
+test('ters yön: 2.5 tur, 170 derece geri -> combo 0; sonra 2 tur geri -> combo 2, show tekrar yok', function () {
   var c = fresh(), out = [];
   c.press(R, 0); step(c, null, 0, out);
   var at = arc(c, out, 0, 900, 10); // 2.5 tur, show 2. turda
   eq(c.combo, 2, 'iki tur sonrası combo');
   eq(count(out, 'show'), 1, 'ilk show');
-  var at2 = arc(c, out, at, at - 60, 10); // geri 60 derece
+  var at2 = arc(c, out, at, at - 170, 10); // geri 170 derece (> REVERSE_DEG 140)
   eq(c.combo, 0, 'yön değişince combo sıfır');
   arc(c, out, at2, at2 - 730, 10); // geri 2+ tur
   eq(c.combo, 2, 'geri iki tur combo');

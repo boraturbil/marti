@@ -36,7 +36,7 @@
     var MILES = opt.milestones || [5, 10, 20, 30, 50, 100];
     var ENGAGE_DEG = opt.engageDeg != null ? opt.engageDeg : 30;
     var ENGAGE_PX = opt.engagePx != null ? opt.engagePx : 6;
-    var REVERSE_DEG = opt.reverseDeg != null ? opt.reverseDeg : 40;
+    var REVERSE_DEG = opt.reverseDeg != null ? opt.reverseDeg : 140; // affedici: kısa geri dönüşler turu bozmaz
     var HOVER_TURNS = opt.hoverTurns != null ? opt.hoverTurns : 0; // 0: imleç turu oyunu BAŞLATMAZ (yalnız minigame: sayaç+efekt+ses)
     var HOVER_WINDOW = opt.hoverWindowMs || 12000;
 
@@ -126,7 +126,7 @@
         if (hvA === null) { hvA = a; hvR = r; hvHead = null; hvHd = 0; return out; }
         // daire kontrolü: yarıçap %25'ten fazla oynarsa bu düz bir çizgi, tur sayma
         if (Math.abs(r - hvR) > 0.5 * hvR) {
-          if (hovering) { hovering = false; hvA = null; resetRun(); out.push({ type: 'hreset' }); }
+          if (hovering) { hvA = a; hvR = 0.5 * hvR + 0.5 * r; return out; } // dönüş sürerken sapma: bozma, sadece atla
           hvA = a; hvR = r; hvPend = 0; hvHead = null; hvHd = 0;
           return out;
         }
