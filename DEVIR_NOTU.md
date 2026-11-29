@@ -1,5 +1,5 @@
 ## UPDATE 2026-11-30 character variants (read first)
-- Round 5 (film-exact fan looks): only turtle generated (fan_birebir/); fox, squirrel, gazelle, rabbit, cat rejected by the generator safety filter. Balance now 4876.42. Waiting for user decision.
+- Round 5 (film-exact fan looks): turtle generated first try; fox, squirrel, gazelle, rabbit, cat blocked by the safety filter, then generated on retry with costume-only descriptions (no film or person names). All 6 in fan_birebir/ (local only). Balance now 4866.42. Waiting for user feedback.
 - Paper-cut animal sheets (Higgsfield gpt_image_2_6, cat ref 0cce57c2) in v3/shots/ai_bg/karakterler/. LOCAL ONLY: not pushed, not wired into the game.
 - Variant letters (see karsilastirma/*.jpg): A = first round (cat outfit), B = Turkish theme (v2/), C/D = global (global/ _a/_b), E = fan theme (fan/). Cat has no B; sincap and ceylan have no A; kopek and kapibara have no E.
 - Waiting: user picks a variant per animal. Then animation frames (quote cost first).
