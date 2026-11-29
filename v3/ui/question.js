@@ -154,7 +154,7 @@
     if (st.exitAsk) items = [[['↵'], 'menüye dön'], [['Esc'], 'devam et']];
     else if (st.sub === 'confirm') items = [[['↵'], 'evet'], [['Esc'], 'hayır, düzelt']];
     else if (st.sub === 'result') items = [[['↵'], st.index + 1 >= st.total ? (st.daily ? 'mod sonucu' : 'turu bitir') : 'sonraki soru'], [['Esc'], 'menü']];
-    else items = [[['↵'], 'gönder'], [['Tab'], 'düğmelere geç'], [['Esc'], 'menü']];
+    else items = []; // soru sırasında alt tuş etiketleri gösterilmez
     items.forEach(function (it) {
       els.keys.appendChild(h('span', null, it[0].map(U.kbd).concat([it[1]])));
     });
