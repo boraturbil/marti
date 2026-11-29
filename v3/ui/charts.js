@@ -235,7 +235,6 @@
 
   function noteText(d, shown, total, noYear) {
     var bits = [];
-    if (d.poolSize) bits.push('havuzda ' + d.poolSize + ' aday');
     if (shown < total || (d.poolSize && shown < d.poolSize)) bits.push('grafikte ' + shown);
     if (noYear) bits.push(noYear + ' yılsız');
     return bits.join(' · ');
@@ -256,7 +255,6 @@
 
     box.appendChild(h('div', { class: 'ch-head' }, [
       h('span', { class: 'over', text: d.modeId === 'nadir' ? 'Pay sıralaması · en az yazılan kazanır' : 'Pay sıralaması' }),
-      h('span', { class: 'badge badge--big', text: 'Paylar tahmini' }),
       h('span', { class: 'ch-note', text: noteText(d, rows.length, all.length, 0) })
     ]));
     var list = h('div', { class: 'ch ch-pop', role: 'list' });
@@ -325,7 +323,6 @@
     });
     box.appendChild(h('div', { class: 'ch-head' }, [
       h('span', { class: 'over', text: 'Karma harita' }),
-      h('span', { class: 'badge badge--big', text: 'Paylar tahmini' }),
       h('span', { class: 'ch-note', text: noteText(d, dots.length, all.length, noYear) })
     ]));
     box.appendChild(map);

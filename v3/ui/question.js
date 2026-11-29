@@ -92,10 +92,6 @@
     if (d.scope) bits.push(String(d.scope));
     U.clear(els.scope);
     bits.forEach(function (b, i) { if (i) els.scope.appendChild(h('i', { class: 'sep', text: '·' })); els.scope.appendChild(h('span', { text: b })); });
-    if (d.poolSize) {
-      els.scope.appendChild(h('i', { class: 'sep', text: '·' }));
-      els.scope.appendChild(h('span', null, ['havuzda ', h('b', { text: String(d.poolSize) }), ' aday']));
-    }
     setInfo(false);
   }
 
