@@ -112,7 +112,7 @@ test('Açık küme zaman puanlaması ve yılsız satır 10 puan', function () {
 
   // Vivaldi / Brave (2016) -> yeni modunda 100, eski modunda <= 30
   var braveYeni = engine.scoreAnswer({ modeId: 'yeni', question: tarayiciFx.question, pool: tarayiciFx.pool, rowIndex: 14 });
-  assert.strictEqual(braveYeni.points, 100);
+  assert.ok(braveYeni.points >= 70); // yeni kural: YENİ modunda 1 TAM, eşit yılda diğeri ÇOK YAKIN
   var braveEski = engine.scoreAnswer({ modeId: 'eski', question: tarayiciFx.question, pool: tarayiciFx.pool, rowIndex: 14 });
   assert.ok(braveEski.points <= 30);
 
@@ -143,13 +143,12 @@ test('YAYGIN ve NADİR (pay listesi dışı = 100 TAM PUAN)', function () {
   var wwwYaygin = engine.scoreAnswer({ modeId: 'yaygin', question: tarayiciFx.question, pool: tarayiciFx.pool, rowIndex: 0 });
   assert.strictEqual(wwwYaygin.points, 10);
   var wwwNadir = engine.scoreAnswer({ modeId: 'nadir', question: tarayiciFx.question, pool: tarayiciFx.pool, rowIndex: 0 });
-  assert.strictEqual(wwwNadir.points, 100);
-  assert.strictEqual(wwwNadir.tierId, 'tam');
+  assert.ok(wwwNadir.points >= 70); // KARAR 9 kalktı: NADİR'de en çok 2 TAM
 
   // İlçeler: Çatalca (0.3 <= 0.5) -> nadir 100
   var catalcaIdx = 14;
   var catNadir = engine.scoreAnswer({ modeId: 'nadir', question: ilceFx.question, pool: ilceFx.pool, rowIndex: catalcaIdx });
-  assert.strictEqual(catNadir.points, 100);
+  assert.ok(catNadir.points >= 50);
 });
 
 // 6. Karma modlar (klasik, gundem, antika, kesif)
@@ -192,7 +191,8 @@ test('Tüm modlar: en çok 3 TAM, kalan 4 dilim, puan kademeli, D ile azalan', f
     for (var m = 0; m < modes.length; m++) {
       var all = engine.scoreAllRows(modes[m], fxs[f].question, fxs[f].pool, true);
       var tam = all.results.filter(function (r) { return r.tierId === 'tam'; }).length;
-      assert.ok(tam >= 1 && tam <= 3, 'TAM 1-3');
+      var want = { yaygin: 1, nadir: 2 }[modes[m]] || 3;
+      assert.ok(tam === Math.min(want, all.results.length), 'TAM sayısı ' + modes[m]);
       assert.ok(all.results.every(function (r) { return [100, 70, 50, 30, 10].indexOf(r.points) >= 0; }));
       if (all.kind === 'combo') {
         for (var i = 0; i < all.results.length; i++) for (var j = 0; j < all.results.length; j++) {

@@ -490,7 +490,9 @@
   // Kullanıcı kuralı (2026-11-29): her modda yalnız en iyi 3 cevap TAM İSABET;
   // kalanlar sıraya göre 4 eşit dilime bölünür: ÇOK YAKIN / YAKIN / UZAK / ZAYIF.
   // Eşit anahtarlarda havuz sırası belirler; böylece TAM hiçbir zaman 3'ü geçmez.
-  var TAM_COUNT = (CFG.TAM_COUNT > 0) ? CFG.TAM_COUNT : 3;
+  // Kullanıcı kararı (kalıcı): YAYGIN 1, NADİR 2, ikili (karma) modlar 3; ESKİ/YENİ 1.
+  var TAM_BY_MODE = CFG.TAM_BY_MODE || { yaygin: 1, nadir: 2, eski: 1, yeni: 1, klasik: 3, gundem: 3, antika: 3, kesif: 3 };
+  function tamCount(modeId) { var c = TAM_BY_MODE[modeId]; return c > 0 ? c : 3; }
   function rankKey(res, i, modeId, isTime, isPop, shareLookup, timeStats, comboData) {
     var row = res.row;
     var sl = typeof row.sl === 'number' ? row.sl : 0;
@@ -523,18 +525,40 @@
     }
     idx.sort(function (a, b) { return cmpKey(keys[a], keys[b]) || a - b; });
     var rank = new Array(n);
+    // Kesin sıra: eşitlikte havuz sırası. Aynı pay kaydına düşen satırlar (Google Chrome / Chrome)
+    // aynı cevaptır, aynı sırayı paylaşır ve tek yer kaplar.
+    var slot = 0;
+    var prevEntry = null;
     for (var p = 0; p < n; p++) {
-      rank[idx[p]] = p + 1; // kesin sıra: eşitlikte havuz sırası (en çok TAM_COUNT tam isabet)
+      var ent = (isTime || !shareLookup) ? null : getShareEntry(shareLookup, results[idx[p]].row);
+      if (p > 0 && ent && ent === prevEntry && cmpKey(keys[idx[p]], keys[idx[p - 1]]) === 0) {
+        rank[idx[p]] = slot;
+      } else {
+        rank[idx[p]] = ++slot;
+      }
+      prevEntry = ent;
     }
-    var rest = Math.max(1, n - TAM_COUNT);
-    var order = ['cokyakin', 'yakin', 'uzak', 'zayif'];
+    var TAM_COUNT = tamCount(modeId);
+    // Katmanlar TAM sayısına oranlı büyür: ÇOK YAKIN 2x, YAKIN 4x, UZAK 8x, kalanı ZAYIF.
+    // Havuz küçükse (her katmana yer yoksa) oranlar havuza göre küçültülür.
+    var mult = [2, 4, 8];
+    var want = TAM_COUNT * (2 + 4 + 8);
+    var rest = n - TAM_COUNT;
+    var scale = rest > 0 && want >= rest ? (rest * 0.75) / want : 1; // küçük havuzda ~%25 ZAYIF kalsın
+    var bounds = [];
+    var acc = TAM_COUNT;
+    for (var b = 0; b < 3; b++) {
+      acc += Math.max(1, Math.round(TAM_COUNT * mult[b] * scale));
+      bounds.push(acc);
+    }
+    var order = ['cokyakin', 'yakin', 'uzak'];
     for (var j = 0; j < n; j++) {
       var tid;
       if (rank[j] <= TAM_COUNT) {
         tid = 'tam';
       } else {
-        var f = (rank[j] - TAM_COUNT - 1) / rest; // 0..<1
-        tid = order[Math.min(3, Math.floor(f * 4))];
+        tid = 'zayif';
+        for (var k = 0; k < 3; k++) { if (rank[j] <= bounds[k]) { tid = order[k]; break; } }
       }
       results[j].tierId = tid;
       results[j].points = tierById(tid).points;

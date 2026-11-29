@@ -237,6 +237,7 @@
     TIERS: TIERS,
     TIER_MAP: TIER_MAP,
     TIER_THRESHOLDS: TIER_THRESHOLDS,
+    TAM_BY_MODE: { yaygin: 1, nadir: 2, eski: 1, yeni: 1, klasik: 3, gundem: 3, antika: 3, kesif: 3 },
     PASS_TIER: T('pas', 'PAS', 0, '⬜', '--tier-pas'),
     TIMEOUT_TIER: T('sure', 'SÜRE DOLDU', 0, '⬜', '--tier-sure'),
     ERAS: ERAS
