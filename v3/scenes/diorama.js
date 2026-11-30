@@ -40,6 +40,7 @@
     lozan_1923: 'cumhuriyet', anadolu_sehri: 'cumhuriyet', selimiye_edirne: 'suleymaniye', arkeoloji_bahcesi: 'roma',
     ankara: 'cumhuriyet', kampus: 'cumhuriyet' };
   Object.keys(NEW_ALIAS).forEach(function (k) { ALIAS[k] = NEW_ALIAS[k]; });
+  Object.keys(P72.ALIAS || {}).forEach(function (k) { ALIAS[k] = P72.ALIAS[k]; });
   var broken = {}; // yüklenemeyen levhalar
   function usable(id) { return Boolean(id && PLATES[id] && !broken[id]); }
   function homeId() { try { var s = P.scene.state(); return s && s.home; } catch (e) { return null; } }

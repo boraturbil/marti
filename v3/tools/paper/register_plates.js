@@ -7,6 +7,7 @@ var path = require('path');
 
 var V3_DIR = path.resolve(__dirname, '..', '..');
 var MANIFEST_PATH = path.join(V3_DIR, 'rev', 'levha72_manifest.json');
+var MANIFEST100_PATH = path.join(V3_DIR, 'rev', 'levha100_manifest.json');
 var PLATE_F_PATH = path.join(__dirname, 'plate_f.json');
 var PROPS_DIR = path.join(V3_DIR, 'assets', 'paper', 'props');
 var OUT_PATH = path.join(V3_DIR, 'scenes', 'plates72.js');
@@ -54,10 +55,23 @@ var TOD_TINT = {
   day: { hue: 0, sat: 1.0, bright: 1.0 },
   dusk: { hue: -8, sat: 1.04, bright: 0.97 },
   night: { hue: -18, sat: 0.92, bright: 0.90 },
-  interior: { hue: 4, sat: 0.96, bright: 0.98 }
+  interior: { hue: 4, sat: 0.96, bright: 0.98 },
+  dawn: { hue: -4, sat: 1.02, bright: 0.99 }
 };
 
-manifest.questions.forEach(function (q) {
+// Yeni 100 levha (rev/levha100_manifest.json). Dosya yüklenemezse düşülecek anlamca yakın eski levha.
+var ALIAS100 = { 'antalya_ilce': 'bogaz', 'izmir_ilce': 'tropik_ada', 'tr_golu': 'milli_park', 'gol': 'milli_park', 'agac': 'milli_park', 'kopek_irki': 'milli_park', 'bursa_ilce': 'karadeniz', 'kanada_eyalet': 'himalaya', 'selale': 'amazon', 'tr_halk_oyunu': 'anadolu_sehri', 'ist_semti': 'kasaba_meydani', 'tr_sarkici': 'konser_salonu', 'yabanci_sarkici': 'konser_salonu', 'tr_havalimani': 'havalimani', 'tr_unesco': 'gobeklitepe', 'yanardag': 'gobeklitepe', 'tr_basbakan': 'lozan_1923', 'kedi_irki': 'pastane_sokagi', 'saat_markasi': 'cremona_atolye', 'olcu_birimi': 'cremona_atolye', 'tr_oyuncu': 'yesilcam', 'tr_tv_kanali': 'yesilcam', 'yonetmen': 'dizi_seti', 'yabanci_dizi': 'dizi_seti', 'eurovision_tr': 'dizi_seti', 'tr_gazete': 'sanayi', 'tr_banka': 'hongkong_finans', 'col': 'col_gecesi', 'firavun': 'col_gecesi', 'alman_eyaleti': 'alp_mandira', 'italya_bolgesi': 'kahve_tepeleri', 'kahve_cesidi': 'kahve_tepeleri', 'abd_eyaleti': 'savan', 'balik': 'liman', 'zeytinyagli': 'manav', 'sos': 'manav', 'kuruyemis': 'manav', 'vitamin': 'manav', 'market_zinciri': 'manav', 'makarna': 'ocakbasi', 'ekmek_hamur': 'ocakbasi', 'fast_food': 'ocakbasi', 'dunya_yemegi': 'baharat_carsisi', 'bakliyat': 'and_teraslari', 'meze': 'monaco', 'f1_takimi': 'monaco', 'cikolata_markasi': 'laboratuvar', 'burc': 'rasathane', 'filozof': 'amfi_tiyatro', 'muharebe': 'amfi_tiyatro', 'dinozor': 'arkeoloji_bahcesi', 'yunan_tanri': 'arkeoloji_bahcesi', 'abd_baskani': 'bm_meydani', 'dil': 'bilim_muzesi', 'tablo': 'bilim_muzesi', 'dunya_muzesi': 'bilim_muzesi', 'ressam': 'amsterdam_kanal', 'dunya_yazari': 'londra_nehri', 'nobel_edebiyat': 'kis_pazari', 'dunya_romani': 'oyuncak_kasaba', 'masal': 'oyuncak_kasaba', 'kutu_oyunu': 'oyuncak_kasaba', 'oyuncak_markasi': 'oyuncak_kasaba', 'cizgi_karakter': 'oyuncak_kasaba', 'bocek': 'oyuncak_kasaba', 'cicek': 'oyuncak_kasaba', 'kus': 'oyuncak_kasaba', 'tr_futbolcu': 'derbi_stadyum', 'futbolcu': 'derbi_stadyum', 'sl_sampiyon': 'derbi_stadyum', 'tr_olimpiyat': 'spor_parki', 'spor_markasi': 'spor_parki', 'tenisci': 'chicago_kort', 'nba_oyuncusu': 'chicago_kort', 'ballon_dor': 'acik_konser', 'dans': 'acik_konser', 'dk_ev_sahibi': 'buenos_aires', 'atletizm_stadyumu': 'barselona_1992', 'satranc_sampiyon': 'kampus', 'teknoloji_sirketi': 'veri_kampusu', 'uygulama': 'veri_kampusu', 'bilgisayar_markasi': 'garaj_1980', 'yazilim': 'ofis_kuleleri', 'web_sitesi': 'arcade_sokagi', 'oyun_karakteri': 'oyun_dunyasi', 'ulasim_araci': 'dunya_fuari', 'oscar_filmi': 'hollywood_1950', 'marvel_filmi': 'seul_gece', 'super_kahraman': 'kristal_maden', 'hp_karakter': 'roma', 'anime': 'singapur_marina', 'elektronik_markasi': 'carsi_bulvari', 'moda_markasi': 'carsi_bulvari', 'kozmetik_markasi': 'carsi_bulvari', 'motosiklet_markasi': 'otomobil_kenti', 'gazli_icecek': 'sahil_spor', 'kasif': 'havana_sokak', 'disney_filmi': 'song_cin', 'tr_romani': 'song_cin', 'tr_sairi': 'song_cin' };
+// "stadyum" eski levhanın kimliği: soru havuzundaki yeni stadyum levhası ayrı adla kaydedilir.
+var RENAME100 = { stadyum: 'atletizm_stadyumu' };
+var entries100 = JSON.parse(fs.readFileSync(MANIFEST100_PATH, 'utf8')).plates.map(function (p) {
+  var id = RENAME100[p.plate_id] || p.plate_id;
+  var tod = p.time_of_day || 'day';
+  var inside = p.interior === true;
+  return { plate_id: id, time_of_day: tod, layout: inside ? 'interior' : 'exterior',
+    movers: (!inside && tod !== 'night') ? [{ lib: 'marti', lane: 'sky' }] : [], motion: null };
+});
+
+manifest.questions.concat(entries100).forEach(function (q) {
   var pid = q.plate_id;
   var f = typeof plateF[pid] === 'number' ? plateF[pid] : 0.668;
   var tod = q.time_of_day || 'day';
@@ -146,16 +160,17 @@ manifest.questions.forEach(function (q) {
     nClouds: nClouds,
     front: front,
     water: water,
-    stars: tod === 'night' || particles.indexOf('yildiz') >= 0
+    stars: (tod === 'night' && !(ALIAS100[pid] && layout === 'interior')) || particles.indexOf('yildiz') >= 0
   };
 });
 
 var src = [
-  '/* PUSULLA v3 — 72 levha kaydi (tools/paper/register_plates.js tarafindan uretildi). */',
+  '/* PUSULLA v3 — levha kaydi (tools/paper/register_plates.js tarafindan uretildi). */',
   '(function (global) {',
   "  'use strict';",
   '  var P = (global.PUSULLA = global.PUSULLA || {});',
   '  P.plates72 = {',
+  '    ALIAS: ' + JSON.stringify(ALIAS100) + ',',
   '    PLATES: ' + JSON.stringify(PLATES, null, 2).replace(/\n/g, '\n    ') + ',',
   '    CAST: ' + JSON.stringify(CAST, null, 2).replace(/\n/g, '\n    '),
   '  };',

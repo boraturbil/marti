@@ -82,6 +82,15 @@ plateIds.forEach(function (id) {
   if (D.PLATES[id].layout === 'interior' && ((c.clouds || []).length || c.bird)) fail(id + ': iç mekanda bulut/kuş olmamalı');
 });
 
+// --- yeni 100 levha: her biri kendi kimliğiyle kayıtlı ve kendine çözülüyor; eski "stadyum" levhası değişmiyor
+var NEW100 = JSON.parse(fs.readFileSync(path.join(V3, 'rev', 'levha100_manifest.json'), 'utf8')).plates
+  .map(function (p) { return p.plate_id === 'stadyum' ? 'atletizm_stadyumu' : p.plate_id; });
+NEW100.forEach(function (id) {
+  if (!D.hasPlate(id) || D.plateId(id) !== id || !D.CAST[id] || !D.CAST[id].plates72) fail('yeni levha kayıtlı değil: ' + id);
+  if (!D.ALIAS[id] || NEW100.indexOf(D.ALIAS[id]) >= 0) fail('yeni levha yedeği eski bir levha olmalı: ' + id);
+});
+if (D.PLATES.stadyum.tod === 'dusk' || D.CAST.stadyum.plates72) fail('eski stadyum levhasının kaydı değişmiş');
+
 // --- ALIAS hedefleri gerçek levha olmalı
 Object.keys(D.ALIAS).forEach(function (k) {
   var a = D.ALIAS[k];

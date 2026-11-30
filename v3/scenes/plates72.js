@@ -1,8 +1,9 @@
-/* PUSULLA v3 — 72 levha kaydi (tools/paper/register_plates.js tarafindan uretildi). */
+/* PUSULLA v3 — levha kaydi (tools/paper/register_plates.js tarafindan uretildi). */
 (function (global) {
   'use strict';
   var P = (global.PUSULLA = global.PUSULLA || {});
   P.plates72 = {
+    ALIAS: {"antalya_ilce":"bogaz","izmir_ilce":"tropik_ada","tr_golu":"milli_park","gol":"milli_park","agac":"milli_park","kopek_irki":"milli_park","bursa_ilce":"karadeniz","kanada_eyalet":"himalaya","selale":"amazon","tr_halk_oyunu":"anadolu_sehri","ist_semti":"kasaba_meydani","tr_sarkici":"konser_salonu","yabanci_sarkici":"konser_salonu","tr_havalimani":"havalimani","tr_unesco":"gobeklitepe","yanardag":"gobeklitepe","tr_basbakan":"lozan_1923","kedi_irki":"pastane_sokagi","saat_markasi":"cremona_atolye","olcu_birimi":"cremona_atolye","tr_oyuncu":"yesilcam","tr_tv_kanali":"yesilcam","yonetmen":"dizi_seti","yabanci_dizi":"dizi_seti","eurovision_tr":"dizi_seti","tr_gazete":"sanayi","tr_banka":"hongkong_finans","col":"col_gecesi","firavun":"col_gecesi","alman_eyaleti":"alp_mandira","italya_bolgesi":"kahve_tepeleri","kahve_cesidi":"kahve_tepeleri","abd_eyaleti":"savan","balik":"liman","zeytinyagli":"manav","sos":"manav","kuruyemis":"manav","vitamin":"manav","market_zinciri":"manav","makarna":"ocakbasi","ekmek_hamur":"ocakbasi","fast_food":"ocakbasi","dunya_yemegi":"baharat_carsisi","bakliyat":"and_teraslari","meze":"monaco","f1_takimi":"monaco","cikolata_markasi":"laboratuvar","burc":"rasathane","filozof":"amfi_tiyatro","muharebe":"amfi_tiyatro","dinozor":"arkeoloji_bahcesi","yunan_tanri":"arkeoloji_bahcesi","abd_baskani":"bm_meydani","dil":"bilim_muzesi","tablo":"bilim_muzesi","dunya_muzesi":"bilim_muzesi","ressam":"amsterdam_kanal","dunya_yazari":"londra_nehri","nobel_edebiyat":"kis_pazari","dunya_romani":"oyuncak_kasaba","masal":"oyuncak_kasaba","kutu_oyunu":"oyuncak_kasaba","oyuncak_markasi":"oyuncak_kasaba","cizgi_karakter":"oyuncak_kasaba","bocek":"oyuncak_kasaba","cicek":"oyuncak_kasaba","kus":"oyuncak_kasaba","tr_futbolcu":"derbi_stadyum","futbolcu":"derbi_stadyum","sl_sampiyon":"derbi_stadyum","tr_olimpiyat":"spor_parki","spor_markasi":"spor_parki","tenisci":"chicago_kort","nba_oyuncusu":"chicago_kort","ballon_dor":"acik_konser","dans":"acik_konser","dk_ev_sahibi":"buenos_aires","atletizm_stadyumu":"barselona_1992","satranc_sampiyon":"kampus","teknoloji_sirketi":"veri_kampusu","uygulama":"veri_kampusu","bilgisayar_markasi":"garaj_1980","yazilim":"ofis_kuleleri","web_sitesi":"arcade_sokagi","oyun_karakteri":"oyun_dunyasi","ulasim_araci":"dunya_fuari","oscar_filmi":"hollywood_1950","marvel_filmi":"seul_gece","super_kahraman":"kristal_maden","hp_karakter":"roma","anime":"singapur_marina","elektronik_markasi":"carsi_bulvari","moda_markasi":"carsi_bulvari","kozmetik_markasi":"carsi_bulvari","motosiklet_markasi":"otomobil_kenti","gazli_icecek":"sahil_spor","kasif":"havana_sokak","disney_filmi":"song_cin","tr_romani":"song_cin","tr_sairi":"song_cin"},
     PLATES: {
       "bogaz": {
         "f": 0.668,
@@ -795,6 +796,1106 @@
         "sat": 1,
         "tod": "day",
         "layout": "exterior"
+      },
+      "izmir_ilce": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "antalya_ilce": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "bursa_ilce": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "ist_semti": {
+        "f": 0.67,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "exterior"
+      },
+      "tr_golu": {
+        "f": 0.66,
+        "tint": {
+          "hue": -4,
+          "sat": 1.02,
+          "bright": 0.99
+        },
+        "sat": 1,
+        "tod": "dawn",
+        "layout": "exterior"
+      },
+      "tr_havalimani": {
+        "f": 0.67,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "interior"
+      },
+      "tr_unesco": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "tr_basbakan": {
+        "f": 0.69,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "tr_sairi": {
+        "f": 0.66,
+        "tint": {
+          "hue": -18,
+          "sat": 0.92,
+          "bright": 0.9
+        },
+        "sat": 1,
+        "tod": "night",
+        "layout": "exterior"
+      },
+      "tr_romani": {
+        "f": 0.67,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "tr_sarkici": {
+        "f": 0.675,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "interior"
+      },
+      "tr_oyuncu": {
+        "f": 0.67,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "tr_gazete": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "tr_tv_kanali": {
+        "f": 0.675,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "interior"
+      },
+      "tr_banka": {
+        "f": 0.665,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "tr_halk_oyunu": {
+        "f": 0.675,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "abd_eyaleti": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "alman_eyaleti": {
+        "f": 0.665,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "italya_bolgesi": {
+        "f": 0.665,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "exterior"
+      },
+      "kanada_eyalet": {
+        "f": 0.668,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "col": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "yanardag": {
+        "f": 0.66,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "exterior"
+      },
+      "gol": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "selale": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "dil": {
+        "f": 0.665,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "makarna": {
+        "f": 0.665,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "kahve_cesidi": {
+        "f": 0.685,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "ekmek_hamur": {
+        "f": 0.67,
+        "tint": {
+          "hue": -4,
+          "sat": 1.02,
+          "bright": 0.99
+        },
+        "sat": 1,
+        "tod": "dawn",
+        "layout": "interior"
+      },
+      "dunya_yemegi": {
+        "f": 0.665,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "exterior"
+      },
+      "kuruyemis": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "sos": {
+        "f": 0.67,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "zeytinyagli": {
+        "f": 0.67,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "exterior"
+      },
+      "meze": {
+        "f": 0.665,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "exterior"
+      },
+      "bakliyat": {
+        "f": 0.665,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "cikolata_markasi": {
+        "f": 0.68,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "kus": {
+        "f": 0.67,
+        "tint": {
+          "hue": -4,
+          "sat": 1.02,
+          "bright": 0.99
+        },
+        "sat": 1,
+        "tod": "dawn",
+        "layout": "exterior"
+      },
+      "kopek_irki": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "kedi_irki": {
+        "f": 0.67,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "interior"
+      },
+      "balik": {
+        "f": 0.665,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "bocek": {
+        "f": 0.67,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "cicek": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "agac": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "dinozor": {
+        "f": 0.668,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "exterior"
+      },
+      "vitamin": {
+        "f": 0.67,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "olcu_birimi": {
+        "f": 0.668,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "burc": {
+        "f": 0.665,
+        "tint": {
+          "hue": -18,
+          "sat": 0.92,
+          "bright": 0.9
+        },
+        "sat": 1,
+        "tod": "night",
+        "layout": "exterior"
+      },
+      "abd_baskani": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "filozof": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "ressam": {
+        "f": 0.665,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "tablo": {
+        "f": 0.665,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "interior"
+      },
+      "kasif": {
+        "f": 0.668,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "muharebe": {
+        "f": 0.665,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "exterior"
+      },
+      "yunan_tanri": {
+        "f": 0.66,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "exterior"
+      },
+      "nobel_edebiyat": {
+        "f": 0.665,
+        "tint": {
+          "hue": -18,
+          "sat": 0.92,
+          "bright": 0.9
+        },
+        "sat": 1,
+        "tod": "night",
+        "layout": "exterior"
+      },
+      "dunya_yazari": {
+        "f": 0.68,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "interior"
+      },
+      "dunya_romani": {
+        "f": 0.665,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "firavun": {
+        "f": 0.665,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "interior"
+      },
+      "tr_futbolcu": {
+        "f": 0.665,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "tr_olimpiyat": {
+        "f": 0.672,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "futbolcu": {
+        "f": 0.675,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "tenisci": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "nba_oyuncusu": {
+        "f": 0.68,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "interior"
+      },
+      "ballon_dor": {
+        "f": 0.685,
+        "tint": {
+          "hue": -18,
+          "sat": 0.92,
+          "bright": 0.9
+        },
+        "sat": 1,
+        "tod": "night",
+        "layout": "interior"
+      },
+      "f1_takimi": {
+        "f": 0.69,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "sl_sampiyon": {
+        "f": 0.66,
+        "tint": {
+          "hue": -18,
+          "sat": 0.92,
+          "bright": 0.9
+        },
+        "sat": 1,
+        "tod": "night",
+        "layout": "exterior"
+      },
+      "dk_ev_sahibi": {
+        "f": 0.66,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "spor_markasi": {
+        "f": 0.68,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "atletizm_stadyumu": {
+        "f": 0.685,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "exterior"
+      },
+      "satranc_sampiyon": {
+        "f": 0.675,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "uygulama": {
+        "f": 0.67,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "web_sitesi": {
+        "f": 0.685,
+        "tint": {
+          "hue": -18,
+          "sat": 0.92,
+          "bright": 0.9
+        },
+        "sat": 1,
+        "tod": "night",
+        "layout": "interior"
+      },
+      "teknoloji_sirketi": {
+        "f": 0.665,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "bilgisayar_markasi": {
+        "f": 0.668,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "yazilim": {
+        "f": 0.668,
+        "tint": {
+          "hue": -18,
+          "sat": 0.92,
+          "bright": 0.9
+        },
+        "sat": 1,
+        "tod": "night",
+        "layout": "interior"
+      },
+      "elektronik_markasi": {
+        "f": 0.67,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "interior"
+      },
+      "ulasim_araci": {
+        "f": 0.668,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "disney_filmi": {
+        "f": 0.665,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "exterior"
+      },
+      "marvel_filmi": {
+        "f": 0.662,
+        "tint": {
+          "hue": -18,
+          "sat": 0.92,
+          "bright": 0.9
+        },
+        "sat": 1,
+        "tod": "night",
+        "layout": "exterior"
+      },
+      "oscar_filmi": {
+        "f": 0.685,
+        "tint": {
+          "hue": -18,
+          "sat": 0.92,
+          "bright": 0.9
+        },
+        "sat": 1,
+        "tod": "night",
+        "layout": "exterior"
+      },
+      "anime": {
+        "f": 0.67,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "exterior"
+      },
+      "yabanci_dizi": {
+        "f": 0.675,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "interior"
+      },
+      "cizgi_karakter": {
+        "f": 0.662,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "super_kahraman": {
+        "f": 0.67,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "interior"
+      },
+      "oyun_karakteri": {
+        "f": 0.672,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "hp_karakter": {
+        "f": 0.665,
+        "tint": {
+          "hue": -18,
+          "sat": 0.92,
+          "bright": 0.9
+        },
+        "sat": 1,
+        "tod": "night",
+        "layout": "exterior"
+      },
+      "masal": {
+        "f": 0.668,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "exterior"
+      },
+      "kutu_oyunu": {
+        "f": 0.675,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "dans": {
+        "f": 0.675,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "interior"
+      },
+      "dunya_muzesi": {
+        "f": 0.662,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "yabanci_sarkici": {
+        "f": 0.668,
+        "tint": {
+          "hue": -18,
+          "sat": 0.92,
+          "bright": 0.9
+        },
+        "sat": 1,
+        "tod": "night",
+        "layout": "interior"
+      },
+      "yonetmen": {
+        "f": 0.675,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "eurovision_tr": {
+        "f": 0.668,
+        "tint": {
+          "hue": -18,
+          "sat": 0.92,
+          "bright": 0.9
+        },
+        "sat": 1,
+        "tod": "night",
+        "layout": "interior"
+      },
+      "fast_food": {
+        "f": 0.695,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "moda_markasi": {
+        "f": 0.675,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "gazli_icecek": {
+        "f": 0.665,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "exterior"
+      },
+      "motosiklet_markasi": {
+        "f": 0.68,
+        "tint": {
+          "hue": -8,
+          "sat": 1.04,
+          "bright": 0.97
+        },
+        "sat": 1,
+        "tod": "dusk",
+        "layout": "exterior"
+      },
+      "saat_markasi": {
+        "f": 0.668,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "kozmetik_markasi": {
+        "f": 0.668,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "market_zinciri": {
+        "f": 0.675,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
+      },
+      "oyuncak_markasi": {
+        "f": 0.67,
+        "tint": {
+          "hue": 0,
+          "sat": 1,
+          "bright": 1
+        },
+        "sat": 1,
+        "tod": "day",
+        "layout": "interior"
       }
     },
     CAST: {
@@ -3826,6 +4927,1564 @@
         ],
         "fg": "dal_sol",
         "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "izmir_ilce": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "antalya_ilce": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "bursa_ilce": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "ist_semti": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tr_golu": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tr_havalimani": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tr_unesco": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tr_basbakan": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tr_sairi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 2,
+        "front": null,
+        "water": null,
+        "stars": true
+      },
+      "tr_romani": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tr_sarkici": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tr_oyuncu": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tr_gazete": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tr_tv_kanali": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tr_banka": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tr_halk_oyunu": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "abd_eyaleti": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "alman_eyaleti": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "italya_bolgesi": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "kanada_eyalet": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "col": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "yanardag": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "gol": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "selale": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "dil": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "makarna": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "kahve_cesidi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "ekmek_hamur": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "dunya_yemegi": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "kuruyemis": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "sos": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "zeytinyagli": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "meze": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "bakliyat": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "cikolata_markasi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "kus": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "kopek_irki": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "kedi_irki": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "balik": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "bocek": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "cicek": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "agac": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "dinozor": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "vitamin": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "olcu_birimi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "burc": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 2,
+        "front": null,
+        "water": null,
+        "stars": true
+      },
+      "abd_baskani": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "filozof": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "ressam": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tablo": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "kasif": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "muharebe": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "yunan_tanri": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "nobel_edebiyat": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 2,
+        "front": null,
+        "water": null,
+        "stars": true
+      },
+      "dunya_yazari": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "dunya_romani": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "firavun": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tr_futbolcu": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tr_olimpiyat": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "futbolcu": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "tenisci": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "nba_oyuncusu": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "ballon_dor": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "f1_takimi": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "sl_sampiyon": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 2,
+        "front": null,
+        "water": null,
+        "stars": true
+      },
+      "dk_ev_sahibi": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "spor_markasi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "atletizm_stadyumu": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "satranc_sampiyon": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "uygulama": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "web_sitesi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "teknoloji_sirketi": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "bilgisayar_markasi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "yazilim": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "elektronik_markasi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "ulasim_araci": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "disney_filmi": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "marvel_filmi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 2,
+        "front": null,
+        "water": null,
+        "stars": true
+      },
+      "oscar_filmi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 2,
+        "front": null,
+        "water": null,
+        "stars": true
+      },
+      "anime": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "yabanci_dizi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "cizgi_karakter": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "super_kahraman": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "oyun_karakteri": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "hp_karakter": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 2,
+        "front": null,
+        "water": null,
+        "stars": true
+      },
+      "masal": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "kutu_oyunu": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "dans": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "dunya_muzesi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "yabanci_sarkici": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "yonetmen": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "eurovision_tr": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "fast_food": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "moda_markasi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "gazli_icecek": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "motosiklet_markasi": {
+        "movers": [
+          {
+            "lib": "marti",
+            "lane": "sky",
+            "src": "bogaz_kus",
+            "kind": "bird",
+            "w": 0.032,
+            "v": 34,
+            "frames": 2,
+            "beak": "bogaz",
+            "flap": 3.2,
+            "y": 0.22,
+            "sky": 0.19
+          }
+        ],
+        "particles": [],
+        "fg": null,
+        "nClouds": 4,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "saat_markasi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "kozmetik_markasi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "market_zinciri": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
+        "front": null,
+        "water": null,
+        "stars": false
+      },
+      "oyuncak_markasi": {
+        "movers": [],
+        "particles": [],
+        "fg": null,
+        "nClouds": 0,
         "front": null,
         "water": null,
         "stars": false

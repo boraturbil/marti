@@ -1,3 +1,11 @@
+## UPDATE 2026-11-30 — 100 new plates wired + new-question pipeline (in progress)
+- 100 plates added: v3/assets/paper/bg_<id>.webp (2688x1520), registered via tools/paper/register_plates.js (now reads levha72 + levha100 manifests; 172 plates; the old 72 entries are unchanged). Fallback aliases come from plates72.js (one line added in scenes/diorama.js). Walkway f in plate_f.json was estimated from gridded contact sheets and checked on overlay sheets (2 of 4 viewed); NOT yet verified in the running game (browser pane was unavailable).
+- The new "stadyum" plate is registered as `atletizm_stadyumu` (old `stadyum` plate keeps its id); the stadium question must use that scene.
+- New plates have no water/road movers (exterior day/dusk/dawn get clouds + birds, interiors nothing). They show in gameplay only once the new questions land; preview with ?scene=<id>.
+- Tests: plates72_test PASS, scene_pick 46/46, scene_smoke 50/50, game_smoke 9/9, walk_sync 3/3, match 23/23, v2 868/868.
+- New 100 questions: 0 wired yet. Brief in v3/rev/new100/BRIEF.md (local, uncommitted), harvester tools/harvest/45_generic.js (uncommitted); worker agents still building pools. Google Trends is blocked again (stopped at antik_kent_tr_01, 34 done); retry some hours later. P-only questions must not ship without Trends shares.
+- Also done: kaş/Kas false accept fixed (matcher strictInvalid), walk_sync_test fixed, removed refs/put_list.txt (signed upload URLs; still in git history, expired 2026-11-30 18:50 TRT; no force push).
+
 ## UPDATE 2026-11-30 character variants (read first)
 - Round 5 (film-exact fan looks): turtle generated first try; fox, squirrel, gazelle, rabbit, cat blocked by the safety filter, then generated on retry with costume-only descriptions (no film or person names). All 6 in fan_birebir/ (local only). Balance now 4866.42. Waiting for user feedback.
 - Paper-cut animal sheets (Higgsfield gpt_image_2_6, cat ref 0cce57c2) in v3/shots/ai_bg/karakterler/. LOCAL ONLY: not pushed, not wired into the game.
