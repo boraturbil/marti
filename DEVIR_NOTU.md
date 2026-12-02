@@ -1,3 +1,10 @@
+## UPDATE 2026-12-02 (dal `claude/geri-sayim` -> entegrasyon; read first)
+- Yeni oyuna geri sayım (`v3/ui/countdown.js`): sorular cihazın yerel saatiyle 00:00'da yenilenir. Gün sonucunda "Yeni oyun" sayacı (kağıt rakam taşları); menüde gün bittiyse pusula ortasında yalnız sayaç (kullanıcı seçimi; TAMAM yazısı yok). Gece yarısı menü/özetteyken taze menüye döner, soru ortasında dokunmaz. Test `tools/countdown_test.js` 6/6.
+- Günün rotasında soru tekrarı yok (`game.js planDayQids`): çapraz olmayan 12 soru birbirinden ve çapraz sorulardan farklı, mod içinde tekrar yok. ÇAPRAZ MODLAR şimdilik aynı 4 soruyu paylaşır (tarayıcı, sosyal medya, film, şarkı: tek uygun olanlar; kullanıcı kararı "soru ekleyince düzeltiriz"). Tekrarlı yarım gün kaydı açılışta onarılır. game_smoke'a 2 test.
+- Sonuç örnekleri modun gösterdiği bilgiyi (yıl/pay) taşıyan satırdan seçilir. Oyuncunun ölçülmemiş cevabında pay boş kalır (kullanıcı: böyle kalsın; çözüm Trends ölçümünü genişletmek).
+- Katman kareleri sembollü (★ ◆ ● ▲ ▼). Palet: ÇOK YAKIN mor, YAKIN yeşil, UZAK mavi (bir aşağı kaydı), TAM/ZAYIF aynı; paylaşım emojileri 🟪🟩🟦.
+- Bilinen: game_smoke "biten gun tekrar oynanamaz - EPOCH oncesi #1" tarih geçtiği için düşüyor (test 1. günü bekliyor), kod hatası değil. Headless Edge bu makinede ara ara açılmıyor (DevTools satırı gelmiyor).
+
 ## UPDATE 2026-11-30 (later) — new-question status, data size, open items
 - Drafts delivered: 51 (W3 31 + W4 20); 0 in the game. W1 and W2 were still running when this was written. Worker files are local and uncommitted: v3/data/manual/<new ids>.js, v3/rev/new100/ (BRIEF, q_W*.json, W*_report.md), v3/tools/harvest/45_generic.js, new100.json, spec_W*.json, out/raw_<id>.json. They exist only on this PC.
 - Data-loss bug: many Wikidata names exist only as language "mul"; 45_generic + lib read tr/en and silently drop rows (e.g. Federer, Djokovic, Michael Jordan, Kobe). W4 patched it only in a private scratch wrapper (do NOT --force re-harvest W4 pools). W1/W2 were warned. W3 pools still need a check; fix the shared harvester before any new harvest.
@@ -204,6 +211,7 @@ klasik script (file:// açılır), harici kütüphane/API yok (tarandı: http/fe
 Opus kontrol/plan (alt ajan) → agy hydrogen/argon uygular (dosya sahipliğine göre en çok 3 paralel işçi) → Opus kontrol. DERS: paralel agy işçileri birbirinin dosyasını yedekten geri yüklememeli; brief'te dosya sahipliği ve "geri yükleme yok" yazılmalı, brief dosyaları benzersiz adlı olmalı.
 
 ## Kim ne yapıyor
+- 2026-12-02 Claude (dal `claude/geri-sayim`, entegrasyon'a gönderildi): bitti; düzenlediği `v3/ui/countdown.js`, `ui/menu.js`, `ui/screens.js`, `ui/tiers.js`, `ui/story.js`, `game.js`, `config.js`, `engine.js`, `paper.css`, `style.css`, `index.html`, `tools/game_smoke.js`, `tools/countdown_test.js`.
 - 2026-11-29 Claude (bitiş ekranı + arka plan oturumu, dal `claude/bitis-ekrani`, PR ile entegrasyon'a): bitti, düzenlediği: `v3/ui/screens.js`, yeni `v3/ui/story.js`, `v3/style.css` + `v3/paper.css` (yalnız özet/mod sonucu blokları), `v3/game.js` (günlük skor tutarlılığı), `v3/index.html` (script etiketi), `v3/tools/tier_full_test.js`; `v3/scenes/diorama.js`, `v3/tools/paper/lib_sprites*.js`, `v3/assets/paper/props/lib/`, `v3/tools/plates72_test.js`.
 - 2026-11-29 Claude (Emir session): stopped at the user's request; everything pushed to entegrasyon; no one is editing v3 files now.
 - `agy arkaplan` + `entegrasyon`: TAMAM (2026-11-23, dal `agy/arkaplan`). 36 yeni sahne (`v3/scenes/bg_a.js..bg_f.js`) + `PICK_BY_YEAR` (46 yıl sahnesi + `bogaz` = 47 tema), `walker.js` `ROADS` (47 palet), `index.html`, `game.js`/`ui/question.js` isteğe bağlı `scene` alanı, `q_demo.js`/`q_demo2.js` 4 soru `scene` etiketi, `v3/tools/scene_pick_test.js` eklendi.
