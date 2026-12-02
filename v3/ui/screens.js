@@ -162,7 +162,7 @@
     rows.forEach(function (r, i) {
       var t = r.tierId || 'zayif';
       box.appendChild(h('div', { class: 'tex-row', role: 'row', style: '--i:' + i }, [
-        h('span', { class: 'tex-tier', role: 'cell', style: 'color:' + tierText(t) }, [h('i', { style: 'background:var(--tier-' + t + ')' }), U.tierLabel(t)]),
+        h('span', { class: 'tex-tier', role: 'cell', style: 'color:' + tierText(t) }, [h('i', { class: 'tsym', 'aria-hidden': 'true', style: 'background:var(--tier-' + t + ')', text: ((ui.parts.tiers && ui.parts.tiers.SYM) || {})[t] || '' }), U.tierLabel(t)]),
         h('span', { class: 'tex-pts', role: 'cell', text: '+' + (r.points || 0) }),
         h('span', { class: 'tex-ans', role: 'cell' }, [
           h('small', { class: 'tex-subj', text: r.subject || '' }),

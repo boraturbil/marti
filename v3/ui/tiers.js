@@ -19,6 +19,8 @@
 
   // metin rengi: pas/süre dolu dolgu rengi AA vermez, --dim-strong kullan
   function tierText(t) { return (t === 'pas' || t === 'sure') ? 'var(--dim-strong)' : 'var(--tier-' + t + ')'; }
+  // katman sembolleri: üst şeritteki karelerle aynı (ui/question.js PIP_SYM)
+  var SYM = { tam: '★', cokyakin: '◆', yakin: '●', uzak: '▲', zayif: '▼', pas: '–', sure: '–' };
   function hasYear(y) { return y !== null && y !== undefined && y !== '' && !isNaN(+y); }
   function fy(y, approx) {
     var c = ui.parts.charts;
@@ -85,7 +87,7 @@
         if ((kind === 'pop' || kind === 'combo') && ex.share !== null && ex.share !== undefined) meta.push(shTxt[li]);
       }
       tbl.appendChild(h('div', { class: 'tex-row' + (ex && ex.isPlayer ? ' is-you' : '') + (ex ? '' : ' is-empty'), role: 'row' }, [
-        h('span', { class: 'tex-tier', style: 'color:' + tierText(t) }, [h('i', { style: 'background:var(--tier-' + t + ')' }), U.tierLabel(t)]),
+        h('span', { class: 'tex-tier', style: 'color:' + tierText(t) }, [h('i', { class: 'tsym', 'aria-hidden': 'true', style: 'background:var(--tier-' + t + ')', text: SYM[t] || '' }), U.tierLabel(t)]),
         h('span', { class: 'tex-pts', text: '+' + tierPoints(t) }),
         h('span', { class: 'tex-ans' }, ex ? [
           h('b', { text: ex.label || '' })
@@ -144,5 +146,5 @@
     return true;
   }
 
-  ui.parts.tiers = { pick: pick, examples: examples, timeline: timeline };
+  ui.parts.tiers = { pick: pick, examples: examples, timeline: timeline, SYM: SYM };
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -684,3 +684,9 @@ body.paper .pu-scene { display: none; }
 .paper .day-sum .ds-next { padding: 8px 12px 7px; margin-top: 10px; }
 .paper .day-sum .ds-next .cd-pair i { width: 26px; height: 34px; font-size: 22px; }
 .paper .day-sum .ds-next .cd-sep { padding-top: 5px; font-size: 19px; }
+
+/* katman kareleri içinde sembol (★ ◆ ● ▲ ▼): üst şeritteki ilerleme kareleriyle aynı dil (2026-12-02) */
+.paper .tex-tier i.tsym { display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 4px; color: #fff; font: 800 11px/1 var(--font-display); font-style: normal;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, .25); box-shadow: inset 0 -2px 0 rgba(0, 0, 0, .2), 0 1px 0 rgba(60, 40, 20, .3); }
+.paper .tex-tier i.tsym[style*='--tier-pas'], .paper .tex-tier i.tsym[style*='--tier-sure'] { color: #3b2d4a; text-shadow: none; }
+.paper .sum-tex .tex-tier i.tsym { width: 22px; height: 22px; font-size: 13px; border-radius: 5px; }
