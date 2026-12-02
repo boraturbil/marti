@@ -11,7 +11,7 @@
   var W = 1080, H = 1920; // Instagram üst/alt ~250 px arayüz altında kalır: içerik 236..1660 arasında
   var SRC = { bg: 'assets/paper/bg_bogaz.webp', cat: 'assets/paper/cat_happy.webp', rose: 'assets/paper/pusula.webp' };
   var CAT_FRAMES = 4, CAT_FRAME = 2; // zıplayıp yumruk kaldıran kare
-  var TIER = { tam: '#dca62b', cokyakin: '#6f9a3c', yakin: '#3f7f96', uzak: '#d2793f', zayif: '#b54848', pas: '#b3a593', sure: '#b3a593' };
+  var TIER = { tam: '#dca62b', cokyakin: '#8a5cb8', yakin: '#6f9a3c', uzak: '#3f7f96', zayif: '#b54848', pas: '#b3a593', sure: '#b3a593' };
   var INK = '#2c1d38', COBALT = '#2448a0', RED = '#c8363c', GOLD = '#e8a526', SHEET = '#f6ead2', EDGE = '#bfa274';
   var FONT = '"Baloo 2", "Segoe UI", system-ui, sans-serif';
   var imgs = null;

@@ -1028,7 +1028,7 @@
   }
 
   function tierEmojiOf(tierId) {
-    var map = { tam: '🟨', cokyakin: '🟩', yakin: '🟦', uzak: '🟧', zayif: '🟥', pas: '⬜', sure: '⬜' };
+    var map = { tam: '🟨', cokyakin: '🟪', yakin: '🟩', uzak: '🟦', zayif: '🟥', pas: '⬜', sure: '⬜' };
     return map[tierId] || '⬜';
   }
 

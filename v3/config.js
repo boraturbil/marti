@@ -7,9 +7,9 @@
 
   var TIERS = [
     T('tam',      'TAM İSABET', 100, '🟨', '--tier-tam'),
-    T('cokyakin', 'ÇOK YAKIN',   70, '🟩', '--tier-cokyakin'),
-    T('yakin',    'YAKIN',       50, '🟦', '--tier-yakin'),
-    T('uzak',     'UZAK',        30, '🟧', '--tier-uzak'),
+    T('cokyakin', 'ÇOK YAKIN',   70, '🟪', '--tier-cokyakin'),
+    T('yakin',    'YAKIN',       50, '🟩', '--tier-yakin'),
+    T('uzak',     'UZAK',        30, '🟦', '--tier-uzak'),
     T('zayif',    'ZAYIF',       10, '🟥', '--tier-zayif')
   ];
 

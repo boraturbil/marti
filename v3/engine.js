@@ -6,9 +6,9 @@
 
   var TIERS = CFG.TIERS || [
     { id: 'tam',      label: 'TAM İSABET', points: 100, emoji: '🟨', cssVar: '--tier-tam' },
-    { id: 'cokyakin', label: 'ÇOK YAKIN',   points: 70,  emoji: '🟩', cssVar: '--tier-cokyakin' },
-    { id: 'yakin',    label: 'YAKIN',       points: 50,  emoji: '🟦', cssVar: '--tier-yakin' },
-    { id: 'uzak',     label: 'UZAK',        points: 30,  emoji: '🟧', cssVar: '--tier-uzak' },
+    { id: 'cokyakin', label: 'ÇOK YAKIN',   points: 70,  emoji: '🟪', cssVar: '--tier-cokyakin' },
+    { id: 'yakin',    label: 'YAKIN',       points: 50,  emoji: '🟩', cssVar: '--tier-yakin' },
+    { id: 'uzak',     label: 'UZAK',        points: 30,  emoji: '🟦', cssVar: '--tier-uzak' },
     { id: 'zayif',    label: 'ZAYIF',       points: 10,  emoji: '🟥', cssVar: '--tier-zayif' }
   ];
 
