@@ -101,7 +101,7 @@
     syncCountdown(meta);
   }
 
-  /* Yeni oyuna geri sayım (yalnız günün oyunu bittiyse): pusulanın ortasında TAMAM + kalan süre (kullanıcı seçimi 2026-12-02) */
+  /* Yeni oyuna geri sayım (yalnız günün oyunu bittiyse): pusulanın ortasında yalnız kalan süre (kullanıcı seçimi 2026-12-02) */
   var cdOn = false, cdBound = false;
   function syncCountdown(meta) {
     var CD = ui.parts.countdown; if (!CD) return;
@@ -109,8 +109,10 @@
     var hub = rose && rose.el && rose.el.querySelector('.pc-hub');
     if (hub) {
       hub.classList.toggle('is-cd', cdOn);
-      var top = hub.querySelector('.pc-rota');
-      if (top) top.textContent = cdOn ? 'TAMAM' : 'OYNA';
+      // gün bittiyse ortada yalnız sayaç (ortalanmış); değilse OYNA + x/24
+      var top = hub.querySelector('.pc-rota'), tot = hub.querySelector('.pc-total');
+      if (top) { top.textContent = 'OYNA'; top.style.display = cdOn ? 'none' : ''; }
+      if (tot) tot.setAttribute('y', cdOn ? '1' : '12');
     }
     if (cdBound || !hub) return;
     cdBound = true;

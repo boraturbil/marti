@@ -673,9 +673,8 @@ body.paper .pu-scene { display: none; }
 .paper .ds-next-txt b { font: 800 20px/1.1 var(--font-display); color: var(--cobalt); }
 .paper .ds-next-txt span { font: 600 14px/1.3 var(--font-body, sans-serif); color: var(--muted); }
 
-/* menü: pusula ortası (TAMAM + sayaç) */
-.pc-hub.is-cd .pc-rota { font-size: 11px; fill: #8a5600; letter-spacing: .04em; }
-.pc-hub.is-cd .pc-total { font-size: 10.5px; fill: #2448a0; font-variant-numeric: tabular-nums; }
+/* menü: pusula ortası (yalnız sayaç) */
+.pc-hub.is-cd .pc-total { font-size: 12.5px; fill: #2448a0; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
 
 @media (max-width: 640px) {
   .paper .day-sum .ds-next { flex-direction: column; align-items: flex-start; gap: 8px; }
