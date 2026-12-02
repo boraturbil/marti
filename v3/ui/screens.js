@@ -240,6 +240,12 @@
       ]),
       grid
     ]);
+    // yeni güne geri sayım: sorular her gece 00:00'da yenilenir
+    var CD = ui.parts.countdown;
+    if (CD) box.appendChild(h('div', { class: 'ds-next' }, [
+      h('div', { class: 'ds-next-txt' }, [h('b', { text: 'Yeni oyun' }), h('span', { text: 'Sorular her gece 00:00’da yenilenir.' })]),
+      CD.tiles()
+    ]));
     var story = ui.parts.story;
     var acts = [];
     if (story) {
