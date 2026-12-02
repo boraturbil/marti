@@ -32,7 +32,7 @@
     return (m && m[t] && typeof m[t].points === 'number') ? m[t].points : POINTS[t];
   }
 
-  // Katman başına bir örnek: oyuncunun katmanında oyuncunun cevabı, diğerlerinde isPlayer > isBest > en yüksek pay > en yüksek pv (sl; Wikipedia ilgisinden tahmini).
+  // Katman başına bir örnek: oyuncunun katmanında oyuncunun cevabı; diğerlerinde önce bilgisi tam satır, sonra motor sırası / moda göre en iyi.
   function pick(d) {
     var dots = (d && d.dots) || [];
     if (!dots.length || !dots.some(function (x) { return x && x.tierId; })) return null;
@@ -43,9 +43,16 @@
       if (!ex) {
         // Katmanın EN İYİ cevabı gösterilir: motor sırası (rank) varsa o; yoksa moda göre
         // (YENİ en yeni yıl, ESKİ en eski yıl, NADİR en düşük pay, diğerleri en yüksek pay).
-        var mode = d && d.modeId;
+        var mode = d && d.modeId, kind = (d && d.kind) || 'pop';
         var num = function (v, dflt) { return (typeof v === 'number' && !isNaN(v)) ? v : dflt; };
+        // örnek satır, modun gösterdiği bilgiyi taşısın (çapraz: yıl + pay, zaman: yıl, pay: pay); eksik olanlar sona
+        var full = function (x) {
+          var y = hasYear(x.year), sh = typeof x.share === 'number' && !isNaN(x.share) && x.share > 0;
+          return kind === 'combo' ? (y && sh ? 1 : 0) : kind === 'time' ? (y ? 1 : 0) : (sh ? 1 : 0);
+        };
         grp.slice().sort(function (a, b) {
+          var fa = full(a), fb = full(b);
+          if (fa !== fb) return fb - fa;
           var ra = num(a.rank, Infinity), rb = num(b.rank, Infinity);
           if (ra !== rb) return ra - rb;
           if (mode === 'yeni') return num(b.year, -Infinity) - num(a.year, -Infinity);

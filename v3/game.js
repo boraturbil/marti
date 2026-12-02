@@ -1409,10 +1409,93 @@
     return t;
   }
 
+  /* Günün soru dağıtımı: hiçbir soru gün içinde iki kez sorulmaz (kullanıcı kuralı 2026-12-02).
+   * Tek istisna: çapraz modlara (klasik/gündem/antika/keşif) uygun soru az olduğu için bu dört mod şimdilik
+   * aynı soruları paylaşabilir; yine de bir mod içinde tekrar yok ve çapraz sorular diğer modlarda kullanılmaz.
+   * keep: { mod: [zaten cevaplanmış soru id'leri] } (yarım günün onarımı; bunlar yerinde kalır). */
+  var COMBO_LEGS = ['klasik', 'gundem', 'antika', 'kesif'];
+  function planDayQids(route, plan, seedKey, keep) {
+    var per = perMode(), all = getLoadedQuestions(), qids = {}, used = {}, comboUse = {};
+    var elig = {};
+    route.forEach(function (m) { elig[m] = all.filter(function (q) { return isEligibleForMode(q, m); }); });
+    var comboQ = {};
+    COMBO_LEGS.forEach(function (m) { (elig[m] || []).forEach(function (q) { comboQ[q.id] = true; }); });
+    function isCombo(m) { return COMBO_LEGS.indexOf(m) >= 0; }
+    function rng(tag) { return P.daily && P.daily.mulberry32 ? P.daily.mulberry32(P.daily.fnv1a(seedKey + '|' + tag)) : Math.random; }
+    function shuffled(list, tag) { return P.daily && P.daily.shuffle ? P.daily.shuffle(list.slice(), rng(tag)) : list.slice(); }
+    // cevaplanmış sorular yerinde kalır ve "kullanıldı" sayılır
+    route.forEach(function (m) {
+      qids[m] = ((keep && keep[m]) || []).slice(0, per);
+      qids[m].forEach(function (id) { if (isCombo(m)) comboUse[id] = (comboUse[id] || 0) + 1; else used[id] = true; });
+    });
+    function canTake(m, id) {
+      if (qids[m].indexOf(id) >= 0) return false; // aynı modda iki kez yok
+      if (isCombo(m)) return !used[id];
+      return !used[id] && !comboUse[id];
+    }
+    function take(m, id) { qids[m].push(id); if (isCombo(m)) comboUse[id] = (comboUse[id] || 0) + 1; else used[id] = true; }
+    // önce çapraz olmayan modlar (çapraz soruları kullanmadan), sonra çapraz modlar (en az kullanılan önce)
+    var order = route.filter(function (m) { return !isCombo(m); }).concat(route.filter(isCombo));
+    order.forEach(function (m) {
+      var pref = ((plan && plan.legs && plan.legs[m]) || []).map(function (q) { return q.id; });
+      var pool = shuffled(elig[m] || [], 'doldur|' + m).map(function (q) { return q.id; });
+      var cand = pref.concat(pool);
+      if (!isCombo(m)) cand = cand.filter(function (id) { return !comboQ[id]; }).concat(cand.filter(function (id) { return comboQ[id]; }));
+      else cand.sort(function (a, b) { return (comboUse[a] || 0) - (comboUse[b] || 0); }); // sort kararlı: eşitlikte karışık sıra korunur
+      for (var c = 0; c < cand.length && qids[m].length < per; c++) {
+        if (canTake(m, cand[c])) take(m, cand[c]);
+      }
+    });
+    // son çare (uygun soru tükendiyse): henüz hiç kullanılmamış herhangi bir soru; tekrar yine yok
+    order.forEach(function (m) {
+      if (qids[m].length >= per) return;
+      var rest = shuffled(all, 'yedek|' + m).map(function (q) { return q.id; });
+      for (var c = 0; c < rest.length && qids[m].length < per; c++) {
+        var id = rest[c];
+        if (!used[id] && !comboUse[id] && qids[m].indexOf(id) < 0) take(m, id);
+      }
+    });
+    // yalnız yozlaşmış durumda (yüklü soru günden azsa) boş mod kalmasın: mod içinde yine tekrar yok
+    order.forEach(function (m) {
+      if (qids[m].length) return;
+      var any = shuffled(elig[m].length ? elig[m] : all, 'bos|' + m).map(function (q) { return q.id; });
+      for (var c = 0; c < any.length && qids[m].length < per; c++) if (qids[m].indexOf(any[c]) < 0) take(m, any[c]);
+    });
+    return qids;
+  }
+  // yarım günün kaydı tekrar içeriyorsa cevaplanmamış yerleri yeniden dağıt
+  function repairDayQids(rec) {
+    if (!rec || rec.fmt !== 2 || rec.completed || !rec.qids) return false;
+    var route = rec.route || getRoute(), seen = {}, bad = false;
+    var all = getLoadedQuestions(), byId = {};
+    all.forEach(function (q) { byId[q.id] = q; });
+    route.forEach(function (m) {
+      var ids = rec.qids[m] || [], inLeg = {}, answered = ((rec.legs && rec.legs[m] && rec.legs[m].rows) || []).length;
+      ids.forEach(function (id, k) { if (k >= answered && (!byId[id] || !isEligibleForMode(byId[id], m))) bad = true; });
+      ids.forEach(function (id) {
+        if (inLeg[id]) bad = true;
+        inLeg[id] = true;
+        if (COMBO_LEGS.indexOf(m) < 0) { if (seen[id]) bad = true; seen[id] = true; }
+      });
+    });
+    route.forEach(function (m) {
+      if (COMBO_LEGS.indexOf(m) >= 0) (rec.qids[m] || []).forEach(function (id) { if (seen[id]) bad = true; });
+    });
+    if (!bad) return false;
+    var keep = {};
+    route.forEach(function (m) {
+      var L = rec.legs && rec.legs[m];
+      keep[m] = ((L && L.rows) || []).map(function (r) { return r.qId; }).filter(Boolean);
+    });
+    var plan = P.daily && P.daily.getDailyRoute ? P.daily.getDailyRoute(rec.seedKey || getTodayKey(), getLoadedQuestions()) : { legs: {} };
+    rec.qids = planDayQids(route, plan, rec.seedKey || getTodayKey(), keep);
+    return true;
+  }
+
   function ensureDayRecord(s, key) {
     s.days = s.days || {};
     var rec = s.days[key];
-    if (rec && rec.fmt === 2) return rec;
+    if (rec && rec.fmt === 2) { repairDayQids(rec); return rec; }
     if (rec && rec.completed) return rec; // eski biçimde tamamlanmış gün: olduğu gibi göster
 
     var route = getRoute().slice();
@@ -1421,21 +1504,9 @@
     var plan = (P.daily && typeof P.daily.getDailyRoute === 'function')
       ? P.daily.getDailyRoute(seedKey, all)
       : { legs: {} };
-    var qids = {};
+    var qids = planDayQids(route, plan, seedKey, null);
     var legs = {};
-    var per = perMode();
-    for (var i = 0; i < route.length; i++) {
-      var m = route[i];
-      var arr = (plan.legs && plan.legs[m]) || [];
-      var ids = [];
-      for (var a = 0; a < arr.length && ids.length < per; a++) ids.push(arr[a].id);
-      if (ids.length < per) {
-        var extra = selectFreeQuestions(m, per);
-        for (var e = 0; e < extra.length && ids.length < per; e++) ids.push(extra[e].id);
-      }
-      qids[m] = ids;
-      legs[m] = { rows: [], score: 0, completed: false };
-    }
+    for (var i = 0; i < route.length; i++) legs[route[i]] = { rows: [], score: 0, completed: false };
     rec = {
       fmt: 2,
       route: route,
@@ -1486,15 +1557,21 @@
     var qMap = {};
     for (var i = 0; i < all.length; i++) qMap[all[i].id] = all[i];
     var ids = (rec.qids && rec.qids[m]) || [];
+    // kayıttaki id eksik/uygunsuzsa günün dağıtımı yeniden kurulur (tekrar üretmeyen tek yol: planDayQids)
+    var broken = false;
+    for (var k0 = 0; k0 < Math.min(per, ids.length || per); k0++) { if (!qMap[ids[k0]]) broken = true; }
+    if (broken) {
+      var keep = {};
+      route.forEach(function (rm) { var L = rec.legs && rec.legs[rm]; keep[rm] = ((L && L.rows) || []).map(function (r) { return r.qId; }).filter(Boolean); });
+      var plan0 = P.daily && P.daily.getDailyRoute ? P.daily.getDailyRoute(rec.seedKey || getTodayKey(), all) : { legs: {} };
+      rec.qids = planDayQids(route, plan0, rec.seedKey || getTodayKey(), keep);
+      ids = rec.qids[m] || [];
+      var s0 = readStore(); if (s0.days && s0.days[state.dailyKey || getTodayKey()]) { s0.days[state.dailyKey || getTodayKey()].qids = rec.qids; writeStore(s0); }
+    }
     var qs = [];
-    var fresh = null;
     for (var k = 0; k < per; k++) {
       var qq = qMap[ids[k]];
-      if (!qq || !isEligibleForMode(qq, m)) {
-        if (!fresh) fresh = selectFreeQuestions(m, per);
-        qq = fresh[k % Math.max(1, fresh.length)];
-      }
-      if (qq) qs.push(qq);
+      if (qq && qs.indexOf(qq) < 0) qs.push(qq);
     }
 
     clearPending();

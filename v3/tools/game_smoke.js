@@ -326,5 +326,49 @@ test('mod ortalamasi (modeTotals/modeCounts) <= 100, eski kayit onarilir', funct
   assert.ok(fixed.modeTotals.yaygin / fixed.modeCounts.yaygin <= 100, 'migrasyon');
 });
 
+// 1b. Gün içinde soru tekrarı yok (kullanıcı kuralı 2026-12-02): çapraz modlar şimdilik kendi aralarında paylaşabilir
+var COMBO = ['klasik', 'gundem', 'antika', 'kesif'];
+function checkNoRepeat(qids, label) {
+  var seen = {}, comboSeen = {};
+  Object.keys(qids).forEach(function (m) {
+    var inLeg = {};
+    qids[m].forEach(function (id) {
+      assert.ok(!inLeg[id], label + ': ' + m + ' modunda ' + id + ' iki kez');
+      inLeg[id] = true;
+      if (COMBO.indexOf(m) >= 0) comboSeen[id] = true;
+      else { assert.ok(!seen[id], label + ': ' + id + ' iki çapraz olmayan modda'); seen[id] = true; }
+    });
+  });
+  Object.keys(comboSeen).forEach(function (id) { assert.ok(!seen[id], label + ': çapraz soru ' + id + ' başka modda da'); });
+}
+test('gunluk rota: soru tekrari yok, oynanan sorular da tekrarsiz', function () {
+  resetAll();
+  P.actions.startDaily();
+  var rec = storeDay();
+  checkNoRepeat(rec.qids, 'kayit');
+  var played = {};
+  for (var leg = 0; leg < 8; leg++) {
+    var m = P.config.DAILY_ROUTE[leg];
+    played[m] = [];
+    for (var i = 0; i < 3; i++) { played[m].push(P.state.get().question.id); answerCurrent(); P.actions.next(); }
+    if (leg < 7) P.actions.nextDailyMode();
+  }
+  checkNoRepeat(played, 'oynanan');
+});
+test('tekrar iceren yarim gun kaydi acilista onarilir (cevaplananlar yerinde)', function () {
+  resetAll();
+  P.actions.startDaily();
+  answerCurrent(); P.actions.next(); // yaygın 1. soru cevaplandı
+  var s = P.store.read(), key = P.daily.getTodayKey(), rec = s.days[key];
+  var first = rec.legs.yaygin.rows[0].qId;
+  rec.qids.nadir = [rec.qids.yaygin[1], rec.qids.yaygin[1], rec.qids.nadir[2]]; // bozuk: tekrar
+  P.store.write(s);
+  P.actions.toMenu();
+  P.actions.startDaily();
+  var fixed = storeDay();
+  checkNoRepeat(fixed.qids, 'onarim');
+  assert.strictEqual(fixed.qids.yaygin[0], first, 'cevaplanan soru yerinde');
+});
+
 console.log('game_smoke: ' + passed + '/' + total);
 process.exit(passed === total ? 0 : 1);
