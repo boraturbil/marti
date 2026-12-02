@@ -57,17 +57,6 @@
       h('p', { class: 'mi-desc', text: DESC[id] || '' })
     ]);
 
-    var CD = ui.parts.countdown;
-    if (id === 'rota' && meta.completed && CD && CD.variant() === 'b') {
-      // fikir B: günün oyunu bittiyse bilgi kartı yeni oyuna geri sayar
-      U.append(box, h('div', { class: 'mi-cd' }, [
-        h('span', { class: 'over', text: 'Yeni oyuna' }),
-        CD.tiles({ cls: 'cd-tiles--card' }),
-        h('p', { class: 'mi-cd-note' }, ['Bugünün 24 sorusunu bitirdin: ', h('b', { text: String(meta.score || 0) + ' puan' }), '. Yeni sorular gece 00:00’da.'])
-      ]));
-      U.append(box, h('button', { class: 'btn btn-primary btn-cta', type: 'button', style: '--accent:var(--mode-rota)', onclick: function () { start(id); } }, ['Sonucu gör', U.kbd('↵')]));
-      return;
-    }
     var f1, f2;
     if (id === 'rota') { f1 = ['Bugün', meta.done, '/ ' + meta.total]; f2 = ['Seri', data.streak || 0, 'gün']; }
     else { f1 = ['Günlük', Math.min(3, +prog[id] || 0), '/ 3']; f2 = ['Oyun', 'Serbest', '']; }
@@ -112,26 +101,24 @@
     syncCountdown(meta);
   }
 
-  /* Yeni oyuna geri sayım (yalnız günün oyunu bittiyse). Fikirler ?sayac=a|b|c:
-   * A pusulanın ortası (TAMAM + sayaç), B bilgi kartı (renderInfo), C üst şerit (seri etiketinin yanında). */
-  var cdOn = { a: false, c: false }, cdBound = false;
+  /* Yeni oyuna geri sayım (yalnız günün oyunu bittiyse): pusulanın ortasında TAMAM + kalan süre (kullanıcı seçimi 2026-12-02) */
+  var cdOn = false, cdBound = false;
   function syncCountdown(meta) {
     var CD = ui.parts.countdown; if (!CD) return;
-    var v = CD.variant(), done = !!(meta && meta.completed);
-    cdOn.a = done && v === 'a' && !!rose;
-    cdOn.c = done && v === 'c';
-    if (els.cdTag) els.cdTag.hidden = !cdOn.c;
+    cdOn = !!(meta && meta.completed) && !!rose;
     var hub = rose && rose.el && rose.el.querySelector('.pc-hub');
     if (hub) {
-      hub.classList.toggle('is-cd', cdOn.a);
+      hub.classList.toggle('is-cd', cdOn);
       var top = hub.querySelector('.pc-rota');
-      if (top) top.textContent = cdOn.a ? 'TAMAM' : 'OYNA';
+      if (top) top.textContent = cdOn ? 'TAMAM' : 'OYNA';
     }
-    if (cdBound) return;
+    if (cdBound || !hub) return;
     cdBound = true;
     CD.watch(function (ms) {
-      if (cdOn.a && hub) { var t = hub.querySelector('.pc-total'); if (t) t.textContent = CD.fmt(ms); }
-      if (cdOn.c && els.cdTime) els.cdTime.textContent = CD.fmt(ms);
+      if (!cdOn) return;
+      var t = hub.querySelector('.pc-total');
+      if (t) t.textContent = CD.fmt(ms);
+      hub.setAttribute('aria-label', 'Günün oyunu tamam. Yeni oyuna ' + CD.spoken(ms));
     });
   }
 
@@ -179,8 +166,7 @@
       var snd = window.PUSULLA && window.PUSULLA.sound;
       els.streak = h('span', { class: 'streak', text: 'Seri 0 gün' });
       var top = h('header', { class: 'top' }, [
-        h('div', { class: 'top-l' }, [h('div', { class: 'date', text: todayText() }), els.streak,
-          els.cdTag = h('span', { class: 'cd-tag', hidden: true, title: 'Sorular her gece 00:00’da yenilenir' }, [h('span', { text: 'Yeni oyun' }), els.cdTime = h('b', { text: '--:--:--' })])]),
+        h('div', { class: 'top-l' }, [h('div', { class: 'date', text: todayText() }), els.streak]),
         h('div', { class: 'brand' }, [brandGlyph(), h('span', { text: 'Pusulla' })]),
         h('nav', { class: 'nav' }, [
           h('button', { class: 'lnk', type: 'button', text: 'Nasıl oynanır', onclick: function () { if (ui.parts.overlay) ui.parts.overlay.open('help'); } }),

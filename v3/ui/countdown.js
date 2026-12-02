@@ -4,8 +4,7 @@
  * Sıfıra inince menü ya da özet ekranındaysa yeni gün yüklenir (toMenu: günün kaydı yeniden okunur).
  *   ui.parts.countdown.tiles()  -> kağıt rakam taşları (SA : DK : SN)
  *   ui.parts.countdown.text(el) -> el.textContent = "05:59:12"
- *   ui.parts.countdown.watch(fn) -> fn(ms, parts) her saniye
- *   ui.parts.countdown.variant() -> ana ekran fikri: ?sayac=a|b|c (varsayılan b) */
+ *   ui.parts.countdown.watch(fn) -> fn(ms, parts) her saniye */
 (function (global) {
   'use strict';
   var P = global.PUSULLA, ui = P && P.ui;
@@ -76,10 +75,6 @@
     if (U.reducedMotion && U.reducedMotion()) return;
     el.classList.remove('cd-flip'); void el.offsetWidth; el.classList.add('cd-flip');
   }
-  function variant() {
-    try { var m = /[?&]sayac=([abc])\b/.exec(global.location.search || ''); if (m) return m[1]; } catch (e) { /* yok */ }
-    return 'b';
-  }
 
-  ui.parts.countdown = { msLeft: msLeft, fmt: fmt, parts: parts, watch: watch, text: text, tiles: tiles, variant: variant, spoken: spoken };
+  ui.parts.countdown = { msLeft: msLeft, fmt: fmt, parts: parts, watch: watch, text: text, tiles: tiles, spoken: spoken };
 })(typeof window !== 'undefined' ? window : globalThis);
