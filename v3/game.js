@@ -281,6 +281,36 @@
   }
 
   // --- Dinamik Veri & Havuz Yukleyici ---
+  // axesOf sonucu soru başına önbellekli: günlük rota kurulurken her soru 8 mod için ayrı ayrı soruluyordu
+  // (Oyna'dan sonraki donmanın parçası, 2026-12-05). Havuz ya da pay nesnesi değişirse yeniden hesaplanır.
+  var axesMemo = typeof WeakMap === 'function' ? new WeakMap() : null;
+  function axesFor(q) {
+    var pool = typeof q.pool === 'string' ? getRawPool(q.pool) : q.pool;
+    var m = axesMemo && axesMemo.get(q);
+    if (m && m.pool === pool && m.share === q.share) return m.res;
+    var res = P.engine.axesOf(q, pool);
+    if (axesMemo) axesMemo.set(q, { pool: pool, share: q.share, res: res });
+    return res;
+  }
+  // Menüde boşta kalan anlarda soruların eksen/mod bilgisi küçük parçalarla önden hesaplanır:
+  // Oyna'ya basınca günlük rota bunu hazır bulur (yavaş telefonda ~0,5 sn'lik donma kalkar). Her parça en çok ~4 ms.
+  function warmAxes() {
+    var list = (P.data && Array.isArray(P.data.questions) && P.data.questions.length && P.data.questions) ||
+      (Array.isArray(P.data) && P.data.length && P.data) || (Array.isArray(global.PUSULLA_QUESTIONS) ? global.PUSULLA_QUESTIONS : []);
+    if (!list.length || !P.engine || typeof P.engine.axesOf !== 'function') return;
+    var i = 0, ric = global.requestIdleCallback;
+    var clock = function () { return global.performance ? global.performance.now() : Date.now(); };
+    function step(dl) {
+      var t0 = clock();
+      do { // her çağrıda en az bir soru (zaman aşımıyla gelen çağrı da ilerlesin)
+        var q = list[i++];
+        if (q) { try { axesFor(q); } catch (e) { /* sorun olursa oyun anında yeniden dener */ } }
+      } while (i < list.length && (dl && typeof dl.timeRemaining === 'function' ? dl.timeRemaining() > 4 : clock() - t0 < 4));
+      if (i < list.length) next();
+    }
+    function next() { if (ric) ric.call(global, step, { timeout: 3000 }); else global.setTimeout(step, 40); }
+    next();
+  }
   function hydrateQuestionAxes(list) {
     if (!Array.isArray(list)) return list;
     for (var i = 0; i < list.length; i++) {
@@ -288,8 +318,7 @@
       if (!q || q.axis) continue;
       if (P.engine && typeof P.engine.axesOf === 'function') {
         try {
-          var pool = typeof q.pool === 'string' ? getRawPool(q.pool) : q.pool;
-          var axInfo = P.engine.axesOf(q, pool);
+          var axInfo = axesFor(q);
           if (axInfo) {
             // 'N' = hiçbir moda uygun değil (pay kapsamı ve yıl verisi yetersiz): günlük rotaya girmez
             q.axis = axInfo.axis || 'N';
@@ -680,8 +709,7 @@
     // Puanlama v2: mod uygunluğu engine.axesOf().modes listesinden (pay kapsamı / karma kapıları)
     if (P.engine && typeof P.engine.axesOf === 'function') {
       try {
-        var axPool = typeof q.pool === 'string' ? getRawPool(q.pool) : q.pool;
-        var axRes = P.engine.axesOf(q, axPool);
+        var axRes = axesFor(q);
         if (axRes && Array.isArray(axRes.modes)) return axRes.modes.indexOf(modeId) >= 0;
       } catch (e) { /* fallback */ }
     }
@@ -1119,6 +1147,36 @@
     preloadNextQuestionPool();
     if (!state.daily) savePending();
     startTimer();
+  }
+
+  // Mod tanıtım kartı (2026-12-05, ui/modeintro.js): günün rotasında her modun ilk sorusundan önce ~3,5 sn
+  // gelip kendiliğinden giden bilgi kartı (düğme/tuş yok). Kağıt sahne yoksa (?bg=pixel, node testleri) atlanır.
+  var modeIntro = { timer: 0, token: 0 };
+  function clearModeIntro() {
+    if (modeIntro.timer) global.clearTimeout(modeIntro.timer);
+    modeIntro.timer = 0;
+    modeIntro.token++;
+  }
+  function modeIntroOn() {
+    return Boolean(global.document && P.paper && P.ui && P.ui.parts && P.ui.parts.question) &&
+      !hasQueryFlag('mock') && !hasQueryFlag('nointro') && getConfig('MODE_INTRO_MS', 3500) > 0;
+  }
+  function introThenQuestion(extra) {
+    if (!modeIntroOn()) { showQuestion(); return; }
+    clearModeIntro();
+    var ms = getConfig('MODE_INTRO_MS', 3500), tok = modeIntro.token;
+    state.phase = 'intro';
+    state.question = null;
+    state.locked = false;
+    setBodyAttrs();
+    prefetchScene(state.roundQuestions[state.index]); // ilk sorunun levhası kart açıkken yüklensin
+    var d = { modeId: state.modeId, daily: !!state.daily, total: state.total, ms: ms };
+    if (extra) for (var k in extra) if (Object.prototype.hasOwnProperty.call(extra, k)) d[k] = extra[k];
+    bus.emit('mode:intro', d);
+    modeIntro.timer = global.setTimeout(function () {
+      modeIntro.timer = 0;
+      if (tok === modeIntro.token && state.phase === 'intro') showQuestion();
+    }, ms);
   }
 
   function startMode(modeId) {
@@ -1601,7 +1659,9 @@
       score: state.score
     });
 
-    showQuestion();
+    // yalnız modun başında (yarıda kalmış moda dönüşte kart yok)
+    if (state.index === 0) introThenQuestion({ routeIndex: leg, routeTotal: route.length, prevModeId: leg > 0 ? route[leg - 1] : null });
+    else showQuestion();
   }
 
   function emitModeBoard(rec, leg) {
@@ -2012,6 +2072,7 @@
       }
     },
     toMenu: function () {
+      clearModeIntro();
       showMenu();
     },
     report: function () {
@@ -2086,6 +2147,7 @@
       modes: getConfig('MODES', DEFAULT_MODES),
       keymap: getConfig('KEYMAP', {})
     });
+    warmAxes();
 
     var s = readStore();
     if (s.pending && resumeFromPending(s.pending)) {

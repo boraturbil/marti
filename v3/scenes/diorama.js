@@ -306,11 +306,15 @@
     DR.dx = Math.sin(t / 56 * 2 * Math.PI + 1.3) * 0.008 * vw; // derinlik farkı: gök 0.45-1.1, kedi ve ön plan 1
     DR.k = 1.012 + 0.012 * Math.sin(t / 64 * 2 * Math.PI + 0.4);
   }
+  // Levha boyutu yalnız levha/pencere değişince yazılır (en büyük yakınlaşmada: DR.k en çok 1.024);
+  // kare kare yakınlaşma transform scale (<=1) ile yapılır: tarayıcı dev görseli her karede yeniden çizmez.
+  var DR_KMAX = 1.024;
   function place(i, id, dx) {
     var node = el.plates[i], g = geom(id);
     if (shown[i] !== id) { node.style.backgroundImage = 'url(' + DIR + 'bg_' + id + '.webp)'; shown[i] = id; }
-    node.style.width = g.W + 'px'; node.style.height = g.H + 'px';
-    node.style.transform = 'translate3d(' + (g.x + dx) + 'px,' + g.y + 'px,0)';
+    var bw = g.W / DR.k * DR_KMAX, bh = g.H / DR.k * DR_KMAX, sz = Math.round(bw * 100) + 'x' + Math.round(bh * 100);
+    if (node._sz !== sz) { node.style.width = bw + 'px'; node.style.height = bh + 'px'; node._sz = sz; }
+    node.style.transform = 'translate3d(' + (g.x + dx) + 'px,' + g.y + 'px,0) scale(' + Math.min(1, DR.k / DR_KMAX) + ')';
     return g;
   }
 
@@ -750,7 +754,7 @@
     // gök kadrosu levhayla birlikte değişir: yeni araçlar eski zeminde görünmesin
     refreshCardZone(now);
     drawSky(now, skyTheme, t, oldDx, curDx);
-    var inGame = phase === 'question' || phase === 'result';
+    var inGame = phase === 'question' || phase === 'result' || phase === 'intro';
     el.cat.style.display = el.shade.style.display = inGame ? 'block' : 'none';
     var dt = Math.max(0, Math.min(0.05, (now - lastT) / 1000));
     if (inGame) updateCat(now, dt, w, g, want, dir);
@@ -772,7 +776,7 @@
         fgState.nodes.push({ el: im, sp: sp, ph: i * 1.7 + hash(id) % 7 });
       });
     }
-    var shown0 = phase === 'question' || phase === 'result' || phase === 'menu' || phase === 'summary';
+    var shown0 = phase === 'question' || phase === 'result' || phase === 'intro' || phase === 'menu' || phase === 'summary';
     fgState.nodes.forEach(function (n) {
       var im = n.el, sp = n.sp;
       if (!(im.naturalWidth > 0)) { im.style.opacity = '0'; return; }

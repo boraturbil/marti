@@ -12,6 +12,10 @@ const REV = path.join(V3, 'rev');
 const OUT = path.join(__dirname, 'out');
 const BACKUP = path.join(OUT, 'share_backup_v2');
 const APPLY = process.argv.includes('--apply');
+// --only id1,id2: apply touches ONLY these questions (others keep their current share untouched). 2026-12-03 user decision:
+// apply the clean Trends-topic lists first; unmeasured / doubtful questions keep their old shares until re-measured.
+const ONLY = (() => { const i = process.argv.indexOf('--only'); return i > 0 ? new Set(process.argv[i + 1].split(',').map(s => s.trim()).filter(Boolean)) : null; })();
+const DUMP = process.argv.includes('--dump'); // preview helper: full lists -> out/share_v2_lists.json
 const MIN_POS = 5;
 const matcher = require(path.join(V3, 'matcher.js'));
 const readJson = f => JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -185,7 +189,22 @@ fs.writeFileSync(path.join(REV, 'SHARE_REAL_V2.md'), L.join('\n') + '\n');
 fs.writeFileSync(DOUBT_FILE, JSON.stringify({ manual: DOUBT, auto: AUTO }, null, 1) + '\n');
 console.log(`T2 ${cnt('T2')} A ${cnt('A')} B ${cnt('B')} NONE ${cnt('NONE')}`, JSON.stringify(tot));
 
+if (DUMP) fs.writeFileSync(path.join(OUT, 'share_v2_lists.json'), JSON.stringify(shares, null, 1) + '\n');
+if (ONLY) {
+  const unknown = [...ONLY].filter(id => !qs.some(q => q.id === id));
+  if (unknown.length) throw new Error('--only: unknown question ids: ' + unknown.join(', '));
+  const noShare = [...ONLY].filter(id => !shares[id]);
+  if (noShare.length) throw new Error('--only: no v2 share for (would delete the current one): ' + noShare.join(', '));
+}
+const touch = id => !ONLY || ONLY.has(id);
+
 // ---------- apply ----------
+// Kapı: uygulanacak her Trends sorusu 97_entity_check.js'ten geçmeli (yanlış konu = yanlış pay). Hata varsa hiçbir şey yazılmaz.
+if (APPLY) {
+  const t2ids = qs.map(q => q.id).filter(id => touch(id) && shares[id] && shares[id].layer === 'T2');
+  const chk = require('child_process').spawnSync(process.execPath, [path.join(__dirname, '97_entity_check.js'), '--only', t2ids.join(','), '--quiet'], { encoding: 'utf8' });
+  if (chk.status !== 0) { console.log(chk.stdout); throw new Error('97_entity_check: yanlış konu eşleşmesi var, uygulanmadı (yukarıdaki HATA satırları). --only ile temiz soruları seç.'); }
+}
 if (APPLY) {
   if (!fs.existsSync(BACKUP)) {
     fs.mkdirSync(path.join(BACKUP, 'data_share'), { recursive: true });
@@ -199,6 +218,7 @@ if (APPLY) {
       const cr = ln.endsWith('\r') ? '\r' : '';
       const m = ln.replace(/\r$/, '').match(PUSH); if (!m) return ln;
       const obj = JSON.parse(m[2]);
+      if (!touch(obj.id)) return ln;
       const sh = shares[obj.id];
       if (sh) obj.share = sh; else delete obj.share;
       return m[1] + JSON.stringify(obj) + m[3] + cr;
@@ -206,6 +226,7 @@ if (APPLY) {
     fs.writeFileSync(f, out.join('\n'));
   }
   for (const q of qs) {
+    if (!touch(q.id)) continue;
     const f = path.join(V3, 'data', 'share', q.id + '_01.js');
     const f2 = path.join(V3, 'data', 'share', q.id + '.js');
     const file = fs.existsSync(f2) ? f2 : f;
@@ -214,5 +235,5 @@ if (APPLY) {
     const body = shares[q.id] || { real: false, estimated: false, layer: 'NONE', by: 'no real source with >= 5 answers (share v2, 2026-11-29)', list: [] };
     fs.writeFileSync(file, `(function (r) {\n  'use strict';\n  (r.PUSULLA_SHARES = r.PUSULLA_SHARES || {})["${key}"] = ${JSON.stringify(body)};\n})(typeof window !== 'undefined' ? window : globalThis);\n`);
   }
-  console.log('APPLIED');
+  console.log('APPLIED' + (ONLY ? ' (only: ' + [...ONLY].join(',') + ')' : ''));
 }

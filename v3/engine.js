@@ -327,7 +327,7 @@
       var sh = Array.isArray(item) ? item[1] : (item && item.share);
       // pay <= 0 ölçülmüş sinyal sayılmaz (log ölçeği)
       if (lbl != null && typeof sh === 'number' && isFinite(sh) && sh > 0) {
-        entries.push({ label: String(lbl), key: String(lbl).toLocaleLowerCase('tr-TR'), share: sh });
+        entries.push({ label: String(lbl), key: trLower(String(lbl)), share: sh });
       }
     }
     for (var j = 0; j < entries.length; j++) {
@@ -341,9 +341,19 @@
     return { map: map, count: entries.length };
   }
 
+  // Türkçe küçük harf (tr-TR) önbellekli: aynı etiket günlük rota kurulurken binlerce kez soruluyordu
+  // (Oyna'dan sonra ~3 sn donma, 2026-12-05). Sonuç toLocaleLowerCase('tr-TR') ile birebir aynı.
+  var lowerMemo = Object.create(null);
+  function trLower(s) {
+    var v = lowerMemo[s];
+    // tr-TR yalnız I / İ / birleşik nokta (U+0307) için farklıdır; gerisinde düz toLowerCase aynı sonucu çok daha hızlı verir
+    if (v === undefined) v = lowerMemo[s] = /[Iİ̇]/.test(s) ? s.toLocaleLowerCase('tr-TR') : s.toLowerCase();
+    return v;
+  }
+
   function getShareEntry(lookup, row) {
     if (!row || !row.label) return null;
-    return lookup.map[String(row.label).toLocaleLowerCase('tr-TR')] || null;
+    return lookup.map[trLower(String(row.label))] || null;
   }
 
   function timePoint(row, dir, asOfYear) {

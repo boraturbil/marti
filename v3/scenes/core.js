@@ -186,9 +186,14 @@
     dubai:2010, yeni_istanbul:2017, mars:2021, metropol:2025 };
 
   function now() { return global.performance ? global.performance.now() : Date.now(); }
+  // Kağıt diorama açıkken (P.paper, scenes/diorama.js) piksel tuvalleri gizli (paper.css: display:none).
+  // Sahne durumu (levha, yürüyüş zamanı) burada yürümeye devam eder ama hiçbir şey çizilmez:
+  // her yeni levhada ~55 ms (yavaş telefonda ~200 ms+) süren görünmez sahne kurulumu takılma yapıyordu.
+  function drawOff() { return !!P.paper; }
   function staticFor(id) {
     if (cache[id]) return cache[id];
     var th = themes[id] || themes.bogaz;
+    if (drawOff()) return (cache[id] = { cv: { width: 0, height: 0 }, st: {}, th: th, id: id });
     var cv = doc.createElement('canvas');
     cv.width = G2.W; cv.height = G2.H;
     var c = cv.getContext('2d');
@@ -293,13 +298,14 @@
       }
     }
 
-    if (walk && walk.pan && walk.fromS && walk.toS) paintPan(layers[front], walk.fromS, walk.toS, ease(p) * G.W, walk.dir, t);
+    if (drawOff()) { /* gizli piksel tuvalleri: çizim yok, yalnız yukarıdaki durum güncellemesi */ }
+    else if (walk && walk.pan && walk.fromS && walk.toS) paintPan(layers[front], walk.fromS, walk.toS, ease(p) * G.W, walk.dir, t);
     else {
       paint(layers[front], t);
       if (fading) paint(layers[1 - front], t);
     }
 
-    if (walkerCtx) {
+    if (walkerCtx && !drawOff()) {
       walkerCtx.clearRect(0, 0, G.W, G.H);
       if (showWalker && P.scene && P.scene.walker) {
         var feetY = G.H - Math.ceil(46 / G.S) - 4;

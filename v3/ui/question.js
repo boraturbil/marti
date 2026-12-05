@@ -472,8 +472,11 @@
       els.fbs = h('div', { class: 'fbs', 'aria-live': 'polite' });
       els.result = h('div', { class: 'result', 'aria-live': 'polite' });
       els.pin = h('span', { class: 'qpin', 'aria-hidden': 'true' });
+      // mod tanıtımı (2026-12-05): günün rotasında modun ilk sorusundan önce aynı kartta ~3,5 sn mod adı + kuralı
+      els.intro = h('div', { class: 'qintro', role: 'status', 'aria-live': 'polite', hidden: true });
       els.body = h('div', { class: 'qbody' }, [
         els.pin,
+        els.intro,
         h('div', { class: 'q' }, [h('div', { class: 'qrow' }, [els.qline, els.info]), els.scope]),
         els.timer,
         els.result
@@ -481,6 +484,7 @@
       els.main = h('main', { class: 'qmain', 'data-sub': 'input' }, [els.body]);
       els.dock = h('div', { class: 'qdock pane qinput' }, [els.exitBox, els.fbs, els.answer, els.aux]);
       els.keys = h('footer', { class: 'keys' });
+      els.sec = sec;
       U.append(sec, [top, els.main, els.dock, els.keys]);
       global.document.addEventListener('visibilitychange', function () {
         ui.root.classList.toggle('pu-hidden', global.document.hidden);
@@ -501,6 +505,8 @@
     onHide: function () { endFly(); stopCount(); resetPendulum(); },
     eraLabel: function (id, year, scene) { return eraName(id, year, scene); },
     onKey: function (e) {
+      // mod tanıtımı kendiliğinden geçer: tuşlar yutulur (Enter soruya sızmasın), Esc menüye döner
+      if (els.sec.classList.contains('q-intro')) { e.preventDefault(); if (e.key === 'Escape') U.act('toMenu'); return; }
       var tag = e.target && e.target.tagName;
       var enter = e.key === 'Enter' || e.code === 'NumpadEnter';
       if (e.key === 'Escape') {
@@ -539,8 +545,31 @@
         renderPips();
         renderScore();
       },
+      'mode:intro': function (d) {
+        d = d || {};
+        var id = d.modeId || st.modeId, info = U.modeInfo(id);
+        U.clear(els.intro);
+        els.intro.style.setProperty('--qi-c', 'var(--mode-' + id + ', var(--ink))');
+        els.intro.appendChild(h('div', { class: 'qi-name' }, [info.arrow ? h('span', { class: 'qi-ar', text: info.arrow }) : null, U.upper(info.name || id || '')]));
+        if (info.hint) els.intro.appendChild(h('div', { class: 'qi-rule', text: info.hint }));
+        els.intro.hidden = false;
+        els.sec.classList.add('q-intro');
+        if (st.exitAsk) setExitAsk(false);
+        stopCount();
+        U.clear(els.fbs); U.clear(els.result);
+        els.pass.hidden = true;
+        els.input.value = '';
+        els.input.disabled = true;
+        setSub('input');
+        els.main.classList.remove('res-in', 'enter');
+        void els.main.offsetWidth;
+        els.main.classList.add('enter');
+        if (ui.screen !== 'question') ui.show('question');
+      },
       'question:show': function (d) {
         d = d || {};
+        els.sec.classList.remove('q-intro');
+        els.intro.hidden = true;
         if (d.modeId && d.modeId !== st.modeId) { st.modeId = d.modeId; renderHead(); }
         st.index = d.index || 0;
         st.total = d.total || st.total;
