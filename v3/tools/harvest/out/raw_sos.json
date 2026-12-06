@@ -1,0 +1,572 @@
+{
+ "pool": "sos",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Ketçap",
+   "aliases": [
+    "Ketchup"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q178143",
+   "sl": 92
+  },
+  {
+   "label": "Mayonez",
+   "aliases": [
+    "Mayonnaise"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q167893",
+   "sl": 111
+  },
+  {
+   "label": "Hardal",
+   "aliases": [
+    "Mustard"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131748",
+   "sl": 80
+  },
+  {
+   "label": "Barbekü sos",
+   "aliases": [
+    "BBQ sos",
+    "Barbekü sosu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q807791",
+   "sl": 30
+  },
+  {
+   "label": "Soya sosu",
+   "aliases": [
+    "Soy sauce"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q229385",
+   "sl": 72
+  },
+  {
+   "label": "Acı sos",
+   "aliases": [
+    "Hot sauce"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q522171",
+   "sl": 20
+  },
+  {
+   "label": "Tabasco",
+   "aliases": [
+    "Tabasko sosu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q80914",
+   "sl": 106
+  },
+  {
+   "label": "Sriracha",
+   "aliases": [
+    "Sriraça sosu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1392674",
+   "sl": 37
+  },
+  {
+   "label": "Ranch sos",
+   "aliases": [
+    "Ranch sosu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q507816",
+   "sl": 22
+  },
+  {
+   "label": "Sezar sos",
+   "aliases": [
+    "Sezar sosu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q275508",
+   "sl": 57
+  },
+  {
+   "label": "Pesto",
+   "aliases": [
+    "Pesto sos",
+    "Pesto sosu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9896",
+   "sl": 73
+  },
+  {
+   "label": "Bolonez sos",
+   "aliases": [
+    "Bolonez sosu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1162965",
+   "sl": 49
+  },
+  {
+   "label": "Beşamel sos",
+   "aliases": [
+    "Beşamel"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q209974",
+   "sl": 68
+  },
+  {
+   "label": "Napoliten sos",
+   "aliases": [
+    "Napoliten"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4886791",
+   "sl": 11
+  },
+  {
+   "label": "Alfredo sos",
+   "aliases": [
+    "Alfredo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2915859",
+   "sl": 28
+  },
+  {
+   "label": "Arrabbiata sos",
+   "aliases": [
+    "Arrabbiata"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1891043",
+   "sl": 25
+  },
+  {
+   "label": "Marinara sos",
+   "aliases": [
+    "Marinara"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2088642",
+   "sl": 25
+  },
+  {
+   "label": "Hollandez sos",
+   "aliases": [
+    "Hollandaise"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q58259",
+   "sl": 46
+  },
+  {
+   "label": "Bearnez sos",
+   "aliases": [
+    "Béarnaise"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q58265",
+   "sl": 53
+  },
+  {
+   "label": "Tartar sos",
+   "aliases": [
+    "Tartar sosu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q348947",
+   "sl": 52
+  },
+  {
+   "label": "Teriyaki sos",
+   "aliases": [
+    "Teriyaki sosu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q647175",
+   "sl": 46
+  },
+  {
+   "label": "İstiridye sosu",
+   "aliases": [
+    "Oyster sauce"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q780827",
+   "sl": 35
+  },
+  {
+   "label": "Balık sosu",
+   "aliases": [
+    "Fish sauce"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q545985",
+   "sl": 54
+  },
+  {
+   "label": "Hoisin sos",
+   "aliases": [
+    "Hoisin sosu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q404114",
+   "sl": 29
+  },
+  {
+   "label": "Tatlı ekşi sos",
+   "aliases": [
+    "Sweet and sour"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q104383007",
+   "sl": 14
+  },
+  {
+   "label": "Nar ekşisi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q108946643",
+   "sl": 13
+  },
+  {
+   "label": "Aioli",
+   "aliases": [
+    "Sarımsaklı mayonez"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q283231",
+   "sl": 53
+  },
+  {
+   "label": "Guacamole",
+   "aliases": [
+    "Guakamole"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q207968",
+   "sl": 69
+  },
+  {
+   "label": "Salsa",
+   "aliases": [
+    "Salsa sos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q217927",
+   "sl": 35
+  },
+  {
+   "label": "Chimichurri",
+   "aliases": [
+    "Çimiçuri"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1073142",
+   "sl": 36
+  },
+  {
+   "label": "Worcestershire sosu",
+   "aliases": [
+    "Worcester sos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q842618",
+   "sl": 46
+  },
+  {
+   "label": "HP sos",
+   "aliases": [
+    "HP Sauce"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1565841",
+   "sl": 16
+  },
+  {
+   "label": "Gravy",
+   "aliases": [
+    "Gravy sos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q945934",
+   "sl": 44
+  },
+  {
+   "label": "Demi-glace",
+   "aliases": [
+    "Demiglas"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q680264",
+   "sl": 21
+  },
+  {
+   "label": "Velouté",
+   "aliases": [
+    "Velute sos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q58261",
+   "sl": 38
+  },
+  {
+   "label": "Espagnole",
+   "aliases": [
+    "İspanyol sos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2452555",
+   "sl": 28
+  },
+  {
+   "label": "Remoulade",
+   "aliases": [
+    "Remulad"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1190414",
+   "sl": 30
+  },
+  {
+   "label": "Bin Ada sosu",
+   "aliases": [
+    "Thousand Island"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1199019",
+   "sl": 27
+  },
+  {
+   "label": "Ballı hardal",
+   "aliases": [
+    "Honey mustard"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Köri sos",
+   "aliases": [
+    "Köri sosu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Buffalo sos",
+   "aliases": [
+    "Buffalo sosu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Çedar sos",
+   "aliases": [
+    "Cheddar sos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q16972456",
+   "sl": 7
+  },
+  {
+   "label": "Trüf sosu",
+   "aliases": [
+    "Trüflü sos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2690965",
+   "sl": 50
+  },
+  {
+   "label": "Çikolata sosu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q599901",
+   "sl": 32
+  },
+  {
+   "label": "Karamel sosu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q183440",
+   "sl": 78
+  },
+  {
+   "label": "Harissa",
+   "aliases": [
+    "Harisa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q966327",
+   "sl": 45
+  },
+  {
+   "label": "Mole sosu",
+   "aliases": [
+    "Mole"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1495652",
+   "sl": 23
+  },
+  {
+   "label": "Fıstık sosu",
+   "aliases": [
+    "Satay sosu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2480049",
+   "sl": 17
+  },
+  {
+   "label": "Ponzu",
+   "aliases": [
+    "Ponzu sos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2722814",
+   "sl": 21
+  },
+  {
+   "label": "Gochujang",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q699637",
+   "sl": 36
+  },
+  {
+   "label": "Sambal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1056554",
+   "sl": 38
+  },
+  {
+   "label": "Piri piri sos",
+   "aliases": [
+    "Peri peri sos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Romesco",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q586770",
+   "sl": 20
+  },
+  {
+   "label": "Ajvar",
+   "aliases": [
+    "Ayvar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q413449",
+   "sl": 51
+  },
+  {
+   "label": "Vinegret",
+   "aliases": [
+    "Vinaigrette"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q847441",
+   "sl": 42
+  },
+  {
+   "label": "Balzamik sos",
+   "aliases": [
+    "Balzamik glaze"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q170037",
+   "sl": 37
+  },
+  {
+   "label": "Tahin sos",
+   "aliases": [
+    "Tarator sos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q383389",
+   "sl": 59
+  }
+ ]
+}

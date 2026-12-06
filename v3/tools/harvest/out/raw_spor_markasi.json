@@ -1,0 +1,393 @@
+{
+ "pool": "spor_markasi",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Adidas",
+   "aliases": [
+    "adidas AG",
+    "Adidas company"
+   ],
+   "year": 1924,
+   "approx": true,
+   "src": "Q3895",
+   "sl": 107
+  },
+  {
+   "label": "Nike",
+   "aliases": [
+    "Nike Inc.",
+    "NKE",
+    "Blue Ribbon Sports"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q483915",
+   "sl": 89
+  },
+  {
+   "label": "Puma SE",
+   "aliases": [
+    "Puma"
+   ],
+   "year": 1948,
+   "approx": false,
+   "src": "Q157064",
+   "sl": 70
+  },
+  {
+   "label": "Reebok",
+   "aliases": [],
+   "year": 1895,
+   "approx": false,
+   "src": "Q466183",
+   "sl": 52
+  },
+  {
+   "label": "Hugo Boss",
+   "aliases": [
+    "Aktiengesellschaft",
+    "HUGO BOSS AG"
+   ],
+   "year": 1924,
+   "approx": false,
+   "src": "Q491627",
+   "sl": 48
+  },
+  {
+   "label": "Umbro",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "Q652047",
+   "sl": 44
+  },
+  {
+   "label": "Kappa",
+   "aliases": [],
+   "year": 1916,
+   "approx": false,
+   "src": "Q735873",
+   "sl": 44
+  },
+  {
+   "label": "ASICS",
+   "aliases": [
+    "ASICS Corporation"
+   ],
+   "year": 1949,
+   "approx": false,
+   "src": "Q327247",
+   "sl": 44
+  },
+  {
+   "label": "Fila",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "Q482539",
+   "sl": 40
+  },
+  {
+   "label": "New Balance",
+   "aliases": [],
+   "year": 1906,
+   "approx": false,
+   "src": "Q742988",
+   "sl": 40
+  },
+  {
+   "label": "Under Armour",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q2031485",
+   "sl": 40
+  },
+  {
+   "label": "Joma",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q1051799",
+   "sl": 39
+  },
+  {
+   "label": "Lotto Sport Italia",
+   "aliases": [
+    "Lotto"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q850307",
+   "sl": 38
+  },
+  {
+   "label": "Tommy Hilfiger",
+   "aliases": [
+    "Tommy Hilfiger Grup",
+    "Tommy Hilfiger Corporation",
+    "Tommy Hilfiger Inc.",
+    "Tommy Hilfiger B.V."
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q634881",
+   "sl": 37
+  },
+  {
+   "label": "The North Face",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q152784",
+   "sl": 37
+  },
+  {
+   "label": "Le Coq sportif",
+   "aliases": [],
+   "year": 1882,
+   "approx": false,
+   "src": "Q1066156",
+   "sl": 35
+  },
+  {
+   "label": "Diadora",
+   "aliases": [],
+   "year": 1948,
+   "approx": false,
+   "src": "Q1208130",
+   "sl": 35
+  },
+  {
+   "label": "Hummel",
+   "aliases": [
+    "Hummel International"
+   ],
+   "year": 1923,
+   "approx": false,
+   "src": "Q532310",
+   "sl": 33
+  },
+  {
+   "label": "Air Jordan ayakkabıları",
+   "aliases": [
+    "Air Jordan ürünleri",
+    "Air Jordan"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q420953",
+   "sl": 32
+  },
+  {
+   "label": "Erreà",
+   "aliases": [
+    "Errea"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q1361595",
+   "sl": 29
+  },
+  {
+   "label": "Uhlsport",
+   "aliases": [],
+   "year": 1948,
+   "approx": false,
+   "src": "Q265066",
+   "sl": 29
+  },
+  {
+   "label": "Speedo",
+   "aliases": [
+    "Speedo International Limited"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "Q1425519",
+   "sl": 29
+  },
+  {
+   "label": "Kelme",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q1353057",
+   "sl": 28
+  },
+  {
+   "label": "Macron",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q1439645",
+   "sl": 27
+  },
+  {
+   "label": "Li-Ning",
+   "aliases": [
+    "Li-Ning Company Limited"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1272525",
+   "sl": 27
+  },
+  {
+   "label": "Quiksilver",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q1329463",
+   "sl": 26
+  },
+  {
+   "label": "Molten",
+   "aliases": [
+    "Molten Corporation"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q2669683",
+   "sl": 22
+  },
+  {
+   "label": "Head",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q631894",
+   "sl": 21
+  },
+  {
+   "label": "Calzedonia",
+   "aliases": [
+    "Oniverse"
+   ],
+   "year": 1986,
+   "approx": true,
+   "src": "Q1027874",
+   "sl": 20
+  },
+  {
+   "label": "AussieBum",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q780477",
+   "sl": 19
+  },
+  {
+   "label": "Slazenger",
+   "aliases": [],
+   "year": 1881,
+   "approx": false,
+   "src": "Q2855977",
+   "sl": 19
+  },
+  {
+   "label": "Geox",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q588001",
+   "sl": 19
+  },
+  {
+   "label": "Mikasa Sports",
+   "aliases": [
+    "Mikasa",
+    "Mikasa Corporation"
+   ],
+   "year": 1917,
+   "approx": false,
+   "src": "Q1933038",
+   "sl": 19
+  },
+  {
+   "label": "Lululemon Athletica",
+   "aliases": [
+    "Lululemon Athletica Inc.",
+    "lululemon Athletica Incorporation"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q6702957",
+   "sl": 17
+  },
+  {
+   "label": "Billabong",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q862718",
+   "sl": 16
+  },
+  {
+   "label": "Etnies",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q651470",
+   "sl": 15
+  },
+  {
+   "label": "Dunlop Sport",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "Q5315461",
+   "sl": 13
+  },
+  {
+   "label": "VAUDE",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q322238",
+   "sl": 11
+  },
+  {
+   "label": "Hurley International",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q3266971",
+   "sl": 8
+  },
+  {
+   "label": "No fear",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q5949868",
+   "sl": 6
+  },
+  {
+   "label": "Alo Yoga",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q123700068",
+   "sl": 6
+  },
+  {
+   "label": "PINK",
+   "aliases": [
+    "Pink Victoria's Secret",
+    "Victoria's Secret PINK"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20716793",
+   "sl": 6
+  }
+ ]
+}

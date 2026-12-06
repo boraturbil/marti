@@ -1,0 +1,565 @@
+{
+  "pool": "osmanli_padisahi",
+  "mode": "k",
+  "expect": 36,
+  "source": [
+    "wikidata"
+  ],
+  "rows": [
+    {
+      "label": "Osman Gazi",
+      "aliases": [
+        "I. Osman",
+        "Osman Bey",
+        "Otman Bey"
+      ],
+      "year": 1299,
+      "approx": false,
+      "src": "Q83100",
+      "sl": 103
+    },
+    {
+      "label": "I. Murad",
+      "aliases": [],
+      "year": 1362,
+      "approx": false,
+      "src": "Q96261",
+      "sl": 77
+    },
+    {
+      "label": "I. Ahmed",
+      "aliases": [],
+      "year": 1603,
+      "approx": false,
+      "src": "Q114749",
+      "sl": 74
+    },
+    {
+      "label": "I. Bayezid",
+      "aliases": [
+        "Yıldırım Beyazıt",
+        "Bayezid I",
+        "Beyazıd I",
+        "I. Bayazit",
+        "I. Bayezit",
+        "I. Beyazıt",
+        "Sultan Yıldırım Bayezit",
+        "Yıldırım Bayezid",
+        "Yıldırım Bayezit",
+        "Yıldırım Beyazid"
+      ],
+      "year": 1389,
+      "approx": false,
+      "src": "Q128358",
+      "sl": 85
+    },
+    {
+      "label": "II. Murat",
+      "aliases": [
+        "II. Murad",
+        "Murad II.",
+        "Murat II",
+        "Sultan II. Murat"
+      ],
+      "year": 1421,
+      "approx": true,
+      "src": "Q131394",
+      "sl": 81
+    },
+    {
+      "label": "Orhan",
+      "aliases": [
+        "I. Orhan",
+        "Orhan Bey",
+        "Orhan Gâzi",
+        "Sultan Orhan"
+      ],
+      "year": 1326,
+      "approx": false,
+      "src": "Q133168",
+      "sl": 85
+    },
+    {
+      "label": "II. Abdülhamid",
+      "aliases": [
+        "II. Abdulhamit",
+        "İkinci Abdülhamid",
+        "İkinci Abdülhamit"
+      ],
+      "year": 1876,
+      "approx": false,
+      "src": "Q134817",
+      "sl": 104
+    },
+    {
+      "label": "V. Mehmed",
+      "aliases": [
+        "Mehmed V",
+        "Mehmet Reşat",
+        "Mehmet V. Reşad",
+        "Sultan Mehmet Reşat",
+        "Sultan Reşad",
+        "Sultan Reşat",
+        "V. Mehmed Reşad",
+        "V. Mehmet",
+        "V. Mehmet Reşat",
+        "Beşinci Mehmet",
+        "Mehmed Reşad"
+      ],
+      "year": 1909,
+      "approx": false,
+      "src": "Q151494",
+      "sl": 73
+    },
+    {
+      "label": "Abdülaziz",
+      "aliases": [
+        "Abdülaziz Han",
+        "Sultan Abdulaziz"
+      ],
+      "year": 1861,
+      "approx": false,
+      "src": "Q151500",
+      "sl": 75
+    },
+    {
+      "label": "III. Murad",
+      "aliases": [
+        "Iii. murat",
+        "Şehzade Abdullah",
+        "Üçüncü Murad",
+        "Üçüncü Murat"
+      ],
+      "year": 1574,
+      "approx": false,
+      "src": "Q159934",
+      "sl": 80
+    },
+    {
+      "label": "II. Selim",
+      "aliases": [
+        "İkinci Selim",
+        "Sarı Selim",
+        "Selim II"
+      ],
+      "year": 1566,
+      "approx": false,
+      "src": "Q161872",
+      "sl": 78
+    },
+    {
+      "label": "VI. Mehmed",
+      "aliases": [
+        "Vahdettin",
+        "Altıncı Mehmet",
+        "Mehmadül Hüseyin Vahidettin",
+        "Mehmed Vahideddin Han",
+        "Mehmet Vahideddin",
+        "Padişah Vahdettin",
+        "Vahdeddin",
+        "Vahidettin",
+        "VI. Mehmet Vahdettin",
+        "VI. Mehmet Vahidettin"
+      ],
+      "year": 1918,
+      "approx": false,
+      "src": "Q162543",
+      "sl": 81
+    },
+    {
+      "label": "II. Bayezid",
+      "aliases": [
+        "Bayezid II",
+        "Bayezid Veli",
+        "Beyazid II",
+        "Divan Edebiyatı Müzesi",
+        "II. Bayezit",
+        "II. Beyazid",
+        "II. Beyazıt",
+        "İkinci Bayezid",
+        "Şehzâde Bayezid",
+        "Sultan II. Bayezid",
+        "Sultan II. Beyazıt"
+      ],
+      "year": 1481,
+      "approx": false,
+      "src": "Q165983",
+      "sl": 79
+    },
+    {
+      "label": "I. Mehmed",
+      "aliases": [
+        "Çelebi Mehmed",
+        "Çelebi Mehmet",
+        "I. mehmet",
+        "Mehmet Çelebi",
+        "Sultan Mehmet Çelebi",
+        "Sultan Memed Çelebi"
+      ],
+      "year": 1413,
+      "approx": false,
+      "src": "Q168769",
+      "sl": 74
+    },
+    {
+      "label": "I. İbrahim",
+      "aliases": [
+        "Deli İbrahim",
+        "Sultan İbrahim",
+        "İbrahim"
+      ],
+      "year": 1640,
+      "approx": false,
+      "src": "Q168776",
+      "sl": 74
+    },
+    {
+      "label": "IV. Mehmed",
+      "aliases": [
+        "Avcı Mehmet",
+        "Dördüncü Mehmet",
+        "IV. Mehmet"
+      ],
+      "year": 1648,
+      "approx": false,
+      "src": "Q170514",
+      "sl": 73
+    },
+    {
+      "label": "I. Abdülhamid",
+      "aliases": [
+        "Birinci Abdülhamit",
+        "I. Abdülhamit"
+      ],
+      "year": 1774,
+      "approx": false,
+      "src": "Q170707",
+      "sl": 72
+    },
+    {
+      "label": "III. Mehmed",
+      "aliases": [
+        "III. Mehmet",
+        "Üçüncü Mehmet"
+      ],
+      "year": 1595,
+      "approx": false,
+      "src": "Q171465",
+      "sl": 75
+    },
+    {
+      "label": "II. Osman",
+      "aliases": [
+        "Genç Osman",
+        "İkinci Osman"
+      ],
+      "year": 1618,
+      "approx": false,
+      "src": "Q172056",
+      "sl": 75
+    },
+    {
+      "label": "II. Süleyman",
+      "aliases": [],
+      "year": 1687,
+      "approx": false,
+      "src": "Q172061",
+      "sl": 72
+    },
+    {
+      "label": "IV. Murad",
+      "aliases": [
+        "Dördüncü Murat",
+        "IV Murat",
+        "Murad IV",
+        "Sultan 4. Murat",
+        "Sultan Dördüncü Murat"
+      ],
+      "year": 1623,
+      "approx": false,
+      "src": "Q174762",
+      "sl": 75
+    },
+    {
+      "label": "Abdülmecid",
+      "aliases": [
+        "Abdulmecit",
+        "I. Abdülmecid",
+        "I. Abdülmecit",
+        "Sultan Abdülmecid",
+        "Sultan Abdülmecit",
+        "Sultan Birinci ABDÜLMECİD"
+      ],
+      "year": 1839,
+      "approx": false,
+      "src": "Q174772",
+      "sl": 74
+    },
+    {
+      "label": "II. Mahmud",
+      "aliases": [
+        "Ii. mahmut",
+        "İkinci Mahmud",
+        "İkinci Mahmut",
+        "Mahmud II",
+        "Mahmut II.",
+        "Sultan II. Mahmud",
+        "Sultan II. Mahmut"
+      ],
+      "year": 1808,
+      "approx": false,
+      "src": "Q174791",
+      "sl": 79
+    },
+    {
+      "label": "I. Mustafa",
+      "aliases": [
+        "Birinci Mustafa",
+        "Sultan Birinci Mustafa"
+      ],
+      "year": 1617,
+      "approx": true,
+      "src": "Q174798",
+      "sl": 72
+    },
+    {
+      "label": "III. Ahmed",
+      "aliases": [
+        "Ahmed III",
+        "III. Ahmet",
+        "Üçüncü Ahmet"
+      ],
+      "year": 1703,
+      "approx": false,
+      "src": "Q199482",
+      "sl": 72
+    },
+    {
+      "label": "I. Mahmud",
+      "aliases": [
+        "Birinci Mahmut",
+        "I. Mahmut",
+        "Sultan Mahmut"
+      ],
+      "year": 1730,
+      "approx": false,
+      "src": "Q199481",
+      "sl": 69
+    },
+    {
+      "label": "III. Mustafa",
+      "aliases": [
+        "Divan Edebiyatı Müzesi",
+        "Üçüncü Mustafa"
+      ],
+      "year": 1757,
+      "approx": false,
+      "src": "Q199484",
+      "sl": 69
+    },
+    {
+      "label": "III. Selim",
+      "aliases": [
+        "Divan Edebiyatı Müzesi",
+        "Selim III",
+        "Üçüncü Selim",
+        "Üçüncü Selim Han"
+      ],
+      "year": 1789,
+      "approx": false,
+      "src": "Q199633",
+      "sl": 76
+    },
+    {
+      "label": "II. Mustafa",
+      "aliases": [
+        "İkinci Mustafa",
+        "Sultan II. Mustafa"
+      ],
+      "year": 1695,
+      "approx": false,
+      "src": "Q199659",
+      "sl": 68
+    },
+    {
+      "label": "II. Ahmed",
+      "aliases": [
+        "II. Ahmet",
+        "İkinci Ahmet"
+      ],
+      "year": 1691,
+      "approx": false,
+      "src": "Q199660",
+      "sl": 67
+    },
+    {
+      "label": "V. Murad",
+      "aliases": [
+        "Beşinci Murat",
+        "V. Murat"
+      ],
+      "year": 1876,
+      "approx": false,
+      "src": "Q199827",
+      "sl": 67
+    },
+    {
+      "label": "III. Osman",
+      "aliases": [
+        "Osman III",
+        "Üçüncü Osman"
+      ],
+      "year": 1754,
+      "approx": false,
+      "src": "Q199825",
+      "sl": 66
+    },
+    {
+      "label": "IV. Mustafa",
+      "aliases": [
+        "Dördüncü Mustafa"
+      ],
+      "year": 1807,
+      "approx": false,
+      "src": "Q199830",
+      "sl": 65
+    },
+    {
+      "label": "Cem Sultan",
+      "aliases": [
+        "Cem",
+        "Şehzade Cem"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q441311",
+      "sl": 37
+    },
+    {
+      "label": "I. Selim",
+      "aliases": [
+        "Sultan Selim",
+        "Yavuz Sultan Selim",
+        "Şehzade Selim",
+        "Selim I"
+      ],
+      "year": 1512,
+      "approx": false,
+      "src": "Q494660",
+      "sl": 90
+    },
+    {
+      "label": "Mehmed Orhan Osmanoğlu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q922847",
+      "sl": 23
+    },
+    {
+      "label": "İsa Çelebi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1085744",
+      "sl": 25
+    },
+    {
+      "label": "Musa Çelebi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1095287",
+      "sl": 31
+    },
+    {
+      "label": "Şehzade Mehmed Abdulaziz",
+      "aliases": [
+        "Mehmed Abdulaziz",
+        "Mehmed Abdülaziz Efendi"
+      ],
+      "year": 1973,
+      "approx": false,
+      "src": "Q2561556",
+      "sl": 15
+    },
+    {
+      "label": "Ahmed Nihad Osmanoğlu",
+      "aliases": [
+        "Ahmed Nihad Efendi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2666876",
+      "sl": 25
+    },
+    {
+      "label": "Ali Vasıb Osmanoğlu",
+      "aliases": [
+        "Ali Vâsib",
+        "Ali Vâsıb Efendi"
+      ],
+      "year": 1977,
+      "approx": false,
+      "src": "Q2667099",
+      "sl": 17
+    },
+    {
+      "label": "Osman Fuat Osmanoğlu",
+      "aliases": [
+        "Osman Fuad",
+        "Osman Fuat Efendi",
+        "Osman Fuad Efendi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2667123",
+      "sl": 18
+    },
+    {
+      "label": "Şehzade Mehmed Ertuğrul",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4819583",
+      "sl": 8
+    },
+    {
+      "label": "Kanuni Sultan Süleyman",
+      "aliases": [
+        "Kanuni",
+        "Sultan Süleyman",
+        "Birinci Süleyman",
+        "Muhibbi",
+        "I. Süleyman"
+      ],
+      "year": 1520,
+      "approx": false,
+      "src": "Q8474",
+      "sl": 154
+    },
+    {
+      "label": "II. Mehmed",
+      "aliases": [
+        "FSM",
+        "Fatih Sultan Mehmet",
+        "Fatih Sultan Mehmed",
+        "II. Mehmet",
+        "Avni",
+        "Fatih Sultan Muhammed",
+        "Gazi Hünkâr",
+        "İkinci Mehmet",
+        "Mehmed II",
+        "Mehmet Sani",
+        "Mehmet Thani",
+        "Muhammed bin Murad",
+        "Muhammed Sani",
+        "Muhammed Thani"
+      ],
+      "year": 1444,
+      "approx": true,
+      "src": "Q34503",
+      "sl": 122
+    }
+  ]
+}

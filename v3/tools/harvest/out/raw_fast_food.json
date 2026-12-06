@@ -1,0 +1,590 @@
+{
+ "pool": "fast_food",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "McDonald's",
+   "aliases": [
+    "Mc donalds",
+    "Mc donalts",
+    "McD",
+    "McDonalds",
+    "McDo"
+   ],
+   "year": 1940,
+   "approx": false,
+   "src": "Q38076",
+   "sl": 138
+  },
+  {
+   "label": "Baskin-Robbins",
+   "aliases": [],
+   "year": 1945,
+   "approx": false,
+   "src": "Q584601",
+   "sl": 116
+  },
+  {
+   "label": "Burger King",
+   "aliases": [
+    "börgır king"
+   ],
+   "year": 1954,
+   "approx": true,
+   "src": "Q177054",
+   "sl": 111
+  },
+  {
+   "label": "KFC",
+   "aliases": [
+    "KFC Restaurant",
+    "KFC Corporation",
+    "Kentucky Fried Chicken"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q524757",
+   "sl": 98
+  },
+  {
+   "label": "Pizza Hut",
+   "aliases": [
+    "Pizza Hut Express"
+   ],
+   "year": 1958,
+   "approx": true,
+   "src": "Q191615",
+   "sl": 96
+  },
+  {
+   "label": "Jack in the Box",
+   "aliases": [
+    "JITB"
+   ],
+   "year": 1951,
+   "approx": false,
+   "src": "Q1538507",
+   "sl": 63
+  },
+  {
+   "label": "Carl's Jr.",
+   "aliases": [],
+   "year": 1941,
+   "approx": false,
+   "src": "Q1043486",
+   "sl": 60
+  },
+  {
+   "label": "Subway",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q244457",
+   "sl": 58
+  },
+  {
+   "label": "Domino's Pizza",
+   "aliases": [
+    "Dominos",
+    "Dominos Pizza"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q839466",
+   "sl": 57
+  },
+  {
+   "label": "Dunkin' Donuts",
+   "aliases": [
+    "Dunkin donuts"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q847743",
+   "sl": 55
+  },
+  {
+   "label": "A&W Restaurants",
+   "aliases": [
+    "A&W Restaurant"
+   ],
+   "year": 1919,
+   "approx": false,
+   "src": "Q277641",
+   "sl": 51
+  },
+  {
+   "label": "Taco Bell",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q752941",
+   "sl": 49
+  },
+  {
+   "label": "Wendy's",
+   "aliases": [
+    "Wendys"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q550258",
+   "sl": 48
+  },
+  {
+   "label": "In-N-Out Burger",
+   "aliases": [
+    "In-N-Out"
+   ],
+   "year": 1948,
+   "approx": false,
+   "src": "Q1205312",
+   "sl": 45
+  },
+  {
+   "label": "Whataburger",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q376627",
+   "sl": 45
+  },
+  {
+   "label": "Jollibee",
+   "aliases": [
+    "Jolibe",
+    "Jolibee"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q37614",
+   "sl": 45
+  },
+  {
+   "label": "Wienerschnitzel",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "Q324679",
+   "sl": 39
+  },
+  {
+   "label": "Chick-fil-A",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q491516",
+   "sl": 39
+  },
+  {
+   "label": "Popeyes",
+   "aliases": [
+    "Popeyes Louisiana Kitchen"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q1330910",
+   "sl": 38
+  },
+  {
+   "label": "Dairy Queen",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q1141226",
+   "sl": 32
+  },
+  {
+   "label": "Five Guys",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q1131810",
+   "sl": 30
+  },
+  {
+   "label": "Krispy Kreme",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "Q1192805",
+   "sl": 30
+  },
+  {
+   "label": "Vkusno i toçka",
+   "aliases": [
+    "Vkusno i Tochka"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q112406961",
+   "sl": 29
+  },
+  {
+   "label": "Papa John's Pizza",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q2759586",
+   "sl": 29
+  },
+  {
+   "label": "Arby's",
+   "aliases": [
+    "Arbys"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q630866",
+   "sl": 28
+  },
+  {
+   "label": "Hesburger",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q1276832",
+   "sl": 27
+  },
+  {
+   "label": "Panda Express",
+   "aliases": [],
+   "year": 1973,
+   "approx": true,
+   "src": "Q1358690",
+   "sl": 25
+  },
+  {
+   "label": "White Castle",
+   "aliases": [],
+   "year": 1921,
+   "approx": false,
+   "src": "Q1244034",
+   "sl": 24
+  },
+  {
+   "label": "Little Caesars",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q1393809",
+   "sl": 24
+  },
+  {
+   "label": "Yoshinoya",
+   "aliases": [],
+   "year": 1899,
+   "approx": false,
+   "src": "Q776272",
+   "sl": 24
+  },
+  {
+   "label": "Nando's",
+   "aliases": [
+    "Nandos"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q3472954",
+   "sl": 24
+  },
+  {
+   "label": "MOS Burger",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q1204169",
+   "sl": 22
+  },
+  {
+   "label": "Sbarro",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q2589409",
+   "sl": 20
+  },
+  {
+   "label": "Checkers Drive In Restaurants",
+   "aliases": [
+    "Checkers and Rally's"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q3419341",
+   "sl": 20
+  },
+  {
+   "label": "Long John Silver's",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q1535221",
+   "sl": 19
+  },
+  {
+   "label": "Lotteria",
+   "aliases": [],
+   "year": 1972,
+   "approx": true,
+   "src": "Q249525",
+   "sl": 18
+  },
+  {
+   "label": "MrBeast Burger",
+   "aliases": [
+    "Beast Burger"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q106013567",
+   "sl": 17
+  },
+  {
+   "label": "Quick",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q286494",
+   "sl": 17
+  },
+  {
+   "label": "Sukiya",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q6137375",
+   "sl": 17
+  },
+  {
+   "label": "Nordsee",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "Q74866",
+   "sl": 17
+  },
+  {
+   "label": "Mister Donut",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q1065819",
+   "sl": 16
+  },
+  {
+   "label": "Max Hamburgers",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q1912172",
+   "sl": 16
+  },
+  {
+   "label": "Church's Texas Chicken",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q1089932",
+   "sl": 15
+  },
+  {
+   "label": "Quiznos",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q1936229",
+   "sl": 15
+  },
+  {
+   "label": "Wimpy",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q2811992",
+   "sl": 15
+  },
+  {
+   "label": "Buffalo Wild Wings",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q509255",
+   "sl": 15
+  },
+  {
+   "label": "Sonic Drive-In",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q7561808",
+   "sl": 15
+  },
+  {
+   "label": "Nathan's Famous",
+   "aliases": [],
+   "year": 1916,
+   "approx": false,
+   "src": "Q1319505",
+   "sl": 14
+  },
+  {
+   "label": "Burgeranch",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q950269",
+   "sl": 14
+  },
+  {
+   "label": "Johnny Rockets",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q1051593",
+   "sl": 13
+  },
+  {
+   "label": "Hungry Jack's",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q3036373",
+   "sl": 13
+  },
+  {
+   "label": "Planet Hollywood",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q677634",
+   "sl": 13
+  },
+  {
+   "label": "Gong Cha",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q5581670",
+   "sl": 12
+  },
+  {
+   "label": "Dodo Pizza",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q61949318",
+   "sl": 12
+  },
+  {
+   "label": "Del Taco",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q1183818",
+   "sl": 11
+  },
+  {
+   "label": "Bojangles' Famous Chicken 'n Biscuits",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q891163",
+   "sl": 11
+  },
+  {
+   "label": "Paris Croissant",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q12621461",
+   "sl": 10
+  },
+  {
+   "label": "Krystal",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "Q472195",
+   "sl": 10
+  },
+  {
+   "label": "Raising Cane's Chicken Fingers",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q7285144",
+   "sl": 10
+  },
+  {
+   "label": "Wingstop",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q8025339",
+   "sl": 10
+  },
+  {
+   "label": "Marugame Seimen",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q10877253",
+   "sl": 9
+  },
+  {
+   "label": "Red Rooster",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q376466",
+   "sl": 9
+  },
+  {
+   "label": "Captain D's",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q5036616",
+   "sl": 9
+  },
+  {
+   "label": "Peppes Pizza",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q911973",
+   "sl": 9
+  },
+  {
+   "label": "Fazoli's",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q1399195",
+   "sl": 8
+  },
+  {
+   "label": "Harvey's",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q1466184",
+   "sl": 8
+  },
+  {
+   "label": "Oporto",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q4412342",
+   "sl": 8
+  }
+ ]
+}

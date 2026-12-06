@@ -1,0 +1,1090 @@
+{
+ "pool": "hp_karakter",
+ "mode": "a",
+ "expect": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Harry Potter",
+   "aliases": [],
+   "year": null,
+   "src": "Q3244512",
+   "sl": 90,
+   "approx": false
+  },
+  {
+   "label": "Albus Dumbledore",
+   "aliases": [],
+   "year": null,
+   "src": "Q712548",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Hermione Granger",
+   "aliases": [
+    "Hermione"
+   ],
+   "year": null,
+   "src": "Q174009",
+   "sl": 82,
+   "approx": false
+  },
+  {
+   "label": "Ron Weasley",
+   "aliases": [
+    "Ron",
+    "Ronıld vizli"
+   ],
+   "year": null,
+   "src": "Q173998",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Lord Voldemort",
+   "aliases": [
+    "Voldemort",
+    "Karanlık Lord",
+    "Lord Voldemot",
+    "Mary Riddle",
+    "Thomas Riddle",
+    "Tom Marvoldo Riddle"
+   ],
+   "year": null,
+   "src": "Q176132",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Severus Snape",
+   "aliases": [],
+   "year": null,
+   "src": "Q176772",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Rubeus Hagrid",
+   "aliases": [
+    "Hagrid"
+   ],
+   "year": null,
+   "src": "Q177439",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Draco Malfoy",
+   "aliases": [],
+   "year": null,
+   "src": "Q179641",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Minerva McGonagall",
+   "aliases": [
+    "Profesör McGonagall"
+   ],
+   "year": null,
+   "src": "Q192179",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Sirius Black",
+   "aliases": [],
+   "year": null,
+   "src": "Q713701",
+   "sl": 51,
+   "approx": false
+  },
+  {
+   "label": "Ginny Weasley",
+   "aliases": [
+    "Ginevra Molly Weasley",
+    "Ginevra Potter",
+    "Ginny Potter"
+   ],
+   "year": null,
+   "src": "Q187923",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Luna Lovegood",
+   "aliases": [],
+   "year": null,
+   "src": "Q190282",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Remus Lupin",
+   "aliases": [],
+   "year": null,
+   "src": "Q208657",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Neville Longbottom",
+   "aliases": [],
+   "year": null,
+   "src": "Q190366",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Bellatrix Lestrange",
+   "aliases": [],
+   "year": null,
+   "src": "Q1057918",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Dolores Umbridge",
+   "aliases": [
+    "Dolores Jane Umbridge"
+   ],
+   "year": null,
+   "src": "Q716941",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Cedric Diggory",
+   "aliases": [],
+   "year": null,
+   "src": "Q841669",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Lily Potter",
+   "aliases": [],
+   "year": null,
+   "src": "Q754837",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Cho Chang",
+   "aliases": [],
+   "year": null,
+   "src": "Q840305",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Molly Weasley",
+   "aliases": [],
+   "year": null,
+   "src": "Q3255012",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "James Potter",
+   "aliases": [],
+   "year": null,
+   "src": "Q717594",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Lucius Malfoy",
+   "aliases": [],
+   "year": null,
+   "src": "Q842178",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Nymphadora Tonks",
+   "aliases": [],
+   "year": null,
+   "src": "Q715312",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Alastor Moody",
+   "aliases": [],
+   "year": null,
+   "src": "Q1056425",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Profesör Slughorn",
+   "aliases": [
+    "Horace Slughorn"
+   ],
+   "year": null,
+   "src": "Q1637813",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Bill Weasley",
+   "aliases": [],
+   "year": null,
+   "src": "Q3174865",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Gilderoy Lockhart",
+   "aliases": [],
+   "year": null,
+   "src": "Q1114418",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Narcissa Malfoy",
+   "aliases": [],
+   "year": null,
+   "src": "Q1250338",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Pomona Sprout",
+   "aliases": [],
+   "year": null,
+   "src": "Q1254860",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Filius Flitwick",
+   "aliases": [
+    "Profesör Flitwick"
+   ],
+   "year": null,
+   "src": "Q1256952",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Salazar Slytherin",
+   "aliases": [],
+   "year": null,
+   "src": "Q928596",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Viktor Krum",
+   "aliases": [],
+   "year": null,
+   "src": "Q1251394",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Quirinus Quirrell",
+   "aliases": [
+    "Profesör Quirrell"
+   ],
+   "year": null,
+   "src": "Q1258661",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Gellert Grindelwald",
+   "aliases": [],
+   "year": null,
+   "src": "Q1377227",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Percy Weasley",
+   "aliases": [],
+   "year": null,
+   "src": "Q3284911",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Charlie Weasley",
+   "aliases": [],
+   "year": null,
+   "src": "Q3430858",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Arthur Weasley",
+   "aliases": [],
+   "year": null,
+   "src": "Q7881262",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Argus Filch",
+   "aliases": [],
+   "year": null,
+   "src": "Q3223764",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Fleur Delacour",
+   "aliases": [],
+   "year": null,
+   "src": "Q719274",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Scabbers",
+   "aliases": [
+    "Peter Pettigrew"
+   ],
+   "year": null,
+   "src": "Q1000118",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Dobby",
+   "aliases": [],
+   "year": null,
+   "src": "Q1254953",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Mızmız Myrtle",
+   "aliases": [
+    "Moaning Myrtle"
+   ],
+   "year": null,
+   "src": "Q3422924",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Profesör Trelawney",
+   "aliases": [
+    "Sybill Trelawney"
+   ],
+   "year": null,
+   "src": "Q835558",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Aberforth Dumbledore",
+   "aliases": [],
+   "year": null,
+   "src": "Q904719",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Cornelius Fudge",
+   "aliases": [],
+   "year": null,
+   "src": "Q1250951",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Seamus Finnigan",
+   "aliases": [],
+   "year": null,
+   "src": "Q3221958",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Godric Gryffindor",
+   "aliases": [],
+   "year": null,
+   "src": "Q3349480",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Igor Karkaroff",
+   "aliases": [],
+   "year": null,
+   "src": "Q1255759",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Regulus Black",
+   "aliases": [],
+   "year": null,
+   "src": "Q1770841",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Rowena Ravenclaw",
+   "aliases": [],
+   "year": null,
+   "src": "Q2674728",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Vincent Crabbe",
+   "aliases": [],
+   "year": null,
+   "src": "Q3224418",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Dean Thomas",
+   "aliases": [],
+   "year": null,
+   "src": "Q3226215",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Lavender Brown",
+   "aliases": [],
+   "year": null,
+   "src": "Q3257000",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Pansy Parkinson",
+   "aliases": [],
+   "year": null,
+   "src": "Q3432058",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Gregory Goyle",
+   "aliases": [],
+   "year": null,
+   "src": "Q15242205",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Rita Skeeter",
+   "aliases": [],
+   "year": null,
+   "src": "Q3416772",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Kingsley Shacklebolt",
+   "aliases": [],
+   "year": null,
+   "src": "Q3432612",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Dudley Dursley",
+   "aliases": [],
+   "year": null,
+   "src": "Q5700415",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Olympe Maxime",
+   "aliases": [],
+   "year": null,
+   "src": "Q1261224",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Petunia Dursley",
+   "aliases": [],
+   "year": null,
+   "src": "Q1963397",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Parvati Patil",
+   "aliases": [],
+   "year": null,
+   "src": "Q3221667",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Katie Bell",
+   "aliases": [],
+   "year": null,
+   "src": "Q3222624",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Barty Crouch Jr.",
+   "aliases": [
+    "Barty Crouch Junior"
+   ],
+   "year": null,
+   "src": "Q3231528",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Vernon Dursley",
+   "aliases": [],
+   "year": null,
+   "src": "Q11910388",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Fred Weasley",
+   "aliases": [],
+   "year": null,
+   "src": "Q13359612",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "George Weasley",
+   "aliases": [],
+   "year": null,
+   "src": "Q13359613",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Helga Hufflepuff",
+   "aliases": [],
+   "year": null,
+   "src": "Q3080574",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Fenrir Greyback",
+   "aliases": [],
+   "year": null,
+   "src": "Q3278363",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Lee Jordan",
+   "aliases": [],
+   "year": null,
+   "src": "Q4199500",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Rufus Scrimgeour",
+   "aliases": [],
+   "year": null,
+   "src": "Q841308",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Xenophilius Lovegood",
+   "aliases": [],
+   "year": null,
+   "src": "Q2019811",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Albus Severus Potter",
+   "aliases": [],
+   "year": null,
+   "src": "Q3256600",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Angelina Johnson",
+   "aliases": [],
+   "year": null,
+   "src": "Q3307136",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Arabella Figg",
+   "aliases": [],
+   "year": null,
+   "src": "Q774644",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Armando Dippet",
+   "aliases": [],
+   "year": null,
+   "src": "Q842506",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Barty Crouch Sr",
+   "aliases": [
+    "Barty Crouch",
+    "Barty Crouch Senior"
+   ],
+   "year": null,
+   "src": "Q1268216",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Cuthbert Binns",
+   "aliases": [],
+   "year": null,
+   "src": "Q2350043",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Mundungus Fletcher",
+   "aliases": [],
+   "year": null,
+   "src": "Q3291810",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Oliver Wood",
+   "aliases": [],
+   "year": null,
+   "src": "Q3306068",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Hannah Abbott",
+   "aliases": [],
+   "year": null,
+   "src": "Q5891802",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Frank Longbottom",
+   "aliases": [],
+   "year": null,
+   "src": "Q12230465",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Gabrielle Delacour",
+   "aliases": [],
+   "year": null,
+   "src": "Q1268996",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Colin Creevey",
+   "aliases": [],
+   "year": null,
+   "src": "Q15553735",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Peeves",
+   "aliases": [],
+   "year": null,
+   "src": "Q3278526",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Poppy Pomfrey",
+   "aliases": [],
+   "year": null,
+   "src": "Q3278733",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Padma Patil",
+   "aliases": [],
+   "year": null,
+   "src": "Q3350144",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Alice Longbottom",
+   "aliases": [],
+   "year": null,
+   "src": "Q3512006",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Ariana Dumbledore",
+   "aliases": [],
+   "year": null,
+   "src": "Q1875912",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Andromeda Tonks",
+   "aliases": [],
+   "year": null,
+   "src": "Q3278614",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Madam Hooch",
+   "aliases": [
+    "Rolanda Hooch"
+   ],
+   "year": null,
+   "src": "Q4957115",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Mr Ollivander",
+   "aliases": [
+    "Garrick Ollivander",
+    "Bay Ollivander"
+   ],
+   "year": null,
+   "src": "Q1072067",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Ernie Macmillan",
+   "aliases": [],
+   "year": null,
+   "src": "Q11285688",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Newt Scamander",
+   "aliases": [],
+   "year": null,
+   "src": "Q1190608",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Phineas Nigellus Black",
+   "aliases": [
+    "Black"
+   ],
+   "year": null,
+   "src": "Q1263791",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Bathilda Bagshot",
+   "aliases": [],
+   "year": null,
+   "src": "Q14725004",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Alecto Carrow",
+   "aliases": [],
+   "year": null,
+   "src": "Q14905857",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Romilda Vane",
+   "aliases": [],
+   "year": null,
+   "src": "Q1560696",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Cormac McLaggen",
+   "aliases": [],
+   "year": null,
+   "src": "Q3221658",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Neredeyse Kafasız Nick",
+   "aliases": [
+    "Nearly Headless Nick"
+   ],
+   "year": null,
+   "src": "Q3735046",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Irma Pince",
+   "aliases": [],
+   "year": null,
+   "src": "Q1541227",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Walden Macnair",
+   "aliases": [],
+   "year": null,
+   "src": "Q1906358",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Amycus Carrow",
+   "aliases": [],
+   "year": null,
+   "src": "Q2292217",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Buckbeak",
+   "aliases": [],
+   "year": null,
+   "src": "Q2345138",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Scorpius Malfoy",
+   "aliases": [],
+   "year": null,
+   "src": "Q2838011",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Kreacher",
+   "aliases": [],
+   "year": null,
+   "src": "Q3270426",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Sorting Hat",
+   "aliases": [],
+   "year": null,
+   "src": "Q3740905",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Frank Bryce",
+   "aliases": [],
+   "year": null,
+   "src": "Q1274151",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Aragog",
+   "aliases": [],
+   "year": null,
+   "src": "Q3247677",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Crookshanks",
+   "aliases": [],
+   "year": null,
+   "src": "Q3279123",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Charity Burbage",
+   "aliases": [],
+   "year": null,
+   "src": "Q3626577",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Rose Granger-Weasley",
+   "aliases": [
+    "Rose Weasley"
+   ],
+   "year": null,
+   "src": "Q3744404",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Lily Luna Potter",
+   "aliases": [],
+   "year": null,
+   "src": "Q3745681",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Gri Leydi",
+   "aliases": [
+    "Helena Ravenclaw"
+   ],
+   "year": null,
+   "src": "Q5893672",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Susan Bones",
+   "aliases": [],
+   "year": null,
+   "src": "Q6136284",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Nagini",
+   "aliases": [],
+   "year": null,
+   "src": "Q845403",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Ludo Bagman",
+   "aliases": [],
+   "year": null,
+   "src": "Q1272613",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Dennis Creevey",
+   "aliases": [],
+   "year": null,
+   "src": "Q18361000",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Morfin Gaunt",
+   "aliases": [],
+   "year": null,
+   "src": "Q1858076",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Fawkes",
+   "aliases": [],
+   "year": null,
+   "src": "Q3234008",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Ted Tonks",
+   "aliases": [],
+   "year": null,
+   "src": "Q3740882",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Hugo Granger-Weasley",
+   "aliases": [
+    "Hugo Weasley"
+   ],
+   "year": null,
+   "src": "Q3741059",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Alicia Spinnet",
+   "aliases": [],
+   "year": null,
+   "src": "Q4199479",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Justin Finch-Fletchley",
+   "aliases": [],
+   "year": null,
+   "src": "Q5956830",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Hedwig",
+   "aliases": [],
+   "year": null,
+   "src": "Q845210",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Kanlı Baron",
+   "aliases": [
+    "Bloody Baron"
+   ],
+   "year": null,
+   "src": "Q15241967",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Marge Dursley",
+   "aliases": [],
+   "year": null,
+   "src": "Q2567947",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Madam Rosmerta",
+   "aliases": [],
+   "year": null,
+   "src": "Q3286529",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Firenze",
+   "aliases": [],
+   "year": null,
+   "src": "Q3296719",
+   "sl": 14,
+   "approx": false
+  }
+ ]
+}

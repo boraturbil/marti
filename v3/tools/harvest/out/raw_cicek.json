@@ -1,0 +1,632 @@
+{
+ "pool": "cicek",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Gül",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34687",
+   "sl": 182
+  },
+  {
+   "label": "Ayçiçeği",
+   "aliases": [
+    "Günebakan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q171497",
+   "sl": 139
+  },
+  {
+   "label": "Orkide",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25308",
+   "sl": 128
+  },
+  {
+   "label": "Lale",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q93201",
+   "sl": 124
+  },
+  {
+   "label": "Yasemin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q82014",
+   "sl": 116
+  },
+  {
+   "label": "Zambak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5194627",
+   "sl": 115
+  },
+  {
+   "label": "Kasımpatı",
+   "aliases": [
+    "Krizantem"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q59882",
+   "sl": 110
+  },
+  {
+   "label": "Lotus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q16528",
+   "sl": 106
+  },
+  {
+   "label": "Menekşe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q146095",
+   "sl": 105
+  },
+  {
+   "label": "Nergis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29465",
+   "sl": 103
+  },
+  {
+   "label": "Zakkum",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q155833",
+   "sl": 101
+  },
+  {
+   "label": "Dalya",
+   "aliases": [
+    "Yıldız çiçeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q130918",
+   "sl": 100
+  },
+  {
+   "label": "Karahindiba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131219",
+   "sl": 100
+  },
+  {
+   "label": "Civanperçemi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25408",
+   "sl": 97
+  },
+  {
+   "label": "Lavanta",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q171892",
+   "sl": 95
+  },
+  {
+   "label": "Karanfil",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q156099",
+   "sl": 93
+  },
+  {
+   "label": "Safran",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25434",
+   "sl": 93
+  },
+  {
+   "label": "Manolya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q157017",
+   "sl": 92
+  },
+  {
+   "label": "Gelincik",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q130201",
+   "sl": 92
+  },
+  {
+   "label": "Küstüm otu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q148532",
+   "sl": 90
+  },
+  {
+   "label": "Glayöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q156207",
+   "sl": 88
+  },
+  {
+   "label": "Nilüfer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q146628",
+   "sl": 85
+  },
+  {
+   "label": "Düğün çiçeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q146130",
+   "sl": 85
+  },
+  {
+   "label": "Hanımeli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q156047",
+   "sl": 84
+  },
+  {
+   "label": "Süsen",
+   "aliases": [
+    "İris"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q156901",
+   "sl": 83
+  },
+  {
+   "label": "Atatürk çiçeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q208253",
+   "sl": 83
+  },
+  {
+   "label": "Peygamber çiçeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q156921",
+   "sl": 81
+  },
+  {
+   "label": "Kantaron",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q158289",
+   "sl": 79
+  },
+  {
+   "label": "Leylak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q157449",
+   "sl": 78
+  },
+  {
+   "label": "Unutmabeni",
+   "aliases": [
+    "Unutma beni"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q147149",
+   "sl": 78
+  },
+  {
+   "label": "Çiğdem",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q157806",
+   "sl": 76
+  },
+  {
+   "label": "Begonvil",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q156996",
+   "sl": 76
+  },
+  {
+   "label": "Anemon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q158286",
+   "sl": 76
+  },
+  {
+   "label": "Japon gülü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q159534",
+   "sl": 76
+  },
+  {
+   "label": "Şakayık",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q147105",
+   "sl": 75
+  },
+  {
+   "label": "Boru çiçeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q192497",
+   "sl": 74
+  },
+  {
+   "label": "Sümbül",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q158758",
+   "sl": 73
+  },
+  {
+   "label": "Begonya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q158617",
+   "sl": 73
+  },
+  {
+   "label": "Kardelen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q105415",
+   "sl": 71
+  },
+  {
+   "label": "Çuha çiçeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q158974",
+   "sl": 71
+  },
+  {
+   "label": "Kamelya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q212815",
+   "sl": 68
+  },
+  {
+   "label": "Hercai menekşe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q190326",
+   "sl": 67
+  },
+  {
+   "label": "Sıklamen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q147295",
+   "sl": 64
+  },
+  {
+   "label": "Çarkıfelek",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q161185",
+   "sl": 64
+  },
+  {
+   "label": "Itır",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q146118",
+   "sl": 64
+  },
+  {
+   "label": "Akşam sefası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13710",
+   "sl": 63
+  },
+  {
+   "label": "Antoryum",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q239835",
+   "sl": 62
+  },
+  {
+   "label": "Petunya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q161103",
+   "sl": 61
+  },
+  {
+   "label": "Mimoza",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q160110",
+   "sl": 61
+  },
+  {
+   "label": "Ebegümeci",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q156835",
+   "sl": 60
+  },
+  {
+   "label": "Gerbera",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q310654",
+   "sl": 59
+  },
+  {
+   "label": "Mor salkım",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q261903",
+   "sl": 58
+  },
+  {
+   "label": "Cezayir menekşesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q220925",
+   "sl": 58
+  },
+  {
+   "label": "Küpe çiçeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q161066",
+   "sl": 57
+  },
+  {
+   "label": "Ful",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1356614",
+   "sl": 57
+  },
+  {
+   "label": "Latin çiçeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q156288",
+   "sl": 55
+  },
+  {
+   "label": "Gündüz sefası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q161173",
+   "sl": 53
+  },
+  {
+   "label": "Zinya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q205106",
+   "sl": 52
+  },
+  {
+   "label": "Ortanca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q159219",
+   "sl": 49
+  },
+  {
+   "label": "Strelitzia",
+   "aliases": [
+    "Cennet kuşu çiçeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q147888",
+   "sl": 49
+  },
+  {
+   "label": "Hatmi",
+   "aliases": [
+    "Gülhatmi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1148371",
+   "sl": 47
+  },
+  {
+   "label": "Aslanağzı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q156843",
+   "sl": 46
+  },
+  {
+   "label": "Şebboy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q27961",
+   "sl": 46
+  },
+  {
+   "label": "Açelya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q118353099",
+   "sl": 45
+  },
+  {
+   "label": "Horozibiği",
+   "aliases": [
+    "Horoz ibiği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q159223",
+   "sl": 43
+  },
+  {
+   "label": "Frezya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q157392",
+   "sl": 42
+  },
+  {
+   "label": "Kala",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q147043",
+   "sl": 41
+  },
+  {
+   "label": "Afrika menekşesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7233959",
+   "sl": 39
+  },
+  {
+   "label": "Anadolu orkidesi",
+   "aliases": [
+    "Salep"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q693187",
+   "sl": 39
+  },
+  {
+   "label": "Kadife çiçeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q644934",
+   "sl": 38
+  },
+  {
+   "label": "Ters lale",
+   "aliases": [
+    "Ağlayan gelin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q161939",
+   "sl": 38
+  },
+  {
+   "label": "Papatya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14169150",
+   "sl": 28
+  },
+  {
+   "label": "Fulya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1703489",
+   "sl": 27
+  },
+  {
+   "label": "Sardunya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q652471",
+   "sl": 20
+  },
+  {
+   "label": "Aynısefa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q145930",
+   "sl": 81
+  }
+ ]
+}

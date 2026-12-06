@@ -1,0 +1,147 @@
+{
+ "pool": "alman_eyaleti",
+ "mode": "k",
+ "expect": 16,
+ "yearKind": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Berlin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q64",
+   "sl": 335
+  },
+  {
+   "label": "Hamburg",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1055",
+   "sl": 230
+  },
+  {
+   "label": "Bavyera",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q980",
+   "sl": 207
+  },
+  {
+   "label": "Kuzey Ren-Vestfalya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1198",
+   "sl": 183
+  },
+  {
+   "label": "Baden-Württemberg",
+   "aliases": [
+    "Hohenzollern eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q985",
+   "sl": 183
+  },
+  {
+   "label": "Hessen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1199",
+   "sl": 182
+  },
+  {
+   "label": "Saksonya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1202",
+   "sl": 179
+  },
+  {
+   "label": "Brandenburg",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1208",
+   "sl": 174
+  },
+  {
+   "label": "Türingiya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1205",
+   "sl": 169
+  },
+  {
+   "label": "Renanya-Palatina",
+   "aliases": [
+    "Rheinland-Pfalz"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1200",
+   "sl": 168
+  },
+  {
+   "label": "Saarland",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1201",
+   "sl": 168
+  },
+  {
+   "label": "Aşağı Saksonya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1197",
+   "sl": 167
+  },
+  {
+   "label": "Schleswig-Holstein",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1194",
+   "sl": 166
+  },
+  {
+   "label": "Mecklenburg-Vorpommern",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1196",
+   "sl": 166
+  },
+  {
+   "label": "Saksonya-Anhalt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1206",
+   "sl": 161
+  },
+  {
+   "label": "Bremen",
+   "aliases": [
+    "Bremen eyaleti",
+    "Freie Hansestadt Bremen",
+    "Land Bremen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1209",
+   "sl": 132
+  }
+ ]
+}

@@ -1,0 +1,707 @@
+{
+  "pool": "tr_il",
+  "mode": "k",
+  "expect": 81,
+  "source": [
+    "wikidata"
+  ],
+  "rows": [
+    {
+      "label": "Yozgat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q75445",
+      "sl": 80
+    },
+    {
+      "label": "Bingöl",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q79760",
+      "sl": 87
+    },
+    {
+      "label": "Ardahan",
+      "aliases": [
+        "Ardahan İli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q79840",
+      "sl": 87
+    },
+    {
+      "label": "Aydın",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q79846",
+      "sl": 92
+    },
+    {
+      "label": "Amasya",
+      "aliases": [
+        "Amasya İli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q80036",
+      "sl": 90
+    },
+    {
+      "label": "Ağrı",
+      "aliases": [
+        "Ağrı İli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q80051",
+      "sl": 89
+    },
+    {
+      "label": "Burdur",
+      "aliases": [
+        "Burdur İli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q80088",
+      "sl": 83
+    },
+    {
+      "label": "Batman",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q80370",
+      "sl": 85
+    },
+    {
+      "label": "Van",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q80550",
+      "sl": 86
+    },
+    {
+      "label": "Konya",
+      "aliases": [
+        "Konya İli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q81551",
+      "sl": 82
+    },
+    {
+      "label": "Bolu",
+      "aliases": [
+        "Bolu İli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q82089",
+      "sl": 89
+    },
+    {
+      "label": "Denizli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q82096",
+      "sl": 83
+    },
+    {
+      "label": "Sakarya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q83069",
+      "sl": 85
+    },
+    {
+      "label": "Aksaray",
+      "aliases": [
+        "Aksaray İli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q83073",
+      "sl": 83
+    },
+    {
+      "label": "Kars",
+      "aliases": [
+        "Kars İli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q83077",
+      "sl": 81
+    },
+    {
+      "label": "Diyarbakır",
+      "aliases": [
+        "Diyarbekir",
+        "Diyar-ı Bekir"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q83081",
+      "sl": 82
+    },
+    {
+      "label": "Edirne",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q83102",
+      "sl": 85
+    },
+    {
+      "label": "Bitlis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q83239",
+      "sl": 84
+    },
+    {
+      "label": "Hatay",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q83274",
+      "sl": 92
+    },
+    {
+      "label": "Bartın",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q83342",
+      "sl": 82
+    },
+    {
+      "label": "Kocaeli",
+      "aliases": [
+        "TR421"
+      ],
+      "year": 1327,
+      "approx": false,
+      "src": "Q83965",
+      "sl": 86
+    },
+    {
+      "label": "Hakkari",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q93209",
+      "sl": 81
+    },
+    {
+      "label": "Muğla",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123934",
+      "sl": 86
+    },
+    {
+      "label": "Iğdır",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q125506",
+      "sl": 78
+    },
+    {
+      "label": "Kütahya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q126874",
+      "sl": 82
+    },
+    {
+      "label": "Kilis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q128978",
+      "sl": 75
+    },
+    {
+      "label": "Tekirdağ",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q129387",
+      "sl": 84
+    },
+    {
+      "label": "Manisa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q130553",
+      "sl": 86
+    },
+    {
+      "label": "Mardin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131293",
+      "sl": 79
+    },
+    {
+      "label": "Muş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131387",
+      "sl": 80
+    },
+    {
+      "label": "Malatya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131384",
+      "sl": 80
+    },
+    {
+      "label": "Kırklareli",
+      "aliases": [
+        "Kırkkilise"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q131597",
+      "sl": 80
+    },
+    {
+      "label": "Mersin",
+      "aliases": [
+        "İçel"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q132637",
+      "sl": 80
+    },
+    {
+      "label": "Kırşehir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q134187",
+      "sl": 74
+    },
+    {
+      "label": "Sinop",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q134413",
+      "sl": 74
+    },
+    {
+      "label": "Niğde",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q155219",
+      "sl": 75
+    },
+    {
+      "label": "Zonguldak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q219956",
+      "sl": 78
+    },
+    {
+      "label": "Isparta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q268043",
+      "sl": 79
+    },
+    {
+      "label": "Çankırı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q272662",
+      "sl": 78
+    },
+    {
+      "label": "Çorum",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q272947",
+      "sl": 81
+    },
+    {
+      "label": "Osmaniye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q281206",
+      "sl": 78
+    },
+    {
+      "label": "İzmir",
+      "aliases": [
+        "TR310"
+      ],
+      "year": 1922,
+      "approx": false,
+      "src": "Q344490",
+      "sl": 87
+    },
+    {
+      "label": "Erzurum",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q376797",
+      "sl": 85
+    },
+    {
+      "label": "Şanlıurfa",
+      "aliases": [
+        "Ş.Urfa",
+        "Urfa"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q388469",
+      "sl": 79
+    },
+    {
+      "label": "Trabzon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q388995",
+      "sl": 83
+    },
+    {
+      "label": "Nevşehir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q430693",
+      "sl": 77
+    },
+    {
+      "label": "Düzce",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q432391",
+      "sl": 80
+    },
+    {
+      "label": "Giresun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q482779",
+      "sl": 82
+    },
+    {
+      "label": "Gümüşhane",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q482788",
+      "sl": 79
+    },
+    {
+      "label": "Siirt",
+      "aliases": [
+        "Siirt İli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q482825",
+      "sl": 77
+    },
+    {
+      "label": "Kahramanmaraş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q482834",
+      "sl": 80
+    },
+    {
+      "label": "Karaman",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q482975",
+      "sl": 77
+    },
+    {
+      "label": "Samsun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q483040",
+      "sl": 82
+    },
+    {
+      "label": "Eskişehir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q483053",
+      "sl": 77
+    },
+    {
+      "label": "Bayburt",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q483063",
+      "sl": 83
+    },
+    {
+      "label": "Uşak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q483078",
+      "sl": 77
+    },
+    {
+      "label": "Yalova",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q483083",
+      "sl": 81
+    },
+    {
+      "label": "Elazığ",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q483091",
+      "sl": 79
+    },
+    {
+      "label": "Sivas",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q483100",
+      "sl": 79
+    },
+    {
+      "label": "Gaziantep",
+      "aliases": [
+        "Antep",
+        "Ayıntab",
+        "G.Antep",
+        "Gaziantep İli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q483154",
+      "sl": 80
+    },
+    {
+      "label": "Karabük",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q483168",
+      "sl": 76
+    },
+    {
+      "label": "Erzincan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q483173",
+      "sl": 80
+    },
+    {
+      "label": "Ordu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q483180",
+      "sl": 80
+    },
+    {
+      "label": "Kastamonu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q483191",
+      "sl": 78
+    },
+    {
+      "label": "Tokat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q483195",
+      "sl": 80
+    },
+    {
+      "label": "Kayseri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q483472",
+      "sl": 77
+    },
+    {
+      "label": "Rize",
+      "aliases": [],
+      "year": 100,
+      "approx": false,
+      "src": "Q483481",
+      "sl": 78
+    },
+    {
+      "label": "Kırıkkale",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q484392",
+      "sl": 76
+    },
+    {
+      "label": "İstanbul",
+      "aliases": [],
+      "year": 1922,
+      "approx": false,
+      "src": "Q534799",
+      "sl": 87
+    },
+    {
+      "label": "Tunceli",
+      "aliases": [
+        "Dersim"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q620742",
+      "sl": 78
+    },
+    {
+      "label": "Şırnak",
+      "aliases": [],
+      "year": 1990,
+      "approx": false,
+      "src": "Q647378",
+      "sl": 78
+    },
+    {
+      "label": "Ankara",
+      "aliases": [
+        "TR511"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2297724",
+      "sl": 88
+    },
+    {
+      "label": "Antalya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q40249",
+      "sl": 98
+    },
+    {
+      "label": "Adana",
+      "aliases": [
+        "Adana İli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q40549",
+      "sl": 95
+    },
+    {
+      "label": "Bursa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q43690",
+      "sl": 95
+    },
+    {
+      "label": "Artvin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q43745",
+      "sl": 94
+    },
+    {
+      "label": "Adıyaman",
+      "aliases": [],
+      "year": 1954,
+      "approx": false,
+      "src": "Q43924",
+      "sl": 91
+    },
+    {
+      "label": "Afyonkarahisar",
+      "aliases": [
+        "Afyon",
+        "Afyon karahisar",
+        "Afyonkarahisar İli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q45220",
+      "sl": 90
+    },
+    {
+      "label": "Bilecik",
+      "aliases": [
+        "Bilecik İli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q46763",
+      "sl": 87
+    },
+    {
+      "label": "Balıkesir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q47117",
+      "sl": 92
+    },
+    {
+      "label": "Çanakkale",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q47813",
+      "sl": 88
+    }
+  ]
+}

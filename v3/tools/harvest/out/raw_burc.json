@@ -1,0 +1,132 @@
+{
+ "pool": "burc",
+ "mode": "k",
+ "expect": 12,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Koç",
+   "aliases": [
+    "Koç burcu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q32067",
+   "sl": 92
+  },
+  {
+   "label": "Boğa",
+   "aliases": [
+    "Boğa burcu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q164016",
+   "sl": 87
+  },
+  {
+   "label": "İkizler",
+   "aliases": [
+    "İkizler burcu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q129214",
+   "sl": 85
+  },
+  {
+   "label": "Yay",
+   "aliases": [
+    "Yay burcu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2194186",
+   "sl": 85
+  },
+  {
+   "label": "Kova",
+   "aliases": [
+    "Kova burcu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q162119",
+   "sl": 85
+  },
+  {
+   "label": "Balık",
+   "aliases": [
+    "Balık burcu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1254190",
+   "sl": 83
+  },
+  {
+   "label": "Başak",
+   "aliases": [
+    "Başak burcu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q134061",
+   "sl": 82
+  },
+  {
+   "label": "Terazi",
+   "aliases": [
+    "Terazi burcu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q134394",
+   "sl": 82
+  },
+  {
+   "label": "Akrep",
+   "aliases": [
+    "Akrep burcu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q134398",
+   "sl": 82
+  },
+  {
+   "label": "Yengeç",
+   "aliases": [
+    "Yengeç burcu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q161701",
+   "sl": 81
+  },
+  {
+   "label": "Aslan",
+   "aliases": [
+    "Aslan burcu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q159816",
+   "sl": 81
+  },
+  {
+   "label": "Oğlak",
+   "aliases": [
+    "Oğlak burcu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q164272",
+   "sl": 80
+  }
+ ]
+}

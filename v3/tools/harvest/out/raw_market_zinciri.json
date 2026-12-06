@@ -1,0 +1,90 @@
+{
+ "pool": "market_zinciri",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Migros",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q1754510",
+   "sl": 14
+  },
+  {
+   "label": "BİM",
+   "aliases": [
+    "Bim Birleşik Mağazalar",
+    "Birleşmiş Marketler"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1022075",
+   "sl": 12
+  },
+  {
+   "label": "Kipa",
+   "aliases": [
+    "Kitle Pazarlama",
+    "Tesco Kipa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q218006",
+   "sl": 5
+  },
+  {
+   "label": "A101",
+   "aliases": [
+    "a 101"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q6034496",
+   "sl": 5
+  },
+  {
+   "label": "CarrefourSA",
+   "aliases": [
+    "Carrefour"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q28870164",
+   "sl": 3
+  },
+  {
+   "label": "File Market",
+   "aliases": [
+    "FİLE"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q112228237",
+   "sl": 1
+  },
+  {
+   "label": "Macrocenter",
+   "aliases": [
+    "Macrokiosk"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q123194881",
+   "sl": 1
+  },
+  {
+   "label": "Gima",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6041201",
+   "sl": 1
+  }
+ ]
+}

@@ -1,0 +1,1936 @@
+{
+ "pool": "tablo",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "vizyon",
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Mona Lisa",
+   "aliases": [],
+   "year": 1503,
+   "src": "Q12418",
+   "sl": 146,
+   "approx": false
+  },
+  {
+   "label": "Çığlık",
+   "aliases": [
+    "The Scream",
+    "Skrik"
+   ],
+   "year": 1893,
+   "src": "Q471379",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Yıldızlı Gece",
+   "aliases": [
+    "The Starry Night"
+   ],
+   "year": 1889,
+   "src": "Q45585",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "İnci Küpeli Kız",
+   "aliases": [
+    "Girl with a Pearl Earring"
+   ],
+   "year": 1665,
+   "src": "Q185372",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Guernica",
+   "aliases": [],
+   "year": 1937,
+   "src": "Q175036",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Halka Yol Gösteren Özgürlük",
+   "aliases": [
+    "Liberty Leading the People"
+   ],
+   "year": 1830,
+   "src": "Q29530",
+   "sl": 67,
+   "approx": false
+  },
+  {
+   "label": "Gece Devriyesi",
+   "aliases": [
+    "The Night Watch",
+    "Gece Gözcüsü"
+   ],
+   "year": 1642,
+   "src": "Q219831",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Venüs'ün Doğuşu",
+   "aliases": [
+    "The Birth of Venus"
+   ],
+   "year": 1485,
+   "src": "Q151047",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Nedimeler",
+   "aliases": [
+    "Las Meninas"
+   ],
+   "year": 1656,
+   "src": "Q208758",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Patates Yiyenler",
+   "aliases": [
+    "The Potato Eaters"
+   ],
+   "year": 1885,
+   "src": "Q154469",
+   "sl": 54,
+   "approx": false
+  },
+  {
+   "label": "Sokrates'in Ölümü",
+   "aliases": [
+    "The Death of Socrates"
+   ],
+   "year": 1787,
+   "src": "Q1752990",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "İzlenim: Gün Doğumu",
+   "aliases": [
+    "Impression, Sunrise",
+    "Impression",
+    "İzlenim"
+   ],
+   "year": 1872,
+   "src": "Q328523",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Dünyanın Kökeni",
+   "aliases": [
+    "L'Origine du monde"
+   ],
+   "year": 1866,
+   "src": "Q334138",
+   "sl": 51,
+   "approx": false
+  },
+  {
+   "label": "Öpücük",
+   "aliases": [
+    "The Kiss"
+   ],
+   "year": 1907,
+   "src": "Q698487",
+   "sl": 51,
+   "approx": false
+  },
+  {
+   "label": "Salvator Mundi",
+   "aliases": [],
+   "year": 1500,
+   "src": "Q1892745",
+   "sl": 50,
+   "approx": false
+  },
+  {
+   "label": "Kakımlı Kadın",
+   "aliases": [
+    "Cecilia Gallerani Portresi",
+    "Lady with an Ermine"
+   ],
+   "year": 1490,
+   "src": "Q474338",
+   "sl": 50,
+   "approx": false
+  },
+  {
+   "label": "Dünyevi Zevkler Bahçesi",
+   "aliases": [
+    "Zevk Bahçesi",
+    "The Garden of Earthly Delights"
+   ],
+   "year": 1490,
+   "src": "Q321303",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Kayalıklar Meryemi",
+   "aliases": [
+    "Virgin of the Rocks"
+   ],
+   "year": null,
+   "src": "Q269342",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Bulutların Üzerinde Yolculuk",
+   "aliases": [
+    "Wanderer Above the Sea of Fog"
+   ],
+   "year": 1817,
+   "src": "Q311243",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Belleğin Azmi",
+   "aliases": [
+    "The Persistence of Memory",
+    "Eriyen Saatler"
+   ],
+   "year": 1931,
+   "src": "Q25729",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Medusa'nın Salı",
+   "aliases": [
+    "The Raft of the Medusa"
+   ],
+   "year": 1819,
+   "src": "Q212616",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Türk Sultanına Mektup Yazan Zaporojya Kazakları",
+   "aliases": [
+    "Reply of the Zaporozhian Cossacks",
+    "Zaporojtsi",
+    "Zaporojya Kazaklarının cevabı"
+   ],
+   "year": 1890,
+   "src": "Q478271",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "3 Mayıs 1808",
+   "aliases": [
+    "The Third of May 1808"
+   ],
+   "year": 1814,
+   "src": "Q1091086",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Kırda Öğle Yemeği",
+   "aliases": [
+    "Luncheon on the Grass",
+    "Le Déjeuner sur l'herbe",
+    "Kırda Piknik"
+   ],
+   "year": 1863,
+   "src": "Q152509",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Çıplak Maya",
+   "aliases": [
+    "La maja desnuda",
+    "Çıplak Maja",
+    "La Maja Desnuda"
+   ],
+   "year": 1795,
+   "src": "Q152867",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Amerikan Gotiği",
+   "aliases": [
+    "American Gothic"
+   ],
+   "year": 1930,
+   "src": "Q464782",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Dr. Nicolaes Tulp'un Anatomi Dersi",
+   "aliases": [
+    "The Anatomy Lesson of Dr. Nicolaes Tulp"
+   ],
+   "year": 1632,
+   "src": "Q661378",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Süt Boşaltan Kadın",
+   "aliases": [
+    "The Milkmaid"
+   ],
+   "year": 1660,
+   "src": "Q167605",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Bal du moulin de la Galette",
+   "aliases": [],
+   "year": 1876,
+   "src": "Q683274",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Arnolfini'nin Evlenmesi",
+   "aliases": [
+    "Arnolfini Portrait"
+   ],
+   "year": 1434,
+   "src": "Q220859",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "İrisler",
+   "aliases": [
+    "Irises"
+   ],
+   "year": 1889,
+   "src": "Q2282256",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "Buğday Tarlası ve Kargalar",
+   "aliases": [
+    "Wheatfield with Crows"
+   ],
+   "year": 1890,
+   "src": "Q634122",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "Olympia",
+   "aliases": [],
+   "year": 1863,
+   "src": "Q737062",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "Horas Kardeşlerin Yemini",
+   "aliases": [
+    "The Oath of the Horatii",
+    "Oath of the Horatii"
+   ],
+   "year": 1784,
+   "src": "Q476458",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "İlkbahar",
+   "aliases": [
+    "Primavera"
+   ],
+   "year": 1480,
+   "src": "Q549847",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Kafe Terasta Gece",
+   "aliases": [
+    "Café Terrace at Night"
+   ],
+   "year": 1888,
+   "src": "Q1025704",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Ginevra de' Benci Portresi",
+   "aliases": [
+    "Ginevra de' Benci"
+   ],
+   "year": 1476,
+   "src": "Q1267893",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Delft Manzarası",
+   "aliases": [
+    "View of Delft"
+   ],
+   "year": 1661,
+   "src": "Q523974",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Marat'nın Ölümü",
+   "aliases": [
+    "Marat'ın Ölümü",
+    "The Death of Marat"
+   ],
+   "year": 1793,
+   "src": "Q636537",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Urbino Venüsü",
+   "aliases": [
+    "Venus of Urbino"
+   ],
+   "year": 1538,
+   "src": "Q727875",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Folies-Bergère'de Bir Bar",
+   "aliases": [
+    "A Bar at the Folies-Bergère",
+    "Folies-Bergere'de Bir Bar"
+   ],
+   "year": 1882,
+   "src": "Q1245354",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Karda Avcılar",
+   "aliases": [
+    "The Hunters in the Snow"
+   ],
+   "year": 1565,
+   "src": "Q500985",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Aziz Anna, Meryem ve Çocuk",
+   "aliases": [
+    "The Virgin and Child with Saint Anne"
+   ],
+   "year": 1511,
+   "src": "Q563727",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Mavi Çocuk",
+   "aliases": [
+    "The Blue Boy"
+   ],
+   "year": 1770,
+   "src": "Q604761",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Gent Altar Panosu",
+   "aliases": [
+    "Ghent Altarpiece"
+   ],
+   "year": 1432,
+   "src": "Q734834",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "The Surrender of Breda",
+   "aliases": [],
+   "year": 1634,
+   "src": "Q1133420",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Benois Madonnası",
+   "aliases": [
+    "Benois Madonna"
+   ],
+   "year": 1480,
+   "src": "Q1142058",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Le Sacre de Napoléon",
+   "aliases": [
+    "The Coronation of Napoleon"
+   ],
+   "year": 1807,
+   "src": "Q1231009",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Rhone Üzerinde Yıldızlı Gece",
+   "aliases": [
+    "Starry Night Over the Rhône"
+   ],
+   "year": 1888,
+   "src": "Q1464531",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Sistina Meryemi",
+   "aliases": [
+    "Sistine Madonna"
+   ],
+   "year": 1512,
+   "src": "Q328079",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Felemenk Atasözleri",
+   "aliases": [
+    "Netherlandish Proverbs"
+   ],
+   "year": 1559,
+   "src": "Q533619",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Gece Kahvesi",
+   "aliases": [
+    "The Night Café"
+   ],
+   "year": 1888,
+   "src": "Q674846",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Gece Kuşları",
+   "aliases": [
+    "Nighthawks"
+   ],
+   "year": 1942,
+   "src": "Q83872",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Dokuzuncu Dalga",
+   "aliases": [
+    "The Ninth Wave"
+   ],
+   "year": 1850,
+   "src": "Q1070896",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Çocuklarını Yiyen Satürn",
+   "aliases": [
+    "Saturn Devouring His Son",
+    "Satürn"
+   ],
+   "year": 1820,
+   "src": "Q1150997",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Siyah Kare",
+   "aliases": [
+    "Black Square (1915)",
+    "Black Square"
+   ],
+   "year": 1915,
+   "src": "Q1170315",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Auvers'deki Kilise",
+   "aliases": [
+    "The Church at Auvers"
+   ],
+   "year": 1890,
+   "src": "Q1213917",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Kırmızı Üzüm Bağı",
+   "aliases": [
+    "The Red Vineyard"
+   ],
+   "year": 1888,
+   "src": "Q1926628",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Sarı Ev",
+   "aliases": [
+    "The Yellow House"
+   ],
+   "year": 1888,
+   "src": "Q2200610",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Uyuyan Venüs",
+   "aliases": [
+    "Sleeping Venus",
+    "Dresden Venüsü"
+   ],
+   "year": 1509,
+   "src": "Q500812",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Babil Kulesi",
+   "aliases": [
+    "The Tower of Babel"
+   ],
+   "year": 1563,
+   "src": "Q699091",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Avignonlu Kızlar",
+   "aliases": [
+    "Les Demoiselles d'Avignon",
+    "Avignon'lu Kızlar",
+    "Avignonlu Kadınlar"
+   ],
+   "year": 1907,
+   "src": "Q910199",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Grande Jatte Adası'nda Bir Pazar Öğleden Sonrası",
+   "aliases": [
+    "A Sunday Afternoon on the Island of La Grande Jatte"
+   ],
+   "year": 1884,
+   "src": "Q1044742",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Volga'da Sal Çekicileri",
+   "aliases": [
+    "Barge Haulers on the Volga"
+   ],
+   "year": 1870,
+   "src": "Q175628",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "La Belle Ferronnière",
+   "aliases": [],
+   "year": 1495,
+   "src": "Q656434",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Adele Bloch-Bauer'in Portresi",
+   "aliases": [
+    "Portrait of Adele Bloch-Bauer I"
+   ],
+   "year": 1907,
+   "src": "Q354396",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Vaftizci Yahya",
+   "aliases": [
+    "Saint John the Baptist"
+   ],
+   "year": 1514,
+   "src": "Q783215",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Fırtına",
+   "aliases": [
+    "The Tempest"
+   ],
+   "year": 1506,
+   "src": "Q930137",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Elçiler",
+   "aliases": [
+    "The Ambassadors"
+   ],
+   "year": 1533,
+   "src": "Q1212937",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Müneccim Kralların Tapınması",
+   "aliases": [
+    "Adoration of the Magi"
+   ],
+   "year": 1482,
+   "src": "Q1638622",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Büyük Odalık",
+   "aliases": [
+    "Grande Odalisque",
+    "La Grande Odalisque"
+   ],
+   "year": 1814,
+   "src": "Q1978815",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Salıncak",
+   "aliases": [
+    "The Swing"
+   ],
+   "year": 1767,
+   "src": "Q2629559",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Korkunç İvan Oğlunu Öldürüyor",
+   "aliases": [
+    "Korkunç Ivan ve Oğlu İvan, 16 Kasım 1581",
+    "Ivan the Terrible and his son Ivan on November 16, 1581",
+    "Ivan the Terrible and His Son Ivan"
+   ],
+   "year": 1883,
+   "src": "Q4195595",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Ornans'ta Cenaze",
+   "aliases": [
+    "A Burial at Ornans"
+   ],
+   "year": 1850,
+   "src": "Q540488",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Ophelia",
+   "aliases": [],
+   "year": 1851,
+   "src": "Q1065493",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Uyku",
+   "aliases": [
+    "Le Sommeil",
+    "The Sleepers"
+   ],
+   "year": 1866,
+   "src": "Q326503",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Astronom",
+   "aliases": [
+    "The Astronomer"
+   ],
+   "year": 1664,
+   "src": "Q544315",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Resim Sanatı",
+   "aliases": [
+    "The Art of Painting"
+   ],
+   "year": 1667,
+   "src": "Q588695",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Yahudi Gelini",
+   "aliases": [
+    "The Jewish Bride"
+   ],
+   "year": 1667,
+   "src": "Q766782",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Nereden geliyoruz? Neyiz? Nereye gidiyoruz?",
+   "aliases": [
+    "Where Do We Come From? What Are We? Where Are We Going?"
+   ],
+   "year": 1897,
+   "src": "Q890678",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Aziz Matta'ya Çağrı",
+   "aliases": [
+    "The Calling of Saint Matthew"
+   ],
+   "year": 1600,
+   "src": "Q969377",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "İmgelerin İhaneti",
+   "aliases": [
+    "The Treachery of Images"
+   ],
+   "year": 1929,
+   "src": "Q1061035",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Kana'da Düğün",
+   "aliases": [
+    "The Wedding at Cana"
+   ],
+   "year": 1562,
+   "src": "Q185255",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Celile Denizi'ndeki Fırtına",
+   "aliases": [
+    "The Storm on the Sea of Galilee"
+   ],
+   "year": 1633,
+   "src": "Q2246489",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "The Yellow Christ",
+   "aliases": [],
+   "year": 1889,
+   "src": "Q500951",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Theotokos of Vladimir",
+   "aliases": [
+    "Virgin of Vladimir"
+   ],
+   "year": 1125,
+   "src": "Q546241",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Lamentation of Christ",
+   "aliases": [],
+   "year": 1483,
+   "src": "Q546297",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Meryem'e Müjde",
+   "aliases": [
+    "Annunciation"
+   ],
+   "year": 1472,
+   "src": "Q1217213",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Doni Tondo",
+   "aliases": [],
+   "year": 1500,
+   "src": "Q1473546",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Montmajour'da Günbatımı",
+   "aliases": [
+    "Montmajour'da günbatımı",
+    "Sunset at Montmajour"
+   ],
+   "year": 1888,
+   "src": "Q14866847",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "La fornarina",
+   "aliases": [
+    "La Fornarina"
+   ],
+   "year": 1519,
+   "src": "Q153441",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Morning in a Pine Forest",
+   "aliases": [],
+   "year": 1889,
+   "src": "Q2666439",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Aynadaki Venüs",
+   "aliases": [
+    "Rokeby Venus",
+    "Aynalı Venüs",
+    "Aynanın önündeki Venüs",
+    "Aynanın Venüsü",
+    "Rokeby Venüs",
+    "Rokeby Venüsü"
+   ],
+   "year": 1644,
+   "src": "Q275349",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Ne Zaman Evleneceksin?",
+   "aliases": [
+    "When Will You Marry?"
+   ],
+   "year": 1892,
+   "src": "Q3869871",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Küçük Sokak",
+   "aliases": [
+    "The Little Street"
+   ],
+   "year": 1658,
+   "src": "Q586035",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Ölümün Zaferi",
+   "aliases": [
+    "The Triumph of Death"
+   ],
+   "year": 1560,
+   "src": "Q644856",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Whistler'ın Annesi",
+   "aliases": [
+    "Whistler's Mother"
+   ],
+   "year": 1871,
+   "src": "Q687182",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "İsa'nın Vaftiz Edilişi",
+   "aliases": [
+    "The Baptism of Christ"
+   ],
+   "year": 1470,
+   "src": "Q1059211",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Death of Sardanapalus",
+   "aliases": [
+    "The Death of Sardanapalus"
+   ],
+   "year": 1827,
+   "src": "Q1133821",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Sanatçının Stüdyosu",
+   "aliases": [
+    "The Painter's Studio"
+   ],
+   "year": 1850,
+   "src": "Q1167178",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Le Déjeuner des canotiers",
+   "aliases": [
+    "Luncheon of the Boating Party"
+   ],
+   "year": 1880,
+   "src": "Q1167907",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Körün Kıssası",
+   "aliases": [
+    "The Blind Leading the Blind",
+    "The Parable of the Blind",
+    "Körler Meseli"
+   ],
+   "year": 1568,
+   "src": "Q1192570",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Absent İçenler",
+   "aliases": [
+    "L'Absinthe"
+   ],
+   "year": 1875,
+   "src": "Q1239950",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Madonna Litta",
+   "aliases": [],
+   "year": 1490,
+   "src": "Q1327676",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Saman Arabası",
+   "aliases": [
+    "The Hay Wain"
+   ],
+   "year": 1821,
+   "src": "Q2366825",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Vaftizci Yahya'nın Başının Kesilmesi",
+   "aliases": [
+    "Aziz Yahya'nın Boynunun Vurulması",
+    "The Beheading of Saint John the Baptist"
+   ],
+   "year": 1608,
+   "src": "Q2727560",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Yaralı Melek",
+   "aliases": [
+    "The Wounded Angel",
+    "Haavoittunut enkeli"
+   ],
+   "year": 1903,
+   "src": "Q471289",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Return of the Prodigal Son",
+   "aliases": [
+    "The Return of the Prodigal Son"
+   ],
+   "year": 1668,
+   "src": "Q512755",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Karanfiller Meryemi",
+   "aliases": [
+    "Madonna of the Carnation"
+   ],
+   "year": 1475,
+   "src": "Q698015",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "IV. Carlos ve Ailesi",
+   "aliases": [
+    "Charles IV of Spain and His Family"
+   ],
+   "year": 1800,
+   "src": "Q920030",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Las Hilanderas",
+   "aliases": [],
+   "year": 1655,
+   "src": "Q984058",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "The Source",
+   "aliases": [],
+   "year": 1856,
+   "src": "Q1215604",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Bir Filozofun Güneş Sistemi Modeli Üzerine Ders Vermesi",
+   "aliases": [
+    "A Philosopher Lecturing on the Orrery"
+   ],
+   "year": 1766,
+   "src": "Q1651874",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Scène des massacres de Scio",
+   "aliases": [
+    "The Massacre at Chios"
+   ],
+   "year": 1824,
+   "src": "Q2290433",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Medusa",
+   "aliases": [],
+   "year": 1598,
+   "src": "Q2293905",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Madonna of the Goldfinch",
+   "aliases": [
+    "Madonna del Cardellino"
+   ],
+   "year": 1505,
+   "src": "Q2344505",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Holofernes'in Boynunun Yudit Tarafından Vurulması",
+   "aliases": [
+    "Judith Beheading Holofernes"
+   ],
+   "year": 1599,
+   "src": "Q2470123",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Self-Portrait with Fur-Trimmed Robe",
+   "aliases": [
+    "Self-Portrait"
+   ],
+   "year": 1500,
+   "src": "Q2546309",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Okuyan Genç Kız",
+   "aliases": [
+    "A Young Girl Reading",
+    "Kitap Okuyan Kız"
+   ],
+   "year": 1770,
+   "src": "Q2629423",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Emmaus'ta Yemek",
+   "aliases": [
+    "Supper at Emmaus"
+   ],
+   "year": 1601,
+   "src": "Q318947",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Sonsuzluğun Eşiğinde",
+   "aliases": [
+    "Sonsuzluğun Kapısında",
+    "At Eternity's Gate"
+   ],
+   "year": 1890,
+   "src": "Q500554",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Köy Düğünü",
+   "aliases": [
+    "The Peasant Wedding",
+    "Düğün Yemeği",
+    "Düğün Şöleni",
+    "Köylü Düğünü"
+   ],
+   "year": 1568,
+   "src": "Q603751",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Orgaz Kontu'nun Gömülüşü",
+   "aliases": [
+    "The Burial of the Count of Orgaz"
+   ],
+   "year": 1586,
+   "src": "Q94802",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "The Magpie on the Gallows",
+   "aliases": [],
+   "year": 1568,
+   "src": "Q1122842",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Bir Kadının Portresi",
+   "aliases": [
+    "Portrait of an Unknown Woman"
+   ],
+   "year": 1883,
+   "src": "Q1217003",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Meryem'in Evliliği",
+   "aliases": [
+    "The Marriage of the Virgin"
+   ],
+   "year": 1504,
+   "src": "Q2030685",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Hasta Bacchus",
+   "aliases": [
+    "Bacchus Otoportresi",
+    "Self-Portrait as Bacchus",
+    "Young Sick Bacchus"
+   ],
+   "year": 1595,
+   "src": "Q2293936",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Bir Müzisyenin Portresi",
+   "aliases": [
+    "Portrait of a Musician"
+   ],
+   "year": 1485,
+   "src": "Q2338404",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Giyinik Maya",
+   "aliases": [
+    "The Clothed Maja",
+    "La maja vestida",
+    "Giyinik Maja"
+   ],
+   "year": 1800,
+   "src": "Q2735507",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Meşe Ormanında Manastır",
+   "aliases": [
+    "The Abbey in the Oakwood",
+    "Abtei im Eichwald"
+   ],
+   "year": 1809,
+   "src": "Q334360",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Muzaffer Aşk",
+   "aliases": [
+    "Amor Vincit Omnia"
+   ],
+   "year": 1601,
+   "src": "Q474024",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Balkon",
+   "aliases": [
+    "The Balcony"
+   ],
+   "year": 1868,
+   "src": "Q775407",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Üç Filozof",
+   "aliases": [
+    "The Three Philosophers"
+   ],
+   "year": 1508,
+   "src": "Q877191",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "View of Toledo",
+   "aliases": [],
+   "year": 1596,
+   "src": "Q883994",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Uyuyan Çingene",
+   "aliases": [
+    "The Sleeping Gypsy"
+   ],
+   "year": 1897,
+   "src": "Q1219263",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Meryem'in Göğe Yükselişi",
+   "aliases": [
+    "Assumption of the Virgin"
+   ],
+   "year": 1517,
+   "src": "Q1899740",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Buz Denizi",
+   "aliases": [
+    "The Sea of Ice",
+    "Buzda Gemi Enkazı"
+   ],
+   "year": 1823,
+   "src": "Q194137",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Türk Hamamı",
+   "aliases": [
+    "The Turkish Bath"
+   ],
+   "year": 1862,
+   "src": "Q2027662",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Venüs ve Mars",
+   "aliases": [
+    "Venus and Mars"
+   ],
+   "year": 1485,
+   "src": "Q2293953",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Danae",
+   "aliases": [
+    "Danaë"
+   ],
+   "year": 1636,
+   "src": "Q2294441",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "The Barque of Dante",
+   "aliases": [],
+   "year": 1822,
+   "src": "Q2354251",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "The Last Day of Pompeii",
+   "aliases": [],
+   "year": 1833,
+   "src": "Q2521909",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Madame X",
+   "aliases": [
+    "Portrait of Madame X"
+   ],
+   "year": 1884,
+   "src": "Q2664039",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "The Descent from the Cross",
+   "aliases": [],
+   "year": 1435,
+   "src": "Q568847",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Meryem'in Ölümü",
+   "aliases": [
+    "Death of the Virgin"
+   ],
+   "year": 1603,
+   "src": "Q597114",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Açık Pencere Önünde Mektup Okuyan Kız",
+   "aliases": [
+    "Girl Reading a Letter at an Open Window"
+   ],
+   "year": 1658,
+   "src": "Q700251",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Woman Holding a Balance",
+   "aliases": [],
+   "year": 1665,
+   "src": "Q969367",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "An Experiment on a Bird in the Air Pump",
+   "aliases": [],
+   "year": 1768,
+   "src": "Q1167796",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Belşazzar'ın Ziyafeti",
+   "aliases": [
+    "Belshazzar's Feast"
+   ],
+   "year": 1636,
+   "src": "Q1167932",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "İkarus'un Düşüşü Sırasında Bir Manzara",
+   "aliases": [
+    "Landscape with the Fall of Icarus"
+   ],
+   "year": 1560,
+   "src": "Q1247110",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "The Gleaners",
+   "aliases": [],
+   "year": 1857,
+   "src": "Q1368055",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Madonna of Chancellor Rolin",
+   "aliases": [],
+   "year": 1432,
+   "src": "Q1516449",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Bacchus",
+   "aliases": [],
+   "year": 1590,
+   "src": "Q2011510",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Anghiari Savaşı",
+   "aliases": [
+    "The Battle of Anghiari"
+   ],
+   "year": 1503,
+   "src": "Q2045726",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Tuileries'de Müzik",
+   "aliases": [
+    "Music in the Tuileries"
+   ],
+   "year": 1862,
+   "src": "Q210277",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Rain, Steam and Speed – The Great Western Railway",
+   "aliases": [],
+   "year": 1844,
+   "src": "Q2339059",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "The Fortune Teller",
+   "aliases": [],
+   "year": 1594,
+   "src": "Q2610675",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Campbell Çorba Konserveleri",
+   "aliases": [
+    "Campbell's Soup Cans"
+   ],
+   "year": 1962,
+   "src": "Q2697937",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Ahmaklar Gemisi",
+   "aliases": [
+    "Deliler Gemisi",
+    "Ship of Fools",
+    "Aptallar Gemisi"
+   ],
+   "year": 1500,
+   "src": "Q405814",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Kutsal ve Dünyasal Aşk",
+   "aliases": [
+    "Sacred and Profane Love"
+   ],
+   "year": 1514,
+   "src": "Q794077",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "The Concert",
+   "aliases": [],
+   "year": 1663,
+   "src": "Q1169395",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Simyacı Fosforu Keşfediyor",
+   "aliases": [
+    "The Alchemist Discovering Phosphorus"
+   ],
+   "year": 1771,
+   "src": "Q1652023",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Woman in Blue Reading a Letter",
+   "aliases": [
+    "Woman Reading a Letter"
+   ],
+   "year": 1664,
+   "src": "Q166937",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Judith Slaying Holofernes",
+   "aliases": [],
+   "year": 1613,
+   "src": "Q2247406",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "The Music Lesson",
+   "aliases": [],
+   "year": 1662,
+   "src": "Q2336984",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Üç Cazibe",
+   "aliases": [
+    "Three Graces"
+   ],
+   "year": 1500,
+   "src": "Q2360329",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Gezinti",
+   "aliases": [
+    "Woman with a Parasol – Madame Monet and Her Son"
+   ],
+   "year": 1875,
+   "src": "Q2395218",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Portrait of a Young Girl",
+   "aliases": [],
+   "year": 1470,
+   "src": "Q2409245",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "The Parsonage Garden at Nuenen",
+   "aliases": [],
+   "year": 1884,
+   "src": "Q26220165",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Golyat'ın Kafasıyla Davut",
+   "aliases": [
+    "David with the Head of Goliath"
+   ],
+   "year": 1605,
+   "src": "Q2627056",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "2 Mayıs 1808",
+   "aliases": [
+    "The Second of May 1808",
+    "Memlükler'in Saldırısı"
+   ],
+   "year": 1814,
+   "src": "Q2983399",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Garden at Sainte-Adresse",
+   "aliases": [],
+   "year": 1867,
+   "src": "Q432253",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Road with Cypress and Star",
+   "aliases": [],
+   "year": 1890,
+   "src": "Q5930190",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "The Cardsharps",
+   "aliases": [],
+   "year": 1596,
+   "src": "Q663133",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Aziz Petrus'un Çarmıha Gerilişi",
+   "aliases": [
+    "Crucifixion of Saint Peter"
+   ],
+   "year": 1600,
+   "src": "Q685916",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Sigara İçen Kafatası",
+   "aliases": [
+    "Skull of a Skeleton with Burning Cigarette"
+   ],
+   "year": 1886,
+   "src": "Q7536969",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "La velata",
+   "aliases": [],
+   "year": 1513,
+   "src": "Q948034",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "The Geographer",
+   "aliases": [],
+   "year": 1668,
+   "src": "Q45130",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Adamın Oğlu",
+   "aliases": [
+    "The Son of Man"
+   ],
+   "year": 1964,
+   "src": "Q1151384",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Geceleyin Beyaz Ev",
+   "aliases": [
+    "White House at Night"
+   ],
+   "year": 1890,
+   "src": "Q1171740",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Dantel İşleyen Kadın",
+   "aliases": [
+    "The Lacemaker"
+   ],
+   "year": 1669,
+   "src": "Q1216387",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Aziz Antonius'un Sınanması",
+   "aliases": [
+    "Temptation of Saint Anthony",
+    "Triptych of the Temptation of St. Anthony"
+   ],
+   "year": 1501,
+   "src": "Q1217288",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Tanguy Baba'nın Portresi",
+   "aliases": [
+    "Père Tanguy'un Portresi",
+    "Portrait of Père Tanguy"
+   ],
+   "year": 1887,
+   "src": "Q13528770",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Venus, Cupid, Folly and Time",
+   "aliases": [],
+   "year": 1545,
+   "src": "Q1430990",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Danaë",
+   "aliases": [],
+   "year": 1907,
+   "src": "Q1445107",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Madonna del Granduca",
+   "aliases": [
+    "Granduca Meryemi"
+   ],
+   "year": 1506,
+   "src": "Q2035209",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "The Large Bathers",
+   "aliases": [
+    "The Bathers"
+   ],
+   "year": 1906,
+   "src": "Q2270938",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Yedi Affedilmez Günah",
+   "aliases": [
+    "The Seven Deadly Sins and the Four Last Things"
+   ],
+   "year": 1507,
+   "src": "Q2304870",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Aziz Matta'nın Şehit Edilmesi",
+   "aliases": [
+    "The Martyrdom of Saint Matthew"
+   ],
+   "year": 1600,
+   "src": "Q2338417",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Başkalaşım",
+   "aliases": [
+    "Transfiguration"
+   ],
+   "year": 1518,
+   "src": "Q2344437",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Portrait of a Lady",
+   "aliases": [],
+   "year": 1460,
+   "src": "Q2439462",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Alba Meryemi",
+   "aliases": [
+    "Alba Madonna"
+   ],
+   "year": 1510,
+   "src": "Q254923",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "The Fighting Temeraire",
+   "aliases": [],
+   "year": 1839,
+   "src": "Q257580",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Meyve Sepeti Tutan Çocuk",
+   "aliases": [
+    "Boy with a Basket of Fruit"
+   ],
+   "year": 1594,
+   "src": "Q2610936",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "The Elevation of the Cross",
+   "aliases": [],
+   "year": 1610,
+   "src": "Q2653851",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Dante and Virgil in Hell",
+   "aliases": [
+    "Dante and Virgil"
+   ],
+   "year": 1850,
+   "src": "Q2665048",
+   "sl": 24,
+   "approx": false
+  }
+ ]
+}

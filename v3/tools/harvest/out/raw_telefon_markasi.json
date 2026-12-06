@@ -1,0 +1,567 @@
+{
+  "pool": "telefon_markasi",
+  "mode": "a",
+  "expect": null,
+  "target": 200,
+  "source": [
+    "wikidata"
+  ],
+  "trimmed": 0,
+  "rows": [
+    {
+      "label": "Samsung Group",
+      "aliases": [],
+      "year": 1938,
+      "approx": false,
+      "src": "Q20716",
+      "sl": 131
+    },
+    {
+      "label": "Hewlett-Packard",
+      "aliases": [],
+      "year": 1939,
+      "approx": false,
+      "src": "Q80978",
+      "sl": 86
+    },
+    {
+      "label": "Motorola",
+      "aliases": [
+        "Google"
+      ],
+      "year": 1928,
+      "approx": false,
+      "src": "Q259011",
+      "sl": 78
+    },
+    {
+      "label": "AT&T",
+      "aliases": [
+        "ATT"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q35476",
+      "sl": 72
+    },
+    {
+      "label": "ZTE",
+      "aliases": [
+        "Zhongxing Semiconductor",
+        "Zhongxing Telecommunication Equipment"
+      ],
+      "year": 1985,
+      "approx": false,
+      "src": "Q136484",
+      "sl": 50
+    },
+    {
+      "label": "Orange",
+      "aliases": [
+        "Orange Group",
+        "Orange SA",
+        "Orange S.A.",
+        "Orange Télécom",
+        "Groupe Orange"
+      ],
+      "year": 1988,
+      "approx": false,
+      "src": "Q1431486",
+      "sl": 50
+    },
+    {
+      "label": "BlackBerry",
+      "aliases": [
+        "RIM",
+        "BlackBerry Limited",
+        "Research In Motion",
+        "BlackBerry Ltd",
+        "The Astonishing Tribe"
+      ],
+      "year": 1984,
+      "approx": false,
+      "src": "Q502121",
+      "sl": 44
+    },
+    {
+      "label": "Honor",
+      "aliases": [
+        "Huawei Honor"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q27070331",
+      "sl": 36
+    },
+    {
+      "label": "Matra",
+      "aliases": [
+        "Capra",
+        "Mécanique Aviation Traction"
+      ],
+      "year": 1937,
+      "approx": false,
+      "src": "Q35982",
+      "sl": 35
+    },
+    {
+      "label": "TP-Link",
+      "aliases": [
+        "TP-Link Systems"
+      ],
+      "year": 1996,
+      "approx": false,
+      "src": "Q1852050",
+      "sl": 34
+    },
+    {
+      "label": "HMD Global",
+      "aliases": [
+        "HMD"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q24090301",
+      "sl": 33
+    },
+    {
+      "label": "HP Inc.",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q21404084",
+      "sl": 32
+    },
+    {
+      "label": "Jio",
+      "aliases": [
+        "Reliance Infocomm",
+        "RJIL"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q18643672",
+      "sl": 29
+    },
+    {
+      "label": "Vertu",
+      "aliases": [
+        "Vertu Ltd"
+      ],
+      "year": 1998,
+      "approx": false,
+      "src": "Q1130409",
+      "sl": 28
+    },
+    {
+      "label": "Tecno Mobile",
+      "aliases": [
+        "TecnoMobile"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q22909292",
+      "sl": 25
+    },
+    {
+      "label": "Rostelecom",
+      "aliases": [],
+      "year": 1993,
+      "approx": false,
+      "src": "Q1477012",
+      "sl": 23
+    },
+    {
+      "label": "Transsion",
+      "aliases": [
+        "Transsion Holdings"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q47542612",
+      "sl": 23
+    },
+    {
+      "label": "PLDT",
+      "aliases": [],
+      "year": 1928,
+      "approx": false,
+      "src": "Q644167",
+      "sl": 21
+    },
+    {
+      "label": "Itel Mobile",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q56375178",
+      "sl": 18
+    },
+    {
+      "label": "Gionee",
+      "aliases": [],
+      "year": 2002,
+      "approx": false,
+      "src": "Q18125122",
+      "sl": 17
+    },
+    {
+      "label": "True Corporation",
+      "aliases": [
+        "True",
+        "True 5G"
+      ],
+      "year": 1990,
+      "approx": true,
+      "src": "Q3268422",
+      "sl": 17
+    },
+    {
+      "label": "LG Uplus",
+      "aliases": [
+        "LG Telecom",
+        "LG U+",
+        "LG Uplus Corp.",
+        "LGT",
+        "LG Dacom",
+        "Lg Powercomm"
+      ],
+      "year": 1996,
+      "approx": false,
+      "src": "Q626409",
+      "sl": 17
+    },
+    {
+      "label": "Maroc Telecom",
+      "aliases": [
+        "IAM",
+        "Itissalat Al-Maghrib"
+      ],
+      "year": 1998,
+      "approx": false,
+      "src": "Q2299942",
+      "sl": 15
+    },
+    {
+      "label": "Globe Telecom",
+      "aliases": [
+        "Globe",
+        "Globe Telecom Inc."
+      ],
+      "year": 1935,
+      "approx": false,
+      "src": "Q3543983",
+      "sl": 15
+    },
+    {
+      "label": "DTAC",
+      "aliases": [
+        "TAC"
+      ],
+      "year": 1989,
+      "approx": false,
+      "src": "Q1155797",
+      "sl": 14
+    },
+    {
+      "label": "Siemens Mobile",
+      "aliases": [],
+      "year": 2000,
+      "approx": false,
+      "src": "Q639440",
+      "sl": 13
+    },
+    {
+      "label": "BLU Products",
+      "aliases": [
+        "Blu china honkun"
+      ],
+      "year": 1979,
+      "approx": true,
+      "src": "Q15725666",
+      "sl": 12
+    },
+    {
+      "label": "MEO",
+      "aliases": [],
+      "year": 1991,
+      "approx": true,
+      "src": "Q1365938",
+      "sl": 11
+    },
+    {
+      "label": "Gigaset",
+      "aliases": [
+        "Arques",
+        "Arques Industries",
+        "Bad Salzschlirf"
+      ],
+      "year": 1900,
+      "approx": false,
+      "src": "Q1523653",
+      "sl": 11
+    },
+    {
+      "label": "Proximus",
+      "aliases": [
+        "Belgacom",
+        "Belgacom Mobile"
+      ],
+      "year": 1994,
+      "approx": false,
+      "src": "Q2005282",
+      "sl": 11
+    },
+    {
+      "label": "Orange Morocco",
+      "aliases": [
+        "Meditel"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q2300422",
+      "sl": 11
+    },
+    {
+      "label": "Pelephone",
+      "aliases": [],
+      "year": 1986,
+      "approx": false,
+      "src": "Q1536651",
+      "sl": 10
+    },
+    {
+      "label": "Telcel",
+      "aliases": [
+        "telcel 4g",
+        "TELCEL 4G LTE",
+        "telcel online"
+      ],
+      "year": 1984,
+      "approx": false,
+      "src": "Q3517255",
+      "sl": 10
+    },
+    {
+      "label": "Inwi",
+      "aliases": [
+        "Wana",
+        "ghizlane"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q1388949",
+      "sl": 9
+    },
+    {
+      "label": "İ-mate",
+      "aliases": [],
+      "year": 2001,
+      "approx": false,
+      "src": "Q2525834",
+      "sl": 9
+    },
+    {
+      "label": "Gigaset Communications",
+      "aliases": [
+        "Siemens Gigaset"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q286421",
+      "sl": 9
+    },
+    {
+      "label": "du",
+      "aliases": [
+        "EITC",
+        "Du Telecom"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q3595390",
+      "sl": 9
+    },
+    {
+      "label": "One Hungary",
+      "aliases": [
+        "One"
+      ],
+      "year": 2025,
+      "approx": false,
+      "src": "Q131329001",
+      "sl": 8
+    },
+    {
+      "label": "TOT",
+      "aliases": [],
+      "year": 1954,
+      "approx": false,
+      "src": "Q1590599",
+      "sl": 8
+    },
+    {
+      "label": "Taiwan Star Telecom",
+      "aliases": [
+        "T Star",
+        "Vibo Telecom"
+      ],
+      "year": 2000,
+      "approx": false,
+      "src": "Q4006966",
+      "sl": 8
+    },
+    {
+      "label": "Panda Electronics",
+      "aliases": [],
+      "year": 1936,
+      "approx": false,
+      "src": "Q6558783",
+      "sl": 8
+    },
+    {
+      "label": "Cherry Mobile",
+      "aliases": [
+        "Cherry"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q5092432",
+      "sl": 7
+    },
+    {
+      "label": "Ningbo Bird",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q585504",
+      "sl": 7
+    },
+    {
+      "label": "Netco",
+      "aliases": [],
+      "year": 1993,
+      "approx": false,
+      "src": "Q12288204",
+      "sl": 6
+    },
+    {
+      "label": "NationLink Telecom",
+      "aliases": [],
+      "year": 1997,
+      "approx": false,
+      "src": "Q1966854",
+      "sl": 6
+    },
+    {
+      "label": "GeeksPhone",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q3100076",
+      "sl": 6
+    },
+    {
+      "label": "SICO Technology",
+      "aliases": [
+        "SICO"
+      ],
+      "year": 2003,
+      "approx": false,
+      "src": "Q48803421",
+      "sl": 6
+    },
+    {
+      "label": "Djibouti Telecom",
+      "aliases": [
+        "Djib Télécom"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5285307",
+      "sl": 6
+    },
+    {
+      "label": "Eurotel",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q5413853",
+      "sl": 6
+    },
+    {
+      "label": "Smart Communications",
+      "aliases": [
+        "Smart"
+      ],
+      "year": 1991,
+      "approx": false,
+      "src": "Q7543955",
+      "sl": 6
+    },
+    {
+      "label": "Telekom Romania",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q92638521",
+      "sl": 6
+    },
+    {
+      "label": "Sonim Technologies",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q1225892",
+      "sl": 5
+    },
+    {
+      "label": "Starmobile",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q17083142",
+      "sl": 5
+    },
+    {
+      "label": "Sure Mobile",
+      "aliases": [],
+      "year": 1896,
+      "approx": false,
+      "src": "Q4169186",
+      "sl": 5
+    },
+    {
+      "label": "Golis Telecom Somalia",
+      "aliases": [],
+      "year": 2002,
+      "approx": false,
+      "src": "Q5580780",
+      "sl": 5
+    },
+    {
+      "label": "Viva",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q56015581",
+      "sl": 5
+    },
+    {
+      "label": "Rovercomputers",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q623094",
+      "sl": 5
+    },
+    {
+      "label": "Somafone",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q7559123",
+      "sl": 5
+    }
+  ]
+}

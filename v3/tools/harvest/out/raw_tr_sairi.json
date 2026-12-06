@@ -1,0 +1,1655 @@
+{
+ "pool": "tr_sairi",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "II. Mehmed",
+   "aliases": [
+    "Fâtih Sultan Mehmed",
+    "Fatih Sultan Muhammed",
+    "Gazi Hünkâr",
+    "İkinci Mehmet",
+    "Mehmed II",
+    "Mehmet Sani",
+    "Mehmet Thani",
+    "Muhammed bin Murad",
+    "Muhammed Sani",
+    "Muhammed Thani",
+    "FSM",
+    "Fatih Sultan Mehmet",
+    "II. Mehmet",
+    "Avni"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34503",
+   "sl": 123
+  },
+  {
+   "label": "Nazım Hikmet",
+   "aliases": [
+    "Nazım Hikmet Ran"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q184906",
+   "sl": 81
+  },
+  {
+   "label": "Bülent Ecevit",
+   "aliases": [
+    "Bülend Ecevit",
+    "Bülent Ecevit/Geçici",
+    "Ecevit",
+    "Kenya Fatihi",
+    "Mustafa Bülend Ecevit",
+    "Mustafa Bülent Ecevit",
+    "Halkçı Ecevit",
+    "Kıbrıs Fatihi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q192634",
+   "sl": 71
+  },
+  {
+   "label": "Yaşar Kemal",
+   "aliases": [
+    "Kemal Sadık Göğceli",
+    "Kemal Sadık Gökçeli",
+    "Kemal Sağdık Göğçeli"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q327142",
+   "sl": 55
+  },
+  {
+   "label": "Aziz Nesin",
+   "aliases": [
+    "Mehmet Nusret",
+    "Bahri Filefil",
+    "Berdi Birdirbir",
+    "Daim Değer",
+    "Fettane Şatifil",
+    "Kerami Pestenkerani",
+    "Kerim Kihkih",
+    "Mehmet Nusret Nesin",
+    "Oya Ateş",
+    "Vedia Nesin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q327261",
+   "sl": 51
+  },
+  {
+   "label": "Mehmet Âkif Ersoy",
+   "aliases": [
+    "Mehmed Âkif",
+    "Mehmed Ragîf"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316443",
+   "sl": 45
+  },
+  {
+   "label": "Ziya Gökalp",
+   "aliases": [
+    "Mehmet Ziya Bey"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q83275",
+   "sl": 41
+  },
+  {
+   "label": "Sabahattin Ali",
+   "aliases": [
+    "S. Ali"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q982838",
+   "sl": 41
+  },
+  {
+   "label": "Ahmed Yesevi",
+   "aliases": [
+    "Ahmet Yesevi",
+    "Hoca Ahmet Yesevi",
+    "Ahmed Yasavi",
+    "Ahmet Yasavi",
+    "Ahmet Yasevi",
+    "Hoca Ahmed Yesevi",
+    "Koca Ahmed Yasavi",
+    "Koca Ahmed Yesevi",
+    "Koca Ahmet Yesevi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q401543",
+   "sl": 41
+  },
+  {
+   "label": "Yılmaz Güney",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q126693",
+   "sl": 40
+  },
+  {
+   "label": "Sait Faik Abasıyanık",
+   "aliases": [
+    "Said Faik Abasıyanık",
+    "Sait Faik"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q319461",
+   "sl": 40
+  },
+  {
+   "label": "Kâzım Karabekir",
+   "aliases": [
+    "Kazım Karabekir Paşa",
+    "Karabekir Paşa",
+    "Musa Kazım Karabekir"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q269182",
+   "sl": 32
+  },
+  {
+   "label": "Zülfü Livaneli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q248059",
+   "sl": 31
+  },
+  {
+   "label": "Ahmet Kaya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q401893",
+   "sl": 30
+  },
+  {
+   "label": "Orhan Veli Kanık",
+   "aliases": [
+    "Orhan Veli"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q982848",
+   "sl": 30
+  },
+  {
+   "label": "Şehzade Cihangir",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4809153",
+   "sl": 30
+  },
+  {
+   "label": "Necip Fazıl Kısakürek",
+   "aliases": [
+    "Necip Fazıl"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q469840",
+   "sl": 29
+  },
+  {
+   "label": "Abdülhak Hamit Tarhan",
+   "aliases": [
+    "Abdülhak Hamid",
+    "Abdülhak Hamid Tarhan",
+    "Abdülhak Hamit"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q318014",
+   "sl": 28
+  },
+  {
+   "label": "Halid Ziya Uşaklıgil",
+   "aliases": [
+    "Halid Ziya",
+    "Halit Ziya",
+    "Halit Ziya Uşaklıgil"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1366693",
+   "sl": 27
+  },
+  {
+   "label": "Âişe Et-Teymûriyye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2876220",
+   "sl": 27
+  },
+  {
+   "label": "Yahya Kemal Beyatlı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q607246",
+   "sl": 26
+  },
+  {
+   "label": "Melih Cevdet Anday",
+   "aliases": [
+    "Cevdet Anday",
+    "M.Cevdet Anday",
+    "Melih Cevdet"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q965750",
+   "sl": 26
+  },
+  {
+   "label": "Zeki Müren",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q187272",
+   "sl": 25
+  },
+  {
+   "label": "Nihal Atsız",
+   "aliases": [
+    "H.Nihâl Atsız",
+    "Hüseyin Atsız",
+    "Hüseyin Nihâl Atsız"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q735556",
+   "sl": 25
+  },
+  {
+   "label": "Âşık Veysel",
+   "aliases": [
+    "Aşık Veysel Şatıroğlu",
+    "Veysel Şatıroğlu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q252734",
+   "sl": 24
+  },
+  {
+   "label": "Orhan Gencebay",
+   "aliases": [
+    "Orhan Baba"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1382418",
+   "sl": 22
+  },
+  {
+   "label": "Oktay Rifat",
+   "aliases": [
+    "Ali Oktay Rifat"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1388882",
+   "sl": 22
+  },
+  {
+   "label": "Orhan Kemal",
+   "aliases": [
+    "Mehmet Raşit Öğütçü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q739401",
+   "sl": 22
+  },
+  {
+   "label": "Ahmet Haşim",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q303651",
+   "sl": 21
+  },
+  {
+   "label": "Fazıl Hüsnü Dağlarca",
+   "aliases": [
+    "Dağlarca",
+    "Hüsnü Dağlarca"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q546023",
+   "sl": 21
+  },
+  {
+   "label": "Attila İlhan",
+   "aliases": [
+    "Ali Kaptanoğlu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q758126",
+   "sl": 21
+  },
+  {
+   "label": "Cemal Süreya",
+   "aliases": [
+    "Süreyya",
+    "Süreya",
+    "Cemal Süreyya",
+    "Cemalettin Seber"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q982905",
+   "sl": 21
+  },
+  {
+   "label": "Nef'i",
+   "aliases": [
+    "Nefi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3674672",
+   "sl": 21
+  },
+  {
+   "label": "Petros Markaris",
+   "aliases": [
+    "Bedros Markaryan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q603855",
+   "sl": 20
+  },
+  {
+   "label": "Süleyman Nazif",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2671172",
+   "sl": 19
+  },
+  {
+   "label": "Can Yücel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1031882",
+   "sl": 18
+  },
+  {
+   "label": "Mehmet Emin Yurdakul",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q586303",
+   "sl": 18
+  },
+  {
+   "label": "Mihri Hatun",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q728018",
+   "sl": 18
+  },
+  {
+   "label": "Sezai Karakoç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1395090",
+   "sl": 17
+  },
+  {
+   "label": "Seyhan Kurt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2517990",
+   "sl": 17
+  },
+  {
+   "label": "Cahit Sıtkı Tarancı",
+   "aliases": [
+    "C. S. Tarancı",
+    "C. Sıtkı Tarancı",
+    "Cahit Sıtkı",
+    "Hüseyin Cahit Tarancı",
+    "Tarancı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2933169",
+   "sl": 17
+  },
+  {
+   "label": "Zahrad",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3574613",
+   "sl": 17
+  },
+  {
+   "label": "Ece Temelkuran",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6093684",
+   "sl": 17
+  },
+  {
+   "label": "Cigerxwîn",
+   "aliases": [
+    "Cegerxwîn"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q735658",
+   "sl": 17
+  },
+  {
+   "label": "Rıfat Ilgaz",
+   "aliases": [
+    "Mehmet Rıfat",
+    "Mehmet Rıfat Ilgaz",
+    "Remzi Işık"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q982414",
+   "sl": 17
+  },
+  {
+   "label": "Hüseyinzade Ali Turan",
+   "aliases": [
+    "Ali Turan",
+    "Hüseyinzade Ali",
+    "Hüseyinzade Ali Bey"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2081158",
+   "sl": 16
+  },
+  {
+   "label": "Abdullah Goran",
+   "aliases": [
+    "Abdulla goran"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q317630",
+   "sl": 16
+  },
+  {
+   "label": "İlhan Berk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q343590",
+   "sl": 16
+  },
+  {
+   "label": "Özdemir Asaf",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3593699",
+   "sl": 16
+  },
+  {
+   "label": "Şeyh Galip",
+   "aliases": [
+    "Şeyh Gâlib",
+    "Galip Dede"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q389025",
+   "sl": 15
+  },
+  {
+   "label": "Murathan Mungan",
+   "aliases": [
+    "Mungan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q379855",
+   "sl": 14
+  },
+  {
+   "label": "Faruk İremet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q470644",
+   "sl": 14
+  },
+  {
+   "label": "Cenap Şahabettin",
+   "aliases": [
+    "Cenab Şahabeddin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6083559",
+   "sl": 14
+  },
+  {
+   "label": "Ahmet Refik Altınay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6102857",
+   "sl": 14
+  },
+  {
+   "label": "Pelin Batu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7161467",
+   "sl": 14
+  },
+  {
+   "label": "Salih Hulusi Kezrak",
+   "aliases": [
+    "Hulusi Salih Paşa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q931948",
+   "sl": 14
+  },
+  {
+   "label": "Bedri Rahmi Eyüboğlu",
+   "aliases": [
+    "Bedri Rahmi Eyüpoğlu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1965085",
+   "sl": 13
+  },
+  {
+   "label": "Nezire Zeynettin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2116813",
+   "sl": 13
+  },
+  {
+   "label": "Necati Cumalı",
+   "aliases": [
+    "N. Cumalı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2706253",
+   "sl": 13
+  },
+  {
+   "label": "Ataol Behramoğlu",
+   "aliases": [
+    "Ataol Gürus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2868780",
+   "sl": 13
+  },
+  {
+   "label": "Ahmed Arif",
+   "aliases": [
+    "Ahmet Arif"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q401149",
+   "sl": 13
+  },
+  {
+   "label": "Aysel Gürel",
+   "aliases": [
+    "Gönül Aysel Gürel"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q434925",
+   "sl": 13
+  },
+  {
+   "label": "Aydilge",
+   "aliases": [
+    "Aydilge Sarp"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q616094",
+   "sl": 13
+  },
+  {
+   "label": "Kemal Burkay",
+   "aliases": [
+    "Burkay"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1395054",
+   "sl": 12
+  },
+  {
+   "label": "Ferit Edgü",
+   "aliases": [
+    "Edgü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1406341",
+   "sl": 12
+  },
+  {
+   "label": "Behçet Necatigil",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q198849",
+   "sl": 12
+  },
+  {
+   "label": "Onat Kutlar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q249356",
+   "sl": 12
+  },
+  {
+   "label": "Can Togay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q326612",
+   "sl": 12
+  },
+  {
+   "label": "Rıza Tevfik Bölükbaşı",
+   "aliases": [
+    "Rıza Tevfik"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q344232",
+   "sl": 12
+  },
+  {
+   "label": "Gülten Akın",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5626856",
+   "sl": 12
+  },
+  {
+   "label": "Şehzade Mehmed Abid",
+   "aliases": [
+    "Mehmed Abid Efendi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6066083",
+   "sl": 12
+  },
+  {
+   "label": "Habib Sahir",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6414298",
+   "sl": 12
+  },
+  {
+   "label": "Tuna Kiremitçi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7852790",
+   "sl": 12
+  },
+  {
+   "label": "Ahmedi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6956644",
+   "sl": 12
+  },
+  {
+   "label": "Aşık Çelebi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6103681",
+   "sl": 12
+  },
+  {
+   "label": "Hayganuş Mark",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1569198",
+   "sl": 11
+  },
+  {
+   "label": "Zehra Çırak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q184700",
+   "sl": 11
+  },
+  {
+   "label": "Edip Cansever",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2532225",
+   "sl": 11
+  },
+  {
+   "label": "Ece Ayhan Çağlar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3564174",
+   "sl": 11
+  },
+  {
+   "label": "Mehmet Niyazi",
+   "aliases": [
+    "Mehmet Niyazi Cemali"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4117686",
+   "sl": 11
+  },
+  {
+   "label": "Hasan Âli Yücel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q439558",
+   "sl": 11
+  },
+  {
+   "label": "Cahit Zarifoğlu",
+   "aliases": [
+    "A. Cahit Zarifoğlu",
+    "Abdurrahman Cahit Zarifoğlu",
+    "ACZ"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5017436",
+   "sl": 11
+  },
+  {
+   "label": "Turgut Uyar",
+   "aliases": [
+    "Ahmet Turgut Uyar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6085915",
+   "sl": 11
+  },
+  {
+   "label": "Muallim Naci",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6057440",
+   "sl": 11
+  },
+  {
+   "label": "Nilgün Marmara",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12811169",
+   "sl": 10
+  },
+  {
+   "label": "Şeyhmus Dağtekin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2988461",
+   "sl": 10
+  },
+  {
+   "label": "Arif Nihat Asya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6082649",
+   "sl": 10
+  },
+  {
+   "label": "Yeşim Ağaoğlu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8053397",
+   "sl": 10
+  },
+  {
+   "label": "Hasret Gültekin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q150126",
+   "sl": 9
+  },
+  {
+   "label": "Faruk Nafiz Çamlıbel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2347442",
+   "sl": 9
+  },
+  {
+   "label": "Metin Altıok",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q241172",
+   "sl": 9
+  },
+  {
+   "label": "Ahmet Kutsi Tecer",
+   "aliases": [
+    "Ahmet Kudsi Tecer"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q334159",
+   "sl": 9
+  },
+  {
+   "label": "Ahmet Yalçınkaya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q401956",
+   "sl": 9
+  },
+  {
+   "label": "Halide Nusret Zorlutuna",
+   "aliases": [
+    "Halide Nusret"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5642092",
+   "sl": 9
+  },
+  {
+   "label": "Küçük İskender",
+   "aliases": [
+    "Derman İskender Över"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6094131",
+   "sl": 9
+  },
+  {
+   "label": "Fatma Nezihe Araz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6099210",
+   "sl": 9
+  },
+  {
+   "label": "Faik Ali Ozansoy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6099732",
+   "sl": 9
+  },
+  {
+   "label": "Alişir",
+   "aliases": [
+    "Alişer"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8213818",
+   "sl": 9
+  },
+  {
+   "label": "Bursalı Ahmed Paşa",
+   "aliases": [
+    "Ahmed Paşa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3652239",
+   "sl": 9
+  },
+  {
+   "label": "Nurullah Ataç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11794223",
+   "sl": 8
+  },
+  {
+   "label": "Semra Ertan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1295380",
+   "sl": 8
+  },
+  {
+   "label": "Pembe Marmara",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q24566037",
+   "sl": 8
+  },
+  {
+   "label": "Fahrettin Çiloğlu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q248042",
+   "sl": 8
+  },
+  {
+   "label": "Yaşar Nezihe Hanım",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q28358439",
+   "sl": 8
+  },
+  {
+   "label": "İsmet Özel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q344241",
+   "sl": 8
+  },
+  {
+   "label": "Neyzen Tevfik",
+   "aliases": [
+    "Neyzen Tevfik Kolaylı",
+    "Tevfik Kolaylı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3564149",
+   "sl": 8
+  },
+  {
+   "label": "Leyla Hanım",
+   "aliases": [
+    "Leyla Saz",
+    "Leylâ Saz Hanım"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q545441",
+   "sl": 8
+  },
+  {
+   "label": "Emine Işınsu",
+   "aliases": [
+    "Emine Işınsu Zorlutuna"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6100355",
+   "sl": 8
+  },
+  {
+   "label": "Hamdullah Suphi Tanrıöver",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6673145",
+   "sl": 8
+  },
+  {
+   "label": "Ebru Cündübeyoğlu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6764081",
+   "sl": 8
+  },
+  {
+   "label": "Hubbi Hatun",
+   "aliases": [
+    "Ayşe Hubbi Hatun",
+    "Hubba Hatun"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q27929579",
+   "sl": 8
+  },
+  {
+   "label": "Elçin Sevgi Suçin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q130553757",
+   "sl": 7
+  },
+  {
+   "label": "Zafer Şenocak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q140162",
+   "sl": 7
+  },
+  {
+   "label": "Muzaffer Özak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1718307",
+   "sl": 7
+  },
+  {
+   "label": "Osman Sabri",
+   "aliases": [
+    "Osman Sebri"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1974591",
+   "sl": 7
+  },
+  {
+   "label": "Memduh Şevket Esendal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q337542",
+   "sl": 7
+  },
+  {
+   "label": "Ahmet Muhip Dıranas",
+   "aliases": [
+    "Ahmet Muhip Dranas",
+    "Dıranas",
+    "Muhip Atalay"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4696187",
+   "sl": 7
+  },
+  {
+   "label": "Samih Rıfat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6020744",
+   "sl": 7
+  },
+  {
+   "label": "Yavuz Bülent Bâkiler",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6041232",
+   "sl": 7
+  },
+  {
+   "label": "Hakan Karahan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6084932",
+   "sl": 7
+  },
+  {
+   "label": "Roni Margulies",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6090264",
+   "sl": 7
+  },
+  {
+   "label": "Ali Ekrem Bolayır",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6097395",
+   "sl": 7
+  },
+  {
+   "label": "Yusuf Hayaloğlu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q611958",
+   "sl": 7
+  },
+  {
+   "label": "Sunay Akın",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7638866",
+   "sl": 7
+  },
+  {
+   "label": "Erzurumlu Emrah",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6091526",
+   "sl": 7
+  },
+  {
+   "label": "Hızır Çelebi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25452040",
+   "sl": 7
+  },
+  {
+   "label": "Tacizade Cafer Çelebi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21601985",
+   "sl": 7
+  },
+  {
+   "label": "Fıtnat Hanım",
+   "aliases": [
+    "Zübeyde Fıtnat Hanım"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5455458",
+   "sl": 7
+  },
+  {
+   "label": "Ertuğrul Oğuz Fırat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1253952",
+   "sl": 6
+  },
+  {
+   "label": "Cahit Külebi",
+   "aliases": [
+    "Cahid Külebi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q12809009",
+   "sl": 6
+  },
+  {
+   "label": "Azmiye Hami Güven",
+   "aliases": [
+    "Azmiye Hami"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q15998515",
+   "sl": 6
+  },
+  {
+   "label": "Sine Ergün",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17046329",
+   "sl": 6
+  },
+  {
+   "label": "Muhlis Akarsu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1710157",
+   "sl": 6
+  },
+  {
+   "label": "Almas İldırım",
+   "aliases": [
+    "Almas yıldırım",
+    "Elmas Yıldırım",
+    "İldırım Almaszade"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1979286",
+   "sl": 6
+  },
+  {
+   "label": "Haydar Ergülen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2590531",
+   "sl": 6
+  },
+  {
+   "label": "Ayten Mutlu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2875031",
+   "sl": 6
+  },
+  {
+   "label": "Talât Sait Halman",
+   "aliases": [
+    "Talat Halman",
+    "Talât S. Halman"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3514600",
+   "sl": 6
+  },
+  {
+   "label": "Kadri Can",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3667140",
+   "sl": 6
+  },
+  {
+   "label": "Asaf Halet Çelebi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4803303",
+   "sl": 6
+  },
+  {
+   "label": "Abdürrahim Karakoç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4832950",
+   "sl": 6
+  },
+  {
+   "label": "Hasan Hüseyin Korkmazgil",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5678182",
+   "sl": 6
+  },
+  {
+   "label": "Nurullah Genç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6066334",
+   "sl": 6
+  },
+  {
+   "label": "Şule Gürbüz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6073987",
+   "sl": 6
+  },
+  {
+   "label": "Hayati Çitaklar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6095179",
+   "sl": 6
+  },
+  {
+   "label": "Cahit Irgat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6098122",
+   "sl": 6
+  },
+  {
+   "label": "Behçet Kemal Çağlar",
+   "aliases": [
+    "Behçet Kemalettin Çağlar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6101335",
+   "sl": 6
+  },
+  {
+   "label": "Salâh Birsel",
+   "aliases": [
+    "Ahmet Salahattin Birsel"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q635144",
+   "sl": 6
+  },
+  {
+   "label": "Ömer Bedrettin Uşaklı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6464831",
+   "sl": 6
+  },
+  {
+   "label": "Yusuf Ziya Ortaç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6505598",
+   "sl": 6
+  },
+  {
+   "label": "Sabri Esat Siyavuşgil",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6580512",
+   "sl": 6
+  },
+  {
+   "label": "Nurduran Duman",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7070079",
+   "sl": 6
+  },
+  {
+   "label": "Osman Türkay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7107111",
+   "sl": 6
+  },
+  {
+   "label": "Asım Bezirci",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q752848",
+   "sl": 6
+  },
+  {
+   "label": "Mehmet Sevdiyar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11776968",
+   "sl": 5
+  },
+  {
+   "label": "Bülent Tekin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q15637361",
+   "sl": 5
+  },
+  {
+   "label": "Garbis Cancikyan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20507200",
+   "sl": 5
+  },
+  {
+   "label": "Recep Küpçü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2135163",
+   "sl": 5
+  },
+  {
+   "label": "Behlül Mahi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q23715591",
+   "sl": 5
+  },
+  {
+   "label": "Lale Müldür",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3671618",
+   "sl": 5
+  },
+  {
+   "label": "Kaytazzade Mehmet Nazım",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4312282",
+   "sl": 5
+  },
+  {
+   "label": "İnci Asena",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q43252470",
+   "sl": 5
+  },
+  {
+   "label": "Nail Çakırhan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4822067",
+   "sl": 5
+  },
+  {
+   "label": "Emin Bülent Serdaroğlu",
+   "aliases": [
+    "Emin Bülend Serdaroğlu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5372462",
+   "sl": 5
+  },
+  {
+   "label": "Gürkan Coşkun",
+   "aliases": [
+    "Komet"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5627137",
+   "sl": 5
+  },
+  {
+   "label": "Birhan Keskin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6041415",
+   "sl": 5
+  },
+  {
+   "label": "Zekai Özger",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6050390",
+   "sl": 5
+  },
+  {
+   "label": "Oruç Aruoba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6055641",
+   "sl": 5
+  },
+  {
+   "label": "Ümit Yaşar Oğuzcan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6080576",
+   "sl": 5
+  },
+  {
+   "label": "Ahmet Selçuk İlkan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6080859",
+   "sl": 5
+  },
+  {
+   "label": "Beşir Ayvazoğlu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6099060",
+   "sl": 5
+  },
+  {
+   "label": "Ceyhun Atuf Kansu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6099326",
+   "sl": 5
+  },
+  {
+   "label": "Şükûfe Nihal Başar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6100432",
+   "sl": 5
+  },
+  {
+   "label": "Ercüment Ekrem Talu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6101680",
+   "sl": 5
+  },
+  {
+   "label": "Aras Ören",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q626354",
+   "sl": 5
+  },
+  {
+   "label": "Kaan İnce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6343418",
+   "sl": 5
+  },
+  {
+   "label": "Ziya Osman Saba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6499648",
+   "sl": 5
+  },
+  {
+   "label": "Süreyya Aylin Antmen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7666758",
+   "sl": 5
+  },
+  {
+   "label": "Seher Çakır",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q87639",
+   "sl": 5
+  },
+  {
+   "label": "Şeyhi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q389030",
+   "sl": 5
+  }
+ ]
+}

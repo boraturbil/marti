@@ -1,0 +1,451 @@
+{
+ "pool": "oyun_karakteri",
+ "mode": "a",
+ "expect": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Süper Mario",
+   "aliases": [
+    "Mario"
+   ],
+   "year": null,
+   "src": "Q12379",
+   "sl": 96,
+   "approx": false
+  },
+  {
+   "label": "Kirpi Sonic",
+   "aliases": [
+    "kirpi Sonic",
+    "Sonic the Hedgehog"
+   ],
+   "year": null,
+   "src": "Q191626",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Tux",
+   "aliases": [],
+   "year": null,
+   "src": "Q131200",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Luigi",
+   "aliases": [],
+   "year": null,
+   "src": "Q210593",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Lara Croft",
+   "aliases": [],
+   "year": null,
+   "src": "Q223684",
+   "sl": 50,
+   "approx": false
+  },
+  {
+   "label": "Prenses Peach",
+   "aliases": [
+    "Princess Peach"
+   ],
+   "year": null,
+   "src": "Q507001",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Bowser",
+   "aliases": [],
+   "year": null,
+   "src": "Q845864",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Kirby",
+   "aliases": [],
+   "year": null,
+   "src": "Q613241",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Donkey Kong",
+   "aliases": [],
+   "year": null,
+   "src": "Q12389",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Gordon Freeman",
+   "aliases": [],
+   "year": null,
+   "src": "Q907",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Niko Bellic",
+   "aliases": [
+    "Nikko Bellic",
+    "Niko Belic",
+    "Niko Bellić"
+   ],
+   "year": null,
+   "src": "Q1774685",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Miles \"Tails\" Prower",
+   "aliases": [
+    "Tails"
+   ],
+   "year": null,
+   "src": "Q194135",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Dr. Ivo \"Eggman\" Robotnik",
+   "aliases": [
+    "Dr. Eggman",
+    "Doctor Eggman",
+    "Dr. Robotnik"
+   ],
+   "year": null,
+   "src": "Q1996763",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Carl Johnson",
+   "aliases": [],
+   "year": null,
+   "src": "Q376682",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Kirpi Shadow",
+   "aliases": [
+    "Shadow the Hedgehog"
+   ],
+   "year": null,
+   "src": "Q1136987",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Link",
+   "aliases": [],
+   "year": null,
+   "src": "Q568553",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Ekidne Knuckles",
+   "aliases": [
+    "Knuckles the Echidna"
+   ],
+   "year": null,
+   "src": "Q904189",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Toad",
+   "aliases": [],
+   "year": null,
+   "src": "Q1061603",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Prenses Zelda",
+   "aliases": [
+    "Princess Zelda"
+   ],
+   "year": null,
+   "src": "Q1067046",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Amy Rose",
+   "aliases": [
+    "Çapkın Rosy"
+   ],
+   "year": null,
+   "src": "Q1072866",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Ada Wong",
+   "aliases": [],
+   "year": null,
+   "src": "Q1145624",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Ajan 47",
+   "aliases": [
+    "Agent 47"
+   ],
+   "year": null,
+   "src": "Q1996431",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Kratos",
+   "aliases": [],
+   "year": null,
+   "src": "Q2291154",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Tommy Vercetti",
+   "aliases": [
+    "Thomas Vercetti"
+   ],
+   "year": null,
+   "src": "Q2725594",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Scorpion",
+   "aliases": [],
+   "year": null,
+   "src": "Q584674",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Ezio Auditore da Firenze",
+   "aliases": [],
+   "year": null,
+   "src": "Q994344",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Arthur Morgan",
+   "aliases": [],
+   "year": null,
+   "src": "Q58881083",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Jill Valentine",
+   "aliases": [],
+   "year": null,
+   "src": "Q840368",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Crash Bandicoot",
+   "aliases": [],
+   "year": null,
+   "src": "Q1063506",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Leon S. Kennedy",
+   "aliases": [],
+   "year": null,
+   "src": "Q1138965",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Master Chief",
+   "aliases": [],
+   "year": null,
+   "src": "Q652022",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Samus Aran",
+   "aliases": [],
+   "year": null,
+   "src": "Q12400",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Trevor Philips",
+   "aliases": [],
+   "year": null,
+   "src": "Q15622224",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Sub-Zero",
+   "aliases": [],
+   "year": null,
+   "src": "Q388796",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "G-Man",
+   "aliases": [],
+   "year": null,
+   "src": "Q8139731",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Ryu Hoshi",
+   "aliases": [
+    "Ryu"
+   ],
+   "year": null,
+   "src": "Q1223440",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Shang Tsung",
+   "aliases": [],
+   "year": null,
+   "src": "Q2266031",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Altaïr Ibn-La'Ahad",
+   "aliases": [
+    "Altaïr Ibn-LaʼAhad"
+   ],
+   "year": null,
+   "src": "Q4063579",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Steve",
+   "aliases": [],
+   "year": null,
+   "src": "Q104901351",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Raiden",
+   "aliases": [],
+   "year": null,
+   "src": "Q1245404",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Liu Kang",
+   "aliases": [],
+   "year": null,
+   "src": "Q2266023",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Johnny Cage",
+   "aliases": [],
+   "year": null,
+   "src": "Q1655444",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Chris Redfield",
+   "aliases": [],
+   "year": null,
+   "src": "Q587387",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Claire Redfield",
+   "aliases": [],
+   "year": null,
+   "src": "Q615565",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Kano",
+   "aliases": [],
+   "year": null,
+   "src": "Q1654156",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Shao Kahn",
+   "aliases": [],
+   "year": null,
+   "src": "Q1654161",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Sans",
+   "aliases": [],
+   "year": null,
+   "src": "Q72769780",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Kitana",
+   "aliases": [],
+   "year": null,
+   "src": "Q1654171",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Goro",
+   "aliases": [],
+   "year": null,
+   "src": "Q1825726",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Reptile",
+   "aliases": [],
+   "year": null,
+   "src": "Q1825776",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Sonya Blade",
+   "aliases": [],
+   "year": null,
+   "src": "Q1653903",
+   "sl": 18,
+   "approx": false
+  }
+ ]
+}

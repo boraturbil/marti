@@ -9,9 +9,20 @@ var assert = require('assert');
 
 var V3 = path.resolve(__dirname, '..');
 
-// --- Sahte saat + sahte interval (arka plan sekmesi kisilmasi simulasyonu icin elle ilerletilir)
+// --- Sahte saat + sahte interval (tarihten bagimsiz; arka plan sekmesi kisilmasi simulasyonu icin elle ilerletilir)
 var fakeNow = Date.UTC(2026, 11, 1, 12, 0, 0);
-Date.now = function () { return fakeNow; };
+var RealDate = Date;
+function FakeDate() {
+  if (!(this instanceof FakeDate)) return new RealDate(fakeNow).toString();
+  if (arguments.length === 0) return new RealDate(fakeNow);
+  if (arguments.length === 1) return new RealDate(arguments[0]);
+  return new (Function.prototype.bind.apply(RealDate, [null].concat(Array.prototype.slice.call(arguments))))();
+}
+FakeDate.prototype = RealDate.prototype;
+FakeDate.now = function () { return fakeNow; };
+FakeDate.UTC = RealDate.UTC;
+FakeDate.parse = RealDate.parse;
+globalThis.Date = FakeDate;
 var intervals = [];
 var intId = 1;
 globalThis.setInterval = function (fn, ms) { var id = intId++; intervals.push({ id: id, fn: fn, ms: ms }); return id; };

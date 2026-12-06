@@ -1,0 +1,476 @@
+{
+ "pool": "meze",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Humus",
+   "aliases": [
+    "Hummus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q11710288",
+   "sl": 3
+  },
+  {
+   "label": "Cacık",
+   "aliases": [
+    "Tzatziki"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q54815990",
+   "sl": 16
+  },
+  {
+   "label": "Haydari",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2023077",
+   "sl": 6
+  },
+  {
+   "label": "Acılı ezme",
+   "aliases": [
+    "Ezme"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q23660813",
+   "sl": 7
+  },
+  {
+   "label": "Şakşuka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q16930441",
+   "sl": 8
+  },
+  {
+   "label": "Babagannuş",
+   "aliases": [
+    "Baba ghanoush",
+    "Abagannuş"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1072192",
+   "sl": 45
+  },
+  {
+   "label": "Fava",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19723512",
+   "sl": 5
+  },
+  {
+   "label": "Deniz börülcesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q27943",
+   "sl": 43
+  },
+  {
+   "label": "Atom",
+   "aliases": [
+    "Atom mezesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9121",
+   "sl": 254
+  },
+  {
+   "label": "Girit ezmesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7809258",
+   "sl": 11
+  },
+  {
+   "label": "Muhammara",
+   "aliases": [
+    "Acuka"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3866940",
+   "sl": 24
+  },
+  {
+   "label": "Havuç tarator",
+   "aliases": [
+    "Tarator"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q57332578",
+   "sl": 37
+  },
+  {
+   "label": "Kabak tarator",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Çerkez tavuğu",
+   "aliases": [
+    "Çerkes tavuğu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6008497",
+   "sl": 5
+  },
+  {
+   "label": "Lakerda",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6478911",
+   "sl": 12
+  },
+  {
+   "label": "Tarama",
+   "aliases": [
+    "Taramasalata"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1246721",
+   "sl": 29
+  },
+  {
+   "label": "Rus salatası",
+   "aliases": [
+    "Amerikan salatası",
+    "Olivier salatası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q281278",
+   "sl": 66
+  },
+  {
+   "label": "Patlıcan salatası",
+   "aliases": [
+    "Köz patlıcan salatası",
+    "Patlıcan ezmesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q115217655",
+   "sl": 8
+  },
+  {
+   "label": "Köpoğlu",
+   "aliases": [
+    "Köpoğlu mancası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3623340",
+   "sl": 13
+  },
+  {
+   "label": "Zeytinyağlı yaprak sarma",
+   "aliases": [
+    "Yaprak sarma",
+    "Sarma"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Midye dolma",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12810864",
+   "sl": 8
+  },
+  {
+   "label": "Arnavut ciğeri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12808559",
+   "sl": 14
+  },
+  {
+   "label": "Paçanga böreği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6581424",
+   "sl": 6
+  },
+  {
+   "label": "Kalamar tava",
+   "aliases": [
+    "Kalamar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q550774",
+   "sl": 17
+  },
+  {
+   "label": "Karides güveç",
+   "aliases": [
+    "Tereyağlı karides"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q17278742",
+   "sl": 5
+  },
+  {
+   "label": "Ahtapot salatası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q18611338",
+   "sl": 5
+  },
+  {
+   "label": "Çiroz",
+   "aliases": [
+    "Çiroz salatası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q23309010",
+   "sl": 1
+  },
+  {
+   "label": "Barbunya pilaki",
+   "aliases": [
+    "Pilaki"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7193747",
+   "sl": 11
+  },
+  {
+   "label": "Kısır",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6001069",
+   "sl": 1
+  },
+  {
+   "label": "Mercimek köftesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6585755",
+   "sl": 9
+  },
+  {
+   "label": "Çiğ köfte",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2444993",
+   "sl": 22
+  },
+  {
+   "label": "Yoğurtlu semizotu",
+   "aliases": [
+    "Semizotu salatası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q158015",
+   "sl": 95
+  },
+  {
+   "label": "Mutabbel",
+   "aliases": [
+    "Tahinli patlıcan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q498082",
+   "sl": 4
+  },
+  {
+   "label": "Borani",
+   "aliases": [
+    "Ispanak borani"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6001199",
+   "sl": 1
+  },
+  {
+   "label": "Fellah köftesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q118929445",
+   "sl": 1
+  },
+  {
+   "label": "İçli köfte",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1644022",
+   "sl": 45
+  },
+  {
+   "label": "Sigara böreği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2284646",
+   "sl": 6
+  },
+  {
+   "label": "Hellim ızgara",
+   "aliases": [
+    "Kızarmış hellim"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q549793",
+   "sl": 51
+  },
+  {
+   "label": "Piyaz",
+   "aliases": [
+    "Fasulye piyazı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2916235",
+   "sl": 14
+  },
+  {
+   "label": "Gavurdağı salatası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6030071",
+   "sl": 3
+  },
+  {
+   "label": "Hibeş",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6027631",
+   "sl": 1
+  },
+  {
+   "label": "Topik",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7824875",
+   "sl": 5
+  },
+  {
+   "label": "Kereviz salatası",
+   "aliases": [
+    "Yoğurtlu kereviz"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q575174",
+   "sl": 29
+  },
+  {
+   "label": "Pancar mezesi",
+   "aliases": [
+    "Yoğurtlu pancar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q165437",
+   "sl": 67
+  },
+  {
+   "label": "Levrek marin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q217129",
+   "sl": 66
+  },
+  {
+   "label": "Hamsi marin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q188387",
+   "sl": 63
+  },
+  {
+   "label": "Somon füme",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2302413",
+   "sl": 20
+  },
+  {
+   "label": "Közlenmiş biber",
+   "aliases": [
+    "Köz biber mezesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1548030",
+   "sl": 68
+  },
+  {
+   "label": "Çemen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q97961728",
+   "sl": 2
+  },
+  {
+   "label": "Biber dolması",
+   "aliases": [
+    "Zeytinyağlı biber dolması"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q702104",
+   "sl": 26
+  },
+  {
+   "label": "Mücver",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q15730394",
+   "sl": 6
+  }
+ ]
+}

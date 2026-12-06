@@ -305,6 +305,30 @@ test('Ek: tam eşleşen çok kelimeli ad ek soymadan önce kazanır (Mercimek ç
   assert.strictEqual(matcher.matchAnswer('Mercimek çorbası', idxC).label, 'Mercimek çorbası');
 });
 
+test('Yabancı aksan katlama (Pelé/Pele, Kaká/Kaka, Djoković/Djokovic, Beyoncé/Beyonce)', function () {
+  var idxAcc = matcher.createIndex({
+    cols: ['label', 'aliases', 'year', 'src', 'sl', 'f'],
+    rows: [
+      ['Pelé', [], 1940, 'm', 90, 0],
+      ['Kaká', [], 1982, 'm', 80, 0],
+      ['Novak Djoković', ['Djoković'], 1987, 'm', 85, 0],
+      ['Beyoncé', [], 1981, 'm', 95, 0],
+      ['Søren Kierkegaard', ['Łódź', 'São Paulo'], 1813, 'm', 70, 0]
+    ]
+  }, {});
+  assert.strictEqual(matcher.matchAnswer('Pele', idxAcc).label, 'Pelé');
+  assert.strictEqual(matcher.matchAnswer('Pelé', idxAcc).label, 'Pelé');
+  assert.strictEqual(matcher.matchAnswer('Kaka', idxAcc).label, 'Kaká');
+  assert.strictEqual(matcher.matchAnswer('Kaká', idxAcc).label, 'Kaká');
+  assert.strictEqual(matcher.matchAnswer('Djokovic', idxAcc).label, 'Novak Djoković');
+  assert.strictEqual(matcher.matchAnswer('Djoković', idxAcc).label, 'Novak Djoković');
+  assert.strictEqual(matcher.matchAnswer('Beyonce', idxAcc).label, 'Beyoncé');
+  assert.strictEqual(matcher.matchAnswer('Beyoncé', idxAcc).label, 'Beyoncé');
+  assert.strictEqual(matcher.matchAnswer('Soren Kierkegaard', idxAcc).label, 'Søren Kierkegaard');
+  assert.strictEqual(matcher.matchAnswer('Lodz', idxAcc).label, 'Søren Kierkegaard');
+  assert.strictEqual(matcher.matchAnswer('Sao Paulo', idxAcc).label, 'Søren Kierkegaard');
+});
+
 console.log('match_test.js: ' + passed + '/' + total + ' test geçti.');
 if (passed !== total) {
   process.exit(1);

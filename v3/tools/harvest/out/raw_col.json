@@ -1,0 +1,553 @@
+{
+ "pool": "col",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Sahra",
+   "aliases": [
+    "Büyük Sahra"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6583",
+   "sl": 226
+  },
+  {
+   "label": "Sina Yarımadası",
+   "aliases": [
+    "Sina",
+    "Sina çölü",
+    "Sina yarımdası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q36755",
+   "sl": 134
+  },
+  {
+   "label": "Gobi Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q42070",
+   "sl": 118
+  },
+  {
+   "label": "Kalahari Çölü",
+   "aliases": [
+    "Kalahari"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47700",
+   "sl": 106
+  },
+  {
+   "label": "Atacama Çölü",
+   "aliases": [
+    "Atacama Sisi",
+    "Atakama Çölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47141",
+   "sl": 104
+  },
+  {
+   "label": "Necef Çölü",
+   "aliases": [
+    "Negef Çölü",
+    "Negev",
+    "Negev Çölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q162843",
+   "sl": 98
+  },
+  {
+   "label": "Taklamakan Çölü",
+   "aliases": [
+    "Taklamakan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q132956",
+   "sl": 92
+  },
+  {
+   "label": "Karakum Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q172702",
+   "sl": 91
+  },
+  {
+   "label": "Namib Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131377",
+   "sl": 90
+  },
+  {
+   "label": "Tar çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q172691",
+   "sl": 83
+  },
+  {
+   "label": "Death Valley",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q118388",
+   "sl": 79
+  },
+  {
+   "label": "Büyük Victoria Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q145165",
+   "sl": 77
+  },
+  {
+   "label": "Arabistan Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q208299",
+   "sl": 74
+  },
+  {
+   "label": "Kızılkum Çölü",
+   "aliases": [
+    "Kızıl Kum Çölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q184364",
+   "sl": 73
+  },
+  {
+   "label": "Suriye Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q339162",
+   "sl": 71
+  },
+  {
+   "label": "Mojave Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q184355",
+   "sl": 70
+  },
+  {
+   "label": "Rubülhali Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q229269",
+   "sl": 69
+  },
+  {
+   "label": "Sonora Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q189429",
+   "sl": 67
+  },
+  {
+   "label": "Libya Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q181528",
+   "sl": 65
+  },
+  {
+   "label": "Lut Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q767128",
+   "sl": 65
+  },
+  {
+   "label": "Büyük Kum Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q326896",
+   "sl": 55
+  },
+  {
+   "label": "Nübye Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q464909",
+   "sl": 51
+  },
+  {
+   "label": "Kevir Çölü",
+   "aliases": [
+    "Deşt-i Kebir Çölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q272514",
+   "sl": 50
+  },
+  {
+   "label": "Nefud Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q749205",
+   "sl": 50
+  },
+  {
+   "label": "Gibson Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q272577",
+   "sl": 49
+  },
+  {
+   "label": "Chihuahuan Çölü",
+   "aliases": [
+    "Chihuahuan Desert"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q855658",
+   "sl": 48
+  },
+  {
+   "label": "Simpson Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q211839",
+   "sl": 47
+  },
+  {
+   "label": "Aralkum Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q280158",
+   "sl": 47
+  },
+  {
+   "label": "Doğu Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q624170",
+   "sl": 47
+  },
+  {
+   "label": "Danakil Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q141513",
+   "sl": 44
+  },
+  {
+   "label": "Betpak-Dala",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1359850",
+   "sl": 39
+  },
+  {
+   "label": "Tanami Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q674262",
+   "sl": 39
+  },
+  {
+   "label": "Büyük Havza Çölü",
+   "aliases": [
+    "Great Basin Çölü",
+    "Great Basin Desert"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q273446",
+   "sl": 38
+  },
+  {
+   "label": "Arabe Vadisi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q626682",
+   "sl": 38
+  },
+  {
+   "label": "Badain Jara Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q939033",
+   "sl": 38
+  },
+  {
+   "label": "Chalbi Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1774690",
+   "sl": 37
+  },
+  {
+   "label": "Dehna Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1973934",
+   "sl": 37
+  },
+  {
+   "label": "İzlanda'nın Yaylaları",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q291004",
+   "sl": 35
+  },
+  {
+   "label": "Painted Çöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q936252",
+   "sl": 34
+  },
+  {
+   "label": "Küçük Kum Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4076",
+   "sl": 34
+  },
+  {
+   "label": "Çölistan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q797491",
+   "sl": 33
+  },
+  {
+   "label": "Ordos Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1670841",
+   "sl": 32
+  },
+  {
+   "label": "Aral Karakum Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1798743",
+   "sl": 32
+  },
+  {
+   "label": "Ryn Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1358976",
+   "sl": 31
+  },
+  {
+   "label": "Cezayir Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2338833",
+   "sl": 31
+  },
+  {
+   "label": "Büyük Doğu Ergi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q307143",
+   "sl": 31
+  },
+  {
+   "label": "Sakhir",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q633504",
+   "sl": 31
+  },
+  {
+   "label": "Kurbantongut Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1517734",
+   "sl": 29
+  },
+  {
+   "label": "Kolorado Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q267267",
+   "sl": 29
+  },
+  {
+   "label": "Tal Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q862591",
+   "sl": 28
+  },
+  {
+   "label": "Kara Kaya Çölü",
+   "aliases": [
+    "Black Rock Çölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q880529",
+   "sl": 27
+  },
+  {
+   "label": "Tenger Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1324442",
+   "sl": 24
+  },
+  {
+   "label": "Vahibe Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1810329",
+   "sl": 23
+  },
+  {
+   "label": "Los Médanos de Coro",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1244809",
+   "sl": 22
+  },
+  {
+   "label": "Lop Nur Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q620724",
+   "sl": 22
+  },
+  {
+   "label": "Faran Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q912861",
+   "sl": 22
+  },
+  {
+   "label": "Tanezruft",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1384782",
+   "sl": 21
+  },
+  {
+   "label": "Yuma Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1969338",
+   "sl": 21
+  },
+  {
+   "label": "Rangipo Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q948790",
+   "sl": 21
+  },
+  {
+   "label": "Kumdağ Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q973450",
+   "sl": 21
+  },
+  {
+   "label": "Haran Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2991819",
+   "sl": 16
+  },
+  {
+   "label": "Alaşan Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34757",
+   "sl": 14
+  },
+  {
+   "label": "Djurab Çölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2902333",
+   "sl": 12
+  },
+  {
+   "label": "umumi mera",
+   "aliases": [
+    "yem yeri"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3364870",
+   "sl": 12
+  }
+ ]
+}

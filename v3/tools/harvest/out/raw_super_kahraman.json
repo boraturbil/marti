@@ -1,0 +1,934 @@
+{
+ "pool": "super_kahraman",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "vizyon",
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Örümcek Adam",
+   "aliases": [
+    "Spiderman",
+    "Spider-Man",
+    "Peter Parker"
+   ],
+   "year": 1962,
+   "src": "Q79037",
+   "sl": 116,
+   "approx": false
+  },
+  {
+   "label": "Batman",
+   "aliases": [],
+   "year": 1939,
+   "src": "Q2695156",
+   "sl": 105,
+   "approx": false
+  },
+  {
+   "label": "Süperman",
+   "aliases": [
+    "Superman"
+   ],
+   "year": 1938,
+   "src": "Q79015",
+   "sl": 102,
+   "approx": false
+  },
+  {
+   "label": "Wonder Woman",
+   "aliases": [
+    "Mucize Kadın",
+    "Harika Kadın"
+   ],
+   "year": 1941,
+   "src": "Q338430",
+   "sl": 102,
+   "approx": false
+  },
+  {
+   "label": "Hulk",
+   "aliases": [
+    "Yeşil Dev"
+   ],
+   "year": 1962,
+   "src": "Q188760",
+   "sl": 92,
+   "approx": false
+  },
+  {
+   "label": "Iron Man",
+   "aliases": [
+    "Demir Adam"
+   ],
+   "year": 1962,
+   "src": "Q180704",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Kaptan Amerika",
+   "aliases": [
+    "Captain America"
+   ],
+   "year": 1940,
+   "src": "Q190679",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Wolverine",
+   "aliases": [
+    "Logan"
+   ],
+   "year": 1974,
+   "src": "Q186422",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Thor",
+   "aliases": [],
+   "year": 1962,
+   "src": "Q717588",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Deadpool",
+   "aliases": [],
+   "year": 1991,
+   "src": "Q1631090",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Daredevil",
+   "aliases": [],
+   "year": 1964,
+   "src": "Q327553",
+   "sl": 54,
+   "approx": false
+  },
+  {
+   "label": "Kedi Kadın",
+   "aliases": [
+    "Catwoman"
+   ],
+   "year": 1940,
+   "src": "Q158952",
+   "sl": 54,
+   "approx": false
+  },
+  {
+   "label": "Flash",
+   "aliases": [
+    "The Flash"
+   ],
+   "year": 1940,
+   "src": "Q180784",
+   "sl": 50,
+   "approx": false
+  },
+  {
+   "label": "Yeşil Fener",
+   "aliases": [
+    "Green Lantern"
+   ],
+   "year": 1940,
+   "src": "Q32884",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Aquaman",
+   "aliases": [],
+   "year": 1941,
+   "src": "Q623059",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Doktor Strange",
+   "aliases": [
+    "Doctor Strange"
+   ],
+   "year": 1963,
+   "src": "Q907767",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Kara Panter",
+   "aliases": [
+    "Black Panther"
+   ],
+   "year": 1966,
+   "src": "Q998220",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Scarlet Witch",
+   "aliases": [
+    "Kızıl Cadı",
+    "Wanda"
+   ],
+   "year": 1964,
+   "src": "Q929285",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Green Arrow",
+   "aliases": [
+    "Yeşil Ok"
+   ],
+   "year": 1941,
+   "src": "Q611993",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Zorro",
+   "aliases": [],
+   "year": 1919,
+   "src": "Q226822",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Profesör X",
+   "aliases": [
+    "Professor X"
+   ],
+   "year": 1963,
+   "src": "Q838076",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "Kara Dul",
+   "aliases": [
+    "Black Widow"
+   ],
+   "year": 1964,
+   "src": "Q369197",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Hawkeye",
+   "aliases": [
+    "Şahin Göz"
+   ],
+   "year": 1964,
+   "src": "Q19095",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Jean Grey",
+   "aliases": [
+    "Phoenix"
+   ],
+   "year": 1963,
+   "src": "Q5350072",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Batgirl",
+   "aliases": [],
+   "year": 1961,
+   "src": "Q753713",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Punisher",
+   "aliases": [
+    "İnfazcı",
+    "The Punisher"
+   ],
+   "year": 1974,
+   "src": "Q729150",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Robin",
+   "aliases": [],
+   "year": 1940,
+   "src": "Q59996",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Shazam",
+   "aliases": [
+    "Captain Marvel"
+   ],
+   "year": 1940,
+   "src": "Q534153",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Supergirl",
+   "aliases": [
+    "Süper Kız"
+   ],
+   "year": 1958,
+   "src": "Q8981293",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Silver Surfer",
+   "aliases": [
+    "Gümüş Sörfçü"
+   ],
+   "year": 1966,
+   "src": "Q95153",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Gambit",
+   "aliases": [],
+   "year": 1990,
+   "src": "Q2639150",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Storm",
+   "aliases": [
+    "Fırtına"
+   ],
+   "year": 1975,
+   "src": "Q632212",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "İnsan Meşale",
+   "aliases": [
+    "Human Torch",
+    "Alev Adam"
+   ],
+   "year": 1961,
+   "src": "Q584585",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Cyclops",
+   "aliases": [],
+   "year": 1963,
+   "src": "Q857921",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Wasp",
+   "aliases": [],
+   "year": 1963,
+   "src": "Q648125",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Martian Manhunter",
+   "aliases": [],
+   "year": 1955,
+   "src": "Q675179",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Cyborg",
+   "aliases": [],
+   "year": 1980,
+   "src": "Q2466726",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Blade",
+   "aliases": [],
+   "year": 1973,
+   "src": "Q881024",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Beast",
+   "aliases": [],
+   "year": 1963,
+   "src": "Q302186",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "She-Hulk",
+   "aliases": [],
+   "year": 1979,
+   "src": "Q677627",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Star-Lord",
+   "aliases": [],
+   "year": 1976,
+   "src": "Q3496918",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Ben 10",
+   "aliases": [],
+   "year": 2005,
+   "src": "Q5594233",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Mister Fantastic",
+   "aliases": [
+    "Bay Fantastik"
+   ],
+   "year": 1961,
+   "src": "Q865017",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Nightcrawler",
+   "aliases": [],
+   "year": 1975,
+   "src": "Q5342183",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Groot",
+   "aliases": [],
+   "year": 1960,
+   "src": "Q3116935",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "War Machine",
+   "aliases": [
+    "Savaş Makinesi"
+   ],
+   "year": 1979,
+   "src": "Q616337",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Quicksilver",
+   "aliases": [],
+   "year": 1964,
+   "src": "Q929273",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Vision",
+   "aliases": [],
+   "year": 1968,
+   "src": "Q2307071",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Hellboy",
+   "aliases": [],
+   "year": 1993,
+   "src": "Q1150106",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Görünmez Kadın",
+   "aliases": [
+    "Invisible Woman"
+   ],
+   "year": 1961,
+   "src": "Q510450",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Iceman",
+   "aliases": [
+    "Buz Adam"
+   ],
+   "year": 1963,
+   "src": "Q838088",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Spawn",
+   "aliases": [],
+   "year": 1992,
+   "src": "Q839858",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Ghost Rider",
+   "aliases": [
+    "Hayalet Sürücü"
+   ],
+   "year": 1972,
+   "src": "Q868958",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Rogue",
+   "aliases": [],
+   "year": 1981,
+   "src": "Q838097",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Miles Morales",
+   "aliases": [],
+   "year": 2011,
+   "src": "Q59826",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "The Thing",
+   "aliases": [
+    "Ben Grimm",
+    "Thing"
+   ],
+   "year": 1961,
+   "src": "Q910204",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Colossus",
+   "aliases": [],
+   "year": 1975,
+   "src": "Q60002",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Angel",
+   "aliases": [
+    "Warren Worthington III"
+   ],
+   "year": 1963,
+   "src": "Q770064",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Judge Dredd",
+   "aliases": [],
+   "year": 1977,
+   "src": "Q1065786",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Kitty Pryde",
+   "aliases": [],
+   "year": 1980,
+   "src": "Q547306",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Moon Knight",
+   "aliases": [
+    "Ay Şövalyesi"
+   ],
+   "year": 1975,
+   "src": "Q1037532",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Ms. Marvel",
+   "aliases": [
+    "Kamala Khan"
+   ],
+   "year": 2013,
+   "src": "Q15208946",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Elektra",
+   "aliases": [],
+   "year": 1981,
+   "src": "Q913359",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Kaptan Marvel",
+   "aliases": [
+    "Captain Marvel",
+    "Carol Danvers"
+   ],
+   "year": 1967,
+   "src": "Q2937657",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Black Canary",
+   "aliases": [],
+   "year": 1947,
+   "src": "Q599124",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Falcon",
+   "aliases": [
+    "Şahin",
+    "Sam Wilson"
+   ],
+   "year": 1969,
+   "src": "Q672591",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Luke Cage",
+   "aliases": [],
+   "year": 1972,
+   "src": "Q2267760",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "He-Man",
+   "aliases": [],
+   "year": 1981,
+   "src": "Q550404",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Ant-Man",
+   "aliases": [
+    "Karınca Adam",
+    "Scott Lang"
+   ],
+   "year": 1979,
+   "src": "Q81787",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Beast Boy",
+   "aliases": [],
+   "year": 1965,
+   "src": "Q575227",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Gamora",
+   "aliases": [],
+   "year": 1975,
+   "src": "Q2721152",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Rocket",
+   "aliases": [
+    "Rocket Raccoon"
+   ],
+   "year": 1976,
+   "src": "Q638476",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Namor",
+   "aliases": [],
+   "year": 1939,
+   "src": "Q613067",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Zatanna",
+   "aliases": [],
+   "year": 1964,
+   "src": "Q860922",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Jessica Jones",
+   "aliases": [],
+   "year": 2001,
+   "src": "Q2271377",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Swamp Thing",
+   "aliases": [
+    "Bataklık Yaratığı"
+   ],
+   "year": 1971,
+   "src": "Q1427625",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Kızıl Maske",
+   "aliases": [
+    "The Phantom",
+    "Phantom"
+   ],
+   "year": 1936,
+   "src": "Q947755",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Hawkman",
+   "aliases": [],
+   "year": 1940,
+   "src": "Q2359610",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Cable",
+   "aliases": [],
+   "year": 1986,
+   "src": "Q2267017",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "John Constantine",
+   "aliases": [
+    "Constantine"
+   ],
+   "year": 1985,
+   "src": "Q2663841",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Starfire",
+   "aliases": [],
+   "year": 1980,
+   "src": "Q427987",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Drax",
+   "aliases": [
+    "Drax the Destroyer"
+   ],
+   "year": 1973,
+   "src": "Q898039",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Blue Beetle",
+   "aliases": [
+    "Mavi Böcek"
+   ],
+   "year": 1939,
+   "src": "Q885626",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Shang-Chi",
+   "aliases": [],
+   "year": 1973,
+   "src": "Q2262357",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Iron Fist",
+   "aliases": [],
+   "year": 1974,
+   "src": "Q1194243",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Nightwing",
+   "aliases": [],
+   "year": 1963,
+   "src": "Q686623",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Raven",
+   "aliases": [],
+   "year": 1980,
+   "src": "Q245928",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Booster Gold",
+   "aliases": [],
+   "year": 1986,
+   "src": "Q391201",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Rorschach",
+   "aliases": [],
+   "year": 1986,
+   "src": "Q2346769",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Atom",
+   "aliases": [],
+   "year": 1940,
+   "src": "Q29719",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Firestorm",
+   "aliases": [],
+   "year": 1978,
+   "src": "Q1419023",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Maske",
+   "aliases": [
+    "The Mask"
+   ],
+   "year": 1987,
+   "src": "Q1811866",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Spider-Woman",
+   "aliases": [
+    "Örümcek Kadın"
+   ],
+   "year": 1977,
+   "src": "Q2922722",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "Nova",
+   "aliases": [],
+   "year": 1976,
+   "src": "Q2356215",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "She-Ra",
+   "aliases": [],
+   "year": 1984,
+   "src": "Q126856",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "Bay İnanılmaz",
+   "aliases": [
+    "Mr. Incredible"
+   ],
+   "year": 2004,
+   "src": "Q616658",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Invincible",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q3294090",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Kick-Ass",
+   "aliases": [],
+   "year": 2008,
+   "src": "Q6404178",
+   "sl": 7,
+   "approx": false
+  },
+  {
+   "label": "The Tick",
+   "aliases": [
+    "Tick"
+   ],
+   "year": 1986,
+   "src": "Q14622172",
+   "sl": 6,
+   "approx": false
+  },
+  {
+   "label": "Rocketeer",
+   "aliases": [],
+   "year": null,
+   "src": "Q50309901",
+   "sl": 4,
+   "approx": false
+  },
+  {
+   "label": "Spider-Gwen",
+   "aliases": [],
+   "year": 2014,
+   "src": "Q18754957",
+   "sl": 3,
+   "approx": false
+  },
+  {
+   "label": "Kış Askeri",
+   "aliases": [
+    "Winter Soldier",
+    "Bucky Barnes"
+   ],
+   "year": null,
+   "src": "m",
+   "sl": 0,
+   "approx": false
+  }
+ ]
+}

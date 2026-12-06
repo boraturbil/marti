@@ -1,0 +1,252 @@
+{
+ "pool": "izmir_ilce",
+ "mode": "k",
+ "expect": 30,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Çeşme",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q217720",
+   "sl": 55
+  },
+  {
+   "label": "Bergama",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q737822",
+   "sl": 52
+  },
+  {
+   "label": "Selçuk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q876176",
+   "sl": 49
+  },
+  {
+   "label": "Foça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1921294",
+   "sl": 37
+  },
+  {
+   "label": "Menemen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2152404",
+   "sl": 37
+  },
+  {
+   "label": "Ödemiş",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q293927",
+   "sl": 33
+  },
+  {
+   "label": "Urla",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q996670",
+   "sl": 33
+  },
+  {
+   "label": "Aliağa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q996748",
+   "sl": 32
+  },
+  {
+   "label": "Dikili",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q992364",
+   "sl": 31
+  },
+  {
+   "label": "Karşıyaka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2670720",
+   "sl": 30
+  },
+  {
+   "label": "Kemalpaşa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1014125",
+   "sl": 30
+  },
+  {
+   "label": "Tire",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q630533",
+   "sl": 29
+  },
+  {
+   "label": "Karaburun",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q743314",
+   "sl": 28
+  },
+  {
+   "label": "Seferihisar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2523774",
+   "sl": 28
+  },
+  {
+   "label": "Torbalı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1011344",
+   "sl": 28
+  },
+  {
+   "label": "Konak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2279529",
+   "sl": 27
+  },
+  {
+   "label": "Buca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2672826",
+   "sl": 24
+  },
+  {
+   "label": "Gaziemir",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1496685",
+   "sl": 24
+  },
+  {
+   "label": "Kiraz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2709049",
+   "sl": 24
+  },
+  {
+   "label": "Bayraklı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q812591",
+   "sl": 23
+  },
+  {
+   "label": "Bornova",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q894012",
+   "sl": 23
+  },
+  {
+   "label": "Güzelbahçe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1562333",
+   "sl": 23
+  },
+  {
+   "label": "Kınık",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2901034",
+   "sl": 23
+  },
+  {
+   "label": "Beydağ",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1831365",
+   "sl": 22
+  },
+  {
+   "label": "Çiğli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1908058",
+   "sl": 22
+  },
+  {
+   "label": "Balçova",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2636596",
+   "sl": 21
+  },
+  {
+   "label": "Narlıdere",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q643505",
+   "sl": 21
+  },
+  {
+   "label": "Menderes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2996335",
+   "sl": 20
+  },
+  {
+   "label": "Karabağlar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3123584",
+   "sl": 19
+  },
+  {
+   "label": "Bayındır",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2892381",
+   "sl": 18
+  }
+ ]
+}

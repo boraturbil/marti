@@ -1,0 +1,5928 @@
+{
+  "pool": "tatli",
+  "mode": "a",
+  "expect": null,
+  "target": 120,
+  "source": [
+    "trwiki"
+  ],
+  "trimmed": 0,
+  "rows": [
+    {
+      "label": "Tatlı",
+      "aliases": [
+        "Tatlılar"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tatlı",
+      "sl": 0
+    },
+    {
+      "label": "Beze",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Beze (yiyecek)",
+      "sl": 0
+    },
+    {
+      "label": "Bupyeon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bupyeon",
+      "sl": 0
+    },
+    {
+      "label": "Concorde pastası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Concorde pastası",
+      "sl": 0
+    },
+    {
+      "label": "Çerez",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çerez",
+      "sl": 0
+    },
+    {
+      "label": "Çikolata",
+      "aliases": [
+        "Çukulata"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çikolata",
+      "sl": 0
+    },
+    {
+      "label": "Çikolatalı pizza",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çikolatalı pizza",
+      "sl": 0
+    },
+    {
+      "label": "Danette",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Danette",
+      "sl": 0
+    },
+    {
+      "label": "Dondurma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dondurma",
+      "sl": 0
+    },
+    {
+      "label": "Jöle",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Jöle",
+      "sl": 0
+    },
+    {
+      "label": "Kalıp çikolata",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kalıp çikolata",
+      "sl": 0
+    },
+    {
+      "label": "Karamel",
+      "aliases": [
+        "Karamelize"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Karamel",
+      "sl": 0
+    },
+    {
+      "label": "Karpatka",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Karpatka",
+      "sl": 0
+    },
+    {
+      "label": "Kesmikli peynir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kesmikli peynir",
+      "sl": 0
+    },
+    {
+      "label": "Komposto",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Komposto",
+      "sl": 0
+    },
+    {
+      "label": "Kompot",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kompot",
+      "sl": 0
+    },
+    {
+      "label": "Lamington",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lamington",
+      "sl": 0
+    },
+    {
+      "label": "Macun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Macun (meyve şekerlemesi)",
+      "sl": 0
+    },
+    {
+      "label": "Makedonya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Makedonya (yiyecek)",
+      "sl": 0
+    },
+    {
+      "label": "Malida",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Malida",
+      "sl": 0
+    },
+    {
+      "label": "Medovik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Medovik",
+      "sl": 0
+    },
+    {
+      "label": "Melktert",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Melktert",
+      "sl": 0
+    },
+    {
+      "label": "Muzlu kek",
+      "aliases": [
+        "Bánh chuối"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Muzlu kek",
+      "sl": 0
+    },
+    {
+      "label": "Paris-Brest",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Paris-Brest",
+      "sl": 0
+    },
+    {
+      "label": "Pavlova tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pavlova tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Rikwato",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rikwato",
+      "sl": 0
+    },
+    {
+      "label": "Samanu",
+      "aliases": [
+        "Sümelek tatlısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Samanu",
+      "sl": 0
+    },
+    {
+      "label": "San Sebastian Cheesecake",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:San Sebastian Cheesecake",
+      "sl": 0
+    },
+    {
+      "label": "Sırniki",
+      "aliases": [
+        "Syrniki"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sırniki",
+      "sl": 0
+    },
+    {
+      "label": "Sütlaç keki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sütlaç keki",
+      "sl": 0
+    },
+    {
+      "label": "Şekerlemecilik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şekerlemecilik",
+      "sl": 0
+    },
+    {
+      "label": "Tecula mecula",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tecula mecula",
+      "sl": 0
+    },
+    {
+      "label": "Topping",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Topping (sos)",
+      "sl": 0
+    },
+    {
+      "label": "Yoğurt",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yoğurt",
+      "sl": 0
+    },
+    {
+      "label": "Yumurtalı ekmek",
+      "aliases": [
+        "Fransız tostu",
+        "Fransız usülü tost"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yumurtalı ekmek",
+      "sl": 0
+    },
+    {
+      "label": "Zile pekmezi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zile pekmezi",
+      "sl": 0
+    },
+    {
+      "label": "Bebek bisküvisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bebek bisküvisi",
+      "sl": 0
+    },
+    {
+      "label": "Bisküvi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bisküvi",
+      "sl": 0
+    },
+    {
+      "label": "Dolgulu bisküvi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dolgulu bisküvi",
+      "sl": 0
+    },
+    {
+      "label": "Marie bisküvi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Marie bisküvi",
+      "sl": 0
+    },
+    {
+      "label": "Osmaniye kurabiyesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Osmaniye kurabiyesi",
+      "sl": 0
+    },
+    {
+      "label": "Afet bisküvisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Afet bisküvisi",
+      "sl": 0
+    },
+    {
+      "label": "Balisto",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Balisto",
+      "sl": 0
+    },
+    {
+      "label": "Banmak",
+      "aliases": [
+        "Ekmek banmak",
+        "Bandırmak",
+        "Banma",
+        "Ekmek banma"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Banmak",
+      "sl": 0
+    },
+    {
+      "label": "Basler Läckerli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Basler Läckerli",
+      "sl": 0
+    },
+    {
+      "label": "Biscotti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Biscotti",
+      "sl": 0
+    },
+    {
+      "label": "Bisküvi kutusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bisküvi kutusu",
+      "sl": 0
+    },
+    {
+      "label": "Combos",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Combos",
+      "sl": 0
+    },
+    {
+      "label": "Custard cream",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Custard cream",
+      "sl": 0
+    },
+    {
+      "label": "Efibadem kurabiyesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Efibadem kurabiyesi",
+      "sl": 0
+    },
+    {
+      "label": "İncir dolgulu bisküvi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:İncir dolgulu bisküvi",
+      "sl": 0
+    },
+    {
+      "label": "Jaffa Cakes",
+      "aliases": [
+        "Jaffa kek"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Jaffa Cakes",
+      "sl": 0
+    },
+    {
+      "label": "Kedidili",
+      "aliases": [
+        "Saveyer"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kedidili",
+      "sl": 0
+    },
+    {
+      "label": "Köpek bisküvisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Köpek bisküvisi",
+      "sl": 0
+    },
+    {
+      "label": "Lor kurabiyesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lor kurabiyesi",
+      "sl": 0
+    },
+    {
+      "label": "Macaroon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Macaroon",
+      "sl": 0
+    },
+    {
+      "label": "Makaron",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Makaron",
+      "sl": 0
+    },
+    {
+      "label": "Petibör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Petibör",
+      "sl": 0
+    },
+    {
+      "label": "Ricciarelli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ricciarelli",
+      "sl": 0
+    },
+    {
+      "label": "Sable kurabiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sable kurabiye",
+      "sl": 0
+    },
+    {
+      "label": "Shortbread",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Shortbread",
+      "sl": 0
+    },
+    {
+      "label": "Shortcake",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Shortcake",
+      "sl": 0
+    },
+    {
+      "label": "Tahinli kurabiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tahinli kurabiye",
+      "sl": 0
+    },
+    {
+      "label": "Tırtıl kurabiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tırtıl kurabiye",
+      "sl": 0
+    },
+    {
+      "label": "Toruń zencefilli keki",
+      "aliases": [
+        "Toruń zencefilli kek"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Toruń zencefilli keki",
+      "sl": 0
+    },
+    {
+      "label": "Un kurabiyesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Un kurabiyesi",
+      "sl": 0
+    },
+    {
+      "label": "Yulaf bar",
+      "aliases": [
+        "Yulaf macunu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yulaf bar",
+      "sl": 0
+    },
+    {
+      "label": "Zencefil Adam",
+      "aliases": [
+        "The Ginger Man"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zencefil Adam",
+      "sl": 0
+    },
+    {
+      "label": "Zencefil evi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zencefil evi",
+      "sl": 0
+    },
+    {
+      "label": "Zencefilli kurabiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zencefilli kurabiye",
+      "sl": 0
+    },
+    {
+      "label": "Damla çikolatalı kurabiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Damla çikolatalı kurabiye",
+      "sl": 0
+    },
+    {
+      "label": "Demir tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Demir tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Gofret",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gofret",
+      "sl": 0
+    },
+    {
+      "label": "Zencefilli kek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zencefilli kek",
+      "sl": 0
+    },
+    {
+      "label": "Brigadeiro",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Brigadeiro",
+      "sl": 0
+    },
+    {
+      "label": "Browni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Browni",
+      "sl": 0
+    },
+    {
+      "label": "Çikolatalı dondurma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çikolatalı dondurma",
+      "sl": 0
+    },
+    {
+      "label": "Dobos pastası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dobos pastası",
+      "sl": 0
+    },
+    {
+      "label": "Ekler",
+      "aliases": [
+        "Éclair"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ekler",
+      "sl": 0
+    },
+    {
+      "label": "Fudge",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fudge",
+      "sl": 0
+    },
+    {
+      "label": "Gianduya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gianduya",
+      "sl": 0
+    },
+    {
+      "label": "Havalandırılmış çikolata",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Havalandırılmış çikolata",
+      "sl": 0
+    },
+    {
+      "label": "İzmir bombası",
+      "aliases": [
+        "Biskrem"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:İzmir bombası",
+      "sl": 0
+    },
+    {
+      "label": "Karaorman pastası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Karaorman pastası",
+      "sl": 0
+    },
+    {
+      "label": "Çikolatalı kek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çikolatalı kek",
+      "sl": 0
+    },
+    {
+      "label": "Kırmızı kadife kek",
+      "aliases": [
+        "Red velvet cake"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kırmızı kadife kek",
+      "sl": 0
+    },
+    {
+      "label": "Miguelitos",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Miguelitos",
+      "sl": 0
+    },
+    {
+      "label": "Mississippi mud pie",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mississippi mud pie",
+      "sl": 0
+    },
+    {
+      "label": "Mozaik pasta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mozaik pasta",
+      "sl": 0
+    },
+    {
+      "label": "Mus",
+      "aliases": [
+        "Karaciğer musu",
+        "Mousse"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mus",
+      "sl": 0
+    },
+    {
+      "label": "Organik çikolata",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Organik çikolata",
+      "sl": 0
+    },
+    {
+      "label": "Pain au chocolat",
+      "aliases": [
+        "Chocolatine"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pain au chocolat",
+      "sl": 0
+    },
+    {
+      "label": "Profiterol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Profiterol",
+      "sl": 0
+    },
+    {
+      "label": "S'more",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:S'more",
+      "sl": 0
+    },
+    {
+      "label": "Torta caprese",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Torta caprese",
+      "sl": 0
+    },
+    {
+      "label": "Agras",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Agras",
+      "sl": 0
+    },
+    {
+      "label": "Bon Ice",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bon Ice",
+      "sl": 0
+    },
+    {
+      "label": "Chipwich",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Chipwich",
+      "sl": 0
+    },
+    {
+      "label": "Coolhaus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Coolhaus",
+      "sl": 0
+    },
+    {
+      "label": "Dondurmalı pasta",
+      "aliases": [
+        "Dondurmalı kek"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dondurmalı pasta",
+      "sl": 0
+    },
+    {
+      "label": "Dondurmalı sandviç",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dondurmalı sandviç",
+      "sl": 0
+    },
+    {
+      "label": "Dondurulmuş tatlı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dondurulmuş tatlı",
+      "sl": 0
+    },
+    {
+      "label": "Donmuş yoğurt",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Donmuş yoğurt",
+      "sl": 0
+    },
+    {
+      "label": "Fla-Vor-Ice",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fla-Vor-Ice",
+      "sl": 0
+    },
+    {
+      "label": "Granita",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Granita",
+      "sl": 0
+    },
+    {
+      "label": "Kakigōri",
+      "aliases": [
+        "Shirokuma"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kakigōri",
+      "sl": 0
+    },
+    {
+      "label": "Kar helvası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kar helvası",
+      "sl": 0
+    },
+    {
+      "label": "Kulfi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kulfi",
+      "sl": 0
+    },
+    {
+      "label": "Otter Pops",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Otter Pops",
+      "sl": 0
+    },
+    {
+      "label": "Semifreddo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Semifreddo",
+      "sl": 0
+    },
+    {
+      "label": "Slush",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Slush (içecek)",
+      "sl": 0
+    },
+    {
+      "label": "Sno-ball",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sno-ball",
+      "sl": 0
+    },
+    {
+      "label": "Soft serve",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Soft serve (dondurma)",
+      "sl": 0
+    },
+    {
+      "label": "Sorbet",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sorbet",
+      "sl": 0
+    },
+    {
+      "label": "Tartufo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tartufo",
+      "sl": 0
+    },
+    {
+      "label": "Tutti frutti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tutti frutti",
+      "sl": 0
+    },
+    {
+      "label": "Dubai çikolatası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dubai çikolatası",
+      "sl": 0
+    },
+    {
+      "label": "Erzurum kadayıf dolması",
+      "aliases": [
+        "Kadayıf dolması"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Erzurum kadayıf dolması",
+      "sl": 0
+    },
+    {
+      "label": "Kadayıf",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kadayıf",
+      "sl": 0
+    },
+    {
+      "label": "Kadayıflı muhallebi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kadayıflı muhallebi",
+      "sl": 0
+    },
+    {
+      "label": "Künefe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Künefe",
+      "sl": 0
+    },
+    {
+      "label": "Plombières",
+      "aliases": [
+        "Glace plombières",
+        "Glace plombiere"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Plombières",
+      "sl": 0
+    },
+    {
+      "label": "Şarlot pastası",
+      "aliases": [
+        "Charlotte pastası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şarlot pastası",
+      "sl": 0
+    },
+    {
+      "label": "Dolgulu kek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dolgulu kek",
+      "sl": 0
+    },
+    {
+      "label": "Kek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kek",
+      "sl": 0
+    },
+    {
+      "label": "Tart",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tart",
+      "sl": 0
+    },
+    {
+      "label": "Ay keki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ay keki",
+      "sl": 0
+    },
+    {
+      "label": "Baekseolgi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Baekseolgi",
+      "sl": 0
+    },
+    {
+      "label": "Bundt keki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bundt keki",
+      "sl": 0
+    },
+    {
+      "label": "Castella",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Castella",
+      "sl": 0
+    },
+    {
+      "label": "Cupcake",
+      "aliases": [
+        "Cup cake",
+        "Top kek",
+        "Kapkek"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cupcake",
+      "sl": 0
+    },
+    {
+      "label": "Çok katmanlı kek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çok katmanlı kek",
+      "sl": 0
+    },
+    {
+      "label": "Doğum günü pastası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Doğum günü pastası",
+      "sl": 0
+    },
+    {
+      "label": "Düğün pastası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Düğün pastası",
+      "sl": 0
+    },
+    {
+      "label": "Fanta keki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fanta keki",
+      "sl": 0
+    },
+    {
+      "label": "Fanuropita",
+      "aliases": [
+        "Fanouropita"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fanuropita",
+      "sl": 0
+    },
+    {
+      "label": "Imagawayaki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Imagawayaki",
+      "sl": 0
+    },
+    {
+      "label": "İsviçre rulosu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:İsviçre rulosu",
+      "sl": 0
+    },
+    {
+      "label": "Japon cheesecake",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Japon cheesecake",
+      "sl": 0
+    },
+    {
+      "label": "Lolipop çikolata",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lolipop çikolata",
+      "sl": 0
+    },
+    {
+      "label": "Makara tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Makara tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Meyveli kek",
+      "aliases": [
+        "Fruitcake"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meyveli kek",
+      "sl": 0
+    },
+    {
+      "label": "Misket limonlu tart",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Misket limonlu tart",
+      "sl": 0
+    },
+    {
+      "label": "Moravya şeker keki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Moravya şeker keki",
+      "sl": 0
+    },
+    {
+      "label": "Muzlu ekmek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Muzlu ekmek",
+      "sl": 0
+    },
+    {
+      "label": "Pain d'épices",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pain d'épices",
+      "sl": 0
+    },
+    {
+      "label": "Pancarlı kek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pancarlı kek",
+      "sl": 0
+    },
+    {
+      "label": "Pasta",
+      "aliases": [
+        "Yaş pasta",
+        "Kuru pasta"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pasta",
+      "sl": 0
+    },
+    {
+      "label": "Plaska",
+      "aliases": [
+        "Pılaska"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Plaska",
+      "sl": 0
+    },
+    {
+      "label": "Reçelli Kentucky keki",
+      "aliases": [
+        "Reçeli Kentucky keki"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Reçelli Kentucky keki",
+      "sl": 0
+    },
+    {
+      "label": "Rom baba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rom baba",
+      "sl": 0
+    },
+    {
+      "label": "Runeberg keki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Runeberg keki",
+      "sl": 0
+    },
+    {
+      "label": "Streuselkuchen",
+      "aliases": [
+        "Kołocz śląski"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Streuselkuchen",
+      "sl": 0
+    },
+    {
+      "label": "Taiyaki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Taiyaki",
+      "sl": 0
+    },
+    {
+      "label": "Tereyağlı kek",
+      "aliases": [
+        "Butter cake"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tereyağlı kek",
+      "sl": 0
+    },
+    {
+      "label": "Trileçe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Trileçe",
+      "sl": 0
+    },
+    {
+      "label": "Tteok",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tteok",
+      "sl": 0
+    },
+    {
+      "label": "Baklava",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Baklava",
+      "sl": 0
+    },
+    {
+      "label": "Bolulu Hasan Usta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bolulu Hasan Usta",
+      "sl": 0
+    },
+    {
+      "label": "Jell-O",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Jell-O",
+      "sl": 0
+    },
+    {
+      "label": "Ambrosia",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ambrosia (meyve salatası)",
+      "sl": 0
+    },
+    {
+      "label": "Güllaç",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Güllaç",
+      "sl": 0
+    },
+    {
+      "label": "Hawaii meyveli buz tatlısı",
+      "aliases": [
+        "Hawaii buzlu meyvesi",
+        "Hawaii meyveli buz"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hawaii meyveli buz tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Italian ice",
+      "aliases": [
+        "İtalyan buzlu meyve",
+        "İtalyan meyveli buz"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Italian ice",
+      "sl": 0
+    },
+    {
+      "label": "Demel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Demel",
+      "sl": 0
+    },
+    {
+      "label": "Kahiye tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kahiye tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Reçel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Reçel",
+      "sl": 0
+    },
+    {
+      "label": "Enginar reçeli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Enginar reçeli",
+      "sl": 0
+    },
+    {
+      "label": "Marmelat",
+      "aliases": [
+        "Marmalat"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Marmelat",
+      "sl": 0
+    },
+    {
+      "label": "Murabba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Murabba (tatlı)",
+      "sl": 0
+    },
+    {
+      "label": "Patlıcan reçeli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Patlıcan reçeli",
+      "sl": 0
+    },
+    {
+      "label": "Chancaca",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Chancaca",
+      "sl": 0
+    },
+    {
+      "label": "Çikolatalı sos",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çikolatalı sos",
+      "sl": 0
+    },
+    {
+      "label": "Ganaj",
+      "aliases": [
+        "Ganaş",
+        "Ganache"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ganaj",
+      "sl": 0
+    },
+    {
+      "label": "Krem Anglez",
+      "aliases": [
+        "İngiliz kreması"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Krem Anglez",
+      "sl": 0
+    },
+    {
+      "label": "Çırpılmış krema",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çırpılmış krema",
+      "sl": 0
+    },
+    {
+      "label": "Fırın sütlaç",
+      "aliases": [
+        "Fırında sütlaç"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fırın sütlaç",
+      "sl": 0
+    },
+    {
+      "label": "Koyu krema",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Koyu krema",
+      "sl": 0
+    },
+    {
+      "label": "Krem karamel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Krem karamel",
+      "sl": 0
+    },
+    {
+      "label": "Krem şanti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Krem şanti",
+      "sl": 0
+    },
+    {
+      "label": "Vla",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Vla",
+      "sl": 0
+    },
+    {
+      "label": "Buzlanma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Buzlanma",
+      "sl": 0
+    },
+    {
+      "label": "Kalıp şeker",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kalıp şeker",
+      "sl": 0
+    },
+    {
+      "label": "Kraliyet kreması",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kraliyet kreması",
+      "sl": 0
+    },
+    {
+      "label": "Serpinti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Serpinti",
+      "sl": 0
+    },
+    {
+      "label": "Şekerci dükkânı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şekerci dükkânı",
+      "sl": 0
+    },
+    {
+      "label": "Şekerlenmiş meyve",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şekerlenmiş meyve",
+      "sl": 0
+    },
+    {
+      "label": "Şekerleme",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şekerleme",
+      "sl": 0
+    },
+    {
+      "label": "Cajeta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cajeta",
+      "sl": 0
+    },
+    {
+      "label": "Cevizli sucuk",
+      "aliases": [
+        "Churchkhela",
+        "Kedi bacağı",
+        "Orcik",
+        "Köme",
+        "Çurçhela"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cevizli sucuk",
+      "sl": 0
+    },
+    {
+      "label": "Cocada",
+      "aliases": [
+        "Cocadas"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cocada",
+      "sl": 0
+    },
+    {
+      "label": "Hematojen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hematojen",
+      "sl": 0
+    },
+    {
+      "label": "Pastil",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pastil",
+      "sl": 0
+    },
+    {
+      "label": "Pavidla",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pavidla",
+      "sl": 0
+    },
+    {
+      "label": "Şeker hamuru",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şeker hamuru",
+      "sl": 0
+    },
+    {
+      "label": "Anpan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Anpan",
+      "sl": 0
+    },
+    {
+      "label": "Bara brith",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bara brith",
+      "sl": 0
+    },
+    {
+      "label": "Bath bun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bath bun",
+      "sl": 0
+    },
+    {
+      "label": "Bienenstich",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bienenstich",
+      "sl": 0
+    },
+    {
+      "label": "Cemita",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cemita",
+      "sl": 0
+    },
+    {
+      "label": "Chelsea bun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Chelsea bun",
+      "sl": 0
+    },
+    {
+      "label": "Çerkes simidi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çerkes simidi",
+      "sl": 0
+    },
+    {
+      "label": "Danimarka çöreği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Danimarka çöreği",
+      "sl": 0
+    },
+    {
+      "label": "Germknödel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Germknödel",
+      "sl": 0
+    },
+    {
+      "label": "Hamburger ekmeği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hamburger ekmeği",
+      "sl": 0
+    },
+    {
+      "label": "Kerststol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kerststol",
+      "sl": 0
+    },
+    {
+      "label": "Kete",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kete",
+      "sl": 0
+    },
+    {
+      "label": "King cake",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:King cake",
+      "sl": 0
+    },
+    {
+      "label": "Kozunak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kozunak",
+      "sl": 0
+    },
+    {
+      "label": "Melonpan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Melonpan",
+      "sl": 0
+    },
+    {
+      "label": "Mohnpielen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mohnpielen",
+      "sl": 0
+    },
+    {
+      "label": "Muffin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Muffin",
+      "sl": 0
+    },
+    {
+      "label": "Pain aux raisins",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pain aux raisins",
+      "sl": 0
+    },
+    {
+      "label": "Pandoro",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pandoro",
+      "sl": 0
+    },
+    {
+      "label": "Panettone",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Panettone",
+      "sl": 0
+    },
+    {
+      "label": "Paska",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Paska",
+      "sl": 0
+    },
+    {
+      "label": "Puran poli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Puran poli",
+      "sl": 0
+    },
+    {
+      "label": "Rize simidi",
+      "aliases": [
+        "Kel simit",
+        "Kerkeli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rize simidi",
+      "sl": 0
+    },
+    {
+      "label": "Scone",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Scone",
+      "sl": 0
+    },
+    {
+      "label": "Sıcak haçlı çörek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sıcak haçlı çörek",
+      "sl": 0
+    },
+    {
+      "label": "Tarçınlı çörek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tarçınlı çörek",
+      "sl": 0
+    },
+    {
+      "label": "Tsoureki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tsoureki",
+      "sl": 0
+    },
+    {
+      "label": "Viennoiserie",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Viennoiserie",
+      "sl": 0
+    },
+    {
+      "label": "Waffle",
+      "aliases": [
+        "Wafel",
+        "Wafıl"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Waffle",
+      "sl": 0
+    },
+    {
+      "label": "Bakewell tart",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bakewell tart",
+      "sl": 0
+    },
+    {
+      "label": "Crostata",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Crostata",
+      "sl": 0
+    },
+    {
+      "label": "Pastel de nata",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pastel de nata",
+      "sl": 0
+    },
+    {
+      "label": "Yumurta tartı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yumurta tartı",
+      "sl": 0
+    },
+    {
+      "label": "Turta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Turta",
+      "sl": 0
+    },
+    {
+      "label": "Kalakukko",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kalakukko",
+      "sl": 0
+    },
+    {
+      "label": "Kiş hamuru",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kiş hamuru",
+      "sl": 0
+    },
+    {
+      "label": "Tuzlu yoğurt",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tuzlu yoğurt",
+      "sl": 0
+    },
+    {
+      "label": "Cacık",
+      "aliases": [
+        "Tzatziki",
+        "Zatziki",
+        "Sirke salatası",
+        "Çağla cacığı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cacık",
+      "sl": 0
+    },
+    {
+      "label": "Caciki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Caciki",
+      "sl": 0
+    },
+    {
+      "label": "Dorak yoğurdu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dorak yoğurdu",
+      "sl": 0
+    },
+    {
+      "label": "Dovga",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dovga",
+      "sl": 0
+    },
+    {
+      "label": "Katık",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Katık",
+      "sl": 0
+    },
+    {
+      "label": "Keş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Keş",
+      "sl": 0
+    },
+    {
+      "label": "Lactobacillus bulgaricus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lactobacillus bulgaricus",
+      "sl": 0
+    },
+    {
+      "label": "Mast o khiar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mast o khiar",
+      "sl": 0
+    },
+    {
+      "label": "Peskütan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Peskütan",
+      "sl": 0
+    },
+    {
+      "label": "Pestigen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pestigen",
+      "sl": 0
+    },
+    {
+      "label": "Süzme yoğurt",
+      "aliases": [
+        "Yunan yoğurdu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Süzme yoğurt",
+      "sl": 0
+    },
+    {
+      "label": "Tarator",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tarator",
+      "sl": 0
+    },
+    {
+      "label": "Yayla çorbası",
+      "aliases": [
+        "Yoğurt Çorbası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yayla çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Alman pastası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Alman pastası",
+      "sl": 0
+    },
+    {
+      "label": "Blini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Blini",
+      "sl": 0
+    },
+    {
+      "label": "Elmalı turta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Elmalı turta",
+      "sl": 0
+    },
+    {
+      "label": "Sütlaç",
+      "aliases": [
+        "Arroz con leche"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sütlaç",
+      "sl": 0
+    },
+    {
+      "label": "Alaska Tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Alaska Tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Chocodile Twinkie",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Chocodile Twinkie",
+      "sl": 0
+    },
+    {
+      "label": "Ding Dong",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ding Dong (kek)",
+      "sl": 0
+    },
+    {
+      "label": "Dondurulmuş muhallebi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dondurulmuş muhallebi",
+      "sl": 0
+    },
+    {
+      "label": "Fudge Rounds",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fudge Rounds",
+      "sl": 0
+    },
+    {
+      "label": "Galette",
+      "aliases": [
+        "Galette des rois"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Galette",
+      "sl": 0
+    },
+    {
+      "label": "Gansito",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gansito",
+      "sl": 0
+    },
+    {
+      "label": "Ho Hos",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ho Hos",
+      "sl": 0
+    },
+    {
+      "label": "Hostes Kek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hostes Kek",
+      "sl": 0
+    },
+    {
+      "label": "Hostess CupCake",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hostess CupCake",
+      "sl": 0
+    },
+    {
+      "label": "Melek kek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Melek kek",
+      "sl": 0
+    },
+    {
+      "label": "Meyveli buz",
+      "aliases": [
+        "Buzlu meyve"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meyveli buz",
+      "sl": 0
+    },
+    {
+      "label": "Sundae",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sundae",
+      "sl": 0
+    },
+    {
+      "label": "Yodels",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yodels",
+      "sl": 0
+    },
+    {
+      "label": "Zingers",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zingers",
+      "sl": 0
+    },
+    {
+      "label": "Asîde",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Asîde",
+      "sl": 0
+    },
+    {
+      "label": "Kataif",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kataif",
+      "sl": 0
+    },
+    {
+      "label": "Khabîs",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Khabîs",
+      "sl": 0
+    },
+    {
+      "label": "Levzine",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Levzine",
+      "sl": 0
+    },
+    {
+      "label": "Lokum",
+      "aliases": [
+        "Türk lokumu",
+        "Turkish delight"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lokum",
+      "sl": 0
+    },
+    {
+      "label": "Muhallebi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Muhallebi",
+      "sl": 0
+    },
+    {
+      "label": "Nukl",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nukl (şeker)",
+      "sl": 0
+    },
+    {
+      "label": "Tulumba tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tulumba tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Zalabiya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zalabiya",
+      "sl": 0
+    },
+    {
+      "label": "Elmalı strudel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Elmalı strudel",
+      "sl": 0
+    },
+    {
+      "label": "Kaiserschmarrn",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kaiserschmarrn",
+      "sl": 0
+    },
+    {
+      "label": "Kruvasan",
+      "aliases": [
+        "Croissant"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kruvasan",
+      "sl": 0
+    },
+    {
+      "label": "Sachertorte",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sachertorte",
+      "sl": 0
+    },
+    {
+      "label": "Badem ezmesi",
+      "aliases": [
+        "Marzipan",
+        "Masapan"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Badem ezmesi",
+      "sl": 0
+    },
+    {
+      "label": "Goğal",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Goğal",
+      "sl": 0
+    },
+    {
+      "label": "Koz helva",
+      "aliases": [
+        "Nuga"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Koz helva",
+      "sl": 0
+    },
+    {
+      "label": "Kurabiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kurabiye",
+      "sl": 0
+    },
+    {
+      "label": "Şekerbura",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şekerbura",
+      "sl": 0
+    },
+    {
+      "label": "Şeki helvası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şeki helvası",
+      "sl": 0
+    },
+    {
+      "label": "Kulich",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kulich",
+      "sl": 0
+    },
+    {
+      "label": "Varenye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Varenye",
+      "sl": 0
+    },
+    {
+      "label": "Badem şekeri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Badem şekeri",
+      "sl": 0
+    },
+    {
+      "label": "Blancmange",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Blancmange",
+      "sl": 0
+    },
+    {
+      "label": "Crème brûlée",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Crème brûlée",
+      "sl": 0
+    },
+    {
+      "label": "Spotted dick",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Spotted dick",
+      "sl": 0
+    },
+    {
+      "label": "Trifle",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Trifle",
+      "sl": 0
+    },
+    {
+      "label": "Aşure",
+      "aliases": [
+        "Aşura",
+        "Aşure tatlısı",
+        "Nuh'un pudingi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Aşure",
+      "sl": 0
+    },
+    {
+      "label": "Köpük helvası",
+      "aliases": [
+        "Kancık helvası",
+        "Gancık helvası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Köpük helvası",
+      "sl": 0
+    },
+    {
+      "label": "Torpil",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Torpil (tatlı)",
+      "sl": 0
+    },
+    {
+      "label": "Çim jölesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çim jölesi",
+      "sl": 0
+    },
+    {
+      "label": "Kara susamlı rulo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kara susamlı rulo",
+      "sl": 0
+    },
+    {
+      "label": "Mochi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mochi",
+      "sl": 0
+    },
+    {
+      "label": "Nian gao",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nian gao",
+      "sl": 0
+    },
+    {
+      "label": "Tangyuan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tangyuan (yemek)",
+      "sl": 0
+    },
+    {
+      "label": "Çukçi dondurması",
+      "aliases": [
+        "Tolkuşa"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çukçi dondurması",
+      "sl": 0
+    },
+    {
+      "label": "Eskimo dondurması",
+      "aliases": [
+        "Akutaq",
+        "Akutuq",
+        "Akutuk"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Eskimo dondurması",
+      "sl": 0
+    },
+    {
+      "label": "Mämmi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mämmi",
+      "sl": 0
+    },
+    {
+      "label": "Adisebaba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Adisebaba",
+      "sl": 0
+    },
+    {
+      "label": "Café liégeois",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Café liégeois",
+      "sl": 0
+    },
+    {
+      "label": "Canelé",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Canelé",
+      "sl": 0
+    },
+    {
+      "label": "Chouquette",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Chouquette",
+      "sl": 0
+    },
+    {
+      "label": "Clafoutis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Clafoutis",
+      "sl": 0
+    },
+    {
+      "label": "Conversation tart",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Conversation tart",
+      "sl": 0
+    },
+    {
+      "label": "Creme plombières",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Creme plombières",
+      "sl": 0
+    },
+    {
+      "label": "Krep",
+      "aliases": [
+        "Cızlama",
+        "Akıtma"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Krep",
+      "sl": 0
+    },
+    {
+      "label": "Krokanbush",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Krokanbush",
+      "sl": 0
+    },
+    {
+      "label": "Madlen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Madlen (kek)",
+      "sl": 0
+    },
+    {
+      "label": "Melek kanatları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Melek kanatları",
+      "sl": 0
+    },
+    {
+      "label": "Mille-feuille",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mille-feuille",
+      "sl": 0
+    },
+    {
+      "label": "Palmier",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Palmier",
+      "sl": 0
+    },
+    {
+      "label": "Parfe",
+      "aliases": [
+        "Parfait"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Parfe",
+      "sl": 0
+    },
+    {
+      "label": "Peşmelba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Peşmelba",
+      "sl": 0
+    },
+    {
+      "label": "Petifür",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Petifür",
+      "sl": 0
+    },
+    {
+      "label": "Pithivier",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pithivier",
+      "sl": 0
+    },
+    {
+      "label": "Plombir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Plombir (Rus dondurması)",
+      "sl": 0
+    },
+    {
+      "label": "Rahibe pufları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rahibe pufları",
+      "sl": 0
+    },
+    {
+      "label": "Religieuse",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Religieuse",
+      "sl": 0
+    },
+    {
+      "label": "St. Honoré keki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:St. Honoré keki",
+      "sl": 0
+    },
+    {
+      "label": "Sufle",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sufle",
+      "sl": 0
+    },
+    {
+      "label": "Yüzen ada",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yüzen ada (tatlı)",
+      "sl": 0
+    },
+    {
+      "label": "Zulbiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zulbiye",
+      "sl": 0
+    },
+    {
+      "label": "Leblebi şekeri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Leblebi şekeri",
+      "sl": 0
+    },
+    {
+      "label": "Cannoli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cannoli",
+      "sl": 0
+    },
+    {
+      "label": "Pinca",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pinca",
+      "sl": 0
+    },
+    {
+      "label": "Pirinç keki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pirinç keki",
+      "sl": 0
+    },
+    {
+      "label": "Roma dondurması",
+      "aliases": [
+        "Gelato"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Roma dondurması",
+      "sl": 0
+    },
+    {
+      "label": "Tiramisu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tiramisu",
+      "sl": 0
+    },
+    {
+      "label": "Amezaiku",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Amezaiku",
+      "sl": 0
+    },
+    {
+      "label": "Anmitsu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Anmitsu",
+      "sl": 0
+    },
+    {
+      "label": "Black Thunder",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Black Thunder",
+      "sl": 0
+    },
+    {
+      "label": "Shiruko",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Shiruko",
+      "sl": 0
+    },
+    {
+      "label": "Yağmur damlası keki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yağmur damlası keki",
+      "sl": 0
+    },
+    {
+      "label": "Yeşil çaylı dondurma",
+      "aliases": [
+        "Yeşil çay dondurması"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yeşil çaylı dondurma",
+      "sl": 0
+    },
+    {
+      "label": "Kızılderili dondurması",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kızılderili dondurması",
+      "sl": 0
+    },
+    {
+      "label": "Sxusem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sxusem",
+      "sl": 0
+    },
+    {
+      "label": "Bingsu",
+      "aliases": [
+        "Patbingsu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bingsu",
+      "sl": 0
+    },
+    {
+      "label": "Cheong",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cheong (yemek)",
+      "sl": 0
+    },
+    {
+      "label": "Hwajeon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hwajeon",
+      "sl": 0
+    },
+    {
+      "label": "Kavut",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kavut",
+      "sl": 0
+    },
+    {
+      "label": "Pestil",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pestil",
+      "sl": 0
+    },
+    {
+      "label": "Alegría",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Alegría (şekerleme)",
+      "sl": 0
+    },
+    {
+      "label": "Bionico",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bionico",
+      "sl": 0
+    },
+    {
+      "label": "Capirotada",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Capirotada",
+      "sl": 0
+    },
+    {
+      "label": "Churro",
+      "aliases": [
+        "Churros"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Churro",
+      "sl": 0
+    },
+    {
+      "label": "Akanes",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Akanes",
+      "sl": 0
+    },
+    {
+      "label": "Cezerye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cezerye",
+      "sl": 0
+    },
+    {
+      "label": "Erik dolması",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Erik dolması (tatlı)",
+      "sl": 0
+    },
+    {
+      "label": "Favniyye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Favniyye",
+      "sl": 0
+    },
+    {
+      "label": "Gelin ödü tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gelin ödü tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Gerdan tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gerdan tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Gülbeşeker",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gülbeşeker",
+      "sl": 0
+    },
+    {
+      "label": "Gülkand",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gülkand",
+      "sl": 0
+    },
+    {
+      "label": "Helatiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Helatiye",
+      "sl": 0
+    },
+    {
+      "label": "Huşknan tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Huşknan tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Kedi Batmaz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kedi Batmaz",
+      "sl": 0
+    },
+    {
+      "label": "Laz böreği",
+      "aliases": [
+        "Galaktoboureko"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Laz böreği",
+      "sl": 0
+    },
+    {
+      "label": "Lohuk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lohuk",
+      "sl": 0
+    },
+    {
+      "label": "Mandalina tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mandalina tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Me'mûniyye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Me'mûniyye",
+      "sl": 0
+    },
+    {
+      "label": "Nazlı aş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nazlı aş",
+      "sl": 0
+    },
+    {
+      "label": "Nuriye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nuriye (tatlı)",
+      "sl": 0
+    },
+    {
+      "label": "Paluze",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Paluze",
+      "sl": 0
+    },
+    {
+      "label": "Presika",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Presika (tatlı)",
+      "sl": 0
+    },
+    {
+      "label": "Zırva tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zırva tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Kissel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kissel",
+      "sl": 0
+    },
+    {
+      "label": "Krówki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Krówki",
+      "sl": 0
+    },
+    {
+      "label": "Ponçik",
+      "aliases": [
+        "Ponçiki"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ponçik",
+      "sl": 0
+    },
+    {
+      "label": "Prince Polo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Prince Polo",
+      "sl": 0
+    },
+    {
+      "label": "Taffy",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Taffy (şeker)",
+      "sl": 0
+    },
+    {
+      "label": "İrmik lapası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:İrmik lapası",
+      "sl": 0
+    },
+    {
+      "label": "Papanaşi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Papanaşi",
+      "sl": 0
+    },
+    {
+      "label": "Çakçak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çakçak",
+      "sl": 0
+    },
+    {
+      "label": "Pirog",
+      "aliases": [
+        "Piroq"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pirog",
+      "sl": 0
+    },
+    {
+      "label": "Pirojki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pirojki",
+      "sl": 0
+    },
+    {
+      "label": "Pryanik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pryanik",
+      "sl": 0
+    },
+    {
+      "label": "Zapekanka",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zapekanka",
+      "sl": 0
+    },
+    {
+      "label": "Zefir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zefir (yiyecek)",
+      "sl": 0
+    },
+    {
+      "label": "Ağda tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ağda tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Bastık",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bastık",
+      "sl": 0
+    },
+    {
+      "label": "Bici bici",
+      "aliases": [
+        "Bici",
+        "Bicibici",
+        "Su muhallebisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bici bici",
+      "sl": 0
+    },
+    {
+      "label": "Cengâl",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cengâl",
+      "sl": 0
+    },
+    {
+      "label": "Çırıhta",
+      "aliases": [
+        "Cırıtta",
+        "Çirata",
+        "Zerihta",
+        "Zirihta",
+        "Zırıkda",
+        "Çilihta",
+        "Cecveşi",
+        "Cecveş"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çırıhta",
+      "sl": 0
+    },
+    {
+      "label": "Çilli çorba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çilli çorba",
+      "sl": 0
+    },
+    {
+      "label": "Dartı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dartı",
+      "sl": 0
+    },
+    {
+      "label": "Dilme",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dilme",
+      "sl": 0
+    },
+    {
+      "label": "Erzurum dut çullaması",
+      "aliases": [
+        "Çullama"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Erzurum dut çullaması",
+      "sl": 0
+    },
+    {
+      "label": "Hasenik pestili",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hasenik pestili",
+      "sl": 0
+    },
+    {
+      "label": "Horoz şekeri",
+      "aliases": [
+        "Baslık"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Horoz şekeri",
+      "sl": 0
+    },
+    {
+      "label": "Hoşaf",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hoşaf",
+      "sl": 0
+    },
+    {
+      "label": "Kabak sütlüsü",
+      "aliases": [
+        "Kabak sütlacı",
+        "Malez"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kabak sütlüsü",
+      "sl": 0
+    },
+    {
+      "label": "Kabak tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kabak tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Kar tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kar tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Karsambaç",
+      "aliases": [
+        "Karsanbaç"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Karsambaç",
+      "sl": 0
+    },
+    {
+      "label": "Köfter",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Köfter",
+      "sl": 0
+    },
+    {
+      "label": "Kürt böreği",
+      "aliases": [
+        "Küt böreği"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kürt böreği",
+      "sl": 0
+    },
+    {
+      "label": "Lök tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lök tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Maraş dövme dondurması",
+      "aliases": [
+        "Kahraman Maraş dondurması",
+        "Maraş dondurması",
+        "Kahramanmaraş Dondurması",
+        "Kahramanmaraş dövme dondurması"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Maraş dövme dondurması",
+      "sl": 0
+    },
+    {
+      "label": "Mesir macunu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mesir macunu",
+      "sl": 0
+    },
+    {
+      "label": "Pestil kavurması",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pestil kavurması",
+      "sl": 0
+    },
+    {
+      "label": "Samatsa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Samatsa",
+      "sl": 0
+    },
+    {
+      "label": "Tatlı çorba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tatlı çorba",
+      "sl": 0
+    },
+    {
+      "label": "Termoni",
+      "aliases": [
+        "Termon",
+        "Ekşaşi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Termoni",
+      "sl": 0
+    },
+    {
+      "label": "Yaprak helvası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yaprak helvası",
+      "sl": 0
+    },
+    {
+      "label": "Yoğurtlu kömbe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yoğurtlu kömbe",
+      "sl": 0
+    },
+    {
+      "label": "Zerde",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zerde",
+      "sl": 0
+    },
+    {
+      "label": "Züngül tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Züngül tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Melomakarono",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Melomakarono",
+      "sl": 0
+    },
+    {
+      "label": "Kraker",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kraker",
+      "sl": 0
+    },
+    {
+      "label": "Çubuk kraker",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çubuk kraker",
+      "sl": 0
+    },
+    {
+      "label": "Etimek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Etimek",
+      "sl": 0
+    },
+    {
+      "label": "Gevrek ekmek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gevrek ekmek",
+      "sl": 0
+    },
+    {
+      "label": "Maltoz krakeri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Maltoz krakeri",
+      "sl": 0
+    },
+    {
+      "label": "Peksimet",
+      "aliases": [
+        "Galete",
+        "Galeta"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Peksimet",
+      "sl": 0
+    },
+    {
+      "label": "Anı Bisküvi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Anı Bisküvi",
+      "sl": 0
+    },
+    {
+      "label": "Aytaç",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Aytaç (şirket)",
+      "sl": 0
+    },
+    {
+      "label": "BİFA Bisküvi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:BİFA Bisküvi",
+      "sl": 0
+    },
+    {
+      "label": "Cadbury Fingers",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cadbury Fingers",
+      "sl": 0
+    },
+    {
+      "label": "Eti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Eti (şirket)",
+      "sl": 0
+    },
+    {
+      "label": "Hazal Bisküvi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hazal Bisküvi",
+      "sl": 0
+    },
+    {
+      "label": "Kellogg's",
+      "aliases": [
+        "Hunny B's",
+        "Disney Mickey's Magix"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kellogg's",
+      "sl": 0
+    },
+    {
+      "label": "Kraft Foods",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kraft Foods (şirket)",
+      "sl": 0
+    },
+    {
+      "label": "Kraft Heinz Company",
+      "aliases": [
+        "Kraft Heinz"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kraft Heinz Company",
+      "sl": 0
+    },
+    {
+      "label": "Lefèvre-Utile",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lefèvre-Utile",
+      "sl": 0
+    },
+    {
+      "label": "Leibniz-Keks",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Leibniz-Keks",
+      "sl": 0
+    },
+    {
+      "label": "Mars",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mars (şirket)",
+      "sl": 0
+    },
+    {
+      "label": "Mondelēz International",
+      "aliases": [
+        "Mondelez International",
+        "Mondelez"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mondelēz International",
+      "sl": 0
+    },
+    {
+      "label": "Nestlé Drifter",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nestlé Drifter",
+      "sl": 0
+    },
+    {
+      "label": "Oreo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Oreo",
+      "sl": 0
+    },
+    {
+      "label": "Peek Freans",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Peek Freans",
+      "sl": 0
+    },
+    {
+      "label": "Torku",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Torku",
+      "sl": 0
+    },
+    {
+      "label": "Twix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Twix",
+      "sl": 0
+    },
+    {
+      "label": "Ülker",
+      "aliases": [
+        "Alpella",
+        "Ülker gıda",
+        "Ülker Çikolata San.",
+        "Çokonat",
+        "Dankek",
+        "Ülker Dankek",
+        "Ülker Bisküvi Sanayi",
+        "Ülker Dido",
+        "Ülker Çokonat"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ülker (şirket)",
+      "sl": 0
+    },
+    {
+      "label": "Vienna Fingers",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Vienna Fingers",
+      "sl": 0
+    },
+    {
+      "label": "Wagon Wheels",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Wagon Wheels",
+      "sl": 0
+    },
+    {
+      "label": "E.L. Fudge",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:E.L. Fudge",
+      "sl": 0
+    },
+    {
+      "label": "It's-It Ice Cream",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:It's-It Ice Cream",
+      "sl": 0
+    },
+    {
+      "label": "Maxibon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Maxibon (dondurma)",
+      "sl": 0
+    },
+    {
+      "label": "MoonPie",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:MoonPie",
+      "sl": 0
+    },
+    {
+      "label": "Nutter Butter",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nutter Butter",
+      "sl": 0
+    },
+    {
+      "label": "Sandviç bisküvi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sandviç bisküvi",
+      "sl": 0
+    },
+    {
+      "label": "Belvita",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Belvita",
+      "sl": 0
+    },
+    {
+      "label": "Chips Ahoy!",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Chips Ahoy!",
+      "sl": 0
+    },
+    {
+      "label": "Chips Deluxe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Chips Deluxe",
+      "sl": 0
+    },
+    {
+      "label": "Lorna Doone",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lorna Doone (marka)",
+      "sl": 0
+    },
+    {
+      "label": "SnackWell's",
+      "aliases": [
+        "SnackWells"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:SnackWell's",
+      "sl": 0
+    },
+    {
+      "label": "Almond Joy",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Almond Joy",
+      "sl": 0
+    },
+    {
+      "label": "PayDay",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:PayDay (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Abba-Zaba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Abba-Zaba",
+      "sl": 0
+    },
+    {
+      "label": "Big Hunk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Big Hunk",
+      "sl": 0
+    },
+    {
+      "label": "Bit-O-Honey",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bit-O-Honey",
+      "sl": 0
+    },
+    {
+      "label": "Caramac",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Caramac",
+      "sl": 0
+    },
+    {
+      "label": "Carambar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Carambar",
+      "sl": 0
+    },
+    {
+      "label": "Celebrations",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Celebrations (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Charleston Chew",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Charleston Chew",
+      "sl": 0
+    },
+    {
+      "label": "Chick-O-Stick",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Chick-O-Stick",
+      "sl": 0
+    },
+    {
+      "label": "Choo Choo Bar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Choo Choo Bar",
+      "sl": 0
+    },
+    {
+      "label": "Fazer Blue",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fazer Blue",
+      "sl": 0
+    },
+    {
+      "label": "Galaxy",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Galaxy (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Galaxy Bubbles",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Galaxy Bubbles",
+      "sl": 0
+    },
+    {
+      "label": "Galaxy Honeycomb Crisp",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Galaxy Honeycomb Crisp",
+      "sl": 0
+    },
+    {
+      "label": "Idaho Spud",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Idaho Spud",
+      "sl": 0
+    },
+    {
+      "label": "Jersey Milk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Jersey Milk",
+      "sl": 0
+    },
+    {
+      "label": "Kendal Mint Cake",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kendal Mint Cake",
+      "sl": 0
+    },
+    {
+      "label": "Kismet",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kismet (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Mary Jane",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mary Jane (şeker)",
+      "sl": 0
+    },
+    {
+      "label": "Mr. Tom",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mr. Tom",
+      "sl": 0
+    },
+    {
+      "label": "Munch",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Munch (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Nestlé Chunky",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nestlé Chunky",
+      "sl": 0
+    },
+    {
+      "label": "PB Max",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:PB Max",
+      "sl": 0
+    },
+    {
+      "label": "Pesek Zman",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pesek Zman",
+      "sl": 0
+    },
+    {
+      "label": "Plopp",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Plopp",
+      "sl": 0
+    },
+    {
+      "label": "Ritter Sport",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ritter Sport",
+      "sl": 0
+    },
+    {
+      "label": "Rolo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rolo",
+      "sl": 0
+    },
+    {
+      "label": "Salted Nut Roll",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Salted Nut Roll",
+      "sl": 0
+    },
+    {
+      "label": "Tootsie Roll",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tootsie Roll",
+      "sl": 0
+    },
+    {
+      "label": "Tupla",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tupla",
+      "sl": 0
+    },
+    {
+      "label": "Túró Rudi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Túró Rudi",
+      "sl": 0
+    },
+    {
+      "label": "Yankie Bar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yankie Bar",
+      "sl": 0
+    },
+    {
+      "label": "York Peppermint Pattie",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:York Peppermint Pattie",
+      "sl": 0
+    },
+    {
+      "label": "Zagnut",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zagnut",
+      "sl": 0
+    },
+    {
+      "label": "Freezie",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Freezie",
+      "sl": 0
+    },
+    {
+      "label": "Biscuit Tortoni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Biscuit Tortoni",
+      "sl": 0
+    },
+    {
+      "label": "Dondurma arabası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dondurma arabası",
+      "sl": 0
+    },
+    {
+      "label": "Dondurma kamyonu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dondurma kamyonu",
+      "sl": 0
+    },
+    {
+      "label": "Dondurma makinesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dondurma makinesi",
+      "sl": 0
+    },
+    {
+      "label": "Kâğıt helva",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kâğıt helva",
+      "sl": 0
+    },
+    {
+      "label": "Kalıp dondurma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kalıp dondurma",
+      "sl": 0
+    },
+    {
+      "label": "Dondurma külahı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dondurma külahı",
+      "sl": 0
+    },
+    {
+      "label": "Milkshake",
+      "aliases": [
+        "Milk shake"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Milkshake",
+      "sl": 0
+    },
+    {
+      "label": "Mochi dondurması",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mochi dondurması",
+      "sl": 0
+    },
+    {
+      "label": "Twister",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Twister (dondurma)",
+      "sl": 0
+    },
+    {
+      "label": "Vanilyalı dondurma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Vanilyalı dondurma",
+      "sl": 0
+    },
+    {
+      "label": "Cookie Puss",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cookie Puss",
+      "sl": 0
+    },
+    {
+      "label": "Fudgie the Whale",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fudgie the Whale",
+      "sl": 0
+    },
+    {
+      "label": "Good Humor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Good Humor",
+      "sl": 0
+    },
+    {
+      "label": "Calippo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Calippo",
+      "sl": 0
+    },
+    {
+      "label": "Kwality Wall's",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kwality Wall's",
+      "sl": 0
+    },
+    {
+      "label": "Popsicle",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Popsicle (dondurma)",
+      "sl": 0
+    },
+    {
+      "label": "Sno Balls",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sno Balls",
+      "sl": 0
+    },
+    {
+      "label": "Twinkie",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Twinkie",
+      "sl": 0
+    },
+    {
+      "label": "Cheesecake",
+      "aliases": [
+        "Peynirli kek"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cheesecake",
+      "sl": 0
+    },
+    {
+      "label": "Samosa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Samosa",
+      "sl": 0
+    },
+    {
+      "label": "Sünger kek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sünger kek",
+      "sl": 0
+    },
+    {
+      "label": "Battenberg kek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Battenberg kek",
+      "sl": 0
+    },
+    {
+      "label": "Draje",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Draje",
+      "sl": 0
+    },
+    {
+      "label": "Raffaello",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Raffaello (marka)",
+      "sl": 0
+    },
+    {
+      "label": "İzmir lor peynirli baklava",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:İzmir lor peynirli baklava",
+      "sl": 0
+    },
+    {
+      "label": "Sarığı burma tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sarığı burma tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Sütlü Nuriye",
+      "aliases": [
+        "İhtilal tatlısı",
+        "İhtilal baklavası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sütlü Nuriye",
+      "sl": 0
+    },
+    {
+      "label": "Mince pie",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mince pie",
+      "sl": 0
+    },
+    {
+      "label": "Baylan Pastanesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Baylan Pastanesi",
+      "sl": 0
+    },
+    {
+      "label": "Damla Pastanesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Damla Pastanesi",
+      "sl": 0
+    },
+    {
+      "label": "Flamingo Pastanesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Flamingo Pastanesi",
+      "sl": 0
+    },
+    {
+      "label": "Hemşin Pastanesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hemşin Pastanesi",
+      "sl": 0
+    },
+    {
+      "label": "İstanbul Pastanesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:İstanbul Pastanesi (Ankara)",
+      "sl": 0
+    },
+    {
+      "label": "Kars Pastanesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kars Pastanesi",
+      "sl": 0
+    },
+    {
+      "label": "Liva Pastanesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Liva Pastanesi",
+      "sl": 0
+    },
+    {
+      "label": "Mado",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mado",
+      "sl": 0
+    },
+    {
+      "label": "Nene Hatun Pastanesi",
+      "aliases": [
+        "Hatun Pastanesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nene Hatun Pastanesi",
+      "sl": 0
+    },
+    {
+      "label": "Petek Pastanesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Petek Pastanesi",
+      "sl": 0
+    },
+    {
+      "label": "Reyhan Pastanesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Reyhan Pastanesi",
+      "sl": 0
+    },
+    {
+      "label": "Sevinç Pastanesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sevinç Pastanesi",
+      "sl": 0
+    },
+    {
+      "label": "Hayrabolu tatlısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hayrabolu tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Puding",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Puding",
+      "sl": 0
+    },
+    {
+      "label": "Hazır puding",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hazır puding",
+      "sl": 0
+    },
+    {
+      "label": "Yorkshire pudingi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yorkshire pudingi",
+      "sl": 0
+    },
+    {
+      "label": "After Eight",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:After Eight",
+      "sl": 0
+    },
+    {
+      "label": "Ferrero Rocher",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ferrero Rocher",
+      "sl": 0
+    },
+    {
+      "label": "Kinder Bueno",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kinder Bueno",
+      "sl": 0
+    },
+    {
+      "label": "Fisherman's Friend",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fisherman's Friend",
+      "sl": 0
+    },
+    {
+      "label": "Good & Fruity",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Good & Fruity",
+      "sl": 0
+    },
+    {
+      "label": "Good & Plenty",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Good & Plenty",
+      "sl": 0
+    },
+    {
+      "label": "Meyan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meyan (şeker)",
+      "sl": 0
+    },
+    {
+      "label": "Vigroids",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Vigroids",
+      "sl": 0
+    },
+    {
+      "label": "100 Grand Bar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:100 Grand Bar",
+      "sl": 0
+    },
+    {
+      "label": "3 Musketeers",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:3 Musketeers",
+      "sl": 0
+    },
+    {
+      "label": "5th Avenue",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:5th Avenue (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Abuelita",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Abuelita",
+      "sl": 0
+    },
+    {
+      "label": "Alpenliebe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Alpenliebe",
+      "sl": 0
+    },
+    {
+      "label": "Altoids",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Altoids",
+      "sl": 0
+    },
+    {
+      "label": "Animal Bar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Animal Bar",
+      "sl": 0
+    },
+    {
+      "label": "Baby Bottle Pop",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Baby Bottle Pop",
+      "sl": 0
+    },
+    {
+      "label": "Baby Ruth",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Baby Ruth",
+      "sl": 0
+    },
+    {
+      "label": "Bar One",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bar One",
+      "sl": 0
+    },
+    {
+      "label": "Big Turk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Big Turk",
+      "sl": 0
+    },
+    {
+      "label": "Black Jack",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Black Jack (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Bottle Caps",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bottle Caps",
+      "sl": 0
+    },
+    {
+      "label": "Bounty",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bounty (çikolata markası)",
+      "sl": 0
+    },
+    {
+      "label": "Breakaway",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Breakaway (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Bubblicious",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bubblicious",
+      "sl": 0
+    },
+    {
+      "label": "Butterfinger",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Butterfinger",
+      "sl": 0
+    },
+    {
+      "label": "Cadbury",
+      "aliases": [
+        "Cadbury-Schweppes",
+        "Cadbury Adams"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cadbury",
+      "sl": 0
+    },
+    {
+      "label": "Cadbury Creme Egg",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cadbury Creme Egg",
+      "sl": 0
+    },
+    {
+      "label": "Cadbury Eclairs",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cadbury Eclairs",
+      "sl": 0
+    },
+    {
+      "label": "Certs",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Certs",
+      "sl": 0
+    },
+    {
+      "label": "Cherry Blossom",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cherry Blossom (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Chokito",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Chokito",
+      "sl": 0
+    },
+    {
+      "label": "Clorets",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Clorets",
+      "sl": 0
+    },
+    {
+      "label": "Dove",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dove (çikolata)",
+      "sl": 0
+    },
+    {
+      "label": "Dove Bar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dove Bar",
+      "sl": 0
+    },
+    {
+      "label": "Dum Dum Pop",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dum Dum Pop",
+      "sl": 0
+    },
+    {
+      "label": "Eclipse",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Eclipse (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Everlasting Gobstopper",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Everlasting Gobstopper",
+      "sl": 0
+    },
+    {
+      "label": "Excel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Excel (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Extra",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Extra (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Ezaki Glico",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ezaki Glico",
+      "sl": 0
+    },
+    {
+      "label": "Ferrero",
+      "aliases": [
+        "Ferrero SpA"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ferrero",
+      "sl": 0
+    },
+    {
+      "label": "Fox's Confectionery",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fox's Confectionery",
+      "sl": 0
+    },
+    {
+      "label": "Freddo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Freddo",
+      "sl": 0
+    },
+    {
+      "label": "Fry's Chocolate Cream",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fry's Chocolate Cream",
+      "sl": 0
+    },
+    {
+      "label": "Fuse",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fuse (çikolata)",
+      "sl": 0
+    },
+    {
+      "label": "Galaxy Minstrels",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Galaxy Minstrels",
+      "sl": 0
+    },
+    {
+      "label": "Halls",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Halls (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Heath bar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Heath bar",
+      "sl": 0
+    },
+    {
+      "label": "Hershey bar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hershey bar",
+      "sl": 0
+    },
+    {
+      "label": "Hershey's Cookies 'n' Creme",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hershey's Cookies 'n' Creme",
+      "sl": 0
+    },
+    {
+      "label": "Jelly Belly",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Jelly Belly",
+      "sl": 0
+    },
+    {
+      "label": "Jolly Rancher",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Jolly Rancher",
+      "sl": 0
+    },
+    {
+      "label": "Kent Gıda",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kent Gıda",
+      "sl": 0
+    },
+    {
+      "label": "Kervan Gıda",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kervan Gıda",
+      "sl": 0
+    },
+    {
+      "label": "Kinder Chocolate",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kinder Chocolate",
+      "sl": 0
+    },
+    {
+      "label": "Kit Kat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kit Kat",
+      "sl": 0
+    },
+    {
+      "label": "Life Savers",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Life Savers",
+      "sl": 0
+    },
+    {
+      "label": "Lindt & Sprüngli",
+      "aliases": [
+        "Lindt"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lindt & Sprüngli",
+      "sl": 0
+    },
+    {
+      "label": "Lion Bar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lion Bar",
+      "sl": 0
+    },
+    {
+      "label": "M&M's",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:M&M's",
+      "sl": 0
+    },
+    {
+      "label": "Mackintosh's Toffee",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mackintosh's Toffee",
+      "sl": 0
+    },
+    {
+      "label": "Maltesers",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Maltesers",
+      "sl": 0
+    },
+    {
+      "label": "Meller",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meller",
+      "sl": 0
+    },
+    {
+      "label": "Mentos",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mentos",
+      "sl": 0
+    },
+    {
+      "label": "Milk Duds",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Milk Duds",
+      "sl": 0
+    },
+    {
+      "label": "Milka",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Milka",
+      "sl": 0
+    },
+    {
+      "label": "Milky Way",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Milky Way (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Milkybar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Milkybar",
+      "sl": 0
+    },
+    {
+      "label": "Milo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Milo (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Mirage",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mirage (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Mounds",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mounds (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Mr. Goodbar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mr. Goodbar",
+      "sl": 0
+    },
+    {
+      "label": "Nestlé Crisp",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nestlé Crisp",
+      "sl": 0
+    },
+    {
+      "label": "Nestlé Crunch",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nestlé Crunch",
+      "sl": 0
+    },
+    {
+      "label": "Nestlé Milk Chocolate",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nestlé Milk Chocolate",
+      "sl": 0
+    },
+    {
+      "label": "NutRageous",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:NutRageous",
+      "sl": 0
+    },
+    {
+      "label": "Oh Henry!",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Oh Henry!",
+      "sl": 0
+    },
+    {
+      "label": "Pascall",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pascall (şirket)",
+      "sl": 0
+    },
+    {
+      "label": "Pez",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pez",
+      "sl": 0
+    },
+    {
+      "label": "Polo Mints",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Polo Mints",
+      "sl": 0
+    },
+    {
+      "label": "Pop Rocks",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pop Rocks",
+      "sl": 0
+    },
+    {
+      "label": "Presidential M&M's",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Presidential M&M's",
+      "sl": 0
+    },
+    {
+      "label": "Reese's Peanut Butter Cups",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Reese's Peanut Butter Cups",
+      "sl": 0
+    },
+    {
+      "label": "Revels",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Revels (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Ring Pop",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ring Pop",
+      "sl": 0
+    },
+    {
+      "label": "Rondo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rondo (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Skor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Skor",
+      "sl": 0
+    },
+    {
+      "label": "Smarties",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Smarties",
+      "sl": 0
+    },
+    {
+      "label": "Snack Barz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Snack Barz",
+      "sl": 0
+    },
+    {
+      "label": "Sno-Caps",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sno-Caps",
+      "sl": 0
+    },
+    {
+      "label": "Spree",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Spree (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Sugus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sugus",
+      "sl": 0
+    },
+    {
+      "label": "SweeTarts",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:SweeTarts",
+      "sl": 0
+    },
+    {
+      "label": "Swoops",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Swoops",
+      "sl": 0
+    },
+    {
+      "label": "Symphony",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Symphony (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Şölen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şölen (şirket)",
+      "sl": 0
+    },
+    {
+      "label": "Take 5",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Take 5 (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Terry's",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Terry's",
+      "sl": 0
+    },
+    {
+      "label": "Tootsie Pops",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tootsie Pops",
+      "sl": 0
+    },
+    {
+      "label": "Topic",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Topic (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Toybox Gıda",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Toybox Gıda",
+      "sl": 0
+    },
+    {
+      "label": "Trebor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Trebor (şekerleme)",
+      "sl": 0
+    },
+    {
+      "label": "Treets",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Treets",
+      "sl": 0
+    },
+    {
+      "label": "Twist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Twist (şekerleme)",
+      "sl": 0
+    },
+    {
+      "label": "Whatchamacallit",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Whatchamacallit",
+      "sl": 0
+    },
+    {
+      "label": "Whistle Pops",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Whistle Pops",
+      "sl": 0
+    },
+    {
+      "label": "White Knight",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:White Knight",
+      "sl": 0
+    },
+    {
+      "label": "Whoppers",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Whoppers",
+      "sl": 0
+    },
+    {
+      "label": "Wrigley",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Wrigley",
+      "sl": 0
+    },
+    {
+      "label": "Yorkie",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yorkie (marka)",
+      "sl": 0
+    },
+    {
+      "label": "ZERO bar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:ZERO bar",
+      "sl": 0
+    },
+    {
+      "label": "Şeker",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şeker (şekerleme)",
+      "sl": 0
+    },
+    {
+      "label": "Akide şekeri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Akide şekeri",
+      "sl": 0
+    },
+    {
+      "label": "Bassett's",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bassett's",
+      "sl": 0
+    },
+    {
+      "label": "Jelly Babies",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Jelly Babies",
+      "sl": 0
+    },
+    {
+      "label": "Kinder Joy",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kinder Joy",
+      "sl": 0
+    },
+    {
+      "label": "Konpeitō",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Konpeitō",
+      "sl": 0
+    },
+    {
+      "label": "Maynards",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Maynards",
+      "sl": 0
+    },
+    {
+      "label": "Maynards Bassetts",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Maynards Bassetts",
+      "sl": 0
+    },
+    {
+      "label": "Nestlé Candy Shop",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nestlé Candy Shop",
+      "sl": 0
+    },
+    {
+      "label": "Peynir şekeri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Peynir şekeri",
+      "sl": 0
+    },
+    {
+      "label": "Snickers",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Snickers",
+      "sl": 0
+    },
+    {
+      "label": "Starburst",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Starburst (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Swedish Fish",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Swedish Fish",
+      "sl": 0
+    },
+    {
+      "label": "Şeker şekerlemesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şeker şekerlemesi",
+      "sl": 0
+    },
+    {
+      "label": "Şerbet",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şerbet (toz)",
+      "sl": 0
+    },
+    {
+      "label": "Toffee",
+      "aliases": [
+        "Tofi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Toffee",
+      "sl": 0
+    },
+    {
+      "label": "Calisson",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Calisson",
+      "sl": 0
+    },
+    {
+      "label": "Pamuk şeker",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pamuk şeker",
+      "sl": 0
+    },
+    {
+      "label": "Meiji Holdings",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meiji Holdings",
+      "sl": 0
+    },
+    {
+      "label": "Çörek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çörek",
+      "sl": 0
+    },
+    {
+      "label": "Ayçöreği",
+      "aliases": [
+        "Ay çöreği",
+        "Pastiç",
+        "İzmir çöreği"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ayçöreği",
+      "sl": 0
+    },
+    {
+      "label": "Çatal",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çatal (çörek)",
+      "sl": 0
+    },
+    {
+      "label": "Dızmana",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dızmana",
+      "sl": 0
+    },
+    {
+      "label": "Gömme çörek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gömme çörek",
+      "sl": 0
+    },
+    {
+      "label": "Haşhaşlı çörek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Haşhaşlı çörek",
+      "sl": 0
+    },
+    {
+      "label": "Kars pastası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kars pastası",
+      "sl": 0
+    },
+    {
+      "label": "Paskalya çöreği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Paskalya çöreği",
+      "sl": 0
+    },
+    {
+      "label": "Tahinli çörek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tahinli çörek",
+      "sl": 0
+    },
+    {
+      "label": "Donut",
+      "aliases": [
+        "Doughnut"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Donut",
+      "sl": 0
+    },
+    {
+      "label": "Dunkin' Donuts",
+      "aliases": [
+        "Dunkin donuts"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dunkin' Donuts",
+      "sl": 0
+    },
+    {
+      "label": "Halka tatlı",
+      "aliases": [
+        "Kerhane tatlısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Halka tatlı",
+      "sl": 0
+    },
+    {
+      "label": "Mister Donut",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mister Donut",
+      "sl": 0
+    },
+    {
+      "label": "Pişi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pişi",
+      "sl": 0
+    },
+    {
+      "label": "Youtiao",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Youtiao",
+      "sl": 0
+    },
+    {
+      "label": "Buñuelo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Buñuelo",
+      "sl": 0
+    },
+    {
+      "label": "Eggo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Eggo",
+      "sl": 0
+    },
+    {
+      "label": "Pizzelle",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pizzelle",
+      "sl": 0
+    },
+    {
+      "label": "Rulokat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rulokat",
+      "sl": 0
+    },
+    {
+      "label": "Stroopwafel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Stroopwafel",
+      "sl": 0
+    },
+    {
+      "label": "Waffle günü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Waffle günü",
+      "sl": 0
+    },
+    {
+      "label": "Banoffee turtası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Banoffee turtası",
+      "sl": 0
+    },
+    {
+      "label": "Cevizli turta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cevizli turta",
+      "sl": 0
+    },
+    {
+      "label": "Fasulyeli turta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fasulyeli turta",
+      "sl": 0
+    },
+    {
+      "label": "Pasty",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pasty",
+      "sl": 0
+    },
+    {
+      "label": "Tatlı patatesli turta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tatlı patatesli turta",
+      "sl": 0
+    },
+    {
+      "label": "Domuz turtası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Domuz turtası",
+      "sl": 0
+    },
+    {
+      "label": "Etli turta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Etli turta",
+      "sl": 0
+    },
+    {
+      "label": "Ayran",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ayran",
+      "sl": 0
+    },
+    {
+      "label": "Susurluk ayranı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Susurluk ayranı",
+      "sl": 0
+    },
+    {
+      "label": "Yayık ayranı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yayık ayranı",
+      "sl": 0
+    },
+    {
+      "label": "Actimel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Actimel",
+      "sl": 0
+    },
+    {
+      "label": "Activia",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Activia",
+      "sl": 0
+    },
+    {
+      "label": "Chobani",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Chobani",
+      "sl": 0
+    },
+    {
+      "label": "Eker",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Eker",
+      "sl": 0
+    },
+    {
+      "label": "Fage",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fage",
+      "sl": 0
+    },
+    {
+      "label": "Fonterra",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fonterra",
+      "sl": 0
+    },
+    {
+      "label": "Sakıpağa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sakıpağa",
+      "sl": 0
+    },
+    {
+      "label": "The Greek Gods",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:The Greek Gods",
+      "sl": 0
+    },
+    {
+      "label": "Lassi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lassi",
+      "sl": 0
+    },
+    {
+      "label": "Ryazhenka",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ryazhenka",
+      "sl": 0
+    },
+    {
+      "label": "Smoothie",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Smoothie",
+      "sl": 0
+    },
+    {
+      "label": "Şubat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şubat (içecek)",
+      "sl": 0
+    },
+    {
+      "label": "Varenets",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Varenets",
+      "sl": 0
+    },
+    {
+      "label": "Alaska Milk Corporation",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Alaska Milk Corporation",
+      "sl": 0
+    },
+    {
+      "label": "Danone",
+      "aliases": [
+        "Danissimo"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Danone",
+      "sl": 0
+    },
+    {
+      "label": "FrieslandCampina",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:FrieslandCampina",
+      "sl": 0
+    },
+    {
+      "label": "Nestlé",
+      "aliases": [
+        "Nestle"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nestlé",
+      "sl": 0
+    },
+    {
+      "label": "Zott",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zott",
+      "sl": 0
+    }
+  ]
+}

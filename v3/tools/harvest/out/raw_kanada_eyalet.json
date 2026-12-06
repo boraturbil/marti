@@ -1,0 +1,118 @@
+{
+ "pool": "kanada_eyalet",
+ "mode": "k",
+ "expect": 13,
+ "yearKind": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Québec",
+   "aliases": [
+    "Quebec",
+    "Quebec Eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q176",
+   "sl": 205
+  },
+  {
+   "label": "Ontario",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1904",
+   "sl": 187
+  },
+  {
+   "label": "Britanya Kolumbiyası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1973",
+   "sl": 176
+  },
+  {
+   "label": "Alberta",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1951",
+   "sl": 172
+  },
+  {
+   "label": "Manitoba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1948",
+   "sl": 158
+  },
+  {
+   "label": "Yeni İskoçya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1952",
+   "sl": 157
+  },
+  {
+   "label": "Saskatchewan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1989",
+   "sl": 154
+  },
+  {
+   "label": "Nunavut",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2023",
+   "sl": 153
+  },
+  {
+   "label": "Newfoundland ve Labrador",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2003",
+   "sl": 150
+  },
+  {
+   "label": "Yeni Brunswick",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1965",
+   "sl": 145
+  },
+  {
+   "label": "Yukon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2009",
+   "sl": 144
+  },
+  {
+   "label": "Prens Edward Adası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1978",
+   "sl": 141
+  },
+  {
+   "label": "Kuzeybatı Toprakları",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2007",
+   "sl": 139
+  }
+ ]
+}

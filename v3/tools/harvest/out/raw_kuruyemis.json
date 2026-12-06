@@ -1,0 +1,383 @@
+{
+ "pool": "kuruyemis",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Fındık",
+   "aliases": [
+    "Hazelnut"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q145889",
+   "sl": 80
+  },
+  {
+   "label": "Antep fıstığı",
+   "aliases": [
+    "Şam fıstığı",
+    "Fıstık"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q36071",
+   "sl": 91
+  },
+  {
+   "label": "Ceviz",
+   "aliases": [
+    "Walnut"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q208021",
+   "sl": 75
+  },
+  {
+   "label": "Badem",
+   "aliases": [
+    "Almond"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q15545507",
+   "sl": 136
+  },
+  {
+   "label": "Yer fıstığı",
+   "aliases": [
+    "Fıstık yer"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q37383",
+   "sl": 137
+  },
+  {
+   "label": "Kaju",
+   "aliases": [
+    "Cashew",
+    "Kaju fıstığı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34007",
+   "sl": 117
+  },
+  {
+   "label": "Ay çekirdeği",
+   "aliases": [
+    "Çekirdek",
+    "Ayçiçeği çekirdeği",
+    "Çiğdem"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1076906",
+   "sl": 38
+  },
+  {
+   "label": "Kabak çekirdeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3056521",
+   "sl": 23
+  },
+  {
+   "label": "Leblebi",
+   "aliases": [
+    "Sarı leblebi",
+    "Beyaz leblebi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q500797",
+   "sl": 15
+  },
+  {
+   "label": "Kuru üzüm",
+   "aliases": [
+    "Üzüm kurusu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q13186",
+   "sl": 104
+  },
+  {
+   "label": "Kuru kayısı",
+   "aliases": [
+    "Kayısı kurusu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4247694",
+   "sl": 16
+  },
+  {
+   "label": "Kuru incir",
+   "aliases": [
+    "İncir kurusu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Kuru erik",
+   "aliases": [
+    "Erik kurusu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6766526",
+   "sl": 36
+  },
+  {
+   "label": "Hurma",
+   "aliases": [
+    "Date"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1652093",
+   "sl": 53
+  },
+  {
+   "label": "Kestane",
+   "aliases": [
+    "Chestnut"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q129324",
+   "sl": 101
+  },
+  {
+   "label": "Çam fıstığı",
+   "aliases": [
+    "Dolmalık fıstık"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q212933",
+   "sl": 53
+  },
+  {
+   "label": "Pekan cevizi",
+   "aliases": [
+    "Pikan cevizi",
+    "Pecan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q333877",
+   "sl": 55
+  },
+  {
+   "label": "Makademya fındığı",
+   "aliases": [
+    "Makadamya",
+    "Macadamia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q310041",
+   "sl": 54
+  },
+  {
+   "label": "Brezilya cevizi",
+   "aliases": [
+    "Brezilya fındığı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q81671",
+   "sl": 55
+  },
+  {
+   "label": "Kuru dut",
+   "aliases": [
+    "Dut kurusu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3916883",
+   "sl": 7
+  },
+  {
+   "label": "Kuru yaban mersini",
+   "aliases": [
+    "Yaban mersini kurusu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q13178",
+   "sl": 50
+  },
+  {
+   "label": "Kuru kızılcık",
+   "aliases": [
+    "Turna yemişi kurusu",
+    "Cranberry"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5307390",
+   "sl": 7
+  },
+  {
+   "label": "Goji berry",
+   "aliases": [
+    "Kurt üzümü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2617260",
+   "sl": 35
+  },
+  {
+   "label": "Kuru vişne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q955945",
+   "sl": 6
+  },
+  {
+   "label": "Kuru elma",
+   "aliases": [
+    "Elma kurusu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q234901",
+   "sl": 58
+  },
+  {
+   "label": "Muz cipsi",
+   "aliases": [
+    "Kuru muz"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2412544",
+   "sl": 22
+  },
+  {
+   "label": "Kuru mango",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q169",
+   "sl": 151
+  },
+  {
+   "label": "Kuru ananas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1493",
+   "sl": 156
+  },
+  {
+   "label": "Soslu mısır",
+   "aliases": [
+    "Kavurga",
+    "Mısır kavurgası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3814036",
+   "sl": 10
+  },
+  {
+   "label": "Karpuz çekirdeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17507129",
+   "sl": 179
+  },
+  {
+   "label": "Kavun çekirdeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5881191",
+   "sl": 42
+  },
+  {
+   "label": "Siirt fıstığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "İğde",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q161042",
+   "sl": 51
+  },
+  {
+   "label": "Keçiboynuzu",
+   "aliases": [
+    "Harnup"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q68763",
+   "sl": 82
+  },
+  {
+   "label": "Keten tohumu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q45108",
+   "sl": 115
+  },
+  {
+   "label": "Chia tohumu",
+   "aliases": [
+    "Çiya tohumu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q27688832",
+   "sl": 32
+  },
+  {
+   "label": "Kenevir tohumu",
+   "aliases": [
+    "Çedene"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7150699",
+   "sl": 47
+  },
+  {
+   "label": "Hindistan cevizi cipsi",
+   "aliases": [
+    "Kuru hindistan cevizi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3342808",
+   "sl": 39
+  }
+ ]
+}

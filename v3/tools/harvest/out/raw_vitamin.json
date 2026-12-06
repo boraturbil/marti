@@ -1,0 +1,142 @@
+{
+ "pool": "vitamin",
+ "mode": "k",
+ "expect": 13,
+ "yearKind": "kesif",
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "C vitamini",
+   "aliases": [
+    "Askorbik asit"
+   ],
+   "year": 1907,
+   "approx": false,
+   "src": "Q199678",
+   "sl": 107
+  },
+  {
+   "label": "A vitamini",
+   "aliases": [
+    "Retinol"
+   ],
+   "year": 1915,
+   "approx": false,
+   "src": "Q18225",
+   "sl": 87
+  },
+  {
+   "label": "D vitamini",
+   "aliases": [],
+   "year": 1919,
+   "approx": false,
+   "src": "Q175621",
+   "sl": 87
+  },
+  {
+   "label": "B1 vitamini",
+   "aliases": [
+    "Tiamin"
+   ],
+   "year": 1906,
+   "approx": false,
+   "src": "Q83187",
+   "sl": 80
+  },
+  {
+   "label": "B2 vitamini",
+   "aliases": [
+    "Riboflavin"
+   ],
+   "year": 1933,
+   "approx": false,
+   "src": "Q130365",
+   "sl": 80
+  },
+  {
+   "label": "K vitamini",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "Q182338",
+   "sl": 77
+  },
+  {
+   "label": "B9 vitamini",
+   "aliases": [
+    "Folik asit",
+    "Folat"
+   ],
+   "year": 1931,
+   "approx": false,
+   "src": "Q92079055",
+   "sl": 75
+  },
+  {
+   "label": "E vitamini",
+   "aliases": [
+    "Tokoferol"
+   ],
+   "year": 1922,
+   "approx": false,
+   "src": "Q141180",
+   "sl": 74
+  },
+  {
+   "label": "B12 vitamini",
+   "aliases": [
+    "Kobalamin"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q187706",
+   "sl": 72
+  },
+  {
+   "label": "B5 vitamini",
+   "aliases": [
+    "Pantotenik asit"
+   ],
+   "year": 1931,
+   "approx": false,
+   "src": "Q179894",
+   "sl": 65
+  },
+  {
+   "label": "B7 vitamini",
+   "aliases": [
+    "Biotin",
+    "Biyotin",
+    "H vitamini"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q181354",
+   "sl": 65
+  },
+  {
+   "label": "B6 vitamini",
+   "aliases": [
+    "Piridoksin"
+   ],
+   "year": 1934,
+   "approx": false,
+   "src": "Q423746",
+   "sl": 49
+  },
+  {
+   "label": "B3 vitamini",
+   "aliases": [
+    "Niasin",
+    "Nikotinik asit"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q134658",
+   "sl": 37
+  }
+ ]
+}

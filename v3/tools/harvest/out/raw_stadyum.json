@@ -1,0 +1,4699 @@
+{
+ "pool": "stadyum",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Kolezyum",
+   "aliases": [
+    "Colosseum"
+   ],
+   "year": 81,
+   "approx": false,
+   "src": "Q10285",
+   "sl": 148
+  },
+  {
+   "label": "Maracanã Stadyumu",
+   "aliases": [
+    "Estadio do Maracana",
+    "Estádio do Maracanã",
+    "Maracana",
+    "Maracana Arena",
+    "Maracana Stadı",
+    "Maracanã Stadı",
+    "Maracana Stadyumu",
+    "Maracanã Stadium"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q155174",
+   "sl": 89
+  },
+  {
+   "label": "Camp Nou",
+   "aliases": [
+    "Camp Nou Stadı",
+    "Camp Nou Stadyumu"
+   ],
+   "year": 1957,
+   "approx": false,
+   "src": "Q159848",
+   "sl": 89
+  },
+  {
+   "label": "Old Trafford",
+   "aliases": [
+    "Old Trafford Stadı",
+    "Old Trafford Stadyumu"
+   ],
+   "year": 1910,
+   "approx": false,
+   "src": "Q83457",
+   "sl": 85
+  },
+  {
+   "label": "Santiago Bernabéu Stadyumu",
+   "aliases": [
+    "Santiago Bernabeu",
+    "Santiago Bernabéu",
+    "Santiago Bernabeu Stadı",
+    "Santiago Bernabéu Stadı",
+    "Bernabéu"
+   ],
+   "year": 1947,
+   "approx": false,
+   "src": "Q164027",
+   "sl": 81
+  },
+  {
+   "label": "Allianz Arena",
+   "aliases": [
+    "Fußball Arena München"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q127429",
+   "sl": 80
+  },
+  {
+   "label": "Wembley Stadyumu",
+   "aliases": [
+    "Wembley Stadium"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q128468",
+   "sl": 78
+  },
+  {
+   "label": "Anfield",
+   "aliases": [
+    "Anfield Road"
+   ],
+   "year": 1885,
+   "approx": false,
+   "src": "Q45671",
+   "sl": 78
+  },
+  {
+   "label": "Emirates Stadyumu",
+   "aliases": [
+    "Emirates Stadium"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q163995",
+   "sl": 76
+  },
+  {
+   "label": "Stamford Bridge",
+   "aliases": [],
+   "year": 1877,
+   "approx": false,
+   "src": "Q171458",
+   "sl": 76
+  },
+  {
+   "label": "Stadio Olimpico",
+   "aliases": [
+    "Olimpico",
+    "Olimpico Stadyumu",
+    "Roma Olimpiyat Stad",
+    "Roma Olimpiyat Stadı",
+    "Roma Olimpiyat Stadyumu"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q159884",
+   "sl": 73
+  },
+  {
+   "label": "Fransa Stadyumu",
+   "aliases": [
+    "SDF",
+    "Stade de France"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q13205",
+   "sl": 72
+  },
+  {
+   "label": "Rams Park",
+   "aliases": [
+    "nef Stadyumu",
+    "Türk Telekom Arena"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q81492",
+   "sl": 71
+  },
+  {
+   "label": "Londra Stadyumu",
+   "aliases": [
+    "Londra Olimpiyat Stadyumu",
+    "London Stadium"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q172190",
+   "sl": 70
+  },
+  {
+   "label": "Lujniki Stadyumu",
+   "aliases": [
+    "Lujniki Stadı",
+    "Luzhniki Stadium",
+    "Luzhniki Stadyumu"
+   ],
+   "year": 1956,
+   "approx": false,
+   "src": "Q202163",
+   "sl": 67
+  },
+  {
+   "label": "Pekin Ulusal Stadyumu",
+   "aliases": [
+    "Beijing National Stadium"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q133525",
+   "sl": 64
+  },
+  {
+   "label": "Villa Park",
+   "aliases": [],
+   "year": 1897,
+   "approx": false,
+   "src": "Q175339",
+   "sl": 62
+  },
+  {
+   "label": "Yeni Zenit Stadyumu",
+   "aliases": [
+    "Gazprom Arena",
+    "Krestovski Stadı"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q722970",
+   "sl": 62
+  },
+  {
+   "label": "Otkrytie Arena",
+   "aliases": [
+    "Otkriti Arena",
+    "Lukoil Arena"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q1190634",
+   "sl": 61
+  },
+  {
+   "label": "Signal Iduna Park",
+   "aliases": [
+    "Westfalen Stadion",
+    "Westfalenstadion"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q150928",
+   "sl": 61
+  },
+  {
+   "label": "Soccer City",
+   "aliases": [
+    "FNB Stadı",
+    "FNB Stadyumu",
+    "FNB Stadium"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q163521",
+   "sl": 61
+  },
+  {
+   "label": "St James' Park",
+   "aliases": [
+    "St. Jams' Park"
+   ],
+   "year": 1880,
+   "approx": false,
+   "src": "Q191774",
+   "sl": 60
+  },
+  {
+   "label": "Goodison Park",
+   "aliases": [],
+   "year": 1892,
+   "approx": false,
+   "src": "Q968420",
+   "sl": 60
+  },
+  {
+   "label": "Estadio Azteca",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q320454",
+   "sl": 59
+  },
+  {
+   "label": "Kazan Arena",
+   "aliases": [
+    "Ak Bars Arena"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q33993",
+   "sl": 59
+  },
+  {
+   "label": "Veltins-Arena",
+   "aliases": [
+    "Arena AufSchalke",
+    "AufSchalke Arena"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q150961",
+   "sl": 58
+  },
+  {
+   "label": "White Hart Lane",
+   "aliases": [],
+   "year": 1899,
+   "approx": false,
+   "src": "Q186425",
+   "sl": 57
+  },
+  {
+   "label": "Hampden Park",
+   "aliases": [],
+   "year": 1903,
+   "approx": false,
+   "src": "Q193651",
+   "sl": 57
+  },
+  {
+   "label": "Mineirão",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q910370",
+   "sl": 57
+  },
+  {
+   "label": "Luseyl Stadyumu",
+   "aliases": [
+    "Lusail Stadium"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q1186333",
+   "sl": 56
+  },
+  {
+   "label": "Münih Olimpiyat Stadyumu",
+   "aliases": [
+    "Münih Olimpiyat Stadı",
+    "Olimpiyat Stadyumu",
+    "Olympic Stadium",
+    "Munich Olympic Stadium"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q131610",
+   "sl": 56
+  },
+  {
+   "label": "Stade Vélodrome",
+   "aliases": [
+    "Stade Velodrome"
+   ],
+   "year": 1937,
+   "approx": false,
+   "src": "Q202150",
+   "sl": 56
+  },
+  {
+   "label": "Rostov Arena",
+   "aliases": [
+    "Rostov Arena Stadı"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q4439101",
+   "sl": 56
+  },
+  {
+   "label": "Leicester City Stadium",
+   "aliases": [
+    "King Power Stadyumu"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q620031",
+   "sl": 56
+  },
+  {
+   "label": "Mordovya Arena",
+   "aliases": [
+    "Yubileini Stadı",
+    "Mordovia Arena"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q4533552",
+   "sl": 55
+  },
+  {
+   "label": "Arena Corinthians",
+   "aliases": [
+    "Neo Química Arena"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q1362236",
+   "sl": 54
+  },
+  {
+   "label": "Volksparkstadion",
+   "aliases": [
+    "Hamburg Stadyumu",
+    "HSV Arena",
+    "HSV Stadyumu"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q150933",
+   "sl": 54
+  },
+  {
+   "label": "MHPArena",
+   "aliases": [
+    "Neckarstadion",
+    "Gottlieb Daimler Stadion",
+    "Mercedes-Benz Arena",
+    "MHP Arena"
+   ],
+   "year": 1933,
+   "approx": false,
+   "src": "Q152349",
+   "sl": 54
+  },
+  {
+   "label": "Commerzbank-Arena",
+   "aliases": [
+    "Waldstadion"
+   ],
+   "year": 1925,
+   "approx": false,
+   "src": "Q157273",
+   "sl": 54
+  },
+  {
+   "label": "Cape Town Stadyumu",
+   "aliases": [
+    "Cape Town Stadium"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q173559",
+   "sl": 54
+  },
+  {
+   "label": "Merkez Yekaterinburg Stadı",
+   "aliases": [
+    "Yekaterinburg Arena",
+    "Central Stadium Yekaterinburg"
+   ],
+   "year": 1957,
+   "approx": false,
+   "src": "Q190779",
+   "sl": 54
+  },
+  {
+   "label": "Amsterdam ArenA",
+   "aliases": [
+    "Amsterdam Arena Stadyumu",
+    "Johan Cruyff Arena"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q207109",
+   "sl": 54
+  },
+  {
+   "label": "Kaliningrad Stadyumu",
+   "aliases": [
+    "Rostec Arena"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q4439098",
+   "sl": 54
+  },
+  {
+   "label": "Samara Stadı",
+   "aliases": [
+    "Samara Arena"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q4439099",
+   "sl": 54
+  },
+  {
+   "label": "Juventus Stadium",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q62149",
+   "sl": 54
+  },
+  {
+   "label": "Selhurst Park",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q1066373",
+   "sl": 53
+  },
+  {
+   "label": "Estádio Couto Pereira",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "Q1327235",
+   "sl": 53
+  },
+  {
+   "label": "RheinEnergieStadion",
+   "aliases": [
+    "Müngersdorf Stadı",
+    "Müngersdorf Stadyumu",
+    "Müngersdorfer",
+    "Müngersdorfer Stadion",
+    "Rhein Energie Stadyumu",
+    "RheinEnergie Stadion"
+   ],
+   "year": 1923,
+   "approx": false,
+   "src": "Q151893",
+   "sl": 53
+  },
+  {
+   "label": "Moses Mabhida Stadyumu",
+   "aliases": [
+    "Moses Mabhida Stadium"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q175289",
+   "sl": 53
+  },
+  {
+   "label": "Ulusal Stadyum",
+   "aliases": [
+    "Varşova Ulusal Stadyumu"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q179693",
+   "sl": 53
+  },
+  {
+   "label": "Mané Garrincha Brezilya Ulusal Stadyumu",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q336088",
+   "sl": 53
+  },
+  {
+   "label": "Volgograd Arena",
+   "aliases": [
+    "Volgograd futbol stadı"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q4366184",
+   "sl": 53
+  },
+  {
+   "label": "BC Place Stadyumu",
+   "aliases": [
+    "BC Place"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q612227",
+   "sl": 53
+  },
+  {
+   "label": "Halife Stadyumu",
+   "aliases": [
+    "Khalifa International Stadium"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q772988",
+   "sl": 53
+  },
+  {
+   "label": "Parken Stadyumu",
+   "aliases": [
+    "Parken Stadium"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q33003",
+   "sl": 53
+  },
+  {
+   "label": "MetLife Stadyumu",
+   "aliases": [
+    "MetLife Stadium"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q10862290",
+   "sl": 52
+  },
+  {
+   "label": "Ellis Park Stadyumu",
+   "aliases": [
+    "Ellis Park Stadium"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "Q182081",
+   "sl": 52
+  },
+  {
+   "label": "Ernst Happel Stadyumu",
+   "aliases": [
+    "Ernst Happel Stadion",
+    "Ernst Happel Stadı",
+    "Prater Stadyumu",
+    "Praterstadion"
+   ],
+   "year": 1931,
+   "approx": false,
+   "src": "Q185741",
+   "sl": 52
+  },
+  {
+   "label": "SoFi Stadyumu",
+   "aliases": [
+    "SoFi Stadium"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19520501",
+   "sl": 52
+  },
+  {
+   "label": "Millennium Stadyumu",
+   "aliases": [
+    "Milenyum Stadyumu",
+    "Millennium Stadı",
+    "Millennium Stadium"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q204496",
+   "sl": 52
+  },
+  {
+   "label": "Free State Stadyumu",
+   "aliases": [
+    "Free State Stadium"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q181439",
+   "sl": 51
+  },
+  {
+   "label": "Castelão",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q958185",
+   "sl": 51
+  },
+  {
+   "label": "Loftus Versfeld Stadyumu",
+   "aliases": [
+    "Loftus Versfeld Stadium"
+   ],
+   "year": 1906,
+   "approx": false,
+   "src": "Q181398",
+   "sl": 50
+  },
+  {
+   "label": "PGE Arena Gdańsk",
+   "aliases": [
+    "Gdańsk Arena"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q182385",
+   "sl": 50
+  },
+  {
+   "label": "Peter Mokaba Stadyumu",
+   "aliases": [
+    "Peter Mokaba Stadium"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q187042",
+   "sl": 50
+  },
+  {
+   "label": "Estadio Ramón Sánchez Pizjuán",
+   "aliases": [
+    "Ramon Sanchez Pizjuan"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q275429",
+   "sl": 50
+  },
+  {
+   "label": "St Mary's Stadyumu",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q567339",
+   "sl": 50
+  },
+  {
+   "label": "Stadyum 974",
+   "aliases": [
+    "Stadium 974"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q1134439",
+   "sl": 49
+  },
+  {
+   "label": "Nelson Mandela Bay Stadyumu",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q181445",
+   "sl": 49
+  },
+  {
+   "label": "St. Jakob-Park",
+   "aliases": [
+    "St. Jakob Stadium",
+    "St. Jakob-Park Stadyumu"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q190010",
+   "sl": 49
+  },
+  {
+   "label": "Estadio Mestalla",
+   "aliases": [
+    "Mestalla",
+    "Mestalla Stadı",
+    "Mestalla Stadyumu",
+    "Mestalla Stadium"
+   ],
+   "year": 1923,
+   "approx": false,
+   "src": "Q202762",
+   "sl": 49
+  },
+  {
+   "label": "Zentralstadion",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q210466",
+   "sl": 49
+  },
+  {
+   "label": "Nijniy Novgorod Stadı",
+   "aliases": [
+    "Nizhny Novgorod Stadium"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q4439075",
+   "sl": 49
+  },
+  {
+   "label": "Estádio da Luz",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q7875112",
+   "sl": 49
+  },
+  {
+   "label": "OL Arena",
+   "aliases": [
+    "Parc Olympique Lyonnais"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q8507",
+   "sl": 49
+  },
+  {
+   "label": "Eğitim Şehri Stadyumu",
+   "aliases": [
+    "Education City Stadium"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q1048774",
+   "sl": 48
+  },
+  {
+   "label": "El-Beyt Stadyumu",
+   "aliases": [
+    "Al Bayt Stadium"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q1050220",
+   "sl": 48
+  },
+  {
+   "label": "Estádio Beira-Rio",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q1050224",
+   "sl": 48
+  },
+  {
+   "label": "Mbombela Stadyumu",
+   "aliases": [
+    "Mbombela Stadium",
+    "Mbombela Stadı"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q187087",
+   "sl": 48
+  },
+  {
+   "label": "Royal Bafokeng Stadyumu",
+   "aliases": [
+    "Royal Bafokeng Stadium"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q189337",
+   "sl": 48
+  },
+  {
+   "label": "Celtic Park",
+   "aliases": [],
+   "year": 1892,
+   "approx": false,
+   "src": "Q216037",
+   "sl": 48
+  },
+  {
+   "label": "Melbourne Cricket Ground",
+   "aliases": [],
+   "year": 1853,
+   "approx": false,
+   "src": "Q330136",
+   "sl": 48
+  },
+  {
+   "label": "Gillette Stadyumu",
+   "aliases": [
+    "Gillette Stadium"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q373355",
+   "sl": 48
+  },
+  {
+   "label": "Molineux Stadium",
+   "aliases": [],
+   "year": 1889,
+   "approx": false,
+   "src": "Q380823",
+   "sl": 48
+  },
+  {
+   "label": "Ahmed bin Ali Stadyumu",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q401643",
+   "sl": 48
+  },
+  {
+   "label": "Arena Amazônia",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q641527",
+   "sl": 48
+  },
+  {
+   "label": "Merkur Spielarena",
+   "aliases": [
+    "Esprit Arena",
+    "Merkur Spiel-Arena"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q155351",
+   "sl": 47
+  },
+  {
+   "label": "Donbas Arena",
+   "aliases": [
+    "Donbass arena"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q180479",
+   "sl": 47
+  },
+  {
+   "label": "Poznań Şehir Stadyumu",
+   "aliases": [
+    "Enea Stadion"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q188699",
+   "sl": 47
+  },
+  {
+   "label": "Tottenham Hotspur Stadyumu",
+   "aliases": [
+    "Tottenham Hotspur Stadium"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q55074091",
+   "sl": 47
+  },
+  {
+   "label": "The Hawthorns",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "Q31678",
+   "sl": 47
+  },
+  {
+   "label": "Stadion Wankdorf",
+   "aliases": [
+    "Wankdorf",
+    "Wankdorf-Stadion"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q194479",
+   "sl": 46
+  },
+  {
+   "label": "Şükrü Saracoğlu Stadyumu",
+   "aliases": [
+    "Fenerbahçe Stadı",
+    "Fenerbahçe Stadyumu",
+    "Fenerbahçe Şükrü Saracoğlu",
+    "Şükrü Saracoğlu Stadı",
+    "Şükrü Saracoğlu Stadium"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "Q222865",
+   "sl": 46
+  },
+  {
+   "label": "Aviva Stadyumu",
+   "aliases": [
+    "Aviva Stadium"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q244402",
+   "sl": 46
+  },
+  {
+   "label": "Stadion Feĳenoord",
+   "aliases": [
+    "De Kuip Stadı",
+    "Feĳenoord stadion",
+    "Feĳenoord Stadium",
+    "Feyenoord Stadion",
+    "De Kuip"
+   ],
+   "year": 1937,
+   "approx": false,
+   "src": "Q330298",
+   "sl": 46
+  },
+  {
+   "label": "Kızılyıldız Stadı",
+   "aliases": [
+    "Kızılyıldız Stadyumu",
+    "Marakana",
+    "Rajko Mitić Stadyumu",
+    "Stadion Crvena zvezda",
+    "Stadion Marakana",
+    "Stadion Rajko Mitić",
+    "Rajko Mitić Stadium"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q478000",
+   "sl": 46
+  },
+  {
+   "label": "Estadio Centenario",
+   "aliases": [
+    "Yüzüncü Yıl Stadyumu"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q498245",
+   "sl": 46
+  },
+  {
+   "label": "Britannia Stadium",
+   "aliases": [
+    "The Britannia Stadium"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q500922",
+   "sl": 46
+  },
+  {
+   "label": "Arrowhead Stadyumu",
+   "aliases": [
+    "Arrowhead Stadium"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q544553",
+   "sl": 46
+  },
+  {
+   "label": "Lumen Field",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q612736",
+   "sl": 46
+  },
+  {
+   "label": "Itaipava Arena Fonte Nova",
+   "aliases": [
+    "Arena Fonte Nova"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q6499360",
+   "sl": 46
+  },
+  {
+   "label": "Stadion Maksimir",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "Q723603",
+   "sl": 46
+  },
+  {
+   "label": "BMO Field",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q796351",
+   "sl": 46
+  },
+  {
+   "label": "Hard Rock Stadyumu",
+   "aliases": [
+    "Hard Rock Stadium"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q864339",
+   "sl": 46
+  },
+  {
+   "label": "NRG Stadyumu",
+   "aliases": [
+    "Reliant Stadium"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1058864",
+   "sl": 45
+  },
+  {
+   "label": "Wrocław Şehir Stadyumu",
+   "aliases": [
+    "Stadion Miejski",
+    "Tarczyński Arena Wrocław"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q188706",
+   "sl": 45
+  },
+  {
+   "label": "Arsenal Stadyumu",
+   "aliases": [
+    "Arsenal Stadium"
+   ],
+   "year": 1913,
+   "approx": false,
+   "src": "Q205309",
+   "sl": 45
+  },
+  {
+   "label": "Craven Cottage",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "Q318043",
+   "sl": 45
+  },
+  {
+   "label": "Es-Sümame Stadyumu",
+   "aliases": [
+    "Al Thumama Stadium"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39049425",
+   "sl": 45
+  },
+  {
+   "label": "Arena da Baixada",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q606803",
+   "sl": 45
+  },
+  {
+   "label": "Arena Pantanal",
+   "aliases": [
+    "Arena Pantaloneta"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q641448",
+   "sl": 45
+  },
+  {
+   "label": "Mercedes-Benz Stadyumu",
+   "aliases": [
+    "Mercedes-Benz Stadium"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q7007552",
+   "sl": 45
+  },
+  {
+   "label": "Astana Arena",
+   "aliases": [
+    "Astana Stadyumu"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q746559",
+   "sl": 45
+  },
+  {
+   "label": "Stade Félix-Bollaert",
+   "aliases": [
+    "Stade Bollaert-Delelis"
+   ],
+   "year": 1933,
+   "approx": false,
+   "src": "Q854122",
+   "sl": 45
+  },
+  {
+   "label": "Cardiff City Stadium",
+   "aliases": [
+    "Cardiff Şehir Stadyumu"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q867902",
+   "sl": 45
+  },
+  {
+   "label": "Allianz Riviera",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q127372",
+   "sl": 44
+  },
+  {
+   "label": "Arena das Dunas",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q1343986",
+   "sl": 44
+  },
+  {
+   "label": "Arena Cidade da Copa",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q1362211",
+   "sl": 44
+  },
+  {
+   "label": "HDI-Arena",
+   "aliases": [
+    "AWD Arena",
+    "Niedersachsenstadion"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "Q152633",
+   "sl": 44
+  },
+  {
+   "label": "Letzigrund Stadion",
+   "aliases": [
+    "Letzigrund",
+    "Letzigrund Stadyumu"
+   ],
+   "year": 1925,
+   "approx": false,
+   "src": "Q207623",
+   "sl": 44
+  },
+  {
+   "label": "Karaiskakis Stadyumu",
+   "aliases": [
+    "Karaiskakis Stadium"
+   ],
+   "year": 1896,
+   "approx": false,
+   "src": "Q213508",
+   "sl": 44
+  },
+  {
+   "label": "Arena Lviv",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q215399",
+   "sl": 44
+  },
+  {
+   "label": "Atatürk Olimpiyat Stadyumu",
+   "aliases": [
+    "Olimpiyat Stadyumu",
+    "Atatürk Olympic Stadium"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q221122",
+   "sl": 44
+  },
+  {
+   "label": "Estádio do Dragão",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q271454",
+   "sl": 44
+  },
+  {
+   "label": "Stadio Luigi Ferraris",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "Q271568",
+   "sl": 44
+  },
+  {
+   "label": "Estadio Antonio Vespucio Liberti",
+   "aliases": [
+    "El Monumental",
+    "River Plate Stadyumu"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "Q276354",
+   "sl": 44
+  },
+  {
+   "label": "Elland Road",
+   "aliases": [],
+   "year": 1897,
+   "approx": false,
+   "src": "Q619505",
+   "sl": 44
+  },
+  {
+   "label": "Turf Moor",
+   "aliases": [],
+   "year": 1883,
+   "approx": false,
+   "src": "Q683112",
+   "sl": 44
+  },
+  {
+   "label": "Renzo Barbera Stadyumu",
+   "aliases": [
+    "Stadio Renzo Barbera"
+   ],
+   "year": 1932,
+   "approx": false,
+   "src": "Q28500",
+   "sl": 44
+  },
+  {
+   "label": "Nissan Stadyumu",
+   "aliases": [
+    "International Stadium Yokohama"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q116601",
+   "sl": 43
+  },
+  {
+   "label": "Stadion Nürnberg",
+   "aliases": [
+    "EasyCredit-Stadion",
+    "Frankenstadion",
+    "Max-Morlock-Stadion"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "Q152599",
+   "sl": 43
+  },
+  {
+   "label": "Stadio Artemio Franchi",
+   "aliases": [],
+   "year": 1931,
+   "approx": false,
+   "src": "Q270474",
+   "sl": 43
+  },
+  {
+   "label": "II. Louis Stadı",
+   "aliases": [
+    "Stade Louis II"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q318851",
+   "sl": 43
+  },
+  {
+   "label": "Helsinki Olimpiyat Stadyumu",
+   "aliases": [
+    "Helsingfors Stadium",
+    "Helsinki Olympic Stadium"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "Q332219",
+   "sl": 43
+  },
+  {
+   "label": "Liberty Stadium, Swansea",
+   "aliases": [
+    "Liberty Stadium"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q580480",
+   "sl": 43
+  },
+  {
+   "label": "Stadium Municipal",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q738044",
+   "sl": 43
+  },
+  {
+   "label": "Levi's Stadyumu",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q7419343",
+   "sl": 43
+  },
+  {
+   "label": "Metalist Oblast Spor Kompleksi",
+   "aliases": [
+    "Metalist Stadium",
+    "Metalist Stadyumu"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q3585",
+   "sl": 43
+  },
+  {
+   "label": "Carrow Road",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "Q123017",
+   "sl": 42
+  },
+  {
+   "label": "Volkswagen Arena",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q155603",
+   "sl": 42
+  },
+  {
+   "label": "San Mamés Stadyumu",
+   "aliases": [
+    "San Mamés Stadium"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q182864",
+   "sl": 42
+  },
+  {
+   "label": "A. Le Coq Arena",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q278923",
+   "sl": 42
+  },
+  {
+   "label": "Sevilla Olimpiyat Stadyumu",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q368737",
+   "sl": 42
+  },
+  {
+   "label": "Falmer Stadium",
+   "aliases": [
+    "Brighton Community Stadium"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q619409",
+   "sl": 42
+  },
+  {
+   "label": "Hillsborough Stadyumu",
+   "aliases": [
+    "Hillsborough Stadium"
+   ],
+   "year": 1899,
+   "approx": false,
+   "src": "Q642557",
+   "sl": 42
+  },
+  {
+   "label": "Azadi Stadyumu",
+   "aliases": [
+    "Aryamehr Stadium",
+    "Aryamehr Stadyumu",
+    "Azadi Stadium",
+    "Azadi Stadı"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q653535",
+   "sl": 42
+  },
+  {
+   "label": "Chivas Stadyumu",
+   "aliases": [
+    "Estadio Akron"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q666183",
+   "sl": 42
+  },
+  {
+   "label": "Seramik Stadyumu",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q741157",
+   "sl": 42
+  },
+  {
+   "label": "Stade Olympique Yves-du-Manoir",
+   "aliases": [
+    "Stade de colombes",
+    "Stade du Matin",
+    "Stade Lucien choine"
+   ],
+   "year": 1907,
+   "approx": false,
+   "src": "Q754502",
+   "sl": 42
+  },
+  {
+   "label": "Friends Arena",
+   "aliases": [
+    "Strawberry Arena"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q1138684",
+   "sl": 41
+  },
+  {
+   "label": "Weserstadion",
+   "aliases": [
+    "Weser Stadion"
+   ],
+   "year": 1947,
+   "approx": false,
+   "src": "Q154475",
+   "sl": 41
+  },
+  {
+   "label": "BayArena",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "Q156630",
+   "sl": 41
+  },
+  {
+   "label": "Red Bull Arena",
+   "aliases": [
+    "Wals Siezenheim Stadyumu"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q206135",
+   "sl": 41
+  },
+  {
+   "label": "Ibrox Stadyumu",
+   "aliases": [
+    "Ibrox Park",
+    "Ibrox Stadium"
+   ],
+   "year": 1899,
+   "approx": false,
+   "src": "Q208709",
+   "sl": 41
+  },
+  {
+   "label": "El-Vakrah Stadyumu",
+   "aliases": [
+    "Al Janoub Stadium"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q285531",
+   "sl": 41
+  },
+  {
+   "label": "BBVA Stadyumu",
+   "aliases": [
+    "Estadio Monterrey"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q3058827",
+   "sl": 41
+  },
+  {
+   "label": "City Ground",
+   "aliases": [],
+   "year": 1898,
+   "approx": false,
+   "src": "Q593446",
+   "sl": 41
+  },
+  {
+   "label": "Dean Court",
+   "aliases": [],
+   "year": 1910,
+   "approx": false,
+   "src": "Q619094",
+   "sl": 41
+  },
+  {
+   "label": "Kral Baudouin Stadyumu",
+   "aliases": [
+    "King Baudouin Stadium"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q622671",
+   "sl": 41
+  },
+  {
+   "label": "Stockholm Olimpiyat Stadyumu",
+   "aliases": [
+    "Stockholm Olympic Stadium"
+   ],
+   "year": 1912,
+   "approx": false,
+   "src": "Q727078",
+   "sl": 41
+  },
+  {
+   "label": "Bramall Lane",
+   "aliases": [],
+   "year": 1855,
+   "approx": false,
+   "src": "Q897533",
+   "sl": 41
+  },
+  {
+   "label": "Toše Proeski Arena",
+   "aliases": [],
+   "year": 1947,
+   "approx": false,
+   "src": "Q1164804",
+   "sl": 40
+  },
+  {
+   "label": "Twickenham Stadyumu",
+   "aliases": [
+    "Twickenham Stadium"
+   ],
+   "year": 1909,
+   "approx": false,
+   "src": "Q209725",
+   "sl": 40
+  },
+  {
+   "label": "Stade de Genève",
+   "aliases": [
+    "Stade de Geneve",
+    "Stade de Géneve"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q215295",
+   "sl": 40
+  },
+  {
+   "label": "Portman Road",
+   "aliases": [],
+   "year": 1884,
+   "approx": false,
+   "src": "Q619558",
+   "sl": 40
+  },
+  {
+   "label": "United Center",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q639975",
+   "sl": 40
+  },
+  {
+   "label": "Stadion Poljud",
+   "aliases": [
+    "Poljud Stadyumu"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q841384",
+   "sl": 40
+  },
+  {
+   "label": "Stade de la Beaujoire",
+   "aliases": [
+    "La Beaujoire"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q1053455",
+   "sl": 39
+  },
+  {
+   "label": "Soldier Field",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q1132413",
+   "sl": 39
+  },
+  {
+   "label": "Estadio Benito Villamarín",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "Q126844",
+   "sl": 39
+  },
+  {
+   "label": "Hypo-Arena",
+   "aliases": [
+    "Wörthersee Stadion"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q216167",
+   "sl": 39
+  },
+  {
+   "label": "Ewood Park",
+   "aliases": [],
+   "year": 1882,
+   "approx": false,
+   "src": "Q245085",
+   "sl": 39
+  },
+  {
+   "label": "José Alvalade Stadyumu",
+   "aliases": [
+    "Estádio José Alvalade"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q287359",
+   "sl": 39
+  },
+  {
+   "label": "Stadio San Nicola",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q328698",
+   "sl": 39
+  },
+  {
+   "label": "Boleyn Ground",
+   "aliases": [],
+   "year": 1904,
+   "approx": false,
+   "src": "Q330731",
+   "sl": 39
+  },
+  {
+   "label": "Puskás Arena",
+   "aliases": [
+    "Puskás Aréna"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q39069592",
+   "sl": 39
+  },
+  {
+   "label": "La Bombonera",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q499855",
+   "sl": 39
+  },
+  {
+   "label": "Stadio Renato Dall'Ara",
+   "aliases": [
+    "Stadio Littoriale"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "Q757182",
+   "sl": 39
+  },
+  {
+   "label": "Stadio Atleti Azzurri d'Italia",
+   "aliases": [],
+   "year": 1928,
+   "approx": false,
+   "src": "Q780526",
+   "sl": 39
+  },
+  {
+   "label": "Riverside Stadium",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q822886",
+   "sl": 39
+  },
+  {
+   "label": "Vicarage Road",
+   "aliases": [],
+   "year": 1922,
+   "approx": false,
+   "src": "Q10626",
+   "sl": 39
+  },
+  {
+   "label": "Jan Breydel Stadyumu",
+   "aliases": [
+    "Jan Breydel Stadium",
+    "Jan Breydelstadion"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q1070150",
+   "sl": 38
+  },
+  {
+   "label": "Tevfik Behramov Stadyumu",
+   "aliases": [
+    "Tofig Bahramov Stadium",
+    "Tofig Bahramov Stadyumu",
+    "Tofig Bakhramov Stadium",
+    "Tofik Bahramov Stadium",
+    "Tofik Bakhramov Stadium",
+    "Tofik Bakhramov Stadyumu",
+    "Tofiq Bahramov Stadium"
+   ],
+   "year": 1951,
+   "approx": false,
+   "src": "Q1138958",
+   "sl": 38
+  },
+  {
+   "label": "Beşiktaş Stadyumu",
+   "aliases": [
+    "İnönü",
+    "Beşiktaş Arena",
+    "Beşiktaş Arena Stadı",
+    "Beşiktaş stadyum",
+    "Beşiktaş Vodafone Arena",
+    "BJK Arena",
+    "BJK Arena Stadı",
+    "BJK Stadı",
+    "BJK Vodafone Arena",
+    "İnönü Stadı",
+    "Vodafone Arena",
+    "Vodafone Park",
+    "Beşiktaş Stadium"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q14914703",
+   "sl": 38
+  },
+  {
+   "label": "Fritz Walter Stadyumu",
+   "aliases": [
+    "Fritz Walter Stadion",
+    "Fritz Walter Stadium"
+   ],
+   "year": 1920,
+   "approx": false,
+   "src": "Q154298",
+   "sl": 38
+  },
+  {
+   "label": "Tivoli-Neu",
+   "aliases": [
+    "Tivoli Stadion Tirol"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q204484",
+   "sl": 38
+  },
+  {
+   "label": "Reebok Stadium",
+   "aliases": [
+    "Reebok Stadyumu",
+    "Toughsheet Community Stadium"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q242772",
+   "sl": 38
+  },
+  {
+   "label": "Boris Paiçadze Dinamo Arena",
+   "aliases": [
+    "Dinamo Arena"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q290801",
+   "sl": 38
+  },
+  {
+   "label": "Croke Park",
+   "aliases": [],
+   "year": 1884,
+   "approx": false,
+   "src": "Q478225",
+   "sl": 38
+  },
+  {
+   "label": "Philips Stadion",
+   "aliases": [
+    "Philips Stadı",
+    "Philips Stadyumu"
+   ],
+   "year": 1913,
+   "approx": false,
+   "src": "Q500972",
+   "sl": 38
+  },
+  {
+   "label": "The O2 Arena",
+   "aliases": [
+    "O2 Arena"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q5364202",
+   "sl": 38
+  },
+  {
+   "label": "KCOM Stadyumu",
+   "aliases": [
+    "MKM Stadium"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q630160",
+   "sl": 38
+  },
+  {
+   "label": "Stadio Friuli",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q640031",
+   "sl": 38
+  },
+  {
+   "label": "Hrazdan Stadyumu",
+   "aliases": [
+    "Hrazdan Stadium"
+   ],
+   "year": 1970,
+   "approx": false,
+   "src": "Q683493",
+   "sl": 38
+  },
+  {
+   "label": "Borussia-Park",
+   "aliases": [
+    "ista-Borussia-Park"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q154074",
+   "sl": 37
+  },
+  {
+   "label": "Lotto Park",
+   "aliases": [],
+   "year": 1918,
+   "approx": false,
+   "src": "Q262326",
+   "sl": 37
+  },
+  {
+   "label": "Stage Front Stadium",
+   "aliases": [
+    "RCDE Stadium"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q473223",
+   "sl": 37
+  },
+  {
+   "label": "Saitama Stadyumu",
+   "aliases": [
+    "Saitama Stadium 2002",
+    "Saitama Stadyumu 2002"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q482446",
+   "sl": 37
+  },
+  {
+   "label": "Amsterdam Olimpiyat Stadyumu",
+   "aliases": [
+    "Olympic Stadium",
+    "Olympisch Stadion"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "Q503319",
+   "sl": 37
+  },
+  {
+   "label": "Şili Ulusal Stadyumu",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "Q594994",
+   "sl": 37
+  },
+  {
+   "label": "Stade de la Mosson",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q815833",
+   "sl": 37
+  },
+  {
+   "label": "Ricoh Arena",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q842077",
+   "sl": 37
+  },
+  {
+   "label": "Los Angeles Memorial Coliseum",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q849784",
+   "sl": 37
+  },
+  {
+   "label": "Estadio Anoeta",
+   "aliases": [
+    "Anoeta Stadium"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q917845",
+   "sl": 37
+  },
+  {
+   "label": "João Havelange Stadyumu",
+   "aliases": [
+    "Estádio Nilton Santos"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q17489",
+   "sl": 37
+  },
+  {
+   "label": "Windsor Park",
+   "aliases": [],
+   "year": 1905,
+   "approx": false,
+   "src": "Q1049601",
+   "sl": 36
+  },
+  {
+   "label": "Rhein-Neckar-Arena",
+   "aliases": [
+    "SNP Arena"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q129870",
+   "sl": 36
+  },
+  {
+   "label": "WWK Arena",
+   "aliases": [
+    "SGL arena"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q167418",
+   "sl": 36
+  },
+  {
+   "label": "Ferencváros Stadyumu",
+   "aliases": [
+    "Groupama Arena"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17394000",
+   "sl": 36
+  },
+  {
+   "label": "San Mamés Stadyumu",
+   "aliases": [
+    "Estadio San Mames",
+    "Estadio San Mamés",
+    "San Mames",
+    "San Mamés Stadium"
+   ],
+   "year": 1913,
+   "approx": false,
+   "src": "Q244592",
+   "sl": 36
+  },
+  {
+   "label": "Eden Park",
+   "aliases": [],
+   "year": 1903,
+   "approx": false,
+   "src": "Q312411",
+   "sl": 36
+  },
+  {
+   "label": "Rogers Centre",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q76318",
+   "sl": 36
+  },
+  {
+   "label": "Estadio Gran Parque Central",
+   "aliases": [],
+   "year": 1947,
+   "approx": false,
+   "src": "Q786149",
+   "sl": 36
+  },
+  {
+   "label": "Estadio Riazor",
+   "aliases": [],
+   "year": 1944,
+   "approx": false,
+   "src": "Q22130",
+   "sl": 36
+  },
+  {
+   "label": "Dinamo Stadyumu",
+   "aliases": [
+    "Dinamo Stadium"
+   ],
+   "year": 1934,
+   "approx": false,
+   "src": "Q1130487",
+   "sl": 35
+  },
+  {
+   "label": "Podgorica Şehir Stadyumu",
+   "aliases": [
+    "Podgorica City Stadium"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q1166175",
+   "sl": 35
+  },
+  {
+   "label": "Balaidos Stadı",
+   "aliases": [
+    "Balaidos Stadium",
+    "Abanca Balaídos Stadium"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "Q1326578",
+   "sl": 35
+  },
+  {
+   "label": "Laugardalsvöllur",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q151212",
+   "sl": 35
+  },
+  {
+   "label": "Cairo International Stadium",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q158985",
+   "sl": 35
+  },
+  {
+   "label": "The Oval",
+   "aliases": [],
+   "year": 1892,
+   "approx": false,
+   "src": "Q176401",
+   "sl": 35
+  },
+  {
+   "label": "Pride Park Stadyumu",
+   "aliases": [
+    "Pride Park Stadium"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q201612",
+   "sl": 35
+  },
+  {
+   "label": "Daegu Stadyumu",
+   "aliases": [
+    "Daegu Stadium"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q482441",
+   "sl": 35
+  },
+  {
+   "label": "DW Stadium",
+   "aliases": [
+    "Brick Community Stadium"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q494388",
+   "sl": 35
+  },
+  {
+   "label": "Rheinpark Stadion",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q597004",
+   "sl": 35
+  },
+  {
+   "label": "Estadio La Rosaleda",
+   "aliases": [
+    "La Rosaleda Stadium"
+   ],
+   "year": 1941,
+   "approx": false,
+   "src": "Q695879",
+   "sl": 35
+  },
+  {
+   "label": "Estadio Reyno de Navarra",
+   "aliases": [
+    "Sadar",
+    "El Sadar",
+    "El Sadar Stadium"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "Q735783",
+   "sl": 35
+  },
+  {
+   "label": "Yuva Bharati Krirangan",
+   "aliases": [
+    "Salt Lake Stadium"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q787124",
+   "sl": 35
+  },
+  {
+   "label": "Ullevi Stadyumu",
+   "aliases": [
+    "Nya Ullevi",
+    "Ullevi",
+    "Ullevi Stadı"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q824352",
+   "sl": 35
+  },
+  {
+   "label": "Estadio Multiusos de San Lázaro",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q84019",
+   "sl": 35
+  },
+  {
+   "label": "Estadio José Zorrilla",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q151816",
+   "sl": 34
+  },
+  {
+   "label": "Narendra Modi Stadyumu",
+   "aliases": [
+    "Narendra Modi Stadium"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q3531421",
+   "sl": 34
+  },
+  {
+   "label": "Giants Stadyumu",
+   "aliases": [
+    "Giants Stadium"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q375365",
+   "sl": 34
+  },
+  {
+   "label": "Stade Chaban-Delmas",
+   "aliases": [
+    "Parc Lescure"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "Q386547",
+   "sl": 34
+  },
+  {
+   "label": "Vélodrome de Vincennes",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "Q420494",
+   "sl": 34
+  },
+  {
+   "label": "Nagai Stadyumu",
+   "aliases": [
+    "Yanmar Stadium Nagai"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q494832",
+   "sl": 34
+  },
+  {
+   "label": "Stadio Ennio Tardini",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q610546",
+   "sl": 34
+  },
+  {
+   "label": "Alfredo di Stéfano Stadyumu",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q645670",
+   "sl": 34
+  },
+  {
+   "label": "Stadio Marcantonio Bentegodi",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q737093",
+   "sl": 34
+  },
+  {
+   "label": "Caesars Superdome",
+   "aliases": [
+    "Mercedes-Benz Superdome"
+   ],
+   "year": 1975,
+   "approx": true,
+   "src": "Q756452",
+   "sl": 34
+  },
+  {
+   "label": "St Andrew's",
+   "aliases": [],
+   "year": 1906,
+   "approx": false,
+   "src": "Q819179",
+   "sl": 34
+  },
+  {
+   "label": "Morumbi Stadyumu",
+   "aliases": [
+    "Estádio do Morumbi"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q821761",
+   "sl": 34
+  },
+  {
+   "label": "Estádio Municipal de Braga",
+   "aliases": [
+    "Estádio AXA"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q849239",
+   "sl": 34
+  },
+  {
+   "label": "Asim Ferhatović Hase Stadyumu",
+   "aliases": [
+    "Koşevo Stadyumu"
+   ],
+   "year": 1947,
+   "approx": false,
+   "src": "Q903860",
+   "sl": 34
+  },
+  {
+   "label": "Coliseum Alfonso Pérez",
+   "aliases": [
+    "Coliseum Alfonso Perez",
+    "Estadio Coliseum"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q929109",
+   "sl": 34
+  },
+  {
+   "label": "Stade de la Route de Lorient",
+   "aliases": [
+    "Roazhon Park"
+   ],
+   "year": 1912,
+   "approx": false,
+   "src": "Q1121760",
+   "sl": 33
+  },
+  {
+   "label": "Partizan Stadyumu",
+   "aliases": [
+    "Stadion JNA",
+    "Stadion Partizan",
+    "Partizan Stadium"
+   ],
+   "year": 1951,
+   "approx": false,
+   "src": "Q1123407",
+   "sl": 33
+  },
+  {
+   "label": "Vasil Levski Ulusal Stadyumu",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q1327903",
+   "sl": 33
+  },
+  {
+   "label": "Ta' Qali Ulusal Stadyumu",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q1354010",
+   "sl": 33
+  },
+  {
+   "label": "Hanrapetakan Stadyumu",
+   "aliases": [
+    "Republican Stadium"
+   ],
+   "year": 1935,
+   "approx": false,
+   "src": "Q1459459",
+   "sl": 33
+  },
+  {
+   "label": "Seul Dünya Kupası Stadyumu",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q175477",
+   "sl": 33
+  },
+  {
+   "label": "Zimbru Stadı",
+   "aliases": [
+    "Zimbru Stadium"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q239295",
+   "sl": 33
+  },
+  {
+   "label": "ONO Estadi",
+   "aliases": [
+    "Son Moix"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q276163",
+   "sl": 33
+  },
+  {
+   "label": "Borisov Arena",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q4439085",
+   "sl": 33
+  },
+  {
+   "label": "Brentford Topluluk Stadyumu",
+   "aliases": [
+    "Brentford Community Stadium"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q4961609",
+   "sl": 33
+  },
+  {
+   "label": "Yeni GSP Stadyumu",
+   "aliases": [
+    "GSP Stadium"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q592491",
+   "sl": 33
+  },
+  {
+   "label": "İşçi Stadyumu",
+   "aliases": [
+    "Workers Stadium"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q627250",
+   "sl": 33
+  },
+  {
+   "label": "De Grolsch Veste",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q727389",
+   "sl": 33
+  },
+  {
+   "label": "Tórsvøllur",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q845610",
+   "sl": 33
+  },
+  {
+   "label": "Maine Road",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q865093",
+   "sl": 33
+  },
+  {
+   "label": "White City Stadyumu",
+   "aliases": [
+    "White City Stadium"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "Q876286",
+   "sl": 33
+  },
+  {
+   "label": "The New Den Stadyumu",
+   "aliases": [
+    "The Den"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q908481",
+   "sl": 33
+  },
+  {
+   "label": "Madejski Stadium",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q31656",
+   "sl": 33
+  },
+  {
+   "label": "Eden Arena",
+   "aliases": [
+    "Fortuna Arena"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q64858",
+   "sl": 33
+  },
+  {
+   "label": "Olympisch Stadion Antwerp",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "Q1057087",
+   "sl": 32
+  },
+  {
+   "label": "Estádio D. Afonso Henriques",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q1057274",
+   "sl": 32
+  },
+  {
+   "label": "Mario Alberto Kempes Stadyumu",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q1062157",
+   "sl": 32
+  },
+  {
+   "label": "GelreDome",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1067235",
+   "sl": 32
+  },
+  {
+   "label": "Gelora Bung Karno Stadyumu",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q1068044",
+   "sl": 32
+  },
+  {
+   "label": "Stadium MK",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1144973",
+   "sl": 32
+  },
+  {
+   "label": "Arena Kombëtare",
+   "aliases": [
+    "Air Albania Stadium"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q24895377",
+   "sl": 32
+  },
+  {
+   "label": "Kashima Soccer Stadyumu",
+   "aliases": [
+    "Kashima Soccer Stadium"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q494769",
+   "sl": 32
+  },
+  {
+   "label": "Jeonju Dünya Kupası Stadyumu",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q562072",
+   "sl": 32
+  },
+  {
+   "label": "Mini Estadi",
+   "aliases": [
+    "Miniestadi"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q725581",
+   "sl": 32
+  },
+  {
+   "label": "Stadio Olimpico",
+   "aliases": [
+    "San Marino Stadium"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q728131",
+   "sl": 32
+  },
+  {
+   "label": "El Molinón-Enrique Castro Quini",
+   "aliases": [],
+   "year": 1908,
+   "approx": false,
+   "src": "Q929315",
+   "sl": 32
+  },
+  {
+   "label": "Maurice Dufrasne Stadyumu",
+   "aliases": [
+    "Stade Maurice Dufrasne"
+   ],
+   "year": 1909,
+   "approx": false,
+   "src": "Q959934",
+   "sl": 32
+  },
+  {
+   "label": "Gran Canaria Stadium",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q991419",
+   "sl": 32
+  },
+  {
+   "label": "Lerkendal stadion",
+   "aliases": [],
+   "year": 1947,
+   "approx": false,
+   "src": "Q1132011",
+   "sl": 31
+  },
+  {
+   "label": "Pekin Ulusal Kapalı Stadyumu",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1139142",
+   "sl": 31
+  },
+  {
+   "label": "Cadillac Arena",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1321458",
+   "sl": 31
+  },
+  {
+   "label": "Allegiant Stadyumu",
+   "aliases": [
+    "Allegiant Stadium"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q27768421",
+   "sl": 31
+  },
+  {
+   "label": "AFAS Stadion",
+   "aliases": [
+    "AZ Stadion",
+    "Dirk Scheringa Stadion",
+    "DSB-Stadion"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q291590",
+   "sl": 31
+  },
+  {
+   "label": "Lanxess Arena",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q310525",
+   "sl": 31
+  },
+  {
+   "label": "Ruhrstadion",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "Q373769",
+   "sl": 31
+  },
+  {
+   "label": "Opel Arena",
+   "aliases": [
+    "Coface Arena",
+    "Mewa Arena"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q392494",
+   "sl": 31
+  },
+  {
+   "label": "Suwon Dünya Kupası Stadyumu",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q494761",
+   "sl": 31
+  },
+  {
+   "label": "Miyagi Stadyumu",
+   "aliases": [
+    "Q&A Stadium Miyagi"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q494773",
+   "sl": 31
+  },
+  {
+   "label": "Lokomotif Stadyumu",
+   "aliases": [
+    "Lokomotiv Stadyumu",
+    "Lokomotif Stadı",
+    "Lokomotiv Stadı",
+    "RZD Arena"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q595937",
+   "sl": 31
+  },
+  {
+   "label": "National Stadium, Bukit Jalil",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q635363",
+   "sl": 31
+  },
+  {
+   "label": "Pocitos Stadyumu",
+   "aliases": [
+    "Pocitos Stadium"
+   ],
+   "year": 1921,
+   "approx": false,
+   "src": "Q741103",
+   "sl": 31
+  },
+  {
+   "label": "State Farm Stadyumu",
+   "aliases": [
+    "State Farm Stadium"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q756433",
+   "sl": 31
+  },
+  {
+   "label": "Kral Fahd Stadyumu",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q763077",
+   "sl": 31
+  },
+  {
+   "label": "Bislett Stadion",
+   "aliases": [],
+   "year": 1922,
+   "approx": false,
+   "src": "Q866409",
+   "sl": 31
+  },
+  {
+   "label": "Josy Barthel Stadyumu",
+   "aliases": [
+    "Josy Barthel Stadı",
+    "Stade Josy Barthel"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "Q945298",
+   "sl": 31
+  },
+  {
+   "label": "Estadio Manuel Martínez Valero",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q953600",
+   "sl": 31
+  },
+  {
+   "label": "Olimpiyskiy",
+   "aliases": [
+    "Olympic Indoor Arena",
+    "Olympiysky Sports Complex"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q32960",
+   "sl": 31
+  },
+  {
+   "label": "Murrayfield Stadyumu",
+   "aliases": [
+    "Murrayfield Stadium"
+   ],
+   "year": 1925,
+   "approx": false,
+   "src": "Q1024926",
+   "sl": 30
+  },
+  {
+   "label": "Wrigley Field",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q1052807",
+   "sl": 30
+  },
+  {
+   "label": "Estadio Mediterráneo",
+   "aliases": [
+    "Mediterraneo Stadium"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1130617",
+   "sl": 30
+  },
+  {
+   "label": "Pittodrie Stadyumu",
+   "aliases": [
+    "Pittodrie Stadium"
+   ],
+   "year": 1899,
+   "approx": false,
+   "src": "Q1141259",
+   "sl": 30
+  },
+  {
+   "label": "Ford Field",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1142586",
+   "sl": 30
+  },
+  {
+   "label": "Mendizorrotza Stadyumu",
+   "aliases": [
+    "Mendizorrotza Stadium"
+   ],
+   "year": 1924,
+   "approx": false,
+   "src": "Q1369390",
+   "sl": 30
+  },
+  {
+   "label": "Skonto Stadium",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1474452",
+   "sl": 30
+  },
+  {
+   "label": "Dodger Stadyumu",
+   "aliases": [
+    "Dodger Stadium"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q247420",
+   "sl": 30
+  },
+  {
+   "label": "Tele2 Arena",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q2701834",
+   "sl": 30
+  },
+  {
+   "label": "Plenitude Arena",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q2860806",
+   "sl": 30
+  },
+  {
+   "label": "Teddy Stadium",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q391331",
+   "sl": 30
+  },
+  {
+   "label": "Ajinomoto Stadyumu",
+   "aliases": [
+    "Ajinomoto Stadium"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q412824",
+   "sl": 30
+  },
+  {
+   "label": "Niigata Stadyumu",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q494749",
+   "sl": 30
+  },
+  {
+   "label": "Stožice Stadium",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q543404",
+   "sl": 30
+  },
+  {
+   "label": "Estadio Nuevo Los Carmenes",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q574565",
+   "sl": 30
+  },
+  {
+   "label": "FedEx Field",
+   "aliases": [
+    "Northwest Stadium"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q583085",
+   "sl": 30
+  },
+  {
+   "label": "Kirklees Stadyumu",
+   "aliases": [
+    "Kirklees Stadium"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q619407",
+   "sl": 30
+  },
+  {
+   "label": "Suncorp Stadyumu",
+   "aliases": [
+    "Lang Park"
+   ],
+   "year": 1914,
+   "approx": false,
+   "src": "Q643328",
+   "sl": 30
+  },
+  {
+   "label": "Şanghay Stadyumu",
+   "aliases": [
+    "Shanghai Stadium"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q739528",
+   "sl": 30
+  },
+  {
+   "label": "Sports Illustrated Stadium",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q761682",
+   "sl": 30
+  },
+  {
+   "label": "Jawaharlal Nehru Stadyumu",
+   "aliases": [
+    "Jawaharlal Nehru Stadium"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q864849",
+   "sl": 30
+  },
+  {
+   "label": "Camp de Les Corts",
+   "aliases": [
+    "Les corts"
+   ],
+   "year": 1922,
+   "approx": false,
+   "src": "Q918580",
+   "sl": 30
+  },
+  {
+   "label": "Estadio José Rico Pérez",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q945070",
+   "sl": 30
+  },
+  {
+   "label": "Ljudski vrt Stadyumu",
+   "aliases": [
+    "Ljudski vrt"
+   ],
+   "year": 1952,
+   "approx": false,
+   "src": "Q975819",
+   "sl": 30
+  },
+  {
+   "label": "Vallecas Stadyumu",
+   "aliases": [
+    "Vallecas Futbol Sahası"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q983806",
+   "sl": 30
+  },
+  {
+   "label": "Fenway Park",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "Q49136",
+   "sl": 30
+  },
+  {
+   "label": "Toumba Stadyumu",
+   "aliases": [
+    "Toumba Stadium"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "Q1141292",
+   "sl": 29
+  },
+  {
+   "label": "Nissan Stadyumu",
+   "aliases": [
+    "Nissan Stadium"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1142992",
+   "sl": 29
+  },
+  {
+   "label": "Estádio Nacional",
+   "aliases": [],
+   "year": 1944,
+   "approx": false,
+   "src": "Q1327324",
+   "sl": 29
+  },
+  {
+   "label": "RFK Stadyumu",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "Q153312",
+   "sl": 29
+  },
+  {
+   "label": "Victoria Stadium",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q1579655",
+   "sl": 29
+  },
+  {
+   "label": "Malmö Stadion",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q175960",
+   "sl": 29
+  },
+  {
+   "label": "Dignity Health Sports Park",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q200684",
+   "sl": 29
+  },
+  {
+   "label": "CSKA Moskova Stadyumu",
+   "aliases": [
+    "CSKA Moskova Stadı",
+    "VEB Arena"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q2608102",
+   "sl": 29
+  },
+  {
+   "label": "Amman International Stadium",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q2730007",
+   "sl": 29
+  },
+  {
+   "label": "Estadio Municipal de Ipurua",
+   "aliases": [
+    "Ipurúa Municipal Stadium"
+   ],
+   "year": 1947,
+   "approx": false,
+   "src": "Q3320428",
+   "sl": 29
+  },
+  {
+   "label": "Millerntor-Stadion",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q339572",
+   "sl": 29
+  },
+  {
+   "label": "Stade de la Meinau",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q374883",
+   "sl": 29
+  },
+  {
+   "label": "Shizuoka Stadyumu",
+   "aliases": [
+    "Shizuoka Stadium"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q482591",
+   "sl": 29
+  },
+  {
+   "label": "Ulsan Munsu Futbol Stadyumu",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q482601",
+   "sl": 29
+  },
+  {
+   "label": "Gwangju Dünya Kupası Stadyumu",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q494758",
+   "sl": 29
+  },
+  {
+   "label": "Estadi Comunal d'Andorra la Vella",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q546027",
+   "sl": 29
+  },
+  {
+   "label": "Puskás Ferenc Stadyumu",
+   "aliases": [
+    "Ferenc Puskás Stadium"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q594230",
+   "sl": 29
+  },
+  {
+   "label": "Wankdorf Stadyumu",
+   "aliases": [
+    "Wankdorf Stadium"
+   ],
+   "year": 1925,
+   "approx": false,
+   "src": "Q676004",
+   "sl": 29
+  },
+  {
+   "label": "Ullevaal Stadion",
+   "aliases": [],
+   "year": 1926,
+   "approx": false,
+   "src": "Q680291",
+   "sl": 29
+  },
+  {
+   "label": "Via del Mare Stadyumu",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q684727",
+   "sl": 29
+  },
+  {
+   "label": "FLA Live Arena",
+   "aliases": [
+    "BankAtlantic Center",
+    "Amerant Bank Arena"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q795526",
+   "sl": 29
+  },
+  {
+   "label": "Georgia Dome",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1058931",
+   "sl": 28
+  },
+  {
+   "label": "Heinz Field",
+   "aliases": [
+    "Acrisure Stadium"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1067148",
+   "sl": 28
+  },
+  {
+   "label": "Malvinas Argentinas Stadyumu",
+   "aliases": [
+    "Malvinas Argentinas Stadium"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q1072265",
+   "sl": 28
+  },
+  {
+   "label": "Raymond James Stadyumu",
+   "aliases": [
+    "Raymond James Stadium"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1141343",
+   "sl": 28
+  },
+  {
+   "label": "Estadio Municipal de Butarque",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1369462",
+   "sl": 28
+  },
+  {
+   "label": "Melbourne Dikdörtgen Stadyumu",
+   "aliases": [
+    "Melbourne Rectangular Stadium"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1381223",
+   "sl": 28
+  },
+  {
+   "label": "Marakeş Stadyumu",
+   "aliases": [
+    "Marrakesh Stadium"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1578430",
+   "sl": 28
+  },
+  {
+   "label": "Camping World Stadium",
+   "aliases": [],
+   "year": 1936,
+   "approx": false,
+   "src": "Q199359",
+   "sl": 28
+  },
+  {
+   "label": "Bolşoy Buz Sarayı",
+   "aliases": [
+    "Bolshoy Ice Dome"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q2272937",
+   "sl": 28
+  },
+  {
+   "label": "Ramat Gan Stadium",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q261666",
+   "sl": 28
+  },
+  {
+   "label": "Oracle Park",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q298585",
+   "sl": 28
+  },
+  {
+   "label": "Schwarzwald-Stadion",
+   "aliases": [
+    "Dreisamstadion"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "Q311458",
+   "sl": 28
+  },
+  {
+   "label": "Ōita Bank Dome",
+   "aliases": [
+    "Ōita Stadium"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q482581",
+   "sl": 28
+  },
+  {
+   "label": "Jeju Dünya Kupası Stadyumu",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q482585",
+   "sl": 28
+  },
+  {
+   "label": "Stadion Śląski",
+   "aliases": [
+    "Silesian Stadium"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q599592",
+   "sl": 28
+  },
+  {
+   "label": "Parkstadion",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q700462",
+   "sl": 28
+  },
+  {
+   "label": "Lambeau Field",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "Q860790",
+   "sl": 28
+  },
+  {
+   "label": "Bilino Polje Stadium",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q861838",
+   "sl": 28
+  },
+  {
+   "label": "Comerica Park",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q868482",
+   "sl": 28
+  },
+  {
+   "label": "Bloomfield Road",
+   "aliases": [],
+   "year": 1899,
+   "approx": false,
+   "src": "Q870859",
+   "sl": 28
+  },
+  {
+   "label": "The Valley",
+   "aliases": [],
+   "year": 1919,
+   "approx": false,
+   "src": "Q958319",
+   "sl": 28
+  },
+  {
+   "label": "Generali Arena",
+   "aliases": [
+    "Toyota Arena",
+    "Letná Stadium"
+   ],
+   "year": 1921,
+   "approx": false,
+   "src": "Q60103",
+   "sl": 28
+  },
+  {
+   "label": "Estádio Municipal de Aveiro – Mário Duarte",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1032105",
+   "sl": 27
+  },
+  {
+   "label": "Estádio do Bessa",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1058494",
+   "sl": 27
+  },
+  {
+   "label": "Estádio Cidade de Coimbra",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1067308",
+   "sl": 27
+  },
+  {
+   "label": "Estadio Ciudad de Valencia",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q1122715",
+   "sl": 27
+  },
+  {
+   "label": "M&T Bank Stadyumu",
+   "aliases": [
+    "M&T Bank Stadium"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1141336",
+   "sl": 27
+  },
+  {
+   "label": "José Amalfitani Stadyumu",
+   "aliases": [
+    "José Amalfitani Stadium"
+   ],
+   "year": 1943,
+   "approx": false,
+   "src": "Q1196603",
+   "sl": 27
+  },
+  {
+   "label": "Bloomfield Stadyumu",
+   "aliases": [
+    "Bloomfield Stadium"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q130150",
+   "sl": 27
+  },
+  {
+   "label": "Estadio Carlos Tartiere",
+   "aliases": [
+    "Carlos Tartiere Stadium"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1369536",
+   "sl": 27
+  },
+  {
+   "label": "Incheon Munhak Stadyumu",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q138554",
+   "sl": 27
+  },
+  {
+   "label": "Ralph Wilson Stadium",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q1475645",
+   "sl": 27
+  },
+  {
+   "label": "Mikheil Meskhi Stadyumu",
+   "aliases": [
+    "Mikheil Meskhi Stadium"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1535913",
+   "sl": 27
+  },
+  {
+   "label": "Michigan Stadyumu",
+   "aliases": [
+    "Michigan Stadium"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "Q1640118",
+   "sl": 27
+  },
+  {
+   "label": "Zayed Sports City Stadium",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q167831",
+   "sl": 27
+  },
+  {
+   "label": "Rudolf-Harbig-Stadion",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q170154",
+   "sl": 27
+  },
+  {
+   "label": "Ulusal Stadyum",
+   "aliases": [
+    "Estadi Nacional"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18125598",
+   "sl": 27
+  },
+  {
+   "label": "Mapei Stadium - Città del Tricolore",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1887221",
+   "sl": 27
+  },
+  {
+   "label": "Estadio El Sardinero",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q195391",
+   "sl": 27
+  },
+  {
+   "label": "Bunyodkor Stadyumu",
+   "aliases": [
+    "Bunyodkor Stadium"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q2817374",
+   "sl": 27
+  },
+  {
+   "label": "Muhammed bin Zayid Stadyumu",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q283849",
+   "sl": 27
+  },
+  {
+   "label": "Štadión Antona Malatinského",
+   "aliases": [],
+   "year": 1921,
+   "approx": false,
+   "src": "Q392291",
+   "sl": 27
+  },
+  {
+   "label": "National Stadium",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q4201688",
+   "sl": 27
+  },
+  {
+   "label": "Idrottsparken",
+   "aliases": [],
+   "year": 1904,
+   "approx": false,
+   "src": "Q571624",
+   "sl": 27
+  },
+  {
+   "label": "Fratton Park",
+   "aliases": [],
+   "year": 1899,
+   "approx": false,
+   "src": "Q619531",
+   "sl": 27
+  },
+  {
+   "label": "Himki Arena",
+   "aliases": [
+    "Arena Khimki"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q641333",
+   "sl": 27
+  },
+  {
+   "label": "Estádio Algarve",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q646151",
+   "sl": 27
+  },
+  {
+   "label": "Estádio do Pacaembu",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q655175",
+   "sl": 27
+  },
+  {
+   "label": "BJK İnönü Stadyumu",
+   "aliases": [
+    "Beşiktaş İnönü Stadium",
+    "Beşiktaş İnönü Stadı",
+    "Beşiktaş İnönü Stadyumu",
+    "BJK Inonu Stadium",
+    "BJK Inonu Stadı",
+    "BJK İnünü Stadı",
+    "Dolmabahçe Stadı",
+    "İnonu Stadium",
+    "İnönü stadyumu",
+    "İstanbul İnönü Stadı",
+    "İstanbul İnönü Stadyumu",
+    "Mithat Paşa Stadı",
+    "Mithatpaşa Stadı",
+    "Mithatpaşa Stadyumu"
+   ],
+   "year": 1947,
+   "approx": false,
+   "src": "Q751820",
+   "sl": 27
+  },
+  {
+   "label": "Stadio Artemio Franchi",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q778098",
+   "sl": 27
+  },
+  {
+   "label": "Tientsin Olimpik Merkez Stadyumu",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q834369",
+   "sl": 27
+  },
+  {
+   "label": "Swedbank Stadion",
+   "aliases": [
+    "Eleda Stadion"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q867234",
+   "sl": 27
+  },
+  {
+   "label": "Polonya Ordusu Stadyumu",
+   "aliases": [
+    "Polish Army Stadium"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q928642",
+   "sl": 27
+  },
+  {
+   "label": "Stadio Carlo Castellani",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q94633",
+   "sl": 27
+  },
+  {
+   "label": "Sidney Futbol Stadyumu",
+   "aliases": [
+    "Sydney Football Stadium"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q1053447",
+   "sl": 26
+  },
+  {
+   "label": "Estádio Municipal de Leiria",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1056864",
+   "sl": 26
+  },
+  {
+   "label": "Jassim Bin Hamad Stadium",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q1073161",
+   "sl": 26
+  },
+  {
+   "label": "Kim Il-sung Stadyumu",
+   "aliases": [
+    "Kim Il-sung Stadium"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q1137515",
+   "sl": 26
+  },
+  {
+   "label": "Toyota Stadium",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1140457",
+   "sl": 26
+  },
+  {
+   "label": "Francis Olympic Field",
+   "aliases": [],
+   "year": 1904,
+   "approx": false,
+   "src": "Q1140737",
+   "sl": 26
+  },
+  {
+   "label": "PNC Park",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1151177",
+   "sl": 26
+  },
+  {
+   "label": "T-Mobile Park",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1193117",
+   "sl": 26
+  },
+  {
+   "label": "Great Strahov Stadium",
+   "aliases": [],
+   "year": 1926,
+   "approx": false,
+   "src": "Q1353687",
+   "sl": 26
+  },
+  {
+   "label": "Estadio Metropolitano Roberto Meléndez",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q1369387",
+   "sl": 26
+  },
+  {
+   "label": "National Stadium of Peru",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q1369495",
+   "sl": 26
+  },
+  {
+   "label": "Euroborg",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1374804",
+   "sl": 26
+  },
+  {
+   "label": "Stade Michel d'Ornano",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1417171",
+   "sl": 26
+  },
+  {
+   "label": "Pakhtakor Markaziy Stadium",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q1421131",
+   "sl": 26
+  },
+  {
+   "label": "Exploria Stadyumu",
+   "aliases": [
+    "Inter&Co Stadium"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q16846942",
+   "sl": 26
+  },
+  {
+   "label": "Muhammed V Stadı",
+   "aliases": [
+    "Mohammed V Stadium"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q1783824",
+   "sl": 26
+  },
+  {
+   "label": "Estadio El Campín",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "Q179027",
+   "sl": 26
+  },
+  {
+   "label": "Merkez Stadyumu",
+   "aliases": [
+    "Central Stadium"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q190781",
+   "sl": 26
+  },
+  {
+   "label": "Almaty Central Stadium",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q190788",
+   "sl": 26
+  },
+  {
+   "label": "Şayba Arena",
+   "aliases": [
+    "Shayba Arena"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q2389693",
+   "sl": 26
+  },
+  {
+   "label": "Unipol Domus",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q30880646",
+   "sl": 26
+  },
+  {
+   "label": "Štadión MŠK Žilina",
+   "aliases": [],
+   "year": 1941,
+   "approx": false,
+   "src": "Q392323",
+   "sl": 26
+  },
+  {
+   "label": "Sekizinci Kilometre İlçe Stadyumu",
+   "aliases": [
+    "Neftçi Arena"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q4032454",
+   "sl": 26
+  },
+  {
+   "label": "Dinamo Stadyumu",
+   "aliases": [
+    "Dinamo Stadı",
+    "Dynamo Stadium",
+    "Central Dynamo Stadium"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "Q4794137",
+   "sl": 26
+  },
+  {
+   "label": "Daejeon Dünya Kupası Stadyumu",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q482598",
+   "sl": 26
+  },
+  {
+   "label": "Borg El Arab Stadium",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q557578",
+   "sl": 26
+  },
+  {
+   "label": "TIAA Bank Field",
+   "aliases": [
+    "EverBank Field"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q635117",
+   "sl": 26
+  },
+  {
+   "label": "Ashton Gate Stadium",
+   "aliases": [],
+   "year": 1887,
+   "approx": false,
+   "src": "Q726370",
+   "sl": 26
+  },
+  {
+   "label": "National Stadium, Dhaka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q806456",
+   "sl": 26
+  },
+  {
+   "label": "Hindmarsh Stadyumu",
+   "aliases": [
+    "Hindmarsh Stadium"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q927462",
+   "sl": 26
+  },
+  {
+   "label": "Mario Rigamonti Stadyumu",
+   "aliases": [
+    "Stadio Mario Rigamonti"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "Q94946",
+   "sl": 26
+  },
+  {
+   "label": "FirstEnergy Stadyumu",
+   "aliases": [
+    "Huntington Bank Field"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1100756",
+   "sl": 25
+  },
+  {
+   "label": "Historic Crew Stadium",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1112858",
+   "sl": 25
+  },
+  {
+   "label": "Coors Field",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1129916",
+   "sl": 25
+  },
+  {
+   "label": "Cotton Bowl",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q1136764",
+   "sl": 25
+  },
+  {
+   "label": "Easter Road",
+   "aliases": [
+    "Easter Road Stadyum",
+    "Leith San Siro"
+   ],
+   "year": 1893,
+   "approx": false,
+   "src": "Q1278116",
+   "sl": 25
+  },
+  {
+   "label": "Commonwealth Stadium",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q130381",
+   "sl": 25
+  },
+  {
+   "label": "Tynecastle Park",
+   "aliases": [],
+   "year": 1886,
+   "approx": false,
+   "src": "Q1326446",
+   "sl": 25
+  },
+  {
+   "label": "Estadio Jalisco",
+   "aliases": [
+    "Jalisco Stadium"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q1346716",
+   "sl": 25
+  },
+  {
+   "label": "Unique Diego Armando Maradona Stadium",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1369163",
+   "sl": 25
+  },
+  {
+   "label": "Estadio Hernando Siles",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q1369261",
+   "sl": 25
+  },
+  {
+   "label": "Stade Municipal Saint-Symphorien",
+   "aliases": [
+    "Stade Saint-Symphorien"
+   ],
+   "year": 1923,
+   "approx": false,
+   "src": "Q1483409",
+   "sl": 25
+  },
+  {
+   "label": "Kaddafi Stadyumu",
+   "aliases": [
+    "Gaddafi Stadium"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1490881",
+   "sl": 25
+  },
+  {
+   "label": "Sheriff Stadı",
+   "aliases": [
+    "Sheriff Stadium"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1509390",
+   "sl": 25
+  },
+  {
+   "label": "Roker Park",
+   "aliases": [],
+   "year": 1898,
+   "approx": false,
+   "src": "Q1541691",
+   "sl": 25
+  },
+  {
+   "label": "Adrar Stadium",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q1579227",
+   "sl": 25
+  },
+  {
+   "label": "Allianz Stadion",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q17310225",
+   "sl": 25
+  },
+  {
+   "label": "Tropicana Field",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1810119",
+   "sl": 25
+  },
+  {
+   "label": "Félix Houphouët-Boigny Stadyumu",
+   "aliases": [
+    "Stade Felix Houphouet-Boigny",
+    "Stade Félix Houphouët-Boigny"
+   ],
+   "year": 1952,
+   "approx": false,
+   "src": "Q1999706",
+   "sl": 25
+  },
+  {
+   "label": "Estadio Olímpico Atahualpa",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "Q2020768",
+   "sl": 25
+  },
+  {
+   "label": "Kral Suud Üniversitesi Stadyumu",
+   "aliases": [
+    "KSU Stadium"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q20421103",
+   "sl": 25
+  },
+  {
+   "label": "Stadion Gradski vrt",
+   "aliases": [
+    "Gradski Vrt Stadium"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q2728139",
+   "sl": 25
+  },
+  {
+   "label": "Sammy Ofer Stadium",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q2899864",
+   "sl": 25
+  },
+  {
+   "label": "Johan Cruyff Stadyumu",
+   "aliases": [
+    "Johan Cruijff Stadium"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q29043488",
+   "sl": 25
+  },
+  {
+   "label": "Ahmet Arena",
+   "aliases": [
+    "Akhmat-Arena"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q340551",
+   "sl": 25
+  },
+  {
+   "label": "Chaco'nun Savunucuları Stadyumu",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "Q367297",
+   "sl": 25
+  },
+  {
+   "label": "Stade Ahmadou Ahidjo",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q401009",
+   "sl": 25
+  },
+  {
+   "label": "Stade Auguste Delaune",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "Q530735",
+   "sl": 25
+  },
+  {
+   "label": "Angel Stadyumu",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q531897",
+   "sl": 25
+  },
+  {
+   "label": "Estadio Chamartín",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q616379",
+   "sl": 25
+  },
+  {
+   "label": "FedExForum",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q641212",
+   "sl": 25
+  },
+  {
+   "label": "Stanford Stadium",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q692470",
+   "sl": 25
+  },
+  {
+   "label": "Franz Horr Stadium",
+   "aliases": [],
+   "year": 1925,
+   "approx": false,
+   "src": "Q696476",
+   "sl": 25
+  },
+  {
+   "label": "Corregidora Stadyumu",
+   "aliases": [
+    "Corregidora Stadium"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q713216",
+   "sl": 25
+  },
+  {
+   "label": "Kemal Stafa Stadyumu",
+   "aliases": [
+    "Qemal Stafa Stadium"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q717375",
+   "sl": 25
+  },
+  {
+   "label": "Stadion An der Alten Försterei",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "Q749172",
+   "sl": 25
+  },
+  {
+   "label": "Stadio Angelo Massimino",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "Q769462",
+   "sl": 25
+  },
+  {
+   "label": "Centennial Olympic Stadium",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q795345",
+   "sl": 25
+  },
+  {
+   "label": "Riverbank Arena",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q841617",
+   "sl": 25
+  },
+  {
+   "label": "Lucas Oil Stadium",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q867160",
+   "sl": 25
+  },
+  {
+   "label": "Tianhe Stadyumu",
+   "aliases": [
+    "Tianhe Stadium"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q929126",
+   "sl": 25
+  },
+  {
+   "label": "Bolt Arena",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1139227",
+   "sl": 24
+  },
+  {
+   "label": "Oriole Park at Camden Yards",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1141174",
+   "sl": 24
+  },
+  {
+   "label": "Deepdale",
+   "aliases": [],
+   "year": 1878,
+   "approx": false,
+   "src": "Q1141958",
+   "sl": 24
+  },
+  {
+   "label": "Stade du Pays de Charleroi",
+   "aliases": [],
+   "year": 1939,
+   "approx": false,
+   "src": "Q1147565",
+   "sl": 24
+  },
+  {
+   "label": "Yokohama Stadyumu",
+   "aliases": [
+    "Yokohama Stadium"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q1148681",
+   "sl": 24
+  },
+  {
+   "label": "Mỹ Đình Ulusal Stadyumu",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1150956",
+   "sl": 24
+  },
+  {
+   "label": "Dnipro Stadyumu",
+   "aliases": [
+    "Dnipro Arena"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1233005",
+   "sl": 24
+  },
+  {
+   "label": "Stadio Flaminio",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q1348100",
+   "sl": 24
+  },
+  {
+   "label": "Ghazi Stadyumu",
+   "aliases": [
+    "Ghazi Stadium"
+   ],
+   "year": 1923,
+   "approx": false,
+   "src": "Q1521498",
+   "sl": 24
+  },
+  {
+   "label": "Hazza bin Zayed Stadium",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15646927",
+   "sl": 24
+  },
+  {
+   "label": "Kenilworth Road",
+   "aliases": [],
+   "year": 1905,
+   "approx": false,
+   "src": "Q1613767",
+   "sl": 24
+  },
+  {
+   "label": "Paycor Stadyumu",
+   "aliases": [
+    "Paul Brown Stadyumu",
+    "Paycor Stadium"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1632294",
+   "sl": 24
+  },
+  {
+   "label": "Suita Şehir Futbol Stadyumu",
+   "aliases": [
+    "Suita Stadium"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q16714657",
+   "sl": 24
+  },
+  {
+   "label": "Kauffman Stadyumu",
+   "aliases": [
+    "Kauffman Stadium"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q1737017",
+   "sl": 24
+  },
+  {
+   "label": "Vojvodina Stadyumu",
+   "aliases": [
+    "Stadium of Vojvodina",
+    "Karađorđe Stadium"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1782654",
+   "sl": 24
+  },
+  {
+   "label": "Prince Moulay Abdellah Stadium",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q1858169",
+   "sl": 24
+  },
+  {
+   "label": "Loro Boriçi Stadyumu",
+   "aliases": [
+    "Loro Boriçi Stadium"
+   ],
+   "year": 1947,
+   "approx": false,
+   "src": "Q1870384",
+   "sl": 24
+  },
+  {
+   "label": "Stade Océane",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q219462",
+   "sl": 24
+  },
+  {
+   "label": "Estadio Nacional de Costa Rica",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q2522000",
+   "sl": 24
+  },
+  {
+   "label": "Estadio Heliodoro Rodríguez López",
+   "aliases": [],
+   "year": 1925,
+   "approx": false,
+   "src": "Q255447",
+   "sl": 24
+  },
+  {
+   "label": "Örjans Vall",
+   "aliases": [],
+   "year": 1922,
+   "approx": false,
+   "src": "Q297924",
+   "sl": 24
+  },
+  {
+   "label": "Kadriorg Stadyumu",
+   "aliases": [
+    "Kadriorg Stadium"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q304666",
+   "sl": 24
+  },
+  {
+   "label": "Abe Lenstra Stadion",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q318125",
+   "sl": 24
+  },
+  {
+   "label": "Prens Abdullah al-Faysal Stadyumu",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q3245092",
+   "sl": 24
+  },
+  {
+   "label": "Accra Sports Stadium",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q339568",
+   "sl": 24
+  },
+  {
+   "label": "Mandela National Stadium",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q4118193",
+   "sl": 24
+  },
+  {
+   "label": "Ayresome Park",
+   "aliases": [],
+   "year": 1903,
+   "approx": false,
+   "src": "Q602392",
+   "sl": 24
+  },
+  {
+   "label": "Arthur Ashe Stadium",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q609551",
+   "sl": 24
+  },
+  {
+   "label": "Olympia",
+   "aliases": [],
+   "year": 1898,
+   "approx": false,
+   "src": "Q638087",
+   "sl": 24
+  },
+  {
+   "label": "Valeriy Lobanovskyi Dynamo Stadium",
+   "aliases": [],
+   "year": 1933,
+   "approx": false,
+   "src": "Q669347",
+   "sl": 24
+  },
+  {
+   "label": "WerkTalent Stadyumu",
+   "aliases": [
+    "Bingoal Stadion",
+    "Cars Jeans Stadyumu",
+    "Kyocera Stadyumu",
+    "WerkTalent Stadion"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q720978",
+   "sl": 24
+  },
+  {
+   "label": "Elbasan Arena",
+   "aliases": [
+    "Ruzhdi Bizhuta Stadium"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "Q7383667",
+   "sl": 24
+  }
+ ],
+ "built": true
+}

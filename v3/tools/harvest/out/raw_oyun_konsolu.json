@@ -1,0 +1,2962 @@
+{
+  "pool": "oyun_konsolu",
+  "mode": "a",
+  "expect": null,
+  "target": 120,
+  "source": [
+    "wikidata"
+  ],
+  "trimmed": 0,
+  "rows": [
+    {
+      "label": "Wii",
+      "aliases": [
+        "Nintendo Wii",
+        "Revolution"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q8079",
+      "sl": 87
+    },
+    {
+      "label": "PlayStation Portable",
+      "aliases": [
+        "PSP",
+        "Sony PSP",
+        "Play Station Portable",
+        "PS Portable",
+        "PSP-1000",
+        "PSP-1006",
+        "PSP-2006",
+        "PSP-3000"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q170325",
+      "sl": 71
+    },
+    {
+      "label": "Nintendo DS",
+      "aliases": [
+        "DS Game card",
+        "DS Oyun kartı",
+        "Developers' System",
+        "Double Screen",
+        "Dual Screen",
+        "IiQue DS",
+        "iQue Dual Screen",
+        "N DS",
+        "Nintendo Developers' System",
+        "Nintendo Double Screen",
+        "Nintendo Dual Screen",
+        "Project Nitro"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q170323",
+      "sl": 68
+    },
+    {
+      "label": "Nintendo 64",
+      "aliases": [
+        "N 64",
+        "N64",
+        "Famicom 64",
+        "Family Computer 64",
+        "FC 64",
+        "FC64",
+        "NINTENDO64",
+        "Project Reality",
+        "Ultra 64",
+        "Nintendo Ultra 64"
+      ],
+      "year": 1996,
+      "approx": false,
+      "src": "Q184839",
+      "sl": 65
+    },
+    {
+      "label": "PlayStation Vita",
+      "aliases": [
+        "Vita",
+        "PSV",
+        "Psvita"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q188808",
+      "sl": 62
+    },
+    {
+      "label": "Game Boy",
+      "aliases": [
+        "Gameboy",
+        "Game Boy Classic",
+        "Gameboy Classic",
+        "GB Classic",
+        "Nintendo Game Boy",
+        "Nintendo Gameboy",
+        "Nintendo GB"
+      ],
+      "year": 1989,
+      "approx": false,
+      "src": "Q186437",
+      "sl": 61
+    },
+    {
+      "label": "Nintendo 3DS",
+      "aliases": [
+        "iQue 3DS",
+        "N 3DS",
+        "N3DS"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q203597",
+      "sl": 55
+    },
+    {
+      "label": "Game Boy Color",
+      "aliases": [],
+      "year": 1998,
+      "approx": false,
+      "src": "Q203992",
+      "sl": 53
+    },
+    {
+      "label": "Xbox Series X ve Series S",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q98973368",
+      "sl": 52
+    },
+    {
+      "label": "Magnavox Odyssey",
+      "aliases": [
+        "Odyssee",
+        "Odyssey"
+      ],
+      "year": 1972,
+      "approx": true,
+      "src": "Q744987",
+      "sl": 49
+    },
+    {
+      "label": "Game & Watch",
+      "aliases": [
+        "G & W",
+        "G and W",
+        "G&W line",
+        "G&W series",
+        "Game and Watch",
+        "Nintendo G&W",
+        "Nintendo G&W line",
+        "Nintendo G&W series"
+      ],
+      "year": 1980,
+      "approx": false,
+      "src": "Q215034",
+      "sl": 43
+    },
+    {
+      "label": "Atari Jaguar",
+      "aliases": [
+        "Jaguar",
+        "Jaguar 64",
+        "Jaguar64"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q650601",
+      "sl": 42
+    },
+    {
+      "label": "Atari 5200",
+      "aliases": [],
+      "year": 1982,
+      "approx": false,
+      "src": "Q743222",
+      "sl": 40
+    },
+    {
+      "label": "Nintendo DSi",
+      "aliases": [
+        "DSi",
+        "iQue DSi",
+        "NDSi"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q637178",
+      "sl": 39
+    },
+    {
+      "label": "Atari 7800",
+      "aliases": [],
+      "year": 1986,
+      "approx": false,
+      "src": "Q753600",
+      "sl": 38
+    },
+    {
+      "label": "taşınabilir oyun konsolu",
+      "aliases": [
+        "portable game console",
+        "handheld gaming console",
+        "handheld gaming system",
+        "handheld game system",
+        "handheld game device",
+        "handheld gaming device",
+        "pocket console",
+        "pocket game console",
+        "pocket gaming console",
+        "portable console",
+        "portable gaming console",
+        "handheld game console"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q941818",
+      "sl": 38
+    },
+    {
+      "label": "3DO Interactive Multiplayer",
+      "aliases": [],
+      "year": 1989,
+      "approx": true,
+      "src": "Q229429",
+      "sl": 36
+    },
+    {
+      "label": "N-Gage",
+      "aliases": [
+        "Nokia N-Gage"
+      ],
+      "year": 2003,
+      "approx": false,
+      "src": "Q336434",
+      "sl": 36
+    },
+    {
+      "label": "Game Boy Advance SP",
+      "aliases": [
+        "GBA SP",
+        "GBA Special",
+        "GBASP"
+      ],
+      "year": 2003,
+      "approx": false,
+      "src": "Q842836",
+      "sl": 36
+    },
+    {
+      "label": "Atari Lynx",
+      "aliases": [
+        "Lynx"
+      ],
+      "year": 1989,
+      "approx": false,
+      "src": "Q753657",
+      "sl": 34
+    },
+    {
+      "label": "ColecoVision",
+      "aliases": [
+        "CBS ColecoVision"
+      ],
+      "year": 1982,
+      "approx": false,
+      "src": "Q1046862",
+      "sl": 33
+    },
+    {
+      "label": "Intellivision",
+      "aliases": [
+        "Mattel Electronic's Intellivision"
+      ],
+      "year": 1979,
+      "approx": true,
+      "src": "Q1061441",
+      "sl": 33
+    },
+    {
+      "label": "Nintendo DS Lite",
+      "aliases": [
+        "DS Lite"
+      ],
+      "year": 2006,
+      "approx": true,
+      "src": "Q844552",
+      "sl": 33
+    },
+    {
+      "label": "Ouya",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q1391641",
+      "sl": 30
+    },
+    {
+      "label": "Nintendo 2DS",
+      "aliases": [
+        "N 2DS",
+        "N2DS"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q14743726",
+      "sl": 30
+    },
+    {
+      "label": "Game Boy Micro",
+      "aliases": [
+        "GBM",
+        "Oxy",
+        "GB micro"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q865012",
+      "sl": 30
+    },
+    {
+      "label": "WonderSwan",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q1065792",
+      "sl": 29
+    },
+    {
+      "label": "Apple Bandai Pippin",
+      "aliases": [
+        "Apple Pippin platform",
+        "Apple Pippin"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15015195",
+      "sl": 29
+    },
+    {
+      "label": "Famicom Disk System",
+      "aliases": [
+        "FDS",
+        "NFDS",
+        "FCDS",
+        "NFCDS",
+        "Nintendo FCDS",
+        "Nintendo FDS"
+      ],
+      "year": 1986,
+      "approx": false,
+      "src": "Q135321",
+      "sl": 27
+    },
+    {
+      "label": "Nintendo Switch Lite",
+      "aliases": [
+        "NSL",
+        "NS Lite",
+        "Switch Lite"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q65458682",
+      "sl": 27
+    },
+    {
+      "label": "Pokémon Mini",
+      "aliases": [
+        "Nintendo Pokémon Mini",
+        "Pokemon mini"
+      ],
+      "year": 2001,
+      "approx": false,
+      "src": "Q1759168",
+      "sl": 26
+    },
+    {
+      "label": "Gizmondo",
+      "aliases": [
+        "Gametraq"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q909005",
+      "sl": 26
+    },
+    {
+      "label": "PC-FX",
+      "aliases": [],
+      "year": 1994,
+      "approx": false,
+      "src": "Q1136902",
+      "sl": 25
+    },
+    {
+      "label": "PocketStation",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q1147129",
+      "sl": 25
+    },
+    {
+      "label": "Microvision",
+      "aliases": [
+        "MB Microvision",
+        "Milton Bradley Microvision"
+      ],
+      "year": 1979,
+      "approx": false,
+      "src": "Q1475303",
+      "sl": 25
+    },
+    {
+      "label": "Magnavox Odyssey²",
+      "aliases": [
+        "Odyssey 2",
+        "Philips Odyssey 2",
+        "Philips Odyssey²",
+        "Philips Videopac G7000",
+        "Videopac",
+        "Videopac G7000",
+        "Odyssey2",
+        "Magnavox Odyssey 2"
+      ],
+      "year": 1978,
+      "approx": true,
+      "src": "Q576932",
+      "sl": 25
+    },
+    {
+      "label": "Super Game Boy",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1190117",
+      "sl": 24
+    },
+    {
+      "label": "Arcadia 2001",
+      "aliases": [
+        "Emerson Arcadia 2001"
+      ],
+      "year": 1982,
+      "approx": false,
+      "src": "Q1196518",
+      "sl": 24
+    },
+    {
+      "label": "GP2X",
+      "aliases": [
+        "GPX2"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q907531",
+      "sl": 24
+    },
+    {
+      "label": "Neo Geo Pocket",
+      "aliases": [],
+      "year": 1998,
+      "approx": false,
+      "src": "Q939881",
+      "sl": 24
+    },
+    {
+      "label": "Sony Ericsson Xperia Play",
+      "aliases": [
+        "Xperia Play"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q762020",
+      "sl": 23
+    },
+    {
+      "label": "RCA Studio II",
+      "aliases": [
+        "RCA Studio 2",
+        "Studio 2",
+        "Studio II"
+      ],
+      "year": 1977,
+      "approx": false,
+      "src": "Q1143954",
+      "sl": 22
+    },
+    {
+      "label": "New Nintendo 3DS",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q17679679",
+      "sl": 22
+    },
+    {
+      "label": "PSP Go",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q941558",
+      "sl": 20
+    },
+    {
+      "label": "Cassette Vision",
+      "aliases": [
+        "Epoch Cassette Vision"
+      ],
+      "year": 1981,
+      "approx": false,
+      "src": "Q1140676",
+      "sl": 19
+    },
+    {
+      "label": "Ev oyun konsolu",
+      "aliases": [
+        "home console",
+        "stationary console",
+        "stationary game console",
+        "home game console"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q17589470",
+      "sl": 19
+    },
+    {
+      "label": "Pandora",
+      "aliases": [
+        "OpenPandora Pandora"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q225009",
+      "sl": 19
+    },
+    {
+      "label": "Game Boy family",
+      "aliases": [
+        "Game Boy line",
+        "Game Boy series"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2916338",
+      "sl": 19
+    },
+    {
+      "label": "Entex Adventure Vision",
+      "aliases": [
+        "AVIS",
+        "Adventure Vision",
+        "Entex Electronic Arcade"
+      ],
+      "year": 1982,
+      "approx": false,
+      "src": "Q379965",
+      "sl": 18
+    },
+    {
+      "label": "GP32",
+      "aliases": [],
+      "year": 2001,
+      "approx": false,
+      "src": "Q426119",
+      "sl": 18
+    },
+    {
+      "label": "GP2X Wiz",
+      "aliases": [
+        "GP3X",
+        "Myungtendo"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q930260",
+      "sl": 18
+    },
+    {
+      "label": "VMU",
+      "aliases": [
+        "Dreamcast VMS",
+        "Dreamcast VMU",
+        "Visual Memory System",
+        "Visual Memory Unit"
+      ],
+      "year": 1998,
+      "approx": false,
+      "src": "Q1540152",
+      "sl": 17
+    },
+    {
+      "label": "Taşınabilir oyun konsolu oyunları",
+      "aliases": [
+        "dedicated handheld",
+        "Handheld Electronic LCD",
+        "LCD game",
+        "handheld electronic game"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1797918",
+      "sl": 17
+    },
+    {
+      "label": "Game Boy Pocket",
+      "aliases": [
+        "Gameboy Pocket"
+      ],
+      "year": 1996,
+      "approx": false,
+      "src": "Q2297261",
+      "sl": 17
+    },
+    {
+      "label": "Game.com",
+      "aliases": [
+        "GCOM",
+        "Tiger Game.com"
+      ],
+      "year": 1997,
+      "approx": false,
+      "src": "Q2498396",
+      "sl": 17
+    },
+    {
+      "label": "Interton Video Computer 4000",
+      "aliases": [
+        "Interton VC 4000",
+        "VC 4000",
+        "Video Computer 4000"
+      ],
+      "year": 1978,
+      "approx": false,
+      "src": "Q302411",
+      "sl": 17
+    },
+    {
+      "label": "Tapwave Zodiac",
+      "aliases": [
+        "Tapwave Zodiac 1",
+        "Tapwave Zodiac 2",
+        "Zodiac 1",
+        "Zodiac 2"
+      ],
+      "year": 2003,
+      "approx": false,
+      "src": "Q523532",
+      "sl": 17
+    },
+    {
+      "label": "Watara Supervision",
+      "aliases": [
+        "Supervision",
+        "Tiger Boy",
+        "Hartung SV-100",
+        "QuickShot Supervision"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q732683",
+      "sl": 17
+    },
+    {
+      "label": "New Nintendo 2DS XL",
+      "aliases": [
+        "N2DS XL",
+        "New 2DS XL",
+        "NN2DS XL"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q29583519",
+      "sl": 16
+    },
+    {
+      "label": "Dingoo A320",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q935719",
+      "sl": 16
+    },
+    {
+      "label": "TurboExpress",
+      "aliases": [
+        "PC Engine GT"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q966193",
+      "sl": 16
+    },
+    {
+      "label": "N-Gage QD",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q2405260",
+      "sl": 14
+    },
+    {
+      "label": "Nintendo Entertainment System hardware clone",
+      "aliases": [
+        "Famiclone"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2982516",
+      "sl": 14
+    },
+    {
+      "label": "Odyssey series",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3880969",
+      "sl": 14
+    },
+    {
+      "label": "Barcode Battler",
+      "aliases": [
+        "CARD BATTLE SYSTEM"
+      ],
+      "year": 1991,
+      "approx": false,
+      "src": "Q638749",
+      "sl": 13
+    },
+    {
+      "label": "Epoch Game Pocket Computer",
+      "aliases": [
+        "GPC",
+        "Epoch GPC",
+        "Game Pocket Computer",
+        "Gēmupokekon",
+        "Pokekon"
+      ],
+      "year": 1984,
+      "approx": false,
+      "src": "Q840865",
+      "sl": 13
+    },
+    {
+      "label": "Vii",
+      "aliases": [
+        "Sport Vii",
+        "Vii Sports"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q1206706",
+      "sl": 12
+    },
+    {
+      "label": "microconsole",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17042549",
+      "sl": 12
+    },
+    {
+      "label": "NES-101",
+      "aliases": [
+        "NES 2",
+        "NES Control Deck",
+        "NES Top Loader",
+        "New NES",
+        "New-style NES"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q2457408",
+      "sl": 12
+    },
+    {
+      "label": "dedicated console",
+      "aliases": [
+        "dedicated game console",
+        "dedicated gaming console",
+        "dedicated home console",
+        "early console"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5249798",
+      "sl": 12
+    },
+    {
+      "label": "Entex Select-A-Game",
+      "aliases": [
+        "SAG",
+        "S-A-G"
+      ],
+      "year": 1981,
+      "approx": false,
+      "src": "Q5380510",
+      "sl": 12
+    },
+    {
+      "label": "WowCube",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q55839206",
+      "sl": 12
+    },
+    {
+      "label": "R-Zone",
+      "aliases": [
+        "Tiger R-Zone"
+      ],
+      "year": 1995,
+      "approx": false,
+      "src": "Q7273280",
+      "sl": 12
+    },
+    {
+      "label": "V.Smile",
+      "aliases": [
+        "Vsmile",
+        "VTech Vsmile"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q1055215",
+      "sl": 11
+    },
+    {
+      "label": "CAANOO",
+      "aliases": [
+        "GP2X CAANOO"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q1132204",
+      "sl": 11
+    },
+    {
+      "label": "Gamate",
+      "aliases": [
+        "Bit Corporation Gamate",
+        "Bitcorp Gamate"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q2395462",
+      "sl": 11
+    },
+    {
+      "label": "VTech CreatiVision",
+      "aliases": [
+        "Dick Smith Wizzard"
+      ],
+      "year": 1982,
+      "approx": false,
+      "src": "Q2502670",
+      "sl": 11
+    },
+    {
+      "label": "V.Flash",
+      "aliases": [
+        "V.Smile Pro",
+        "VTech V.Flash"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q3552867",
+      "sl": 11
+    },
+    {
+      "label": "Mega Duck",
+      "aliases": [
+        "Cougar Boy",
+        "Mega Duck WG-108",
+        "Timlex Mega Duck"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q733136",
+      "sl": 11
+    },
+    {
+      "label": "Tomy Tutor",
+      "aliases": [
+        "Grandstand Tutor",
+        "Pyuta",
+        "Pyūta"
+      ],
+      "year": 1982,
+      "approx": false,
+      "src": "Q7820426",
+      "sl": 11
+    },
+    {
+      "label": "XGP",
+      "aliases": [
+        "Extreme Game Player"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1191039",
+      "sl": 10
+    },
+    {
+      "label": "mylo",
+      "aliases": [
+        "My Life Online",
+        "Sony mylo"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q3266448",
+      "sl": 10
+    },
+    {
+      "label": "Pokémon Pikachu",
+      "aliases": [
+        "Pocket Pikachu",
+        "Pokemon Pikachu"
+      ],
+      "year": 1998,
+      "approx": false,
+      "src": "Q3393975",
+      "sl": 10
+    },
+    {
+      "label": "Twin Famicom",
+      "aliases": [],
+      "year": 1986,
+      "approx": false,
+      "src": "Q840933",
+      "sl": 10
+    },
+    {
+      "label": "Nintendo DS family",
+      "aliases": [
+        "DS family",
+        "DS line",
+        "DS series",
+        "Nintendo DS line",
+        "Nintendo DS series"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q10318711",
+      "sl": 9
+    },
+    {
+      "label": "Sega Mega Jet",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1760212",
+      "sl": 9
+    },
+    {
+      "label": "GameKing",
+      "aliases": [
+        "Timetop GameKing"
+      ],
+      "year": 2003,
+      "approx": false,
+      "src": "Q3183771",
+      "sl": 9
+    },
+    {
+      "label": "Panasonic M2",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7130104",
+      "sl": 9
+    },
+    {
+      "label": "VTech Socrates",
+      "aliases": [],
+      "year": 1988,
+      "approx": false,
+      "src": "Q7907638",
+      "sl": 9
+    },
+    {
+      "label": "Cybiko",
+      "aliases": [],
+      "year": 1998,
+      "approx": false,
+      "src": "Q1147227",
+      "sl": 8
+    },
+    {
+      "label": "PSP-3000 serisi",
+      "aliases": [
+        "PSP 3000",
+        "PSP3",
+        "Psp3000",
+        "PlayStation Portable 3000"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q2737730",
+      "sl": 8
+    },
+    {
+      "label": "GPD Win",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q27983315",
+      "sl": 8
+    },
+    {
+      "label": "GPD XD",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q30592482",
+      "sl": 8
+    },
+    {
+      "label": "Ping-O-Tronic",
+      "aliases": [
+        "Sèleco Ping-O-Tronic",
+        "Zanussi Ping-O-Tronic"
+      ],
+      "year": 1974,
+      "approx": false,
+      "src": "Q3388702",
+      "sl": 8
+    },
+    {
+      "label": "Uzebox",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q579739",
+      "sl": 8
+    },
+    {
+      "label": "Analogue Pocket",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q85741461",
+      "sl": 8
+    },
+    {
+      "label": "Zemmix",
+      "aliases": [
+        "Daewoo Electronics Zemmix",
+        "Daewoo Zemmix"
+      ],
+      "year": 1985,
+      "approx": false,
+      "src": "Q908000",
+      "sl": 8
+    },
+    {
+      "label": "GCW Zero",
+      "aliases": [],
+      "year": 2009,
+      "approx": true,
+      "src": "Q16638273",
+      "sl": 7
+    },
+    {
+      "label": "ZX Spectrum Vega",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q25103632",
+      "sl": 7
+    },
+    {
+      "label": "Arduboy",
+      "aliases": [
+        "Bateske Arduboy"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q25389541",
+      "sl": 7
+    },
+    {
+      "label": "PSP Slim",
+      "aliases": [
+        "PlayStation Portable Slim",
+        "PSP S&L",
+        "PSP-2000"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2539086",
+      "sl": 7
+    },
+    {
+      "label": "DigiBLAST",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q3027757",
+      "sl": 7
+    },
+    {
+      "label": "Fantezi video oyun konsolu",
+      "aliases": [
+        "fantasy computer",
+        "fantasy console"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q42342966",
+      "sl": 7
+    },
+    {
+      "label": "Hartung Game Master",
+      "aliases": [
+        "Game Tronic",
+        "Super Game",
+        "Systema 2000"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q5675347",
+      "sl": 7
+    },
+    {
+      "label": "Palmtex Portable Videogame System",
+      "aliases": [
+        "PVS",
+        "Palmsized Videogame System",
+        "PVS Command Console",
+        "Super Micro"
+      ],
+      "year": 1984,
+      "approx": false,
+      "src": "Q58823058",
+      "sl": 7
+    },
+    {
+      "label": "Brick Game",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q115476099",
+      "sl": 6
+    },
+    {
+      "label": "Mi2",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q1830589",
+      "sl": 6
+    },
+    {
+      "label": "Pocket Dream Console",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q1904276",
+      "sl": 6
+    },
+    {
+      "label": "RetroN",
+      "aliases": [
+        "RetroN 3"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q22908292",
+      "sl": 6
+    },
+    {
+      "label": "Konix Multisystem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3816386",
+      "sl": 6
+    },
+    {
+      "label": "Children's Discovery System",
+      "aliases": [
+        "CDS"
+      ],
+      "year": 1981,
+      "approx": false,
+      "src": "Q5098075",
+      "sl": 6
+    },
+    {
+      "label": "Leapfrog Didj",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q6509960",
+      "sl": 6
+    },
+    {
+      "label": "MoMA Eve",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16999869",
+      "sl": 5
+    },
+    {
+      "label": "Design Master Senshi Mangajukuu",
+      "aliases": [
+        "Denshi Manga Juku",
+        "Denshi Mangajuku",
+        "Design Master"
+      ],
+      "year": 1995,
+      "approx": false,
+      "src": "Q18149876",
+      "sl": 5
+    },
+    {
+      "label": "Pelican VG Pocket",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q2416874",
+      "sl": 5
+    },
+    {
+      "label": "Panasonic Jungle",
+      "aliases": [
+        "Jungle"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3190018",
+      "sl": 5
+    },
+    {
+      "label": "Coleco Sonic",
+      "aliases": [
+        "PlayPal",
+        "Pocket Gear"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q3392967",
+      "sl": 5
+    },
+    {
+      "label": "Elektronika IM",
+      "aliases": [],
+      "year": 1986,
+      "approx": false,
+      "src": "Q4530921",
+      "sl": 5
+    },
+    {
+      "label": "Bandai RX-78",
+      "aliases": [
+        "RX-78"
+      ],
+      "year": 1983,
+      "approx": false,
+      "src": "Q4854331",
+      "sl": 5
+    },
+    {
+      "label": "Digi Casse",
+      "aliases": [],
+      "year": 1984,
+      "approx": true,
+      "src": "Q60763054",
+      "sl": 5
+    },
+    {
+      "label": "Romtec Colorvision",
+      "aliases": [
+        "Colorvision"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q60765239",
+      "sl": 5
+    },
+    {
+      "label": "Leapster",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q6509976",
+      "sl": 5
+    },
+    {
+      "label": "Xbox One S",
+      "aliases": [
+        "X One S",
+        "XOne S"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q66712869",
+      "sl": 5
+    },
+    {
+      "label": "Tomytronic 3D",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7820422",
+      "sl": 5
+    },
+    {
+      "label": "Anbernic RG351",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109170709",
+      "sl": 4
+    },
+    {
+      "label": "Indi One",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109290195",
+      "sl": 4
+    },
+    {
+      "label": "Thumby",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q111990345",
+      "sl": 4
+    },
+    {
+      "label": "OneXPlayer",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q114355825",
+      "sl": 4
+    },
+    {
+      "label": "MSI Claw A1M",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q124252480",
+      "sl": 4
+    },
+    {
+      "label": "Nintendo 3DS family",
+      "aliases": [
+        "N3DS family",
+        "Nintendo 3DS line"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19354826",
+      "sl": 4
+    },
+    {
+      "label": "Home video game console generations",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21169359",
+      "sl": 4
+    },
+    {
+      "label": "PC-Engine LT",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q3359590",
+      "sl": 4
+    },
+    {
+      "label": "PlayStation Portable E1000",
+      "aliases": [
+        "PlayStation Portable Street",
+        "PSP-E1000"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q4047066",
+      "sl": 4
+    },
+    {
+      "label": "GPD Win 2",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q48852160",
+      "sl": 4
+    },
+    {
+      "label": "Famicom Data Recorder",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5432911",
+      "sl": 4
+    },
+    {
+      "label": "NEO-GEO mini",
+      "aliases": [
+        "NEOGEO mini"
+      ],
+      "year": 2018,
+      "approx": false,
+      "src": "Q55535853",
+      "sl": 4
+    },
+    {
+      "label": "VTech Variety",
+      "aliases": [
+        "Variety"
+      ],
+      "year": 1983,
+      "approx": false,
+      "src": "Q58822962",
+      "sl": 4
+    },
+    {
+      "label": "Magic table",
+      "aliases": [
+        "Active Cues",
+        "Tover tafel",
+        "Tovertafel"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q58864664",
+      "sl": 4
+    },
+    {
+      "label": "VTech 3D Gamate",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q60787041",
+      "sl": 4
+    },
+    {
+      "label": "Pegasus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7160551",
+      "sl": 4
+    },
+    {
+      "label": "Pixter",
+      "aliases": [],
+      "year": 2000,
+      "approx": false,
+      "src": "Q7199758",
+      "sl": 4
+    },
+    {
+      "label": "SuFami Turbo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7200192",
+      "sl": 4
+    },
+    {
+      "label": "GPD Win Max",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q98553862",
+      "sl": 4
+    },
+    {
+      "label": "TRDR Pocket",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q109974481",
+      "sl": 3
+    },
+    {
+      "label": "Retroid Pocket 2",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q110588891",
+      "sl": 3
+    },
+    {
+      "label": "Etch A Sketch Animator 2000",
+      "aliases": [
+        "Animator 2000"
+      ],
+      "year": 1987,
+      "approx": false,
+      "src": "Q111303693",
+      "sl": 3
+    },
+    {
+      "label": "Ayn Odin",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q112189963",
+      "sl": 3
+    },
+    {
+      "label": "Wikipad",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q112258361",
+      "sl": 3
+    },
+    {
+      "label": "GPD Win 4",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114357889",
+      "sl": 3
+    },
+    {
+      "label": "Red Jade",
+      "aliases": [],
+      "year": 2000,
+      "approx": false,
+      "src": "Q114432776",
+      "sl": 3
+    },
+    {
+      "label": "Nex Playground",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q131686109",
+      "sl": 3
+    },
+    {
+      "label": "JXD S5100",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q16927694",
+      "sl": 3
+    },
+    {
+      "label": "DragonBox Pyra",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q16958214",
+      "sl": 3
+    },
+    {
+      "label": "PlayStation 2 models",
+      "aliases": [
+        "PS2 models",
+        "Sony PS2 models"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q17042738",
+      "sl": 3
+    },
+    {
+      "label": "Game Boy Advance family",
+      "aliases": [
+        "GBA family",
+        "GBA line",
+        "GBA product family",
+        "GBA product line",
+        "GBA product series",
+        "GBA series"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19878359",
+      "sl": 3
+    },
+    {
+      "label": "Gemei X760+",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q2255468",
+      "sl": 3
+    },
+    {
+      "label": "Playmaster",
+      "aliases": [],
+      "year": 1977,
+      "approx": false,
+      "src": "Q24192113",
+      "sl": 3
+    },
+    {
+      "label": "ZX Spectrum Vega+",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q25104558",
+      "sl": 3
+    },
+    {
+      "label": "Swinxs",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q2685346",
+      "sl": 3
+    },
+    {
+      "label": "Color TV-Game Racing 112",
+      "aliases": [
+        "CTG-CR112",
+        "Racing 112",
+        "TV-Game Racing 112",
+        "TVgame Racing 112"
+      ],
+      "year": 1978,
+      "approx": false,
+      "src": "Q2984368",
+      "sl": 3
+    },
+    {
+      "label": "Nintendo M82",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3342048",
+      "sl": 3
+    },
+    {
+      "label": "Xbox 360 S",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4053373",
+      "sl": 3
+    },
+    {
+      "label": "Atari Flashback Portable",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4812832",
+      "sl": 3
+    },
+    {
+      "label": "Dina",
+      "aliases": [
+        "Telegames Personal Arcade"
+      ],
+      "year": 1986,
+      "approx": false,
+      "src": "Q5277829",
+      "sl": 3
+    },
+    {
+      "label": "Archos GamePad",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q528190",
+      "sl": 3
+    },
+    {
+      "label": "Game Gadget",
+      "aliases": [
+        "GameGadget"
+      ],
+      "year": 2012,
+      "approx": false,
+      "src": "Q5519854",
+      "sl": 3
+    },
+    {
+      "label": "Leapster Explorer",
+      "aliases": [
+        "LeadPad Explorer"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q6509979",
+      "sl": 3
+    },
+    {
+      "label": "Sifteo cubes",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7511854",
+      "sl": 3
+    },
+    {
+      "label": "Visteon Dockable Entertainment",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7936490",
+      "sl": 3
+    },
+    {
+      "label": "Toio",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q85809918",
+      "sl": 3
+    },
+    {
+      "label": "Gamebuino",
+      "aliases": [
+        "Gamebuino Classic"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q97261436",
+      "sl": 3
+    },
+    {
+      "label": "Dynavision",
+      "aliases": [],
+      "year": 1983,
+      "approx": false,
+      "src": "Q10269192",
+      "sl": 2
+    },
+    {
+      "label": "ODROID-GO",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q105317199",
+      "sl": 2
+    },
+    {
+      "label": "PoGa",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q108147632",
+      "sl": 2
+    },
+    {
+      "label": "Pokitto",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q112027954",
+      "sl": 2
+    },
+    {
+      "label": "PIECE",
+      "aliases": [
+        "P/ECE"
+      ],
+      "year": 2001,
+      "approx": false,
+      "src": "Q11238715",
+      "sl": 2
+    },
+    {
+      "label": "Meggy Jr RGB",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q112872459",
+      "sl": 2
+    },
+    {
+      "label": "Logitech G CLOUD gaming handheld",
+      "aliases": [
+        "Logitech G CLOUD"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q114222973",
+      "sl": 2
+    },
+    {
+      "label": "Creoqode 2048",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q114357937",
+      "sl": 2
+    },
+    {
+      "label": "Evercade EXP",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114381833",
+      "sl": 2
+    },
+    {
+      "label": "CircuitMess Nibble",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q114543594",
+      "sl": 2
+    },
+    {
+      "label": "ESPboy",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q114562179",
+      "sl": 2
+    },
+    {
+      "label": "nD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114811722",
+      "sl": 2
+    },
+    {
+      "label": "Kitronik GameZip 64",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q114816742",
+      "sl": 2
+    },
+    {
+      "label": "Clockwork GameShell",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q114816903",
+      "sl": 2
+    },
+    {
+      "label": "Retro Duo",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q115074477",
+      "sl": 2
+    },
+    {
+      "label": "OneXPlayer 2",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118391046",
+      "sl": 2
+    },
+    {
+      "label": "AYANEO Slide",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123230102",
+      "sl": 2
+    },
+    {
+      "label": "Tassei Denki Project Nadeshiko",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123230539",
+      "sl": 2
+    },
+    {
+      "label": "Super Pocket",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q124022227",
+      "sl": 2
+    },
+    {
+      "label": "XGP Kids",
+      "aliases": [
+        "GP Kids"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q16570349",
+      "sl": 2
+    },
+    {
+      "label": "Gemei A330",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q2187813",
+      "sl": 2
+    },
+    {
+      "label": "hybrid video game console",
+      "aliases": [
+        "hybrid console",
+        "hybrid game console"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q27496624",
+      "sl": 2
+    },
+    {
+      "label": "Playervision",
+      "aliases": [
+        "Game Stick",
+        "Play Stick"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2756319",
+      "sl": 2
+    },
+    {
+      "label": "PocketFami",
+      "aliases": [
+        "Pocket Famicom"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3392963",
+      "sl": 2
+    },
+    {
+      "label": "QUMO gamebox",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q4047728",
+      "sl": 2
+    },
+    {
+      "label": "Ritmix RZX-50",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q4048343",
+      "sl": 2
+    },
+    {
+      "label": "Auto Slalom",
+      "aliases": [
+        "Elektronika IM-23"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4530959",
+      "sl": 2
+    },
+    {
+      "label": "Electronika IM-26",
+      "aliases": [],
+      "year": 1988,
+      "approx": false,
+      "src": "Q4530960",
+      "sl": 2
+    },
+    {
+      "label": "Action Gamemaster",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4677106",
+      "sl": 2
+    },
+    {
+      "label": "Atari",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4812820",
+      "sl": 2
+    },
+    {
+      "label": "MegaVision",
+      "aliases": [
+        "Mega Master"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q48891556",
+      "sl": 2
+    },
+    {
+      "label": "Dingoo A330",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q570878",
+      "sl": 2
+    },
+    {
+      "label": "PreComputer 1000",
+      "aliases": [
+        "VTech PreComputer 1000"
+      ],
+      "year": 1988,
+      "approx": false,
+      "src": "Q58824359",
+      "sl": 2
+    },
+    {
+      "label": "JXD 1000",
+      "aliases": [
+        "JXD1000"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q6109271",
+      "sl": 2
+    },
+    {
+      "label": "XGP Mini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6168629",
+      "sl": 2
+    },
+    {
+      "label": "Apple Bandai Pippin",
+      "aliases": [
+        "Apple Pippin"
+      ],
+      "year": 1995,
+      "approx": false,
+      "src": "Q621312",
+      "sl": 2
+    },
+    {
+      "label": "Neo Geo AES",
+      "aliases": [
+        "Advanced Entertainment System"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q64428080",
+      "sl": 2
+    },
+    {
+      "label": "Razer Switchblade",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7299529",
+      "sl": 2
+    },
+    {
+      "label": "VTech PreComputer 2000",
+      "aliases": [
+        "Genius Leader 2000"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q7907640",
+      "sl": 2
+    },
+    {
+      "label": "ProScreen",
+      "aliases": [],
+      "year": 1984,
+      "approx": false,
+      "src": "Q97261648",
+      "sl": 2
+    },
+    {
+      "label": "Hyperkin RetroN 77",
+      "aliases": [
+        "RetroN 77"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q108502055",
+      "sl": 1
+    },
+    {
+      "label": "Hyperkin RetroN 5",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q108502160",
+      "sl": 1
+    },
+    {
+      "label": "Hyperkin Retron 1",
+      "aliases": [
+        "Hyperkin FC Loader"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q108502306",
+      "sl": 1
+    },
+    {
+      "label": "Atari Lynx II",
+      "aliases": [
+        "Atari Lynx 2",
+        "Lynx 2",
+        "Lynx II"
+      ],
+      "year": 1991,
+      "approx": false,
+      "src": "Q111472895",
+      "sl": 1
+    },
+    {
+      "label": "Cyber Arcade TV Barbie",
+      "aliases": [
+        "JL2500BB"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q112265019",
+      "sl": 1
+    },
+    {
+      "label": "Pyūta Jr",
+      "aliases": [
+        "Pyuta Jr"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q112860979",
+      "sl": 1
+    },
+    {
+      "label": "New Wave Z400S",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q112865533",
+      "sl": 1
+    },
+    {
+      "label": "Pocket Neopet",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q112872227",
+      "sl": 1
+    },
+    {
+      "label": "iQuest",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q112872311",
+      "sl": 1
+    },
+    {
+      "label": "ODROID",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q112872361",
+      "sl": 1
+    },
+    {
+      "label": "Mignon",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q112872401",
+      "sl": 1
+    },
+    {
+      "label": "Mignonette",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q112872406",
+      "sl": 1
+    },
+    {
+      "label": "DIFRNCE MGC01",
+      "aliases": [
+        "MGC01"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q112872425",
+      "sl": 1
+    },
+    {
+      "label": "Teachermate",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q112872440",
+      "sl": 1
+    },
+    {
+      "label": "VISICOM",
+      "aliases": [
+        "VISICOM C-100"
+      ],
+      "year": 1978,
+      "approx": false,
+      "src": "Q11330544",
+      "sl": 1
+    },
+    {
+      "label": "Gameboard",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114348768",
+      "sl": 1
+    },
+    {
+      "label": "Tovertafel 2",
+      "aliases": [
+        "Magic Table 2"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q114348961",
+      "sl": 1
+    },
+    {
+      "label": "Play! Remote",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q114349466",
+      "sl": 1
+    },
+    {
+      "label": "Light Pong",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114349526",
+      "sl": 1
+    },
+    {
+      "label": "InWin 309 Gaming Edition",
+      "aliases": [
+        "InWin 306 GE"
+      ],
+      "year": 2021,
+      "approx": false,
+      "src": "Q114349582",
+      "sl": 1
+    },
+    {
+      "label": "LaserCube",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114349643",
+      "sl": 1
+    },
+    {
+      "label": "Bud Light BL6",
+      "aliases": [
+        "BL6"
+      ],
+      "year": 2020,
+      "approx": false,
+      "src": "Q114349656",
+      "sl": 1
+    },
+    {
+      "label": "Kittenbot MeowBit",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q114349757",
+      "sl": 1
+    },
+    {
+      "label": "Gem Boy Zero",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114349780",
+      "sl": 1
+    },
+    {
+      "label": "Circuit Gem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114355482",
+      "sl": 1
+    },
+    {
+      "label": "microByte",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q114355541",
+      "sl": 1
+    },
+    {
+      "label": "Kitronik Arcade",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q114355764",
+      "sl": 1
+    },
+    {
+      "label": "AYA Neo 2021 Pro",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q114355930",
+      "sl": 1
+    },
+    {
+      "label": "GPD XP",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q114357648",
+      "sl": 1
+    },
+    {
+      "label": "Creoqode LYRA",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114357897",
+      "sl": 1
+    },
+    {
+      "label": "Creoqode PYXA",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114357922",
+      "sl": 1
+    },
+    {
+      "label": "Miyoo Mini",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q114358017",
+      "sl": 1
+    },
+    {
+      "label": "Monon Color",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q114442452",
+      "sl": 1
+    },
+    {
+      "label": "Gamebuino Meta",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q114542104",
+      "sl": 1
+    },
+    {
+      "label": "MAKERbuino",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q114543332",
+      "sl": 1
+    },
+    {
+      "label": "Retroid Pocket 2+",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114562247",
+      "sl": 1
+    },
+    {
+      "label": "Retroid Pocket 3",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114562286",
+      "sl": 1
+    },
+    {
+      "label": "PocketStar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114562302",
+      "sl": 1
+    },
+    {
+      "label": "Asterisk",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q114562341",
+      "sl": 1
+    },
+    {
+      "label": "TinyPi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114562350",
+      "sl": 1
+    },
+    {
+      "label": "TinyTan BTS Tamagotchi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114562363",
+      "sl": 1
+    },
+    {
+      "label": "GameForce CHI",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q114562388",
+      "sl": 1
+    },
+    {
+      "label": "FunKey S",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q114568814",
+      "sl": 1
+    },
+    {
+      "label": "32blit",
+      "aliases": [
+        "PIM535"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q114568853",
+      "sl": 1
+    },
+    {
+      "label": "Pimoroni PicoSystem",
+      "aliases": [
+        "PicoSystem",
+        "PIM559"
+      ],
+      "year": 2021,
+      "approx": false,
+      "src": "Q114568902",
+      "sl": 1
+    },
+    {
+      "label": "Open Game Station",
+      "aliases": [],
+      "year": 2019,
+      "approx": true,
+      "src": "Q114653762",
+      "sl": 1
+    },
+    {
+      "label": "Atari Flashback Portable",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q114797735",
+      "sl": 1
+    },
+    {
+      "label": "Warrior 64",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114810601",
+      "sl": 1
+    },
+    {
+      "label": "unnamed SNK console",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114811062",
+      "sl": 1
+    },
+    {
+      "label": "Yinlips YDP-G18",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q114815892",
+      "sl": 1
+    },
+    {
+      "label": "Namco Museum Mini Player",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q114816581",
+      "sl": 1
+    },
+    {
+      "label": "MintyPi",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q114816643",
+      "sl": 1
+    },
+    {
+      "label": "Adafruit PyGamer",
+      "aliases": [
+        "PyGamer"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q114833800",
+      "sl": 1
+    },
+    {
+      "label": "unnamed Amazon console",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114833915",
+      "sl": 1
+    },
+    {
+      "label": "Asus Gamebox",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114833971",
+      "sl": 1
+    },
+    {
+      "label": "Cary42",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q114834055",
+      "sl": 1
+    },
+    {
+      "label": "Slow Games",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q114834282",
+      "sl": 1
+    },
+    {
+      "label": "GP2X F100",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114924419",
+      "sl": 1
+    },
+    {
+      "label": "GP2X F200",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114924455",
+      "sl": 1
+    },
+    {
+      "label": "RetroUSB-AVS",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q115092698",
+      "sl": 1
+    },
+    {
+      "label": "Nintendo Switch – OLED Model The Legend of Zelda™: Tears of the Kingdom Edition",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q118274569",
+      "sl": 1
+    },
+    {
+      "label": "Lenovo Legion Play",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q121722854",
+      "sl": 1
+    },
+    {
+      "label": "LaVie Mini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q121723002",
+      "sl": 1
+    },
+    {
+      "label": "AOKZOE A1 Pro",
+      "aliases": [
+        "AOKZOE A1Pro"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q121724927",
+      "sl": 1
+    },
+    {
+      "label": "AYANEO Flip",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123230561",
+      "sl": 1
+    },
+    {
+      "label": "Retroid Pocket Flip",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123230637",
+      "sl": 1
+    },
+    {
+      "label": "Retroid Pocket 3+",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123230651",
+      "sl": 1
+    },
+    {
+      "label": "M17",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123532096",
+      "sl": 1
+    },
+    {
+      "label": "Anbernic RG ARC",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123532162",
+      "sl": 1
+    },
+    {
+      "label": "Tassei Denki Project RadaR",
+      "aliases": [
+        "Project Radar"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q124052252",
+      "sl": 1
+    },
+    {
+      "label": "Sega CD 32X",
+      "aliases": [
+        "Sega 32X CD"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q125546101",
+      "sl": 1
+    },
+    {
+      "label": "Master System III",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1260061",
+      "sl": 1
+    },
+    {
+      "label": "Alex Video Spiel TG-621",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12744577",
+      "sl": 1
+    },
+    {
+      "label": "The 400 Mini",
+      "aliases": [
+        "The400 Mini"
+      ],
+      "year": 2024,
+      "approx": false,
+      "src": "Q127669857",
+      "sl": 1
+    },
+    {
+      "label": "OneStation",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q12773048",
+      "sl": 1
+    },
+    {
+      "label": "MyArcade Gamer V",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q129625536",
+      "sl": 1
+    },
+    {
+      "label": "handheld console",
+      "aliases": [
+        "Gaming handheld",
+        "Mobile console",
+        "Portable console"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q139996086",
+      "sl": 1
+    },
+    {
+      "label": "V.Smile Pocket",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q15141706",
+      "sl": 1
+    },
+    {
+      "label": "game calculator",
+      "aliases": [
+        "calculator game"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q17231745",
+      "sl": 1
+    },
+    {
+      "label": "Shield",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19788489",
+      "sl": 1
+    },
+    {
+      "label": "JXD 3000",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q2137785",
+      "sl": 1
+    },
+    {
+      "label": "Handy FamiEight",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3126733",
+      "sl": 1
+    },
+    {
+      "label": "Hyperkin SupaBoy",
+      "aliases": [
+        "SupaBoy"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q3504023",
+      "sl": 1
+    },
+    {
+      "label": "Super Famicom Box",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3504180",
+      "sl": 1
+    },
+    {
+      "label": "Megadrive Portable",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q4043904",
+      "sl": 1
+    },
+    {
+      "label": "Ritmix RZX-40",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q4048342",
+      "sl": 1
+    },
+    {
+      "label": "Pong-style video games",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4197725",
+      "sl": 1
+    },
+    {
+      "label": "Mickey Mouse",
+      "aliases": [
+        "Elektronika 24-01"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4530924",
+      "sl": 1
+    },
+    {
+      "label": "Cheerful Cook",
+      "aliases": [
+        "Elektronika IM-04"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4530951",
+      "sl": 1
+    },
+    {
+      "label": "Hockey",
+      "aliases": [
+        "Elektronika IM-10"
+      ],
+      "year": 1988,
+      "approx": false,
+      "src": "Q4530954",
+      "sl": 1
+    },
+    {
+      "label": "Yinlips YDP-G19",
+      "aliases": [
+        "YDP-G19"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q55662883",
+      "sl": 1
+    },
+    {
+      "label": "Super Game Boy 2",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q56322539",
+      "sl": 1
+    },
+    {
+      "label": "Grandstand Light Games",
+      "aliases": [
+        "Light Games"
+      ],
+      "year": 1988,
+      "approx": false,
+      "src": "Q58824202",
+      "sl": 1
+    },
+    {
+      "label": "PasoGo",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q58827827",
+      "sl": 1
+    },
+    {
+      "label": "K's Kids K-Magic",
+      "aliases": [
+        "K-Magic"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q58842116",
+      "sl": 1
+    },
+    {
+      "label": "Fisher Price iXL",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q58842133",
+      "sl": 1
+    },
+    {
+      "label": "Super Pong",
+      "aliases": [
+        "Atari Super Pong",
+        "C-140"
+      ],
+      "year": 1977,
+      "approx": false,
+      "src": "Q60802812",
+      "sl": 1
+    },
+    {
+      "label": "Commodore TV Game 3000H",
+      "aliases": [],
+      "year": 1977,
+      "approx": false,
+      "src": "Q65963648",
+      "sl": 1
+    },
+    {
+      "label": "Xbox One S All-Digital Edition",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q66712874",
+      "sl": 1
+    },
+    {
+      "label": "Visicom Video Computer System Model COM-100",
+      "aliases": [
+        "Visicom 100",
+        "Visicom COM-100"
+      ],
+      "year": 1978,
+      "approx": false,
+      "src": "Q70094339",
+      "sl": 1
+    },
+    {
+      "label": "Retro Duo Portable",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q7316980",
+      "sl": 1
+    },
+    {
+      "label": "New Neo Geo Pocket Color",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85866439",
+      "sl": 1
+    }
+  ]
+}

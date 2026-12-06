@@ -1,0 +1,929 @@
+{
+ "pool": "bilgisayar_markasi",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Apple",
+   "aliases": [
+    "AAPL",
+    "Apple Computer Incorporated",
+    "Apple Computer",
+    "Apple Computer Inc",
+    "Apple Incorporated",
+    "Apple Inc"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q312",
+   "sl": 184
+  },
+  {
+   "label": "Microsoft",
+   "aliases": [
+    "Micro-Soft",
+    "Microsoft Corp.",
+    "Microsoft Corporation",
+    "MSFT"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q2283",
+   "sl": 178
+  },
+  {
+   "label": "Sony",
+   "aliases": [
+    "Sony Europe",
+    "Sony Corp.",
+    "Sony Corporation",
+    "Sony Group Corporation",
+    "Sony Group"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q41187",
+   "sl": 114
+  },
+  {
+   "label": "IBM",
+   "aliases": [
+    "Uluslararası İş Makineleri",
+    "I.B.M.",
+    "IBM Corporation",
+    "International Business Machines",
+    "Big Blue"
+   ],
+   "year": 1911,
+   "approx": false,
+   "src": "Q37156",
+   "sl": 113
+  },
+  {
+   "label": "Intel",
+   "aliases": [
+    "Intel Corp.",
+    "Intel Corporation",
+    "Integrated Electronics",
+    "Integrated Electronics Corporation"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q248",
+   "sl": 103
+  },
+  {
+   "label": "Huawei",
+   "aliases": [
+    "Huawei Technologies"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q160120",
+   "sl": 95
+  },
+  {
+   "label": "Xiaomi",
+   "aliases": [
+    "Xiaomi Türkiye",
+    "Xiaomi Tech"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1636958",
+   "sl": 88
+  },
+  {
+   "label": "Hewlett-Packard",
+   "aliases": [],
+   "year": 1939,
+   "approx": false,
+   "src": "Q80978",
+   "sl": 86
+  },
+  {
+   "label": "Lenovo",
+   "aliases": [
+    "Lenovo Group",
+    "Lenovo Group Limited",
+    "Lenovo Group Ltd."
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q14799",
+   "sl": 83
+  },
+  {
+   "label": "Dell",
+   "aliases": [
+    "Dell Incorporated",
+    "Dell Inc."
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q30873",
+   "sl": 81
+  },
+  {
+   "label": "Valve",
+   "aliases": [
+    "Valve Şirketi",
+    "Valve Software",
+    "Valve Corp.",
+    "Valve Corporation"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q193559",
+   "sl": 76
+  },
+  {
+   "label": "Toshiba",
+   "aliases": [
+    "TOSHIBA CORPORATION"
+   ],
+   "year": 1875,
+   "approx": false,
+   "src": "Q49125",
+   "sl": 75
+  },
+  {
+   "label": "Blogger",
+   "aliases": [
+    "Blogger.com",
+    "Blogspot",
+    "Blogspot.com",
+    "Buloger",
+    "Bulogır"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q171186",
+   "sl": 74
+  },
+  {
+   "label": "Canon",
+   "aliases": [
+    "Canon Inc."
+   ],
+   "year": 1937,
+   "approx": false,
+   "src": "Q62621",
+   "sl": 71
+  },
+  {
+   "label": "ASUS",
+   "aliases": [
+    "ASUSTeK"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q152864",
+   "sl": 71
+  },
+  {
+   "label": "Cisco Systems",
+   "aliases": [
+    "Cisco Onay Sistemleri",
+    "Cisco Systems Inc.",
+    "CSCO",
+    "Cisco"
+   ],
+   "year": 1984,
+   "approx": true,
+   "src": "Q173395",
+   "sl": 70
+  },
+  {
+   "label": "RFID",
+   "aliases": [
+    "Çeşitli RFID Yazılımları",
+    "radio-frequency identification"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q104954",
+   "sl": 64
+  },
+  {
+   "label": "Acer",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q481778",
+   "sl": 61
+  },
+  {
+   "label": "Samsung Electronics",
+   "aliases": [
+    "Samsung Semiconductor"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q20718",
+   "sl": 61
+  },
+  {
+   "label": "Foxconn",
+   "aliases": [
+    "Foxconn Technology Group"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q463094",
+   "sl": 56
+  },
+  {
+   "label": "Qualcomm",
+   "aliases": [
+    "QUALCOMM Incorporated"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q544847",
+   "sl": 56
+  },
+  {
+   "label": "Fujitsu",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "Q186394",
+   "sl": 52
+  },
+  {
+   "label": "Atari",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q207922",
+   "sl": 50
+  },
+  {
+   "label": "ZTE",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q136484",
+   "sl": 50
+  },
+  {
+   "label": "Commodore International",
+   "aliases": [
+    "Commodore"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q208305",
+   "sl": 46
+  },
+  {
+   "label": "Compaq",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q324603",
+   "sl": 46
+  },
+  {
+   "label": "3M",
+   "aliases": [
+    "MMM"
+   ],
+   "year": 1902,
+   "approx": false,
+   "src": "Q159433",
+   "sl": 46
+  },
+  {
+   "label": "ASML",
+   "aliases": [
+    "ASM Lithography",
+    "ASML Holding",
+    "ASML Holding N.V."
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q297879",
+   "sl": 44
+  },
+  {
+   "label": "EA Sports",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q869106",
+   "sl": 41
+  },
+  {
+   "label": "Snapdragon",
+   "aliases": [
+    "Qualcomm Snapdragon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1193262",
+   "sl": 40
+  },
+  {
+   "label": "Honeywell",
+   "aliases": [
+    "HON"
+   ],
+   "year": 1885,
+   "approx": false,
+   "src": "Q898208",
+   "sl": 38
+  },
+  {
+   "label": "Napster",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q275141",
+   "sl": 38
+  },
+  {
+   "label": "Micro-Star International",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q502935",
+   "sl": 38
+  },
+  {
+   "label": "Silicon Graphics",
+   "aliases": [
+    "Silicon Grafikleri"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q623459",
+   "sl": 37
+  },
+  {
+   "label": "RCA",
+   "aliases": [
+    "RCA Corporation"
+   ],
+   "year": 1919,
+   "approx": true,
+   "src": "Q218038",
+   "sl": 37
+  },
+  {
+   "label": "Razer",
+   "aliases": [
+    "Razer Inc."
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q367412",
+   "sl": 37
+  },
+  {
+   "label": "Nortel",
+   "aliases": [
+    "Bay Networks",
+    "Nortel Networks",
+    "Northern Telecom"
+   ],
+   "year": 1895,
+   "approx": false,
+   "src": "Q464996",
+   "sl": 36
+  },
+  {
+   "label": "SK Hynix",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q370719",
+   "sl": 36
+  },
+  {
+   "label": "Alienware",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q937801",
+   "sl": 34
+  },
+  {
+   "label": "TCL Technology",
+   "aliases": [
+    "TCL"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q733958",
+   "sl": 34
+  },
+  {
+   "label": "Haier",
+   "aliases": [
+    "Haier Group"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q1143211",
+   "sl": 33
+  },
+  {
+   "label": "HP Inc.",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q21404084",
+   "sl": 32
+  },
+  {
+   "label": "VAIO",
+   "aliases": [
+    "Sony VAIO"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q849488",
+   "sl": 32
+  },
+  {
+   "label": "Infineon Technologies",
+   "aliases": [
+    "Infineon Technologies AG"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q311394",
+   "sl": 32
+  },
+  {
+   "label": "Xilinx",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q1046482",
+   "sl": 32
+  },
+  {
+   "label": "Micron Technology",
+   "aliases": [
+    "Micron",
+    "Micron Technology Inc."
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q1197548",
+   "sl": 31
+  },
+  {
+   "label": "VIA Technologies",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q633839",
+   "sl": 31
+  },
+  {
+   "label": "Hewlett Packard Enterprise",
+   "aliases": [
+    "HP Enterprise",
+    "HPE"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q19923099",
+   "sl": 30
+  },
+  {
+   "label": "3dfx Interactive",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q229698",
+   "sl": 29
+  },
+  {
+   "label": "JetBrains",
+   "aliases": [
+    "JetBrains s.r.o."
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1688472",
+   "sl": 29
+  },
+  {
+   "label": "ADATA",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q352669",
+   "sl": 27
+  },
+  {
+   "label": "Panda Software",
+   "aliases": [
+    "Panda Security"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q666869",
+   "sl": 27
+  },
+  {
+   "label": "SCS Software",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1470335",
+   "sl": 27
+  },
+  {
+   "label": "Wacom",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q1044773",
+   "sl": 27
+  },
+  {
+   "label": "NetApp",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q727883",
+   "sl": 27
+  },
+  {
+   "label": "Sinclair Research",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q4409",
+   "sl": 26
+  },
+  {
+   "label": "ASRock",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q93894",
+   "sl": 25
+  },
+  {
+   "label": "Quanta Computer",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q696743",
+   "sl": 25
+  },
+  {
+   "label": "PackardBell",
+   "aliases": [
+    "Packard Bell"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q1129996",
+   "sl": 24
+  },
+  {
+   "label": "Synopsys",
+   "aliases": [
+    "Synopsys Inc.",
+    "Optimal Solutions"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q2303478",
+   "sl": 23
+  },
+  {
+   "label": "Fujitsu Siemens Computers",
+   "aliases": [
+    "Fujitsu Siemens"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q312590",
+   "sl": 22
+  },
+  {
+   "label": "Acorn Computers",
+   "aliases": [
+    "Acorn Computers Ltd.",
+    "Acorn Ltd."
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q342149",
+   "sl": 22
+  },
+  {
+   "label": "Webex",
+   "aliases": [
+    "Cisco Webex",
+    "Webex by Cisco"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q498944",
+   "sl": 22
+  },
+  {
+   "label": "English Electric",
+   "aliases": [],
+   "year": 1918,
+   "approx": false,
+   "src": "Q1342845",
+   "sl": 21
+  },
+  {
+   "label": "Globalstar",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1202533",
+   "sl": 21
+  },
+  {
+   "label": "ABBYY",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q286774",
+   "sl": 21
+  },
+  {
+   "label": "Gateway",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q2167391",
+   "sl": 20
+  },
+  {
+   "label": "Palo Alto Networks",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q7128508",
+   "sl": 20
+  },
+  {
+   "label": "Binary Runtime Environment for Wireless",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q863516",
+   "sl": 20
+  },
+  {
+   "label": "yazılım şirketi",
+   "aliases": [
+    "bilgisayar yazılım şirketi",
+    "yazılım geliştirme şirketi",
+    "software company"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1058914",
+   "sl": 20
+  },
+  {
+   "label": "MITS",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q1029222",
+   "sl": 19
+  },
+  {
+   "label": "Groupe Bull",
+   "aliases": [],
+   "year": 1931,
+   "approx": false,
+   "src": "Q1004175",
+   "sl": 19
+  },
+  {
+   "label": "Windows Live Spaces",
+   "aliases": [
+    "MSN Spaces"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q876646",
+   "sl": 19
+  },
+  {
+   "label": "Hızlı şarj",
+   "aliases": [
+    "Quick Charge"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q28456421",
+   "sl": 19
+  },
+  {
+   "label": "Kioxia",
+   "aliases": [
+    "Toshiba Memory"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28840043",
+   "sl": 19
+  },
+  {
+   "label": "Be Incorporated",
+   "aliases": [
+    "Be Inc."
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q791615",
+   "sl": 18
+  },
+  {
+   "label": "NTT Data",
+   "aliases": [
+    "NTT Data Group"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q1030691",
+   "sl": 18
+  },
+  {
+   "label": "Medion",
+   "aliases": [
+    "MEDION AG",
+    "medion GmbH"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q136915",
+   "sl": 18
+  },
+  {
+   "label": "Cadence Design Systems",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q608776",
+   "sl": 18
+  },
+  {
+   "label": "Raytheon BBN",
+   "aliases": [
+    "BBN Technologies"
+   ],
+   "year": 1948,
+   "approx": false,
+   "src": "Q891612",
+   "sl": 18
+  },
+  {
+   "label": "Marconi Company",
+   "aliases": [],
+   "year": 1897,
+   "approx": false,
+   "src": "Q2989830",
+   "sl": 17
+  },
+  {
+   "label": "Sapphire Technology",
+   "aliases": [
+    "Sapphire"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q745428",
+   "sl": 17
+  },
+  {
+   "label": "Supermicro",
+   "aliases": [
+    "Super Micro Computer"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1817174",
+   "sl": 16
+  },
+  {
+   "label": "Dell Technologies",
+   "aliases": [
+    "Dell Technologies Inc."
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q27500963",
+   "sl": 16
+  },
+  {
+   "label": "Ulead Systems",
+   "aliases": [
+    "Ulead"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q696884",
+   "sl": 16
+  },
+  {
+   "label": "eMachines",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q930816",
+   "sl": 14
+  },
+  {
+   "label": "Groq",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q126050137",
+   "sl": 14
+  },
+  {
+   "label": "Seattle Computer Products",
+   "aliases": [
+    "SCP",
+    "Seattle Bilgisayar Ürünleri"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q1093670",
+   "sl": 14
+  },
+  {
+   "label": "En büyük yazılım şirketleri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1086257",
+   "sl": 14
+  },
+  {
+   "label": "Atari Corporation",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q3627870",
+   "sl": 13
+  },
+  {
+   "label": "Chuwi",
+   "aliases": [
+    "CHUWI Company"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q50413464",
+   "sl": 12
+  },
+  {
+   "label": "Samsung Electro-Mechanics",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q627018",
+   "sl": 12
+  },
+  {
+   "label": "Electronika",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2944257",
+   "sl": 11
+  },
+  {
+   "label": "Traf-O-Data",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q2632842",
+   "sl": 9
+  },
+  {
+   "label": "Waves Audio",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q7975533",
+   "sl": 8
+  }
+ ]
+}

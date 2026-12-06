@@ -1,0 +1,2529 @@
+{
+ "pool": "yabanci_sarkici",
+ "mode": "a",
+ "expect": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Michael Jackson",
+   "aliases": [],
+   "year": null,
+   "src": "Q2831",
+   "sl": 324,
+   "approx": false
+  },
+  {
+   "label": "The Beatles",
+   "aliases": [],
+   "year": null,
+   "src": "Q1299",
+   "sl": 246,
+   "approx": false
+  },
+  {
+   "label": "Shakira",
+   "aliases": [
+    "Şakira"
+   ],
+   "year": null,
+   "src": "Q34424",
+   "sl": 240,
+   "approx": false
+  },
+  {
+   "label": "Basshunter",
+   "aliases": [],
+   "year": null,
+   "src": "Q383541",
+   "sl": 221,
+   "approx": false
+  },
+  {
+   "label": "Elvis Presley",
+   "aliases": [
+    "Elvis A. Presley"
+   ],
+   "year": null,
+   "src": "Q303",
+   "sl": 216,
+   "approx": false
+  },
+  {
+   "label": "Marlene Dietrich",
+   "aliases": [
+    "Dietrich",
+    "Maria Magdalena Dietrich"
+   ],
+   "year": null,
+   "src": "Q4612",
+   "sl": 204,
+   "approx": false
+  },
+  {
+   "label": "Lady Gaga",
+   "aliases": [],
+   "year": null,
+   "src": "Q19848",
+   "sl": 199,
+   "approx": false
+  },
+  {
+   "label": "The Carpenters",
+   "aliases": [],
+   "year": null,
+   "src": "Q223495",
+   "sl": 195,
+   "approx": false
+  },
+  {
+   "label": "Madonna",
+   "aliases": [
+    "Madonna Ciccone"
+   ],
+   "year": null,
+   "src": "Q1744",
+   "sl": 195,
+   "approx": false
+  },
+  {
+   "label": "Queen",
+   "aliases": [],
+   "year": null,
+   "src": "Q15862",
+   "sl": 190,
+   "approx": false
+  },
+  {
+   "label": "The Doors",
+   "aliases": [
+    "Doors"
+   ],
+   "year": null,
+   "src": "Q45354",
+   "sl": 187,
+   "approx": false
+  },
+  {
+   "label": "John Lennon",
+   "aliases": [],
+   "year": null,
+   "src": "Q1203",
+   "sl": 186,
+   "approx": false
+  },
+  {
+   "label": "Bob Dylan",
+   "aliases": [],
+   "year": null,
+   "src": "Q392",
+   "sl": 185,
+   "approx": false
+  },
+  {
+   "label": "Louis Armstrong",
+   "aliases": [],
+   "year": null,
+   "src": "Q1779",
+   "sl": 181,
+   "approx": false
+  },
+  {
+   "label": "Taylor Swift",
+   "aliases": [],
+   "year": null,
+   "src": "Q26876",
+   "sl": 181,
+   "approx": false
+  },
+  {
+   "label": "Justin Bieber",
+   "aliases": [],
+   "year": null,
+   "src": "Q34086",
+   "sl": 181,
+   "approx": false
+  },
+  {
+   "label": "Beyoncé",
+   "aliases": [
+    "Beyonce"
+   ],
+   "year": null,
+   "src": "Q36153",
+   "sl": 179,
+   "approx": false
+  },
+  {
+   "label": "Freddie Mercury",
+   "aliases": [],
+   "year": null,
+   "src": "Q15869",
+   "sl": 176,
+   "approx": false
+  },
+  {
+   "label": "Eminem",
+   "aliases": [],
+   "year": null,
+   "src": "Q5608",
+   "sl": 175,
+   "approx": false
+  },
+  {
+   "label": "Bob Marley",
+   "aliases": [],
+   "year": null,
+   "src": "Q409",
+   "sl": 166,
+   "approx": false
+  },
+  {
+   "label": "Céline Dion",
+   "aliases": [
+    "Celine Dion"
+   ],
+   "year": null,
+   "src": "Q5105",
+   "sl": 163,
+   "approx": false
+  },
+  {
+   "label": "ABBA",
+   "aliases": [],
+   "year": null,
+   "src": "Q18233",
+   "sl": 162,
+   "approx": false
+  },
+  {
+   "label": "Lana Del Rey",
+   "aliases": [
+    "Lana Del Ray"
+   ],
+   "year": null,
+   "src": "Q37150",
+   "sl": 162,
+   "approx": false
+  },
+  {
+   "label": "Rihanna",
+   "aliases": [],
+   "year": null,
+   "src": "Q36844",
+   "sl": 159,
+   "approx": false
+  },
+  {
+   "label": "Judy Garland",
+   "aliases": [],
+   "year": null,
+   "src": "Q11637",
+   "sl": 153,
+   "approx": false
+  },
+  {
+   "label": "Brigitte Bardot",
+   "aliases": [
+    "Brigitte Anne-Marie Bardot"
+   ],
+   "year": null,
+   "src": "Q36268",
+   "sl": 153,
+   "approx": false
+  },
+  {
+   "label": "Anggun",
+   "aliases": [
+    "Anggun Cipta Sasmi"
+   ],
+   "year": null,
+   "src": "Q221310",
+   "sl": 151,
+   "approx": false
+  },
+  {
+   "label": "Agnes Monica",
+   "aliases": [
+    "Agnez Mo"
+   ],
+   "year": null,
+   "src": "Q1362169",
+   "sl": 149,
+   "approx": false
+  },
+  {
+   "label": "Britney Spears",
+   "aliases": [],
+   "year": null,
+   "src": "Q11975",
+   "sl": 149,
+   "approx": false
+  },
+  {
+   "label": "Paul McCartney",
+   "aliases": [],
+   "year": null,
+   "src": "Q2599",
+   "sl": 149,
+   "approx": false
+  },
+  {
+   "label": "Édith Piaf",
+   "aliases": [],
+   "year": null,
+   "src": "Q1631",
+   "sl": 147,
+   "approx": false
+  },
+  {
+   "label": "Ariana Grande",
+   "aliases": [],
+   "year": null,
+   "src": "Q151892",
+   "sl": 144,
+   "approx": false
+  },
+  {
+   "label": "Lordi",
+   "aliases": [],
+   "year": null,
+   "src": "Q23471",
+   "sl": 143,
+   "approx": false
+  },
+  {
+   "label": "Miley Cyrus",
+   "aliases": [
+    "Miley",
+    "Destiny Cyrus"
+   ],
+   "year": null,
+   "src": "Q4235",
+   "sl": 143,
+   "approx": false
+  },
+  {
+   "label": "Frank Sinatra",
+   "aliases": [],
+   "year": null,
+   "src": "Q40912",
+   "sl": 141,
+   "approx": false
+  },
+  {
+   "label": "The Rolling Stones",
+   "aliases": [],
+   "year": null,
+   "src": "Q11036",
+   "sl": 139,
+   "approx": false
+  },
+  {
+   "label": "Jennifer Lopez",
+   "aliases": [
+    "J.lo"
+   ],
+   "year": null,
+   "src": "Q40715",
+   "sl": 139,
+   "approx": false
+  },
+  {
+   "label": "Katy Perry",
+   "aliases": [
+    "Katheryn Elizabeth Hudson"
+   ],
+   "year": null,
+   "src": "Q42493",
+   "sl": 139,
+   "approx": false
+  },
+  {
+   "label": "Adele",
+   "aliases": [
+    "Adele Adkins"
+   ],
+   "year": null,
+   "src": "Q23215",
+   "sl": 138,
+   "approx": false
+  },
+  {
+   "label": "Avril Lavigne",
+   "aliases": [
+    "AVRİL LAVİNGE",
+    "Avril Ramona Lavigne"
+   ],
+   "year": null,
+   "src": "Q30449",
+   "sl": 138,
+   "approx": false
+  },
+  {
+   "label": "Whitney Houston",
+   "aliases": [
+    "Whitney Elizabeth Houston"
+   ],
+   "year": null,
+   "src": "Q34389",
+   "sl": 137,
+   "approx": false
+  },
+  {
+   "label": "Will Smith",
+   "aliases": [],
+   "year": null,
+   "src": "Q40096",
+   "sl": 137,
+   "approx": false
+  },
+  {
+   "label": "David Bowie",
+   "aliases": [],
+   "year": null,
+   "src": "Q5383",
+   "sl": 136,
+   "approx": false
+  },
+  {
+   "label": "Jimi Hendrix",
+   "aliases": [],
+   "year": null,
+   "src": "Q5928",
+   "sl": 136,
+   "approx": false
+  },
+  {
+   "label": "Demi Lovato",
+   "aliases": [
+    "Demetria Devonne Lovato"
+   ],
+   "year": null,
+   "src": "Q41173",
+   "sl": 134,
+   "approx": false
+  },
+  {
+   "label": "Leonard Cohen",
+   "aliases": [],
+   "year": null,
+   "src": "Q1276",
+   "sl": 131,
+   "approx": false
+  },
+  {
+   "label": "Amy Winehouse",
+   "aliases": [],
+   "year": null,
+   "src": "Q15897",
+   "sl": 131,
+   "approx": false
+  },
+  {
+   "label": "Metallica",
+   "aliases": [],
+   "year": null,
+   "src": "Q15920",
+   "sl": 130,
+   "approx": false
+  },
+  {
+   "label": "Valeri Leontyev",
+   "aliases": [
+    "Valery Leontiev"
+   ],
+   "year": null,
+   "src": "Q32927",
+   "sl": 128,
+   "approx": false
+  },
+  {
+   "label": "Billie Eilish",
+   "aliases": [],
+   "year": null,
+   "src": "Q29564107",
+   "sl": 127,
+   "approx": false
+  },
+  {
+   "label": "Mariah Carey",
+   "aliases": [],
+   "year": null,
+   "src": "Q41076",
+   "sl": 127,
+   "approx": false
+  },
+  {
+   "label": "BTS",
+   "aliases": [],
+   "year": null,
+   "src": "Q13580495",
+   "sl": 126,
+   "approx": false
+  },
+  {
+   "label": "George Harrison",
+   "aliases": [],
+   "year": null,
+   "src": "Q2643",
+   "sl": 125,
+   "approx": false
+  },
+  {
+   "label": "Kylie Minogue",
+   "aliases": [
+    "Kylie Ann Minogue"
+   ],
+   "year": null,
+   "src": "Q11998",
+   "sl": 124,
+   "approx": false
+  },
+  {
+   "label": "Selena",
+   "aliases": [
+    "Selena Quintanilla Perez"
+   ],
+   "year": null,
+   "src": "Q23543",
+   "sl": 124,
+   "approx": false
+  },
+  {
+   "label": "Bing Crosby",
+   "aliases": [
+    "Harry Lillis Crosby"
+   ],
+   "year": null,
+   "src": "Q72984",
+   "sl": 123,
+   "approx": false
+  },
+  {
+   "label": "Cher",
+   "aliases": [
+    "Bonnie Jo Mason"
+   ],
+   "year": null,
+   "src": "Q12003",
+   "sl": 121,
+   "approx": false
+  },
+  {
+   "label": "Led Zeppelin",
+   "aliases": [],
+   "year": null,
+   "src": "Q2331",
+   "sl": 120,
+   "approx": false
+  },
+  {
+   "label": "Johnny Cash",
+   "aliases": [],
+   "year": null,
+   "src": "Q42775",
+   "sl": 119,
+   "approx": false
+  },
+  {
+   "label": "Aretha Franklin",
+   "aliases": [
+    "Aretha Louise Franklin"
+   ],
+   "year": null,
+   "src": "Q125121",
+   "sl": 118,
+   "approx": false
+  },
+  {
+   "label": "Elton John",
+   "aliases": [],
+   "year": null,
+   "src": "Q2808",
+   "sl": 118,
+   "approx": false
+  },
+  {
+   "label": "Linkin Park",
+   "aliases": [],
+   "year": null,
+   "src": "Q261",
+   "sl": 117,
+   "approx": false
+  },
+  {
+   "label": "Luciano Pavarotti",
+   "aliases": [],
+   "year": null,
+   "src": "Q37615",
+   "sl": 117,
+   "approx": false
+  },
+  {
+   "label": "Nicki Minaj",
+   "aliases": [],
+   "year": null,
+   "src": "Q162202",
+   "sl": 116,
+   "approx": false
+  },
+  {
+   "label": "Nirvana",
+   "aliases": [],
+   "year": null,
+   "src": "Q11649",
+   "sl": 115,
+   "approx": false
+  },
+  {
+   "label": "Lila Downs",
+   "aliases": [],
+   "year": null,
+   "src": "Q23880",
+   "sl": 115,
+   "approx": false
+  },
+  {
+   "label": "U2",
+   "aliases": [],
+   "year": null,
+   "src": "Q396",
+   "sl": 115,
+   "approx": false
+  },
+  {
+   "label": "Dua Lipa",
+   "aliases": [],
+   "year": null,
+   "src": "Q21914464",
+   "sl": 115,
+   "approx": false
+  },
+  {
+   "label": "Tina Turner",
+   "aliases": [],
+   "year": null,
+   "src": "Q131814",
+   "sl": 114,
+   "approx": false
+  },
+  {
+   "label": "Enya",
+   "aliases": [
+    "Enya Patricia Brennan"
+   ],
+   "year": null,
+   "src": "Q38257",
+   "sl": 114,
+   "approx": false
+  },
+  {
+   "label": "Prince",
+   "aliases": [],
+   "year": null,
+   "src": "Q7542",
+   "sl": 112,
+   "approx": false
+  },
+  {
+   "label": "Paris Hilton",
+   "aliases": [],
+   "year": null,
+   "src": "Q47899",
+   "sl": 112,
+   "approx": false
+  },
+  {
+   "label": "50 Cent",
+   "aliases": [],
+   "year": null,
+   "src": "Q6060",
+   "sl": 112,
+   "approx": false
+  },
+  {
+   "label": "Ümmü Gülsüm",
+   "aliases": [
+    "Umm Kulthum"
+   ],
+   "year": null,
+   "src": "Q1110560",
+   "sl": 110,
+   "approx": false
+  },
+  {
+   "label": "Frank Zappa",
+   "aliases": [],
+   "year": null,
+   "src": "Q127330",
+   "sl": 110,
+   "approx": false
+  },
+  {
+   "label": "Kanye West",
+   "aliases": [],
+   "year": null,
+   "src": "Q15935",
+   "sl": 110,
+   "approx": false
+  },
+  {
+   "label": "Björk",
+   "aliases": [],
+   "year": null,
+   "src": "Q42455",
+   "sl": 110,
+   "approx": false
+  },
+  {
+   "label": "Barbra Streisand",
+   "aliases": [],
+   "year": null,
+   "src": "Q4636",
+   "sl": 110,
+   "approx": false
+  },
+  {
+   "label": "Alla Pugaçova",
+   "aliases": [
+    "Alla Pugaçeva",
+    "Alla Pugacheva",
+    "Alla Borisovna Pugacheva",
+    "Alla Borisovna Pugachova",
+    "Alla Pugachova",
+    "Pugacheva"
+   ],
+   "year": null,
+   "src": "Q80510",
+   "sl": 109,
+   "approx": false
+  },
+  {
+   "label": "Ray Charles",
+   "aliases": [
+    "Ray Charles Robinson"
+   ],
+   "year": null,
+   "src": "Q544387",
+   "sl": 107,
+   "approx": false
+  },
+  {
+   "label": "Bruce Springsteen",
+   "aliases": [],
+   "year": null,
+   "src": "Q1225",
+   "sl": 107,
+   "approx": false
+  },
+  {
+   "label": "Iron Maiden",
+   "aliases": [],
+   "year": null,
+   "src": "Q42482",
+   "sl": 107,
+   "approx": false
+  },
+  {
+   "label": "Bruno Mars",
+   "aliases": [],
+   "year": null,
+   "src": "Q1450",
+   "sl": 107,
+   "approx": false
+  },
+  {
+   "label": "Janet Jackson",
+   "aliases": [],
+   "year": null,
+   "src": "Q131324",
+   "sl": 106,
+   "approx": false
+  },
+  {
+   "label": "Ozzy Osbourne",
+   "aliases": [],
+   "year": null,
+   "src": "Q133151",
+   "sl": 106,
+   "approx": false
+  },
+  {
+   "label": "Anastacia",
+   "aliases": [],
+   "year": null,
+   "src": "Q34584",
+   "sl": 106,
+   "approx": false
+  },
+  {
+   "label": "Nightwish",
+   "aliases": [],
+   "year": null,
+   "src": "Q43510",
+   "sl": 106,
+   "approx": false
+  },
+  {
+   "label": "George Michael",
+   "aliases": [],
+   "year": null,
+   "src": "Q130311",
+   "sl": 105,
+   "approx": false
+  },
+  {
+   "label": "Zendaya",
+   "aliases": [],
+   "year": null,
+   "src": "Q189489",
+   "sl": 105,
+   "approx": false
+  },
+  {
+   "label": "Noemi",
+   "aliases": [
+    "Veronica Scopelliti"
+   ],
+   "year": null,
+   "src": "Q35109",
+   "sl": 105,
+   "approx": false
+  },
+  {
+   "label": "Red Hot Chili Peppers",
+   "aliases": [],
+   "year": null,
+   "src": "Q10708",
+   "sl": 104,
+   "approx": false
+  },
+  {
+   "label": "Coldplay",
+   "aliases": [],
+   "year": null,
+   "src": "Q45188",
+   "sl": 104,
+   "approx": false
+  },
+  {
+   "label": "Fred Astaire",
+   "aliases": [],
+   "year": null,
+   "src": "Q100937",
+   "sl": 103,
+   "approx": false
+  },
+  {
+   "label": "Doris Day",
+   "aliases": [],
+   "year": null,
+   "src": "Q104372",
+   "sl": 103,
+   "approx": false
+  },
+  {
+   "label": "Joan Baez",
+   "aliases": [],
+   "year": null,
+   "src": "Q131725",
+   "sl": 103,
+   "approx": false
+  },
+  {
+   "label": "AC/DC",
+   "aliases": [
+    "Acdc"
+   ],
+   "year": null,
+   "src": "Q27593",
+   "sl": 103,
+   "approx": false
+  },
+  {
+   "label": "One Direction",
+   "aliases": [],
+   "year": null,
+   "src": "Q146027",
+   "sl": 102,
+   "approx": false
+  },
+  {
+   "label": "Ella Fitzgerald",
+   "aliases": [],
+   "year": null,
+   "src": "Q1768",
+   "sl": 102,
+   "approx": false
+  },
+  {
+   "label": "Janis Joplin",
+   "aliases": [],
+   "year": null,
+   "src": "Q1514",
+   "sl": 101,
+   "approx": false
+  },
+  {
+   "label": "Alicia Keys",
+   "aliases": [
+    "Alicia Augello-Cook"
+   ],
+   "year": null,
+   "src": "Q121507",
+   "sl": 101,
+   "approx": false
+  },
+  {
+   "label": "Eric Clapton",
+   "aliases": [
+    "Eric Patrick Clapton"
+   ],
+   "year": null,
+   "src": "Q48187",
+   "sl": 100,
+   "approx": false
+  },
+  {
+   "label": "James Brown",
+   "aliases": [],
+   "year": null,
+   "src": "Q5950",
+   "sl": 100,
+   "approx": false
+  },
+  {
+   "label": "Stevie Wonder",
+   "aliases": [
+    "Little Stevie Wonder",
+    "Stevie Judkins"
+   ],
+   "year": null,
+   "src": "Q714",
+   "sl": 100,
+   "approx": false
+  },
+  {
+   "label": "Yoko Ono",
+   "aliases": [
+    "Yōko Ono",
+    "Yoko Ono Lennon"
+   ],
+   "year": null,
+   "src": "Q117012",
+   "sl": 99,
+   "approx": false
+  },
+  {
+   "label": "Mick Jagger",
+   "aliases": [],
+   "year": null,
+   "src": "Q128121",
+   "sl": 99,
+   "approx": false
+  },
+  {
+   "label": "B.B. King",
+   "aliases": [
+    "B. B. King"
+   ],
+   "year": null,
+   "src": "Q188969",
+   "sl": 99,
+   "approx": false
+  },
+  {
+   "label": "Natalia Oreiro",
+   "aliases": [
+    "Natalia Marisa Oreiro",
+    "Naty Oreiro",
+    "Oreiro"
+   ],
+   "year": null,
+   "src": "Q232458",
+   "sl": 99,
+   "approx": false
+  },
+  {
+   "label": "Charles Aznavour",
+   "aliases": [],
+   "year": null,
+   "src": "Q1785",
+   "sl": 99,
+   "approx": false
+  },
+  {
+   "label": "Psy",
+   "aliases": [
+    "Park Jae-sang"
+   ],
+   "year": null,
+   "src": "Q20150",
+   "sl": 99,
+   "approx": false
+  },
+  {
+   "label": "Chuck Berry",
+   "aliases": [],
+   "year": null,
+   "src": "Q5921",
+   "sl": 99,
+   "approx": false
+  },
+  {
+   "label": "Miriam Makeba",
+   "aliases": [
+    "Mamma Afrika"
+   ],
+   "year": null,
+   "src": "Q146256",
+   "sl": 98,
+   "approx": false
+  },
+  {
+   "label": "Julie Andrews",
+   "aliases": [],
+   "year": null,
+   "src": "Q161819",
+   "sl": 98,
+   "approx": false
+  },
+  {
+   "label": "Victoria Beckham",
+   "aliases": [],
+   "year": null,
+   "src": "Q19810",
+   "sl": 98,
+   "approx": false
+  },
+  {
+   "label": "Andrea Bocelli",
+   "aliases": [
+    "Bocelli"
+   ],
+   "year": null,
+   "src": "Q42402",
+   "sl": 98,
+   "approx": false
+  },
+  {
+   "label": "Snoop Dogg",
+   "aliases": [],
+   "year": null,
+   "src": "Q6096",
+   "sl": 98,
+   "approx": false
+  },
+  {
+   "label": "Ichirō Mizuki",
+   "aliases": [
+    "Ichirou Mizuki",
+    "İçiro Mizuki"
+   ],
+   "year": null,
+   "src": "Q34580",
+   "sl": 97,
+   "approx": false
+  },
+  {
+   "label": "Ravi Shankar",
+   "aliases": [],
+   "year": null,
+   "src": "Q103774",
+   "sl": 96,
+   "approx": false
+  },
+  {
+   "label": "Sting",
+   "aliases": [
+    "Gordon Sumner"
+   ],
+   "year": null,
+   "src": "Q483203",
+   "sl": 96,
+   "approx": false
+  },
+  {
+   "label": "Lindsay Lohan",
+   "aliases": [],
+   "year": null,
+   "src": "Q44903",
+   "sl": 96,
+   "approx": false
+  },
+  {
+   "label": "Ed Sheeran",
+   "aliases": [],
+   "year": null,
+   "src": "Q47447",
+   "sl": 96,
+   "approx": false
+  },
+  {
+   "label": "30 Seconds to Mars",
+   "aliases": [
+    "Thirty Seconds to Mars"
+   ],
+   "year": null,
+   "src": "Q40585",
+   "sl": 95,
+   "approx": false
+  },
+  {
+   "label": "Enrique Iglesias",
+   "aliases": [],
+   "year": null,
+   "src": "Q47122",
+   "sl": 95,
+   "approx": false
+  },
+  {
+   "label": "Guns N' Roses",
+   "aliases": [],
+   "year": null,
+   "src": "Q11895",
+   "sl": 94,
+   "approx": false
+  },
+  {
+   "label": "Dr. Dre",
+   "aliases": [],
+   "year": null,
+   "src": "Q6078",
+   "sl": 94,
+   "approx": false
+  },
+  {
+   "label": "Duran Duran",
+   "aliases": [],
+   "year": null,
+   "src": "Q58381",
+   "sl": 93,
+   "approx": false
+  },
+  {
+   "label": "Billie Holiday",
+   "aliases": [],
+   "year": null,
+   "src": "Q104358",
+   "sl": 92,
+   "approx": false
+  },
+  {
+   "label": "Bryan Adams",
+   "aliases": [],
+   "year": null,
+   "src": "Q482907",
+   "sl": 92,
+   "approx": false
+  },
+  {
+   "label": "The Who",
+   "aliases": [],
+   "year": null,
+   "src": "Q93346",
+   "sl": 92,
+   "approx": false
+  },
+  {
+   "label": "Rammstein",
+   "aliases": [],
+   "year": null,
+   "src": "Q25177",
+   "sl": 92,
+   "approx": false
+  },
+  {
+   "label": "Green Day",
+   "aliases": [
+    "Greenday"
+   ],
+   "year": null,
+   "src": "Q47871",
+   "sl": 92,
+   "approx": false
+  },
+  {
+   "label": "Robbie Williams",
+   "aliases": [],
+   "year": null,
+   "src": "Q47875",
+   "sl": 92,
+   "approx": false
+  },
+  {
+   "label": "Hilary Duff",
+   "aliases": [],
+   "year": null,
+   "src": "Q122020",
+   "sl": 91,
+   "approx": false
+  },
+  {
+   "label": "Phil Collins",
+   "aliases": [],
+   "year": null,
+   "src": "Q144622",
+   "sl": 91,
+   "approx": false
+  },
+  {
+   "label": "Brian May",
+   "aliases": [
+    "Brian Harold May"
+   ],
+   "year": null,
+   "src": "Q15873",
+   "sl": 91,
+   "approx": false
+  },
+  {
+   "label": "Pink",
+   "aliases": [],
+   "year": null,
+   "src": "Q160009",
+   "sl": 90,
+   "approx": false
+  },
+  {
+   "label": "R. Kelly",
+   "aliases": [],
+   "year": null,
+   "src": "Q273055",
+   "sl": 90,
+   "approx": false
+  },
+  {
+   "label": "Nelly Furtado",
+   "aliases": [],
+   "year": null,
+   "src": "Q80424",
+   "sl": 90,
+   "approx": false
+  },
+  {
+   "label": "Drake",
+   "aliases": [],
+   "year": null,
+   "src": "Q33240",
+   "sl": 90,
+   "approx": false
+  },
+  {
+   "label": "Radiohead",
+   "aliases": [],
+   "year": null,
+   "src": "Q44190",
+   "sl": 90,
+   "approx": false
+  },
+  {
+   "label": "Jolin Tsai",
+   "aliases": [],
+   "year": null,
+   "src": "Q51101",
+   "sl": 90,
+   "approx": false
+  },
+  {
+   "label": "Pete Seeger",
+   "aliases": [],
+   "year": null,
+   "src": "Q244441",
+   "sl": 89,
+   "approx": false
+  },
+  {
+   "label": "Akon",
+   "aliases": [],
+   "year": null,
+   "src": "Q32849",
+   "sl": 89,
+   "approx": false
+  },
+  {
+   "label": "Nina Simone",
+   "aliases": [],
+   "year": null,
+   "src": "Q174957",
+   "sl": 88,
+   "approx": false
+  },
+  {
+   "label": "Kelly Clarkson",
+   "aliases": [],
+   "year": null,
+   "src": "Q483507",
+   "sl": 88,
+   "approx": false
+  },
+  {
+   "label": "Diana Ross",
+   "aliases": [],
+   "year": null,
+   "src": "Q36290",
+   "sl": 88,
+   "approx": false
+  },
+  {
+   "label": "Olivia Rodrigo",
+   "aliases": [],
+   "year": null,
+   "src": "Q63243883",
+   "sl": 88,
+   "approx": false
+  },
+  {
+   "label": "Julio Iglesias",
+   "aliases": [],
+   "year": null,
+   "src": "Q122003",
+   "sl": 87,
+   "approx": false
+  },
+  {
+   "label": "Vanessa Hudgens",
+   "aliases": [],
+   "year": null,
+   "src": "Q123174",
+   "sl": 87,
+   "approx": false
+  },
+  {
+   "label": "Lata Mangeshkar",
+   "aliases": [],
+   "year": null,
+   "src": "Q156347",
+   "sl": 87,
+   "approx": false
+  },
+  {
+   "label": "Joe Cocker",
+   "aliases": [],
+   "year": null,
+   "src": "Q190076",
+   "sl": 87,
+   "approx": false
+  },
+  {
+   "label": "Bon Jovi",
+   "aliases": [],
+   "year": null,
+   "src": "Q259254",
+   "sl": 87,
+   "approx": false
+  },
+  {
+   "label": "Ricky Martin",
+   "aliases": [
+    "Enrique Martín",
+    "Enrique Martin",
+    "Ricky Martín"
+   ],
+   "year": null,
+   "src": "Q128799",
+   "sl": 87,
+   "approx": false
+  },
+  {
+   "label": "Kiss",
+   "aliases": [],
+   "year": null,
+   "src": "Q124179",
+   "sl": 86,
+   "approx": false
+  },
+  {
+   "label": "Adriano Celentano",
+   "aliases": [],
+   "year": null,
+   "src": "Q199943",
+   "sl": 86,
+   "approx": false
+  },
+  {
+   "label": "Aerosmith",
+   "aliases": [],
+   "year": null,
+   "src": "Q126826",
+   "sl": 84,
+   "approx": false
+  },
+  {
+   "label": "Dean Martin",
+   "aliases": [
+    "Dino paul crocetti"
+   ],
+   "year": null,
+   "src": "Q215359",
+   "sl": 84,
+   "approx": false
+  },
+  {
+   "label": "Lisa",
+   "aliases": [
+    "Lalisa Manobal",
+    "Lalisa Manoban",
+    "Lisa Manobal",
+    "Pranpriya Manobal"
+   ],
+   "year": null,
+   "src": "Q26707663",
+   "sl": 84,
+   "approx": false
+  },
+  {
+   "label": "Kesha",
+   "aliases": [
+    "Kesha Rose Sebert",
+    "Kesha Sebert"
+   ],
+   "year": null,
+   "src": "Q33605",
+   "sl": 84,
+   "approx": false
+  },
+  {
+   "label": "Lisa Gerrard",
+   "aliases": [],
+   "year": null,
+   "src": "Q40580",
+   "sl": 84,
+   "approx": false
+  },
+  {
+   "label": "John Cale",
+   "aliases": [],
+   "year": null,
+   "src": "Q45909",
+   "sl": 84,
+   "approx": false
+  },
+  {
+   "label": "Conchita Wurst",
+   "aliases": [
+    "Tom Neuwirth"
+   ],
+   "year": null,
+   "src": "Q113581",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Alanis Morissette",
+   "aliases": [
+    "Alanis",
+    "Alanis Morisette",
+    "Alanis morrisette",
+    "Alanis morrissette"
+   ],
+   "year": null,
+   "src": "Q130742",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Jessica Simpson",
+   "aliases": [
+    "Jessica Ann Simpson"
+   ],
+   "year": null,
+   "src": "Q168992",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Jamie Foxx",
+   "aliases": [],
+   "year": null,
+   "src": "Q171905",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Rita Ora",
+   "aliases": [],
+   "year": null,
+   "src": "Q229760",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Jennie",
+   "aliases": [
+    "Jennie Kim",
+    "Jennie Ruby Jane",
+    "Kim Jennie"
+   ],
+   "year": null,
+   "src": "Q26262599",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Alice Cooper",
+   "aliases": [],
+   "year": null,
+   "src": "Q332032",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Gwen Stefani",
+   "aliases": [],
+   "year": null,
+   "src": "Q483379",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Sex Pistols",
+   "aliases": [
+    "Sexpistols",
+    "The Sex Pistols"
+   ],
+   "year": null,
+   "src": "Q82545",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Dima Bilan",
+   "aliases": [],
+   "year": null,
+   "src": "Q42904",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Agnetha Fältskog",
+   "aliases": [
+    "Agnetha Faltskog"
+   ],
+   "year": null,
+   "src": "Q173144",
+   "sl": 82,
+   "approx": false
+  },
+  {
+   "label": "The Beach Boys",
+   "aliases": [
+    "Beach Boys"
+   ],
+   "year": null,
+   "src": "Q183048",
+   "sl": 82,
+   "approx": false
+  },
+  {
+   "label": "Judas Priest",
+   "aliases": [],
+   "year": null,
+   "src": "Q83468",
+   "sl": 82,
+   "approx": false
+  },
+  {
+   "label": "Jacques Brel",
+   "aliases": [],
+   "year": null,
+   "src": "Q1666",
+   "sl": 82,
+   "approx": false
+  },
+  {
+   "label": "Dire Straits",
+   "aliases": [],
+   "year": null,
+   "src": "Q50040",
+   "sl": 82,
+   "approx": false
+  },
+  {
+   "label": "Lil Wayne",
+   "aliases": [],
+   "year": null,
+   "src": "Q15615",
+   "sl": 82,
+   "approx": false
+  },
+  {
+   "label": "Carla Bruni",
+   "aliases": [],
+   "year": null,
+   "src": "Q143945",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "Usher",
+   "aliases": [],
+   "year": null,
+   "src": "Q165911",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "Sia",
+   "aliases": [
+    "Sia Furler"
+   ],
+   "year": null,
+   "src": "Q181484",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "Camila Cabello",
+   "aliases": [],
+   "year": null,
+   "src": "Q18810940",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "Eartha Kitt",
+   "aliases": [
+    "Eartha Mae Kitt"
+   ],
+   "year": null,
+   "src": "Q222818",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "Teresa Teng",
+   "aliases": [],
+   "year": null,
+   "src": "Q463945",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "Depeche Mode",
+   "aliases": [],
+   "year": null,
+   "src": "Q482964",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "Susan Boyle",
+   "aliases": [
+    "Susan Margaret Boyle"
+   ],
+   "year": null,
+   "src": "Q83493",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "Anna Maria Jopek",
+   "aliases": [],
+   "year": null,
+   "src": "Q40890",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "Roger Waters",
+   "aliases": [
+    "George Roger Waters"
+   ],
+   "year": null,
+   "src": "Q180861",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Eagles",
+   "aliases": [],
+   "year": null,
+   "src": "Q189635",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Marvin Gaye",
+   "aliases": [],
+   "year": null,
+   "src": "Q189758",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Ana Mena",
+   "aliases": [
+    "Ana Mena Rojas"
+   ],
+   "year": null,
+   "src": "Q28933211",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Donna Summer",
+   "aliases": [],
+   "year": null,
+   "src": "Q908933",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Neil Young",
+   "aliases": [
+    "Godfather of Grunge",
+    "Neil Percival Young",
+    "Shakey"
+   ],
+   "year": null,
+   "src": "Q633",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "William Shatner",
+   "aliases": [],
+   "year": null,
+   "src": "Q16297",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Plácido Domingo",
+   "aliases": [
+    "Placido Domingo"
+   ],
+   "year": null,
+   "src": "Q130853",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Lou Reed",
+   "aliases": [
+    "Lewis Allan Reed"
+   ],
+   "year": null,
+   "src": "Q189080",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Zayn Malik",
+   "aliases": [
+    "Zayn Javadd Malik"
+   ],
+   "year": null,
+   "src": "Q3626950",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Toto Cutugno",
+   "aliases": [],
+   "year": null,
+   "src": "Q487473",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "System of a Down",
+   "aliases": [
+    "S.O.A.D.",
+    "SOAD"
+   ],
+   "year": null,
+   "src": "Q45165",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Nat King Cole",
+   "aliases": [],
+   "year": null,
+   "src": "Q137042",
+   "sl": 78,
+   "approx": false
+  },
+  {
+   "label": "Nikolay Noskov",
+   "aliases": [
+    "Nikolai Noskov",
+    "Nikolay Ivanovich Noskov"
+   ],
+   "year": null,
+   "src": "Q1978163",
+   "sl": 78,
+   "approx": false
+  },
+  {
+   "label": "Siti Nurhaliza",
+   "aliases": [
+    "Siti Nurhalizah"
+   ],
+   "year": null,
+   "src": "Q2725555",
+   "sl": 78,
+   "approx": false
+  },
+  {
+   "label": "Jintara Poonlarp",
+   "aliases": [],
+   "year": null,
+   "src": "Q383197",
+   "sl": 78,
+   "approx": false
+  },
+  {
+   "label": "Modern Talking",
+   "aliases": [],
+   "year": null,
+   "src": "Q27417",
+   "sl": 78,
+   "approx": false
+  },
+  {
+   "label": "Sofiya Rotaru",
+   "aliases": [
+    "Sofia Rotaru"
+   ],
+   "year": null,
+   "src": "Q43137",
+   "sl": 78,
+   "approx": false
+  },
+  {
+   "label": "Patti Smith",
+   "aliases": [],
+   "year": null,
+   "src": "Q557",
+   "sl": 78,
+   "approx": false
+  },
+  {
+   "label": "Lena Meyer-Landrut",
+   "aliases": [],
+   "year": null,
+   "src": "Q7013",
+   "sl": 78,
+   "approx": false
+  },
+  {
+   "label": "Chris Brown",
+   "aliases": [],
+   "year": null,
+   "src": "Q155700",
+   "sl": 78,
+   "approx": false
+  },
+  {
+   "label": "Ellie Goulding",
+   "aliases": [],
+   "year": null,
+   "src": "Q31164",
+   "sl": 78,
+   "approx": false
+  },
+  {
+   "label": "Kendrick Lamar",
+   "aliases": [],
+   "year": null,
+   "src": "Q130798",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Jon Bon Jovi",
+   "aliases": [
+    "John Bon Jovi"
+   ],
+   "year": null,
+   "src": "Q150916",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Fergie",
+   "aliases": [
+    "Stacy Ferguson"
+   ],
+   "year": null,
+   "src": "Q180004",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Rod Stewart",
+   "aliases": [
+    "Roderick David Stewart"
+   ],
+   "year": null,
+   "src": "Q182655",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Olivia Newton-John",
+   "aliases": [
+    "Dame Olivia Newton-John"
+   ],
+   "year": null,
+   "src": "Q185165",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Loreen",
+   "aliases": [],
+   "year": null,
+   "src": "Q483376",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Norah Jones",
+   "aliases": [],
+   "year": null,
+   "src": "Q549981",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Carlos Santana",
+   "aliases": [
+    "Santana"
+   ],
+   "year": null,
+   "src": "Q819016",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Juanes",
+   "aliases": [
+    "Juan Esteban"
+   ],
+   "year": null,
+   "src": "Q43189",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Kate Bush",
+   "aliases": [],
+   "year": null,
+   "src": "Q636",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "The Clash",
+   "aliases": [],
+   "year": null,
+   "src": "Q125603",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Lorde",
+   "aliases": [],
+   "year": null,
+   "src": "Q13476175",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "David Gilmour",
+   "aliases": [
+    "David Jon Gilmour"
+   ],
+   "year": null,
+   "src": "Q178517",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Maroon 5",
+   "aliases": [
+    "Kara's Flowers"
+   ],
+   "year": null,
+   "src": "Q182223",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Bella Thorne",
+   "aliases": [
+    "Annabella Avery Thorne"
+   ],
+   "year": null,
+   "src": "Q208117",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Johnny Hallyday",
+   "aliases": [
+    "Jean-Philippe Léo Smet"
+   ],
+   "year": null,
+   "src": "Q212015",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Harry Belafonte",
+   "aliases": [],
+   "year": null,
+   "src": "Q214959",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Måneskin",
+   "aliases": [],
+   "year": null,
+   "src": "Q56884561",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "The Prodigy",
+   "aliases": [],
+   "year": null,
+   "src": "Q7256860",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Lily Allen",
+   "aliases": [
+    "Lilly Allen"
+   ],
+   "year": null,
+   "src": "Q58735",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Cesária Évora",
+   "aliases": [
+    "Cesaria Evora"
+   ],
+   "year": null,
+   "src": "Q103759",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Ruslana",
+   "aliases": [
+    "Ruslana Lyzhychko",
+    "Ruslana Stepanivna Lyzhicko",
+    "Ruslana Stepanivna Lyzhychko"
+   ],
+   "year": null,
+   "src": "Q129119",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Nicole Scherzinger",
+   "aliases": [],
+   "year": null,
+   "src": "Q167696",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Quincy Jones",
+   "aliases": [],
+   "year": null,
+   "src": "Q193645",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Nick Jonas",
+   "aliases": [
+    "Nicholas Jerry Jonas"
+   ],
+   "year": null,
+   "src": "Q201656",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Joni Mitchell",
+   "aliases": [
+    "Joan Anderson",
+    "Roberta Anderson",
+    "Roberta Joan Anderson"
+   ],
+   "year": null,
+   "src": "Q205721",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Kenny Rogers",
+   "aliases": [],
+   "year": null,
+   "src": "Q217160",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Hailee Steinfeld",
+   "aliases": [],
+   "year": null,
+   "src": "Q231726",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Cyndi Lauper",
+   "aliases": [],
+   "year": null,
+   "src": "Q1545",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Backstreet Boys",
+   "aliases": [],
+   "year": null,
+   "src": "Q17140",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Lacuna Coil",
+   "aliases": [],
+   "year": null,
+   "src": "Q46573",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Buddy Holly",
+   "aliases": [],
+   "year": null,
+   "src": "Q5977",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Yves Montand",
+   "aliases": [],
+   "year": null,
+   "src": "Q106057",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Ashley Tisdale",
+   "aliases": [],
+   "year": null,
+   "src": "Q127471",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Shania Twain",
+   "aliases": [],
+   "year": null,
+   "src": "Q131433",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "The Black Eyed Peas",
+   "aliases": [
+    "Black Eyed Peas"
+   ],
+   "year": null,
+   "src": "Q134541",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Laura Pausini",
+   "aliases": [],
+   "year": null,
+   "src": "Q170697",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Syd Barrett",
+   "aliases": [
+    "Syd Barret"
+   ],
+   "year": null,
+   "src": "Q173061",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Peter Gabriel",
+   "aliases": [],
+   "year": null,
+   "src": "Q175195",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Lenny Kravitz",
+   "aliases": [],
+   "year": null,
+   "src": "Q180224",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Gloria Estefan",
+   "aliases": [],
+   "year": null,
+   "src": "Q184697",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Bette Midler",
+   "aliases": [],
+   "year": null,
+   "src": "Q190631",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Slipknot",
+   "aliases": [],
+   "year": null,
+   "src": "Q254138",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Robert Plant",
+   "aliases": [],
+   "year": null,
+   "src": "Q428223",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Ramones",
+   "aliases": [
+    "The Ramones"
+   ],
+   "year": null,
+   "src": "Q483407",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Dalida",
+   "aliases": [
+    "Iolanda Gigliotti",
+    "Iolanda Cristina Gigliotti"
+   ],
+   "year": null,
+   "src": "Q539171",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Vanessa Paradis",
+   "aliases": [
+    "Vanessa Chantal Paradis"
+   ],
+   "year": null,
+   "src": "Q51023",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Nana Muskuri",
+   "aliases": [
+    "Nana Mouskouri"
+   ],
+   "year": null,
+   "src": "Q154662",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Bonnie Tyler",
+   "aliases": [],
+   "year": null,
+   "src": "Q156491",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Iggy Pop",
+   "aliases": [
+    "The Stooges"
+   ],
+   "year": null,
+   "src": "Q182665",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "The Cure",
+   "aliases": [],
+   "year": null,
+   "src": "Q484427",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "The Weeknd",
+   "aliases": [
+    "Weeknd"
+   ],
+   "year": null,
+   "src": "Q2121062",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Alexander Rybak",
+   "aliases": [],
+   "year": null,
+   "src": "Q131259",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Bee Gees",
+   "aliases": [
+    "The Bee Gees"
+   ],
+   "year": null,
+   "src": "Q133405",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Shawn Mendes",
+   "aliases": [],
+   "year": null,
+   "src": "Q17198340",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "The Cranberries",
+   "aliases": [
+    "Cranberries"
+   ],
+   "year": null,
+   "src": "Q483810",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Korn",
+   "aliases": [],
+   "year": null,
+   "src": "Q80304",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Nine Inch Nails",
+   "aliases": [],
+   "year": null,
+   "src": "Q11647",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Lionel Richie",
+   "aliases": [],
+   "year": null,
+   "src": "Q26695",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Cat Stevens",
+   "aliases": [
+    "Yusuf İslam",
+    "Cat Stevens/Yusuf İslam"
+   ],
+   "year": null,
+   "src": "Q154216",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Wiz Khalifa",
+   "aliases": [
+    "Wiz Halife",
+    "Cameron Cibril Thomaz"
+   ],
+   "year": null,
+   "src": "Q117139",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "James Blunt",
+   "aliases": [],
+   "year": null,
+   "src": "Q130799",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Annie Lennox",
+   "aliases": [],
+   "year": null,
+   "src": "Q151231",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Eros Ramazzotti",
+   "aliases": [
+    "Eros Ramazotti"
+   ],
+   "year": null,
+   "src": "Q153708",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Jennifer Hudson",
+   "aliases": [
+    "Jennifer Kate Hudson"
+   ],
+   "year": null,
+   "src": "Q192410",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Hank Williams",
+   "aliases": [],
+   "year": null,
+   "src": "Q206181",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Blink-182",
+   "aliases": [],
+   "year": null,
+   "src": "Q482477",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "My Chemical Romance",
+   "aliases": [],
+   "year": null,
+   "src": "Q483285",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Roger Taylor",
+   "aliases": [
+    "Roger Meddows Taylor"
+   ],
+   "year": null,
+   "src": "Q15880",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "IU",
+   "aliases": [
+    "Lee Ji-eun"
+   ],
+   "year": null,
+   "src": "Q20145",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Paul Simon",
+   "aliases": [
+    "Jerry Landis",
+    "Paul Frederic Simon",
+    "Paul Kane",
+    "True Taylor"
+   ],
+   "year": null,
+   "src": "Q4028",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Arctic Monkeys",
+   "aliases": [],
+   "year": null,
+   "src": "Q170599",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Joy Division",
+   "aliases": [],
+   "year": null,
+   "src": "Q172763",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Daft Punk",
+   "aliases": [],
+   "year": null,
+   "src": "Q185828",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Bruce Dickinson",
+   "aliases": [],
+   "year": null,
+   "src": "Q190151",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "The Killers",
+   "aliases": [],
+   "year": null,
+   "src": "Q220730",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Måns Zelmerlöw",
+   "aliases": [],
+   "year": null,
+   "src": "Q372460",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "AKB48",
+   "aliases": [],
+   "year": null,
+   "src": "Q51118",
+   "sl": 70,
+   "approx": false
+  }
+ ]
+}

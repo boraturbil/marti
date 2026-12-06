@@ -1,0 +1,741 @@
+{
+ "pool": "agac",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Elma",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q89",
+   "sl": 242
+  },
+  {
+   "label": "Muz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q503",
+   "sl": 229
+  },
+  {
+   "label": "Limon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q500",
+   "sl": 187
+  },
+  {
+   "label": "Şeftali",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13189",
+   "sl": 160
+  },
+  {
+   "label": "Meşe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12004",
+   "sl": 159
+  },
+  {
+   "label": "Hindistan cevizi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13187",
+   "sl": 156
+  },
+  {
+   "label": "İncir",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q36146",
+   "sl": 155
+  },
+  {
+   "label": "Armut",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q434",
+   "sl": 151
+  },
+  {
+   "label": "Mango",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q169",
+   "sl": 150
+  },
+  {
+   "label": "Söğüt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q36050",
+   "sl": 149
+  },
+  {
+   "label": "Avokado",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37153",
+   "sl": 149
+  },
+  {
+   "label": "Zeytin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37083",
+   "sl": 146
+  },
+  {
+   "label": "Çam",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12024",
+   "sl": 145
+  },
+  {
+   "label": "Nar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13188",
+   "sl": 138
+  },
+  {
+   "label": "Badem",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q15545507",
+   "sl": 136
+  },
+  {
+   "label": "Huş",
+   "aliases": [
+    "Huş ağacı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25243",
+   "sl": 132
+  },
+  {
+   "label": "Hurma",
+   "aliases": [
+    "Hurma ağacı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25292",
+   "sl": 128
+  },
+  {
+   "label": "Palmiye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14080",
+   "sl": 125
+  },
+  {
+   "label": "Dut",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q44789",
+   "sl": 117
+  },
+  {
+   "label": "Ayva",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q43300",
+   "sl": 117
+  },
+  {
+   "label": "Kakao ağacı",
+   "aliases": [
+    "Kakao"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q42385",
+   "sl": 117
+  },
+  {
+   "label": "Akçaağaç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q42292",
+   "sl": 115
+  },
+  {
+   "label": "Kavak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25356",
+   "sl": 113
+  },
+  {
+   "label": "Mandalina",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q125337",
+   "sl": 113
+  },
+  {
+   "label": "Ardıç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25662",
+   "sl": 110
+  },
+  {
+   "label": "Kızılağaç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25239",
+   "sl": 109
+  },
+  {
+   "label": "Ihlamur",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q127849",
+   "sl": 103
+  },
+  {
+   "label": "Dişbudak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q128887",
+   "sl": 103
+  },
+  {
+   "label": "Greyfurt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41350",
+   "sl": 103
+  },
+  {
+   "label": "Alıç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q132557",
+   "sl": 102
+  },
+  {
+   "label": "Kayın",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25403",
+   "sl": 101
+  },
+  {
+   "label": "Ladin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q26782",
+   "sl": 101
+  },
+  {
+   "label": "Kiraz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q196",
+   "sl": 101
+  },
+  {
+   "label": "Köknar",
+   "aliases": [
+    "Göknar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25350",
+   "sl": 100
+  },
+  {
+   "label": "Kestane",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q129324",
+   "sl": 100
+  },
+  {
+   "label": "Karaağaç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131113",
+   "sl": 98
+  },
+  {
+   "label": "Portakal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3355098",
+   "sl": 98
+  },
+  {
+   "label": "Akasya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q81666",
+   "sl": 96
+  },
+  {
+   "label": "Mabet ağacı",
+   "aliases": [
+    "Ginkgo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43284",
+   "sl": 96
+  },
+  {
+   "label": "Sedir",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q128550",
+   "sl": 94
+  },
+  {
+   "label": "Servi",
+   "aliases": [
+    "Selvi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q146911",
+   "sl": 93
+  },
+  {
+   "label": "Vişne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131517",
+   "sl": 92
+  },
+  {
+   "label": "Üvez",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q157964",
+   "sl": 92
+  },
+  {
+   "label": "Antep fıstığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q36071",
+   "sl": 91
+  },
+  {
+   "label": "Baobab",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q157991",
+   "sl": 91
+  },
+  {
+   "label": "Sarıçam",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q133128",
+   "sl": 90
+  },
+  {
+   "label": "Bambu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q670887",
+   "sl": 89
+  },
+  {
+   "label": "Hünnap",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11181633",
+   "sl": 89
+  },
+  {
+   "label": "Erik",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12372598",
+   "sl": 88
+  },
+  {
+   "label": "Yenidünya",
+   "aliases": [
+    "Malta eriği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q41505",
+   "sl": 88
+  },
+  {
+   "label": "Melez",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25618",
+   "sl": 88
+  },
+  {
+   "label": "Kahve ağacı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q156354",
+   "sl": 87
+  },
+  {
+   "label": "Turunç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q147096",
+   "sl": 87
+  },
+  {
+   "label": "Kayısı",
+   "aliases": [
+    "Zerdali"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3733836",
+   "sl": 83
+  },
+  {
+   "label": "Porsuk ağacı",
+   "aliases": [
+    "Porsuk"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q179729",
+   "sl": 83
+  },
+  {
+   "label": "Keçiboynuzu",
+   "aliases": [
+    "Harnup"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q68763",
+   "sl": 82
+  },
+  {
+   "label": "Kızılcık",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13181",
+   "sl": 82
+  },
+  {
+   "label": "Fındık",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q145889",
+   "sl": 80
+  },
+  {
+   "label": "Trabzon hurması",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q158482",
+   "sl": 80
+  },
+  {
+   "label": "Tik ağacı",
+   "aliases": [
+    "Tik"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q156938",
+   "sl": 79
+  },
+  {
+   "label": "Sekoya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q150129",
+   "sl": 76
+  },
+  {
+   "label": "Muşmula",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q146186",
+   "sl": 75
+  },
+  {
+   "label": "Ceviz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q208021",
+   "sl": 74
+  },
+  {
+   "label": "Çınar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q163025",
+   "sl": 73
+  },
+  {
+   "label": "Gürgen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q158513",
+   "sl": 69
+  },
+  {
+   "label": "Salkım söğüt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q156307",
+   "sl": 68
+  },
+  {
+   "label": "Mazı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q147255",
+   "sl": 67
+  },
+  {
+   "label": "Abanoz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q156005",
+   "sl": 67
+  },
+  {
+   "label": "Sandal ağacı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q210858",
+   "sl": 66
+  },
+  {
+   "label": "Bergamot",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q109196",
+   "sl": 65
+  },
+  {
+   "label": "Fıstık çamı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q106094",
+   "sl": 63
+  },
+  {
+   "label": "Karaçam",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q145954",
+   "sl": 61
+  },
+  {
+   "label": "Sakız ağacı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q159812",
+   "sl": 60
+  },
+  {
+   "label": "Kauçuk ağacı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q160576",
+   "sl": 57
+  },
+  {
+   "label": "Erguvan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29488",
+   "sl": 56
+  },
+  {
+   "label": "At kestanesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q158752",
+   "sl": 56
+  },
+  {
+   "label": "Mahlep",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q161920",
+   "sl": 53
+  },
+  {
+   "label": "İğde",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q161042",
+   "sl": 51
+  },
+  {
+   "label": "Defne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21188",
+   "sl": 50
+  },
+  {
+   "label": "Gülibrişim",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q750307",
+   "sl": 48
+  },
+  {
+   "label": "Menengiç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q63045",
+   "sl": 47
+  },
+  {
+   "label": "Maun",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q239788",
+   "sl": 46
+  },
+  {
+   "label": "Kızılçam",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q628329",
+   "sl": 43
+  },
+  {
+   "label": "Çitlembik",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q248582",
+   "sl": 41
+  },
+  {
+   "label": "Okaliptüs",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q162822",
+   "sl": 38
+  },
+  {
+   "label": "Sığla ağacı",
+   "aliases": [
+    "Sığla",
+    "Günlük ağacı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2093169",
+   "sl": 22
+  },
+  {
+   "label": "Ahlat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Muşmula",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  }
+ ]
+}

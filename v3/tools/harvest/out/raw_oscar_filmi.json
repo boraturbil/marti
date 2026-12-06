@@ -1,0 +1,950 @@
+{
+ "pool": "oscar_filmi",
+ "mode": "k",
+ "expect": 98,
+ "yearKind": "vizyon",
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Kanatlar",
+   "aliases": [
+    "Wings",
+    "Kırık Kanatlar"
+   ],
+   "year": 1927,
+   "src": "Q272036",
+   "sl": 54,
+   "approx": false
+  },
+  {
+   "label": "Broadway Melodisi",
+   "aliases": [
+    "The Broadway Melody"
+   ],
+   "year": 1929,
+   "src": "Q463620",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Batı Cephesinde Yeni Bir Şey Yok",
+   "aliases": [
+    "All Quiet on the Western Front"
+   ],
+   "year": 1930,
+   "src": "Q272599",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Cimarron",
+   "aliases": [],
+   "year": 1931,
+   "src": "Q251997",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Büyük Otel",
+   "aliases": [
+    "Grand Hotel"
+   ],
+   "year": 1932,
+   "src": "Q246656",
+   "sl": 50,
+   "approx": false
+  },
+  {
+   "label": "Cavalcade",
+   "aliases": [],
+   "year": 1933,
+   "src": "Q753107",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Bir Gecede Oldu",
+   "aliases": [
+    "It Happened One Night"
+   ],
+   "year": 1934,
+   "src": "Q208632",
+   "sl": 54,
+   "approx": false
+  },
+  {
+   "label": "Mutiny on the Bounty",
+   "aliases": [],
+   "year": 1935,
+   "src": "Q329709",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Büyük Ziegfeld",
+   "aliases": [
+    "The Great Ziegfeld"
+   ],
+   "year": 1936,
+   "src": "Q470218",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Emile Zola'nın Hayatı",
+   "aliases": [
+    "The Life of Emile Zola"
+   ],
+   "year": 1937,
+   "src": "Q738552",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "You Can't Take It with You",
+   "aliases": [
+    "You Can't Take It With You"
+   ],
+   "year": 1938,
+   "src": "Q637835",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Rüzgâr Gibi Geçti",
+   "aliases": [
+    "Gone with the Wind"
+   ],
+   "year": 1939,
+   "src": "Q2875",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Rebecca",
+   "aliases": [],
+   "year": 1940,
+   "src": "Q204212",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Vadim O Kadar Yeşildi ki",
+   "aliases": [
+    "How Green Was My Valley"
+   ],
+   "year": 1941,
+   "src": "Q244448",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Kazablanka",
+   "aliases": [
+    "Casablanca"
+   ],
+   "year": 1942,
+   "src": "Q132689",
+   "sl": 85,
+   "approx": false
+  },
+  {
+   "label": "Bayan Miniver",
+   "aliases": [
+    "Mrs. Miniver"
+   ],
+   "year": 1942,
+   "src": "Q478371",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Yolumda Giderken",
+   "aliases": [
+    "Going My Way"
+   ],
+   "year": 1944,
+   "src": "Q468877",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Yaratılan Adam",
+   "aliases": [
+    "The Lost Weekend"
+   ],
+   "year": 1945,
+   "src": "Q237134",
+   "sl": 51,
+   "approx": false
+  },
+  {
+   "label": "Hayatımızın En Güzel Yılları",
+   "aliases": [
+    "The Best Years of Our Lives"
+   ],
+   "year": 1946,
+   "src": "Q645094",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Centilmenlik Anlaşması",
+   "aliases": [
+    "Gentleman's Agreement"
+   ],
+   "year": 1947,
+   "src": "Q898840",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Hamlet",
+   "aliases": [],
+   "year": 1948,
+   "src": "Q27178",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Perde Açılıyor",
+   "aliases": [
+    "All About Eve"
+   ],
+   "year": 1950,
+   "src": "Q200299",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "All the King's Men",
+   "aliases": [],
+   "year": 1950,
+   "src": "Q817159",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Paris'te Bir Amerikalı",
+   "aliases": [
+    "An American in Paris"
+   ],
+   "year": 1951,
+   "src": "Q747570",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Harikalar Sirki",
+   "aliases": [
+    "The Greatest Show on Earth"
+   ],
+   "year": 1952,
+   "src": "Q641061",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "İnsanlar Yaşadıkça",
+   "aliases": [
+    "From Here to Eternity"
+   ],
+   "year": 1953,
+   "src": "Q207588",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Rıhtımlar Üzerinde",
+   "aliases": [
+    "On the Waterfront"
+   ],
+   "year": 1954,
+   "src": "Q211372",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Marty",
+   "aliases": [],
+   "year": 1955,
+   "src": "Q237116",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "80 Günde Devriâlem",
+   "aliases": [
+    "Around the World in 80 Days"
+   ],
+   "year": 1956,
+   "src": "Q696057",
+   "sl": 50,
+   "approx": false
+  },
+  {
+   "label": "Kwai Köprüsü",
+   "aliases": [
+    "The Bridge on the River Kwai"
+   ],
+   "year": 1957,
+   "src": "Q188718",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Gigi",
+   "aliases": [],
+   "year": 1958,
+   "src": "Q577757",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Ben-Hur",
+   "aliases": [],
+   "year": 1959,
+   "src": "Q180098",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Garsoniyer",
+   "aliases": [
+    "The Apartment"
+   ],
+   "year": 1960,
+   "src": "Q270510",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Batı Yakasının Hikâyesi",
+   "aliases": [
+    "West Side Story"
+   ],
+   "year": 1961,
+   "src": "Q273704",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Arabistanlı Lawrence",
+   "aliases": [
+    "Lawrence of Arabia"
+   ],
+   "year": 1962,
+   "src": "Q228186",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Tom Jones",
+   "aliases": [],
+   "year": 1963,
+   "src": "Q313315",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Benim Güzel Meleğim",
+   "aliases": [
+    "My Fair Lady"
+   ],
+   "year": 1964,
+   "src": "Q201215",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Neşeli Günler",
+   "aliases": [
+    "The Sound of Music"
+   ],
+   "year": 1965,
+   "src": "Q60072",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Her Devrin Adamı",
+   "aliases": [
+    "A Man for All Seasons"
+   ],
+   "year": 1966,
+   "src": "Q218999",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Gecenin Sıcağında",
+   "aliases": [
+    "In the Heat of the Night"
+   ],
+   "year": 1967,
+   "src": "Q622240",
+   "sl": 51,
+   "approx": false
+  },
+  {
+   "label": "Oliver!",
+   "aliases": [],
+   "year": 1968,
+   "src": "Q141359",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Geceyarısı Kovboyu",
+   "aliases": [
+    "Midnight Cowboy"
+   ],
+   "year": 1969,
+   "src": "Q61696",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "General Patton",
+   "aliases": [
+    "Patton"
+   ],
+   "year": 1970,
+   "src": "Q217220",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Kanunun Kuvveti",
+   "aliases": [
+    "The French Connection"
+   ],
+   "year": 1971,
+   "src": "Q220735",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Baba",
+   "aliases": [
+    "The Godfather"
+   ],
+   "year": 1972,
+   "src": "Q47703",
+   "sl": 105,
+   "approx": false
+  },
+  {
+   "label": "Belalılar",
+   "aliases": [
+    "The Sting"
+   ],
+   "year": 1973,
+   "src": "Q62665",
+   "sl": 51,
+   "approx": false
+  },
+  {
+   "label": "Baba II",
+   "aliases": [
+    "The Godfather Part II",
+    "Baba 2",
+    "Baba Part 2"
+   ],
+   "year": 1974,
+   "src": "Q184768",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Guguk Kuşu",
+   "aliases": [
+    "One Flew Over the Cuckoo's Nest"
+   ],
+   "year": 1975,
+   "src": "Q171669",
+   "sl": 69,
+   "approx": false
+  },
+  {
+   "label": "Rocky",
+   "aliases": [],
+   "year": 1976,
+   "src": "Q188652",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Annie Hall",
+   "aliases": [],
+   "year": 1977,
+   "src": "Q233464",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Avcı",
+   "aliases": [
+    "The Deer Hunter"
+   ],
+   "year": 1978,
+   "src": "Q201674",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Kramer Kramer'e Karşı",
+   "aliases": [
+    "Kramer vs. Kramer"
+   ],
+   "year": 1979,
+   "src": "Q193577",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Sıradan İnsanlar",
+   "aliases": [
+    "Ordinary People"
+   ],
+   "year": 1980,
+   "src": "Q503313",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Ateş Arabaları",
+   "aliases": [
+    "Chariots of Fire"
+   ],
+   "year": 1981,
+   "src": "Q207921",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Gandhi",
+   "aliases": [],
+   "year": 1982,
+   "src": "Q202211",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Sevgi Sözcükleri",
+   "aliases": [
+    "Terms of Endearment"
+   ],
+   "year": 1983,
+   "src": "Q185071",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Amadeus",
+   "aliases": [],
+   "year": 1984,
+   "src": "Q190956",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Benim Afrikam",
+   "aliases": [
+    "Out of Africa"
+   ],
+   "year": 1985,
+   "src": "Q208266",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Müfreze",
+   "aliases": [
+    "Platoon"
+   ],
+   "year": 1986,
+   "src": "Q190643",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Son İmparator",
+   "aliases": [
+    "The Last Emperor"
+   ],
+   "year": 1987,
+   "src": "Q212775",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Yağmur Adam",
+   "aliases": [
+    "Rain Man"
+   ],
+   "year": 1988,
+   "src": "Q188845",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Bayan Daisy'nin Şoförü",
+   "aliases": [
+    "Driving Miss Daisy"
+   ],
+   "year": 1989,
+   "src": "Q211373",
+   "sl": 54,
+   "approx": false
+  },
+  {
+   "label": "Kurtlarla Dans",
+   "aliases": [
+    "Dances with Wolves"
+   ],
+   "year": 1990,
+   "src": "Q20456",
+   "sl": 67,
+   "approx": false
+  },
+  {
+   "label": "Kuzuların Sessizliği",
+   "aliases": [
+    "The Silence of the Lambs"
+   ],
+   "year": 1991,
+   "src": "Q133654",
+   "sl": 87,
+   "approx": false
+  },
+  {
+   "label": "Affedilmeyen",
+   "aliases": [
+    "Unforgiven"
+   ],
+   "year": 1992,
+   "src": "Q104137",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Schindler'in Listesi",
+   "aliases": [
+    "Schindler's List"
+   ],
+   "year": 1993,
+   "src": "Q483941",
+   "sl": 88,
+   "approx": false
+  },
+  {
+   "label": "Forrest Gump",
+   "aliases": [],
+   "year": 1994,
+   "src": "Q134773",
+   "sl": 101,
+   "approx": false
+  },
+  {
+   "label": "Cesur Yürek",
+   "aliases": [
+    "Braveheart"
+   ],
+   "year": 1995,
+   "src": "Q162729",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "İngiliz Hasta",
+   "aliases": [
+    "The English Patient"
+   ],
+   "year": 1996,
+   "src": "Q63026",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Titanik",
+   "aliases": [
+    "Titanic"
+   ],
+   "year": 1997,
+   "src": "Q44578",
+   "sl": 120,
+   "approx": false
+  },
+  {
+   "label": "Aşık Shakespeare",
+   "aliases": [
+    "Shakespeare in Love"
+   ],
+   "year": 1998,
+   "src": "Q182944",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Amerikan Güzeli",
+   "aliases": [
+    "American Beauty"
+   ],
+   "year": 1999,
+   "src": "Q25139",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Gladyatör",
+   "aliases": [
+    "Gladiator"
+   ],
+   "year": 2000,
+   "src": "Q128518",
+   "sl": 89,
+   "approx": false
+  },
+  {
+   "label": "Akıl Oyunları",
+   "aliases": [
+    "A Beautiful Mind"
+   ],
+   "year": 2001,
+   "src": "Q164103",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Chicago",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q189889",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Yüzüklerin Efendisi: Kralın Dönüşü",
+   "aliases": [
+    "The Lord of the Rings: The Return of the King",
+    "Kralın Dönüşü"
+   ],
+   "year": 2003,
+   "src": "Q131074",
+   "sl": 85,
+   "approx": false
+  },
+  {
+   "label": "Milyonluk Bebek",
+   "aliases": [
+    "Million Dollar Baby"
+   ],
+   "year": 2004,
+   "src": "Q184255",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Çarpışma",
+   "aliases": [
+    "Crash"
+   ],
+   "year": 2004,
+   "src": "Q188000",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Köstebek",
+   "aliases": [
+    "The Departed"
+   ],
+   "year": 2006,
+   "src": "Q172975",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "İhtiyarlara Yer Yok",
+   "aliases": [
+    "No Country for Old Men"
+   ],
+   "year": 2007,
+   "src": "Q183081",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Milyoner",
+   "aliases": [
+    "Slumdog Millionaire"
+   ],
+   "year": 2008,
+   "src": "Q125076",
+   "sl": 86,
+   "approx": false
+  },
+  {
+   "label": "Ölümcül Tuzak",
+   "aliases": [
+    "The Hurt Locker"
+   ],
+   "year": 2008,
+   "src": "Q183066",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Zoraki Kral",
+   "aliases": [
+    "The King's Speech"
+   ],
+   "year": 2010,
+   "src": "Q160060",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Artist",
+   "aliases": [
+    "The Artist"
+   ],
+   "year": 2011,
+   "src": "Q171861",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Operasyon: Argo",
+   "aliases": [
+    "Argo"
+   ],
+   "year": 2012,
+   "src": "Q59653",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "12 Yıllık Esaret",
+   "aliases": [
+    "12 Years a Slave"
+   ],
+   "year": 2013,
+   "src": "Q3023357",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Birdman",
+   "aliases": [],
+   "year": 2014,
+   "src": "Q13255497",
+   "sl": 68,
+   "approx": false
+  },
+  {
+   "label": "Spotlight",
+   "aliases": [],
+   "year": 2015,
+   "src": "Q18154496",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Ay Işığı",
+   "aliases": [
+    "Moonlight"
+   ],
+   "year": 2016,
+   "src": "Q21527875",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Suyun Sesi",
+   "aliases": [
+    "The Shape of Water"
+   ],
+   "year": 2017,
+   "src": "Q26698156",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Yeşil Rehber",
+   "aliases": [
+    "Green Book"
+   ],
+   "year": 2018,
+   "src": "Q48673898",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Parazit",
+   "aliases": [
+    "Parasite"
+   ],
+   "year": 2019,
+   "src": "Q61448040",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Nomadland",
+   "aliases": [],
+   "year": 2020,
+   "src": "Q61740820",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "CODA",
+   "aliases": [],
+   "year": 2021,
+   "src": "Q104686893",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Her Şey Her Yerde Aynı Anda",
+   "aliases": [
+    "Everything Everywhere All at Once"
+   ],
+   "year": 2022,
+   "src": "Q83808444",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Oppenheimer",
+   "aliases": [],
+   "year": 2023,
+   "src": "Q108839994",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Anora",
+   "aliases": [],
+   "year": 2024,
+   "src": "Q123185887",
+   "sl": 51,
+   "approx": false
+  },
+  {
+   "label": "Savaş Üstüne Savaş",
+   "aliases": [
+    "One Battle After Another"
+   ],
+   "year": 2025,
+   "src": "Q117085614",
+   "sl": 51,
+   "approx": false
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "pool": "satranc_sampiyon",
+ "mode": "k",
+ "expect": 22,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Wilhelm Steinitz",
+   "aliases": [
+    "Steinitz"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q102648",
+   "sl": 74
+  },
+  {
+   "label": "Emanuel Lasker",
+   "aliases": [
+    "Lasker"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q57095",
+   "sl": 88
+  },
+  {
+   "label": "José Raúl Capablanca",
+   "aliases": [
+    "Capablanca"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q160702",
+   "sl": 89
+  },
+  {
+   "label": "Aleksandr Alehin",
+   "aliases": [
+    "Alekhine",
+    "Alehin",
+    "Alexandre Alekhine",
+    "Alexander Alekhine"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131374",
+   "sl": 86
+  },
+  {
+   "label": "Max Euwe",
+   "aliases": [
+    "Euwe"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q173714",
+   "sl": 77
+  },
+  {
+   "label": "Mihail Botvinnik",
+   "aliases": [
+    "Botvinnik",
+    "Mikhail Botvinnik"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q178865",
+   "sl": 84
+  },
+  {
+   "label": "Vasili Smıslov",
+   "aliases": [
+    "Smyslov",
+    "Smislov",
+    "Vasili Smislov",
+    "Vasily Smyslov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q104148",
+   "sl": 65
+  },
+  {
+   "label": "Mihail Tal",
+   "aliases": [
+    "Tal",
+    "Mikhail Tal"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q102664",
+   "sl": 80
+  },
+  {
+   "label": "Tigran Petrosyan",
+   "aliases": [
+    "Petrosyan",
+    "Petrosian",
+    "Dikran Bedrosyan",
+    "Tigran Petrosian"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q180636",
+   "sl": 78
+  },
+  {
+   "label": "Boris Spassky",
+   "aliases": [
+    "Spassky",
+    "Spaski"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q177310",
+   "sl": 84
+  },
+  {
+   "label": "Bobby Fischer",
+   "aliases": [
+    "Fischer",
+    "Fisher",
+    "Bobby Fisher"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q41314",
+   "sl": 117
+  },
+  {
+   "label": "Anatoli Karpov",
+   "aliases": [
+    "Karpov",
+    "Anatoly Karpov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131674",
+   "sl": 91
+  },
+  {
+   "label": "Garri Kasparov",
+   "aliases": [
+    "Kasparov",
+    "Gary Kasparov",
+    "Garry Kasparov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q28614",
+   "sl": 121
+  },
+  {
+   "label": "Vladimir Kramnik",
+   "aliases": [
+    "Kramnik"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q161092",
+   "sl": 75
+  },
+  {
+   "label": "Viswanathan Anand",
+   "aliases": [
+    "Anand"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q45747",
+   "sl": 103
+  },
+  {
+   "label": "Magnus Carlsen",
+   "aliases": [
+    "Carlsen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q106807",
+   "sl": 113
+  },
+  {
+   "label": "Ding Liren",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1191198",
+   "sl": 64
+  },
+  {
+   "label": "Gukesh Dommaraju",
+   "aliases": [
+    "Gukesh",
+    "D. Gukesh",
+    "Gukesh D"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q56026072",
+   "sl": 70
+  },
+  {
+   "label": "Aleksandr Halifman",
+   "aliases": [
+    "Khalifman",
+    "Halifman",
+    "Alexander Khalifman"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q106374",
+   "sl": 53
+  },
+  {
+   "label": "Ruslan Ponomaryov",
+   "aliases": [
+    "Ponomariov",
+    "Ruslan Ponomariov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q207723",
+   "sl": 56
+  },
+  {
+   "label": "Rüstem Kasımcanov",
+   "aliases": [
+    "Kasimdzhanov",
+    "Rustam Kasimdzhanov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q489015",
+   "sl": 52
+  },
+  {
+   "label": "Veselin Topalov",
+   "aliases": [
+    "Topalov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q172798",
+   "sl": 65
+  }
+ ],
+ "built": true
+}

@@ -1,0 +1,4978 @@
+{
+ "pool": "muharebe",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Rusya'nın Ukrayna'yı işgali",
+   "aliases": [
+    "Rusya-Ukrayna Savaşı",
+    "Ukrayna'nın işgali",
+    "full-scale Russo-Ukrainian war"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q110999040",
+   "sl": 175
+  },
+  {
+   "label": "Kore Savaşı",
+   "aliases": [
+    "Korean War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8663",
+   "sl": 145
+  },
+  {
+   "label": "Yüz Yıl Savaşı",
+   "aliases": [
+    "Hundred Years' War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q12551",
+   "sl": 128
+  },
+  {
+   "label": "2014 Rusya'nın Ukrayna'ya askerî müdahalesi",
+   "aliases": [
+    "Russo-Ukrainian war"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q15860072",
+   "sl": 122
+  },
+  {
+   "label": "Gazze Savaşı",
+   "aliases": [
+    "Aksa Tufanı Operasyonu",
+    "Demir Kılıçlar",
+    "Demir Kılıçlar Harekatı",
+    "Demir Kılıçlar Operasyonu",
+    "Hamas-İsrail Savaşı",
+    "Sukot Savaşı",
+    "Gaza War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q122962941",
+   "sl": 120
+  },
+  {
+   "label": "Körfez Savaşı",
+   "aliases": [
+    "I. Körfez Savaşı",
+    "Gulf War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q37643",
+   "sl": 114
+  },
+  {
+   "label": "Irak Savaşı",
+   "aliases": [
+    "Iraq War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q545449",
+   "sl": 111
+  },
+  {
+   "label": "Altı Gün Savaşı",
+   "aliases": [
+    "Haziran Savaşı",
+    "Six-Day War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q49077",
+   "sl": 109
+  },
+  {
+   "label": "Stalingrad Muharebesi",
+   "aliases": [
+    "Stalingrad Savaşı",
+    "Battle of Stalingrad"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38789",
+   "sl": 108
+  },
+  {
+   "label": "Sovyet-Afgan Savaşı",
+   "aliases": [
+    "Afgan-Sovyet Savaşı",
+    "Afganistan'ın işgali",
+    "Soviet-Afghan War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q83085",
+   "sl": 101
+  },
+  {
+   "label": "Kırım Savaşı",
+   "aliases": [
+    "Kırım Harbi",
+    "Crimean War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q254106",
+   "sl": 100
+  },
+  {
+   "label": "İngiliz İç Savaşı",
+   "aliases": [
+    "İngiltere İç Savaşı",
+    "English Civil War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q80330",
+   "sl": 100
+  },
+  {
+   "label": "Yedi Yıl Savaşı",
+   "aliases": [
+    "Yedi Yıl Savaşları",
+    "Seven Years' War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q33143",
+   "sl": 98
+  },
+  {
+   "label": "Fransa-Prusya Savaşı",
+   "aliases": [
+    "Fransız-Alman Savaşı",
+    "Fransız-Prusya Savaşı",
+    "Franco-Prussian War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q46083",
+   "sl": 97
+  },
+  {
+   "label": "İran-Irak Savaşı",
+   "aliases": [
+    "Irak iran savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q82664",
+   "sl": 96
+  },
+  {
+   "label": "1973 Arap-İsrail Savaşı",
+   "aliases": [
+    "Yom Kippur War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q49100",
+   "sl": 96
+  },
+  {
+   "label": "Waterloo Muharebesi",
+   "aliases": [
+    "Waterloo Çarpışması",
+    "Waterloo Savaşı",
+    "Battle of Waterloo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q48314",
+   "sl": 95
+  },
+  {
+   "label": "Kış Savaşı",
+   "aliases": [
+    "Finlandiya Seferi",
+    "Winter War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q134949",
+   "sl": 93
+  },
+  {
+   "label": "Rus-Japon Savaşı",
+   "aliases": [
+    "Russo-Japanese War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q159950",
+   "sl": 93
+  },
+  {
+   "label": "Çin-Japon Savaşı",
+   "aliases": [
+    "II. Çin-Japon Savaşı",
+    "İkinci Çin-Japon Savaşı",
+    "Japon-Çin Savaşı",
+    "Second Sino-Japanese War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q170314",
+   "sl": 90
+  },
+  {
+   "label": "Büyük Vatanseverlik Savaşı",
+   "aliases": [
+    "Eastern Front"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q189266",
+   "sl": 90
+  },
+  {
+   "label": "İspanya-Amerika Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12583",
+   "sl": 89
+  },
+  {
+   "label": "1812 Savaşı",
+   "aliases": [
+    "War of 1812"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q26013",
+   "sl": 89
+  },
+  {
+   "label": "Pearl Harbor Saldırısı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q52418",
+   "sl": 89
+  },
+  {
+   "label": "Afganistan Savaşı",
+   "aliases": [
+    "War in Afghanistan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q182865",
+   "sl": 84
+  },
+  {
+   "label": "2008 Güney Osetya Savaşı",
+   "aliases": [
+    "Güney Osetya Savaşı",
+    "Kafkasya Savaşı",
+    "Rusya-Gürcistan-Güney Osetya Gerilimi",
+    "Rusya-gürcistan-osetya savaşı",
+    "Südossetischer Krieg 2008",
+    "Russo-Georgian War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q620735",
+   "sl": 84
+  },
+  {
+   "label": "Termopylae Muharebesi",
+   "aliases": [
+    "Termofil",
+    "Termofil Savaşı",
+    "Termopil",
+    "Termopil Geçidi",
+    "Termopile",
+    "Termopile Geçidi",
+    "Termopile savaşı",
+    "Termopoli savaşı",
+    "Thermopil Savaşı",
+    "Thermopila savaşı",
+    "Thermopylae savaşı",
+    "Battle of Thermopylae"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131969",
+   "sl": 83
+  },
+  {
+   "label": "Peloponez Savaşı",
+   "aliases": [
+    "Pelopones Savaşı",
+    "Peloponisos Savaşı",
+    "Peloponnes Savaşı",
+    "Peloponnesos Savaşı",
+    "Peloponnez Savaşı",
+    "Peloponnesian War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q33745",
+   "sl": 82
+  },
+  {
+   "label": "Güller Savaşı",
+   "aliases": [
+    "Çifte Gül savaşları"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q127751",
+   "sl": 81
+  },
+  {
+   "label": "İstanbul'un Fethi",
+   "aliases": [
+    "Konstantinopolis'in Düşüşü",
+    "Kostantiniyye'nin Fethi",
+    "Fall of Constantinople"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q160077",
+   "sl": 81
+  },
+  {
+   "label": "Bedir Muharebesi",
+   "aliases": [
+    "Bedir",
+    "Bedir gazvesi",
+    "Bedir Savaşı",
+    "Battle of Badr"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q486124",
+   "sl": 81
+  },
+  {
+   "label": "Hastings Muharebesi",
+   "aliases": [
+    "Hastings Savaşı",
+    "Battle of Hastings"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q83224",
+   "sl": 81
+  },
+  {
+   "label": "Birinci Çeçen Savaşı",
+   "aliases": [
+    "Birinci Çeçen-Rus Savaşı",
+    "First Chechen War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q29269",
+   "sl": 80
+  },
+  {
+   "label": "Büyük Kuzey Savaşı",
+   "aliases": [
+    "Büyük Kuzey Savaşları",
+    "Kuzey Savaşı",
+    "Great Northern War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q151616",
+   "sl": 79
+  },
+  {
+   "label": "Napolyon'un Rusya Seferi",
+   "aliases": [
+    "Fransa'nın Rusya Seferi",
+    "Rusya Seferi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q179250",
+   "sl": 79
+  },
+  {
+   "label": "Birinci Balkan Savaşı",
+   "aliases": [
+    "I. Balkan Savaşı",
+    "First Balkan War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q177918",
+   "sl": 78
+  },
+  {
+   "label": "Birinci Çin-Japon Savaşı",
+   "aliases": [
+    "First Sino-Japanese War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q178687",
+   "sl": 78
+  },
+  {
+   "label": "Afyon Savaşı",
+   "aliases": [
+    "I. Afyon Savaşı",
+    "First Opium War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q191282",
+   "sl": 78
+  },
+  {
+   "label": "On İki Gün Savaşı",
+   "aliases": [
+    "İran-İsrail Savaşı",
+    "İsrail-İran Savaşı",
+    "Twelve-Day War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q134900605",
+   "sl": 77
+  },
+  {
+   "label": "Maraton Muharebesi",
+   "aliases": [
+    "Marathon Savaşı",
+    "Maraton savaşı",
+    "Battle of Marathon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31900",
+   "sl": 76
+  },
+  {
+   "label": "İkinci Pön Savaşı",
+   "aliases": [
+    "Second Punic War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6271",
+   "sl": 76
+  },
+  {
+   "label": "Meksika-Amerika Savaşı",
+   "aliases": [
+    "Mexican-American War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6683",
+   "sl": 76
+  },
+  {
+   "label": "Austerlitz Muharebesi",
+   "aliases": [
+    "Austerlitz Savaşı",
+    "Battle of Austerlitz"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q134114",
+   "sl": 75
+  },
+  {
+   "label": "Fransa Muharebesi",
+   "aliases": [
+    "Abbeville'daki çarpışma",
+    "Fransa Savaşı",
+    "Fransa Seferi",
+    "Battle of France"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q151340",
+   "sl": 75
+  },
+  {
+   "label": "Kursk Muharebesi",
+   "aliases": [
+    "Kursk Savaşı",
+    "Battle of Kursk"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q130861",
+   "sl": 74
+  },
+  {
+   "label": "Berlin Muharebesi",
+   "aliases": [
+    "Berlin Savaşı",
+    "Berlin Taarruzu",
+    "Battle of Berlin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q154182",
+   "sl": 74
+  },
+  {
+   "label": "terörizmle savaş",
+   "aliases": [
+    "War on Terrorism"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q185729",
+   "sl": 74
+  },
+  {
+   "label": "Normandiya Çıkarması",
+   "aliases": [
+    "Normandy landings"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q16470",
+   "sl": 74
+  },
+  {
+   "label": "2006 Lübnan Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49104",
+   "sl": 74
+  },
+  {
+   "label": "Leningrad Kuşatması",
+   "aliases": [
+    "Leningrad Savunması",
+    "Siege of Leningrad"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q151860",
+   "sl": 73
+  },
+  {
+   "label": "1998-1999 Kosova Savaşı",
+   "aliases": [
+    "Kosova Operasyonu",
+    "Kosovo War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q190029",
+   "sl": 73
+  },
+  {
+   "label": "2020 Dağlık Karabağ savaşı",
+   "aliases": [
+    "Second Nagorno-Karabakh War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q99659280",
+   "sl": 73
+  },
+  {
+   "label": "Grunwald Savaşı",
+   "aliases": [
+    "Battle of Grunwald"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q33570",
+   "sl": 72
+  },
+  {
+   "label": "Verdun Muharebesi",
+   "aliases": [
+    "Verdun Savaşı",
+    "Battle of Verdun"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q130847",
+   "sl": 71
+  },
+  {
+   "label": "Sovyet-Polonya Savaşı",
+   "aliases": [
+    "Polonya-Sovyet Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q186284",
+   "sl": 71
+  },
+  {
+   "label": "Somme Muharebesi",
+   "aliases": [
+    "Somme Çarpışması",
+    "Somme Meydan Muharebesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q132568",
+   "sl": 70
+  },
+  {
+   "label": "İkinci Balkan Savaşı",
+   "aliases": [
+    "II. Balkan Savaşı",
+    "Second Balkan War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q184183",
+   "sl": 70
+  },
+  {
+   "label": "Puvatya Muharebesi",
+   "aliases": [
+    "Puvatya savaşı",
+    "Puvatye Muharebesi",
+    "Battle of Tours"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q173077",
+   "sl": 69
+  },
+  {
+   "label": "Avusturya Veraset Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q32929",
+   "sl": 69
+  },
+  {
+   "label": "Prusya-Avusturya Savaşı",
+   "aliases": [
+    "Avusturya-Prusya Savaşı",
+    "Yedi Hafta Savaşı",
+    "Austro-Prussian War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q153650",
+   "sl": 68
+  },
+  {
+   "label": "Cannae Muharebesi",
+   "aliases": [
+    "Cannae Savaşı",
+    "Battle of Cannae"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q179591",
+   "sl": 68
+  },
+  {
+   "label": "Mohaç Meydan Muharebesi",
+   "aliases": [
+    "Mohaç Meydan Savaşı",
+    "Mohaç Savaşı",
+    "Mohaç Zaferi",
+    "Battle of Mohács"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q178510",
+   "sl": 67
+  },
+  {
+   "label": "II. Boer Savaşı",
+   "aliases": [
+    "Güney Afrika Savaşı",
+    "İkinci Boer Savaşı",
+    "Second Boer War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q215112",
+   "sl": 67
+  },
+  {
+   "label": "Bangladeş Kurtuluş Savaşı",
+   "aliases": [
+    "Bangladesh Liberation War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q371394",
+   "sl": 67
+  },
+  {
+   "label": "Karabağ Savaşı",
+   "aliases": [
+    "Karabağ Sorunu",
+    "First Nagorno-Karabakh War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q381375",
+   "sl": 67
+  },
+  {
+   "label": "II. Afyon Savaşı",
+   "aliases": [
+    "Second Opium War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q418151",
+   "sl": 67
+  },
+  {
+   "label": "Birinci Çinhindi Savaşı",
+   "aliases": [
+    "First Indochina War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q748780",
+   "sl": 67
+  },
+  {
+   "label": "1948 Filistin Savaşı",
+   "aliases": [
+    "İsrail Bağımsızlık Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q49097",
+   "sl": 67
+  },
+  {
+   "label": "Pasifik Savaşı",
+   "aliases": [
+    "Güherçile Savaşı",
+    "Salpeter Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q152004",
+   "sl": 66
+  },
+  {
+   "label": "Leipzig Muharebesi",
+   "aliases": [
+    "Leipzig Savaşı",
+    "Uluslar Muharebesi",
+    "Battle of Leipzig"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q151005",
+   "sl": 65
+  },
+  {
+   "label": "Moskova Muharebesi",
+   "aliases": [
+    "Tayfun Harekâtı",
+    "Tayfun Operasyonu",
+    "Unternehmen Taifun",
+    "Battle of Moscow"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q151290",
+   "sl": 65
+  },
+  {
+   "label": "Iwo Jima Muharebesi",
+   "aliases": [
+    "Iwo Jima Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q180182",
+   "sl": 65
+  },
+  {
+   "label": "Malazgirt Muharebesi",
+   "aliases": [
+    "Malazgirt Meydan Muhaberesi",
+    "Malazgirt Meydan Savaşı",
+    "Malazgirt Muharebesi",
+    "Malazgirt Savaşı",
+    "Malazgirt Zaferi",
+    "Battle of Manzikert",
+    "Malazgirt Zaferi Günü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q200032",
+   "sl": 65
+  },
+  {
+   "label": "II. Viyana Kuşatması",
+   "aliases": [
+    "İkinci Viyana Kuşatması",
+    "Battle of Vienna"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q200855",
+   "sl": 65
+  },
+  {
+   "label": "Hırvatistan Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q68969",
+   "sl": 65
+  },
+  {
+   "label": "Varus Muharebesi",
+   "aliases": [
+    "Teutoburg Ormanı Muharebesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q87779",
+   "sl": 65
+  },
+  {
+   "label": "İkinci Çeçen Savaşı",
+   "aliases": [
+    "Second Chechen War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q120843",
+   "sl": 64
+  },
+  {
+   "label": "Gaugamela Savaşı",
+   "aliases": [
+    "Battle of Gaugamela"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q179670",
+   "sl": 64
+  },
+  {
+   "label": "Borodino Muharebesi",
+   "aliases": [
+    "Borodino Çarpışması",
+    "Borodino Savaşı",
+    "Battle of Borodino"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q184320",
+   "sl": 64
+  },
+  {
+   "label": "Uhud Muharebesi",
+   "aliases": [
+    "Uhud Gazvesi",
+    "Uhud Savaşı",
+    "Uhud",
+    "Battle of Uhud"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q488278",
+   "sl": 64
+  },
+  {
+   "label": "Birinci Pön Savaşı",
+   "aliases": [
+    "First Punic War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6286",
+   "sl": 64
+  },
+  {
+   "label": "Kerbelâ Olayı",
+   "aliases": [
+    "Kerbela Hadisesi",
+    "Kerbela savaşı",
+    "Kerbela Vakası",
+    "Kerbela Vakıası",
+    "Battle of Karbala"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q626058",
+   "sl": 63
+  },
+  {
+   "label": "Poltova Muharebesi",
+   "aliases": [
+    "Poltava Muharebesi",
+    "Poltava Savaşı",
+    "Poltova Savaşı",
+    "Potlava savaşı",
+    "Battle of Poltava"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q152486",
+   "sl": 62
+  },
+  {
+   "label": "Gazze Savaşı",
+   "aliases": [
+    "Dökme Kurşun Operasyonu",
+    "Gaza War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q170682",
+   "sl": 62
+  },
+  {
+   "label": "Agincourt Muharebesi",
+   "aliases": [
+    "Agincourt Savaşı",
+    "Battle of Agincourt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q188495",
+   "sl": 62
+  },
+  {
+   "label": "Trablusgarp Savaşı",
+   "aliases": [
+    "İtalyan-Türk Savaşı",
+    "Trablusgarb savaşı",
+    "Italo-Turkish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q203824",
+   "sl": 62
+  },
+  {
+   "label": "Hıttin Muharebesi",
+   "aliases": [
+    "Hattin Savaşı",
+    "Hittin Savaşı",
+    "Battle of Hattin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q233568",
+   "sl": 62
+  },
+  {
+   "label": "Üçüncü Pön Savaşı",
+   "aliases": [
+    "Third Punic War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6334",
+   "sl": 62
+  },
+  {
+   "label": "I. Kosova Muharebesi",
+   "aliases": [
+    "I. Kosova Savaşı",
+    "Battle of Kosovo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q179288",
+   "sl": 61
+  },
+  {
+   "label": "Yermük Muharebesi",
+   "aliases": [
+    "Yarmuk Savaşı",
+    "Yermuk Savaşı",
+    "Battle of Yarmouk"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q194226",
+   "sl": 61
+  },
+  {
+   "label": "Üçlü İttifak Savaşı",
+   "aliases": [
+    "Paraguay Savaşı",
+    "Paraguayan War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q58947",
+   "sl": 61
+  },
+  {
+   "label": "Keşmir çatışması",
+   "aliases": [
+    "Kashmir conflict"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1413732",
+   "sl": 60
+  },
+  {
+   "label": "Galya Savaşları",
+   "aliases": [
+    "Gallic War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q202161",
+   "sl": 60
+  },
+  {
+   "label": "Filipin-Amerikan Savaşı",
+   "aliases": [
+    "Amerikan-Filipin Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q214456",
+   "sl": 60
+  },
+  {
+   "label": "II. Hindistan-Pakistan Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q233583",
+   "sl": 60
+  },
+  {
+   "label": "Katalon Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q139808",
+   "sl": 59
+  },
+  {
+   "label": "I. Marne Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q190712",
+   "sl": 59
+  },
+  {
+   "label": "Okinawa Muharebesi",
+   "aliases": [
+    "Okinawa Savaşı",
+    "Battle of Okinawa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q192660",
+   "sl": 59
+  },
+  {
+   "label": "Dien Bien Phu Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q604897",
+   "sl": 59
+  },
+  {
+   "label": "Plassey Muharebesi",
+   "aliases": [
+    "Battle of Plassey"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q203233",
+   "sl": 58
+  },
+  {
+   "label": "Fransız Devrim Savaşları",
+   "aliases": [
+    "Fransız Bağımsızlık Savaşları",
+    "French Revolutionary Wars"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q207318",
+   "sl": 58
+  },
+  {
+   "label": "Livonya Savaşı",
+   "aliases": [
+    "Livonian War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q246863",
+   "sl": 58
+  },
+  {
+   "label": "Gettysburg Muharebesi",
+   "aliases": [
+    "Gettysburg Savaşı",
+    "Battle of Gettysburg"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q33132",
+   "sl": 58
+  },
+  {
+   "label": "Zama Muharebesi",
+   "aliases": [
+    "Zama Savaşı",
+    "Battle of Zama"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q200056",
+   "sl": 57
+  },
+  {
+   "label": "Kadeş Muharebesi",
+   "aliases": [
+    "Battle of Kadesh"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q203729",
+   "sl": 57
+  },
+  {
+   "label": "İran'da İslam",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q887684",
+   "sl": 57
+  },
+  {
+   "label": "II. İtalya-Habeşistan Savaşı",
+   "aliases": [
+    "İkinci İtalya-Habeş Savaşı",
+    "Second Italo-Ethiopian War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q94916",
+   "sl": 57
+  },
+  {
+   "label": "Fransız-Kızılderili Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q154697",
+   "sl": 56
+  },
+  {
+   "label": "Çin-Hindistan Savaşı",
+   "aliases": [
+    "Sino-Indian War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q208694",
+   "sl": 56
+  },
+  {
+   "label": "Bağdat Kuşatması",
+   "aliases": [
+    "Siege of Baghdad"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q369560",
+   "sl": 56
+  },
+  {
+   "label": "III. Köle Savaşı",
+   "aliases": [
+    "Third Servile War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q194378",
+   "sl": 55
+  },
+  {
+   "label": "Stamford Bridge Muharebesi",
+   "aliases": [
+    "Stamford Köprüsü Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q203225",
+   "sl": 55
+  },
+  {
+   "label": "Ankara Muharebesi",
+   "aliases": [
+    "Ankara savaşı",
+    "Battle of Ankara"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q209387",
+   "sl": 55
+  },
+  {
+   "label": "Hendek Muharebesi",
+   "aliases": [
+    "Hendek Gazvesi",
+    "Hendek Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q826083",
+   "sl": 55
+  },
+  {
+   "label": "Türk Kurtuluş Savaşı Batı Cephesi",
+   "aliases": [
+    "Batı Cephesi",
+    "Garp Cephesi",
+    "Küçük Asya Felâketi",
+    "Türk-Yunan Cephesi",
+    "Greco-Turkish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q87138",
+   "sl": 55
+  },
+  {
+   "label": "1982 Lübnan Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49103",
+   "sl": 55
+  },
+  {
+   "label": "Malta Kuşatması",
+   "aliases": [
+    "Malta Seferi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q58732",
+   "sl": 55
+  },
+  {
+   "label": "İssos Muharebesi",
+   "aliases": [
+    "İsos Savaşı",
+    "Issus Savaşı",
+    "Battle of Issus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q201526",
+   "sl": 54
+  },
+  {
+   "label": "Sekizinci Haçlı Seferi",
+   "aliases": [
+    "Eighth Crusade"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q243684",
+   "sl": 54
+  },
+  {
+   "label": "Kargil Savaşı",
+   "aliases": [
+    "Kargil War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q404517",
+   "sl": 54
+  },
+  {
+   "label": "Osmanlı-Kutsal İttifak Savaşları",
+   "aliases": [
+    "Felaket Seneleri",
+    "Kırım Seferleri",
+    "Kutsal İttifak Savaşları",
+    "Osmanlı-Kutsal İttifak Savaşı",
+    "Great Turkish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q74623",
+   "sl": 54
+  },
+  {
+   "label": "Dokuz Yıl Savaşı",
+   "aliases": [
+    "Nine Years' War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q152218",
+   "sl": 53
+  },
+  {
+   "label": "Laponya Savaşı",
+   "aliases": [
+    "Lapland War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q154940",
+   "sl": 53
+  },
+  {
+   "label": "Platea Muharebesi",
+   "aliases": [
+    "Platea Savaşı",
+    "Battle of Plataea"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q204636",
+   "sl": 53
+  },
+  {
+   "label": "Kulikovskaya Muharebesi",
+   "aliases": [
+    "Battle of Kulikovo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q210354",
+   "sl": 53
+  },
+  {
+   "label": "Edirne Savaşı",
+   "aliases": [
+    "Adrianopol Savaşı",
+    "Battle of Adrianople"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q192473",
+   "sl": 52
+  },
+  {
+   "label": "Poitiers Muharebesi",
+   "aliases": [
+    "Poitiers Çarpışması",
+    "Battle of Poitiers"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q201692",
+   "sl": 52
+  },
+  {
+   "label": "Alamo Muharebesi",
+   "aliases": [
+    "Alamo Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q235344",
+   "sl": 52
+  },
+  {
+   "label": "I. Boer Savaşı",
+   "aliases": [
+    "First Boer War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q329203",
+   "sl": 52
+  },
+  {
+   "label": "Kafkas Savaşı",
+   "aliases": [
+    "Caucasian War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q382116",
+   "sl": 52
+  },
+  {
+   "label": "Kara Ocak",
+   "aliases": [
+    "Black January"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q734004",
+   "sl": 52
+  },
+  {
+   "label": "Beyaz Dağ Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4373",
+   "sl": 52
+  },
+  {
+   "label": "Kabil'in Düşüşü",
+   "aliases": [
+    "Kabil Kuşatması",
+    "Kabil Savaşı",
+    "Fall of Kabul"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q108102583",
+   "sl": 51
+  },
+  {
+   "label": "Mariupol Kuşatması",
+   "aliases": [
+    "Siege of Mariupol"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q111017791",
+   "sl": 51
+  },
+  {
+   "label": "Altıncı Koalisyon Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q138107",
+   "sl": 51
+  },
+  {
+   "label": "Tannenberg Muharebesi",
+   "aliases": [
+    "Battle of Tannenberg"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q153858",
+   "sl": 51
+  },
+  {
+   "label": "İkinci Schleswig-Holstein Savaşı",
+   "aliases": [
+    "İkinci Schleswig Savaşı",
+    "Second Schleswig War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q154981",
+   "sl": 51
+  },
+  {
+   "label": "1971 Hindistan-Pakistan Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1922071",
+   "sl": 51
+  },
+  {
+   "label": "Heroneya Muharebesi",
+   "aliases": [
+    "Battle of Chaeronea"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q200716",
+   "sl": 51
+  },
+  {
+   "label": "Dinkerque Muharebesi",
+   "aliases": [
+    "Battle of Dunkirk"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q208529",
+   "sl": 51
+  },
+  {
+   "label": "Bannockburn Muharebesi",
+   "aliases": [
+    "Bannockburn Savaşı",
+    "Battle of Bannockburn"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q222520",
+   "sl": 51
+  },
+  {
+   "label": "Futbol Savaşı",
+   "aliases": [
+    "Hundred Hour War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q223085",
+   "sl": 51
+  },
+  {
+   "label": "Aynicalut Muharebesi",
+   "aliases": [
+    "Ayn Calud Muharebesi",
+    "Ayn Calut",
+    "Ayn Calut Savaşı",
+    "Ayn-ı Câlut Savaşı",
+    "Aynıcalut Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q244356",
+   "sl": 51
+  },
+  {
+   "label": "Üçüncü Koalisyon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q249232",
+   "sl": 51
+  },
+  {
+   "label": "Filipin Devrimi",
+   "aliases": [
+    "Philippine Revolution"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q422082",
+   "sl": 51
+  },
+  {
+   "label": "İkinci Kongo Savaşı",
+   "aliases": [
+    "Second Congo War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q75756",
+   "sl": 51
+  },
+  {
+   "label": "Birinci İngiliz-Afgan Savaşı",
+   "aliases": [
+    "First Anglo-Afghan War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q989092",
+   "sl": 51
+  },
+  {
+   "label": "Crécy Muharebesi",
+   "aliases": [
+    "Battle of Crécy"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q27759",
+   "sl": 51
+  },
+  {
+   "label": "Devam Savaşı",
+   "aliases": [
+    "Continuation War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q122100",
+   "sl": 50
+  },
+  {
+   "label": "Alesia Muharebesi",
+   "aliases": [
+    "Alesia Kuşatması",
+    "Alesia savaşı",
+    "Battle of Alesia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131386",
+   "sl": 50
+  },
+  {
+   "label": "Hidaspes Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q213074",
+   "sl": 50
+  },
+  {
+   "label": "Marco Polo Köprüsü Olayı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q219230",
+   "sl": 50
+  },
+  {
+   "label": "Chaco Savaşı",
+   "aliases": [
+    "Chaco War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q223126",
+   "sl": 50
+  },
+  {
+   "label": "Kasım Ayaklanması",
+   "aliases": [
+    "November Uprising"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q462964",
+   "sl": 50
+  },
+  {
+   "label": "Çin-Vietnam Savaşı",
+   "aliases": [
+    "Çinhindi Devam Savaşı",
+    "Üçüncü Çinhindi Savaşı",
+    "Vietnam-Çin Savaşı",
+    "Sino-Vietnamese War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q623171",
+   "sl": 50
+  },
+  {
+   "label": "I. Hindistan-Pakistan Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q652285",
+   "sl": 50
+  },
+  {
+   "label": "1948 Arap-İsrail Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49092",
+   "sl": 50
+  },
+  {
+   "label": "Jena-Auerstedt Muharebesi",
+   "aliases": [
+    "Jena Muharebesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q154426",
+   "sl": 49
+  },
+  {
+   "label": "Sedan Muharebesi",
+   "aliases": [
+    "Sedan Savaşı",
+    "Battle of Sedan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q156681",
+   "sl": 49
+  },
+  {
+   "label": "Halhin Gol Muharebesi",
+   "aliases": [
+    "Khalkha Nehri Hâdisesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q188925",
+   "sl": 49
+  },
+  {
+   "label": "Little Bighorn Muharebesi",
+   "aliases": [
+    "Little Bighorn Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q205422",
+   "sl": 49
+  },
+  {
+   "label": "Carrhae Muharebesi",
+   "aliases": [
+    "Carrhae savaşı",
+    "Battle of Carrhae"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q205887",
+   "sl": 49
+  },
+  {
+   "label": "Lehistan Veraset Savaşı",
+   "aliases": [
+    "Polonya Veraset Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q212658",
+   "sl": 49
+  },
+  {
+   "label": "Monte Cassino Muharebesi",
+   "aliases": [
+    "Monte Cassino Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q335288",
+   "sl": 49
+  },
+  {
+   "label": "Kudüs Kuşatması",
+   "aliases": [
+    "Siege of Jerusalem"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q456993",
+   "sl": 49
+  },
+  {
+   "label": "Gotlar Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q477973",
+   "sl": 49
+  },
+  {
+   "label": "Kalka Nehri Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q570204",
+   "sl": 49
+  },
+  {
+   "label": "Peipus Gölü Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14689",
+   "sl": 49
+  },
+  {
+   "label": "Endonezya Ulusal Devrimi",
+   "aliases": [
+    "Indonesian National Revolution"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1332160",
+   "sl": 48
+  },
+  {
+   "label": "Granikos Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q192938",
+   "sl": 48
+  },
+  {
+   "label": "I. Viyana Kuşatması",
+   "aliases": [
+    "Birinci Viyana Kuşatması"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q207576",
+   "sl": 48
+  },
+  {
+   "label": "Niğbolu Muharebesi",
+   "aliases": [
+    "Niğbolu Savaşı",
+    "Niğbolu Zaferi",
+    "Battle of Nicopolis"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q212220",
+   "sl": 48
+  },
+  {
+   "label": "Paris'in Kurtuluşu",
+   "aliases": [
+    "Liberation of Paris"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q696835",
+   "sl": 48
+  },
+  {
+   "label": "Varna Muharebesi",
+   "aliases": [
+    "Varna Savaşı",
+    "Battle of Varna"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q32832",
+   "sl": 48
+  },
+  {
+   "label": "Emeviler'in İberya'yı fethi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1455917",
+   "sl": 47
+  },
+  {
+   "label": "II. El Alameyn Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q153376",
+   "sl": 47
+  },
+  {
+   "label": "Las Navas de Tolosa Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q219697",
+   "sl": 47
+  },
+  {
+   "label": "Yunan-İtalyan Savaşı",
+   "aliases": [
+    "Greco-Italian War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q223604",
+   "sl": 47
+  },
+  {
+   "label": "Anglo-Zulu Savaşı",
+   "aliases": [
+    "Anglo-Zulu War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q228911",
+   "sl": 47
+  },
+  {
+   "label": "Sekigahara Muharebesi",
+   "aliases": [
+    "Sekigahara Savaşı",
+    "Battle of Sekigahara"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q234188",
+   "sl": 47
+  },
+  {
+   "label": "Caporetto Muharebesi",
+   "aliases": [
+    "Caporetto Çarpışması",
+    "Battle of Caporetto"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q242644",
+   "sl": 47
+  },
+  {
+   "label": "Marengo Muharebesi",
+   "aliases": [
+    "Battle of Marengo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q273011",
+   "sl": 47
+  },
+  {
+   "label": "Yıpratma Savaşı",
+   "aliases": [
+    "War of Attrition"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q322607",
+   "sl": 47
+  },
+  {
+   "label": "Passchendaele Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q426227",
+   "sl": 47
+  },
+  {
+   "label": "Talas Muharebesi",
+   "aliases": [
+    "Talas Savaşı",
+    "Battle of Talas"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q492415",
+   "sl": 47
+  },
+  {
+   "label": "Panipat Muharebesi",
+   "aliases": [
+    "Birinci Panipat Muharebesi",
+    "Battle of Panipat"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q605321",
+   "sl": 47
+  },
+  {
+   "label": "Dördüncü Koalisyon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q605977",
+   "sl": 47
+  },
+  {
+   "label": "Varşova Muharebesi",
+   "aliases": [
+    "Battle of Warsaw"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q821283",
+   "sl": 47
+  },
+  {
+   "label": "Birinci Koalisyon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q18817",
+   "sl": 47
+  },
+  {
+   "label": "Konstantinopolis Kuşatması",
+   "aliases": [
+    "İstanbul Kuşatması",
+    "Siege of Constantinople"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q27900",
+   "sl": 47
+  },
+  {
+   "label": "1768-1774 Osmanlı-Rus Savaşı",
+   "aliases": [
+    "Sixth Russo-Turkish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q123070",
+   "sl": 46
+  },
+  {
+   "label": "Saraybosna Kuşatması",
+   "aliases": [
+    "Siege of Sarajevo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q175653",
+   "sl": 46
+  },
+  {
+   "label": "Farsalus Muharebesi",
+   "aliases": [
+    "Farsalus savaşı",
+    "Pharsalus",
+    "Battle of Pharsalus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q203681",
+   "sl": 46
+  },
+  {
+   "label": "Bosworth Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q222013",
+   "sl": 46
+  },
+  {
+   "label": "Ogaden Savaşı",
+   "aliases": [
+    "Ogaden War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q318250",
+   "sl": 46
+  },
+  {
+   "label": "Milvian Köprüsü Muharebesi",
+   "aliases": [
+    "Ponte Milvio Muharebesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q339321",
+   "sl": 46
+  },
+  {
+   "label": "Imjin Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q576338",
+   "sl": 46
+  },
+  {
+   "label": "Kamboçya-Vietnam Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q635533",
+   "sl": 46
+  },
+  {
+   "label": "Beşinci Koalisyon Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q684324",
+   "sl": 46
+  },
+  {
+   "label": "Finlandiya Savaşı",
+   "aliases": [
+    "Finnish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q736268",
+   "sl": 46
+  },
+  {
+   "label": "I. İtalya-Habeşistan Savaşı",
+   "aliases": [
+    "First Italo-Ethiopian War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q989115",
+   "sl": 46
+  },
+  {
+   "label": "İkinci Koalisyon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q26749",
+   "sl": 46
+  },
+  {
+   "label": "Girit Muharebesi",
+   "aliases": [
+    "Girit'in İşgali",
+    "Battle of Crete"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q153316",
+   "sl": 45
+  },
+  {
+   "label": "I. El Alameyn Muharebesi",
+   "aliases": [
+    "Birinci El-Alemeyn Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q162250",
+   "sl": 45
+  },
+  {
+   "label": "Trasimene Gölü Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q207250",
+   "sl": 45
+  },
+  {
+   "label": "1806-1812 Osmanlı-Rus Savaşı",
+   "aliases": [
+    "Eighth Russo-Turkish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q209312",
+   "sl": 45
+  },
+  {
+   "label": "II. İngiliz-Afgan Savaşı",
+   "aliases": [
+    "Second Anglo-Afghan War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q233507",
+   "sl": 45
+  },
+  {
+   "label": "Dieppe Baskını",
+   "aliases": [
+    "Dieppe Raid"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q270517",
+   "sl": 45
+  },
+  {
+   "label": "1828-1829 Osmanlı-Rus Savaşı",
+   "aliases": [
+    "Ninth Russo-Turkish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q287942",
+   "sl": 45
+  },
+  {
+   "label": "Singapur Savaşı",
+   "aliases": [
+    "Battle of Singapore"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q296754",
+   "sl": 45
+  },
+  {
+   "label": "Adowa Muharebesi",
+   "aliases": [
+    "Battle of Adwa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q302519",
+   "sl": 45
+  },
+  {
+   "label": "Piramitler Muharebesi",
+   "aliases": [
+    "Ehramlar Muharebesi",
+    "Piramitler Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q332543",
+   "sl": 45
+  },
+  {
+   "label": "Zellaka Muharebesi",
+   "aliases": [
+    "Ez-Zellaka Savaşı",
+    "Zeleka Muharebesi",
+    "Battle of Sagrajas"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q392538",
+   "sl": 45
+  },
+  {
+   "label": "Yorktown Kuşatması",
+   "aliases": [
+    "Siege of Yorktown"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q459447",
+   "sl": 45
+  },
+  {
+   "label": "Fransa-Hollanda Savaşı",
+   "aliases": [
+    "Franco-Dutch War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q646322",
+   "sl": 45
+  },
+  {
+   "label": "Birinci Kongo Savaşı",
+   "aliases": [
+    "First Congo War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q838695",
+   "sl": 45
+  },
+  {
+   "label": "Kuveyt'in işgali",
+   "aliases": [
+    "Irak-Kuveyt Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q856650",
+   "sl": 45
+  },
+  {
+   "label": "Mute Muharebesi",
+   "aliases": [
+    "Mu'te Savaşı",
+    "Mute Gazvesi",
+    "Mute Savaşı",
+    "Battle of Mu'tah"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1639459",
+   "sl": 44
+  },
+  {
+   "label": "Moğol istilaları",
+   "aliases": [
+    "Moğol İstilası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2092093",
+   "sl": 44
+  },
+  {
+   "label": "Belgrad Kuşatması",
+   "aliases": [
+    "Belgrat kuşatması",
+    "Siege of Belgrade"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q244980",
+   "sl": 44
+  },
+  {
+   "label": "Guadalete Muharebesi",
+   "aliases": [
+    "Battle of Guadalete"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q504172",
+   "sl": 44
+  },
+  {
+   "label": "Çaldıran Muharebesi",
+   "aliases": [
+    "Çaldıran Meydan Muharebesi",
+    "Çaldıran Savaşı",
+    "Kızılbaş Seferi",
+    "Battle of Chaldiran"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q745110",
+   "sl": 44
+  },
+  {
+   "label": "Kudüs Kuşatması",
+   "aliases": [
+    "Conquest of Jerusalem"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q815161",
+   "sl": 44
+  },
+  {
+   "label": "Covadonga Muharebesi",
+   "aliases": [
+    "Battle of Covadonga"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q957186",
+   "sl": 44
+  },
+  {
+   "label": "Halkın Haçlı Seferi",
+   "aliases": [
+    "People's Crusade"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q51650",
+   "sl": 44
+  },
+  {
+   "label": "Cemel Savaşı",
+   "aliases": [
+    "Basra Savaşı",
+    "Cemel Muharebesi",
+    "Cemel vakası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1133574",
+   "sl": 43
+  },
+  {
+   "label": "Afganistan-Pakistan Savaşı 2026",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q138414208",
+   "sl": 43
+  },
+  {
+   "label": "Legnica muharebesi",
+   "aliases": [
+    "Battle of Legnica"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q159512",
+   "sl": 43
+  },
+  {
+   "label": "Kiev Muharebesi",
+   "aliases": [
+    "Kiev savaşı",
+    "Battle of Kiev"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q162284",
+   "sl": 43
+  },
+  {
+   "label": "İyon Ayaklanması",
+   "aliases": [
+    "Ionian Revolt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q208261",
+   "sl": 43
+  },
+  {
+   "label": "Friedland Muharebesi",
+   "aliases": [
+    "Friedland Çarpışması",
+    "Friedland Savaşı",
+    "Battle of Friedland"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q241108",
+   "sl": 43
+  },
+  {
+   "label": "Hollanda Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2649081",
+   "sl": 43
+  },
+  {
+   "label": "Stirling Köprüsü Muharebesi",
+   "aliases": [
+    "Stirling Köprüsü Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q499626",
+   "sl": 43
+  },
+  {
+   "label": "Neva Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q521799",
+   "sl": 43
+  },
+  {
+   "label": "Falkirk Savaşı",
+   "aliases": [
+    "Battle of Falkirk"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q589318",
+   "sl": 43
+  },
+  {
+   "label": "1735-1739 Osmanlı-Rus-Avusturya Savaşı",
+   "aliases": [
+    "Fifth Russo-Turkish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q638587",
+   "sl": 43
+  },
+  {
+   "label": "Korint Savaşı",
+   "aliases": [
+    "Corinthian War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q651008",
+   "sl": 43
+  },
+  {
+   "label": "Cambrai Muharebesi",
+   "aliases": [
+    "Cambrai Çarpışması",
+    "Battle of Cambrai"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q654374",
+   "sl": 43
+  },
+  {
+   "label": "Rusya Çarlığı'nın Sibirya'ya müdahalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q735349",
+   "sl": 43
+  },
+  {
+   "label": "Kadisiye Muharebesi",
+   "aliases": [
+    "El Kadisiye Savaşı",
+    "Kadisiye Savaşı",
+    "Battle of al-Qadisiyyah"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q836844",
+   "sl": 43
+  },
+  {
+   "label": "İkinci Harkov Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q155620",
+   "sl": 42
+  },
+  {
+   "label": "Narva Muharebesi",
+   "aliases": [
+    "Battle of Narva"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q155726",
+   "sl": 42
+  },
+  {
+   "label": "Üçüncü Harkov Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q157873",
+   "sl": 42
+  },
+  {
+   "label": "Solferino Savaşı",
+   "aliases": [
+    "Battle of Solferino"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q324916",
+   "sl": 42
+  },
+  {
+   "label": "Eylau Muharebesi",
+   "aliases": [
+    "Eylau Çarpışması",
+    "Eylau Savaşı",
+    "Battle of Eylau"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q331347",
+   "sl": 42
+  },
+  {
+   "label": "Wagram Muharebesi",
+   "aliases": [
+    "Battle of Wagram"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q467777",
+   "sl": 42
+  },
+  {
+   "label": "Fort Sumter Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q543165",
+   "sl": 42
+  },
+  {
+   "label": "Hayber Muharebesi",
+   "aliases": [
+    "Hayber Gazası",
+    "Hayber Gazvesi",
+    "Hayber Savaşı",
+    "Battle of Khaybar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q565661",
+   "sl": 42
+  },
+  {
+   "label": "Astrahan Seferi",
+   "aliases": [
+    "First Russo-Turkish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q631799",
+   "sl": 42
+  },
+  {
+   "label": "II. Kuzey Savaşı",
+   "aliases": [
+    "Second Northern War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q654006",
+   "sl": 42
+  },
+  {
+   "label": "Mahdist Savaşı",
+   "aliases": [
+    "Mahdist War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31944",
+   "sl": 42
+  },
+  {
+   "label": "Yılan Adası Muharebesi",
+   "aliases": [
+    "Snake Island campaign"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q111012552",
+   "sl": 41
+  },
+  {
+   "label": "Bahmut Muharebesi",
+   "aliases": [
+    "Battle of Bakhmut"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q112114958",
+   "sl": 41
+  },
+  {
+   "label": "Blenheim Muharebesi",
+   "aliases": [
+    "Battle of Blenheim"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q154635",
+   "sl": 41
+  },
+  {
+   "label": "Kırım Seferi",
+   "aliases": [
+    "Sivastopol Kuşatması",
+    "Siege of Sevastopol"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q154860",
+   "sl": 41
+  },
+  {
+   "label": "Brusilov Taarruzu",
+   "aliases": [
+    "Brusilov Offensive"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q221967",
+   "sl": 41
+  },
+  {
+   "label": "Trebia Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q271873",
+   "sl": 41
+  },
+  {
+   "label": "Lechfeld Muharebesi",
+   "aliases": [
+    "Augsburg Muharebesi",
+    "Battle of Lechfeld"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q273069",
+   "sl": 41
+  },
+  {
+   "label": "Aachen Muharebesi",
+   "aliases": [
+    "Aachen savaşı",
+    "Battle of Aachen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q327052",
+   "sl": 41
+  },
+  {
+   "label": "Leuctra Muharebesi",
+   "aliases": [
+    "Battle of Leuctra"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q461599",
+   "sl": 41
+  },
+  {
+   "label": "Balaklava Muharebesi",
+   "aliases": [
+    "Balaklava Savaşı",
+    "Balıklava Muharebesi",
+    "Balıklava Savaşı",
+    "Battle of Balaclava"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q464512",
+   "sl": 41
+  },
+  {
+   "label": "Vukovar Muharebesi",
+   "aliases": [
+    "Battle of Vukovar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q505939",
+   "sl": 41
+  },
+  {
+   "label": "Culloden Savaşı",
+   "aliases": [
+    "Battle of Culloden"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q651919",
+   "sl": 41
+  },
+  {
+   "label": "Liège Muharebesi",
+   "aliases": [
+    "Battle of Liège"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q671594",
+   "sl": 41
+  },
+  {
+   "label": "Müttefikler Savaşı",
+   "aliases": [
+    "Sosyal Savaş"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q677316",
+   "sl": 41
+  },
+  {
+   "label": "Antietam Muharebesi",
+   "aliases": [
+    "Sharpsburg Muharebesi",
+    "Battle of Antietam"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q719252",
+   "sl": 41
+  },
+  {
+   "label": "Sıffin Savaşı",
+   "aliases": [
+    "Battle of Siffin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q735876",
+   "sl": 41
+  },
+  {
+   "label": "Kudüs kuşatması",
+   "aliases": [
+    "Siege of Jerusalem"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q844886",
+   "sl": 41
+  },
+  {
+   "label": "Panipat Muharebesi",
+   "aliases": [
+    "Üçüncü Panipat Muharebesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1259218",
+   "sl": 40
+  },
+  {
+   "label": "1826-1828 Fars-Rus Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1420115",
+   "sl": 40
+  },
+  {
+   "label": "Königgrätz Muharebesi",
+   "aliases": [
+    "Battle of Königgrätz"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q154942",
+   "sl": 40
+  },
+  {
+   "label": "Smolensk Muharebesi",
+   "aliases": [
+    "Battle of Smolensk"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q162357",
+   "sl": 40
+  },
+  {
+   "label": "Boer Wars",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1676845",
+   "sl": 40
+  },
+  {
+   "label": "Schmalkaldic Savaşı",
+   "aliases": [
+    "Schmalkaldic War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q168556",
+   "sl": 40
+  },
+  {
+   "label": "Saygon'un Düşüşü",
+   "aliases": [
+    "Fall of Saigon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q482456",
+   "sl": 40
+  },
+  {
+   "label": "1654-1667 Lehistan-Rusya Savaşı",
+   "aliases": [
+    "Russo-Polish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q631991",
+   "sl": 40
+  },
+  {
+   "label": "1897 Osmanlı-Yunan Savaşı",
+   "aliases": [
+    "Dömeke Harbi",
+    "Dömeke Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q657055",
+   "sl": 40
+  },
+  {
+   "label": "Anglo-Irak Savaşı",
+   "aliases": [
+    "Anglo-Iraqi War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q696848",
+   "sl": 40
+  },
+  {
+   "label": "Polonya-Ukrayna Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q842774",
+   "sl": 40
+  },
+  {
+   "label": "Valmy Muharebesi",
+   "aliases": [
+    "Battle of Valmy"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4411",
+   "sl": 40
+  },
+  {
+   "label": "Altın Mahmuzlar Savaşı",
+   "aliases": [
+    "Altın Mahmuzlar Muharebesi",
+    "Courtrai Muharebesi",
+    "Kortrijk Muharebesi",
+    "Spurs Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q44732",
+   "sl": 40
+  },
+  {
+   "label": "1605-1618 Lehistan-Rusya Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1044829",
+   "sl": 39
+  },
+  {
+   "label": "Boşnak-Hırvat Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1069736",
+   "sl": 39
+  },
+  {
+   "label": "Budapeşte Muharebesi",
+   "aliases": [
+    "Siege of Budapest"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q155103",
+   "sl": 39
+  },
+  {
+   "label": "Veziristan Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q179275",
+   "sl": 39
+  },
+  {
+   "label": "Filippi Muharebesi",
+   "aliases": [
+    "Filippi savaşı",
+    "Battle of Philippi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q335330",
+   "sl": 39
+  },
+  {
+   "label": "Orléans Kuşatması",
+   "aliases": [
+    "Siege of Orléans"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q392213",
+   "sl": 39
+  },
+  {
+   "label": "Mykale Muharebesi",
+   "aliases": [
+    "Mycale Muharebesi",
+    "Battle of Mycale"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q503982",
+   "sl": 39
+  },
+  {
+   "label": "Boyne Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q644960",
+   "sl": 39
+  },
+  {
+   "label": "Belçika Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q697625",
+   "sl": 39
+  },
+  {
+   "label": "Mohi Muharebesi",
+   "aliases": [
+    "Battle of Mohi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q705874",
+   "sl": 39
+  },
+  {
+   "label": "Rif Savaşı",
+   "aliases": [
+    "Rif War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q766437",
+   "sl": 39
+  },
+  {
+   "label": "Battles of Lexington and Concord",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q778010",
+   "sl": 39
+  },
+  {
+   "label": "1686-1700 Osmanlı-Rus Savaşı",
+   "aliases": [
+    "Third Russo-Turkish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q829104",
+   "sl": 39
+  },
+  {
+   "label": "Eritre-Etiyopya Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q832273",
+   "sl": 39
+  },
+  {
+   "label": "Vouillé Muharebesi",
+   "aliases": [
+    "Battle of Vouille"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q851504",
+   "sl": 39
+  },
+  {
+   "label": "Jenkins'in Kulağı Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q54434",
+   "sl": 39
+  },
+  {
+   "label": "Pavia Muharebesi",
+   "aliases": [
+    "Battle of Pavia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q63468",
+   "sl": 39
+  },
+  {
+   "label": "Abhazya Savaşı",
+   "aliases": [
+    "War in Abkhazia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1209169",
+   "sl": 38
+  },
+  {
+   "label": "1787-1792 Osmanlı-Rus Savaşı",
+   "aliases": [
+    "Seventh Russo-Turkish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q123210",
+   "sl": 38
+  },
+  {
+   "label": "III. İngiliz Afgan Savaşı",
+   "aliases": [
+    "Üçüncü İngiliz-Afgan Savaşı",
+    "Third Anglo-Afghan War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1259237",
+   "sl": 38
+  },
+  {
+   "label": "Mithridatis Savaşları",
+   "aliases": [
+    "Mithridatic Wars"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1616064",
+   "sl": 38
+  },
+  {
+   "label": "Lützen Muharebesi",
+   "aliases": [
+    "Battle of Lützen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q167259",
+   "sl": 38
+  },
+  {
+   "label": "Konstantinopolis Kuşatması",
+   "aliases": [
+    "İstanbul Kuşatması",
+    "Siege of Constantinople"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1750892",
+   "sl": 38
+  },
+  {
+   "label": "İkinci Ypres Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q233219",
+   "sl": 38
+  },
+  {
+   "label": "Bunker Hill Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q334029",
+   "sl": 38
+  },
+  {
+   "label": "Portekiz Sömürge Savaşları",
+   "aliases": [
+    "Portuguese Colonial War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q609836",
+   "sl": 38
+  },
+  {
+   "label": "Bizans-Osmanlı savaşları",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q630259",
+   "sl": 38
+  },
+  {
+   "label": "1676-1681 Osmanlı-Rus Savaşı",
+   "aliases": [
+    "Second Russo-Turkish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q660004",
+   "sl": 38
+  },
+  {
+   "label": "Megiddo Muharebesi",
+   "aliases": [
+    "Battle of Megiddo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q733364",
+   "sl": 38
+  },
+  {
+   "label": "Chancellorsville Muharebesi",
+   "aliases": [
+    "Battle of Chancellorsville"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q745979",
+   "sl": 38
+  },
+  {
+   "label": "Fırtına Harekâtı",
+   "aliases": [
+    "Operation Storm"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q769377",
+   "sl": 38
+  },
+  {
+   "label": "Kızıl Kayalar Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q830059",
+   "sl": 38
+  },
+  {
+   "label": "Montgisard Muharebesi",
+   "aliases": [
+    "Battle of Montgisard"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q847287",
+   "sl": 38
+  },
+  {
+   "label": "İkinci Hollanda-İngiltere Savaşı",
+   "aliases": [
+    "Second Anglo-Dutch War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q916495",
+   "sl": 38
+  },
+  {
+   "label": "Türk Kurtuluş Savaşı Doğu Cephesi",
+   "aliases": [
+    "Doğu Cephesi",
+    "Türk-Ermeni Cephesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q957586",
+   "sl": 38
+  },
+  {
+   "label": "Mogadişu Muharebesi",
+   "aliases": [
+    "Battle of Mogadishu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q52226",
+   "sl": 38
+  },
+  {
+   "label": "Çernobil Muharebesi",
+   "aliases": [
+    "Capture of Chernobyl"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q111012383",
+   "sl": 37
+  },
+  {
+   "label": "1804-1813 Rus-İran Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1139887",
+   "sl": 37
+  },
+  {
+   "label": "Northern Seven Years' War",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q158677",
+   "sl": 37
+  },
+  {
+   "label": "Uganda-Tanzanya Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q202465",
+   "sl": 37
+  },
+  {
+   "label": "Birinci Bull Run Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q221469",
+   "sl": 37
+  },
+  {
+   "label": "Huneyn Muharebesi",
+   "aliases": [
+    "Huneyn Gazvesi",
+    "Huneyn Savaşı",
+    "Battle of Hunayn"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2300090",
+   "sl": 37
+  },
+  {
+   "label": "Bizans-Sasani Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2326099",
+   "sl": 37
+  },
+  {
+   "label": "Sarıkamış Harekatı",
+   "aliases": [
+    "Battle of Sarikamish"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q250652",
+   "sl": 37
+  },
+  {
+   "label": "Musul Muharebesi",
+   "aliases": [
+    "Battle of Mosul"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q27429856",
+   "sl": 37
+  },
+  {
+   "label": "Dinyeper Taarruzu",
+   "aliases": [
+    "Aşağı Dinyeper Taarruzu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q313836",
+   "sl": 37
+  },
+  {
+   "label": "İpsos Muharebesi",
+   "aliases": [
+    "İpsus Muharebesi",
+    "Battle of Ipsus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q319124",
+   "sl": 37
+  },
+  {
+   "label": "Gazala Muharebesi",
+   "aliases": [
+    "Gazala Savaşı",
+    "Battle of Gazala"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q327035",
+   "sl": 37
+  },
+  {
+   "label": "Bialistok-Minsk Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q327061",
+   "sl": 37
+  },
+  {
+   "label": "Kinoskefalai Muharebesi",
+   "aliases": [
+    "Battle of Cynoscephalae"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q391087",
+   "sl": 37
+  },
+  {
+   "label": "Konstantinopolis Kuşatması",
+   "aliases": [
+    "İstanbul Kuşatması",
+    "Siege of Constantinople"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q399482",
+   "sl": 37
+  },
+  {
+   "label": "Roma'nın Yağmalanması",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q465627",
+   "sl": 37
+  },
+  {
+   "label": "Zeytin Dalı Harekâtı",
+   "aliases": [
+    "Afrin Harekâtı",
+    "Afrin Operasyonu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47465940",
+   "sl": 37
+  },
+  {
+   "label": "Westerplatte Muharebesi",
+   "aliases": [
+    "Battle of Westerplatte"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q533034",
+   "sl": 37
+  },
+  {
+   "label": "Galiçya Muharebesi",
+   "aliases": [
+    "Battle of Galicia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q659246",
+   "sl": 37
+  },
+  {
+   "label": "Çin-Fransız Savaşı",
+   "aliases": [
+    "Sino-French War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q706183",
+   "sl": 37
+  },
+  {
+   "label": "Antakya Kuşatması",
+   "aliases": [
+    "Siege of Antioch"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q741098",
+   "sl": 37
+  },
+  {
+   "label": "Second Macedonian War",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q75665",
+   "sl": 37
+  },
+  {
+   "label": "Aşkelon Muharebesi",
+   "aliases": [
+    "Battle of Ascalon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q827472",
+   "sl": 37
+  },
+  {
+   "label": "Frigidus Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q836944",
+   "sl": 37
+  },
+  {
+   "label": "Saratoga Muharebesi",
+   "aliases": [
+    "Battles of Saratoga"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q846674",
+   "sl": 37
+  },
+  {
+   "label": "Birinci Ypres Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q853976",
+   "sl": 37
+  },
+  {
+   "label": "Leh-Litvan-Töton Savaşı",
+   "aliases": [
+    "Polish-Lithuanian-Teutonic War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q937255",
+   "sl": 37
+  },
+  {
+   "label": "Çirmen Muharebesi",
+   "aliases": [
+    "Çirmen Savaşı",
+    "Battle of Maritsa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q939570",
+   "sl": 37
+  },
+  {
+   "label": "İntikal Savaşı",
+   "aliases": [
+    "War of Devolution"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25857",
+   "sl": 37
+  },
+  {
+   "label": "Marignano Çarpışması",
+   "aliases": [
+    "Battle of Marignano"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q330",
+   "sl": 37
+  },
+  {
+   "label": "Harkov Muharebesi",
+   "aliases": [
+    "Battle of Kharkiv"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q111014380",
+   "sl": 36
+  },
+  {
+   "label": "Battle of Rorke's Drift",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1123353",
+   "sl": 36
+  },
+  {
+   "label": "Birinci Hollanda-İngiltere Savaşı",
+   "aliases": [
+    "First Anglo-Dutch War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1151913",
+   "sl": 36
+  },
+  {
+   "label": "Roncevaux Geçidi Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1233475",
+   "sl": 36
+  },
+  {
+   "label": "Ridde Savaşları",
+   "aliases": [
+    "Ridda Wars"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1348630",
+   "sl": 36
+  },
+  {
+   "label": "Malaya İç Savaşı",
+   "aliases": [
+    "Malayan Emergency"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2354629",
+   "sl": 36
+  },
+  {
+   "label": "Müslümanların Levant'ı fethi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q248984",
+   "sl": 36
+  },
+  {
+   "label": "Tarawa Muharebesi",
+   "aliases": [
+    "Battle of Tarawa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q250309",
+   "sl": 36
+  },
+  {
+   "label": "Battle of Shanghai",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q254599",
+   "sl": 36
+  },
+  {
+   "label": "Akka'nin fethi",
+   "aliases": [
+    "Siege of Acre"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q325985",
+   "sl": 36
+  },
+  {
+   "label": "İngiliz-İspanyol Savaşı",
+   "aliases": [
+    "Anglo-Spanish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q430726",
+   "sl": 36
+  },
+  {
+   "label": "Roma-Seleukos Savaşı",
+   "aliases": [
+    "Antiohos Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q486831",
+   "sl": 36
+  },
+  {
+   "label": "Zenta Muharebesi",
+   "aliases": [
+    "Battle of Zenta"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q517486",
+   "sl": 36
+  },
+  {
+   "label": "Taranto Savaşı",
+   "aliases": [
+    "Battle of Taranto"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q543255",
+   "sl": 36
+  },
+  {
+   "label": "I. İngiliz-Sih Savaşı",
+   "aliases": [
+    "First Anglo-Sikh War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q582584",
+   "sl": 36
+  },
+  {
+   "label": "Peleliu Muharebesi",
+   "aliases": [
+    "Battle of Peleliu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q609030",
+   "sl": 36
+  },
+  {
+   "label": "Tufan",
+   "aliases": [
+    "Deluge"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q631163",
+   "sl": 36
+  },
+  {
+   "label": "Birinci Schleswig-Holstein Savaşı",
+   "aliases": [
+    "Birinci Schleswig Savaşı",
+    "First Schleswig War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q685683",
+   "sl": 36
+  },
+  {
+   "label": "1593-1606 Osmanlı-Avusturya Savaşı",
+   "aliases": [
+    "Long War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q690361",
+   "sl": 36
+  },
+  {
+   "label": "Shingle Operasyonu",
+   "aliases": [
+    "Battle of Anzio"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q696844",
+   "sl": 36
+  },
+  {
+   "label": "Birinci Harkov Muharebesi",
+   "aliases": [
+    "Birinci Kharkov Muharebesi",
+    "I. Harkov Muharebesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q697658",
+   "sl": 36
+  },
+  {
+   "label": "Girit Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q699602",
+   "sl": 36
+  },
+  {
+   "label": "Sırp-Bulgar Savaşı",
+   "aliases": [
+    "Serbo-Bulgarian War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q740791",
+   "sl": 36
+  },
+  {
+   "label": "Rodos'un Fethi",
+   "aliases": [
+    "Siege of Rhodes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q767935",
+   "sl": 36
+  },
+  {
+   "label": "Jugurthine Savaşı",
+   "aliases": [
+    "Jugurthine War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q827612",
+   "sl": 36
+  },
+  {
+   "label": "Battle of San Jacinto",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q841278",
+   "sl": 36
+  },
+  {
+   "label": "Magnesia Savaşı",
+   "aliases": [
+    "Battle of Magnesia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q917811",
+   "sl": 36
+  },
+  {
+   "label": "Markoman Savaşları",
+   "aliases": [
+    "Marcomannic Wars"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q933963",
+   "sl": 36
+  },
+  {
+   "label": "Arsuf Muharebesi",
+   "aliases": [
+    "Battle of Arsuf"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q940026",
+   "sl": 36
+  },
+  {
+   "label": "Herson Muharebesi",
+   "aliases": [
+    "Battle of Kherson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q111014904",
+   "sl": 35
+  },
+  {
+   "label": "Vandallar Savaşı",
+   "aliases": [
+    "Vandalic War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1136575",
+   "sl": 35
+  },
+  {
+   "label": "Edessa Muharebesi",
+   "aliases": [
+    "Battle of Edessa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1165502",
+   "sl": 35
+  },
+  {
+   "label": "Livonya Haçlı Seferi",
+   "aliases": [
+    "Livonian Crusade"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q196409",
+   "sl": 35
+  },
+  {
+   "label": "Breitenfeld Muharebesi",
+   "aliases": [
+    "Battle of Breitenfeld"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q205379",
+   "sl": 35
+  },
+  {
+   "label": "Khe Sanh Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q247253",
+   "sl": 35
+  },
+  {
+   "label": "On Üç Yıl Savaşı",
+   "aliases": [
+    "Thirteen Years' War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q315921",
+   "sl": 35
+  },
+  {
+   "label": "Kasserine Geçidi Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q327099",
+   "sl": 35
+  },
+  {
+   "label": "Birinci Berberi Savaşı",
+   "aliases": [
+    "First Barbary War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q468293",
+   "sl": 35
+  },
+  {
+   "label": "Pidna Muharebesi",
+   "aliases": [
+    "Battle of Pydna"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q504739",
+   "sl": 35
+  },
+  {
+   "label": "Belasitsa Muharebesi",
+   "aliases": [
+    "Battle of Kleidion"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q584047",
+   "sl": 35
+  },
+  {
+   "label": "İznik Kuşatması",
+   "aliases": [
+    "Siege of Nicaea"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q642117",
+   "sl": 35
+  },
+  {
+   "label": "Masurya Gölleri Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q660655",
+   "sl": 35
+  },
+  {
+   "label": "Odessa Kuşatması",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q682409",
+   "sl": 35
+  },
+  {
+   "label": "Mohaç Muharebesi",
+   "aliases": [
+    "Mohaç Savaşı",
+    "II. Mohaç Muharebesi",
+    "İkinci Mohaç Savaşı",
+    "Battle of Mohács"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q690470",
+   "sl": 35
+  },
+  {
+   "label": "Hasan Gölü Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q697579",
+   "sl": 35
+  },
+  {
+   "label": "II. Kosova Muharebesi",
+   "aliases": [
+    "II. Kosova Savaşı",
+    "İkinci Kosova Muharebesi",
+    "Battle of Kosovo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q698706",
+   "sl": 35
+  },
+  {
+   "label": "Ninova Muharebesi",
+   "aliases": [
+    "Battle of Nineveh"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q755966",
+   "sl": 35
+  },
+  {
+   "label": "First Macedonian War",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q75626",
+   "sl": 35
+  },
+  {
+   "label": "Muz Savaşları",
+   "aliases": [
+    "Banana Wars"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q768496",
+   "sl": 35
+  },
+  {
+   "label": "Dorileon Muharebesi",
+   "aliases": [
+    "Battle of Dorylaeum"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q12428",
+   "sl": 35
+  },
+  {
+   "label": "Lamya Savaşı",
+   "aliases": [
+    "Lamian War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q28365",
+   "sl": 35
+  },
+  {
+   "label": "New Orleans Muharebesi",
+   "aliases": [
+    "Battle of New Orleans"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q41894",
+   "sl": 35
+  },
+  {
+   "label": "Antonov Havalimanı Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q111013267",
+   "sl": 34
+  },
+  {
+   "label": "Servile Wars",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11475544",
+   "sl": 34
+  },
+  {
+   "label": "Koyunhisar Muharebesi",
+   "aliases": [
+    "Bafeus Muharebesi",
+    "Bafeus Savaşı",
+    "Koyunhisar Savaşı",
+    "Koyunhisar zaferi",
+    "Battle of Bapheus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1509619",
+   "sl": 34
+  },
+  {
+   "label": "Bavyera Veraset Savaşı",
+   "aliases": [
+    "Patates Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q157548",
+   "sl": 34
+  },
+  {
+   "label": "Battle of Ulm",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q159072",
+   "sl": 34
+  },
+  {
+   "label": "Bzura Muharebesi",
+   "aliases": [
+    "Bzura savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q165549",
+   "sl": 34
+  },
+  {
+   "label": "Scanian War",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q166001",
+   "sl": 34
+  },
+  {
+   "label": "Anglo-Nepalese War",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q195378",
+   "sl": 34
+  },
+  {
+   "label": "Güney Afrika Sınır Savaşı",
+   "aliases": [
+    "Namibya Bağımsızlık Savaşı",
+    "Namibya'nın Bağımsızlık Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1993848",
+   "sl": 34
+  },
+  {
+   "label": "Tebük Seferi",
+   "aliases": [
+    "Tebük Muharebesi",
+    "Tebük Savaşı",
+    "Battle of Tabouk"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2088170",
+   "sl": 34
+  },
+  {
+   "label": "Buksar Muharebesi",
+   "aliases": [
+    "Baksar Savaşı",
+    "Battle of Buxar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2355467",
+   "sl": 34
+  },
+  {
+   "label": "Ticinus Muharebesi",
+   "aliases": [
+    "Battle of Ticinus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q378957",
+   "sl": 34
+  },
+  {
+   "label": "Ōnin Savaşı",
+   "aliases": [
+    "Ōnin War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q385676",
+   "sl": 34
+  },
+  {
+   "label": "Inchon Muharebesi",
+   "aliases": [
+    "Battle of Inchon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q483039",
+   "sl": 34
+  },
+  {
+   "label": "Zigetvar Kuşatması",
+   "aliases": [
+    "Siege of Szigetvár"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q606621",
+   "sl": 34
+  },
+  {
+   "label": "Kalmar Savaşı",
+   "aliases": [
+    "Kalmar War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q631795",
+   "sl": 34
+  },
+  {
+   "label": "Battle of Rocroi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q728480",
+   "sl": 34
+  },
+  {
+   "label": "Fredericksburg Muharebesi",
+   "aliases": [
+    "Battle of Fredericksburg"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q751186",
+   "sl": 34
+  },
+  {
+   "label": "Akka Kuşatması",
+   "aliases": [
+    "Siege of Acre"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q815116",
+   "sl": 34
+  },
+  {
+   "label": "Sur Kuşatması",
+   "aliases": [
+    "Siege of Tyre"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q815233",
+   "sl": 34
+  },
+  {
+   "label": "Battle of Saule",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q853754",
+   "sl": 34
+  },
+  {
+   "label": "Long Island Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q862751",
+   "sl": 34
+  },
+  {
+   "label": "İkinci Marne Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q876417",
+   "sl": 34
+  },
+  {
+   "label": "Coronel Deniz Muharebesi",
+   "aliases": [
+    "Battle of Coronel"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q40144",
+   "sl": 34
+  },
+  {
+   "label": "Vadisseyl Muharebesi",
+   "aliases": [
+    "Vadi'l-Mehazin Muharebesi",
+    "Vadisseyl savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1121532",
+   "sl": 33
+  },
+  {
+   "label": "Portekiz Restorasyon Savaşı",
+   "aliases": [
+    "Portuguese Restoration War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1501724",
+   "sl": 33
+  },
+  {
+   "label": "Hürtgen Ormanı Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q162287",
+   "sl": 33
+  },
+  {
+   "label": "Rostov Muharebesi",
+   "aliases": [
+    "Battle of Rostov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q169436",
+   "sl": 33
+  },
+  {
+   "label": "Siege of Warsaw",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q182240",
+   "sl": 33
+  },
+  {
+   "label": "Dörtlü İttifak Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q221941",
+   "sl": 33
+  },
+  {
+   "label": "İkinci Bull Run Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q233343",
+   "sl": 33
+  },
+  {
+   "label": "Üç Krallık Savaşları",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2577772",
+   "sl": 33
+  },
+  {
+   "label": "Waco Katliamı",
+   "aliases": [
+    "Waco Siege"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q258873",
+   "sl": 33
+  },
+  {
+   "label": "Burgundian Wars",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q315342",
+   "sl": 33
+  },
+  {
+   "label": "Suomussalmi Muharebesi",
+   "aliases": [
+    "Battle of Suomussalmi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q477095",
+   "sl": 33
+  },
+  {
+   "label": "Aspern-Essling Muharebesi",
+   "aliases": [
+    "Battle of Aspern-Essling"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q541626",
+   "sl": 33
+  },
+  {
+   "label": "Siege of Tobruk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q611089",
+   "sl": 33
+  },
+  {
+   "label": "Battle of Trenton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q653664",
+   "sl": 33
+  },
+  {
+   "label": "1787-1791 Osmanlı-Avusturya Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6542740",
+   "sl": 33
+  },
+  {
+   "label": "Malta Kuşatması (1940)",
+   "aliases": [
+    "Siege of Malta"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q682452",
+   "sl": 33
+  },
+  {
+   "label": "Ichi-Go Harekâtı",
+   "aliases": [
+    "Operation Ichi-Go"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q696448",
+   "sl": 33
+  },
+  {
+   "label": "Saipan Muharebesi",
+   "aliases": [
+    "Battle of Saipan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q700705",
+   "sl": 33
+  },
+  {
+   "label": "Müttefiklerin İtalya'yı işgali",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q714777",
+   "sl": 33
+  },
+  {
+   "label": "Fransa-Tayland Savaşı",
+   "aliases": [
+    "Franco-Thai War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q780845",
+   "sl": 33
+  },
+  {
+   "label": "Siege of Toulon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q815228",
+   "sl": 33
+  },
+  {
+   "label": "Battle of Bouvines",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q830626",
+   "sl": 33
+  },
+  {
+   "label": "Müslümanların Mağrip'i fethi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q925960",
+   "sl": 33
+  },
+  {
+   "label": "Castillon Muharebesi",
+   "aliases": [
+    "Castillon Savaşı",
+    "Battle of Castillon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q932613",
+   "sl": 33
+  },
+  {
+   "label": "Osmanlı-Venedik Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q961430",
+   "sl": 33
+  },
+  {
+   "label": "Karnatik Savaşları",
+   "aliases": [
+    "Carnatic Wars"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q976827",
+   "sl": 33
+  },
+  {
+   "label": "Madagaskar Savaşı",
+   "aliases": [
+    "Battle of Madagascar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1052651",
+   "sl": 32
+  },
+  {
+   "label": "Third Anglo-Dutch War",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1342568",
+   "sl": 32
+  },
+  {
+   "label": "Rus-İran Savaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1418582",
+   "sl": 32
+  },
+  {
+   "label": "Swabian Savaşı",
+   "aliases": [
+    "Swabian War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q165136",
+   "sl": 32
+  },
+  {
+   "label": "Saint Gotthard Muharebesi",
+   "aliases": [
+    "Saint Gothard Savaşı",
+    "Saint Gotthard Savaşı",
+    "San Çotar Muharebesi",
+    "San Çotar Savaşı",
+    "San Gotar Savaşı",
+    "Sen Çotar Cengi",
+    "Sen Çotar Savaşı",
+    "Sen Gotar Muharebesi",
+    "Sen gotar savaşı",
+    "Sengotar Savaşı",
+    "St Gothard Savaşı",
+    "St. Gotthard Muharebesi",
+    "St. Gotthard Savaşı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q170113",
+   "sl": 32
+  },
+  {
+   "label": "2012 Halep Muharebesi",
+   "aliases": [
+    "Battle of Aleppo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1842866",
+   "sl": 32
+  },
+  {
+   "label": "Suvorov Harekâtı",
+   "aliases": [
+    "II. Smolensk Muharebesi",
+    "Battle of Smolensk"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q275019",
+   "sl": 32
+  },
+  {
+   "label": "Battle of Legnano",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q283364",
+   "sl": 32
+  },
+  {
+   "label": "Battle of Kohima",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q383614",
+   "sl": 32
+  },
+  {
+   "label": "Cunaxa Muharebesi",
+   "aliases": [
+    "Battle of Cunaxa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q431205",
+   "sl": 32
+  },
+  {
+   "label": "Osaka Seferi",
+   "aliases": [
+    "Siege of Osaka"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q475780",
+   "sl": 32
+  },
+  {
+   "label": "Mers-el-Kebir Deniz Muharebesi",
+   "aliases": [
+    "Katapult Operasyonu",
+    "Mers-el-Kebir Savaşı",
+    "Attack on Mers-El-Kebir"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q503347",
+   "sl": 32
+  },
+  {
+   "label": "Munda Muharebesi",
+   "aliases": [
+    "Battle of Munda"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q516760",
+   "sl": 32
+  },
+  {
+   "label": "Prohorovka Muharebesi",
+   "aliases": [
+    "Battle of Prokhorovka"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q541506",
+   "sl": 32
+  },
+  {
+   "label": "Berezina Muharebesi",
+   "aliases": [
+    "Battle of Berezina"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q555839",
+   "sl": 32
+  },
+  {
+   "label": "Fontenoy Muharebesi",
+   "aliases": [
+    "Battle of Fontenoy"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q569953",
+   "sl": 32
+  },
+  {
+   "label": "Nihavend Savaşı",
+   "aliases": [
+    "Battle of Nahāvand"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q603549",
+   "sl": 32
+  },
+  {
+   "label": "Quasi Savaşı",
+   "aliases": [
+    "Quasi-War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q655480",
+   "sl": 32
+  },
+  {
+   "label": "Allia Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q655777",
+   "sl": 32
+  },
+  {
+   "label": "Sovyetler Birliği-Japonya sınır çatışmaları",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q696389",
+   "sl": 32
+  },
+  {
+   "label": "Miryokefalon Muharebesi",
+   "aliases": [
+    "Yenice Sivrisi Zaferi",
+    "Battle of Myriokephalon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q730553",
+   "sl": 32
+  },
+  {
+   "label": "Isandlwana Muharebesi",
+   "aliases": [
+    "Battle of Isandlwana"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q747589",
+   "sl": 32
+  },
+  {
+   "label": "Third Macedonian War",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q76118",
+   "sl": 32
+  },
+  {
+   "label": "Sardarapat Muharebesi",
+   "aliases": [
+    "Battle of Sardarabad"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q762732",
+   "sl": 32
+  },
+  {
+   "label": "Siege of Dubrovnik",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q815140",
+   "sl": 32
+  },
+  {
+   "label": "Russo-Swedish War of 1788–1790",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q870196",
+   "sl": 32
+  },
+  {
+   "label": "Alma Muharebesi",
+   "aliases": [
+    "Battle of Alma"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q913604",
+   "sl": 32
+  },
+  {
+   "label": "Battle of Ayacucho",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q934157",
+   "sl": 32
+  },
+  {
+   "label": "Battle of Puebla",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1061228",
+   "sl": 31
+  },
+  {
+   "label": "Pig War",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1064335",
+   "sl": 31
+  },
+  {
+   "label": "Yamen Muharebesi",
+   "aliases": [
+    "Battle of Yamen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1078359",
+   "sl": 31
+  },
+  {
+   "label": "Fulford Muharebesi",
+   "aliases": [
+    "Battle of Fulford"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1113659",
+   "sl": 31
+  },
+  {
+   "label": "Graupius Dağları Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1127337",
+   "sl": 31
+  },
+  {
+   "label": "Beneventum Savaşı",
+   "aliases": [
+    "Battle of Beneventum"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1160070",
+   "sl": 31
+  },
+  {
+   "label": "Itter Kalesi Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14303815",
+   "sl": 31
+  },
+  {
+   "label": "Kobani Kuşatması",
+   "aliases": [
+    "Siege of Kobanî"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q18071930",
+   "sl": 31
+  },
+  {
+   "label": "Dirrahion Muharebesi",
+   "aliases": [
+    "Battle of Dyrrhachium"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1987213",
+   "sl": 31
+  },
+  {
+   "label": "Vitoria Muharebesi",
+   "aliases": [
+    "Battle of Vitoria"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q276059",
+   "sl": 31
+  },
+  {
+   "label": "Battle of the Plains of Abraham",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q311726",
+   "sl": 31
+  },
+  {
+   "label": "Malplaquet Savaşı",
+   "aliases": [
+    "Battle of Malplaquet"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316897",
+   "sl": 31
+  },
+  {
+   "label": "Vimy Sırtı Muharebesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q393299",
+   "sl": 31
+  },
+  {
+   "label": "Harezmşahlar'ın Moğollar tarafından istilası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q431177",
+   "sl": 31
+  },
+  {
+   "label": "Battle of Rossbach",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q573972",
+   "sl": 31
+  },
+  {
+   "label": "Falaise Kuşatması",
+   "aliases": [
+    "Falaise Pocket"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q602744",
+   "sl": 31
+  },
+  {
+   "label": "Fransa-İspanya Savaşı",
+   "aliases": [
+    "Franco-Spanish War"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q617333",
+   "sl": 31
+  },
+  {
+   "label": "First Servile War",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q618066",
+   "sl": 31
+  },
+  {
+   "label": "Aragonese Crusade",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q625133",
+   "sl": 31
+  },
+  {
+   "label": "Battle of Vittorio Veneto",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q662961",
+   "sl": 31
+  }
+ ],
+ "built": true
+}

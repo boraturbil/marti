@@ -1,0 +1,2010 @@
+{
+  "pool": "tarayici",
+  "mode": "a",
+  "expect": null,
+  "target": 150,
+  "source": [
+    "wikidata"
+  ],
+  "trimmed": 0,
+  "rows": [
+    {
+      "label": "Mozilla Firefox",
+      "aliases": [
+        "Firefox"
+      ],
+      "year": 2002,
+      "approx": false,
+      "src": "Q698",
+      "sl": 162
+    },
+    {
+      "label": "Internet Explorer",
+      "aliases": [
+        "Internet Jumpstart Kit",
+        "MS IE",
+        "Windows IE",
+        "MSIE"
+      ],
+      "year": 1995,
+      "approx": false,
+      "src": "Q1575",
+      "sl": 99
+    },
+    {
+      "label": "Opera",
+      "aliases": [
+        "Opera web browser"
+      ],
+      "year": 1994,
+      "approx": true,
+      "src": "Q41242",
+      "sl": 90
+    },
+    {
+      "label": "Safari",
+      "aliases": [
+        "Apple Safari",
+        "Safari browser",
+        "Safari web browser"
+      ],
+      "year": 2003,
+      "approx": false,
+      "src": "Q35773",
+      "sl": 80
+    },
+    {
+      "label": "Microsoft Edge",
+      "aliases": [
+        "Edge",
+        "MS Edge"
+      ],
+      "year": 2015,
+      "approx": true,
+      "src": "Q18698690",
+      "sl": 72
+    },
+    {
+      "label": "Chromium",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q48524",
+      "sl": 56
+    },
+    {
+      "label": "Brave",
+      "aliases": [
+        "Brave Tarayıcı"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q22906900",
+      "sl": 52
+    },
+    {
+      "label": "Konqueror",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q178565",
+      "sl": 50
+    },
+    {
+      "label": "Google Chrome",
+      "aliases": [
+        "Chrome",
+        "Krom"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q777",
+      "sl": 50
+    },
+    {
+      "label": "Netscape Navigator",
+      "aliases": [
+        "Netscape"
+      ],
+      "year": 1994,
+      "approx": false,
+      "src": "Q235419",
+      "sl": 50
+    },
+    {
+      "label": "Lynx",
+      "aliases": [
+        "Lynx web browser"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q207872",
+      "sl": 50
+    },
+    {
+      "label": "Vikipedi:Huggle",
+      "aliases": [
+        "Huggle"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4796687",
+      "sl": 47
+    },
+    {
+      "label": "Ecosia",
+      "aliases": [
+        "Ecosia search engine",
+        "ecosia.org"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q1282139",
+      "sl": 41
+    },
+    {
+      "label": "Vivaldi",
+      "aliases": [
+        "Vivaldi Browser"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q18913176",
+      "sl": 41
+    },
+    {
+      "label": "Mosaic",
+      "aliases": [
+        "NCSA Mosaic",
+        "xmosaic"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q381047",
+      "sl": 41
+    },
+    {
+      "label": "SeaMonkey",
+      "aliases": [
+        "SeaMonkey Project",
+        "SeaMonkey Suite"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q156197",
+      "sl": 39
+    },
+    {
+      "label": "Web",
+      "aliases": [],
+      "year": 2002,
+      "approx": false,
+      "src": "Q167784",
+      "sl": 34
+    },
+    {
+      "label": "Flock",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q488886",
+      "sl": 34
+    },
+    {
+      "label": "WorldWideWeb",
+      "aliases": [
+        "Nexus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q590890",
+      "sl": 34
+    },
+    {
+      "label": "Samsung Internet",
+      "aliases": [
+        "S Browser",
+        "Samsung Internet Browser",
+        "Samsung Browser"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q30589050",
+      "sl": 30
+    },
+    {
+      "label": "Yandex.Browser",
+      "aliases": [
+        "Yandex"
+      ],
+      "year": 2012,
+      "approx": false,
+      "src": "Q1662015",
+      "sl": 29
+    },
+    {
+      "label": "Camino",
+      "aliases": [
+        "Mozilla Camino"
+      ],
+      "year": 2002,
+      "approx": false,
+      "src": "Q727089",
+      "sl": 29
+    },
+    {
+      "label": "Qwant",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q14657870",
+      "sl": 28
+    },
+    {
+      "label": "Midori",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q285512",
+      "sl": 28
+    },
+    {
+      "label": "Dillo",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q754064",
+      "sl": 28
+    },
+    {
+      "label": "GNU IceCat",
+      "aliases": [
+        "GNUzilla",
+        "GNU IceWeasel",
+        "Icecat"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q2009630",
+      "sl": 26
+    },
+    {
+      "label": "Pale Moon",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q4046338",
+      "sl": 26
+    },
+    {
+      "label": "Internet Explorer 9",
+      "aliases": [
+        "IE 9",
+        "IE9"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q840644",
+      "sl": 26
+    },
+    {
+      "label": "Internet Explorer 8",
+      "aliases": [
+        "IE 8",
+        "IE8"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q841259",
+      "sl": 26
+    },
+    {
+      "label": "w3m",
+      "aliases": [],
+      "year": 1995,
+      "approx": false,
+      "src": "Q306669",
+      "sl": 25
+    },
+    {
+      "label": "Links",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q608910",
+      "sl": 25
+    },
+    {
+      "label": "Internet Explorer 10",
+      "aliases": [
+        "IE 10",
+        "IE10"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q819537",
+      "sl": 24
+    },
+    {
+      "label": "Internet Explorer 7",
+      "aliases": [
+        "IE 7",
+        "IE7"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q865500",
+      "sl": 24
+    },
+    {
+      "label": "Galeon",
+      "aliases": [],
+      "year": 2001,
+      "approx": false,
+      "src": "Q174613",
+      "sl": 23
+    },
+    {
+      "label": "W3C Amaya",
+      "aliases": [
+        "Amaya World"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q455973",
+      "sl": 23
+    },
+    {
+      "label": "Internet Explorer 11",
+      "aliases": [
+        "IE 11",
+        "IE11"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q13733263",
+      "sl": 22
+    },
+    {
+      "label": "Avant",
+      "aliases": [
+        "Avant Browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q790181",
+      "sl": 22
+    },
+    {
+      "label": "Internet Explorer 6",
+      "aliases": [
+        "IE 6",
+        "IE6",
+        "Internet Explroer 6"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1072258",
+      "sl": 21
+    },
+    {
+      "label": "OmniWeb",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1061519",
+      "sl": 19
+    },
+    {
+      "label": "Nintendo DS Browser",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q1071410",
+      "sl": 19
+    },
+    {
+      "label": "Arc",
+      "aliases": [
+        "Arc Browser"
+      ],
+      "year": 2022,
+      "approx": false,
+      "src": "Q120176610",
+      "sl": 19
+    },
+    {
+      "label": "Dolphin Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1236423",
+      "sl": 19
+    },
+    {
+      "label": "Arora",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1061800",
+      "sl": 18
+    },
+    {
+      "label": "Rekonq",
+      "aliases": [
+        "rekona"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q284972",
+      "sl": 17
+    },
+    {
+      "label": "Lunascape",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1049180",
+      "sl": 16
+    },
+    {
+      "label": "Mixi",
+      "aliases": [],
+      "year": 1999,
+      "approx": true,
+      "src": "Q1051289",
+      "sl": 16
+    },
+    {
+      "label": "NetSurf",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1185648",
+      "sl": 16
+    },
+    {
+      "label": "Iceweasel",
+      "aliases": [
+        "IceApe",
+        "IceOwl"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1324793",
+      "sl": 16
+    },
+    {
+      "label": "Mozilla Firefox 4",
+      "aliases": [
+        "Firefox 4"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q1950119",
+      "sl": 16
+    },
+    {
+      "label": "Arachne",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q624553",
+      "sl": 16
+    },
+    {
+      "label": "Internet Explorer 5",
+      "aliases": [
+        "IE5",
+        "IE 5"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q644560",
+      "sl": 16
+    },
+    {
+      "label": "Internet Explorer 1",
+      "aliases": [
+        "IE 1",
+        "IE1"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1153060",
+      "sl": 15
+    },
+    {
+      "label": "Internet Explorer 2",
+      "aliases": [
+        "IE 2",
+        "IE2"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1195006",
+      "sl": 15
+    },
+    {
+      "label": "Sleipnir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1196833",
+      "sl": 15
+    },
+    {
+      "label": "Comodo Dragon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2312793",
+      "sl": 15
+    },
+    {
+      "label": "Avast Secure Browser",
+      "aliases": [
+        "Avast SafeZone Browser"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q25408530",
+      "sl": 15
+    },
+    {
+      "label": "Puffin Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q29096941",
+      "sl": 15
+    },
+    {
+      "label": "Mozilla Firefox 3",
+      "aliases": [
+        "Firefox 3.0",
+        "Mozilla Firefox 3.0",
+        "Firefox 3"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1092491",
+      "sl": 14
+    },
+    {
+      "label": "Shiira",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q1149857",
+      "sl": 14
+    },
+    {
+      "label": "Internet Explorer 3",
+      "aliases": [
+        "IE3",
+        "IE 3"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1367610",
+      "sl": 14
+    },
+    {
+      "label": "Internet Explorer 4",
+      "aliases": [
+        "IE4",
+        "IE 4"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1367622",
+      "sl": 14
+    },
+    {
+      "label": "Amazon Silk",
+      "aliases": [
+        "Silk Browser"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q431171",
+      "sl": 14
+    },
+    {
+      "label": "Kazehakase",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1326035",
+      "sl": 13
+    },
+    {
+      "label": "Mac OS X için Internet Explorer",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q1373946",
+      "sl": 13
+    },
+    {
+      "label": "Uzbl",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1185067",
+      "sl": 12
+    },
+    {
+      "label": "Cello",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1053074",
+      "sl": 11
+    },
+    {
+      "label": "Floorp",
+      "aliases": [
+        "Floorp Web Browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q111893936",
+      "sl": 11
+    },
+    {
+      "label": "Ladybird",
+      "aliases": [
+        "Ladybird browser"
+      ],
+      "year": 2022,
+      "approx": false,
+      "src": "Q114127561",
+      "sl": 11
+    },
+    {
+      "label": "Internet Channel",
+      "aliases": [
+        "Opera Channel",
+        "Opera Wii"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q1208345",
+      "sl": 11
+    },
+    {
+      "label": "Tor Browser",
+      "aliases": [
+        "TBB",
+        "Tor Browser Bundle"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q15397253",
+      "sl": 11
+    },
+    {
+      "label": "Naenara",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q22907158",
+      "sl": 11
+    },
+    {
+      "label": "Naver Whale",
+      "aliases": [
+        "Whale Browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q28699041",
+      "sl": 11
+    },
+    {
+      "label": "ViolaWWW",
+      "aliases": [
+        "Viola",
+        "Viola Web Browser"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q3267753",
+      "sl": 11
+    },
+    {
+      "label": "Epic",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3519958",
+      "sl": 11
+    },
+    {
+      "label": "NetPositive",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q536949",
+      "sl": 11
+    },
+    {
+      "label": "Ungoogled Chromium",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q91530829",
+      "sl": 11
+    },
+    {
+      "label": "Slimjet",
+      "aliases": [
+        "SlimBrowser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1156978",
+      "sl": 10
+    },
+    {
+      "label": "Mozilla Firefox 2",
+      "aliases": [
+        "Firefox 2"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1179644",
+      "sl": 10
+    },
+    {
+      "label": "Voyager",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q631921",
+      "sl": 10
+    },
+    {
+      "label": "Torch browser",
+      "aliases": [
+        "Torch"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q7825557",
+      "sl": 10
+    },
+    {
+      "label": "Cốc Cốc",
+      "aliases": [
+        "Cờ Rôm",
+        "Coc Coc",
+        "Cốc Cốc browser"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q14822068",
+      "sl": 9
+    },
+    {
+      "label": "Dooble",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q2440124",
+      "sl": 9
+    },
+    {
+      "label": "Swiftfox",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2563748",
+      "sl": 9
+    },
+    {
+      "label": "AWeb",
+      "aliases": [
+        "AWeb web browser"
+      ],
+      "year": 1996,
+      "approx": false,
+      "src": "Q300249",
+      "sl": 9
+    },
+    {
+      "label": "IBrowse",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q1047428",
+      "sl": 8
+    },
+    {
+      "label": "Supermium",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q124960427",
+      "sl": 8
+    },
+    {
+      "label": "WebPositive",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2562364",
+      "sl": 8
+    },
+    {
+      "label": "qutebrowser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q28405851",
+      "sl": 8
+    },
+    {
+      "label": "Nintendo 3DS Internet Browser",
+      "aliases": [
+        "Internet Browser"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q3337268",
+      "sl": 8
+    },
+    {
+      "label": "Erwise",
+      "aliases": [
+        "OHT-Erwise"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q4354781",
+      "sl": 8
+    },
+    {
+      "label": "xB Browser",
+      "aliases": [
+        "TorPark",
+        "Xerobank browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q576382",
+      "sl": 8
+    },
+    {
+      "label": "IBM WebExplorer",
+      "aliases": [],
+      "year": 1994,
+      "approx": false,
+      "src": "Q867016",
+      "sl": 8
+    },
+    {
+      "label": "UNIX için Internet Explorer",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1054591",
+      "sl": 7
+    },
+    {
+      "label": "PirateBrowser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q14567275",
+      "sl": 7
+    },
+    {
+      "label": "Arena",
+      "aliases": [
+        "Arena WWW Browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4788871",
+      "sl": 7
+    },
+    {
+      "label": "Beaker",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q54392719",
+      "sl": 7
+    },
+    {
+      "label": "MacWWW",
+      "aliases": [
+        "Samba"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q838371",
+      "sl": 7
+    },
+    {
+      "label": "IEs4Linux",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q1042941",
+      "sl": 6
+    },
+    {
+      "label": "CoolNovo",
+      "aliases": [
+        "ChromePlus"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q1051547",
+      "sl": 6
+    },
+    {
+      "label": "Firefox 3.5",
+      "aliases": [
+        "Firefox 3.1"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1638134",
+      "sl": 6
+    },
+    {
+      "label": "Ghostzilla",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1977468",
+      "sl": 6
+    },
+    {
+      "label": "360 Secure Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4635647",
+      "sl": 6
+    },
+    {
+      "label": "DuckDuckGo",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q125101985",
+      "sl": 5
+    },
+    {
+      "label": "Cheetah Security Browser",
+      "aliases": [
+        "CM Browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15904677",
+      "sl": 5
+    },
+    {
+      "label": "Comodo IceDragon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16959020",
+      "sl": 5
+    },
+    {
+      "label": "Emacs Web Wowser",
+      "aliases": [
+        "EWW"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q18508820",
+      "sl": 5
+    },
+    {
+      "label": "Browsh",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q55449289",
+      "sl": 5
+    },
+    {
+      "label": "QQ browser",
+      "aliases": [
+        "TBS",
+        "Tencent Browsing Service",
+        "Tencent Explorer",
+        "Tencent Traveler",
+        "wechatweb.exe",
+        "X5 blink"
+      ],
+      "year": 2000,
+      "approx": false,
+      "src": "Q6862273",
+      "sl": 5
+    },
+    {
+      "label": "Firefox Lite",
+      "aliases": [
+        "Firefox Rocket"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q104853343",
+      "sl": 4
+    },
+    {
+      "label": "Oregano",
+      "aliases": [],
+      "year": 2000,
+      "approx": false,
+      "src": "Q2376040",
+      "sl": 4
+    },
+    {
+      "label": "Firefox 5",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q3306823",
+      "sl": 4
+    },
+    {
+      "label": "Swift",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3490125",
+      "sl": 4
+    },
+    {
+      "label": "Oracle PowerBrowser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4047293",
+      "sl": 4
+    },
+    {
+      "label": "Kinza browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q104057687",
+      "sl": 3
+    },
+    {
+      "label": "OperaTor",
+      "aliases": [
+        "Operator YAPO"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q1064663",
+      "sl": 3
+    },
+    {
+      "label": "Android için Google Chrome",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q125769150",
+      "sl": 3
+    },
+    {
+      "label": "Microsoft Edge",
+      "aliases": [
+        "Project Spartan"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q131598139",
+      "sl": 3
+    },
+    {
+      "label": "Iridium",
+      "aliases": [
+        "Iridium Browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q21806435",
+      "sl": 3
+    },
+    {
+      "label": "SlipKnot",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2497674",
+      "sl": 3
+    },
+    {
+      "label": "Cliqz",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q26819127",
+      "sl": 3
+    },
+    {
+      "label": "Emacs/W3",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3723813",
+      "sl": 3
+    },
+    {
+      "label": "emacs-w3m",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4305684",
+      "sl": 3
+    },
+    {
+      "label": "AT&T Pogo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4654547",
+      "sl": 3
+    },
+    {
+      "label": "AirMosaic",
+      "aliases": [],
+      "year": 1994,
+      "approx": false,
+      "src": "Q4697675",
+      "sl": 3
+    },
+    {
+      "label": "Charon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q863525",
+      "sl": 3
+    },
+    {
+      "label": "Blazer",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q883206",
+      "sl": 3
+    },
+    {
+      "label": "Tuber",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q100269193",
+      "sl": 2
+    },
+    {
+      "label": "Android Browser",
+      "aliases": [
+        "AOSP Browser",
+        "Browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q112161600",
+      "sl": 2
+    },
+    {
+      "label": "Orion",
+      "aliases": [
+        "Orion Browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q112200564",
+      "sl": 2
+    },
+    {
+      "label": "Neeva",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q115328909",
+      "sl": 2
+    },
+    {
+      "label": "Iberpix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119141596",
+      "sl": 2
+    },
+    {
+      "label": "Mullvad Browser",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q125401073",
+      "sl": 2
+    },
+    {
+      "label": "Abrowser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q130758525",
+      "sl": 2
+    },
+    {
+      "label": "OpenAI Operator",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q133504045",
+      "sl": 2
+    },
+    {
+      "label": "Opera Air",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q133879822",
+      "sl": 2
+    },
+    {
+      "label": "Nokia Xpress",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q14623421",
+      "sl": 2
+    },
+    {
+      "label": "Onion Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16529493",
+      "sl": 2
+    },
+    {
+      "label": "360 Web Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16971114",
+      "sl": 2
+    },
+    {
+      "label": "ZAC Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17048774",
+      "sl": 2
+    },
+    {
+      "label": "Google Chrome Canary",
+      "aliases": [
+        "Chrome Canary"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19973241",
+      "sl": 2
+    },
+    {
+      "label": "Light",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q26869204",
+      "sl": 2
+    },
+    {
+      "label": "Nintendo DSi Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3342044",
+      "sl": 2
+    },
+    {
+      "label": "Obigo Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4045628",
+      "sl": 2
+    },
+    {
+      "label": "AMSD Ariadna",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4652719",
+      "sl": 2
+    },
+    {
+      "label": "abaco",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4663164",
+      "sl": 2
+    },
+    {
+      "label": "Redcore",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q56121075",
+      "sl": 2
+    },
+    {
+      "label": "Cent Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q60963901",
+      "sl": 2
+    },
+    {
+      "label": "UR Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61082550",
+      "sl": 2
+    },
+    {
+      "label": "CCleaner Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q65596392",
+      "sl": 2
+    },
+    {
+      "label": "Lobo",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q6828668",
+      "sl": 2
+    },
+    {
+      "label": "YapBrowser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q8049087",
+      "sl": 2
+    },
+    {
+      "label": "Huawei Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109976298",
+      "sl": 1
+    },
+    {
+      "label": "Bagel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11191999",
+      "sl": 1
+    },
+    {
+      "label": "Dezor",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q116950395",
+      "sl": 1
+    },
+    {
+      "label": "SkipStone",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12054442",
+      "sl": 1
+    },
+    {
+      "label": "Surebo Browselorer",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12217243",
+      "sl": 1
+    },
+    {
+      "label": "Meta Quest Browser",
+      "aliases": [
+        "Oculus Browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q124759106",
+      "sl": 1
+    },
+    {
+      "label": "Dolfin",
+      "aliases": [
+        "Samsung Dolfin Browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q12481800",
+      "sl": 1
+    },
+    {
+      "label": "Microsoft Edge Chromium",
+      "aliases": [
+        "New Edge"
+      ],
+      "year": 2020,
+      "approx": false,
+      "src": "Q133247080",
+      "sl": 1
+    },
+    {
+      "label": "r3dfox",
+      "aliases": [
+        "Eclipse r3dfox"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q136322310",
+      "sl": 1
+    },
+    {
+      "label": "JioSphere",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q137942223",
+      "sl": 1
+    },
+    {
+      "label": "Amigo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613173",
+      "sl": 1
+    },
+    {
+      "label": "Seznam.cz browser",
+      "aliases": [
+        "Seznam browser",
+        "Seznam.cz prohlížeč"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q21598538",
+      "sl": 1
+    },
+    {
+      "label": "Orbitum",
+      "aliases": [
+        "Orbitum Browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q21654575",
+      "sl": 1
+    },
+    {
+      "label": "FreeBrowser",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q24833992",
+      "sl": 1
+    },
+    {
+      "label": "Blisk",
+      "aliases": [
+        "Blisk browser"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q25345861",
+      "sl": 1
+    },
+    {
+      "label": "Luakit",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4043235",
+      "sl": 1
+    },
+    {
+      "label": "Yaani",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q42530772",
+      "sl": 1
+    },
+    {
+      "label": "Argo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4789621",
+      "sl": 1
+    },
+    {
+      "label": "vimb",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q55637132",
+      "sl": 1
+    },
+    {
+      "label": "Espial HTML5 Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q56354276",
+      "sl": 1
+    },
+    {
+      "label": "MultiWeb Internet Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6934539",
+      "sl": 1
+    },
+    {
+      "label": "Aloha Browser",
+      "aliases": [
+        "Aloha",
+        "Aloha Mobile Ltd.",
+        "Aloha Private Browser"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q71339540",
+      "sl": 1
+    },
+    {
+      "label": "Steel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7605624",
+      "sl": 1
+    },
+    {
+      "label": "UdiWWW",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7877217",
+      "sl": 1
+    },
+    {
+      "label": "Iceweasel-UXP",
+      "aliases": [
+        "Hyperbola Iceweasel-UXP"
+      ],
+      "year": 2018,
+      "approx": false,
+      "src": "Q95720756",
+      "sl": 1
+    },
+    {
+      "label": "monyhar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q107303268",
+      "sl": 0
+    },
+    {
+      "label": "Firefox Beta",
+      "aliases": [
+        "Mozilla Firefox Beta"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q107559160",
+      "sl": 0
+    },
+    {
+      "label": "DuckDuckGo Private Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q107639007",
+      "sl": 0
+    },
+    {
+      "label": "WWWBrowser",
+      "aliases": [],
+      "year": 1994,
+      "approx": false,
+      "src": "Q109773009",
+      "sl": 0
+    },
+    {
+      "label": "Opera Crypto Browser",
+      "aliases": [
+        "Crypto Browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q111653161",
+      "sl": 0
+    },
+    {
+      "label": "TUSK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q111953350",
+      "sl": 0
+    },
+    {
+      "label": "Netscape Navigator 4.05",
+      "aliases": [
+        "Navigator"
+      ],
+      "year": 1998,
+      "approx": false,
+      "src": "Q114266272",
+      "sl": 0
+    },
+    {
+      "label": "Opera One",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118117091",
+      "sl": 0
+    },
+    {
+      "label": "AiPlix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118601563",
+      "sl": 0
+    },
+    {
+      "label": "WWW/LX",
+      "aliases": [
+        "WWW/LX Version 3"
+      ],
+      "year": 1995,
+      "approx": false,
+      "src": "Q121672425",
+      "sl": 0
+    },
+    {
+      "label": "Firefox Extended Support Release",
+      "aliases": [
+        "Firefox ESR"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q121675936",
+      "sl": 0
+    },
+    {
+      "label": "MicroWeb",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q122859225",
+      "sl": 0
+    },
+    {
+      "label": "SigmaOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q130278775",
+      "sl": 0
+    },
+    {
+      "label": "Trivalent",
+      "aliases": [
+        "secureblue Trivalent",
+        "Trivalent browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q131841384",
+      "sl": 0
+    },
+    {
+      "label": "offpunk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132783192",
+      "sl": 0
+    },
+    {
+      "label": "Dia",
+      "aliases": [
+        "Dia Browser"
+      ],
+      "year": 2025,
+      "approx": false,
+      "src": "Q136558642",
+      "sl": 0
+    },
+    {
+      "label": "Steam web browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q136765061",
+      "sl": 0
+    },
+    {
+      "label": "SaaS Browser",
+      "aliases": [
+        "SaaSBrowser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q137733101",
+      "sl": 0
+    },
+    {
+      "label": "IronFox",
+      "aliases": [
+        "IronFoxOSS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q137808133",
+      "sl": 0
+    },
+    {
+      "label": "Supermium Portable",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q138168094",
+      "sl": 0
+    },
+    {
+      "label": "ChitBase",
+      "aliases": [
+        "Chit Base",
+        "ChitBase app",
+        "chitbase.com"
+      ],
+      "year": 2026,
+      "approx": false,
+      "src": "Q139971152",
+      "sl": 0
+    },
+    {
+      "label": "HootArk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q139972596",
+      "sl": 0
+    },
+    {
+      "label": "Nav0",
+      "aliases": [
+        "Nav0 Browser",
+        "Nav0 web browser"
+      ],
+      "year": 2026,
+      "approx": false,
+      "src": "Q140392259",
+      "sl": 0
+    },
+    {
+      "label": "Tabbit Browser",
+      "aliases": [
+        "Tabbit",
+        "Tabbit AI",
+        "Tabbit AI Browser"
+      ],
+      "year": 2026,
+      "approx": false,
+      "src": "Q140909733",
+      "sl": 0
+    },
+    {
+      "label": "Komby Capsule",
+      "aliases": [
+        "Capsule",
+        "Komby Browser",
+        "kombybrowser.com"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q140987778",
+      "sl": 0
+    },
+    {
+      "label": "TaffyGo",
+      "aliases": [
+        "TaffyGo browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q141597502",
+      "sl": 0
+    },
+    {
+      "label": "LastBrowser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q141748793",
+      "sl": 0
+    },
+    {
+      "label": "BeastBrowser",
+      "aliases": [
+        "Beast Browser"
+      ],
+      "year": 2025,
+      "approx": false,
+      "src": "Q141822596",
+      "sl": 0
+    },
+    {
+      "label": "Sanad Al Haramain Browser",
+      "aliases": [
+        "Sanad Browser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q141908529",
+      "sl": 0
+    },
+    {
+      "label": "Strawberry Browser",
+      "aliases": [
+        "Strawberry",
+        "Strawberry Browser Inc."
+      ],
+      "year": 2025,
+      "approx": false,
+      "src": "Q141985825",
+      "sl": 0
+    },
+    {
+      "label": "Netscape Communicator 4.7",
+      "aliases": [
+        "Netscape 4.7"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q142141213",
+      "sl": 0
+    },
+    {
+      "label": "AWFL",
+      "aliases": [
+        "Search",
+        "aedtpworld.com/search",
+        "AWFL homepage",
+        "AWFL Search",
+        "AWFL search engine",
+        "AWFL Web Browser",
+        "AWFL Web Search",
+        "search.aedtpworld.com",
+        "www.aedtpworld.com/search"
+      ],
+      "year": 2026,
+      "approx": false,
+      "src": "Q142142987",
+      "sl": 0
+    },
+    {
+      "label": "Roccat Browser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21043346",
+      "sl": 0
+    },
+    {
+      "label": "Mothra 2001",
+      "aliases": [
+        "Giant Moth"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q23199377",
+      "sl": 0
+    },
+    {
+      "label": "The Web Stalker",
+      "aliases": [
+        "Web Stalker"
+      ],
+      "year": 1997,
+      "approx": false,
+      "src": "Q29351168",
+      "sl": 0
+    },
+    {
+      "label": "CometBird",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5778974",
+      "sl": 0
+    },
+    {
+      "label": "Firefox Reality",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q65007962",
+      "sl": 0
+    },
+    {
+      "label": "Nyxt",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q67991546",
+      "sl": 0
+    },
+    {
+      "label": "Safari",
+      "aliases": [
+        "Apple Safari"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q70060004",
+      "sl": 0
+    },
+    {
+      "label": "Safari",
+      "aliases": [
+        "Apple Safari",
+        "Safari for Windows"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q70060354",
+      "sl": 0
+    },
+    {
+      "label": "badwolf",
+      "aliases": [
+        "badwolf-browser"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q88502785",
+      "sl": 0
+    }
+  ]
+}

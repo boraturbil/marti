@@ -1,0 +1,289 @@
+{
+ "pool": "sl_sampiyon",
+ "mode": "k",
+ "expect": 24,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Real Madrid",
+   "aliases": [
+    "Real Madrid CF",
+    "Real Madrid Club de Fútbol"
+   ],
+   "year": 1902,
+   "approx": false,
+   "src": "Q8682",
+   "sl": 153
+  },
+  {
+   "label": "Milan",
+   "aliases": [
+    "AC Milan",
+    "A.C. Milan"
+   ],
+   "year": 1899,
+   "approx": false,
+   "src": "Q1543",
+   "sl": 127
+  },
+  {
+   "label": "Bayern Münih",
+   "aliases": [
+    "Bayern",
+    "Bayern Munich",
+    "Bayern München",
+    "FC Bayern Münih",
+    "FC Bayern Munich"
+   ],
+   "year": 1900,
+   "approx": false,
+   "src": "Q15789",
+   "sl": 125
+  },
+  {
+   "label": "Liverpool",
+   "aliases": [
+    "Liverpool FC",
+    "Liverpool F.C."
+   ],
+   "year": 1892,
+   "approx": false,
+   "src": "Q1130849",
+   "sl": 134
+  },
+  {
+   "label": "Barcelona",
+   "aliases": [
+    "Barça",
+    "Barca",
+    "Barselona",
+    "FC Barcelona"
+   ],
+   "year": 1899,
+   "approx": false,
+   "src": "Q7156",
+   "sl": 155
+  },
+  {
+   "label": "Ajax",
+   "aliases": [
+    "Ajax Amsterdam",
+    "AFC Ajax"
+   ],
+   "year": 1900,
+   "approx": false,
+   "src": "Q81888",
+   "sl": 106
+  },
+  {
+   "label": "Inter",
+   "aliases": [
+    "Inter Milan",
+    "Internazionale",
+    "FC Internazionale Milano"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "Q631",
+   "sl": 124
+  },
+  {
+   "label": "Manchester United",
+   "aliases": [
+    "Man United",
+    "Man Utd",
+    "Manchester United FC",
+    "Manchester United F.C."
+   ],
+   "year": 1878,
+   "approx": false,
+   "src": "Q18656",
+   "sl": 149
+  },
+  {
+   "label": "Juventus",
+   "aliases": [
+    "Juve",
+    "Juventus FC"
+   ],
+   "year": 1897,
+   "approx": false,
+   "src": "Q1422",
+   "sl": 132
+  },
+  {
+   "label": "Benfica",
+   "aliases": [
+    "SL Benfica",
+    "S.L. Benfica"
+   ],
+   "year": 1904,
+   "approx": false,
+   "src": "Q131499",
+   "sl": 92
+  },
+  {
+   "label": "Nottingham Forest",
+   "aliases": [
+    "Nottingham",
+    "Nottingham Forest FC",
+    "Nottingham Forest F.C."
+   ],
+   "year": 1865,
+   "approx": false,
+   "src": "Q19490",
+   "sl": 80
+  },
+  {
+   "label": "Porto",
+   "aliases": [
+    "FC Porto"
+   ],
+   "year": 1893,
+   "approx": false,
+   "src": "Q128446",
+   "sl": 93
+  },
+  {
+   "label": "Chelsea",
+   "aliases": [
+    "Chelsea FC",
+    "Chelsea F.C."
+   ],
+   "year": 1905,
+   "approx": false,
+   "src": "Q9616",
+   "sl": 127
+  },
+  {
+   "label": "Paris Saint-Germain",
+   "aliases": [
+    "PSG",
+    "Paris SG",
+    "Paris Saint-Germain FC"
+   ],
+   "year": 1970,
+   "approx": false,
+   "src": "Q483020",
+   "sl": 104
+  },
+  {
+   "label": "Celtic",
+   "aliases": [
+    "Celtic FC",
+    "Celtic F.C."
+   ],
+   "year": 1887,
+   "approx": false,
+   "src": "Q19593",
+   "sl": 81
+  },
+  {
+   "label": "Hamburg",
+   "aliases": [
+    "HSV",
+    "Hamburger SV"
+   ],
+   "year": 1887,
+   "approx": false,
+   "src": "Q51974",
+   "sl": 78
+  },
+  {
+   "label": "Steaua Bükreş",
+   "aliases": [
+    "Steaua",
+    "FCSB",
+    "Steaua Bucharest",
+    "FC Steaua Bükreş"
+   ],
+   "year": 1947,
+   "approx": false,
+   "src": "Q179658",
+   "sl": 70
+  },
+  {
+   "label": "Marsilya",
+   "aliases": [
+    "Marseille",
+    "Olympique Marsilya",
+    "Olympique de Marseille"
+   ],
+   "year": 1899,
+   "approx": false,
+   "src": "Q132885",
+   "sl": 85
+  },
+  {
+   "label": "Borussia Dortmund",
+   "aliases": [
+    "Dortmund",
+    "BVB"
+   ],
+   "year": 1909,
+   "approx": false,
+   "src": "Q41420",
+   "sl": 99
+  },
+  {
+   "label": "Feyenoord",
+   "aliases": [
+    "Feyenoord Rotterdam"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "Q134241",
+   "sl": 85
+  },
+  {
+   "label": "Aston Villa",
+   "aliases": [
+    "Aston Villa FC",
+    "Aston Villa F.C."
+   ],
+   "year": 1874,
+   "approx": false,
+   "src": "Q18711",
+   "sl": 103
+  },
+  {
+   "label": "PSV Eindhoven",
+   "aliases": [
+    "PSV"
+   ],
+   "year": 1913,
+   "approx": false,
+   "src": "Q11938",
+   "sl": 84
+  },
+  {
+   "label": "Kızılyıldız",
+   "aliases": [
+    "Crvena Zvezda",
+    "Red Star",
+    "FK Crvena zvezda"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q173009",
+   "sl": 73
+  },
+  {
+   "label": "Manchester City",
+   "aliases": [
+    "Man City",
+    "Manchester City FC",
+    "Manchester City F.C."
+   ],
+   "year": 1880,
+   "approx": false,
+   "src": "Q50602",
+   "sl": 118
+  }
+ ],
+ "built": true
+}

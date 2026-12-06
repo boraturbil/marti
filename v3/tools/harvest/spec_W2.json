@@ -1,0 +1,14 @@
+[
+ {"id":"anime","wd":"{ ?i wdt:P31 wd:Q63952888 . } UNION { ?i wdt:P31 wd:Q20650540 . } UNION { ?i wdt:P31 wd:Q21198342 . }","cats":[],"yearProps":["P577","P580"],"yearKind":"vizyon","minSl":16,"max":380},
+ {"id":"yabanci_dizi","wd":"{ ?i wdt:P31 wd:Q5398426 . } UNION { ?i wdt:P31 wd:Q1259759 . }","cats":[],"yearProps":["P577","P580"],"yearKind":"vizyon","minSl":32,"max":450},
+ {"id":"kutu_oyunu","wd":"?i wdt:P31/wdt:P279* wd:Q131436 .","cats":[],"yearProps":["P577","P571"],"yearKind":"vizyon","minSl":7,"max":220},
+ {"id":"dunya_muzesi","wd":"?i wdt:P31/wdt:P279* wd:Q33506 .","cats":[],"yearProps":["P571","P1619"],"yearKind":"kurulus","minSl":34,"max":300},
+ {"id":"tablo","wd":"{ ?i wdt:P31 wd:Q3305213 . } UNION { ?i wdt:P31 wd:Q18573970 . }","cats":[],"yearProps":["P571"],"yearKind":"vizyon","minSl":14,"max":260},
+ {"id":"dunya_romani","wd":"?i wdt:P31 wd:Q7725634 . { ?i wdt:P7937 wd:Q8261 . } UNION { ?i wdt:P136 wd:Q8261 . }","cats":[],"yearProps":["P577","P571"],"yearKind":"vizyon","minSl":24,"max":330},
+ {"id":"cizgi_karakter","wd":"?i wdt:P31 wd:Q15711870 .","cats":[],"yearProps":[],"minSl":15,"max":350},
+ {"id":"oyun_karakteri","wd":"?i wdt:P31 wd:Q1569167 .","cats":[],"yearProps":[],"minSl":12,"max":250},
+ {"id":"hp_karakter","wd":"?i wdt:P1080 wd:Q5410773 . { ?i wdt:P31/wdt:P279* wd:Q95074 . } UNION { ?i wdt:P31 wd:Q15298259 . }","cats":[],"yearProps":[],"minSl":3,"max":200},
+ {"id":"dans","wd":"?i wdt:P31 wd:Q107357104 .","cats":[],"yearProps":[],"minSl":6,"max":300},
+ {"id":"yonetmen","wd":"?i wdt:P106 wd:Q2526255 ; wdt:P31 wd:Q5 . ?i wikibase:sitelinks ?s0 . FILTER(?s0>=55) FILTER EXISTS { ?f1 wdt:P57 ?i . }","cats":[],"yearProps":[],"minSl":55,"max":700},
+ {"id":"yabanci_sarkici","wd":"{ ?i wdt:P106 wd:Q177220 ; wdt:P31 wd:Q5 . } UNION { ?i wdt:P31 wd:Q215380 . } ?i wikibase:sitelinks ?s0 . FILTER(?s0>=70)","cats":[],"yearProps":[],"minSl":70,"max":600}
+]

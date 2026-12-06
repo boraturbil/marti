@@ -1,0 +1,813 @@
+{
+ "pool": "teknoloji_sirketi",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Google",
+   "aliases": [
+    "Google LLC",
+    "google.com",
+    "Google Inc."
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q95",
+   "sl": 212
+  },
+  {
+   "label": "Apple Inc.",
+   "aliases": [
+    "Apple Computer",
+    "Apple Computer Inc",
+    "Apple Incorporated",
+    "Apple",
+    "AAPL",
+    "Apple Computer Incorporated"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q312",
+   "sl": 184
+  },
+  {
+   "label": "Microsoft",
+   "aliases": [
+    "Micro-Soft",
+    "Microsoft Corp.",
+    "Microsoft Corporation",
+    "MSFT"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q2283",
+   "sl": 178
+  },
+  {
+   "label": "IBM",
+   "aliases": [
+    "Uluslararası İş Makineleri",
+    "I.B.M.",
+    "IBM Corporation",
+    "International Business Machines",
+    "Big Blue"
+   ],
+   "year": 1911,
+   "approx": false,
+   "src": "Q37156",
+   "sl": 113
+  },
+  {
+   "label": "Tesla Motors",
+   "aliases": [
+    "Tesla Inc.",
+    "TSLA",
+    "Tesla"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q478214",
+   "sl": 112
+  },
+  {
+   "label": "Intel",
+   "aliases": [
+    "Intel Corp.",
+    "Intel Corporation",
+    "Integrated Electronics",
+    "Integrated Electronics Corporation"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q248",
+   "sl": 102
+  },
+  {
+   "label": "Huawei",
+   "aliases": [
+    "Huawei Technologies"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q160120",
+   "sl": 95
+  },
+  {
+   "label": "PayPal",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q483959",
+   "sl": 94
+  },
+  {
+   "label": "Meta, Inc.",
+   "aliases": [
+    "Meta",
+    "TheFacebook",
+    "meta.com",
+    "Meta Platforms"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q380",
+   "sl": 88
+  },
+  {
+   "label": "Nvidia",
+   "aliases": [
+    "Nvidia Corp.",
+    "Nvidia Corporation",
+    "NVDA"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q182477",
+   "sl": 85
+  },
+  {
+   "label": "Lenovo",
+   "aliases": [
+    "Lenovo Group",
+    "Lenovo Group Limited",
+    "Lenovo Group Ltd."
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q14799",
+   "sl": 83
+  },
+  {
+   "label": "DeepSeek",
+   "aliases": [
+    "DeepSeek AI"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q131577453",
+   "sl": 82
+  },
+  {
+   "label": "GitHub",
+   "aliases": [
+    "github.com"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q364",
+   "sl": 81
+  },
+  {
+   "label": "AMD",
+   "aliases": [
+    "Advanced Micro Devices"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q128896",
+   "sl": 79
+  },
+  {
+   "label": "ASUS",
+   "aliases": [
+    "ASUSTeK"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q152864",
+   "sl": 71
+  },
+  {
+   "label": "Anthropic",
+   "aliases": [
+    "ANT",
+    "Anthropic PBC"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q116758847",
+   "sl": 65
+  },
+  {
+   "label": "Acer",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q481778",
+   "sl": 61
+  },
+  {
+   "label": "Hitachi",
+   "aliases": [],
+   "year": 1910,
+   "approx": false,
+   "src": "Q53238",
+   "sl": 60
+  },
+  {
+   "label": "Casio",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "Q217338",
+   "sl": 56
+  },
+  {
+   "label": "AstraZeneca",
+   "aliases": [
+    "AZN",
+    "AstraZeneca plc"
+   ],
+   "year": 1913,
+   "approx": false,
+   "src": "Q731938",
+   "sl": 55
+  },
+  {
+   "label": "TSMC",
+   "aliases": [
+    "TSM"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q713418",
+   "sl": 55
+  },
+  {
+   "label": "ByteDance",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q55606242",
+   "sl": 53
+  },
+  {
+   "label": "Deloitte",
+   "aliases": [],
+   "year": 1845,
+   "approx": false,
+   "src": "Q491748",
+   "sl": 52
+  },
+  {
+   "label": "Logitech",
+   "aliases": [
+    "Logitech International S.A."
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q223127",
+   "sl": 50
+  },
+  {
+   "label": "Perplexity AI",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q124333951",
+   "sl": 48
+  },
+  {
+   "label": "Leica",
+   "aliases": [
+    "Leica Camera AG",
+    "Leica Camera"
+   ],
+   "year": 1869,
+   "approx": false,
+   "src": "Q161833",
+   "sl": 48
+  },
+  {
+   "label": "ATI Technologies",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q213849",
+   "sl": 46
+  },
+  {
+   "label": "Compaq",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q324603",
+   "sl": 46
+  },
+  {
+   "label": "Novartis",
+   "aliases": [
+    "Novartis International AG",
+    "NVS"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q507154",
+   "sl": 46
+  },
+  {
+   "label": "BioNTech",
+   "aliases": [
+    "BioNTech AG",
+    "BioNTech SE",
+    "Biopharmaceutical New Technologies"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q30256699",
+   "sl": 45
+  },
+  {
+   "label": "ASML",
+   "aliases": [
+    "ASM Lithography",
+    "ASML Holding",
+    "ASML Holding N.V."
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q297879",
+   "sl": 44
+  },
+  {
+   "label": "Saint-Gobain",
+   "aliases": [
+    "Compagnie de SAINT-GOBAIN"
+   ],
+   "year": 1665,
+   "approx": false,
+   "src": "Q678565",
+   "sl": 43
+  },
+  {
+   "label": "Merck & Co.",
+   "aliases": [
+    "MSD",
+    "MRK"
+   ],
+   "year": 1891,
+   "approx": false,
+   "src": "Q247489",
+   "sl": 41
+  },
+  {
+   "label": "Cloudflare",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q4778915",
+   "sl": 40
+  },
+  {
+   "label": "Seiko",
+   "aliases": [],
+   "year": 1881,
+   "approx": false,
+   "src": "Q322601",
+   "sl": 40
+  },
+  {
+   "label": "Digital Equipment Corporation",
+   "aliases": [
+    "DEC",
+    "Digital Equipment"
+   ],
+   "year": 1957,
+   "approx": false,
+   "src": "Q690079",
+   "sl": 39
+  },
+  {
+   "label": "Eli Lilly and Company",
+   "aliases": [
+    "LLY",
+    "Eli Lilly"
+   ],
+   "year": 1875,
+   "approx": true,
+   "src": "Q632240",
+   "sl": 39
+  },
+  {
+   "label": "Dassault Systèmes SE",
+   "aliases": [
+    "Dassault Systemes",
+    "Dassault systèmes"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q1172038",
+   "sl": 38
+  },
+  {
+   "label": "Micro-Star International",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q502935",
+   "sl": 38
+  },
+  {
+   "label": "Revolut",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q22908307",
+   "sl": 37
+  },
+  {
+   "label": "MediaTek",
+   "aliases": [
+    "MediaTek Inc."
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q699848",
+   "sl": 37
+  },
+  {
+   "label": "STMicroelectronics",
+   "aliases": [
+    "STM",
+    "ST Microelectronics"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q661845",
+   "sl": 37
+  },
+  {
+   "label": "Mistral AI",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q119718658",
+   "sl": 36
+  },
+  {
+   "label": "SanDisk",
+   "aliases": [
+    "SunDisk"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q260833",
+   "sl": 36
+  },
+  {
+   "label": "Salesforce",
+   "aliases": [
+    "Salesforce Inc.",
+    "Salesforce.com",
+    "CRM"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q941127",
+   "sl": 36
+  },
+  {
+   "label": "Nortel",
+   "aliases": [
+    "Bay Networks",
+    "Nortel Networks",
+    "Northern Telecom"
+   ],
+   "year": 1895,
+   "approx": false,
+   "src": "Q464996",
+   "sl": 36
+  },
+  {
+   "label": "SK Hynix",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q370719",
+   "sl": 35
+  },
+  {
+   "label": "Olivetti",
+   "aliases": [],
+   "year": 1908,
+   "approx": false,
+   "src": "Q673267",
+   "sl": 34
+  },
+  {
+   "label": "Alienware",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q937801",
+   "sl": 34
+  },
+  {
+   "label": "X Corp.",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q117617480",
+   "sl": 33
+  },
+  {
+   "label": "Osram",
+   "aliases": [
+    "OSRAM Licht AG"
+   ],
+   "year": 1919,
+   "approx": false,
+   "src": "Q310481",
+   "sl": 32
+  },
+  {
+   "label": "Infineon Technologies",
+   "aliases": [
+    "Infineon Technologies AG"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q311394",
+   "sl": 32
+  },
+  {
+   "label": "Micron Technology",
+   "aliases": [
+    "Micron",
+    "Micron Technology Inc."
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q1197548",
+   "sl": 31
+  },
+  {
+   "label": "NXP Semiconductors",
+   "aliases": [
+    "NXP",
+    "NXP Halfgeleider",
+    "NXP Semiconductors N.V.",
+    "Philips Semiconductors"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q1155668",
+   "sl": 31
+  },
+  {
+   "label": "Freescale Semiconductor",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q863675",
+   "sl": 31
+  },
+  {
+   "label": "VIA Technologies",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q633839",
+   "sl": 31
+  },
+  {
+   "label": "JetBrains",
+   "aliases": [
+    "JetBrains s.r.o."
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1688472",
+   "sl": 29
+  },
+  {
+   "label": "Wacom",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q1044773",
+   "sl": 27
+  },
+  {
+   "label": "Renesas Electronics",
+   "aliases": [],
+   "year": 2002,
+   "approx": true,
+   "src": "Q1196269",
+   "sl": 27
+  },
+  {
+   "label": "Cognizant",
+   "aliases": [
+    "Cognizant Technology Solutions"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1107035",
+   "sl": 26
+  },
+  {
+   "label": "Grab",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q20873932",
+   "sl": 26
+  },
+  {
+   "label": "PEGATRON",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q4046573",
+   "sl": 25
+  },
+  {
+   "label": "ASRock",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q93894",
+   "sl": 25
+  },
+  {
+   "label": "PackardBell",
+   "aliases": [
+    "Packard Bell"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q1129996",
+   "sl": 24
+  },
+  {
+   "label": "teknoloji şirketi",
+   "aliases": [
+    "IT şirketi",
+    "technology company"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q18388277",
+   "sl": 24
+  },
+  {
+   "label": "Sandoz K.K.",
+   "aliases": [
+    "Sandoz International GmbH",
+    "Sandoz"
+   ],
+   "year": 1886,
+   "approx": false,
+   "src": "Q528468",
+   "sl": 24
+  },
+  {
+   "label": "HiSilicon",
+   "aliases": [],
+   "year": 1991,
+   "approx": true,
+   "src": "Q3135124",
+   "sl": 24
+  },
+  {
+   "label": "Microchip",
+   "aliases": [
+    "Microchip Technology Inc.",
+    "Microchip Technology"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1545076",
+   "sl": 23
+  },
+  {
+   "label": "Semiconductor Manufacturing International Corporation",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q648533",
+   "sl": 23
+  },
+  {
+   "label": "Synopsys",
+   "aliases": [
+    "Synopsys Inc.",
+    "Optimal Solutions"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q2303478",
+   "sl": 23
+  },
+  {
+   "label": "Trump Medya ve Teknoloji Grubu",
+   "aliases": [
+    "DJT"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q109030760",
+   "sl": 22
+  },
+  {
+   "label": "Iittala",
+   "aliases": [],
+   "year": 1881,
+   "approx": false,
+   "src": "Q1658018",
+   "sl": 22
+  },
+  {
+   "label": "Lonza Group",
+   "aliases": [],
+   "year": 1897,
+   "approx": false,
+   "src": "Q674216",
+   "sl": 22
+  },
+  {
+   "label": "Pilkington",
+   "aliases": [],
+   "year": 1826,
+   "approx": false,
+   "src": "Q733487",
+   "sl": 22
+  },
+  {
+   "label": "Stargate Projesi",
+   "aliases": [
+    "The Stargate Project"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q131843464",
+   "sl": 21
+  },
+  {
+   "label": "GlobalFoundries",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q691592",
+   "sl": 21
+  },
+  {
+   "label": "Gateway",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q2167391",
+   "sl": 20
+  },
+  {
+   "label": "Magnavox",
+   "aliases": [],
+   "year": 1917,
+   "approx": false,
+   "src": "Q630670",
+   "sl": 20
+  },
+  {
+   "label": "PPG Industries",
+   "aliases": [],
+   "year": 1883,
+   "approx": true,
+   "src": "Q48754",
+   "sl": 20
+  },
+  {
+   "label": "Hoya Corporation",
+   "aliases": [],
+   "year": 1941,
+   "approx": false,
+   "src": "Q368777",
+   "sl": 20
+  },
+  {
+   "label": "N26",
+   "aliases": [
+    "N26 Bank SE"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q27479372",
+   "sl": 20
+  },
+  {
+   "label": "Gedeon Richter",
+   "aliases": [
+    "Gedeon Richter Ltd."
+   ],
+   "year": 1901,
+   "approx": false,
+   "src": "Q630125",
+   "sl": 20
+  }
+ ]
+}

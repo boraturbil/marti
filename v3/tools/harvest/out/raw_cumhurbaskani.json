@@ -1,0 +1,187 @@
+{
+  "pool": "cumhurbaskani",
+  "mode": "k",
+  "expect": 12,
+  "source": [
+    "wikidata"
+  ],
+  "rows": [
+    {
+      "label": "Süleyman Demirel",
+      "aliases": [
+        "Süleyman Sami Demirel"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q151729",
+      "sl": 89
+    },
+    {
+      "label": "Celâl Bayar",
+      "aliases": [
+        "Bayar",
+        "Galip Hoca",
+        "Mahmut Celal Bayar",
+        "Mahmut Celalettin Bayar"
+      ],
+      "year": 1950,
+      "approx": false,
+      "src": "Q151735",
+      "sl": 77
+    },
+    {
+      "label": "Cevdet Sunay",
+      "aliases": [
+        "Ahmet Cevdet Sunay"
+      ],
+      "year": 1966,
+      "approx": false,
+      "src": "Q158500",
+      "sl": 63
+    },
+    {
+      "label": "Cemal Gürsel",
+      "aliases": [
+        "Cemal Aga"
+      ],
+      "year": 1961,
+      "approx": false,
+      "src": "Q159161",
+      "sl": 75
+    },
+    {
+      "label": "Ahmet Necdet Sezer",
+      "aliases": [
+        "A. N. Sezer",
+        "Ahmet Nejdet Sezer"
+      ],
+      "year": 2000,
+      "approx": false,
+      "src": "Q165487",
+      "sl": 74
+    },
+    {
+      "label": "Turgut Özal",
+      "aliases": [
+        "Özal",
+        "Halil Turgut Özal"
+      ],
+      "year": 1989,
+      "approx": false,
+      "src": "Q180280",
+      "sl": 83
+    },
+    {
+      "label": "İsmet İnönü",
+      "aliases": [
+        "İnönü",
+        "İsmet Paşa",
+        "Millî Şef",
+        "Mustafa İsmet İnönü",
+        "Sağır İsmet"
+      ],
+      "year": 1938,
+      "approx": false,
+      "src": "Q183297",
+      "sl": 86
+    },
+    {
+      "label": "Kenan Evren",
+      "aliases": [
+        "Ahmet Kenan Evren"
+      ],
+      "year": 1980,
+      "approx": false,
+      "src": "Q216983",
+      "sl": 73
+    },
+    {
+      "label": "Fahri Korutürk",
+      "aliases": [
+        "Fahri Sabit Korutürk"
+      ],
+      "year": 1973,
+      "approx": false,
+      "src": "Q313357",
+      "sl": 66
+    },
+    {
+      "label": "İhsan Sabri Çağlayangil",
+      "aliases": [],
+      "year": 1980,
+      "approx": false,
+      "src": "Q343514",
+      "sl": 15
+    },
+    {
+      "label": "Tekin Arıburun",
+      "aliases": [
+        "Mehmet Tekin Arıburun"
+      ],
+      "year": 1973,
+      "approx": false,
+      "src": "Q4544707",
+      "sl": 9
+    },
+    {
+      "label": "İbrahim Şevki Atasagun",
+      "aliases": [],
+      "year": 1966,
+      "approx": false,
+      "src": "Q12812897",
+      "sl": 9
+    },
+    {
+      "label": "Mustafa Kemal Atatürk",
+      "aliases": [
+        "Gazi",
+        "Gazi Mustafa Kemal",
+        "Gazi Paşa",
+        "Mustafa Kemal Paşa",
+        "Kemal Paşa",
+        "Gazi Kemal",
+        "Gazi M. Kemal",
+        "K. Atatürk",
+        "Kamâl Atatürk",
+        "M. K. Atatürk",
+        "M. Kemal",
+        "M. Kemal Atatürk",
+        "M. Kemal Paşa",
+        "MKA",
+        "Mustafa K. Atatürk"
+      ],
+      "year": 1923,
+      "approx": false,
+      "src": "Q5152",
+      "sl": 253
+    },
+    {
+      "label": "Recep Tayyip Erdoğan",
+      "aliases": [
+        "RTE",
+        "Tayyip Erdoğan",
+        "Uzun Adam",
+        "Başkan Erdoğan",
+        "Cumhurbaşkanı Erdoğan",
+        "Milletin Adamı",
+        "Recep Erdoğan",
+        "Tayyip",
+        "Erdoğan",
+        "Reis",
+        "Recep"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q39259",
+      "sl": 186
+    },
+    {
+      "label": "Abdullah Gül",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q42852",
+      "sl": 115
+    }
+  ]
+}

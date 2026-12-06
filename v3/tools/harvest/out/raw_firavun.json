@@ -1,0 +1,3412 @@
+{
+ "pool": "firavun",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "İskender",
+   "aliases": [
+    "Büyük Iskender",
+    "III. Aleksandros",
+    "Alexander the Great"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8409",
+   "sl": 266
+  },
+  {
+   "label": "VII. Kleopatra",
+   "aliases": [
+    "Cleopatra"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q635",
+   "sl": 175
+  },
+  {
+   "label": "Tutankhamun",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12154",
+   "sl": 114
+  },
+  {
+   "label": "I. Darius",
+   "aliases": [
+    "Dârâ",
+    "I. Dairus",
+    "I. Dareios",
+    "Darius I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q44387",
+   "sl": 113
+  },
+  {
+   "label": "Nefertiti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q40930",
+   "sl": 108
+  },
+  {
+   "label": "Akhenaton",
+   "aliases": [
+    "Ahenaton",
+    "Akhenaten",
+    "IV. Amenhotep"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q81794",
+   "sl": 106
+  },
+  {
+   "label": "II. Ramses",
+   "aliases": [
+    "Ramesses II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1523",
+   "sl": 105
+  },
+  {
+   "label": "Hatşepsut",
+   "aliases": [
+    "Hatçepsut",
+    "Hatshepsut"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q129234",
+   "sl": 99
+  },
+  {
+   "label": "I. Serhas",
+   "aliases": [
+    "Kserkses",
+    "Kserkses I",
+    "Serhas",
+    "Xerxes I",
+    "Xerxes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q129165",
+   "sl": 94
+  },
+  {
+   "label": "Keops",
+   "aliases": [
+    "Khufu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q161904",
+   "sl": 83
+  },
+  {
+   "label": "I. Ptolemaios Soter",
+   "aliases": [
+    "I. Ptolemaios",
+    "Ptolemaios I Soter",
+    "Ptolemy I Soter"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q168261",
+   "sl": 80
+  },
+  {
+   "label": "III. Darius",
+   "aliases": [
+    "Darius III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q102865",
+   "sl": 78
+  },
+  {
+   "label": "III. Thutmose",
+   "aliases": [
+    "Thutmose III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q157899",
+   "sl": 77
+  },
+  {
+   "label": "Zoser",
+   "aliases": [
+    "Djoser"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q174367",
+   "sl": 76
+  },
+  {
+   "label": "II. Kambises",
+   "aliases": [
+    "Cambyses II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q182483",
+   "sl": 69
+  },
+  {
+   "label": "II. Ptolemaios Filedelfos",
+   "aliases": [
+    "Ptolemy II Philadelphus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39576",
+   "sl": 69
+  },
+  {
+   "label": "Narmer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q189582",
+   "sl": 68
+  },
+  {
+   "label": "Kefren",
+   "aliases": [
+    "Khafra"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q199861",
+   "sl": 67
+  },
+  {
+   "label": "I. Seti",
+   "aliases": [
+    "Seti I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q157918",
+   "sl": 66
+  },
+  {
+   "label": "III. Amenhotep",
+   "aliases": [
+    "Amenhotep III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q42606",
+   "sl": 65
+  },
+  {
+   "label": "Menes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q189574",
+   "sl": 63
+  },
+  {
+   "label": "Hor-Aha",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q106771",
+   "sl": 61
+  },
+  {
+   "label": "Sneferu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q189371",
+   "sl": 60
+  },
+  {
+   "label": "III. Artaserhas",
+   "aliases": [
+    "Artaxerxes III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q192867",
+   "sl": 60
+  },
+  {
+   "label": "Caesarion",
+   "aliases": [
+    "Philopator Philometor Caesar",
+    "Ptolemy Caesar",
+    "Ptolemy XV",
+    "Ptolemy XV Sezarion"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39589",
+   "sl": 60
+  },
+  {
+   "label": "I. Ahmose",
+   "aliases": [
+    "Ahmose I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7222",
+   "sl": 60
+  },
+  {
+   "label": "II. Artaserhas",
+   "aliases": [
+    "Artaxerxes II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q188472",
+   "sl": 58
+  },
+  {
+   "label": "III. Ramses",
+   "aliases": [
+    "Ramesses III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1528",
+   "sl": 58
+  },
+  {
+   "label": "II. Darius",
+   "aliases": [
+    "Darius II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q202236",
+   "sl": 57
+  },
+  {
+   "label": "III. Ptolemaios",
+   "aliases": [
+    "Ptolemy III Euergetes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39602",
+   "sl": 57
+  },
+  {
+   "label": "V. Ptolemaios",
+   "aliases": [
+    "Ptolemy V Epiphanes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39957",
+   "sl": 57
+  },
+  {
+   "label": "I. Thutmose",
+   "aliases": [
+    "Thutmose I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q157962",
+   "sl": 56
+  },
+  {
+   "label": "I. Ramses",
+   "aliases": [
+    "Ramesses I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1526",
+   "sl": 55
+  },
+  {
+   "label": "Den",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q151822",
+   "sl": 54
+  },
+  {
+   "label": "IV. Aleksander",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q207847",
+   "sl": 54
+  },
+  {
+   "label": "IV. Ptolemaios",
+   "aliases": [
+    "IV. Ptolemaios Philopater",
+    "Ptolemy IV Philopator"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39595",
+   "sl": 54
+  },
+  {
+   "label": "Djer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q152375",
+   "sl": 53
+  },
+  {
+   "label": "XIII. Ptolemaios",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q39938",
+   "sl": 53
+  },
+  {
+   "label": "Ay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q146029",
+   "sl": 52
+  },
+  {
+   "label": "Qa'a",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q151819",
+   "sl": 52
+  },
+  {
+   "label": "II. Thutmose",
+   "aliases": [
+    "Thutmose II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q158025",
+   "sl": 52
+  },
+  {
+   "label": "Merenptah",
+   "aliases": [
+    "Merneptah"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q158043",
+   "sl": 52
+  },
+  {
+   "label": "II. Pepi",
+   "aliases": [
+    "Pepi II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6198",
+   "sl": 52
+  },
+  {
+   "label": "Djet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q151828",
+   "sl": 51
+  },
+  {
+   "label": "II. Akrep",
+   "aliases": [
+    "Scorpion II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q219809",
+   "sl": 51
+  },
+  {
+   "label": "XII. Ptolemaios",
+   "aliases": [
+    "Ptolemy XII Auletes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39991",
+   "sl": 51
+  },
+  {
+   "label": "Nynetjer",
+   "aliases": [
+    "Nynetier"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q151824",
+   "sl": 50
+  },
+  {
+   "label": "IV. Thutmose",
+   "aliases": [
+    "Thutmose IV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q157985",
+   "sl": 50
+  },
+  {
+   "label": "Horemheb",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q157995",
+   "sl": 50
+  },
+  {
+   "label": "II. Amenhotep",
+   "aliases": [
+    "Amenhotep II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q158052",
+   "sl": 50
+  },
+  {
+   "label": "Arses",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q260783",
+   "sl": 50
+  },
+  {
+   "label": "Khasekhemwy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q294266",
+   "sl": 50
+  },
+  {
+   "label": "VI. Ptolemaios",
+   "aliases": [
+    "Ptolemy VI"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39952",
+   "sl": 50
+  },
+  {
+   "label": "Anedjib",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q111079",
+   "sl": 49
+  },
+  {
+   "label": "Hotepsekhemwy",
+   "aliases": [
+    "Hotepsekhemui"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q151817",
+   "sl": 49
+  },
+  {
+   "label": "Tiye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q152230",
+   "sl": 49
+  },
+  {
+   "label": "Merneith",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q230548",
+   "sl": 49
+  },
+  {
+   "label": "III. Amenemhat",
+   "aliases": [
+    "Amenemhat III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19244",
+   "sl": 49
+  },
+  {
+   "label": "III. Senusret",
+   "aliases": [
+    "Senusret III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19248",
+   "sl": 49
+  },
+  {
+   "label": "IX. Ptolemaios",
+   "aliases": [
+    "IX. Ptolemaios Soter",
+    "Ptolemy IX Lathyros"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3340",
+   "sl": 49
+  },
+  {
+   "label": "Smenkhkare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q158003",
+   "sl": 48
+  },
+  {
+   "label": "II. Serhas",
+   "aliases": [
+    "Xerxes II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q272043",
+   "sl": 48
+  },
+  {
+   "label": "I. Psamtik",
+   "aliases": [
+    "Psamtik I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q328763",
+   "sl": 48
+  },
+  {
+   "label": "Raneb",
+   "aliases": [
+    "Nebra"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q152751",
+   "sl": 47
+  },
+  {
+   "label": "Djedefre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q209397",
+   "sl": 47
+  },
+  {
+   "label": "Unas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q244985",
+   "sl": 47
+  },
+  {
+   "label": "II. Amasis",
+   "aliases": [
+    "Amasis II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q312045",
+   "sl": 47
+  },
+  {
+   "label": "Piye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q315695",
+   "sl": 47
+  },
+  {
+   "label": "I. Senusret",
+   "aliases": [
+    "Senusret I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q18763",
+   "sl": 47
+  },
+  {
+   "label": "VIII. Ptolemaios",
+   "aliases": [
+    "Ptolemy VIII Physcon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3350",
+   "sl": 47
+  },
+  {
+   "label": "III. Kleopatra",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q40003",
+   "sl": 47
+  },
+  {
+   "label": "II. Necho",
+   "aliases": [
+    "Necho II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q125102",
+   "sl": 46
+  },
+  {
+   "label": "Semerkhet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q151805",
+   "sl": 46
+  },
+  {
+   "label": "I. Şeşonk",
+   "aliases": [
+    "Shoshenq I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q311811",
+   "sl": 46
+  },
+  {
+   "label": "XIV. Ptolemaios",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q40017",
+   "sl": 46
+  },
+  {
+   "label": "Huni",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q220240",
+   "sl": 45
+  },
+  {
+   "label": "Bardiya",
+   "aliases": [
+    "Smerdis"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q242267",
+   "sl": 45
+  },
+  {
+   "label": "Sahure",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q243692",
+   "sl": 45
+  },
+  {
+   "label": "Pepi I Meryre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q269265",
+   "sl": 45
+  },
+  {
+   "label": "Seth-Peribsen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q310878",
+   "sl": 45
+  },
+  {
+   "label": "II. Nectanebo",
+   "aliases": [
+    "Nectanebo II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q313126",
+   "sl": 45
+  },
+  {
+   "label": "X. Ptolemaios",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3345",
+   "sl": 45
+  },
+  {
+   "label": "II. Arsinoe",
+   "aliases": [
+    "Arsinoe II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q40234",
+   "sl": 45
+  },
+  {
+   "label": "Şepseskaf",
+   "aliases": [
+    "Shepseskaf"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q220252",
+   "sl": 44
+  },
+  {
+   "label": "Sogdianus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q298631",
+   "sl": 44
+  },
+  {
+   "label": "XI. Ptolemaios",
+   "aliases": [
+    "Ptolemy XI Alexander II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39996",
+   "sl": 44
+  },
+  {
+   "label": "III. Asrinoe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q40258",
+   "sl": 44
+  },
+  {
+   "label": "Khaba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q220320",
+   "sl": 43
+  },
+  {
+   "label": "III. Psamtik",
+   "aliases": [
+    "Psamtik III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316278",
+   "sl": 43
+  },
+  {
+   "label": "IV. Ramses",
+   "aliases": [
+    "Ramesses IV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1532",
+   "sl": 43
+  },
+  {
+   "label": "I. Berenice",
+   "aliases": [
+    "Berenice I of Egypt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39962",
+   "sl": 43
+  },
+  {
+   "label": "VI. Ramses",
+   "aliases": [
+    "Ramesses VI"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5167",
+   "sl": 43
+  },
+  {
+   "label": "Senedj",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q297704",
+   "sl": 42
+  },
+  {
+   "label": "I. Intef",
+   "aliases": [
+    "Intef I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q310881",
+   "sl": 42
+  },
+  {
+   "label": "XI. Ramses",
+   "aliases": [
+    "Ramesses XI"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q313121",
+   "sl": 42
+  },
+  {
+   "label": "Iry-Hor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q314809",
+   "sl": 42
+  },
+  {
+   "label": "Taharqa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q315714",
+   "sl": 42
+  },
+  {
+   "label": "Apries",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q349291",
+   "sl": 42
+  },
+  {
+   "label": "II. Amenemhet",
+   "aliases": [
+    "Amenemhat II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q18734",
+   "sl": 42
+  },
+  {
+   "label": "Kamose",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19327",
+   "sl": 42
+  },
+  {
+   "label": "VIII. Ptolemy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q39976",
+   "sl": 42
+  },
+  {
+   "label": "Twosret",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q158012",
+   "sl": 41
+  },
+  {
+   "label": "I. Nektanebo",
+   "aliases": [
+    "Nectanebo I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q175775",
+   "sl": 41
+  },
+  {
+   "label": "I. Arsinoe",
+   "aliases": [
+    "Arsinoe I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q231668",
+   "sl": 41
+  },
+  {
+   "label": "Neferirkare Kakai",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q268576",
+   "sl": 41
+  },
+  {
+   "label": "Shepseskare Isi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q268601",
+   "sl": 41
+  },
+  {
+   "label": "Menkauhor Kaiu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q269257",
+   "sl": 41
+  },
+  {
+   "label": "Wneg",
+   "aliases": [
+    "Weneg"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q297258",
+   "sl": 41
+  },
+  {
+   "label": "Ka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q312730",
+   "sl": 41
+  },
+  {
+   "label": "Amyrtaios",
+   "aliases": [
+    "Amyrtaeus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q318000",
+   "sl": 41
+  },
+  {
+   "label": "I. Akrep",
+   "aliases": [
+    "Scorpion I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q318613",
+   "sl": 41
+  },
+  {
+   "label": "II. Berenike",
+   "aliases": [
+    "Berenice II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q40010",
+   "sl": 41
+  },
+  {
+   "label": "V. Ramses",
+   "aliases": [
+    "Ramesses V"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4064",
+   "sl": 41
+  },
+  {
+   "label": "Nitocris",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q230774",
+   "sl": 40
+  },
+  {
+   "label": "Djedkare Isesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q269247",
+   "sl": 40
+  },
+  {
+   "label": "Smendes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q336395",
+   "sl": 40
+  },
+  {
+   "label": "II. Psamtik",
+   "aliases": [
+    "Psamtik II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q373521",
+   "sl": 40
+  },
+  {
+   "label": "Tantamani",
+   "aliases": [
+    "Tanutamani"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q434535",
+   "sl": 40
+  },
+  {
+   "label": "Meritaten",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q153344",
+   "sl": 39
+  },
+  {
+   "label": "III. Mentuhotep",
+   "aliases": [
+    "Mentuhotep III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q310278",
+   "sl": 39
+  },
+  {
+   "label": "Seqenenre Tao",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31526",
+   "sl": 39
+  },
+  {
+   "label": "VIII. Ramses",
+   "aliases": [
+    "Ramesses VIII"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8045",
+   "sl": 39
+  },
+  {
+   "label": "II. Seti",
+   "aliases": [
+    "Seti II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8048",
+   "sl": 39
+  },
+  {
+   "label": "Teos",
+   "aliases": [
+    "Teos of Egypt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q198688",
+   "sl": 38
+  },
+  {
+   "label": "Sanakht",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q220244",
+   "sl": 38
+  },
+  {
+   "label": "I. Ahhotep",
+   "aliases": [
+    "Ahhotep I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q239678",
+   "sl": 38
+  },
+  {
+   "label": "I. Merenre Nemtyemsaf",
+   "aliases": [
+    "Merenre Nemtyemsaf I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q269209",
+   "sl": 38
+  },
+  {
+   "label": "Setnakhte",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q312402",
+   "sl": 38
+  },
+  {
+   "label": "II. İntef",
+   "aliases": [
+    "Intef II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q313869",
+   "sl": 38
+  },
+  {
+   "label": "I. Psusennes",
+   "aliases": [
+    "Psusennes I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q380676",
+   "sl": 38
+  },
+  {
+   "label": "X. Ramses",
+   "aliases": [
+    "Ramesses X"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4026",
+   "sl": 38
+  },
+  {
+   "label": "VII. Ramses",
+   "aliases": [
+    "Ramesses VII"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6215",
+   "sl": 38
+  },
+  {
+   "label": "Siptah",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q158059",
+   "sl": 37
+  },
+  {
+   "label": "IV. Mentuhotep",
+   "aliases": [
+    "Mentuhotep IV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q313865",
+   "sl": 37
+  },
+  {
+   "label": "III. Intef",
+   "aliases": [
+    "Intef III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316274",
+   "sl": 37
+  },
+  {
+   "label": "Apepi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q322169",
+   "sl": 37
+  },
+  {
+   "label": "Neithhotep",
+   "aliases": [
+    "Neithotep"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q255585",
+   "sl": 36
+  },
+  {
+   "label": "Thesh",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q268182",
+   "sl": 36
+  },
+  {
+   "label": "Hsekiu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q268580",
+   "sl": 36
+  },
+  {
+   "label": "Tiu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q268620",
+   "sl": 36
+  },
+  {
+   "label": "I. Mentuhotep",
+   "aliases": [
+    "Mentuhotep I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316271",
+   "sl": 36
+  },
+  {
+   "label": "IV. Amenemhat",
+   "aliases": [
+    "Amenemhat IV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19246",
+   "sl": 36
+  },
+  {
+   "label": "Hakor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q360012",
+   "sl": 35
+  },
+  {
+   "label": "Tetisheri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q940814",
+   "sl": 35
+  },
+  {
+   "label": "IX. Ramses",
+   "aliases": [
+    "Ramesses IX"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4009",
+   "sl": 35
+  },
+  {
+   "label": "V. Kleopatra",
+   "aliases": [
+    "Cleopatra V of Egypt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q40242",
+   "sl": 35
+  },
+  {
+   "label": "Amenmess",
+   "aliases": [
+    "Amenmesse"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q158065",
+   "sl": 34
+  },
+  {
+   "label": "Wazner",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q268593",
+   "sl": 34
+  },
+  {
+   "label": "II. Merenre Nemtyemsaf",
+   "aliases": [
+    "Merenre Nemtyemsaf II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q320908",
+   "sl": 34
+  },
+  {
+   "label": "II. Psusennes",
+   "aliases": [
+    "Psusennes II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q165989",
+   "sl": 33
+  },
+  {
+   "label": "Wegaf",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q349175",
+   "sl": 33
+  },
+  {
+   "label": "Shabaka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q365929",
+   "sl": 33
+  },
+  {
+   "label": "I. Nepherites",
+   "aliases": [
+    "Nepherites I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q450994",
+   "sl": 33
+  },
+  {
+   "label": "Senakhtenre Ahmose",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31730",
+   "sl": 33
+  },
+  {
+   "label": "I. Khentkaus",
+   "aliases": [
+    "Khentkaus I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q268610",
+   "sl": 32
+  },
+  {
+   "label": "Senenmut",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q328732",
+   "sl": 32
+  },
+  {
+   "label": "I. Neferhotep",
+   "aliases": [
+    "Neferhotep I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q355429",
+   "sl": 32
+  },
+  {
+   "label": "Khendjer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q380503",
+   "sl": 32
+  },
+  {
+   "label": "Amenemnisu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q434877",
+   "sl": 32
+  },
+  {
+   "label": "I. Osorkon",
+   "aliases": [
+    "Osorkon I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q515574",
+   "sl": 32
+  },
+  {
+   "label": "Neferneferuaten",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q157958",
+   "sl": 31
+  },
+  {
+   "label": "Thamphthis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q204252",
+   "sl": 31
+  },
+  {
+   "label": "Ahmose",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q240256",
+   "sl": 31
+  },
+  {
+   "label": "I. Neferkara",
+   "aliases": [
+    "Neferkara I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q349184",
+   "sl": 31
+  },
+  {
+   "label": "Qakare Ibi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q373513",
+   "sl": 31
+  },
+  {
+   "label": "Khyan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q440496",
+   "sl": 31
+  },
+  {
+   "label": "Tefnaht",
+   "aliases": [
+    "Tefnakhte"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q459201",
+   "sl": 31
+  },
+  {
+   "label": "Bakenranef",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q510515",
+   "sl": 31
+  },
+  {
+   "label": "Sekhemib-Perenmaat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q517429",
+   "sl": 31
+  },
+  {
+   "label": "Merikare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q518143",
+   "sl": 31
+  },
+  {
+   "label": "II. Sheshonk",
+   "aliases": [
+    "Sheshonk II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q708340",
+   "sl": 31
+  },
+  {
+   "label": "Bikheris",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q220318",
+   "sl": 30
+  },
+  {
+   "label": "Siamun",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q366097",
+   "sl": 30
+  },
+  {
+   "label": "IV. Sobekhotep",
+   "aliases": [
+    "Sobekhotep IV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q373539",
+   "sl": 30
+  },
+  {
+   "label": "Shebitku",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q434547",
+   "sl": 30
+  },
+  {
+   "label": "Netjerkare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q455506",
+   "sl": 30
+  },
+  {
+   "label": "III. Sobekhotep",
+   "aliases": [
+    "Sobekhotep III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q459139",
+   "sl": 30
+  },
+  {
+   "label": "II. Osorkon",
+   "aliases": [
+    "Osorkon II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q459153",
+   "sl": 30
+  },
+  {
+   "label": "Amenemope",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q462448",
+   "sl": 30
+  },
+  {
+   "label": "Neferkare Neby",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q551453",
+   "sl": 30
+  },
+  {
+   "label": "II. Neferkare",
+   "aliases": [
+    "Neferkare II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q551470",
+   "sl": 30
+  },
+  {
+   "label": "II. Takelot",
+   "aliases": [
+    "Takelot II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q560026",
+   "sl": 30
+  },
+  {
+   "label": "Khamudi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q879157",
+   "sl": 30
+  },
+  {
+   "label": "Khayu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q266668",
+   "sl": 29
+  },
+  {
+   "label": "Hor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q375353",
+   "sl": 29
+  },
+  {
+   "label": "Merneferre Ay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q411850",
+   "sl": 29
+  },
+  {
+   "label": "II. Nepherites",
+   "aliases": [
+    "Nepherites II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q504873",
+   "sl": 29
+  },
+  {
+   "label": "Menkare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q513137",
+   "sl": 29
+  },
+  {
+   "label": "I. Takelot",
+   "aliases": [
+    "Takelot I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q548623",
+   "sl": 29
+  },
+  {
+   "label": "Merenhor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q550738",
+   "sl": 29
+  },
+  {
+   "label": "Neferkare Pepiseneb",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q551232",
+   "sl": 29
+  },
+  {
+   "label": "I. Sobekhotep",
+   "aliases": [
+    "Sekhemre Khutawy Sobekhotep"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q561538",
+   "sl": 29
+  },
+  {
+   "label": "Psammuthes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q879122",
+   "sl": 29
+  },
+  {
+   "label": "Eurydice",
+   "aliases": [
+    "Eurydice of Egypt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q233771",
+   "sl": 28
+  },
+  {
+   "label": "Double Falcon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3140885",
+   "sl": 28
+  },
+  {
+   "label": "II. Ankhesenpepi",
+   "aliases": [
+    "Ankhesenpepi II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q433946",
+   "sl": 28
+  },
+  {
+   "label": "Neferkamin Anu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q605885",
+   "sl": 28
+  },
+  {
+   "label": "Djedkare Shemai",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q713785",
+   "sl": 28
+  },
+  {
+   "label": "II. Neferirkare",
+   "aliases": [
+    "Neferirkare II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q879150",
+   "sl": 28
+  },
+  {
+   "label": "Nubkheperre Intef",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q953713",
+   "sl": 28
+  },
+  {
+   "label": "Neheb",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1989882",
+   "sl": 27
+  },
+  {
+   "label": "Neferkasokar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q464248",
+   "sl": 27
+  },
+  {
+   "label": "Rahotep",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q508466",
+   "sl": 27
+  },
+  {
+   "label": "Yuya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q517662",
+   "sl": 27
+  },
+  {
+   "label": "I. Pedubast",
+   "aliases": [
+    "Pedubast I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q548570",
+   "sl": 27
+  },
+  {
+   "label": "Neferkare Tereru",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q550736",
+   "sl": 27
+  },
+  {
+   "label": "Yaşlı Osorkon",
+   "aliases": [
+    "Osorkon the Elder"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q708389",
+   "sl": 27
+  },
+  {
+   "label": "Nikare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q713772",
+   "sl": 27
+  },
+  {
+   "label": "Neferkare Khendu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q713777",
+   "sl": 27
+  },
+  {
+   "label": "III. Shoshenq",
+   "aliases": [
+    "Shoshenq III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q878396",
+   "sl": 27
+  },
+  {
+   "label": "V. Amenemhet",
+   "aliases": [
+    "Sekhemkare"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q889839",
+   "sl": 27
+  },
+  {
+   "label": "Mekh",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q270394",
+   "sl": 26
+  },
+  {
+   "label": "I. Pinedjem",
+   "aliases": [
+    "Pinedjem I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q444965",
+   "sl": 26
+  },
+  {
+   "label": "III. Osorkon",
+   "aliases": [
+    "Osorkon III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q515584",
+   "sl": 26
+  },
+  {
+   "label": "Neferkahor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q551466",
+   "sl": 26
+  },
+  {
+   "label": "I. Sobekemsaf",
+   "aliases": [
+    "Sobekemsaf I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q563693",
+   "sl": 26
+  },
+  {
+   "label": "Neferkamin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q714851",
+   "sl": 26
+  },
+  {
+   "label": "Neferkare, ninth dynasty",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q761613",
+   "sl": 26
+  },
+  {
+   "label": "Sneferka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q849215",
+   "sl": 26
+  },
+  {
+   "label": "II. Neferkaure",
+   "aliases": [
+    "Neferkaure II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q879162",
+   "sl": 26
+  },
+  {
+   "label": "Rudamon",
+   "aliases": [
+    "Rudamun"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q879190",
+   "sl": 26
+  },
+  {
+   "label": "I. Sobekhotep",
+   "aliases": [
+    "Sobekhotep I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q18980",
+   "sl": 26
+  },
+  {
+   "label": "II. Sobekemzaf",
+   "aliases": [
+    "Sobekemsaf II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q12523930",
+   "sl": 25
+  },
+  {
+   "label": "Sekhemre-Heruhirmaat Intef",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12957571",
+   "sl": 25
+  },
+  {
+   "label": "Sheshi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14318465",
+   "sl": 25
+  },
+  {
+   "label": "Seneb Kay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q15628499",
+   "sl": 25
+  },
+  {
+   "label": "Pami",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q386681",
+   "sl": 25
+  },
+  {
+   "label": "VI. Amenemhet",
+   "aliases": [
+    "Amenemhet VI"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q462378",
+   "sl": 25
+  },
+  {
+   "label": "Salitis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q509679",
+   "sl": 25
+  },
+  {
+   "label": "Horus Kuşu",
+   "aliases": [
+    "Horus Bird"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q517453",
+   "sl": 25
+  },
+  {
+   "label": "Kashta",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q546639",
+   "sl": 25
+  },
+  {
+   "label": "Sekhemre-Wepmaat Intef",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q595022",
+   "sl": 25
+  },
+  {
+   "label": "V. Sobekhotep",
+   "aliases": [
+    "Sobekhotep V"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q713796",
+   "sl": 25
+  },
+  {
+   "label": "IV. Osorkon",
+   "aliases": [
+    "Osorkon IV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q718214",
+   "sl": 25
+  },
+  {
+   "label": "Neferkauhor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q733233",
+   "sl": 25
+  },
+  {
+   "label": "III. Takelot",
+   "aliases": [
+    "Takelot III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q879176",
+   "sl": 25
+  },
+  {
+   "label": "V. Shoshenq",
+   "aliases": [
+    "Shoshenq V"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q21694324",
+   "sl": 24
+  },
+  {
+   "label": "II. Ahhotep",
+   "aliases": [
+    "Ahhotep II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q299616",
+   "sl": 24
+  },
+  {
+   "label": "I. Dedumes",
+   "aliases": [
+    "Dedumose I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q349336",
+   "sl": 24
+  },
+  {
+   "label": "Setut",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3955292",
+   "sl": 24
+  },
+  {
+   "label": "Horus Crocodile",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q427309",
+   "sl": 24
+  },
+  {
+   "label": "Sedjefakare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q462375",
+   "sl": 24
+  },
+  {
+   "label": "Ameny Qemau",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q462464",
+   "sl": 24
+  },
+  {
+   "label": "Herihor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q558433",
+   "sl": 24
+  },
+  {
+   "label": "I. Wahkare Khety",
+   "aliases": [
+    "Wahkare Khety I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q592925",
+   "sl": 24
+  },
+  {
+   "label": "Wahibre Ibiau",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q879206",
+   "sl": 24
+  },
+  {
+   "label": "Pe-Hor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q888626",
+   "sl": 24
+  },
+  {
+   "label": "Hedju Hor",
+   "aliases": [
+    "Hedj-Hor"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q888664",
+   "sl": 24
+  },
+  {
+   "label": "Merhotepre Ini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1277728",
+   "sl": 23
+  },
+  {
+   "label": "Meryibre Khety",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13140741",
+   "sl": 23
+  },
+  {
+   "label": "Ny-Hor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q268647",
+   "sl": 23
+  },
+  {
+   "label": "III. Neferu",
+   "aliases": [
+    "Neferu III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q461071",
+   "sl": 23
+  },
+  {
+   "label": "Pothinus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q471255",
+   "sl": 23
+  },
+  {
+   "label": "Sehetepkare Intef",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q551461",
+   "sl": 23
+  },
+  {
+   "label": "Imyremeshaw",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q641099",
+   "sl": 23
+  },
+  {
+   "label": "VI. Sobekhotep",
+   "aliases": [
+    "Sobekhotep VI"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q879142",
+   "sl": 23
+  },
+  {
+   "label": "Nehesy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q879211",
+   "sl": 23
+  },
+  {
+   "label": "Sakir-Har",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q887603",
+   "sl": 23
+  },
+  {
+   "label": "Nebkaure Khety",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q887771",
+   "sl": 23
+  },
+  {
+   "label": "I. Nebiryraw",
+   "aliases": [
+    "Nebiryraw I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q888284",
+   "sl": 23
+  },
+  {
+   "label": "VIII. Sobekhotep",
+   "aliases": [
+    "Sobekhotep VIII"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q888294",
+   "sl": 23
+  },
+  {
+   "label": "Yaqub-Har",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q888824",
+   "sl": 23
+  },
+  {
+   "label": "Djehuti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q889883",
+   "sl": 23
+  },
+  {
+   "label": "Ineni",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1097036",
+   "sl": 22
+  },
+  {
+   "label": "Amenemhat Sénébef",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q15150319",
+   "sl": 22
+  },
+  {
+   "label": "Semenkare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q225517",
+   "sl": 22
+  },
+  {
+   "label": "IV. Senusret",
+   "aliases": [
+    "Senusret IV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q321840",
+   "sl": 22
+  },
+  {
+   "label": "Alara of Nubia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q533610",
+   "sl": 22
+  },
+  {
+   "label": "Menkheperre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q705367",
+   "sl": 22
+  },
+  {
+   "label": "IV. Sheshonk",
+   "aliases": [
+    "Sheshonk IV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q781765",
+   "sl": 22
+  },
+  {
+   "label": "Hotepibre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q879264",
+   "sl": 22
+  },
+  {
+   "label": "VI. Shoshenq",
+   "aliases": [
+    "Shoshenq VI"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2016998",
+   "sl": 21
+  },
+  {
+   "label": "II. Neferu",
+   "aliases": [
+    "Neferu II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q277524",
+   "sl": 21
+  },
+  {
+   "label": "Sewadjkare Hori",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q563504",
+   "sl": 21
+  },
+  {
+   "label": "Merkawre Sobekhotep",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q649566",
+   "sl": 21
+  },
+  {
+   "label": "Bebiankh",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q813519",
+   "sl": 21
+  },
+  {
+   "label": "Nedjemibre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q879296",
+   "sl": 21
+  },
+  {
+   "label": "Iufni",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q888273",
+   "sl": 21
+  },
+  {
+   "label": "Sekhemrekhutawy Khabaw",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1000926",
+   "sl": 20
+  },
+  {
+   "label": "II. Dedumose",
+   "aliases": [
+    "Dedumose II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q344921",
+   "sl": 20
+  },
+  {
+   "label": "Hat Hor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q577451",
+   "sl": 20
+  },
+  {
+   "label": "Seth Meribre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q712524",
+   "sl": 20
+  },
+  {
+   "label": "Hugronaphor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q878952",
+   "sl": 20
+  },
+  {
+   "label": "Sankhenre Sewadjtu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q879181",
+   "sl": 20
+  },
+  {
+   "label": "Renseneb",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q887197",
+   "sl": 20
+  },
+  {
+   "label": "III. Neferhotep",
+   "aliases": [
+    "Neferhotep III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q888037",
+   "sl": 20
+  },
+  {
+   "label": "Sewadjkare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q888280",
+   "sl": 20
+  },
+  {
+   "label": "Nubnefer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q888290",
+   "sl": 20
+  },
+  {
+   "label": "Semenre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q888680",
+   "sl": 20
+  },
+  {
+   "label": "II. Nebiriau",
+   "aliases": [
+    "Nebiriau II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3782189",
+   "sl": 19
+  },
+  {
+   "label": "Anat-her",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q487374",
+   "sl": 19
+  },
+  {
+   "label": "II. Inaros",
+   "aliases": [
+    "Inaros II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q668956",
+   "sl": 19
+  },
+  {
+   "label": "Harsiese A",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q879138",
+   "sl": 19
+  },
+  {
+   "label": "Khababash",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q881240",
+   "sl": 19
+  },
+  {
+   "label": "Seankhenre Mentuhotepi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q888892",
+   "sl": 19
+  },
+  {
+   "label": "Aahotepre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3603042",
+   "sl": 18
+  },
+  {
+   "label": "II. Iuput",
+   "aliases": [
+    "Iuput II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q533344",
+   "sl": 18
+  },
+  {
+   "label": "Khui",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q716021",
+   "sl": 18
+  },
+  {
+   "label": "Merankhre Mentuhotep",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q716619",
+   "sl": 18
+  },
+  {
+   "label": "Sehetepibre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q729076",
+   "sl": 18
+  },
+  {
+   "label": "Ptolemy Eupator",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q888492",
+   "sl": 18
+  },
+  {
+   "label": "Sihathor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q888879",
+   "sl": 18
+  },
+  {
+   "label": "III. Petubastis",
+   "aliases": [
+    "Petubastis III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1059998",
+   "sl": 17
+  },
+  {
+   "label": "Horus Sa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1509286",
+   "sl": 17
+  },
+  {
+   "label": "Ijibchentre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1658019",
+   "sl": 17
+  },
+  {
+   "label": "Yakbim Sekhaenre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1683398",
+   "sl": 17
+  },
+  {
+   "label": "Djedankhre Montemsaf",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3322875",
+   "sl": 17
+  },
+  {
+   "label": "Sekhemrê Khoutaoui",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3477993",
+   "sl": 17
+  },
+  {
+   "label": "Ba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q449953",
+   "sl": 17
+  },
+  {
+   "label": "Sekhemre Shedwast",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4896582",
+   "sl": 17
+  },
+  {
+   "label": "Aperanat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q561946",
+   "sl": 17
+  },
+  {
+   "label": "Segerseni",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q631694",
+   "sl": 17
+  },
+  {
+   "label": "Sewahenre Senebmiu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q716631",
+   "sl": 17
+  },
+  {
+   "label": "Wadjkare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q887786",
+   "sl": 17
+  },
+  {
+   "label": "Nebka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q889891",
+   "sl": 17
+  },
+  {
+   "label": "Wepwawetemsaf",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1116771",
+   "sl": 16
+  },
+  {
+   "label": "VI. Mentuhotep",
+   "aliases": [
+    "Mentuhotep VI"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1194918",
+   "sl": 16
+  },
+  {
+   "label": "Qahedjet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q219917",
+   "sl": 16
+  },
+  {
+   "label": "Ini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q325744",
+   "sl": 16
+  },
+  {
+   "label": "Merkheperre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3306484",
+   "sl": 16
+  },
+  {
+   "label": "Nerikare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3338348",
+   "sl": 16
+  },
+  {
+   "label": "Qareh",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q337893",
+   "sl": 16
+  },
+  {
+   "label": "Qakare Ini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q482327",
+   "sl": 16
+  },
+  {
+   "label": "Anhmakis",
+   "aliases": [
+    "Ankhmakis"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q489289",
+   "sl": 16
+  },
+  {
+   "label": "Snaaib",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q653168",
+   "sl": 16
+  },
+  {
+   "label": "Chancellor Bay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q791534",
+   "sl": 16
+  },
+  {
+   "label": "Bull",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q794867",
+   "sl": 16
+  },
+  {
+   "label": "Semqen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q889591",
+   "sl": 16
+  },
+  {
+   "label": "Sebkay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3194373",
+   "sl": 15
+  },
+  {
+   "label": "Seheqenre Sankhptahi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3954574",
+   "sl": 15
+  },
+  {
+   "label": "III. Pepi",
+   "aliases": [
+    "Pepi III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q563240",
+   "sl": 15
+  },
+  {
+   "label": "Wash",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q57497453",
+   "sl": 15
+  },
+  {
+   "label": "I. Iuput",
+   "aliases": [
+    "Iuput I"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q596489",
+   "sl": 15
+  },
+  {
+   "label": "Sekheperenre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q614816",
+   "sl": 15
+  },
+  {
+   "label": "Neferhotep II.",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q879200",
+   "sl": 15
+  },
+  {
+   "label": "Merdjefare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1054553",
+   "sl": 14
+  },
+  {
+   "label": "Yaammu Nubwoserre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1681488",
+   "sl": 14
+  },
+  {
+   "label": "Djedkheperew",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q16829874",
+   "sl": 14
+  },
+  {
+   "label": "II. Mershepsesre Ini",
+   "aliases": [
+    "Mershepsesre Ini II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3151083",
+   "sl": 14
+  },
+  {
+   "label": "Merkare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3855168",
+   "sl": 14
+  },
+  {
+   "label": "Nebsenra",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q657532",
+   "sl": 14
+  },
+  {
+   "label": "Sehetepibenre Pedubast",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q886043",
+   "sl": 14
+  },
+  {
+   "label": "Nekauba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q888780",
+   "sl": 14
+  },
+  {
+   "label": "Ni-Neith",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1057764",
+   "sl": 13
+  },
+  {
+   "label": "Mersekhemre Ined",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3150670",
+   "sl": 13
+  },
+  {
+   "label": "Nebmaatre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q322137",
+   "sl": 13
+  },
+  {
+   "label": "Sehebre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q889024",
+   "sl": 13
+  },
+  {
+   "label": "IV. Neferkare",
+   "aliases": [
+    "Neferkare IV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q17051398",
+   "sl": 12
+  },
+  {
+   "label": "II. Nikare",
+   "aliases": [
+    "Nikare II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q322163",
+   "sl": 12
+  },
+  {
+   "label": "Ankhtifi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q592368",
+   "sl": 12
+  },
+  {
+   "label": "II. Tefnakht",
+   "aliases": [
+    "Tefnakht II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q888600",
+   "sl": 12
+  },
+  {
+   "label": "IV. Psammetichus",
+   "aliases": [
+    "Psammetichus IV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1285804",
+   "sl": 11
+  },
+  {
+   "label": "Meryhathor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q15978334",
+   "sl": 11
+  },
+  {
+   "label": "III. Sewadjkare",
+   "aliases": [
+    "Sewadjkare III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2001184",
+   "sl": 11
+  },
+  {
+   "label": "Seankhibtawy Seankhibra",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20735041",
+   "sl": 11
+  },
+  {
+   "label": "Neferkare Cheti III.",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2750610",
+   "sl": 11
+  },
+  {
+   "label": "Bebnum",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3596364",
+   "sl": 11
+  },
+  {
+   "label": "Sheneh",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3667120",
+   "sl": 11
+  },
+  {
+   "label": "Wazad",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4017641",
+   "sl": 11
+  },
+  {
+   "label": "IV. Khéty",
+   "aliases": [
+    "Khéty IV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q673027",
+   "sl": 11
+  },
+  {
+   "label": "Şişak",
+   "aliases": [
+    "Shishak"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7499062",
+   "sl": 11
+  },
+  {
+   "label": "II. Nebkaure Khety",
+   "aliases": [
+    "Nebkaure Khety II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q879130",
+   "sl": 11
+  },
+  {
+   "label": "Peftjauawybast",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q886023",
+   "sl": 11
+  },
+  {
+   "label": "Nuya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11939071",
+   "sl": 10
+  },
+  {
+   "label": "Sedjes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1633800",
+   "sl": 10
+  },
+  {
+   "label": "Khamure",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q18204389",
+   "sl": 10
+  },
+  {
+   "label": "Nebdjefara",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2467672",
+   "sl": 10
+  },
+  {
+   "label": "Wadjenes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2538799",
+   "sl": 10
+  },
+  {
+   "label": "'Apepi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3801467",
+   "sl": 10
+  },
+  {
+   "label": "Ammeris",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q777284",
+   "sl": 10
+  },
+  {
+   "label": "Shenshek",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17747137",
+   "sl": 9
+  },
+  {
+   "label": "Yakareb",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q18204416",
+   "sl": 9
+  },
+  {
+   "label": "II. Apophis",
+   "aliases": [
+    "Apophis II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q324480",
+   "sl": 9
+  },
+  {
+   "label": "Muthis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q601554",
+   "sl": 9
+  },
+  {
+   "label": "Djehutyemhat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q602454",
+   "sl": 9
+  },
+  {
+   "label": "Imhotep",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q885988",
+   "sl": 9
+  },
+  {
+   "label": "Finger Snail",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1417153",
+   "sl": 8
+  },
+  {
+   "label": "Teti I.",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q153154",
+   "sl": 8
+  },
+  {
+   "label": "V. Kheti",
+   "aliases": [
+    "Kheti V"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2247544",
+   "sl": 8
+  },
+  {
+   "label": "Neferka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3874224",
+   "sl": 8
+  },
+  {
+   "label": "Nimlot of Hermopolis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q885992",
+   "sl": 8
+  },
+  {
+   "label": "Gemenefkhonsbak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q886030",
+   "sl": 8
+  },
+  {
+   "label": "Iytjenu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q889653",
+   "sl": 8
+  }
+ ],
+ "built": true
+}

@@ -1,0 +1,987 @@
+{
+ "pool": "dunya_yemegi",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Pizza",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q177",
+   "sl": 168
+  },
+  {
+   "label": "Suşi",
+   "aliases": [
+    "Sushi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q46383",
+   "sl": 133
+  },
+  {
+   "label": "Hamburger",
+   "aliases": [
+    "Burger"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6663",
+   "sl": 118
+  },
+  {
+   "label": "Taco",
+   "aliases": [
+    "Tako"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q191655",
+   "sl": 73
+  },
+  {
+   "label": "Burrito",
+   "aliases": [
+    "Burito"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q390823",
+   "sl": 59
+  },
+  {
+   "label": "Quesadilla",
+   "aliases": [
+    "Kesadiya"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q865325",
+   "sl": 44
+  },
+  {
+   "label": "Nachos",
+   "aliases": [
+    "Naços"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q466430",
+   "sl": 56
+  },
+  {
+   "label": "Paella",
+   "aliases": [
+    "Paelya"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q212121",
+   "sl": 73
+  },
+  {
+   "label": "Risotto",
+   "aliases": [
+    "Rizotto"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q208105",
+   "sl": 66
+  },
+  {
+   "label": "Lazanya",
+   "aliases": [
+    "Lasagne",
+    "Lasagna"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20034",
+   "sl": 81
+  },
+  {
+   "label": "Spagetti Bolonez",
+   "aliases": [
+    "Bolonez"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Carbonara",
+   "aliases": [
+    "Karbonara"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q876624",
+   "sl": 60
+  },
+  {
+   "label": "Ramen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q234646",
+   "sl": 81
+  },
+  {
+   "label": "Udon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q471861",
+   "sl": 52
+  },
+  {
+   "label": "Tempura",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q328709",
+   "sl": 60
+  },
+  {
+   "label": "Teriyaki",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q647175",
+   "sl": 46
+  },
+  {
+   "label": "Sashimi",
+   "aliases": [
+    "Saşimi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q190715",
+   "sl": 61
+  },
+  {
+   "label": "Miso çorbası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q471866",
+   "sl": 54
+  },
+  {
+   "label": "Okonomiyaki",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q701075",
+   "sl": 50
+  },
+  {
+   "label": "Takoyaki",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q905527",
+   "sl": 46
+  },
+  {
+   "label": "Tonkatsu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1142841",
+   "sl": 39
+  },
+  {
+   "label": "Yakitori",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q483163",
+   "sl": 41
+  },
+  {
+   "label": "Onigiri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13393",
+   "sl": 55
+  },
+  {
+   "label": "Gyoza",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q640769",
+   "sl": 39
+  },
+  {
+   "label": "Pad Thai",
+   "aliases": [
+    "Pad Tay"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q730298",
+   "sl": 42
+  },
+  {
+   "label": "Tom Yum",
+   "aliases": [
+    "Tom Yum çorbası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1052469",
+   "sl": 42
+  },
+  {
+   "label": "Pho",
+   "aliases": [
+    "Fo çorbası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q420646",
+   "sl": 59
+  },
+  {
+   "label": "Banh Mi",
+   "aliases": [
+    "Bánh mì"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q615392",
+   "sl": 38
+  },
+  {
+   "label": "Pekin ördeği",
+   "aliases": [
+    "Peking duck"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q994014",
+   "sl": 20
+  },
+  {
+   "label": "Dim sum",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q339836",
+   "sl": 37
+  },
+  {
+   "label": "Chow mein",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q964107",
+   "sl": 39
+  },
+  {
+   "label": "Kung Pao tavuk",
+   "aliases": [
+    "Kung Pao"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q549713",
+   "sl": 35
+  },
+  {
+   "label": "Mapo tofu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1298577",
+   "sl": 31
+  },
+  {
+   "label": "Çin böreği",
+   "aliases": [
+    "Spring roll"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q715525",
+   "sl": 44
+  },
+  {
+   "label": "Kimchi",
+   "aliases": [
+    "Kimçi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q141898",
+   "sl": 87
+  },
+  {
+   "label": "Bibimbap",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q648352",
+   "sl": 55
+  },
+  {
+   "label": "Bulgogi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q683682",
+   "sl": 43
+  },
+  {
+   "label": "Tteokbokki",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1190475",
+   "sl": 42
+  },
+  {
+   "label": "Samgyeopsal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1338822",
+   "sl": 26
+  },
+  {
+   "label": "Tikka Masala",
+   "aliases": [
+    "Chicken Tikka Masala"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q654159",
+   "sl": 48
+  },
+  {
+   "label": "Biryani",
+   "aliases": [
+    "Biryani pilavı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q271555",
+   "sl": 86
+  },
+  {
+   "label": "Samosa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q491517",
+   "sl": 91
+  },
+  {
+   "label": "Tandoori tavuk",
+   "aliases": [
+    "Tandoori"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1057649",
+   "sl": 42
+  },
+  {
+   "label": "Butter chicken",
+   "aliases": [
+    "Tereyağlı tavuk"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1322549",
+   "sl": 41
+  },
+  {
+   "label": "Palak paneer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5687757",
+   "sl": 29
+  },
+  {
+   "label": "Vindaloo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1339633",
+   "sl": 43
+  },
+  {
+   "label": "Falafel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q188788",
+   "sl": 87
+  },
+  {
+   "label": "Kuskus",
+   "aliases": [
+    "Couscous"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q76605",
+   "sl": 87
+  },
+  {
+   "label": "Tajin",
+   "aliases": [
+    "Tagine"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3376620",
+   "sl": 10
+  },
+  {
+   "label": "Ratatuy",
+   "aliases": [
+    "Ratatouille"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q183095",
+   "sl": 76
+  },
+  {
+   "label": "Coq au vin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q527323",
+   "sl": 37
+  },
+  {
+   "label": "Boeuf Bourguignon",
+   "aliases": [
+    "Böf Burginyon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1022124",
+   "sl": 39
+  },
+  {
+   "label": "Bouillabaisse",
+   "aliases": [
+    "Buyabes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q828043",
+   "sl": 43
+  },
+  {
+   "label": "Quiche Lorraine",
+   "aliases": [
+    "Kiş Loren"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q722595",
+   "sl": 46
+  },
+  {
+   "label": "Cassoulet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3039",
+   "sl": 36
+  },
+  {
+   "label": "Fondü",
+   "aliases": [
+    "Fondue"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q190531",
+   "sl": 60
+  },
+  {
+   "label": "Raclette",
+   "aliases": [
+    "Raklet"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20748",
+   "sl": 34
+  },
+  {
+   "label": "Şnitzel",
+   "aliases": [
+    "Schnitzel",
+    "Wiener Schnitzel"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q11293688",
+   "sl": 37
+  },
+  {
+   "label": "Bratwurst",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q899882",
+   "sl": 39
+  },
+  {
+   "label": "Currywurst",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q176063",
+   "sl": 46
+  },
+  {
+   "label": "Gulaş",
+   "aliases": [
+    "Goulash"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q205762",
+   "sl": 74
+  },
+  {
+   "label": "Fish and chips",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q203925",
+   "sl": 66
+  },
+  {
+   "label": "Shepherd's pie",
+   "aliases": [
+    "Çoban turtası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2303056",
+   "sl": 29
+  },
+  {
+   "label": "Beef Wellington",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1412680",
+   "sl": 33
+  },
+  {
+   "label": "Borş çorbası",
+   "aliases": [
+    "Borscht",
+    "Borş"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4551",
+   "sl": 94
+  },
+  {
+   "label": "Beef Stroganoff",
+   "aliases": [
+    "Stroganoff"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q849058",
+   "sl": 48
+  },
+  {
+   "label": "Pelmeni",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2679937",
+   "sl": 64
+  },
+  {
+   "label": "Blini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q815898",
+   "sl": 45
+  },
+  {
+   "label": "Haçapuri",
+   "aliases": [
+    "Khachapuri"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q279575",
+   "sl": 54
+  },
+  {
+   "label": "Hinkali",
+   "aliases": [
+    "Khinkali"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q971820",
+   "sl": 49
+  },
+  {
+   "label": "Ceviche",
+   "aliases": [
+    "Seviçe"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1057953",
+   "sl": 47
+  },
+  {
+   "label": "Empanada",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q747457",
+   "sl": 47
+  },
+  {
+   "label": "Feijoada",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q878189",
+   "sl": 37
+  },
+  {
+   "label": "Asado",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q720254",
+   "sl": 34
+  },
+  {
+   "label": "Guacamole",
+   "aliases": [
+    "Guakamole"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q207968",
+   "sl": 69
+  },
+  {
+   "label": "Enchilada",
+   "aliases": [
+    "Ençilada"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q876096",
+   "sl": 43
+  },
+  {
+   "label": "Fajita",
+   "aliases": [
+    "Fahita"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q871272",
+   "sl": 36
+  },
+  {
+   "label": "Chili con carne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q863794",
+   "sl": 50
+  },
+  {
+   "label": "Hot dog",
+   "aliases": [
+    "Sosisli sandviç"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q181055",
+   "sl": 90
+  },
+  {
+   "label": "Mac and cheese",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q378341",
+   "sl": 37
+  },
+  {
+   "label": "Gumbo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1160522",
+   "sl": 37
+  },
+  {
+   "label": "Jambalaya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1364509",
+   "sl": 38
+  },
+  {
+   "label": "Poutine",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q396184",
+   "sl": 43
+  },
+  {
+   "label": "Laksa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q934095",
+   "sl": 39
+  },
+  {
+   "label": "Nasi Goreng",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q510666",
+   "sl": 49
+  },
+  {
+   "label": "Nasi Lemak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1420553",
+   "sl": 40
+  },
+  {
+   "label": "Satay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q209253",
+   "sl": 47
+  },
+  {
+   "label": "Rendang",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1520293",
+   "sl": 43
+  },
+  {
+   "label": "Gazpacho",
+   "aliases": [
+    "Gaspaço"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q202677",
+   "sl": 68
+  },
+  {
+   "label": "Tapas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q220964",
+   "sl": 45
+  },
+  {
+   "label": "Tortilla de patatas",
+   "aliases": [
+    "İspanyol omleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q281751",
+   "sl": 46
+  },
+  {
+   "label": "Ossobuco",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1057256",
+   "sl": 39
+  },
+  {
+   "label": "Arancini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q268857",
+   "sl": 41
+  },
+  {
+   "label": "Calzone",
+   "aliases": [
+    "Kalzone"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1815560",
+   "sl": 44
+  },
+  {
+   "label": "Bruschetta",
+   "aliases": [
+    "Brusketa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q614448",
+   "sl": 45
+  },
+  {
+   "label": "Carpaccio",
+   "aliases": [
+    "Karpaçyo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q840392",
+   "sl": 45
+  },
+  {
+   "label": "Polenta",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131607",
+   "sl": 64
+  },
+  {
+   "label": "Pierogi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q697800",
+   "sl": 49
+  },
+  {
+   "label": "İsveç köftesi",
+   "aliases": [
+    "Köttbullar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1501015",
+   "sl": 22
+  },
+  {
+   "label": "Gravlax",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q252630",
+   "sl": 34
+  },
+  {
+   "label": "Spanakopita",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1190165",
+   "sl": 27
+  },
+  {
+   "label": "Souvlaki",
+   "aliases": [
+    "Suvlaki"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q240923",
+   "sl": 44
+  },
+  {
+   "label": "Jollof pilavı",
+   "aliases": [
+    "Jollof rice"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q816663",
+   "sl": 36
+  },
+  {
+   "label": "Bobotie",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q888832",
+   "sl": 29
+  },
+  {
+   "label": "Mansaf",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3273642",
+   "sl": 30
+  },
+  {
+   "label": "Kabsa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1720857",
+   "sl": 42
+  },
+  {
+   "label": "Özbek pilavı",
+   "aliases": [
+    "Plov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q137168442",
+   "sl": 2
+  },
+  {
+   "label": "Cevapi",
+   "aliases": [
+    "Ćevapi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q945096",
+   "sl": 44
+  }
+ ]
+}

@@ -1,0 +1,1709 @@
+{
+ "pool": "yonetmen",
+ "mode": "a",
+ "expect": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Charlie Chaplin",
+   "aliases": [
+    "Sác-li Sa-plin",
+    "Sac-lô",
+    "Şarlo",
+    "Tsarl Spenser Tsaplin",
+    "Zhuobielin"
+   ],
+   "year": null,
+   "src": "Q882",
+   "sl": 265,
+   "approx": false
+  },
+  {
+   "label": "Walt Disney",
+   "aliases": [],
+   "year": null,
+   "src": "Q8704",
+   "sl": 219,
+   "approx": false
+  },
+  {
+   "label": "Alfred Hitchcock",
+   "aliases": [],
+   "year": null,
+   "src": "Q7374",
+   "sl": 190,
+   "approx": false
+  },
+  {
+   "label": "Andy Warhol",
+   "aliases": [],
+   "year": null,
+   "src": "Q5603",
+   "sl": 181,
+   "approx": false
+  },
+  {
+   "label": "Akira Kurosava",
+   "aliases": [
+    "Akira Kurosawa"
+   ],
+   "year": null,
+   "src": "Q8006",
+   "sl": 178,
+   "approx": false
+  },
+  {
+   "label": "Steven Spielberg",
+   "aliases": [],
+   "year": null,
+   "src": "Q8877",
+   "sl": 172,
+   "approx": false
+  },
+  {
+   "label": "Ingmar Bergman",
+   "aliases": [],
+   "year": null,
+   "src": "Q7546",
+   "sl": 166,
+   "approx": false
+  },
+  {
+   "label": "Federico Fellini",
+   "aliases": [
+    "Fellini"
+   ],
+   "year": null,
+   "src": "Q7371",
+   "sl": 164,
+   "approx": false
+  },
+  {
+   "label": "Jackie Chan",
+   "aliases": [
+    "Pao Pao"
+   ],
+   "year": null,
+   "src": "Q36970",
+   "sl": 163,
+   "approx": false
+  },
+  {
+   "label": "Stanley Kubrick",
+   "aliases": [],
+   "year": null,
+   "src": "Q2001",
+   "sl": 161,
+   "approx": false
+  },
+  {
+   "label": "Woody Allen",
+   "aliases": [],
+   "year": null,
+   "src": "Q25089",
+   "sl": 158,
+   "approx": false
+  },
+  {
+   "label": "Sergey Ayzenştayn",
+   "aliases": [
+    "Sergey Eisenstein",
+    "Sergei Eisenstein"
+   ],
+   "year": null,
+   "src": "Q8003",
+   "sl": 149,
+   "approx": false
+  },
+  {
+   "label": "Satyajit Ray",
+   "aliases": [],
+   "year": null,
+   "src": "Q8873",
+   "sl": 145,
+   "approx": false
+  },
+  {
+   "label": "Clint Eastwood",
+   "aliases": [
+    "Clinton Eastwood Jr."
+   ],
+   "year": null,
+   "src": "Q43203",
+   "sl": 137,
+   "approx": false
+  },
+  {
+   "label": "George Lucas",
+   "aliases": [],
+   "year": null,
+   "src": "Q38222",
+   "sl": 134,
+   "approx": false
+  },
+  {
+   "label": "George Clooney",
+   "aliases": [
+    "George Timothy Clooney"
+   ],
+   "year": null,
+   "src": "Q23844",
+   "sl": 128,
+   "approx": false
+  },
+  {
+   "label": "Sylvester Stallone",
+   "aliases": [
+    "Sylvester Gardenzio Stallone"
+   ],
+   "year": null,
+   "src": "Q40026",
+   "sl": 126,
+   "approx": false
+  },
+  {
+   "label": "Quentin Tarantino",
+   "aliases": [],
+   "year": null,
+   "src": "Q3772",
+   "sl": 124,
+   "approx": false
+  },
+  {
+   "label": "Jean Cocteau",
+   "aliases": [],
+   "year": null,
+   "src": "Q83158",
+   "sl": 122,
+   "approx": false
+  },
+  {
+   "label": "James Cameron",
+   "aliases": [],
+   "year": null,
+   "src": "Q42574",
+   "sl": 120,
+   "approx": false
+  },
+  {
+   "label": "Orson Welles",
+   "aliases": [],
+   "year": null,
+   "src": "Q24829",
+   "sl": 114,
+   "approx": false
+  },
+  {
+   "label": "Martin Scorsese",
+   "aliases": [],
+   "year": null,
+   "src": "Q41148",
+   "sl": 114,
+   "approx": false
+  },
+  {
+   "label": "Roman Polanski",
+   "aliases": [],
+   "year": null,
+   "src": "Q51552",
+   "sl": 111,
+   "approx": false
+  },
+  {
+   "label": "David Lynch",
+   "aliases": [],
+   "year": null,
+   "src": "Q2071",
+   "sl": 106,
+   "approx": false
+  },
+  {
+   "label": "Francis Ford Coppola",
+   "aliases": [],
+   "year": null,
+   "src": "Q56094",
+   "sl": 103,
+   "approx": false
+  },
+  {
+   "label": "Sidney Poitier",
+   "aliases": [
+    "Sir Sidney Poitier"
+   ],
+   "year": null,
+   "src": "Q104049",
+   "sl": 101,
+   "approx": false
+  },
+  {
+   "label": "Peter Jackson",
+   "aliases": [
+    "Yüzük Kardeşliği",
+    "Kralın Dönüşü",
+    "İki Kule"
+   ],
+   "year": null,
+   "src": "Q4465",
+   "sl": 101,
+   "approx": false
+  },
+  {
+   "label": "Buster Keaton",
+   "aliases": [],
+   "year": null,
+   "src": "Q103949",
+   "sl": 100,
+   "approx": false
+  },
+  {
+   "label": "Sean Penn",
+   "aliases": [],
+   "year": null,
+   "src": "Q44221",
+   "sl": 100,
+   "approx": false
+  },
+  {
+   "label": "Andrey Tarkovski",
+   "aliases": [
+    "Andreï Tarkovski",
+    "Andrei Tarkovsky"
+   ],
+   "year": null,
+   "src": "Q853",
+   "sl": 100,
+   "approx": false
+  },
+  {
+   "label": "Jean-Luc Godard",
+   "aliases": [],
+   "year": null,
+   "src": "Q53001",
+   "sl": 99,
+   "approx": false
+  },
+  {
+   "label": "François Truffaut",
+   "aliases": [],
+   "year": null,
+   "src": "Q53002",
+   "sl": 98,
+   "approx": false
+  },
+  {
+   "label": "Robert Redford",
+   "aliases": [],
+   "year": null,
+   "src": "Q59215",
+   "sl": 98,
+   "approx": false
+  },
+  {
+   "label": "Pier Paolo Pasolini",
+   "aliases": [
+    "Pasolini",
+    "Pierpaolo Pasolini"
+   ],
+   "year": null,
+   "src": "Q25120",
+   "sl": 96,
+   "approx": false
+  },
+  {
+   "label": "Pedro Almodóvar",
+   "aliases": [],
+   "year": null,
+   "src": "Q55171",
+   "sl": 96,
+   "approx": false
+  },
+  {
+   "label": "Tim Burton",
+   "aliases": [],
+   "year": null,
+   "src": "Q56008",
+   "sl": 96,
+   "approx": false
+  },
+  {
+   "label": "Luis Buñuel",
+   "aliases": [],
+   "year": null,
+   "src": "Q51545",
+   "sl": 95,
+   "approx": false
+  },
+  {
+   "label": "Ridley Scott",
+   "aliases": [],
+   "year": null,
+   "src": "Q56005",
+   "sl": 95,
+   "approx": false
+  },
+  {
+   "label": "Leni Riefenstahl",
+   "aliases": [],
+   "year": null,
+   "src": "Q55415",
+   "sl": 94,
+   "approx": false
+  },
+  {
+   "label": "Carl Reiner",
+   "aliases": [],
+   "year": null,
+   "src": "Q287793",
+   "sl": 91,
+   "approx": false
+  },
+  {
+   "label": "John Ford",
+   "aliases": [],
+   "year": null,
+   "src": "Q51114",
+   "sl": 90,
+   "approx": false
+  },
+  {
+   "label": "Sergio Leone",
+   "aliases": [
+    "Bob Robertson"
+   ],
+   "year": null,
+   "src": "Q164562",
+   "sl": 89,
+   "approx": false
+  },
+  {
+   "label": "Peter Ustinov",
+   "aliases": [
+    "Peter Alexander Ustinov"
+   ],
+   "year": null,
+   "src": "Q55796",
+   "sl": 89,
+   "approx": false
+  },
+  {
+   "label": "Roberto Benigni",
+   "aliases": [
+    "Roberto Remigio Benigni"
+   ],
+   "year": null,
+   "src": "Q23301",
+   "sl": 88,
+   "approx": false
+  },
+  {
+   "label": "Danny DeVito",
+   "aliases": [],
+   "year": null,
+   "src": "Q26806",
+   "sl": 88,
+   "approx": false
+  },
+  {
+   "label": "Miloš Forman",
+   "aliases": [],
+   "year": null,
+   "src": "Q51525",
+   "sl": 88,
+   "approx": false
+  },
+  {
+   "label": "Bernardo Bertolucci",
+   "aliases": [],
+   "year": null,
+   "src": "Q53009",
+   "sl": 88,
+   "approx": false
+  },
+  {
+   "label": "Oliver Stone",
+   "aliases": [
+    "Oliver W. Stone",
+    "William Oliver Stone"
+   ],
+   "year": null,
+   "src": "Q179497",
+   "sl": 87,
+   "approx": false
+  },
+  {
+   "label": "Gene Kelly",
+   "aliases": [],
+   "year": null,
+   "src": "Q73089",
+   "sl": 87,
+   "approx": false
+  },
+  {
+   "label": "Ben Stiller",
+   "aliases": [],
+   "year": null,
+   "src": "Q47100",
+   "sl": 87,
+   "approx": false
+  },
+  {
+   "label": "Jerry Lewis",
+   "aliases": [],
+   "year": null,
+   "src": "Q294927",
+   "sl": 86,
+   "approx": false
+  },
+  {
+   "label": "Frank Capra",
+   "aliases": [
+    "Francesco Capra",
+    "Francesco Rosario Capra",
+    "Frank Robert Capra",
+    "Frank Russell Capra"
+   ],
+   "year": null,
+   "src": "Q51492",
+   "sl": 85,
+   "approx": false
+  },
+  {
+   "label": "Ang Lee",
+   "aliases": [
+    "Li An"
+   ],
+   "year": null,
+   "src": "Q160726",
+   "sl": 84,
+   "approx": false
+  },
+  {
+   "label": "Lars von Trier",
+   "aliases": [],
+   "year": null,
+   "src": "Q133730",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Robert Zemeckis",
+   "aliases": [
+    "Robert Lee Zemeckis"
+   ],
+   "year": null,
+   "src": "Q187364",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "James Franco",
+   "aliases": [
+    "James Edward Franco"
+   ],
+   "year": null,
+   "src": "Q306403",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Vittorio De Sica",
+   "aliases": [],
+   "year": null,
+   "src": "Q53004",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Luc Besson",
+   "aliases": [],
+   "year": null,
+   "src": "Q484779",
+   "sl": 82,
+   "approx": false
+  },
+  {
+   "label": "Elia Kazan",
+   "aliases": [],
+   "year": null,
+   "src": "Q72717",
+   "sl": 82,
+   "approx": false
+  },
+  {
+   "label": "Emir Kusturica",
+   "aliases": [],
+   "year": null,
+   "src": "Q94882",
+   "sl": 82,
+   "approx": false
+  },
+  {
+   "label": "Terry Gilliam",
+   "aliases": [],
+   "year": null,
+   "src": "Q25078",
+   "sl": 82,
+   "approx": false
+  },
+  {
+   "label": "Billy Wilder",
+   "aliases": [],
+   "year": null,
+   "src": "Q51547",
+   "sl": 82,
+   "approx": false
+  },
+  {
+   "label": "Dennis Hopper",
+   "aliases": [],
+   "year": null,
+   "src": "Q102711",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "Marguerite Duras",
+   "aliases": [],
+   "year": null,
+   "src": "Q153248",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "D. W. Griffith",
+   "aliases": [
+    "David Griffith"
+   ],
+   "year": null,
+   "src": "Q51123",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "Michelangelo Antonioni",
+   "aliases": [],
+   "year": null,
+   "src": "Q55433",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "Steven Soderbergh",
+   "aliases": [
+    "Steven Andrew Soderbergh"
+   ],
+   "year": null,
+   "src": "Q103917",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Andrzej Wajda",
+   "aliases": [
+    "Andrzej Witold Wajda"
+   ],
+   "year": null,
+   "src": "Q106685",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Georges Méliès",
+   "aliases": [
+    "Georges Melies",
+    "Marie-Georges-Jean Méliès"
+   ],
+   "year": null,
+   "src": "Q152272",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Sydney Pollack",
+   "aliases": [],
+   "year": null,
+   "src": "Q51522",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Wim Wenders",
+   "aliases": [],
+   "year": null,
+   "src": "Q55411",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Mel Brooks",
+   "aliases": [],
+   "year": null,
+   "src": "Q104266",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Richard Attenborough",
+   "aliases": [
+    "Richard Samuel Attenborough"
+   ],
+   "year": null,
+   "src": "Q51506",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Danny Boyle",
+   "aliases": [],
+   "year": null,
+   "src": "Q134867",
+   "sl": 78,
+   "approx": false
+  },
+  {
+   "label": "Werner Herzog",
+   "aliases": [],
+   "year": null,
+   "src": "Q44131",
+   "sl": 78,
+   "approx": false
+  },
+  {
+   "label": "Raj Kapoor",
+   "aliases": [],
+   "year": null,
+   "src": "Q55407",
+   "sl": 78,
+   "approx": false
+  },
+  {
+   "label": "Guillermo del Toro",
+   "aliases": [],
+   "year": null,
+   "src": "Q219124",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Fritz Lang",
+   "aliases": [],
+   "year": null,
+   "src": "Q19504",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Michael Moore",
+   "aliases": [],
+   "year": null,
+   "src": "Q174908",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Takeshi Kitano",
+   "aliases": [],
+   "year": null,
+   "src": "Q26372",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Nikita Mihalkov",
+   "aliases": [
+    "Nikita Mikhalkov",
+    "Nikita Sergeyeviç Mihalkov"
+   ],
+   "year": null,
+   "src": "Q55207",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Garry Marshall",
+   "aliases": [
+    "Garry Kent Marshall"
+   ],
+   "year": null,
+   "src": "Q315087",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Sidney Lumet",
+   "aliases": [],
+   "year": null,
+   "src": "Q51559",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Luchino Visconti",
+   "aliases": [],
+   "year": null,
+   "src": "Q13888",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Kathryn Bigelow",
+   "aliases": [],
+   "year": null,
+   "src": "Q34816",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Abbas Kiyarüstemi",
+   "aliases": [
+    "Abbas Kiarostami"
+   ],
+   "year": null,
+   "src": "Q55210",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Alejandro González Iñárritu",
+   "aliases": [],
+   "year": null,
+   "src": "Q55215",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Rob Reiner",
+   "aliases": [],
+   "year": null,
+   "src": "Q287607",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Sacha Guitry",
+   "aliases": [],
+   "year": null,
+   "src": "Q337276",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Jean Renoir",
+   "aliases": [],
+   "year": null,
+   "src": "Q50713",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "William Wyler",
+   "aliases": [],
+   "year": null,
+   "src": "Q51495",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "David Fincher",
+   "aliases": [
+    "David Leo Fincher"
+   ],
+   "year": null,
+   "src": "Q184903",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Sofia Coppola",
+   "aliases": [],
+   "year": null,
+   "src": "Q193628",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "John Huston",
+   "aliases": [],
+   "year": null,
+   "src": "Q51575",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Roberto Rossellini",
+   "aliases": [],
+   "year": null,
+   "src": "Q53003",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Robert Altman",
+   "aliases": [],
+   "year": null,
+   "src": "Q55163",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Ron Howard",
+   "aliases": [],
+   "year": null,
+   "src": "Q103646",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Alfonso Cuarón",
+   "aliases": [],
+   "year": null,
+   "src": "Q28028",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Kenneth Branagh",
+   "aliases": [
+    "Kenneth Charles Branagh"
+   ],
+   "year": null,
+   "src": "Q55294",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "David Cronenberg",
+   "aliases": [
+    "David Paul Cronenberg"
+   ],
+   "year": null,
+   "src": "Q55422",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Nora Ephron",
+   "aliases": [],
+   "year": null,
+   "src": "Q214677",
+   "sl": 69,
+   "approx": false
+  },
+  {
+   "label": "Cecil Blount DeMille",
+   "aliases": [
+    "Cecil B. DeMille"
+   ],
+   "year": null,
+   "src": "Q72267",
+   "sl": 69,
+   "approx": false
+  },
+  {
+   "label": "Krzysztof Kieślowski",
+   "aliases": [],
+   "year": null,
+   "src": "Q55165",
+   "sl": 69,
+   "approx": false
+  },
+  {
+   "label": "Brian De Palma",
+   "aliases": [
+    "Brian DePalma"
+   ],
+   "year": null,
+   "src": "Q189526",
+   "sl": 68,
+   "approx": false
+  },
+  {
+   "label": "Michael Haneke",
+   "aliases": [],
+   "year": null,
+   "src": "Q84199",
+   "sl": 68,
+   "approx": false
+  },
+  {
+   "label": "Spike Lee",
+   "aliases": [],
+   "year": null,
+   "src": "Q51566",
+   "sl": 68,
+   "approx": false
+  },
+  {
+   "label": "Marcel Pagnol",
+   "aliases": [],
+   "year": null,
+   "src": "Q236630",
+   "sl": 67,
+   "approx": false
+  },
+  {
+   "label": "M. Night Shyamalan",
+   "aliases": [
+    "Manoj Nelliyattu Shyamalan"
+   ],
+   "year": null,
+   "src": "Q51489",
+   "sl": 67,
+   "approx": false
+  },
+  {
+   "label": "George Cukor",
+   "aliases": [
+    "George Dewey Cukor"
+   ],
+   "year": null,
+   "src": "Q56014",
+   "sl": 67,
+   "approx": false
+  },
+  {
+   "label": "Kim Ki-duk",
+   "aliases": [],
+   "year": null,
+   "src": "Q212990",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Wes Craven",
+   "aliases": [],
+   "year": null,
+   "src": "Q223992",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Bong Joon-ho",
+   "aliases": [
+    "Bong Joon Ho"
+   ],
+   "year": null,
+   "src": "Q495980",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Denis Villeneuve",
+   "aliases": [],
+   "year": null,
+   "src": "Q548823",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Jonathan Demme",
+   "aliases": [
+    "Robert Jonathan Demme"
+   ],
+   "year": null,
+   "src": "Q48987",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Jim Jarmusch",
+   "aliases": [
+    "James R. Jarmusch"
+   ],
+   "year": null,
+   "src": "Q191755",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "Alain Resnais",
+   "aliases": [],
+   "year": null,
+   "src": "Q218022",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "Agnès Varda",
+   "aliases": [
+    "Agnes Varda"
+   ],
+   "year": null,
+   "src": "Q229990",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "Penny Marshall",
+   "aliases": [
+    "Carole Penny Marshall"
+   ],
+   "year": null,
+   "src": "Q237659",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "Alberto Sordi",
+   "aliases": [],
+   "year": null,
+   "src": "Q50003",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "Guy Ritchie",
+   "aliases": [],
+   "year": null,
+   "src": "Q192990",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Joseph L. Mankiewicz",
+   "aliases": [
+    "Joseph Leo Mankiewicz"
+   ],
+   "year": null,
+   "src": "Q51583",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Giuseppe Tornatore",
+   "aliases": [],
+   "year": null,
+   "src": "Q53045",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Andrey Konçalovski",
+   "aliases": [
+    "Andreï Kontchalovski",
+    "Andrei Konchalovsky",
+    "Andrey Sergeyeviç Mihalkov-Konçalovski"
+   ],
+   "year": null,
+   "src": "Q55208",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "David Lean",
+   "aliases": [],
+   "year": null,
+   "src": "Q55260",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Michael Bay",
+   "aliases": [
+    "Michael Benjamin Bay"
+   ],
+   "year": null,
+   "src": "Q59259",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Roland Emmerich",
+   "aliases": [],
+   "year": null,
+   "src": "Q60100",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Julie Delpy",
+   "aliases": [],
+   "year": null,
+   "src": "Q110462",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Sam Mendes",
+   "aliases": [],
+   "year": null,
+   "src": "Q223233",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Sam Raimi",
+   "aliases": [
+    "Samuel Marshall Raimi"
+   ],
+   "year": null,
+   "src": "Q275402",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Donnie Yen",
+   "aliases": [
+    "Donnie Yen Ji-dan"
+   ],
+   "year": null,
+   "src": "Q311723",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Asgar Ferhadi",
+   "aliases": [
+    "Asghar Farhadi",
+    "Asghar farhadi"
+   ],
+   "year": null,
+   "src": "Q334242",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Cafer Penahi",
+   "aliases": [
+    "Jafar Panahi",
+    "Cafer Panahi"
+   ],
+   "year": null,
+   "src": "Q31637",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Wes Anderson",
+   "aliases": [],
+   "year": null,
+   "src": "Q223687",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Alan Parker",
+   "aliases": [
+    "Alan William Parker"
+   ],
+   "year": null,
+   "src": "Q271284",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Jon Favreau",
+   "aliases": [],
+   "year": null,
+   "src": "Q295964",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Leonid Gayday",
+   "aliases": [
+    "Leonid Gaidai"
+   ],
+   "year": null,
+   "src": "Q312480",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Rainer Werner Fassbinder",
+   "aliases": [],
+   "year": null,
+   "src": "Q44426",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Jean-Jacques Annaud",
+   "aliases": [],
+   "year": null,
+   "src": "Q154490",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Darren Aronofsky",
+   "aliases": [],
+   "year": null,
+   "src": "Q192762",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Carl Theodor Dreyer",
+   "aliases": [],
+   "year": null,
+   "src": "Q51127",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Mike Nichols",
+   "aliases": [],
+   "year": null,
+   "src": "Q51537",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Sergey Bondarçuk",
+   "aliases": [
+    "Sergei Bondarchuk"
+   ],
+   "year": null,
+   "src": "Q55190",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Robert Bresson",
+   "aliases": [],
+   "year": null,
+   "src": "Q55391",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Paul Verhoeven",
+   "aliases": [],
+   "year": null,
+   "src": "Q129079",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Chris Columbus",
+   "aliases": [],
+   "year": null,
+   "src": "Q75079",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Michel Hazanavicius",
+   "aliases": [],
+   "year": null,
+   "src": "Q28556",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Ernst Lubitsch",
+   "aliases": [],
+   "year": null,
+   "src": "Q51562",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "James Wan",
+   "aliases": [],
+   "year": null,
+   "src": "Q108047434",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Zack Snyder",
+   "aliases": [],
+   "year": null,
+   "src": "Q139890",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Terrence Malick",
+   "aliases": [
+    "David Whitney",
+    "Terrence Frederick Malick",
+    "Terry Malick"
+   ],
+   "year": null,
+   "src": "Q215478",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Jean-Pierre Jeunet",
+   "aliases": [
+    "Jean-Pierre Jenuet"
+   ],
+   "year": null,
+   "src": "Q217324",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Alejandro Jodorowsky",
+   "aliases": [],
+   "year": null,
+   "src": "Q263730",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Aki Kaurismäki",
+   "aliases": [
+    "Aki Kaurismaki",
+    "Aki Olavi Kaurismaki",
+    "Aki Olavi Kaurismäki"
+   ],
+   "year": null,
+   "src": "Q276186",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Sergey Paracanov",
+   "aliases": [
+    "Sergei Parajanov",
+    "Sergei Paracanov"
+   ],
+   "year": null,
+   "src": "Q311311",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "John Carpenter",
+   "aliases": [],
+   "year": null,
+   "src": "Q95008",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Gus Van Sant",
+   "aliases": [],
+   "year": null,
+   "src": "Q25186",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Robert Rodriguez",
+   "aliases": [
+    "Robert Anthony Rodriguez",
+    "Robert Anthony Rodríguez",
+    "Robert rodriguez",
+    "Robert Rodríguez"
+   ],
+   "year": null,
+   "src": "Q47284",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Franco Zeffirelli",
+   "aliases": [
+    "Gianfranco Corsi",
+    "Gianfranco Corsi Zeffirelli"
+   ],
+   "year": null,
+   "src": "Q53040",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Claude Chabrol",
+   "aliases": [],
+   "year": null,
+   "src": "Q55375",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Jim Henson",
+   "aliases": [],
+   "year": null,
+   "src": "Q191037",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Jane Campion",
+   "aliases": [],
+   "year": null,
+   "src": "Q230448",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "John Turturro",
+   "aliases": [
+    "John Michael Turturro"
+   ],
+   "year": null,
+   "src": "Q244234",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Carlos Saura",
+   "aliases": [],
+   "year": null,
+   "src": "Q295855",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Paul Thomas Anderson",
+   "aliases": [],
+   "year": null,
+   "src": "Q25132",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "George A. Romero",
+   "aliases": [],
+   "year": null,
+   "src": "Q51511",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Dziga Vertov",
+   "aliases": [],
+   "year": null,
+   "src": "Q55193",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Aleksandr Dovjenko",
+   "aliases": [
+    "Oleksandr Dovzhenko",
+    "Alexander Dovzhenko"
+   ],
+   "year": null,
+   "src": "Q55198",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Fred Zinnemann",
+   "aliases": [],
+   "year": null,
+   "src": "Q55420",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Robert Wise",
+   "aliases": [
+    "Robert Earl Wise"
+   ],
+   "year": null,
+   "src": "Q59821",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Mélanie Laurent",
+   "aliases": [],
+   "year": null,
+   "src": "Q234581",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Claude Lelouch",
+   "aliases": [],
+   "year": null,
+   "src": "Q295093",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Roger Vadim",
+   "aliases": [],
+   "year": null,
+   "src": "Q383420",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Kevin Smith",
+   "aliases": [],
+   "year": null,
+   "src": "Q489831",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Yasujirō Ozu",
+   "aliases": [],
+   "year": null,
+   "src": "Q55402",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Zhang Yimou",
+   "aliases": [],
+   "year": null,
+   "src": "Q55430",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Wong Kar-wai",
+   "aliases": [
+    "Wong Kar Wai"
+   ],
+   "year": null,
+   "src": "Q55431",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Wolfgang Petersen",
+   "aliases": [],
+   "year": null,
+   "src": "Q65321",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Ida Lupino",
+   "aliases": [],
+   "year": null,
+   "src": "Q148669",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Anthony Minghella",
+   "aliases": [],
+   "year": null,
+   "src": "Q188726",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Theo van Gogh",
+   "aliases": [],
+   "year": null,
+   "src": "Q205456",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Alain Robbe-Grillet",
+   "aliases": [
+    "Grillet"
+   ],
+   "year": null,
+   "src": "Q216266",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Xavier Dolan",
+   "aliases": [
+    "Xavier Dolan-Tadros"
+   ],
+   "year": null,
+   "src": "Q551861",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Sam Peckinpah",
+   "aliases": [],
+   "year": null,
+   "src": "Q51461",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Howard Hawks",
+   "aliases": [],
+   "year": null,
+   "src": "Q51581",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Ken Loach",
+   "aliases": [],
+   "year": null,
+   "src": "Q55238",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Blake Edwards",
+   "aliases": [],
+   "year": null,
+   "src": "Q56093",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Victor Fleming",
+   "aliases": [],
+   "year": null,
+   "src": "Q62503",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Tony Scott",
+   "aliases": [],
+   "year": null,
+   "src": "Q193648",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "William Hanna",
+   "aliases": [],
+   "year": null,
+   "src": "Q263324",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Frank Oz",
+   "aliases": [],
+   "year": null,
+   "src": "Q311319",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Giorgi Danelia",
+   "aliases": [
+    "Georgiy Daneliya"
+   ],
+   "year": null,
+   "src": "Q380252",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Kira Muratova",
+   "aliases": [],
+   "year": null,
+   "src": "Q435805",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Erich von Stroheim",
+   "aliases": [],
+   "year": null,
+   "src": "Q78508",
+   "sl": 55,
+   "approx": false
+  }
+ ]
+}

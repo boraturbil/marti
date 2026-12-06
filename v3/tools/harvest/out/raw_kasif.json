@@ -1,0 +1,5266 @@
+{
+ "pool": "kasif",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Charles Darwin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1035",
+   "sl": 281
+  },
+  {
+   "label": "Kristof Kolomb",
+   "aliases": [
+    "Christopher Columbus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7322",
+   "sl": 244
+  },
+  {
+   "label": "Marco Polo",
+   "aliases": [
+    "Magebeiluo",
+    "Marko Polo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6101",
+   "sl": 215
+  },
+  {
+   "label": "Yuri Gagarin",
+   "aliases": [
+    "Yuri Alekseyevich Gagarin",
+    "Yuri Alexeyevich Gagarin",
+    "Yury Alekseyevich Gagarin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7327",
+   "sl": 206
+  },
+  {
+   "label": "Ferdinand Macellan",
+   "aliases": [
+    "Ferdinand Magellan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1496",
+   "sl": 197
+  },
+  {
+   "label": "Theodore Roosevelt",
+   "aliases": [
+    "Teddy Roosevelt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q33866",
+   "sl": 196
+  },
+  {
+   "label": "Roald Amundsen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q926",
+   "sl": 191
+  },
+  {
+   "label": "James Cook",
+   "aliases": [
+    "Kaptan James Cook"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7324",
+   "sl": 186
+  },
+  {
+   "label": "Vasco da Gama",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7328",
+   "sl": 185
+  },
+  {
+   "label": "Hernan Cortes",
+   "aliases": [
+    "Hernán Cortés"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7326",
+   "sl": 173
+  },
+  {
+   "label": "İbn Battuta",
+   "aliases": [
+    "İbn-i Battuta",
+    "İbn-i Batuta"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7331",
+   "sl": 168
+  },
+  {
+   "label": "Jacques Cartier",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7321",
+   "sl": 163
+  },
+  {
+   "label": "Ulysses S. Grant",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34836",
+   "sl": 161
+  },
+  {
+   "label": "Zheng He",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7333",
+   "sl": 154
+  },
+  {
+   "label": "Alexander von Humboldt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6694",
+   "sl": 141
+  },
+  {
+   "label": "Edmund Hillary",
+   "aliases": [
+    "Edmund Percival Hillary"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q33817",
+   "sl": 135
+  },
+  {
+   "label": "Arthur C. Clarke",
+   "aliases": [
+    "Arhur C. Clarke",
+    "Arthur Charles Clarke",
+    "Arthur Clarke"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47087",
+   "sl": 128
+  },
+  {
+   "label": "Francis Drake",
+   "aliases": [
+    "Sir Francis Drake"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q36517",
+   "sl": 122
+  },
+  {
+   "label": "Peter Kropotkin",
+   "aliases": [
+    "Peter Alekseyeviç Kropotkin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5752",
+   "sl": 121
+  },
+  {
+   "label": "James Cameron",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q42574",
+   "sl": 120
+  },
+  {
+   "label": "Amerigo Vespucci",
+   "aliases": [
+    "Amérigo Vespucci",
+    "Amerigo Vespuci",
+    "Ameriko vespuçi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47674",
+   "sl": 114
+  },
+  {
+   "label": "Alfred Russel Wallace",
+   "aliases": [
+    "Alfred Russell Wallace"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q160627",
+   "sl": 107
+  },
+  {
+   "label": "Ernst Haeckel",
+   "aliases": [
+    "E.H. Haeckel",
+    "Ernest Hackel",
+    "Ernest Häckel",
+    "Ernest Haeckel",
+    "Ernst Hackel",
+    "Ernst Häckel",
+    "Ernst Haekel",
+    "Ernst Heinrich Haeckel",
+    "Ernst von Haeckel",
+    "Haeckel"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q48246",
+   "sl": 106
+  },
+  {
+   "label": "Abel Tasman",
+   "aliases": [
+    "A. Tasman",
+    "Abel tazman"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q42188",
+   "sl": 103
+  },
+  {
+   "label": "Leif Ericson",
+   "aliases": [
+    "Leif Erikson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q42838",
+   "sl": 103
+  },
+  {
+   "label": "David Livingstone",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q48373",
+   "sl": 102
+  },
+  {
+   "label": "Jacques-Yves Cousteau",
+   "aliases": [
+    "Captain custou",
+    "Kaptan kusto",
+    "Jacques Cousteau"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q83233",
+   "sl": 101
+  },
+  {
+   "label": "Cecil Rhodes",
+   "aliases": [
+    "Cecil John Rhodes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19825",
+   "sl": 96
+  },
+  {
+   "label": "Tenzing Norgay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q80732",
+   "sl": 94
+  },
+  {
+   "label": "Franciscus Xaverius",
+   "aliases": [
+    "Francis Xavier"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q163900",
+   "sl": 90
+  },
+  {
+   "label": "Thor Heyerdahl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q133622",
+   "sl": 89
+  },
+  {
+   "label": "Carl Gustaf Emil Mannerheim",
+   "aliases": [
+    "Mannerheim"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q152306",
+   "sl": 88
+  },
+  {
+   "label": "Steve Irwin",
+   "aliases": [
+    "Crocodile Hunter",
+    "Steve ırvin",
+    "Timsah Avcısı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q126513",
+   "sl": 87
+  },
+  {
+   "label": "Aleksey Leonov",
+   "aliases": [
+    "Aleksei Leonov",
+    "Leonov",
+    "Alexey Leonov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q154269",
+   "sl": 87
+  },
+  {
+   "label": "Alfred Lothar Wegener",
+   "aliases": [
+    "Alfred Wegener"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q76323",
+   "sl": 87
+  },
+  {
+   "label": "Vitus Bering",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q127641",
+   "sl": 84
+  },
+  {
+   "label": "Robert Falcon Scott",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q102527",
+   "sl": 82
+  },
+  {
+   "label": "Bartolomeu Dias",
+   "aliases": [
+    "Bartelemeu Dias",
+    "Bartelmi Diyaz",
+    "Bartholomeu Dias"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q130377",
+   "sl": 82
+  },
+  {
+   "label": "Pedro Álvares Cabral",
+   "aliases": [
+    "Pedro Alvares Cabral"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q174432",
+   "sl": 82
+  },
+  {
+   "label": "Henry Morton Stanley",
+   "aliases": [
+    "H. M. Stanley"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q171421",
+   "sl": 80
+  },
+  {
+   "label": "Willem Barentsz",
+   "aliases": [
+    "Willem Barents"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q133060",
+   "sl": 79
+  },
+  {
+   "label": "Xuan Zang",
+   "aliases": [
+    "Xuanzang",
+    "Xuán Zàng"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q42063",
+   "sl": 78
+  },
+  {
+   "label": "Ernest Shackleton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q957543",
+   "sl": 76
+  },
+  {
+   "label": "Aleksandr Kolçak",
+   "aliases": [
+    "Amiral Kolçak",
+    "Alexander Kolchak"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q185718",
+   "sl": 75
+  },
+  {
+   "label": "Samuel de Champlain",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q68529",
+   "sl": 75
+  },
+  {
+   "label": "Walter Raleigh",
+   "aliases": [
+    "Sir Walter Raleigh"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q189144",
+   "sl": 73
+  },
+  {
+   "label": "Francis Galton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q191026",
+   "sl": 73
+  },
+  {
+   "label": "Richard Francis Burton",
+   "aliases": [
+    "Richard Burton"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q125057",
+   "sl": 72
+  },
+  {
+   "label": "Nicholas Roerich",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q208993",
+   "sl": 72
+  },
+  {
+   "label": "Henry Hudson",
+   "aliases": [
+    "H. Hudson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q179167",
+   "sl": 71
+  },
+  {
+   "label": "Hernando de Soto",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q60040",
+   "sl": 71
+  },
+  {
+   "label": "Svetlana Savitskaya",
+   "aliases": [
+    "Svetlana Yevgenyevna Savitskaya"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q152318",
+   "sl": 69
+  },
+  {
+   "label": "Adelbert von Chamisso",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q154782",
+   "sl": 69
+  },
+  {
+   "label": "Afonso de Albuquerque",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q204397",
+   "sl": 69
+  },
+  {
+   "label": "Kızıl Erik",
+   "aliases": [
+    "Erik the Red"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q172345",
+   "sl": 67
+  },
+  {
+   "label": "Peter Simon Pallas",
+   "aliases": [
+    "Peter S. Pallas",
+    "Petrus Simon Pallas"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q155914",
+   "sl": 66
+  },
+  {
+   "label": "John Hurt",
+   "aliases": [
+    "John Vincent Hurt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q200405",
+   "sl": 66
+  },
+  {
+   "label": "Robert Edwin Peary",
+   "aliases": [
+    "Robert E. Peary",
+    "Robert Peary"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q186585",
+   "sl": 65
+  },
+  {
+   "label": "Juan Sebastián Elcano",
+   "aliases": [
+    "Del kano",
+    "Juan Sebastian Elcano"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q201510",
+   "sl": 65
+  },
+  {
+   "label": "Matteo Ricci",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q233340",
+   "sl": 65
+  },
+  {
+   "label": "Bear Grylls",
+   "aliases": [
+    "Edward Michael Grylls"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q485365",
+   "sl": 65
+  },
+  {
+   "label": "Evliya Çelebi",
+   "aliases": [
+    "Derviş Mehmed Zillî",
+    "Hafız Evliya Çelebi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q202308",
+   "sl": 64
+  },
+  {
+   "label": "Juan Ponce de León",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q185974",
+   "sl": 63
+  },
+  {
+   "label": "Junko Tabei",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q234491",
+   "sl": 63
+  },
+  {
+   "label": "George Curzon",
+   "aliases": [
+    "Lord Curzon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q271878",
+   "sl": 63
+  },
+  {
+   "label": "Nikolay Vavilov",
+   "aliases": [
+    "Nikolai Vavilov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q214926",
+   "sl": 62
+  },
+  {
+   "label": "Reinhold Messner",
+   "aliases": [
+    "Reinhold Andreas Messner"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q189307",
+   "sl": 61
+  },
+  {
+   "label": "Piteas",
+   "aliases": [
+    "Pytheas"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q189971",
+   "sl": 61
+  },
+  {
+   "label": "III. Harald",
+   "aliases": [
+    "Harald Hardrada",
+    "Harald Sigurdsson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q203647",
+   "sl": 61
+  },
+  {
+   "label": "John Muir",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q379580",
+   "sl": 61
+  },
+  {
+   "label": "Fabian Gottlieb von Bellingshausen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q76754",
+   "sl": 61
+  },
+  {
+   "label": "Vasco Núñez de Balboa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19080",
+   "sl": 61
+  },
+  {
+   "label": "Nikolay Przhevalsky",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q192442",
+   "sl": 60
+  },
+  {
+   "label": "George Vancouver",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q205485",
+   "sl": 59
+  },
+  {
+   "label": "Gertrude Bell",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q231360",
+   "sl": 58
+  },
+  {
+   "label": "Lavr Kornilov",
+   "aliases": [
+    "Kornilov",
+    "Kornilov Olayı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q276193",
+   "sl": 58
+  },
+  {
+   "label": "James Clark Ross",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q200564",
+   "sl": 57
+  },
+  {
+   "label": "Richard E. Byrd",
+   "aliases": [
+    "Richard Evelyn Byrd"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q210268",
+   "sl": 57
+  },
+  {
+   "label": "Richard Trevithick",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q217157",
+   "sl": 56
+  },
+  {
+   "label": "Mungo Park",
+   "aliases": [
+    "Park"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q219086",
+   "sl": 56
+  },
+  {
+   "label": "Peter Cushing",
+   "aliases": [
+    "Peter Wilton Cushing"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q309589",
+   "sl": 56
+  },
+  {
+   "label": "Carl Ritter",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29297",
+   "sl": 56
+  },
+  {
+   "label": "Karl Ernst von Baer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q57190",
+   "sl": 56
+  },
+  {
+   "label": "İbn Fadlan",
+   "aliases": [
+    "İbni Fadlan",
+    "Ahmad ibn Fadlan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q200947",
+   "sl": 55
+  },
+  {
+   "label": "George Everest",
+   "aliases": [
+    "Sör George Everest"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q217119",
+   "sl": 55
+  },
+  {
+   "label": "Ferdinand Petroviç Vrangel",
+   "aliases": [
+    "Ferdinand von Wrangel"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q135329",
+   "sl": 54
+  },
+  {
+   "label": "Joseph Dalton Hooker",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q157501",
+   "sl": 54
+  },
+  {
+   "label": "William Dampier",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q221125",
+   "sl": 54
+  },
+  {
+   "label": "Davy Crockett",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q311070",
+   "sl": 54
+  },
+  {
+   "label": "Giovanni da Verrazzano",
+   "aliases": [
+    "Giovanni da Verrazano"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q147676",
+   "sl": 53
+  },
+  {
+   "label": "Jules Dumont d'Urville",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q204735",
+   "sl": 53
+  },
+  {
+   "label": "Robert FitzRoy",
+   "aliases": [
+    "Robert fitz roy"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q213756",
+   "sl": 53
+  },
+  {
+   "label": "Faxian",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q312978",
+   "sl": 53
+  },
+  {
+   "label": "Giovanni da Pian del Carpine",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q315149",
+   "sl": 53
+  },
+  {
+   "label": "Rubrucklu William",
+   "aliases": [
+    "Willem van Rubroeck",
+    "William of Rubruck"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316083",
+   "sl": 53
+  },
+  {
+   "label": "Georg Forster",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q58062",
+   "sl": 53
+  },
+  {
+   "label": "Matthew Flinders",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q219895",
+   "sl": 52
+  },
+  {
+   "label": "John Smith",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q228024",
+   "sl": 52
+  },
+  {
+   "label": "Sacajawea",
+   "aliases": [
+    "Sacagawea"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q238960",
+   "sl": 52
+  },
+  {
+   "label": "Edward Drinker Cope",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q298933",
+   "sl": 52
+  },
+  {
+   "label": "Charles de Foucauld",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q51880",
+   "sl": 52
+  },
+  {
+   "label": "Ingólfr Arnarson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q209138",
+   "sl": 51
+  },
+  {
+   "label": "Alexandra David-Néel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q230456",
+   "sl": 51
+  },
+  {
+   "label": "Jean-François de La Pérouse",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q294478",
+   "sl": 51
+  },
+  {
+   "label": "William Baffin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q55807",
+   "sl": 51
+  },
+  {
+   "label": "Hiram Bingham III",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q237220",
+   "sl": 50
+  },
+  {
+   "label": "Antonio Pigafetta",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q310922",
+   "sl": 50
+  },
+  {
+   "label": "Nikolay Gumilyov",
+   "aliases": [
+    "Nikolai Gumilyov",
+    "Nikolay Gumilov",
+    "Nikolay Gumilev"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q311033",
+   "sl": 50
+  },
+  {
+   "label": "George Mallory",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q311604",
+   "sl": 50
+  },
+  {
+   "label": "Aurel Stein",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q313061",
+   "sl": 50
+  },
+  {
+   "label": "Sylvia Earle",
+   "aliases": [
+    "Sylvia Alice Earle",
+    "Sylvia A. Earle"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q439046",
+   "sl": 50
+  },
+  {
+   "label": "Giovanni Battista Belzoni",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q180339",
+   "sl": 49
+  },
+  {
+   "label": "Mary Wortley Montagu",
+   "aliases": [
+    "Lady Montagu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q235121",
+   "sl": 49
+  },
+  {
+   "label": "Yakut el-Hamevi",
+   "aliases": [
+    "Yaqut al-Hamawi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316364",
+   "sl": 49
+  },
+  {
+   "label": "Avvakum",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q318473",
+   "sl": 49
+  },
+  {
+   "label": "Leo Africanus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q332790",
+   "sl": 49
+  },
+  {
+   "label": "Otto Yulyeviç Şmidt",
+   "aliases": [
+    "Otto Schmidt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q167997",
+   "sl": 48
+  },
+  {
+   "label": "Pedro de Alvarado",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q210900",
+   "sl": 48
+  },
+  {
+   "label": "Diego de Almagro",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q207668",
+   "sl": 47
+  },
+  {
+   "label": "Aziz Brendan",
+   "aliases": [
+    "Brendan the Navigator"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q208961",
+   "sl": 47
+  },
+  {
+   "label": "Megasthenes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q312548",
+   "sl": 47
+  },
+  {
+   "label": "James Dwight Dana",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q315366",
+   "sl": 47
+  },
+  {
+   "label": "John Franklin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2655",
+   "sl": 47
+  },
+  {
+   "label": "Hanno",
+   "aliases": [
+    "Hanno the Navigator"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q296478",
+   "sl": 46
+  },
+  {
+   "label": "Nicholas Miklouho-Maclay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q312499",
+   "sl": 46
+  },
+  {
+   "label": "Bünyamin",
+   "aliases": [
+    "Benjamin of Tudela"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q318820",
+   "sl": 46
+  },
+  {
+   "label": "Pierre Savorgnan de Brazza",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q319834",
+   "sl": 46
+  },
+  {
+   "label": "Heinrich Harrer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q84211",
+   "sl": 46
+  },
+  {
+   "label": "John Hanning Speke",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q125084",
+   "sl": 45
+  },
+  {
+   "label": "Mihail Lazarev",
+   "aliases": [
+    "Mikhail Lazarev"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q186203",
+   "sl": 45
+  },
+  {
+   "label": "Jacob Roggeveen",
+   "aliases": [
+    "Jakob Roggeveen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q243375",
+   "sl": 45
+  },
+  {
+   "label": "René-Robert Cavelier de La Salle",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q298156",
+   "sl": 45
+  },
+  {
+   "label": "Diogo Cão",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q313060",
+   "sl": 45
+  },
+  {
+   "label": "Miguel López de Legazpi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q318500",
+   "sl": 45
+  },
+  {
+   "label": "Tibor Sekelj",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q10716",
+   "sl": 45
+  },
+  {
+   "label": "Francis Beaufort",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21186",
+   "sl": 45
+  },
+  {
+   "label": "Auguste Piccard",
+   "aliases": [
+    "Augustus Antoine Piccard",
+    "Augustus Piccard"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q210719",
+   "sl": 44
+  },
+  {
+   "label": "Christopher Eccleston",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q312380",
+   "sl": 44
+  },
+  {
+   "label": "Meriwether Lewis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q313492",
+   "sl": 44
+  },
+  {
+   "label": "Thomas Harriot",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q315402",
+   "sl": 44
+  },
+  {
+   "label": "Semyon Dezhnyov",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q333210",
+   "sl": 44
+  },
+  {
+   "label": "Ferdinand von Richthofen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q76791",
+   "sl": 44
+  },
+  {
+   "label": "Juan Rodríguez Cabrillo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q182491",
+   "sl": 43
+  },
+  {
+   "label": "Francisco Vásquez de Coronado",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q271974",
+   "sl": 43
+  },
+  {
+   "label": "Jan van Riebeeck",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q294769",
+   "sl": 43
+  },
+  {
+   "label": "Hans Sloane",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q310326",
+   "sl": 43
+  },
+  {
+   "label": "Francisco de Almeida",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q337066",
+   "sl": 43
+  },
+  {
+   "label": "Alcide Dessalines d'Orbigny",
+   "aliases": [
+    "Alcide d'Orbigny"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q344661",
+   "sl": 43
+  },
+  {
+   "label": "Jeanne Barret",
+   "aliases": [
+    "Jeanne Baret"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q437168",
+   "sl": 43
+  },
+  {
+   "label": "Christian Gottfried Ehrenberg",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q76549",
+   "sl": 43
+  },
+  {
+   "label": "Johann Ludwig Burckhardt",
+   "aliases": [
+    "John Lewis Burckhardt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39691",
+   "sl": 43
+  },
+  {
+   "label": "Adam Johann von Krusenstern",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q160888",
+   "sl": 42
+  },
+  {
+   "label": "Mary Kingsley",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q235525",
+   "sl": 42
+  },
+  {
+   "label": "Hasekura Tsunenaga",
+   "aliases": [
+    "Felipe Francisco Hasekura",
+    "Hasekura",
+    "Hasekura Rokuemon Tsunenaga"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q244764",
+   "sl": 42
+  },
+  {
+   "label": "Robert Joseph Flaherty",
+   "aliases": [
+    "Robert J. Flaherty"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q263148",
+   "sl": 42
+  },
+  {
+   "label": "Hans Egede",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q281763",
+   "sl": 42
+  },
+  {
+   "label": "Christopher Johnson McCandless",
+   "aliases": [
+    "Christopher mccandless"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q312005",
+   "sl": 42
+  },
+  {
+   "label": "Knud Rasmussen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q312769",
+   "sl": 42
+  },
+  {
+   "label": "Daniel Boone",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q316661",
+   "sl": 42
+  },
+  {
+   "label": "Cosmas Indicopleustes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q355633",
+   "sl": 42
+  },
+  {
+   "label": "Henry Walter Bates",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q370308",
+   "sl": 42
+  },
+  {
+   "label": "Douglas Mawson",
+   "aliases": [
+    "Sir Douglas Mawson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q434281",
+   "sl": 42
+  },
+  {
+   "label": "Alexander Cunningham",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q455430",
+   "sl": 42
+  },
+  {
+   "label": "Walton Goggins",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q516690",
+   "sl": 42
+  },
+  {
+   "label": "Martin Frobisher",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q80288",
+   "sl": 42
+  },
+  {
+   "label": "Heinrich Barth",
+   "aliases": [
+    "Johann Heinrich Barth"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q60141",
+   "sl": 42
+  },
+  {
+   "label": "Zhang Qian",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q197276",
+   "sl": 41
+  },
+  {
+   "label": "Álvar Núñez Cabeza de Vaca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q250763",
+   "sl": 41
+  },
+  {
+   "label": "Isabella Bird",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q288210",
+   "sl": 41
+  },
+  {
+   "label": "Vladimir Arsenyev",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q318470",
+   "sl": 41
+  },
+  {
+   "label": "Richard E. Grant",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q380856",
+   "sl": 41
+  },
+  {
+   "label": "Nikolaus Joseph von Jacquin",
+   "aliases": [
+    "Jacq.",
+    "Nicolás Joseph Jacquin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q84497",
+   "sl": 41
+  },
+  {
+   "label": "Afanasiy Nikitin",
+   "aliases": [
+    "Afanasy Nikitin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q48624",
+   "sl": 41
+  },
+  {
+   "label": "Alexandre Yersin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q123920",
+   "sl": 40
+  },
+  {
+   "label": "Johann Reinhold Forster",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q213570",
+   "sl": 40
+  },
+  {
+   "label": "Alonso de Ojeda",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q313369",
+   "sl": 40
+  },
+  {
+   "label": "Jacques Piccard",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q315231",
+   "sl": 40
+  },
+  {
+   "label": "Yelena Serova",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3492123",
+   "sl": 40
+  },
+  {
+   "label": "Vladimir Obruçev",
+   "aliases": [
+    "Vladimir A. Obruchev"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q359568",
+   "sl": 40
+  },
+  {
+   "label": "William Hartnell",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q361996",
+   "sl": 40
+  },
+  {
+   "label": "Pierre Bouguer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11065",
+   "sl": 40
+  },
+  {
+   "label": "Martin Behaim",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q44838",
+   "sl": 40
+  },
+  {
+   "label": "Johann Georg Gmelin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q58068",
+   "sl": 40
+  },
+  {
+   "label": "John C. Frémont",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q169011",
+   "sl": 39
+  },
+  {
+   "label": "Willem Janszoon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q174085",
+   "sl": 39
+  },
+  {
+   "label": "Bernal Díaz del Castillo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q315795",
+   "sl": 39
+  },
+  {
+   "label": "Stepan Makarov",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q315847",
+   "sl": 39
+  },
+  {
+   "label": "Michel Adanson",
+   "aliases": [
+    "Adans."
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q315861",
+   "sl": 39
+  },
+  {
+   "label": "René Primevère Lesson",
+   "aliases": [
+    "René Lesson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q318217",
+   "sl": 39
+  },
+  {
+   "label": "Vasili Dokuçayev",
+   "aliases": [
+    "Vasili Dokuchayev"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q319386",
+   "sl": 39
+  },
+  {
+   "label": "Alexander Mackenzie",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q319657",
+   "sl": 39
+  },
+  {
+   "label": "Nearchos",
+   "aliases": [
+    "Nearchus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q320132",
+   "sl": 39
+  },
+  {
+   "label": "John Wesley Powell",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q348325",
+   "sl": 39
+  },
+  {
+   "label": "Constantine Samuel Rafinesque",
+   "aliases": [
+    "Raf."
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q364857",
+   "sl": 39
+  },
+  {
+   "label": "Percy Fawcett",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q370705",
+   "sl": 39
+  },
+  {
+   "label": "Aimé Bonpland",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q405702",
+   "sl": 39
+  },
+  {
+   "label": "Jessica Meir",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4795114",
+   "sl": 39
+  },
+  {
+   "label": "Charles Marie de La Condamine",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q26681",
+   "sl": 39
+  },
+  {
+   "label": "Shintarō Ishihara",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38849",
+   "sl": 39
+  },
+  {
+   "label": "Vasili Radlov",
+   "aliases": [
+    "Vasily Radlov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q302970",
+   "sl": 38
+  },
+  {
+   "label": "John Davis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q311652",
+   "sl": 38
+  },
+  {
+   "label": "Steve Fossett",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q311786",
+   "sl": 38
+  },
+  {
+   "label": "Edward Whymper",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q319974",
+   "sl": 38
+  },
+  {
+   "label": "Vasili Nikitiç Tatişçev",
+   "aliases": [
+    "Vasily Tatishchev"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q333232",
+   "sl": 38
+  },
+  {
+   "label": "Kit Carson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q379673",
+   "sl": 38
+  },
+  {
+   "label": "Carl Peter Thunberg",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q39658",
+   "sl": 38
+  },
+  {
+   "label": "Georg Wilhelm Steller",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q57222",
+   "sl": 38
+  },
+  {
+   "label": "Eduard Rüppell",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q60542",
+   "sl": 38
+  },
+  {
+   "label": "William Adams",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q313866",
+   "sl": 37
+  },
+  {
+   "label": "Pyotr Semyonov-Tyan-Shansky",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q326010",
+   "sl": 37
+  },
+  {
+   "label": "James Bruce",
+   "aliases": [
+    "Kinnairdli James Bruce"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q348489",
+   "sl": 37
+  },
+  {
+   "label": "Adolf Bastian",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q58793",
+   "sl": 37
+  },
+  {
+   "label": "Otto Wilhelm Hermann von Abich",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q62860",
+   "sl": 37
+  },
+  {
+   "label": "Charles Wilkes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q119329",
+   "sl": 36
+  },
+  {
+   "label": "Thorfinn Karlsefni",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q137732",
+   "sl": 36
+  },
+  {
+   "label": "Jean-Baptiste Tavernier",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q145030",
+   "sl": 36
+  },
+  {
+   "label": "II. Tomislav",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q169902",
+   "sl": 36
+  },
+  {
+   "label": "Vicente Yáñez Pinzón",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q312765",
+   "sl": 36
+  },
+  {
+   "label": "Prens Luigi Amedeo, Abruzzi Dükü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q320618",
+   "sl": 36
+  },
+  {
+   "label": "Sándor Kőrösi Csoma",
+   "aliases": [
+    "Sandor Korösi Csoma"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q355291",
+   "sl": 36
+  },
+  {
+   "label": "William Clark",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q355348",
+   "sl": 36
+  },
+  {
+   "label": "Jon Krakauer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q368337",
+   "sl": 36
+  },
+  {
+   "label": "Nikolay Severtzov",
+   "aliases": [
+    "Nikolai Severtzov",
+    "Nikolay Alekseyeviç Severtsov",
+    "Nikolay Alekseyeviç Severtzov",
+    "Nikolay Severtsov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q461129",
+   "sl": 36
+  },
+  {
+   "label": "Jon Pertwee",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q467601",
+   "sl": 36
+  },
+  {
+   "label": "Carl Friedrich Philipp von Martius",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q77131",
+   "sl": 36
+  },
+  {
+   "label": "Lev Berg",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q44704",
+   "sl": 36
+  },
+  {
+   "label": "Carsten Niebuhr",
+   "aliases": [
+    "Niebuhr"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q57420",
+   "sl": 36
+  },
+  {
+   "label": "Roy Chapman Andrews",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q266266",
+   "sl": 35
+  },
+  {
+   "label": "Isabelle Eberhardt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q271903",
+   "sl": 35
+  },
+  {
+   "label": "Juan Díaz de Solís",
+   "aliases": [
+    "Diaz de Solis",
+    "Díaz de Solís"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q312741",
+   "sl": 35
+  },
+  {
+   "label": "Álvaro de Mendaña de Neira",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q313273",
+   "sl": 35
+  },
+  {
+   "label": "Willem Schouten",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q316391",
+   "sl": 35
+  },
+  {
+   "label": "Francis Younghusband",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q353816",
+   "sl": 35
+  },
+  {
+   "label": "Ban Chao",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q366132",
+   "sl": 35
+  },
+  {
+   "label": "Paul Pelliot",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q368821",
+   "sl": 35
+  },
+  {
+   "label": "Pordenoneli Odorico",
+   "aliases": [
+    "Odoric of Pordenone"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q379733",
+   "sl": 35
+  },
+  {
+   "label": "Jean-Baptiste Charles Bouvet de Lozier",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q381005",
+   "sl": 35
+  },
+  {
+   "label": "Nikita Biçurin",
+   "aliases": [
+    "Hyacinth"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q381482",
+   "sl": 35
+  },
+  {
+   "label": "Samuel Wallis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q433993",
+   "sl": 35
+  },
+  {
+   "label": "Alexander von Middendorff",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q461620",
+   "sl": 35
+  },
+  {
+   "label": "Joel Asaph Allen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q502994",
+   "sl": 35
+  },
+  {
+   "label": "Alexander von Bunge",
+   "aliases": [
+    "Alexander Bunge"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q65899",
+   "sl": 35
+  },
+  {
+   "label": "Philipp Franz von Siebold",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q77140",
+   "sl": 35
+  },
+  {
+   "label": "Ida Laura Pfeiffer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q78873",
+   "sl": 35
+  },
+  {
+   "label": "Tristão da Cunha",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q81116",
+   "sl": 35
+  },
+  {
+   "label": "Johann Baptist von Spix",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q15572",
+   "sl": 35
+  },
+  {
+   "label": "Engelbert Kaempfer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q58042",
+   "sl": 35
+  },
+  {
+   "label": "Hinrich Lichtenstein",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q60866",
+   "sl": 35
+  },
+  {
+   "label": "Ferdynand Antoni Ossendowski",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1392335",
+   "sl": 34
+  },
+  {
+   "label": "Túpac Inca",
+   "aliases": [
+    "İnka Tupak Yupankui",
+    "Tupac Inca",
+    "Tupac Inca Yupanqui",
+    "Túpac Inca Yupanqui",
+    "Tupac Yupanqui",
+    "Túpac Yupanqui"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q311415",
+   "sl": 34
+  },
+  {
+   "label": "Frederick Cook",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q350190",
+   "sl": 34
+  },
+  {
+   "label": "Antoine d'Abbadie d'Arrast",
+   "aliases": [
+    "Antoine Thomson d'Abbadie"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q370987",
+   "sl": 34
+  },
+  {
+   "label": "William Speirs Bruce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q403186",
+   "sl": 34
+  },
+  {
+   "label": "Friedrich Benjamin von Lütke",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q435766",
+   "sl": 34
+  },
+  {
+   "label": "John Ross",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q456083",
+   "sl": 34
+  },
+  {
+   "label": "Jean-Baptiste Charcot",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q463531",
+   "sl": 34
+  },
+  {
+   "label": "Volney",
+   "aliases": [
+    "Constantin-François Chassebœuf"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q466093",
+   "sl": 34
+  },
+  {
+   "label": "Ármin Vámbéry",
+   "aliases": [
+    "Armin Vambery",
+    "Arminius Vámbéry",
+    "Hermann Vambery"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q557360",
+   "sl": 34
+  },
+  {
+   "label": "Joseph von Hammer-Purgstall",
+   "aliases": [
+    "J.Hammer",
+    "Joseph Hammer",
+    "Joseph Von Hammer"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q89546",
+   "sl": 34
+  },
+  {
+   "label": "Otto von Kotzebue",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q58828",
+   "sl": 34
+  },
+  {
+   "label": "Grigoriy Potanin",
+   "aliases": [
+    "Grigori Potanin",
+    "Grigorij Nikolaevič Potanin",
+    "Grigory Potanin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1377569",
+   "sl": 33
+  },
+  {
+   "label": "İbn Rüste",
+   "aliases": [
+    "Ahmed bin Rüste",
+    "Ahmad ibn Rustah"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q269296",
+   "sl": 33
+  },
+  {
+   "label": "Pedro Fernandes de Queirós",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q313633",
+   "sl": 33
+  },
+  {
+   "label": "Egill Skallagrímsson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q314454",
+   "sl": 33
+  },
+  {
+   "label": "James Weddell",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q343065",
+   "sl": 33
+  },
+  {
+   "label": "Sebastian Cabot",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q348340",
+   "sl": 33
+  },
+  {
+   "label": "Fernão Mendes Pinto",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q363923",
+   "sl": 33
+  },
+  {
+   "label": "Lincoln Ellsworth",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q379417",
+   "sl": 33
+  },
+  {
+   "label": "Pedro de Mendoza",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q434564",
+   "sl": 33
+  },
+  {
+   "label": "Matthias Castren",
+   "aliases": [
+    "Matthias Alexander Castrén"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q531582",
+   "sl": 33
+  },
+  {
+   "label": "Pietro Della Valle",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q545024",
+   "sl": 33
+  },
+  {
+   "label": "Thomas Say",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q546079",
+   "sl": 33
+  },
+  {
+   "label": "Adam Olearius",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q76363",
+   "sl": 33
+  },
+  {
+   "label": "Jean Raspail",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1383662",
+   "sl": 32
+  },
+  {
+   "label": "Bartholomew Columbus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q186138",
+   "sl": 32
+  },
+  {
+   "label": "Julius von Payer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q223249",
+   "sl": 32
+  },
+  {
+   "label": "Marianne North",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q271648",
+   "sl": 32
+  },
+  {
+   "label": "Freya Madeline Stark",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q292480",
+   "sl": 32
+  },
+  {
+   "label": "Frederick Lugard, 1st Baron Lugard",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q336027",
+   "sl": 32
+  },
+  {
+   "label": "Jacques Marquette",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q336630",
+   "sl": 32
+  },
+  {
+   "label": "Gonzalo Jiménez de Quesada",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q347688",
+   "sl": 32
+  },
+  {
+   "label": "Salomon August Andrée",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q350420",
+   "sl": 32
+  },
+  {
+   "label": "Alonso de Ercilla",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q357620",
+   "sl": 32
+  },
+  {
+   "label": "Gil Eanes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q360391",
+   "sl": 32
+  },
+  {
+   "label": "Pêro da Covilhã",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q360804",
+   "sl": 32
+  },
+  {
+   "label": "Bertrand Piccard",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q366255",
+   "sl": 32
+  },
+  {
+   "label": "William Edward Parry",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q437310",
+   "sl": 32
+  },
+  {
+   "label": "Thomas Cavendish",
+   "aliases": [
+    "Sir Thomas Cavendish"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q439123",
+   "sl": 32
+  },
+  {
+   "label": "Eduardo Mondlane",
+   "aliases": [
+    "Eduardo Chivambo Mondlane"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q443434",
+   "sl": 32
+  },
+  {
+   "label": "Sylvester McCoy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q455551",
+   "sl": 32
+  },
+  {
+   "label": "Lachlan Macquarie",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q467694",
+   "sl": 32
+  },
+  {
+   "label": "Andrew Smith",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q507606",
+   "sl": 32
+  },
+  {
+   "label": "Astolphe de Custine",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q727056",
+   "sl": 32
+  },
+  {
+   "label": "Oleg Novitski",
+   "aliases": [
+    "Oleg Viktorovich Novitsky",
+    "Oleg Novitskiy"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q963226",
+   "sl": 32
+  },
+  {
+   "label": "Peter Forsskål",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q27684",
+   "sl": 32
+  },
+  {
+   "label": "Walter Bonatti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q53729",
+   "sl": 32
+  },
+  {
+   "label": "Ludwig Leichhardt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q57763",
+   "sl": 32
+  },
+  {
+   "label": "Wilhelm Peters",
+   "aliases": [
+    "Wilhelm Karl Hartwich"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q58029",
+   "sl": 32
+  },
+  {
+   "label": "Johann Karl Ehrenfried Kegel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q58059",
+   "sl": 32
+  },
+  {
+   "label": "Wilhelm Filchner",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q58830",
+   "sl": 32
+  },
+  {
+   "label": "Emin Paşa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q60271",
+   "sl": 32
+  },
+  {
+   "label": "Gustav Nachtigal",
+   "aliases": [
+    "Gustav Hermann Nachtigal"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q60549",
+   "sl": 32
+  },
+  {
+   "label": "Erich Dagobert von Drygalski",
+   "aliases": [
+    "Erich von Drygalski"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q63108",
+   "sl": 32
+  },
+  {
+   "label": "Frederick de Houtman",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q257948",
+   "sl": 31
+  },
+  {
+   "label": "Kazimierz Nowak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q310139",
+   "sl": 31
+  },
+  {
+   "label": "Lawrence Oates",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q317941",
+   "sl": 31
+  },
+  {
+   "label": "Armand David",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q346939",
+   "sl": 31
+  },
+  {
+   "label": "Luís Vaz de Torres",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q356808",
+   "sl": 31
+  },
+  {
+   "label": "II. Yaroslav",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q359396",
+   "sl": 31
+  },
+  {
+   "label": "Niccolò de' Conti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q442610",
+   "sl": 31
+  },
+  {
+   "label": "Skylax",
+   "aliases": [
+    "Scylax of Caryanda"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q453311",
+   "sl": 31
+  },
+  {
+   "label": "Himilco",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q458365",
+   "sl": 31
+  },
+  {
+   "label": "George W. De Long",
+   "aliases": [
+    "George Washington DeLong"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q461031",
+   "sl": 31
+  },
+  {
+   "label": "Dmitriy Laptev",
+   "aliases": [
+    "Dmitry Laptev"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q467626",
+   "sl": 31
+  },
+  {
+   "label": "Junípero Serra",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q522107",
+   "sl": 31
+  },
+  {
+   "label": "Fanny Bullock Workman",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q522167",
+   "sl": 31
+  },
+  {
+   "label": "Alexine Tinne",
+   "aliases": [
+    "Alexandrine Tinne"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q255347",
+   "sl": 30
+  },
+  {
+   "label": "Edith Durham",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q287994",
+   "sl": 30
+  },
+  {
+   "label": "Juan de la Cosa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q345620",
+   "sl": 30
+  },
+  {
+   "label": "Carsten Egeberg Borchgrevink",
+   "aliases": [
+    "Carsten Borchgrevink"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q350366",
+   "sl": 30
+  },
+  {
+   "label": "Peter Davison",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q358427",
+   "sl": 30
+  },
+  {
+   "label": "Alvise Cadamosto",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q360073",
+   "sl": 30
+  },
+  {
+   "label": "Samuel Baker",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q376087",
+   "sl": 30
+  },
+  {
+   "label": "Jacob Le Maire",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q438156",
+   "sl": 30
+  },
+  {
+   "label": "Andrew Comyn Irvine",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q451007",
+   "sl": 30
+  },
+  {
+   "label": "Diogo Dias",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q453238",
+   "sl": 30
+  },
+  {
+   "label": "Stepan Kraşeninnikov",
+   "aliases": [
+    "S.Krasch.",
+    "Stepan Petrovich Krasheninnikov",
+    "Stepan Krasheninnikov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q469780",
+   "sl": 30
+  },
+  {
+   "label": "Maurice Herzog",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q505819",
+   "sl": 30
+  },
+  {
+   "label": "Semyon Çelyuskin",
+   "aliases": [
+    "Semyon Chelyuskin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q681164",
+   "sl": 30
+  },
+  {
+   "label": "Friedrich Parrot",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q707716",
+   "sl": 30
+  },
+  {
+   "label": "Paul Belloni Du Chaillu",
+   "aliases": [
+    "Paul du Chaillu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q749495",
+   "sl": 30
+  },
+  {
+   "label": "William Beebe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q956868",
+   "sl": 30
+  },
+  {
+   "label": "Hermann Burmeister",
+   "aliases": [
+    "Burmeist."
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q60969",
+   "sl": 30
+  },
+  {
+   "label": "Johann Jakob von Tschudi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q123016",
+   "sl": 29
+  },
+  {
+   "label": "Vasily Golovnin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q135337",
+   "sl": 29
+  },
+  {
+   "label": "Ellen MacArthur",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q262259",
+   "sl": 29
+  },
+  {
+   "label": "Bjarni herjólfsson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q355228",
+   "sl": 29
+  },
+  {
+   "label": "Edward John Eyre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q357792",
+   "sl": 29
+  },
+  {
+   "label": "Genç Sverker",
+   "aliases": [
+    "II. Sverker",
+    "Sverker den yngre"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q365072",
+   "sl": 29
+  },
+  {
+   "label": "Jan Czerski",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q381755",
+   "sl": 29
+  },
+  {
+   "label": "Achille Compagnoni",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q386889",
+   "sl": 29
+  },
+  {
+   "label": "Gonzalo Pizarro",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q435292",
+   "sl": 29
+  },
+  {
+   "label": "Andries Wilhelmus Jacobus Pretorius",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q440155",
+   "sl": 29
+  },
+  {
+   "label": "Otto Nordenskjöld",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q440310",
+   "sl": 29
+  },
+  {
+   "label": "Colin Baker",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q440963",
+   "sl": 29
+  },
+  {
+   "label": "Dominique Fernandez",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q442505",
+   "sl": 29
+  },
+  {
+   "label": "Hugh Clapperton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q453644",
+   "sl": 29
+  },
+  {
+   "label": "Félix de Azara",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q471014",
+   "sl": 29
+  },
+  {
+   "label": "Louis Jolliet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q506618",
+   "sl": 29
+  },
+  {
+   "label": "Wilfred Thesiger",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q540031",
+   "sl": 29
+  },
+  {
+   "label": "John Richardson",
+   "aliases": [
+    "Sir John Richardson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q545944",
+   "sl": 29
+  },
+  {
+   "label": "Nicolas Baudin",
+   "aliases": [
+    "Nicolas-Thomas Baudin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q560680",
+   "sl": 29
+  },
+  {
+   "label": "Maurice Benyovszky",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q93419",
+   "sl": 29
+  },
+  {
+   "label": "Otto Finsch",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q60592",
+   "sl": 29
+  },
+  {
+   "label": "Samuel Gottlieb Gmelin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q61471",
+   "sl": 29
+  },
+  {
+   "label": "Michael Rockefeller",
+   "aliases": [
+    "Michael Clark Rockefeller"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1021243",
+   "sl": 28
+  },
+  {
+   "label": "Yuri Lisyanski",
+   "aliases": [
+    "Yuri Lisyansky"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1713896",
+   "sl": 28
+  },
+  {
+   "label": "Edward Sabine",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q311223",
+   "sl": 28
+  },
+  {
+   "label": "Sebastián de Belalcázar",
+   "aliases": [
+    "Sebastian de Belalcazar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q332070",
+   "sl": 28
+  },
+  {
+   "label": "Mark Sykes",
+   "aliases": [
+    "Sir Mark Sykes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q332612",
+   "sl": 28
+  },
+  {
+   "label": "Nikolay Rezanov",
+   "aliases": [
+    "Nikolai Petrovich Rezanov",
+    "Nikolai Rezanov",
+    "Nikolay Petroviç Rezanov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q332732",
+   "sl": 28
+  },
+  {
+   "label": "Francisco Hernández de Cordoba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q356785",
+   "sl": 28
+  },
+  {
+   "label": "René Caillié",
+   "aliases": [
+    "Rene Auguste Caillie"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q368976",
+   "sl": 28
+  },
+  {
+   "label": "François Bernier",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q375438",
+   "sl": 28
+  },
+  {
+   "label": "Hugh Glass",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4139550",
+   "sl": 28
+  },
+  {
+   "label": "Humphrey Gilbert",
+   "aliases": [
+    "Sir Humphrey Gilbert"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q447200",
+   "sl": 28
+  },
+  {
+   "label": "Ruy López de Villalobos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q449551",
+   "sl": 28
+  },
+  {
+   "label": "Gaspar de Portola",
+   "aliases": [
+    "Gaspar de Portolà"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q461023",
+   "sl": 28
+  },
+  {
+   "label": "Anatoli Bukreyev",
+   "aliases": [
+    "Anatoli Nikolayeviç Bukreyev",
+    "Anatoli Boukreev"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q487950",
+   "sl": 28
+  },
+  {
+   "label": "Thekla Susanne Ragnhild Resvoll",
+   "aliases": [
+    "Thekla Resvoll"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q500677",
+   "sl": 28
+  },
+  {
+   "label": "George Anson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q510281",
+   "sl": 28
+  },
+  {
+   "label": "Alexander Dalrymple",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q550966",
+   "sl": 28
+  },
+  {
+   "label": "Philip Johan von Strahlenberg",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q76639",
+   "sl": 28
+  },
+  {
+   "label": "Carl Sigismund Kunth",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q77074",
+   "sl": 28
+  },
+  {
+   "label": "Nicolas Hulot",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q982005",
+   "sl": 28
+  },
+  {
+   "label": "John Lloyd Stephens",
+   "aliases": [
+    "John L. Stephens"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q56635",
+   "sl": 28
+  },
+  {
+   "label": "Mu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1193439",
+   "sl": 27
+  },
+  {
+   "label": "Hernando Colón",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1406718",
+   "sl": 27
+  },
+  {
+   "label": "Pedro Sarmiento de Gamboa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q205303",
+   "sl": 27
+  },
+  {
+   "label": "Gan Ying",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q315678",
+   "sl": 27
+  },
+  {
+   "label": "Andrés de Urdaneta",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q316780",
+   "sl": 27
+  },
+  {
+   "label": "Alexander Fersman",
+   "aliases": [
+    "Alexander Yevgenyevich Fersman"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q365645",
+   "sl": 27
+  },
+  {
+   "label": "Francisco Moreno",
+   "aliases": [
+    "Francisco P. Moreno",
+    "Francisco Pascasio Moreno",
+    "Perito Moreno"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q384568",
+   "sl": 27
+  },
+  {
+   "label": "Anders Sparrman",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q433984",
+   "sl": 27
+  },
+  {
+   "label": "Jean de Béthencourt",
+   "aliases": [
+    "Jean de Bathencourt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q447602",
+   "sl": 27
+  },
+  {
+   "label": "Rodrigo de Bastidas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q453058",
+   "sl": 27
+  },
+  {
+   "label": "Vivian Fuchs",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q456696",
+   "sl": 27
+  },
+  {
+   "label": "Frederick Russell Burnham",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q458036",
+   "sl": 27
+  },
+  {
+   "label": "Stephen of Perm",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q467438",
+   "sl": 27
+  },
+  {
+   "label": "Aleksey Ovchinin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4715991",
+   "sl": 27
+  },
+  {
+   "label": "Clements Markham",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q507802",
+   "sl": 27
+  },
+  {
+   "label": "Louis Claude de Saulces de Freycinet",
+   "aliases": [
+    "Louis de Freycinet"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q520189",
+   "sl": 27
+  },
+  {
+   "label": "Charles Sturt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q548928",
+   "sl": 27
+  },
+  {
+   "label": "Antoine Bruny d'Entrecasteaux",
+   "aliases": [
+    "Antoine Bruni d'Entrecasteaux"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q550615",
+   "sl": 27
+  },
+  {
+   "label": "Oscar Wisting",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q553187",
+   "sl": 27
+  },
+  {
+   "label": "Yves Joseph de Kerguelen de Trémarec",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q560266",
+   "sl": 27
+  },
+  {
+   "label": "Anton Shkaplerov",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q592219",
+   "sl": 27
+  },
+  {
+   "label": "Nathaniel Palmer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q715635",
+   "sl": 27
+  },
+  {
+   "label": "Ruy Gonzalez de Clavijo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q725872",
+   "sl": 27
+  },
+  {
+   "label": "Hester Stanhope",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q73980",
+   "sl": 27
+  },
+  {
+   "label": "Julius Klaproth",
+   "aliases": [
+    "Julius Heinrich Klaproth"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q77068",
+   "sl": 27
+  },
+  {
+   "label": "Eduard Friedrich Eversmann",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q77441",
+   "sl": 27
+  },
+  {
+   "label": "Robert Ridgway",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q940473",
+   "sl": 27
+  },
+  {
+   "label": "Jacques Balmat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q982588",
+   "sl": 27
+  },
+  {
+   "label": "Johann Friedrich von Eschscholtz",
+   "aliases": [
+    "Johann Friedrich Eschscholtz"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q61266",
+   "sl": 27
+  },
+  {
+   "label": "Salomon Müller",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q61390",
+   "sl": 27
+  },
+  {
+   "label": "Stockton Rush",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q119733569",
+   "sl": 26
+  },
+  {
+   "label": "John Sutter",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q124428",
+   "sl": 26
+  },
+  {
+   "label": "Ranulph Fiennes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1331624",
+   "sl": 26
+  },
+  {
+   "label": "Francis Garnier",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1441510",
+   "sl": 26
+  },
+  {
+   "label": "Johansen",
+   "aliases": [
+    "Hjalmar Johansen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q201189",
+   "sl": 26
+  },
+  {
+   "label": "İbnü'l-Fakih",
+   "aliases": [
+    "Ibn al-Faqih"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2372133",
+   "sl": 26
+  },
+  {
+   "label": "Georgi Sedov",
+   "aliases": [
+    "Georgi Yakovleviç Sedov",
+    "Georgy Sedov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q358579",
+   "sl": 26
+  },
+  {
+   "label": "Anthony van Diemen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q380415",
+   "sl": 26
+  },
+  {
+   "label": "Lino Lacedelli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q381456",
+   "sl": 26
+  },
+  {
+   "label": "Edward S. Curtis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q433128",
+   "sl": 26
+  },
+  {
+   "label": "João da Nóvoa",
+   "aliases": [
+    "João de Nóvoa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q435882",
+   "sl": 26
+  },
+  {
+   "label": "Marc-Joseph Marion du Fresne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q440136",
+   "sl": 26
+  },
+  {
+   "label": "Aleksandr Baranov",
+   "aliases": [
+    "Alexander Baranov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q440782",
+   "sl": 26
+  },
+  {
+   "label": "Dirk Hartog",
+   "aliases": [
+    "Dirg Hartog"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q465223",
+   "sl": 26
+  },
+  {
+   "label": "Anatoli Ivanishin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q487622",
+   "sl": 26
+  },
+  {
+   "label": "John Macdouall Stuart",
+   "aliases": [
+    "John McDouall Stuart"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q503832",
+   "sl": 26
+  },
+  {
+   "label": "Joshua Slocum",
+   "aliases": [
+    "Slocum"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q505923",
+   "sl": 26
+  },
+  {
+   "label": "Pedro Mascarenhas",
+   "aliases": [
+    "Dom Pedro Mascarenhas"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q527755",
+   "sl": 26
+  },
+  {
+   "label": "Karl Eichwald",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q529126",
+   "sl": 26
+  },
+  {
+   "label": "Jean René Constant Quoy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q555546",
+   "sl": 26
+  },
+  {
+   "label": "Cornelis de Houtman",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q558994",
+   "sl": 26
+  },
+  {
+   "label": "Eduard von Toll",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q559426",
+   "sl": 26
+  },
+  {
+   "label": "Antoine de la Mothe Cadillac",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q586595",
+   "sl": 26
+  },
+  {
+   "label": "Sigismund von Herberstein",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q700720",
+   "sl": 26
+  },
+  {
+   "label": "Vilhjalmur Stefansson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q712715",
+   "sl": 26
+  },
+  {
+   "label": "Rabban bar Sauma",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q721469",
+   "sl": 26
+  },
+  {
+   "label": "Hariton Laptev",
+   "aliases": [
+    "Khariton Laptev"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q724263",
+   "sl": 26
+  },
+  {
+   "label": "Tim Flannery",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q728660",
+   "sl": 26
+  },
+  {
+   "label": "Franz Steindachner",
+   "aliases": [
+    "Steindachner"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q78583",
+   "sl": 26
+  },
+  {
+   "label": "Cândido Rondon",
+   "aliases": [
+    "Marechal Rondon",
+    "Mareşal Rondon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q961743",
+   "sl": 26
+  },
+  {
+   "label": "Edward Daniel Clarke",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q962778",
+   "sl": 26
+  },
+  {
+   "label": "Thomas Moran",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q983441",
+   "sl": 26
+  },
+  {
+   "label": "John Barrow",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2972",
+   "sl": 26
+  },
+  {
+   "label": "Helge Marcus Ingstad",
+   "aliases": [
+    "Helge Ingstad"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q119687",
+   "sl": 25
+  },
+  {
+   "label": "Jean de Thévenot",
+   "aliases": [
+    "Jean Thévenot"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1284987",
+   "sl": 25
+  },
+  {
+   "label": "Grigoriy Şelihov",
+   "aliases": [
+    "Grigory Shelikhov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q132431",
+   "sl": 25
+  },
+  {
+   "label": "Pyotr Kozlov",
+   "aliases": [
+    "Pyotr Kuzmich Kozlov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1377678",
+   "sl": 25
+  },
+  {
+   "label": "Vitaly Abalakov",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2360530",
+   "sl": 25
+  },
+  {
+   "label": "Jessica Watson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q265090",
+   "sl": 25
+  },
+  {
+   "label": "Mark Catesby",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q334914",
+   "sl": 25
+  },
+  {
+   "label": "Gunnbjorn Ulfsson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q352985",
+   "sl": 25
+  },
+  {
+   "label": "Francisco Hernández de Córdoba Brito del Socorro y Nazareno",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q373751",
+   "sl": 25
+  },
+  {
+   "label": "Alexander Burnes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q375933",
+   "sl": 25
+  },
+  {
+   "label": "Vladimir Atlasov",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q380386",
+   "sl": 25
+  },
+  {
+   "label": "Henri Mouhot",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q399978",
+   "sl": 25
+  },
+  {
+   "label": "Antonio de Mendoza",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q441300",
+   "sl": 25
+  },
+  {
+   "label": "Yerofey Habarov",
+   "aliases": [
+    "Yerofey Khabarov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q469684",
+   "sl": 25
+  },
+  {
+   "label": "James Crawford Angel",
+   "aliases": [
+    "Jimmie Angel"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q470909",
+   "sl": 25
+  },
+  {
+   "label": "Ibrahim ibn Yaqub",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q504531",
+   "sl": 25
+  },
+  {
+   "label": "Paul Kane",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q506000",
+   "sl": 25
+  },
+  {
+   "label": "Giuseppe Acerbi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q55007624",
+   "sl": 25
+  },
+  {
+   "label": "Carl Georg Ludwig Wilhelm Weyprecht",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q55074122",
+   "sl": 25
+  },
+  {
+   "label": "Joseph Paul Gaimard",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q553809",
+   "sl": 25
+  },
+  {
+   "label": "Helmer Julius Hanssen",
+   "aliases": [
+    "Helmer Hanssen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q561163",
+   "sl": 25
+  },
+  {
+   "label": "Xu Fu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q700302",
+   "sl": 25
+  },
+  {
+   "label": "Ferdinand von Mueller",
+   "aliases": [
+    "F.Muell."
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q708002",
+   "sl": 25
+  },
+  {
+   "label": "Don Walsh",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q714483",
+   "sl": 25
+  },
+  {
+   "label": "Shirase Nobu",
+   "aliases": [
+    "Nobu Shirase"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q715832",
+   "sl": 25
+  },
+  {
+   "label": "Sergey Rıjikov",
+   "aliases": [
+    "Sergey Nikolayeviç Rıjikov",
+    "Sergey Ryzhikov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7454059",
+   "sl": 25
+  },
+  {
+   "label": "David Thompson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q763043",
+   "sl": 25
+  },
+  {
+   "label": "Amalie Dietrich",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q76851",
+   "sl": 25
+  },
+  {
+   "label": "Harry Johnston",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q772064",
+   "sl": 25
+  },
+  {
+   "label": "Matthew Henson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q976683",
+   "sl": 25
+  },
+  {
+   "label": "Duke Adolf Friedrich of Mecklenburg-Schwerin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q60697",
+   "sl": 25
+  },
+  {
+   "label": "Prince Maximilian of Wied-Neuwied",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q61282",
+   "sl": 25
+  },
+  {
+   "label": "Hans Staden",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q61580",
+   "sl": 25
+  },
+  {
+   "label": "Hermann, Fürst von Pückler-Muskau",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q61797",
+   "sl": 25
+  },
+  {
+   "label": "Georg August Schweinfurth",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q63126",
+   "sl": 25
+  },
+  {
+   "label": "Duarte Barbosa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1150753",
+   "sl": 24
+  },
+  {
+   "label": "Gombojab Tsybikov",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1255243",
+   "sl": 24
+  },
+  {
+   "label": "Oh Eun-Sun",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q235081",
+   "sl": 24
+  },
+  {
+   "label": "Yevgeny Tarelkin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q261731",
+   "sl": 24
+  },
+  {
+   "label": "Hastein",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2628262",
+   "sl": 24
+  },
+  {
+   "label": "Wiley Post",
+   "aliases": [
+    "Wiley Hardeman Post"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q264389",
+   "sl": 24
+  },
+  {
+   "label": "II.Ebu Bekir",
+   "aliases": [
+    "Abu Bakr II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q335685",
+   "sl": 24
+  },
+  {
+   "label": "Benjamin Morrell",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q358037",
+   "sl": 24
+  },
+  {
+   "label": "João Gonçalves Zarco",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q360742",
+   "sl": 24
+  },
+  {
+   "label": "João Vaz Corte-Real",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q362292",
+   "sl": 24
+  },
+  {
+   "label": "Gaspar Corte-Real",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q374424",
+   "sl": 24
+  },
+  {
+   "label": "Willem de Vlamingh",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q380352",
+   "sl": 24
+  },
+  {
+   "label": "Charles Plumier",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q468460",
+   "sl": 24
+  },
+  {
+   "label": "Jacques-Julien Houtou de La Billardière",
+   "aliases": [
+    "Jacques Labillardière"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q528925",
+   "sl": 24
+  },
+  {
+   "label": "Pehr Osbeck",
+   "aliases": [
+    "Osbeck",
+    "Pastor Osbeck",
+    "Peter Osbeck",
+    "Petry Osbeck"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q55069930",
+   "sl": 24
+  },
+  {
+   "label": "Ardito Desio",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q560233",
+   "sl": 24
+  },
+  {
+   "label": "Qiu Chuji",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q565148",
+   "sl": 24
+  },
+  {
+   "label": "Alexander Gordon Laing",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q587573",
+   "sl": 24
+  },
+  {
+   "label": "António de Abreu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q611584",
+   "sl": 24
+  },
+  {
+   "label": "Moritz Wagner",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q68757",
+   "sl": 24
+  },
+  {
+   "label": "Alois Musil",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q695730",
+   "sl": 24
+  },
+  {
+   "label": "Pehr Kalm",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q719204",
+   "sl": 24
+  },
+  {
+   "label": "Christiaan Snouck Hurgronje",
+   "aliases": [
+    "Christiaan Snouck"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q731829",
+   "sl": 24
+  },
+  {
+   "label": "Edward Bransfield",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q731890",
+   "sl": 24
+  },
+  {
+   "label": "George Bass",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q734298",
+   "sl": 24
+  },
+  {
+   "label": "Jonas Deichmann",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q75834939",
+   "sl": 24
+  },
+  {
+   "label": "George Grey",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q76821",
+   "sl": 24
+  },
+  {
+   "label": "Johann Gottlieb Georgi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q77432",
+   "sl": 24
+  },
+  {
+   "label": "Bayard Taylor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q812105",
+   "sl": 24
+  },
+  {
+   "label": "Edward Adrian Wilson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q919058",
+   "sl": 24
+  },
+  {
+   "label": "Pyotr Çihaçov",
+   "aliases": [
+    "Pierre de Tchihatcheff",
+    "Pjotr Tsjichatsjov",
+    "Pyotr Aleksandroviç Çihaçov",
+    "Pyotr Alexandrovich Chikhachov",
+    "Pyotr Chikhachyov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q936950",
+   "sl": 24
+  },
+  {
+   "label": "Henryk Arctowski",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q946774",
+   "sl": 24
+  },
+  {
+   "label": "Giosafat Barbaro",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q967051",
+   "sl": 24
+  },
+  {
+   "label": "Alexander Keyserling",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q63106",
+   "sl": 24
+  },
+  {
+   "label": "Gerhard Friedrich Rohlfs",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q63209",
+   "sl": 24
+  },
+  {
+   "label": "Vladimir Leontyevich Komarov",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1319463",
+   "sl": 23
+  },
+  {
+   "label": "Jean-Baptiste Bory de Saint-Vincent",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1345319",
+   "sl": 23
+  },
+  {
+   "label": "John Anderson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1349404",
+   "sl": 23
+  },
+  {
+   "label": "William John Burchell",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1397207",
+   "sl": 23
+  },
+  {
+   "label": "Catalina de Erauso",
+   "aliases": [
+    "Antonio de Erauso"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q143433",
+   "sl": 23
+  },
+  {
+   "label": "Gustaf John Ramstedt",
+   "aliases": [
+    "G. J. Ramstedt",
+    "Gustav John Ramstedt",
+    "Ramstedt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q162051",
+   "sl": 23
+  },
+  {
+   "label": "Ambrogio Contarini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q200416",
+   "sl": 23
+  },
+  {
+   "label": "Julius von Haast",
+   "aliases": [
+    "Haast"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q213922",
+   "sl": 23
+  },
+  {
+   "label": "Maria Klenova",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2383485",
+   "sl": 23
+  },
+  {
+   "label": "Cornelis de Bruijn",
+   "aliases": [
+    "Cornelis de Bruyn"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2535359",
+   "sl": 23
+  },
+  {
+   "label": "Ohthere of Hålogaland",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q366509",
+   "sl": 23
+  },
+  {
+   "label": "Ludovico di Varthema",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q375804",
+   "sl": 23
+  },
+  {
+   "label": "Pedro Arias Dávila",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q378235",
+   "sl": 23
+  },
+  {
+   "label": "Merieme Chadid",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4120071",
+   "sl": 23
+  },
+  {
+   "label": "Florence Baker",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q431034",
+   "sl": 23
+  },
+  {
+   "label": "Anne Stine Ingstad",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q450452",
+   "sl": 23
+  },
+  {
+   "label": "Helen Churchill Candee",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q458686",
+   "sl": 23
+  },
+  {
+   "label": "Alessandro Malaspina",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q459906",
+   "sl": 23
+  },
+  {
+   "label": "Jordan Romero",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q469878",
+   "sl": 23
+  },
+  {
+   "label": "Thomas Crean",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q470767",
+   "sl": 23
+  },
+  {
+   "label": "Jacob van Heemskerck",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q472245",
+   "sl": 23
+  },
+  {
+   "label": "Sverre Hassel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q501722",
+   "sl": 23
+  },
+  {
+   "label": "Ippolito Rosellini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q512183",
+   "sl": 23
+  },
+  {
+   "label": "Nikolay Muravyov-Amursky",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q545912",
+   "sl": 23
+  },
+  {
+   "label": "Rodrigo de Triana",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q552774",
+   "sl": 23
+  },
+  {
+   "label": "Naddodd",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q559109",
+   "sl": 23
+  },
+  {
+   "label": "Robert O'Hara Burke",
+   "aliases": [
+    "Robert Burke"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q560403",
+   "sl": 23
+  },
+  {
+   "label": "Dmitri Anuçin",
+   "aliases": [
+    "Dmitry Anuchin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q561470",
+   "sl": 23
+  },
+  {
+   "label": "St John Philby",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q584868",
+   "sl": 23
+  },
+  {
+   "label": "Frank Wild",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q591807",
+   "sl": 23
+  },
+  {
+   "label": "Johan Peter Falk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q642336",
+   "sl": 23
+  },
+  {
+   "label": "John Walter Gregory",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q678467",
+   "sl": 23
+  },
+  {
+   "label": "Ma Huan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q702918",
+   "sl": 23
+  },
+  {
+   "label": "John Murray",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q703564",
+   "sl": 23
+  },
+  {
+   "label": "Auguste de Saint-Hilaire",
+   "aliases": [
+    "A.St.-Hil.",
+    "Augustin Saint-Hilaire"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q707961",
+   "sl": 23
+  },
+  {
+   "label": "Tobias Furneaux",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q710410",
+   "sl": 23
+  },
+  {
+   "label": "Henry Schoolcraft",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q715889",
+   "sl": 23
+  },
+  {
+   "label": "Alfred Grandidier",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q727876",
+   "sl": 23
+  },
+  {
+   "label": "Flóki Vilgerðarson",
+   "aliases": [
+    "Hrafna-Flóki Vilgerðarson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q737030",
+   "sl": 23
+  },
+  {
+   "label": "Gerhard Friedrich Müller",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q76636",
+   "sl": 23
+  },
+  {
+   "label": "Ferdinand Bauer",
+   "aliases": [
+    "Ferdinand Lucas Bauer"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q79012",
+   "sl": 23
+  },
+  {
+   "label": "Dicuil",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q905114",
+   "sl": 23
+  },
+  {
+   "label": "Théodore Monod",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q956408",
+   "sl": 23
+  },
+  {
+   "label": "Emil Racoviță",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q957599",
+   "sl": 23
+  },
+  {
+   "label": "Henri Frankfort",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q958310",
+   "sl": 23
+  },
+  {
+   "label": "Aleksey Çirikov",
+   "aliases": [
+    "Aleksey İliç Çirikov",
+    "Aleksei Chirikov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q32765",
+   "sl": 23
+  },
+  {
+   "label": "Eusebio Francisco Kino",
+   "aliases": [
+    "Eusebio Kino"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q45185",
+   "sl": 23
+  },
+  {
+   "label": "Gustav Radde",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q62625",
+   "sl": 23
+  },
+  {
+   "label": "Robert McClure",
+   "aliases": [
+    "Robert John McClure"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1021713",
+   "sl": 22
+  },
+  {
+   "label": "Charles Alexandre Lesueur",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1063339",
+   "sl": 22
+  },
+  {
+   "label": "Karl Georg Theodor Kotschy",
+   "aliases": [
+    "Kotschy",
+    "Theodor Kotschy"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q113299",
+   "sl": 22
+  },
+  {
+   "label": "Luigi D'Albertis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1385188",
+   "sl": 22
+  },
+  {
+   "label": "Alexei Fedchenko",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q258817",
+   "sl": 22
+  },
+  {
+   "label": "Artur Çilingarov",
+   "aliases": [
+    "Artur Nikolayeviç Çilingarov",
+    "Arthur Chilingarov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2597507",
+   "sl": 22
+  },
+  {
+   "label": "Helena Roerich",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q271493",
+   "sl": 22
+  },
+  {
+   "label": "Tomé Pires",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2735555",
+   "sl": 22
+  },
+  {
+   "label": "Grigori Grum-Grjimaylo",
+   "aliases": [
+    "Grigory Grumm-Grzhimaylo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q276264",
+   "sl": 22
+  },
+  {
+   "label": "Jorge Álvares",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q425897",
+   "sl": 22
+  },
+  {
+   "label": "John Rolfe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q433948",
+   "sl": 22
+  },
+  {
+   "label": "Ann Bancroft",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q445912",
+   "sl": 22
+  },
+  {
+   "label": "Jedediah Smith",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q465232",
+   "sl": 22
+  },
+  {
+   "label": "Gudrid Thorbjarnardóttir",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q467469",
+   "sl": 22
+  },
+  {
+   "label": "Ada Blackjack",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4678225",
+   "sl": 22
+  },
+  {
+   "label": "Edgeworth David",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q498915",
+   "sl": 22
+  },
+  {
+   "label": "Tatyana Kuznetsova",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4994273",
+   "sl": 22
+  },
+  {
+   "label": "Olav Bjaaland",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q501751",
+   "sl": 22
+  },
+  {
+   "label": "Juan de Fuca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q504735",
+   "sl": 22
+  },
+  {
+   "label": "Martín Alonso Pinzón",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q505653",
+   "sl": 22
+  },
+  {
+   "label": "Pierre Sonnerat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q507034",
+   "sl": 22
+  },
+  {
+   "label": "John Byron",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q507665",
+   "sl": 22
+  },
+  {
+   "label": "Johann Anton Güldenstädt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q529222",
+   "sl": 22
+  },
+  {
+   "label": "John Oxley",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q540949",
+   "sl": 22
+  },
+  {
+   "label": "Enrique of Malacca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q552058",
+   "sl": 22
+  },
+  {
+   "label": "Pedro Menéndez de Avilés",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q553152",
+   "sl": 22
+  },
+  {
+   "label": "George Hearst",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q561826",
+   "sl": 22
+  },
+  {
+   "label": "Friedrich August Marschall von Bieberstein",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q66612",
+   "sl": 22
+  },
+  {
+   "label": "Gustav Adolf von Götzen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q66695",
+   "sl": 22
+  },
+  {
+   "label": "David Douglas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q669028",
+   "sl": 22
+  },
+  {
+   "label": "Eudoksos",
+   "aliases": [
+    "Kizikoslu Eudoksos",
+    "Eudoxus of Cyzicus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q673550",
+   "sl": 22
+  },
+  {
+   "label": "Duarte Pacheco Pereira",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q686754",
+   "sl": 22
+  },
+  {
+   "label": "Paweł Strzelecki",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q708284",
+   "sl": 22
+  },
+  {
+   "label": "Edward Belcher",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q713398",
+   "sl": 22
+  },
+  {
+   "label": "Peter Wilhelm Lund",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q723809",
+   "sl": 22
+  },
+  {
+   "label": "Carl Anton von Meyer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q728729",
+   "sl": 22
+  },
+  {
+   "label": "Francis de Laporte de Castelnau",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q741590",
+   "sl": 22
+  },
+  {
+   "label": "Adolf Lüderitz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q77340",
+   "sl": 22
+  },
+  {
+   "label": "William Healey Dall",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q777148",
+   "sl": 22
+  },
+  {
+   "label": "John Gardner Wilkinson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q923032",
+   "sl": 22
+  },
+  {
+   "label": "Keşiş Julian",
+   "aliases": [
+    "Friar Julian"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q926849",
+   "sl": 22
+  },
+  {
+   "label": "Julius Popper",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q961981",
+   "sl": 22
+  },
+  {
+   "label": "Pyotr Anju",
+   "aliases": [
+    "Pyotr Anjou"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q982973",
+   "sl": 22
+  }
+ ],
+ "built": true
+}

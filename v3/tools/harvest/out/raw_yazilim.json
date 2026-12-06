@@ -1,0 +1,562 @@
+{
+ "pool": "yazilim",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Vikipedi:AutoWikiBrowser",
+   "aliases": [
+    "AutoWikiBrowser"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4063270",
+   "sl": 171
+  },
+  {
+   "label": "Google Chrome",
+   "aliases": [
+    "Chrome"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q777",
+   "sl": 127
+  },
+  {
+   "label": "Microsoft Word",
+   "aliases": [
+    "MS Word",
+    "Word",
+    "Microsoft Office Word"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q11261",
+   "sl": 89
+  },
+  {
+   "label": "MATLAB",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q169478",
+   "sl": 81
+  },
+  {
+   "label": "iTunes",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q9589",
+   "sl": 75
+  },
+  {
+   "label": "Google Drive",
+   "aliases": [
+    "Drive"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q9340",
+   "sl": 69
+  },
+  {
+   "label": "Adobe Flash",
+   "aliases": [
+    "Macromedia Flash"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q165658",
+   "sl": 67
+  },
+  {
+   "label": "Microsoft Access",
+   "aliases": [
+    "Ms access",
+    "Access",
+    "Microsoft Office Access",
+    "Office Access"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q80689",
+   "sl": 64
+  },
+  {
+   "label": "Adobe Illustrator",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q215016",
+   "sl": 56
+  },
+  {
+   "label": "Microsoft Outlook",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q80911",
+   "sl": 55
+  },
+  {
+   "label": "CorelDRAW",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q142371",
+   "sl": 52
+  },
+  {
+   "label": "Adobe Dreamweaver",
+   "aliases": [
+    "Macromedia Dreamweaver"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q192324",
+   "sl": 52
+  },
+  {
+   "label": "Brave",
+   "aliases": [
+    "Brave Tarayıcı",
+    "Brave Browser",
+    "Brave Web Browser"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q22906900",
+   "sl": 52
+  },
+  {
+   "label": "Google Dokümanlar",
+   "aliases": [
+    "Google Documents",
+    "Writely",
+    "Google Docs"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q9344",
+   "sl": 52
+  },
+  {
+   "label": "QGIS",
+   "aliases": [
+    "Quantum GIS"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1329181",
+   "sl": 51
+  },
+  {
+   "label": "Adobe Acrobat",
+   "aliases": [
+    "Acrobat",
+    "Acrobat Reader",
+    "Adobe Acrobat Reader",
+    "Adobe Reader",
+    "Acrobat Distiller",
+    "Adobe Acrobat Distiller",
+    "Adobe Acrobat DC",
+    "Adobe Distiller"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q207902",
+   "sl": 51
+  },
+  {
+   "label": "iCloud",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q283469",
+   "sl": 51
+  },
+  {
+   "label": "Dropbox",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q142539",
+   "sl": 47
+  },
+  {
+   "label": "WinRAR",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q242747",
+   "sl": 45
+  },
+  {
+   "label": "Apache OpenOffice",
+   "aliases": [
+    "OpenOffice",
+    "AOO",
+    "ApacheOpenOffice"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q2858086",
+   "sl": 44
+  },
+  {
+   "label": "FileZilla",
+   "aliases": [
+    "FileZilla Portable",
+    "File Zilla",
+    "FileZilla Client"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q300662",
+   "sl": 44
+  },
+  {
+   "label": "Scribus",
+   "aliases": [
+    "Scribus Portable"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q8295",
+   "sl": 43
+  },
+  {
+   "label": "Cygwin",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q216192",
+   "sl": 41
+  },
+  {
+   "label": "Nmap",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q623332",
+   "sl": 41
+  },
+  {
+   "label": "Crunchyroll",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1142035",
+   "sl": 40
+  },
+  {
+   "label": "Samba",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1830735",
+   "sl": 39
+  },
+  {
+   "label": "office suite",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q207170",
+   "sl": 39
+  },
+  {
+   "label": "OBS Studio",
+   "aliases": [
+    "OBS",
+    "Open Broadcaster Software",
+    "OBS Portable",
+    "OBS Studio Portable"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q21707789",
+   "sl": 37
+  },
+  {
+   "label": "iLife",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9532",
+   "sl": 36
+  },
+  {
+   "label": "PuTTY",
+   "aliases": [
+    "PuTTY Portable",
+    "Telnet",
+    "Rlogin",
+    "Secure Shell",
+    "SFTP"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q841685",
+   "sl": 35
+  },
+  {
+   "label": "Sublime Text",
+   "aliases": [
+    "Sublime"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q267193",
+   "sl": 34
+  },
+  {
+   "label": "WinZip",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q688317",
+   "sl": 34
+  },
+  {
+   "label": "OpenVPN",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q509075",
+   "sl": 33
+  },
+  {
+   "label": "Fluxbox",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q131522",
+   "sl": 32
+  },
+  {
+   "label": "V8",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q574992",
+   "sl": 32
+  },
+  {
+   "label": "GarageBand",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9539",
+   "sl": 32
+  },
+  {
+   "label": "LibreOffice Writer",
+   "aliases": [
+    "Writer"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1139644",
+   "sl": 31
+  },
+  {
+   "label": "Stockfish",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1775686",
+   "sl": 31
+  },
+  {
+   "label": "Microsoft Visio",
+   "aliases": [
+    "Microsoft Office Visio"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q194978",
+   "sl": 31
+  },
+  {
+   "label": "Yahoo! Messenger",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q71694",
+   "sl": 30
+  },
+  {
+   "label": "LyX",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q823591",
+   "sl": 30
+  },
+  {
+   "label": "Windows Hesap Makinesi",
+   "aliases": [
+    "calc.exe",
+    "Windows Calculator"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q670022",
+   "sl": 28
+  },
+  {
+   "label": "Adobe Fireworks",
+   "aliases": [
+    "Fireworks"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q360187",
+   "sl": 27
+  },
+  {
+   "label": "QEMU",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q624699",
+   "sl": 27
+  },
+  {
+   "label": "Hamachi",
+   "aliases": [
+    "LogMeIn Hamachi"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q644330",
+   "sl": 27
+  },
+  {
+   "label": "AutoHotkey",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q784816",
+   "sl": 27
+  },
+  {
+   "label": "Luanti",
+   "aliases": [
+    "Minetest"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q89114416",
+   "sl": 27
+  },
+  {
+   "label": "GRASS GIS",
+   "aliases": [
+    "GRASS"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q1337282",
+   "sl": 26
+  },
+  {
+   "label": "OpenSCAD",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q3353120",
+   "sl": 26
+  },
+  {
+   "label": "Google Formlar",
+   "aliases": [
+    "Google Forms"
+   ],
+   "year": 2014,
+   "approx": true,
+   "src": "Q47014869",
+   "sl": 26
+  },
+  {
+   "label": "Windows Mail",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q736141",
+   "sl": 26
+  },
+  {
+   "label": "WinSCP",
+   "aliases": [
+    "Windows Secure Copy"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1160381",
+   "sl": 25
+  },
+  {
+   "label": "Funimation",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q169325",
+   "sl": 25
+  },
+  {
+   "label": "MiKTeX",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q389260",
+   "sl": 25
+  },
+  {
+   "label": "Yet Another Setup Tool",
+   "aliases": [
+    "YaST"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q432424",
+   "sl": 25
+  },
+  {
+   "label": "Trados Studio",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q689412",
+   "sl": 25
+  },
+  {
+   "label": "Calligra",
+   "aliases": [
+    "Calligra Suite"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q864680",
+   "sl": 25
+  },
+  {
+   "label": "Hyphanet",
+   "aliases": [
+    "Freenet",
+    "FUQID"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q540",
+   "sl": 25
+  }
+ ]
+}

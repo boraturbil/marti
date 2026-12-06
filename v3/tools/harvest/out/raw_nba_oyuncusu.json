@@ -1,0 +1,3203 @@
+{
+ "pool": "nba_oyuncusu",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Michael Jordan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41421",
+   "sl": 141
+  },
+  {
+   "label": "Kobe Bryant",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25369",
+   "sl": 116
+  },
+  {
+   "label": "LeBron James",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q36159",
+   "sl": 114
+  },
+  {
+   "label": "Kerim Abdülcabbar",
+   "aliases": [
+    "Kareem Abduljabbar",
+    "Karem Abdul Cabbar",
+    "Kareem Abdul-Jabbar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q179051",
+   "sl": 87
+  },
+  {
+   "label": "Magic Johnson",
+   "aliases": [
+    "Earwin 'Magic' Johnson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q134183",
+   "sl": 85
+  },
+  {
+   "label": "Shaquille O'Neal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q169452",
+   "sl": 85
+  },
+  {
+   "label": "Larry Bird",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q190152",
+   "sl": 82
+  },
+  {
+   "label": "Stephen Curry",
+   "aliases": [
+    "Marcus cheung curry ll"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q352159",
+   "sl": 78
+  },
+  {
+   "label": "Kevin Durant",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29545",
+   "sl": 75
+  },
+  {
+   "label": "Wilt Chamberlain",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q182455",
+   "sl": 72
+  },
+  {
+   "label": "Bill Russell",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q242185",
+   "sl": 69
+  },
+  {
+   "label": "Charles Barkley",
+   "aliases": [
+    "Chuck Barkley",
+    "Crisco Kid",
+    "Sir Charles"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q192707",
+   "sl": 67
+  },
+  {
+   "label": "Tim Duncan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q193020",
+   "sl": 65
+  },
+  {
+   "label": "Yao Ming",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q58590",
+   "sl": 64
+  },
+  {
+   "label": "Giannis Antetokounmpo",
+   "aliases": [
+    "Yannis Adetokunbo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8991894",
+   "sl": 63
+  },
+  {
+   "label": "Dennis Rodman",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q201608",
+   "sl": 62
+  },
+  {
+   "label": "Hakeem Olajuwon",
+   "aliases": [
+    "Hakeem olajuwan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q273256",
+   "sl": 62
+  },
+  {
+   "label": "Dirk Nowitzki",
+   "aliases": [
+    "Nowitzki"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q44068",
+   "sl": 62
+  },
+  {
+   "label": "Dwyane Wade",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31683",
+   "sl": 61
+  },
+  {
+   "label": "Allen Iverson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q190094",
+   "sl": 60
+  },
+  {
+   "label": "Karl Malone",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q199896",
+   "sl": 60
+  },
+  {
+   "label": "Luka Dončić",
+   "aliases": [
+    "Luka Doncic",
+    "Luka Magic"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19844712",
+   "sl": 58
+  },
+  {
+   "label": "Dražen Petrović",
+   "aliases": [
+    "Drazen Petroviç"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q209982",
+   "sl": 58
+  },
+  {
+   "label": "Derrick Rose",
+   "aliases": [
+    "D-Rose",
+    "Derrick Martell Rose"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q205326",
+   "sl": 57
+  },
+  {
+   "label": "Tony Parker",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q193108",
+   "sl": 56
+  },
+  {
+   "label": "Chris Paul",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q46040",
+   "sl": 56
+  },
+  {
+   "label": "Kevin Garnett",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q189240",
+   "sl": 55
+  },
+  {
+   "label": "Pau Gasol",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q193052",
+   "sl": 55
+  },
+  {
+   "label": "Scottie Pippen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q193637",
+   "sl": 55
+  },
+  {
+   "label": "Russell Westbrook",
+   "aliases": [
+    "Russell Westbrook Jr"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q196185",
+   "sl": 55
+  },
+  {
+   "label": "Arvydas Sabonis",
+   "aliases": [
+    "Arvydas Romas Sabonis",
+    "Sabonis"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q297750",
+   "sl": 55
+  },
+  {
+   "label": "Jerry West",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q311195",
+   "sl": 55
+  },
+  {
+   "label": "Kyrie Irving",
+   "aliases": [
+    "Kyrie Andrew Irving"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q348618",
+   "sl": 55
+  },
+  {
+   "label": "Carmelo Anthony",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q129041",
+   "sl": 54
+  },
+  {
+   "label": "James Harden",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q136678",
+   "sl": 54
+  },
+  {
+   "label": "Steve Nash",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q192955",
+   "sl": 53
+  },
+  {
+   "label": "Nikola Jokić",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17281073",
+   "sl": 52
+  },
+  {
+   "label": "Julius Erving",
+   "aliases": [
+    "Dr j"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q209921",
+   "sl": 52
+  },
+  {
+   "label": "John Stockton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q213346",
+   "sl": 51
+  },
+  {
+   "label": "Ray Allen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q208623",
+   "sl": 50
+  },
+  {
+   "label": "Bob Cousy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q312643",
+   "sl": 50
+  },
+  {
+   "label": "Anthony Davis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q317008",
+   "sl": 50
+  },
+  {
+   "label": "Paul Pierce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q121647",
+   "sl": 49
+  },
+  {
+   "label": "Blake Griffin",
+   "aliases": [
+    "Blake Austin Griffin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q309783",
+   "sl": 49
+  },
+  {
+   "label": "Kawhi Leonard",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q926248",
+   "sl": 49
+  },
+  {
+   "label": "Dwight Howard",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25278",
+   "sl": 49
+  },
+  {
+   "label": "Klay Thompson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29342",
+   "sl": 49
+  },
+  {
+   "label": "Chris Bosh",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q201386",
+   "sl": 48
+  },
+  {
+   "label": "David Robinson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q211876",
+   "sl": 48
+  },
+  {
+   "label": "Reggie Miller",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q270966",
+   "sl": 48
+  },
+  {
+   "label": "Dikembe Mutombo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q313481",
+   "sl": 48
+  },
+  {
+   "label": "Moses Malone",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q316179",
+   "sl": 48
+  },
+  {
+   "label": "Manu Ginóbili",
+   "aliases": [
+    "Emanuel ginobili",
+    "Manu Ginobili"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q213132",
+   "sl": 47
+  },
+  {
+   "label": "Jeremy Lin",
+   "aliases": [
+    "Jeremy Shu-How Lin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q309590",
+   "sl": 47
+  },
+  {
+   "label": "Phil Jackson",
+   "aliases": [
+    "Philip Douglas Jackson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316246",
+   "sl": 47
+  },
+  {
+   "label": "Vlade Divac",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q94846",
+   "sl": 47
+  },
+  {
+   "label": "Oscar Robertson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17717",
+   "sl": 47
+  },
+  {
+   "label": "Damian Lillard",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q622308",
+   "sl": 46
+  },
+  {
+   "label": "Tracy McGrady",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q202295",
+   "sl": 45
+  },
+  {
+   "label": "Jason Kidd",
+   "aliases": [
+    "Jkidd"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q221341",
+   "sl": 45
+  },
+  {
+   "label": "Vince Carter",
+   "aliases": [
+    "Vince Lamar Carter",
+    "Vincent Lamar Carter"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q241261",
+   "sl": 45
+  },
+  {
+   "label": "Toni Kukoč",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q245222",
+   "sl": 45
+  },
+  {
+   "label": "Patrick Ewing",
+   "aliases": [
+    "Patrick Aloysius Ewing"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q271933",
+   "sl": 45
+  },
+  {
+   "label": "Marc Gasol",
+   "aliases": [
+    "Marc Gasol Sáez"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q275889",
+   "sl": 45
+  },
+  {
+   "label": "Metta Sandiford-Artest",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q295322",
+   "sl": 45
+  },
+  {
+   "label": "Isiah Thomas",
+   "aliases": [
+    "Isiah Lord Thomas"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q298512",
+   "sl": 45
+  },
+  {
+   "label": "Shai Gilgeous-Alexander",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q32860369",
+   "sl": 45
+  },
+  {
+   "label": "Devin Booker",
+   "aliases": [
+    "Devin Armani Booker"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20031362",
+   "sl": 44
+  },
+  {
+   "label": "Ricky Rubio",
+   "aliases": [
+    "Ricard Rubio Vives"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q212421",
+   "sl": 44
+  },
+  {
+   "label": "Chauncey Billups",
+   "aliases": [
+    "Chauncey Ray Billups"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q298531",
+   "sl": 44
+  },
+  {
+   "label": "Elgin Baylor",
+   "aliases": [
+    "Elgin Gay Baylor"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q357458",
+   "sl": 44
+  },
+  {
+   "label": "John Havlicek",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q71127",
+   "sl": 44
+  },
+  {
+   "label": "Paul George",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q973121",
+   "sl": 44
+  },
+  {
+   "label": "Rajon Rondo",
+   "aliases": [
+    "Rajon Pierre Rondo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q274469",
+   "sl": 43
+  },
+  {
+   "label": "Peja Stojaković",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q277780",
+   "sl": 43
+  },
+  {
+   "label": "Andrey Kirilenko",
+   "aliases": [
+    "Andrei Kirilenko",
+    "Andrey Gennadyeviç Kirilenko"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q294788",
+   "sl": 43
+  },
+  {
+   "label": "Kevin Love",
+   "aliases": [
+    "Kevin Wesley Love"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q297221",
+   "sl": 43
+  },
+  {
+   "label": "Hidayet Türkoğlu",
+   "aliases": [
+    "Hedo Turkoglu",
+    "Hido"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q298981",
+   "sl": 43
+  },
+  {
+   "label": "Andre Iguodala",
+   "aliases": [
+    "Andre Tyler Iguodala"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q136816",
+   "sl": 42
+  },
+  {
+   "label": "Jayson Tatum",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21623063",
+   "sl": 42
+  },
+  {
+   "label": "Draymond Green",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2614593",
+   "sl": 42
+  },
+  {
+   "label": "Luol Deng",
+   "aliases": [
+    "Luol Michael Deng"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q275183",
+   "sl": 42
+  },
+  {
+   "label": "Gilbert Arenas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q310108",
+   "sl": 42
+  },
+  {
+   "label": "Jimmy Butler",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q498348",
+   "sl": 42
+  },
+  {
+   "label": "Victor Wembanyama",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q72941595",
+   "sl": 42
+  },
+  {
+   "label": "Lamar Odom",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q296403",
+   "sl": 41
+  },
+  {
+   "label": "Gary Payton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q309872",
+   "sl": 41
+  },
+  {
+   "label": "Dominique Wilkins",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q311533",
+   "sl": 41
+  },
+  {
+   "label": "Joakim Noah",
+   "aliases": [
+    "Joakim Simon Noah"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q311735",
+   "sl": 41
+  },
+  {
+   "label": "Serge Ibaka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q313389",
+   "sl": 41
+  },
+  {
+   "label": "Miloš Teodosić",
+   "aliases": [
+    "Milos Teodosic"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q314430",
+   "sl": 41
+  },
+  {
+   "label": "Pete Maravich",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q316183",
+   "sl": 41
+  },
+  {
+   "label": "Bill Walton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q363246",
+   "sl": 41
+  },
+  {
+   "label": "Steve Kerr",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q523630",
+   "sl": 41
+  },
+  {
+   "label": "Bojan Bogdanović",
+   "aliases": [
+    "Bojan Bogdanovic"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q717344",
+   "sl": 41
+  },
+  {
+   "label": "Rasheed Wallace",
+   "aliases": [
+    "Rasheed Abdul Wallace"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q270975",
+   "sl": 40
+  },
+  {
+   "label": "Amar'e Stoudemire",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q270981",
+   "sl": 40
+  },
+  {
+   "label": "Lenny Wilkens",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q316161",
+   "sl": 40
+  },
+  {
+   "label": "Rudy Gobert",
+   "aliases": [
+    "Rudy Gobert-Bourgarel"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3446792",
+   "sl": 40
+  },
+  {
+   "label": "Chris Mullin",
+   "aliases": [
+    "Chris Paul Mullin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q289398",
+   "sl": 39
+  },
+  {
+   "label": "Clyde Drexler",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q295340",
+   "sl": 39
+  },
+  {
+   "label": "Juan Carlos Navarro",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q310541",
+   "sl": 39
+  },
+  {
+   "label": "Alonzo Mourning",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q310968",
+   "sl": 39
+  },
+  {
+   "label": "Shawn Marion",
+   "aliases": [
+    "Shawn Dwayne Marion"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q311869",
+   "sl": 39
+  },
+  {
+   "label": "George Mikan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q314185",
+   "sl": 39
+  },
+  {
+   "label": "José Calderón",
+   "aliases": [
+    "Jose Calderon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316106",
+   "sl": 39
+  },
+  {
+   "label": "Zaza Paçulia",
+   "aliases": [
+    "Zaza Pachulia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q319614",
+   "sl": 39
+  },
+  {
+   "label": "Jerry Lucas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q366505",
+   "sl": 39
+  },
+  {
+   "label": "Bob Pettit",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q368561",
+   "sl": 39
+  },
+  {
+   "label": "Rick Barry",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q434824",
+   "sl": 39
+  },
+  {
+   "label": "Jrue Holiday",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q622213",
+   "sl": 39
+  },
+  {
+   "label": "Karl-Anthony Towns",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6372315",
+   "sl": 39
+  },
+  {
+   "label": "Enes Kanter Freedom",
+   "aliases": [
+    "Enes Freedom"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q715618",
+   "sl": 39
+  },
+  {
+   "label": "Kevin McHale",
+   "aliases": [
+    "Kevin Edward McHale"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q40444",
+   "sl": 39
+  },
+  {
+   "label": "Joel Embiid",
+   "aliases": [
+    "Joel Hans Embiid"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q15920046",
+   "sl": 38
+  },
+  {
+   "label": "Ben Wallace",
+   "aliases": [
+    "Ben Camey Wallace"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q295364",
+   "sl": 38
+  },
+  {
+   "label": "Tayshaun Prince",
+   "aliases": [
+    "Tayshaun Durell Prince"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q295521",
+   "sl": 38
+  },
+  {
+   "label": "Deron Williams",
+   "aliases": [
+    "Deron Michael Williams",
+    "Deron Willams"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q298496",
+   "sl": 38
+  },
+  {
+   "label": "Andrew Bogut",
+   "aliases": [
+    "Andrew Michael Bogut"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q311546",
+   "sl": 38
+  },
+  {
+   "label": "Robert Parish",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q314614",
+   "sl": 38
+  },
+  {
+   "label": "Andrea Bargnani",
+   "aliases": [
+    "Il Mago"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316253",
+   "sl": 38
+  },
+  {
+   "label": "Darko Miličić",
+   "aliases": [
+    "Darko Milicic"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316256",
+   "sl": 38
+  },
+  {
+   "label": "Pat Riley",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q335762",
+   "sl": 38
+  },
+  {
+   "label": "Šarūnas Marčiulionis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q348032",
+   "sl": 38
+  },
+  {
+   "label": "James Worthy",
+   "aliases": [
+    "James Ager Worthy"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q362872",
+   "sl": 38
+  },
+  {
+   "label": "Goran Dragić",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q369532",
+   "sl": 38
+  },
+  {
+   "label": "DeMar DeRozan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q456374",
+   "sl": 38
+  },
+  {
+   "label": "Ja Morant",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q59656031",
+   "sl": 38
+  },
+  {
+   "label": "Leandro Barbosa",
+   "aliases": [
+    "Leandro Mateus Barbosa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q58335",
+   "sl": 38
+  },
+  {
+   "label": "Jalen Brunson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17305725",
+   "sl": 37
+  },
+  {
+   "label": "Tyson Chandler",
+   "aliases": [
+    "Tyson Cleotis Chandler"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q297146",
+   "sl": 37
+  },
+  {
+   "label": "Grant Hill",
+   "aliases": [
+    "Grant Henry Hill"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q311895",
+   "sl": 37
+  },
+  {
+   "label": "LaMarcus Aldridge",
+   "aliases": [
+    "LaMarcus Nurae Aldridge"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316243",
+   "sl": 37
+  },
+  {
+   "label": "Ersan İlyasova",
+   "aliases": [
+    "İlyasova"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316336",
+   "sl": 37
+  },
+  {
+   "label": "Jonas Valančiūnas",
+   "aliases": [
+    "Jonas Valanciunas",
+    "Valančiūnas"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q380018",
+   "sl": 37
+  },
+  {
+   "label": "Aleksandar Đorđević",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q380033",
+   "sl": 37
+  },
+  {
+   "label": "Domantas Sabonis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5289916",
+   "sl": 37
+  },
+  {
+   "label": "Dennis Schröder",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q10862660",
+   "sl": 36
+  },
+  {
+   "label": "Kristaps Porziņģis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14834367",
+   "sl": 36
+  },
+  {
+   "label": "Muggsy Bogues",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q150502",
+   "sl": 36
+  },
+  {
+   "label": "Jaylen Brown",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19664817",
+   "sl": 36
+  },
+  {
+   "label": "Carlos Boozer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q310411",
+   "sl": 36
+  },
+  {
+   "label": "Mike Bibby",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q311542",
+   "sl": 36
+  },
+  {
+   "label": "Rudy Fernández",
+   "aliases": [
+    "Rudy fernandez"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q312651",
+   "sl": 36
+  },
+  {
+   "label": "Manute Bol",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q313479",
+   "sl": 36
+  },
+  {
+   "label": "Šarūnas Jasikevičius",
+   "aliases": [
+    "Jasikevičius",
+    "Šaras",
+    "Sarunas Jasikevicius"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316252",
+   "sl": 36
+  },
+  {
+   "label": "Boris Diaw",
+   "aliases": [
+    "Boris Babacar Diaw-Riffiod"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q317527",
+   "sl": 36
+  },
+  {
+   "label": "Aleksey Şved",
+   "aliases": [
+    "Aleksey Shved",
+    "Aleksey Viktorovich Shved",
+    "Alexey Shved"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q334702",
+   "sl": 36
+  },
+  {
+   "label": "Doc Rivers",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q352093",
+   "sl": 36
+  },
+  {
+   "label": "Nicolas Batum",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q352114",
+   "sl": 36
+  },
+  {
+   "label": "Marcin Gortat",
+   "aliases": [
+    "Marcin Janusz Gortat"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q358723",
+   "sl": 36
+  },
+  {
+   "label": "Andrew Wiggins",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4758911",
+   "sl": 36
+  },
+  {
+   "label": "JaVale McGee",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q553512",
+   "sl": 36
+  },
+  {
+   "label": "Žydrūnas Ilgauskas",
+   "aliases": [
+    "Ilgauskas",
+    "Zydrunas Ilgauskas"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q72353",
+   "sl": 36
+  },
+  {
+   "label": "Joe Johnson",
+   "aliases": [
+    "Joe Marcus Johnson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q132208",
+   "sl": 35
+  },
+  {
+   "label": "Dino Rađa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q142214",
+   "sl": 35
+  },
+  {
+   "label": "Zach LaVine",
+   "aliases": [
+    "Zachary LaVine"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q15908942",
+   "sl": 35
+  },
+  {
+   "label": "Bam Adebayo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21620668",
+   "sl": 35
+  },
+  {
+   "label": "Lonzo Ball",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q23542695",
+   "sl": 35
+  },
+  {
+   "label": "Álex Abrines",
+   "aliases": [
+    "Alex Abrines"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q250534",
+   "sl": 35
+  },
+  {
+   "label": "Dave Cowens",
+   "aliases": [
+    "David William Cowens"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q264393",
+   "sl": 35
+  },
+  {
+   "label": "Elton Brand",
+   "aliases": [
+    "Elton Tyron Brand"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q310281",
+   "sl": 35
+  },
+  {
+   "label": "Richard Hamilton",
+   "aliases": [
+    "Richard 'Rip' Hamilton",
+    "Richard Clay Hamilton"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q313510",
+   "sl": 35
+  },
+  {
+   "label": "Chris Webber",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q314415",
+   "sl": 35
+  },
+  {
+   "label": "Nate Robinson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q315104",
+   "sl": 35
+  },
+  {
+   "label": "Emeka Okafor",
+   "aliases": [
+    "Chukwuemeka Ndubuisi Okafor"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316258",
+   "sl": 35
+  },
+  {
+   "label": "Walt Frazier",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q348696",
+   "sl": 35
+  },
+  {
+   "label": "Willis Reed",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q380515",
+   "sl": 35
+  },
+  {
+   "label": "Marco Belinelli",
+   "aliases": [
+    "Marco Stefano Belinelli"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q443724",
+   "sl": 35
+  },
+  {
+   "label": "Tyrese Haliburton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q63190352",
+   "sl": 35
+  },
+  {
+   "label": "Jusuf Nurkić",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q115915",
+   "sl": 34
+  },
+  {
+   "label": "Cedi Osman",
+   "aliases": [
+    "Cedi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q13860876",
+   "sl": 34
+  },
+  {
+   "label": "Jamal Murray",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20711111",
+   "sl": 34
+  },
+  {
+   "label": "Bogdan Bogdanović",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q245990",
+   "sl": 34
+  },
+  {
+   "label": "Ömer Aşık",
+   "aliases": [
+    "Ömer Faruk Aşık"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q297474",
+   "sl": 34
+  },
+  {
+   "label": "Donovan Mitchell",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q30122104",
+   "sl": 34
+  },
+  {
+   "label": "Brandon Roy",
+   "aliases": [
+    "Brandon Dawayne Roy"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q313485",
+   "sl": 34
+  },
+  {
+   "label": "Greg Oden",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q313487",
+   "sl": 34
+  },
+  {
+   "label": "Michael Redd",
+   "aliases": [
+    "Michael Wesley Redd"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q313488",
+   "sl": 34
+  },
+  {
+   "label": "Jermaine O'Neal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q313499",
+   "sl": 34
+  },
+  {
+   "label": "Luis Scola",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q314071",
+   "sl": 34
+  },
+  {
+   "label": "Penny Hardaway",
+   "aliases": [
+    "Anfernee hardaway"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q317209",
+   "sl": 34
+  },
+  {
+   "label": "Gerald Wallace",
+   "aliases": [
+    "Gerald Jermaine Wallace"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q317583",
+   "sl": 34
+  },
+  {
+   "label": "Saša Vujačić",
+   "aliases": [
+    "Aleksandar Vujacic",
+    "Aleksandar Vujačić",
+    "Sasa Vujacic",
+    "Sasha Vujacic",
+    "Sasha Vujačić"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q318926",
+   "sl": 34
+  },
+  {
+   "label": "Stephon Marbury",
+   "aliases": [
+    "Stephon Xavier Marbury"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q319336",
+   "sl": 34
+  },
+  {
+   "label": "Timofey Mozgov",
+   "aliases": [
+    "Timofey Pavloviç Mozgov",
+    "Timofey Pavlovich Mozgov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q352668",
+   "sl": 34
+  },
+  {
+   "label": "Maybyner Rodney Hilario",
+   "aliases": [
+    "Nenê",
+    "Nenê Hilario"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q357438",
+   "sl": 34
+  },
+  {
+   "label": "DeMarcus Cousins",
+   "aliases": [
+    "DeMarcus Amir Cousins"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q464312",
+   "sl": 34
+  },
+  {
+   "label": "Nikola Mirotić",
+   "aliases": [
+    "Nikola Mirotić Stajović"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q611560",
+   "sl": 34
+  },
+  {
+   "label": "Kyle Lowry",
+   "aliases": [
+    "Kyle Terrell Lowry"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q974603",
+   "sl": 34
+  },
+  {
+   "label": "Jason Richardson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1685",
+   "sl": 34
+  },
+  {
+   "label": "Danilo Gallinari",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q60118",
+   "sl": 34
+  },
+  {
+   "label": "DeAndre Jordan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q60478",
+   "sl": 34
+  },
+  {
+   "label": "Aaron Gordon",
+   "aliases": [
+    "Aaron Addison Gordon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q12058834",
+   "sl": 33
+  },
+  {
+   "label": "Lauri Markkanen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19706820",
+   "sl": 33
+  },
+  {
+   "label": "Harrison Barnes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q222851",
+   "sl": 33
+  },
+  {
+   "label": "Pascal Siakam",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q23541220",
+   "sl": 33
+  },
+  {
+   "label": "Evan Fournier",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2504840",
+   "sl": 33
+  },
+  {
+   "label": "Baron Davis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q313486",
+   "sl": 33
+  },
+  {
+   "label": "Jorge Garbajosa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q316577",
+   "sl": 33
+  },
+  {
+   "label": "Mehmet Okur",
+   "aliases": [
+    "Mehmet Murat Okur"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q317045",
+   "sl": 33
+  },
+  {
+   "label": "Isaiah Thomas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q336030",
+   "sl": 33
+  },
+  {
+   "label": "John Wall",
+   "aliases": [
+    "Johnathan Hildred Wall"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q337370",
+   "sl": 33
+  },
+  {
+   "label": "Joe Dumars",
+   "aliases": [
+    "Joe Dumars III"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q348598",
+   "sl": 33
+  },
+  {
+   "label": "Shareef Abdur-Rahim",
+   "aliases": [
+    "Julius Shareef Abdur-Rahim"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q352073",
+   "sl": 33
+  },
+  {
+   "label": "George Gervin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q352110",
+   "sl": 33
+  },
+  {
+   "label": "Tiago Splitter",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q352168",
+   "sl": 33
+  },
+  {
+   "label": "Dave Bing",
+   "aliases": [
+    "David Bing"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q440121",
+   "sl": 33
+  },
+  {
+   "label": "Bill Bradley",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q504025",
+   "sl": 33
+  },
+  {
+   "label": "Khris Middleton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q558663",
+   "sl": 33
+  },
+  {
+   "label": "Patty Mills",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q952921",
+   "sl": 33
+  },
+  {
+   "label": "Sergio Rodríguez",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q125060",
+   "sl": 32
+  },
+  {
+   "label": "Willy Hernangómez",
+   "aliases": [
+    "Guillermo Hernangomez Geuer"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1554023",
+   "sl": 32
+  },
+  {
+   "label": "Kemba Walker",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q166871",
+   "sl": 32
+  },
+  {
+   "label": "Ben Simmons",
+   "aliases": [
+    "Benjamin David Simmons",
+    "Benjamin Simmons"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q18638003",
+   "sl": 32
+  },
+  {
+   "label": "Rui Hachimura",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q22959347",
+   "sl": 32
+  },
+  {
+   "label": "Dario Šarić",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2526170",
+   "sl": 32
+  },
+  {
+   "label": "Carlos Delfino",
+   "aliases": [
+    "Carlos Francisco Delfino"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q278116",
+   "sl": 32
+  },
+  {
+   "label": "LaMelo Ball",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q28741203",
+   "sl": 32
+  },
+  {
+   "label": "Trae Young",
+   "aliases": [
+    "Rayford Trae Young"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q29045112",
+   "sl": 32
+  },
+  {
+   "label": "Zion Williamson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29165842",
+   "sl": 32
+  },
+  {
+   "label": "Eric Gordon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q360993",
+   "sl": 32
+  },
+  {
+   "label": "David Andersen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q363409",
+   "sl": 32
+  },
+  {
+   "label": "Rudy Gay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q370275",
+   "sl": 32
+  },
+  {
+   "label": "Mitch Richmond",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q375767",
+   "sl": 32
+  },
+  {
+   "label": "Jan Veselý",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q441654",
+   "sl": 32
+  },
+  {
+   "label": "Nate Archibald",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q451780",
+   "sl": 32
+  },
+  {
+   "label": "Paul Arizin",
+   "aliases": [
+    "Paul Joseph Arizin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q456766",
+   "sl": 32
+  },
+  {
+   "label": "Gheorghe Mureșan",
+   "aliases": [
+    "Gheorghe Dumitru Mureşan",
+    "Gheorghe muresan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q460116",
+   "sl": 32
+  },
+  {
+   "label": "Brook Lopez",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q460131",
+   "sl": 32
+  },
+  {
+   "label": "Alex Len",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4717362",
+   "sl": 32
+  },
+  {
+   "label": "Bob McAdoo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q553232",
+   "sl": 32
+  },
+  {
+   "label": "Nikola Vučević",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q659886",
+   "sl": 32
+  },
+  {
+   "label": "Steven Adams",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7614435",
+   "sl": 32
+  },
+  {
+   "label": "Chris Kaman",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q77044",
+   "sl": 32
+  },
+  {
+   "label": "Shawn Bradley",
+   "aliases": [
+    "Shawn Paul Bradley"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q57596",
+   "sl": 32
+  },
+  {
+   "label": "Shawn Kemp",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q150510",
+   "sl": 31
+  },
+  {
+   "label": "D'Angelo Russell",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q18749170",
+   "sl": 31
+  },
+  {
+   "label": "Brandon Ingram",
+   "aliases": [
+    "Brandon Xavier Ingram"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19880865",
+   "sl": 31
+  },
+  {
+   "label": "Derrick White",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q30122669",
+   "sl": 31
+  },
+  {
+   "label": "Jason Terry",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q312648",
+   "sl": 31
+  },
+  {
+   "label": "Earl Boykins",
+   "aliases": [
+    "Earl Antoine Boykins"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q313473",
+   "sl": 31
+  },
+  {
+   "label": "Andrew Bynum",
+   "aliases": [
+    "Andrew Lee Bynum"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q314822",
+   "sl": 31
+  },
+  {
+   "label": "Jameer Nelson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q317021",
+   "sl": 31
+  },
+  {
+   "label": "Danny Granger",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q318929",
+   "sl": 31
+  },
+  {
+   "label": "Dennis Johnson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q352162",
+   "sl": 31
+  },
+  {
+   "label": "Tim Hardaway",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q352319",
+   "sl": 31
+  },
+  {
+   "label": "Jeff Green",
+   "aliases": [
+    "Jeffrey Lynn Green"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q358704",
+   "sl": 31
+  },
+  {
+   "label": "Robert Horry",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q364394",
+   "sl": 31
+  },
+  {
+   "label": "J. J. Redick",
+   "aliases": [
+    "JJ Redick"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q369109",
+   "sl": 31
+  },
+  {
+   "label": "Ron Harper",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q372180",
+   "sl": 31
+  },
+  {
+   "label": "Kyle Korver",
+   "aliases": [
+    "Kyle Elliot Korver"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q375525",
+   "sl": 31
+  },
+  {
+   "label": "Richard Jefferson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q377693",
+   "sl": 31
+  },
+  {
+   "label": "Christian Laettner",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q433148",
+   "sl": 31
+  },
+  {
+   "label": "Wes Unseld",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q456776",
+   "sl": 31
+  },
+  {
+   "label": "Mirza Teletović",
+   "aliases": [
+    "Mirza Teletovic"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q470698",
+   "sl": 31
+  },
+  {
+   "label": "Anthony Bennett",
+   "aliases": [
+    "Anthony Harris Bennett"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4772101",
+   "sl": 31
+  },
+  {
+   "label": "Dolph Schayes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q514456",
+   "sl": 31
+  },
+  {
+   "label": "Al Horford",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q521931",
+   "sl": 31
+  },
+  {
+   "label": "Franz Wagner",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q53394086",
+   "sl": 31
+  },
+  {
+   "label": "Danny Green",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q555436",
+   "sl": 31
+  },
+  {
+   "label": "Marcus Smart",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6758454",
+   "sl": 31
+  },
+  {
+   "label": "Chuck Connors",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q705738",
+   "sl": 31
+  },
+  {
+   "label": "Bradley Beal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q897000",
+   "sl": 31
+  },
+  {
+   "label": "Gordon Hayward",
+   "aliases": [
+    "Gordon Daniel Hayward"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q919197",
+   "sl": 31
+  },
+  {
+   "label": "Tomáš Satoranský",
+   "aliases": [
+    "Tomas Satoransky"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q966111",
+   "sl": 31
+  },
+  {
+   "label": "Tornike Şengelia",
+   "aliases": [
+    "Tornike Shengelia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q983599",
+   "sl": 31
+  },
+  {
+   "label": "Boban Marjanović",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1277708",
+   "sl": 30
+  },
+  {
+   "label": "Dante Exum",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14469440",
+   "sl": 30
+  },
+  {
+   "label": "Julius Randle",
+   "aliases": [
+    "Julius Deion Randle"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q15623860",
+   "sl": 30
+  },
+  {
+   "label": "Rashard Lewis",
+   "aliases": [
+    "Rashard Quovon Lewis"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q175441",
+   "sl": 30
+  },
+  {
+   "label": "Mario Hezonja",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2024753",
+   "sl": 30
+  },
+  {
+   "label": "Matthew Dellavedova",
+   "aliases": [
+    "Matthew William Dellavedova"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2434352",
+   "sl": 30
+  },
+  {
+   "label": "Linas Kleiza",
+   "aliases": [
+    "Kleiza"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q316261",
+   "sl": 30
+  },
+  {
+   "label": "Viktor Khryapa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q316580",
+   "sl": 30
+  },
+  {
+   "label": "Antonio McDyess",
+   "aliases": [
+    "Antonio Keithflen McDyess"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q317065",
+   "sl": 30
+  },
+  {
+   "label": "Ben Gordon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q318908",
+   "sl": 30
+  },
+  {
+   "label": "Josh Smith",
+   "aliases": [
+    "Joshua Smith"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q319313",
+   "sl": 30
+  },
+  {
+   "label": "Kelly Olynyk",
+   "aliases": [
+    "Kelly Tyler Olynyk"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3194911",
+   "sl": 30
+  },
+  {
+   "label": "Michael Beasley",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q352696",
+   "sl": 30
+  },
+  {
+   "label": "Trevor Ariza",
+   "aliases": [
+    "Trevor Anthony Ariza"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q358108",
+   "sl": 30
+  },
+  {
+   "label": "Mario Chalmers",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q370486",
+   "sl": 30
+  },
+  {
+   "label": "Darius Songaila",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q380006",
+   "sl": 30
+  },
+  {
+   "label": "Jamal Crawford",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q447286",
+   "sl": 30
+  },
+  {
+   "label": "Shane Battier",
+   "aliases": [
+    "Shane Courtney Battier"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q524480",
+   "sl": 30
+  },
+  {
+   "label": "Nando de Colo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q554866",
+   "sl": 30
+  },
+  {
+   "label": "Jo Jo White",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q598416",
+   "sl": 30
+  },
+  {
+   "label": "Anthony Edwards",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q60951627",
+   "sl": 30
+  },
+  {
+   "label": "Bismack Biyombo",
+   "aliases": [
+    "Bismack Biyombo Sumba"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q736301",
+   "sl": 30
+  },
+  {
+   "label": "Nate Thurmond",
+   "aliases": [
+    "Nathaniel Thurmond"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q961786",
+   "sl": 30
+  },
+  {
+   "label": "Joe Ingles",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q975474",
+   "sl": 30
+  },
+  {
+   "label": "Kentavious Caldwell-Pope",
+   "aliases": [
+    "KCP",
+    "Kentavious Tannell Caldwell-Pope"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q13562909",
+   "sl": 29
+  },
+  {
+   "label": "Zach Randolph",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q139376",
+   "sl": 29
+  },
+  {
+   "label": "Jason Collins",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2317740",
+   "sl": 29
+  },
+  {
+   "label": "Jordan Farmar",
+   "aliases": [
+    "Jordan Robert Farmar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q313045",
+   "sl": 29
+  },
+  {
+   "label": "Brandon Jennings",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q314409",
+   "sl": 29
+  },
+  {
+   "label": "Kirk Hinrich",
+   "aliases": [
+    "Kirk James Hinrich"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q314413",
+   "sl": 29
+  },
+  {
+   "label": "Kwame Brown",
+   "aliases": [
+    "Kwame James Brown"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q317037",
+   "sl": 29
+  },
+  {
+   "label": "Jason Kapono",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q334470",
+   "sl": 29
+  },
+  {
+   "label": "Glen Davis",
+   "aliases": [
+    "Ronald Glen Davis"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q337729",
+   "sl": 29
+  },
+  {
+   "label": "Taj Gibson",
+   "aliases": [
+    "Taj Jami Gibson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q348734",
+   "sl": 29
+  },
+  {
+   "label": "Sergey Monya",
+   "aliases": [
+    "Sergei Monia",
+    "Sergey Aleksandroviç Monya"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q351032",
+   "sl": 29
+  },
+  {
+   "label": "Yi Jianlian",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q352064",
+   "sl": 29
+  },
+  {
+   "label": "Mark Eaton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q357757",
+   "sl": 29
+  },
+  {
+   "label": "Anderson Varejão",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q363445",
+   "sl": 29
+  },
+  {
+   "label": "Fabricio Oberto",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q364321",
+   "sl": 29
+  },
+  {
+   "label": "Caron Butler",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q370268",
+   "sl": 29
+  },
+  {
+   "label": "José Juan Barea",
+   "aliases": [
+    "J. J. Barea"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q371193",
+   "sl": 29
+  },
+  {
+   "label": "Mike Miller",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q380541",
+   "sl": 29
+  },
+  {
+   "label": "Andris Biedriņš",
+   "aliases": [
+    "Andris Biedrins"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q380812",
+   "sl": 29
+  },
+  {
+   "label": "Al-Farouq Aminu",
+   "aliases": [
+    "Al-Farouq Ajiede Aminu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q427720",
+   "sl": 29
+  },
+  {
+   "label": "Horace Grant",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q440210",
+   "sl": 29
+  },
+  {
+   "label": "Sam Jones",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q440357",
+   "sl": 29
+  },
+  {
+   "label": "Tony Allen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q443412",
+   "sl": 29
+  },
+  {
+   "label": "Nikola Peković",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q443678",
+   "sl": 29
+  },
+  {
+   "label": "Andrés Nocioni",
+   "aliases": [
+    "Andres Nocioni"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q444027",
+   "sl": 29
+  },
+  {
+   "label": "Jonas Jerebko",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q455831",
+   "sl": 29
+  },
+  {
+   "label": "Pero Antić",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q508713",
+   "sl": 29
+  },
+  {
+   "label": "Nemanja Bjelica",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q512310",
+   "sl": 29
+  },
+  {
+   "label": "Cade Cunningham",
+   "aliases": [
+    "Cade Cunningham",
+    "Cade Cunnigham"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q65030944",
+   "sl": 29
+  },
+  {
+   "label": "Alperen Şengün",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q66133404",
+   "sl": 29
+  },
+  {
+   "label": "J. R. Smith",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q669334",
+   "sl": 29
+  },
+  {
+   "label": "Aron Baynes",
+   "aliases": [
+    "Aron John Baynes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q698125",
+   "sl": 29
+  },
+  {
+   "label": "Chris Andersen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q717944",
+   "sl": 29
+  },
+  {
+   "label": "Dāvis Bertāns",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q744920",
+   "sl": 29
+  },
+  {
+   "label": "Patrick Beverley",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q918596",
+   "sl": 29
+  },
+  {
+   "label": "Kenneth Faried",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q928077",
+   "sl": 29
+  },
+  {
+   "label": "Detlef Schrempf",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q61675",
+   "sl": 29
+  },
+  {
+   "label": "Kendrick Perkins",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131942",
+   "sl": 28
+  },
+  {
+   "label": "Sviatoslav Mykhailiuk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14901752",
+   "sl": 28
+  },
+  {
+   "label": "Juan Hernangómez",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q18644229",
+   "sl": 28
+  },
+  {
+   "label": "Džanan Musa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19577360",
+   "sl": 28
+  },
+  {
+   "label": "De'Aaron Fox",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21621315",
+   "sl": 28
+  },
+  {
+   "label": "Tobias Harris",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2481543",
+   "sl": 28
+  },
+  {
+   "label": "Derek Fisher",
+   "aliases": [
+    "Derek Lamar Fisher"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q314621",
+   "sl": 28
+  },
+  {
+   "label": "Rick Carlisle",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q339256",
+   "sl": 28
+  },
+  {
+   "label": "Adam Morrison",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q350464",
+   "sl": 28
+  },
+  {
+   "label": "Mo Williams",
+   "aliases": [
+    "Maurice Williams"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q352118",
+   "sl": 28
+  },
+  {
+   "label": "Hasheem Thabeet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q358093",
+   "sl": 28
+  },
+  {
+   "label": "Rasho Nesterović",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q359370",
+   "sl": 28
+  },
+  {
+   "label": "Pablo Prigioni",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q359401",
+   "sl": 28
+  },
+  {
+   "label": "Raúl López",
+   "aliases": [
+    "Raül López"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q360894",
+   "sl": 28
+  },
+  {
+   "label": "Sam Cassell",
+   "aliases": [
+    "Sam Cassel",
+    "Samuel James Cassell"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q360955",
+   "sl": 28
+  },
+  {
+   "label": "Marcus Camby",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q361134",
+   "sl": 28
+  },
+  {
+   "label": "Kenyon Martin",
+   "aliases": [
+    "Kenyon Lee Martin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q362214",
+   "sl": 28
+  },
+  {
+   "label": "Kris Humphries",
+   "aliases": [
+    "Kris Nathan Humphries"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q363421",
+   "sl": 28
+  },
+  {
+   "label": "Vasileios Spanoulis",
+   "aliases": [
+    "Kill Bill",
+    "Vassilis Spanoulis"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q364367",
+   "sl": 28
+  },
+  {
+   "label": "Aleksandr Kaun",
+   "aliases": [
+    "Sasha Kaun"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q371250",
+   "sl": 28
+  },
+  {
+   "label": "Ryan Anderson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q376586",
+   "sl": 28
+  },
+  {
+   "label": "Igor Rakočević",
+   "aliases": [
+    "Igor rakocevic"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q380015",
+   "sl": 28
+  },
+  {
+   "label": "Monta Ellis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q381746",
+   "sl": 28
+  },
+  {
+   "label": "Steve Smith",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q463200",
+   "sl": 28
+  },
+  {
+   "label": "David Lee",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q463212",
+   "sl": 28
+  },
+  {
+   "label": "Larry Johnson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q463635",
+   "sl": 28
+  },
+  {
+   "label": "C. J. McCollum",
+   "aliases": [
+    "CJ McCollum"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5006560",
+   "sl": 28
+  },
+  {
+   "label": "Udonis Haslem",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q514592",
+   "sl": 28
+  },
+  {
+   "label": "Mike Conley Jr.",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q921340",
+   "sl": 28
+  },
+  {
+   "label": "Mahmoud Abdul-Rauf",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q922355",
+   "sl": 28
+  },
+  {
+   "label": "Tristan Thompson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q973212",
+   "sl": 28
+  }
+ ],
+ "built": true
+}

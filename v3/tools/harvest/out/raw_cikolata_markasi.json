@@ -1,0 +1,810 @@
+{
+ "pool": "cikolata_markasi",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Nestlé",
+   "aliases": [
+    "Nestle"
+   ],
+   "year": 1866,
+   "approx": false,
+   "src": "Q160746",
+   "sl": 92
+  },
+  {
+   "label": "M&M's",
+   "aliases": [],
+   "year": 1941,
+   "approx": false,
+   "src": "Q739550",
+   "sl": 49
+  },
+  {
+   "label": "Kit Kat",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "Q367251",
+   "sl": 46
+  },
+  {
+   "label": "Toblerone",
+   "aliases": [],
+   "year": 1908,
+   "approx": false,
+   "src": "Q215707",
+   "sl": 46
+  },
+  {
+   "label": "Snickers",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q714179",
+   "sl": 45
+  },
+  {
+   "label": "Ferrero",
+   "aliases": [
+    "FERRERO International",
+    "Ferrero SpA"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q269792",
+   "sl": 44
+  },
+  {
+   "label": "Kinder Surprise",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q181042",
+   "sl": 43
+  },
+  {
+   "label": "Lindt & Sprüngli",
+   "aliases": [],
+   "year": 1898,
+   "approx": false,
+   "src": "Q152822",
+   "sl": 42
+  },
+  {
+   "label": "Milka",
+   "aliases": [],
+   "year": 1943,
+   "approx": false,
+   "src": "Q757388",
+   "sl": 41
+  },
+  {
+   "label": "Mars",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "Q31305",
+   "sl": 39
+  },
+  {
+   "label": "Cadbury",
+   "aliases": [],
+   "year": 1824,
+   "approx": false,
+   "src": "Q6677525",
+   "sl": 38
+  },
+  {
+   "label": "Bounty",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "Q895167",
+   "sl": 35
+  },
+  {
+   "label": "Twix",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q869733",
+   "sl": 35
+  },
+  {
+   "label": "Skittles",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q868612",
+   "sl": 34
+  },
+  {
+   "label": "Ülker",
+   "aliases": [
+    "Ülker Bisküvi Sanayi",
+    "Ülker Çikolata San.",
+    "Ülker gıda"
+   ],
+   "year": 1944,
+   "approx": false,
+   "src": "Q334789",
+   "sl": 32
+  },
+  {
+   "label": "The Hershey Company",
+   "aliases": [],
+   "year": 1894,
+   "approx": false,
+   "src": "Q1056637",
+   "sl": 32
+  },
+  {
+   "label": "Kinder Bueno",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q2297653",
+   "sl": 26
+  },
+  {
+   "label": "Godiva Chocolatier",
+   "aliases": [
+    "Godiva"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q931084",
+   "sl": 25
+  },
+  {
+   "label": "Whiskas",
+   "aliases": [],
+   "year": 1936,
+   "approx": false,
+   "src": "Q163355",
+   "sl": 25
+  },
+  {
+   "label": "Milton S. Hershey",
+   "aliases": [
+    "Milton Snavely Hershey",
+    "Milton Hershey"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q737720",
+   "sl": 25
+  },
+  {
+   "label": "After Eight",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q388973",
+   "sl": 24
+  },
+  {
+   "label": "Royal Canin",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q1849609",
+   "sl": 24
+  },
+  {
+   "label": "Milky Way",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q1752705",
+   "sl": 24
+  },
+  {
+   "label": "Askeri çikolata",
+   "aliases": [
+    "military chocolate"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1072093",
+   "sl": 23
+  },
+  {
+   "label": "Côte d'Or",
+   "aliases": [],
+   "year": 1883,
+   "approx": false,
+   "src": "Q1150967",
+   "sl": 22
+  },
+  {
+   "label": "Ritter Sport",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "Q678388",
+   "sl": 22
+  },
+  {
+   "label": "Maltesers",
+   "aliases": [],
+   "year": 1936,
+   "approx": false,
+   "src": "Q2716518",
+   "sl": 22
+  },
+  {
+   "label": "Kinder Joy",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q15975817",
+   "sl": 21
+  },
+  {
+   "label": "Ülker Spor ve Etkinlik Salonu",
+   "aliases": [
+    "Fenerbahçe Ülker City",
+    "Ülker Arena",
+    "Ülker Sports Arena"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q334778",
+   "sl": 21
+  },
+  {
+   "label": "Strauss Group",
+   "aliases": [
+    "Strauss Group Ltd."
+   ],
+   "year": 1933,
+   "approx": false,
+   "src": "Q2120877",
+   "sl": 19
+  },
+  {
+   "label": "Ezaki Glico",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "Q391534",
+   "sl": 19
+  },
+  {
+   "label": "Fazer",
+   "aliases": [],
+   "year": 1891,
+   "approx": false,
+   "src": "Q996907",
+   "sl": 18
+  },
+  {
+   "label": "Guylian",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q1968624",
+   "sl": 17
+  },
+  {
+   "label": "Túró Rudi",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q432001",
+   "sl": 17
+  },
+  {
+   "label": "Kinder Chocolate",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q1059233",
+   "sl": 17
+  },
+  {
+   "label": "Barry Callebaut",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q809018",
+   "sl": 16
+  },
+  {
+   "label": "Feastables",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q115273234",
+   "sl": 16
+  },
+  {
+   "label": "Halls",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q691584",
+   "sl": 15
+  },
+  {
+   "label": "İlter Türkmen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8080093",
+   "sl": 15
+  },
+  {
+   "label": "United Biscuits",
+   "aliases": [],
+   "year": 1948,
+   "approx": false,
+   "src": "Q3178170",
+   "sl": 15
+  },
+  {
+   "label": "Kalıp şeker",
+   "aliases": [
+    "candy bar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q11312555",
+   "sl": 14
+  },
+  {
+   "label": "Sabri Ülker",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6580509",
+   "sl": 14
+  },
+  {
+   "label": "Cadbury Dairy Milk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5016270",
+   "sl": 13
+  },
+  {
+   "label": "Ben's Original",
+   "aliases": [
+    "Uncle Ben's"
+   ],
+   "year": 1943,
+   "approx": false,
+   "src": "Q566095",
+   "sl": 13
+  },
+  {
+   "label": "Kinder",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q15410057",
+   "sl": 13
+  },
+  {
+   "label": "Reese's Peanut Butter Cups",
+   "aliases": [],
+   "year": 1928,
+   "approx": false,
+   "src": "Q2136612",
+   "sl": 13
+  },
+  {
+   "label": "Daim bar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1849201",
+   "sl": 12
+  },
+  {
+   "label": "Pedigree Petfoods",
+   "aliases": [],
+   "year": 1934,
+   "approx": false,
+   "src": "Q2027177",
+   "sl": 12
+  },
+  {
+   "label": "Kinder Happy Hippo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q464501",
+   "sl": 12
+  },
+  {
+   "label": "Yıldız Holding",
+   "aliases": [],
+   "year": 1944,
+   "approx": false,
+   "src": "Q15043910",
+   "sl": 12
+  },
+  {
+   "label": "Marabou",
+   "aliases": [],
+   "year": 1916,
+   "approx": false,
+   "src": "Q1812718",
+   "sl": 12
+  },
+  {
+   "label": "Meiji Holdings",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q11512295",
+   "sl": 12
+  },
+  {
+   "label": "Hershey's Kisses",
+   "aliases": [],
+   "year": 1907,
+   "approx": false,
+   "src": "Q2893738",
+   "sl": 11
+  },
+  {
+   "label": "Dove",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3038279",
+   "sl": 11
+  },
+  {
+   "label": "Balisto",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q468828",
+   "sl": 11
+  },
+  {
+   "label": "Nestlé Candy Shop",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q1154847",
+   "sl": 11
+  },
+  {
+   "label": "Galaxy",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q16242180",
+   "sl": 10
+  },
+  {
+   "label": "Celebrations",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2598611",
+   "sl": 10
+  },
+  {
+   "label": "3 Musketeers",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2816512",
+   "sl": 10
+  },
+  {
+   "label": "Stollwerck GmbH",
+   "aliases": [
+    "Stollwerck"
+   ],
+   "year": 1839,
+   "approx": false,
+   "src": "Q872843",
+   "sl": 10
+  },
+  {
+   "label": "Vichy Pastilles",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2357825",
+   "sl": 9
+  },
+  {
+   "label": "Rolo",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "Q1900223",
+   "sl": 9
+  },
+  {
+   "label": "Kendal Mint Cake",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6388856",
+   "sl": 9
+  },
+  {
+   "label": "Starburst",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3497102",
+   "sl": 9
+  },
+  {
+   "label": "Jelly Babies",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6176886",
+   "sl": 8
+  },
+  {
+   "label": "Mantecol",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q2053178",
+   "sl": 8
+  },
+  {
+   "label": "Black Thunder",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q4922024",
+   "sl": 8
+  },
+  {
+   "label": "Iams",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q1466792",
+   "sl": 8
+  },
+  {
+   "label": "Hershey bar",
+   "aliases": [],
+   "year": 1894,
+   "approx": false,
+   "src": "Q4793617",
+   "sl": 8
+  },
+  {
+   "label": "Altoids",
+   "aliases": [],
+   "year": 1780,
+   "approx": false,
+   "src": "Q2757310",
+   "sl": 8
+  },
+  {
+   "label": "Menier Chocolate",
+   "aliases": [],
+   "year": 1816,
+   "approx": false,
+   "src": "Q1581054",
+   "sl": 8
+  },
+  {
+   "label": "Cadbury Creme Egg",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q2932621",
+   "sl": 7
+  },
+  {
+   "label": "Carambar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q470995",
+   "sl": 7
+  },
+  {
+   "label": "Almond Joy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4733893",
+   "sl": 7
+  },
+  {
+   "label": "Oxo",
+   "aliases": [],
+   "year": 1910,
+   "approx": false,
+   "src": "Q373207",
+   "sl": 7
+  },
+  {
+   "label": "Plopp",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1811510",
+   "sl": 7
+  },
+  {
+   "label": "Eukanuba",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q4381947",
+   "sl": 7
+  },
+  {
+   "label": "Tootsie Roll",
+   "aliases": [],
+   "year": 1899,
+   "approx": false,
+   "src": "Q7824333",
+   "sl": 7
+  },
+  {
+   "label": "Mounds",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6919154",
+   "sl": 7
+  },
+  {
+   "label": "Whoppers",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q126392",
+   "sl": 7
+  },
+  {
+   "label": "Alpen Gold",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q4033817",
+   "sl": 6
+  },
+  {
+   "label": "Flake",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "Q4352160",
+   "sl": 6
+  },
+  {
+   "label": "Terry's Chocolate Orange",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "Q7704013",
+   "sl": 6
+  },
+  {
+   "label": "Cadbury Caramilk",
+   "aliases": [
+    "Caramilk"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q2937863",
+   "sl": 6
+  },
+  {
+   "label": "Ethel M",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2964298",
+   "sl": 6
+  },
+  {
+   "label": "Bournvita",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4950326",
+   "sl": 6
+  },
+  {
+   "label": "Wispa",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q15197142",
+   "sl": 6
+  },
+  {
+   "label": "Crunchie",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5190099",
+   "sl": 6
+  },
+  {
+   "label": "Green & Black's",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q3435718",
+   "sl": 6
+  },
+  {
+   "label": "A. Korkunov",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q4648063",
+   "sl": 6
+  },
+  {
+   "label": "Mr. Goodbar",
+   "aliases": [],
+   "year": 1925,
+   "approx": false,
+   "src": "Q6928712",
+   "sl": 6
+  },
+  {
+   "label": "Reese's Pieces",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q2358537",
+   "sl": 6
+  },
+  {
+   "label": "Oh Henry!",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "Q3349866",
+   "sl": 6
+  },
+  {
+   "label": "Heath bar",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q16242256",
+   "sl": 6
+  },
+  {
+   "label": "Hershey's Cookies 'n' Creme",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q5744487",
+   "sl": 6
+  },
+  {
+   "label": "ZERO bar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8063033",
+   "sl": 6
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "pool": "italya_bolgesi",
+ "mode": "k",
+ "expect": 20,
+ "yearKind": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Sicilya",
+   "aliases": [
+    "Sicilya Özerk Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1460",
+   "sl": 195
+  },
+  {
+   "label": "Sardinya",
+   "aliases": [
+    "Sardinya Özerk Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1462",
+   "sl": 188
+  },
+  {
+   "label": "Toskana",
+   "aliases": [
+    "Toskana Özerk Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1273",
+   "sl": 165
+  },
+  {
+   "label": "Lombardiya",
+   "aliases": [
+    "Lombardiya Özerk Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1210",
+   "sl": 161
+  },
+  {
+   "label": "Lazio",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1282",
+   "sl": 157
+  },
+  {
+   "label": "Piyemonte",
+   "aliases": [
+    "Piyemonte Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1216",
+   "sl": 156
+  },
+  {
+   "label": "Puglia",
+   "aliases": [
+    "Puglia Bölgesi",
+    "Pulya"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1447",
+   "sl": 155
+  },
+  {
+   "label": "Calabria",
+   "aliases": [
+    "Calabria Özerk Bölgesi",
+    "Kalabriya"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1458",
+   "sl": 154
+  },
+  {
+   "label": "Veneto",
+   "aliases": [
+    "Veneto Özerk Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1243",
+   "sl": 153
+  },
+  {
+   "label": "Abruzzo",
+   "aliases": [
+    "Abruzzo Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1284",
+   "sl": 149
+  },
+  {
+   "label": "Emilia-Romagna",
+   "aliases": [
+    "Emilia-Romagna Özerk Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1263",
+   "sl": 148
+  },
+  {
+   "label": "Campania",
+   "aliases": [
+    "Campania Özerk Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1438",
+   "sl": 146
+  },
+  {
+   "label": "Ligurya",
+   "aliases": [
+    "Ligurya Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1256",
+   "sl": 144
+  },
+  {
+   "label": "Basilicata",
+   "aliases": [
+    "Basilicata Özerk Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1452",
+   "sl": 139
+  },
+  {
+   "label": "Aosta Vadisi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1222",
+   "sl": 138
+  },
+  {
+   "label": "Umbria",
+   "aliases": [
+    "Umbria Özerk Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1280",
+   "sl": 138
+  },
+  {
+   "label": "Trentino-Alto Adige",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1237",
+   "sl": 134
+  },
+  {
+   "label": "Marche",
+   "aliases": [
+    "Marche Özerk Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1279",
+   "sl": 134
+  },
+  {
+   "label": "Friuli-Venezia Giulia",
+   "aliases": [
+    "Friuli-Venezia Guilia Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1250",
+   "sl": 133
+  },
+  {
+   "label": "Molise",
+   "aliases": [
+    "Molise Özerk Bölgesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1443",
+   "sl": 132
+  }
+ ]
+}

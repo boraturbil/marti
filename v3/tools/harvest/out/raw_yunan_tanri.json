@@ -1,0 +1,3515 @@
+{
+ "pool": "yunan_tanri",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Zeus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34201",
+   "sl": 145
+  },
+  {
+   "label": "Athena",
+   "aliases": [
+    "Minerva"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q37122",
+   "sl": 126
+  },
+  {
+   "label": "Aphrodite",
+   "aliases": [
+    "Afrodite"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q35500",
+   "sl": 125
+  },
+  {
+   "label": "Apollon",
+   "aliases": [
+    "Vulturus",
+    "Apollo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q37340",
+   "sl": 125
+  },
+  {
+   "label": "Artemis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q39503",
+   "sl": 113
+  },
+  {
+   "label": "Poseidon",
+   "aliases": [
+    "Posedon",
+    "Poseydon",
+    "Posiedon",
+    "Üç dişli yaba",
+    "Neptunus",
+    "Neptün"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q41127",
+   "sl": 110
+  },
+  {
+   "label": "Hermes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41484",
+   "sl": 109
+  },
+  {
+   "label": "Hera",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38012",
+   "sl": 106
+  },
+  {
+   "label": "Ares",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q40901",
+   "sl": 105
+  },
+  {
+   "label": "Hades",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41410",
+   "sl": 105
+  },
+  {
+   "label": "Dionysos",
+   "aliases": [
+    "Baküs",
+    "Dionisos",
+    "Dionysus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q41680",
+   "sl": 105
+  },
+  {
+   "label": "Demeter",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q40730",
+   "sl": 103
+  },
+  {
+   "label": "Prometheus",
+   "aliases": [
+    "Promete",
+    "Prometeus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q83160",
+   "sl": 100
+  },
+  {
+   "label": "Herkül",
+   "aliases": [
+    "Hercules",
+    "Heracles",
+    "Herakles"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q122248",
+   "sl": 99
+  },
+  {
+   "label": "Hephaestos",
+   "aliases": [
+    "Hephaestus",
+    "Hephaistos",
+    "Hephaistus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q44384",
+   "sl": 97
+  },
+  {
+   "label": "Hestia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41419",
+   "sl": 96
+  },
+  {
+   "label": "Eros",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q121973",
+   "sl": 95
+  },
+  {
+   "label": "Kronos",
+   "aliases": [
+    "Chronos",
+    "Kronus",
+    "Cronus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q44204",
+   "sl": 95
+  },
+  {
+   "label": "Uranüs",
+   "aliases": [
+    "Uranos",
+    "Yunan tanrısı Uranüs"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q79999",
+   "sl": 90
+  },
+  {
+   "label": "Perseus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q130832",
+   "sl": 87
+  },
+  {
+   "label": "Persephone",
+   "aliases": [
+    "Persefoni"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q45967",
+   "sl": 87
+  },
+  {
+   "label": "Atlas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q130818",
+   "sl": 86
+  },
+  {
+   "label": "Asklepios",
+   "aliases": [
+    "Asklepion",
+    "Asclepius"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q83223",
+   "sl": 84
+  },
+  {
+   "label": "Gaia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q93172",
+   "sl": 84
+  },
+  {
+   "label": "Rhea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q108419",
+   "sl": 81
+  },
+  {
+   "label": "Selene",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131585",
+   "sl": 79
+  },
+  {
+   "label": "Okeanos",
+   "aliases": [
+    "Oceanus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q161419",
+   "sl": 79
+  },
+  {
+   "label": "Helios",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q134270",
+   "sl": 78
+  },
+  {
+   "label": "Themis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q159168",
+   "sl": 76
+  },
+  {
+   "label": "Nyks",
+   "aliases": [
+    "Nox",
+    "Nyx"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131203",
+   "sl": 74
+  },
+  {
+   "label": "Tartarus",
+   "aliases": [
+    "Tartaros"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q101322",
+   "sl": 73
+  },
+  {
+   "label": "Eos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q178417",
+   "sl": 73
+  },
+  {
+   "label": "Nike",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q165023",
+   "sl": 71
+  },
+  {
+   "label": "Hekate",
+   "aliases": [
+    "Hecate"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131575",
+   "sl": 70
+  },
+  {
+   "label": "Kirke",
+   "aliases": [
+    "Circe",
+    "Kirki"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q187602",
+   "sl": 70
+  },
+  {
+   "label": "Mnemosyne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q102884",
+   "sl": 69
+  },
+  {
+   "label": "Pan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q132582",
+   "sl": 69
+  },
+  {
+   "label": "Adonis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q163920",
+   "sl": 69
+  },
+  {
+   "label": "Orion",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q201261",
+   "sl": 69
+  },
+  {
+   "label": "Leto",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q103107",
+   "sl": 67
+  },
+  {
+   "label": "Kharoon",
+   "aliases": [
+    "Charon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6612",
+   "sl": 67
+  },
+  {
+   "label": "Khaos",
+   "aliases": [
+    "Chaos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131090",
+   "sl": 66
+  },
+  {
+   "label": "Hebe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131125",
+   "sl": 66
+  },
+  {
+   "label": "Tethys",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q184216",
+   "sl": 66
+  },
+  {
+   "label": "Styks",
+   "aliases": [
+    "Styx"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q542758",
+   "sl": 66
+  },
+  {
+   "label": "Amphitrite",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q180222",
+   "sl": 65
+  },
+  {
+   "label": "Triton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q148030",
+   "sl": 64
+  },
+  {
+   "label": "Theia",
+   "aliases": [
+    "Basileia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q184232",
+   "sl": 64
+  },
+  {
+   "label": "Eris",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q140001",
+   "sl": 63
+  },
+  {
+   "label": "Hyperion",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q179209",
+   "sl": 63
+  },
+  {
+   "label": "Phoebe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q183281",
+   "sl": 63
+  },
+  {
+   "label": "İapetos",
+   "aliases": [
+    "İapetus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q179543",
+   "sl": 62
+  },
+  {
+   "label": "Tifon",
+   "aliases": [
+    "Typhon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q180237",
+   "sl": 62
+  },
+  {
+   "label": "Nemesis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q185747",
+   "sl": 62
+  },
+  {
+   "label": "Pontos",
+   "aliases": [
+    "Pontus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q190563",
+   "sl": 62
+  },
+  {
+   "label": "Ekhidna",
+   "aliases": [
+    "Echidna",
+    "Ekhinda"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q185670",
+   "sl": 61
+  },
+  {
+   "label": "Epimetheus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41054",
+   "sl": 61
+  },
+  {
+   "label": "Io",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q179014",
+   "sl": 60
+  },
+  {
+   "label": "İris",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q184570",
+   "sl": 60
+  },
+  {
+   "label": "Thanatos",
+   "aliases": [
+    "Tanatos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q199647",
+   "sl": 60
+  },
+  {
+   "label": "Erebus",
+   "aliases": [
+    "Erebos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131122",
+   "sl": 59
+  },
+  {
+   "label": "Koios",
+   "aliases": [
+    "Coeus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q182837",
+   "sl": 59
+  },
+  {
+   "label": "Aether",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q189175",
+   "sl": 59
+  },
+  {
+   "label": "Kriyus",
+   "aliases": [
+    "Krios",
+    "Crius",
+    "Kreios"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q192136",
+   "sl": 58
+  },
+  {
+   "label": "Skylla",
+   "aliases": [
+    "Scylla"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q193115",
+   "sl": 58
+  },
+  {
+   "label": "Metis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q190565",
+   "sl": 57
+  },
+  {
+   "label": "Kalypso",
+   "aliases": [
+    "Calypso"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q48961",
+   "sl": 57
+  },
+  {
+   "label": "Kibele",
+   "aliases": [
+    "Cibeles",
+    "Cybebe",
+    "Kuvava",
+    "Kybebe",
+    "Kybele",
+    "Matar Kubileya",
+    "Turrigera",
+    "Cybele"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q188236",
+   "sl": 56
+  },
+  {
+   "label": "Kharybdis",
+   "aliases": [
+    "Charybdis"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q192082",
+   "sl": 56
+  },
+  {
+   "label": "Hemera",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q192107",
+   "sl": 56
+  },
+  {
+   "label": "Daphne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q194015",
+   "sl": 54
+  },
+  {
+   "label": "Hypnos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q189347",
+   "sl": 53
+  },
+  {
+   "label": "Nereos",
+   "aliases": [
+    "Nereus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q189527",
+   "sl": 53
+  },
+  {
+   "label": "Harmonia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q978079",
+   "sl": 53
+  },
+  {
+   "label": "Phobos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q105019",
+   "sl": 52
+  },
+  {
+   "label": "Morpheos",
+   "aliases": [
+    "Morpheus",
+    "Düşler tanrısı Morpheus",
+    "Rüya tanrısı Morpheus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q194012",
+   "sl": 52
+  },
+  {
+   "label": "Proteos",
+   "aliases": [
+    "Proteus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q191481",
+   "sl": 51
+  },
+  {
+   "label": "Hygieia",
+   "aliases": [
+    "Hygeia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q202257",
+   "sl": 51
+  },
+  {
+   "label": "Hermafroditos",
+   "aliases": [
+    "Hermaphroditus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q204146",
+   "sl": 51
+  },
+  {
+   "label": "Serapis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q214554",
+   "sl": 51
+  },
+  {
+   "label": "Astarte",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q130274",
+   "sl": 50
+  },
+  {
+   "label": "Maia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q205233",
+   "sl": 50
+  },
+  {
+   "label": "Kronos",
+   "aliases": [
+    "Chronos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q272918",
+   "sl": 50
+  },
+  {
+   "label": "Psyche",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q843382",
+   "sl": 50
+  },
+  {
+   "label": "Phorkys",
+   "aliases": [
+    "Phorcys"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q200382",
+   "sl": 49
+  },
+  {
+   "label": "Keto",
+   "aliases": [
+    "Ceto"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q209489",
+   "sl": 49
+  },
+  {
+   "label": "Tyhe",
+   "aliases": [
+    "Tyche"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q213440",
+   "sl": 49
+  },
+  {
+   "label": "Boreas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q109220",
+   "sl": 48
+  },
+  {
+   "label": "Aeolos",
+   "aliases": [
+    "Aeolus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q172549",
+   "sl": 48
+  },
+  {
+   "label": "Dione",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q199923",
+   "sl": 48
+  },
+  {
+   "label": "Kallisto",
+   "aliases": [
+    "Callisto"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q203673",
+   "sl": 48
+  },
+  {
+   "label": "Eileithyia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q94066",
+   "sl": 48
+  },
+  {
+   "label": "Deimos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q106240",
+   "sl": 47
+  },
+  {
+   "label": "Eho",
+   "aliases": [
+    "Echo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q207368",
+   "sl": 47
+  },
+  {
+   "label": "Amalthea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q107785",
+   "sl": 46
+  },
+  {
+   "label": "Lethe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q161096",
+   "sl": 46
+  },
+  {
+   "label": "Ananke",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q332246",
+   "sl": 46
+  },
+  {
+   "label": "Zefiros",
+   "aliases": [
+    "Zephyrus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q467515",
+   "sl": 45
+  },
+  {
+   "label": "Pallas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q457294",
+   "sl": 44
+  },
+  {
+   "label": "Plutos",
+   "aliases": [
+    "Plutus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q205251",
+   "sl": 43
+  },
+  {
+   "label": "Aegina",
+   "aliases": [
+    "Aigina"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q321298",
+   "sl": 43
+  },
+  {
+   "label": "Dike",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q465875",
+   "sl": 43
+  },
+  {
+   "label": "Aheloos",
+   "aliases": [
+    "Achelous"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q391379",
+   "sl": 42
+  },
+  {
+   "label": "Aristaeus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q392435",
+   "sl": 42
+  },
+  {
+   "label": "Arethosa",
+   "aliases": [
+    "Arethusa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q643456",
+   "sl": 42
+  },
+  {
+   "label": "Doris",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q726279",
+   "sl": 42
+  },
+  {
+   "label": "Eurydike",
+   "aliases": [
+    "Eurydice"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q208588",
+   "sl": 41
+  },
+  {
+   "label": "Astraeos",
+   "aliases": [
+    "Astraeus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q250588",
+   "sl": 41
+  },
+  {
+   "label": "Kratos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q334447",
+   "sl": 41
+  },
+  {
+   "label": "Hymen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q506770",
+   "sl": 41
+  },
+  {
+   "label": "Eirene",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q214987",
+   "sl": 40
+  },
+  {
+   "label": "Pleione",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q463865",
+   "sl": 40
+  },
+  {
+   "label": "Enyo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q747657",
+   "sl": 40
+  },
+  {
+   "label": "Bia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q237224",
+   "sl": 39
+  },
+  {
+   "label": "Thaumas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q326767",
+   "sl": 39
+  },
+  {
+   "label": "Aglaea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4439972",
+   "sl": 39
+  },
+  {
+   "label": "Momos",
+   "aliases": [
+    "Momus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q465518",
+   "sl": 39
+  },
+  {
+   "label": "Eurynome",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q548099",
+   "sl": 38
+  },
+  {
+   "label": "Asopus",
+   "aliases": [
+    "Asopos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q622781",
+   "sl": 38
+  },
+  {
+   "label": "Zelus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q189208",
+   "sl": 37
+  },
+  {
+   "label": "Agave",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q381459",
+   "sl": 37
+  },
+  {
+   "label": "Eurybia",
+   "aliases": [
+    "Eurybie"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q506285",
+   "sl": 37
+  },
+  {
+   "label": "Helle",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q638578",
+   "sl": 37
+  },
+  {
+   "label": "Thalassa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q659437",
+   "sl": 37
+  },
+  {
+   "label": "Perses",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q660924",
+   "sl": 37
+  },
+  {
+   "label": "Inahos",
+   "aliases": [
+    "Inachus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q735623",
+   "sl": 37
+  },
+  {
+   "label": "Astraea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q742680",
+   "sl": 37
+  },
+  {
+   "label": "Taygete",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q112001",
+   "sl": 36
+  },
+  {
+   "label": "Asteria",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q18642285",
+   "sl": 36
+  },
+  {
+   "label": "Anteros",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q572133",
+   "sl": 36
+  },
+  {
+   "label": "Euphrosyne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q689422",
+   "sl": 36
+  },
+  {
+   "label": "Harpocrates",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q787492",
+   "sl": 36
+  },
+  {
+   "label": "Menoitious",
+   "aliases": [
+    "Menoetius"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8140979",
+   "sl": 36
+  },
+  {
+   "label": "Enkelados",
+   "aliases": [
+    "Enceladus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q845112",
+   "sl": 36
+  },
+  {
+   "label": "Panacea",
+   "aliases": [
+    "Panakeia",
+    "Panakeya"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q850227",
+   "sl": 36
+  },
+  {
+   "label": "Alpheos",
+   "aliases": [
+    "Alpheus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q911084",
+   "sl": 36
+  },
+  {
+   "label": "Ate",
+   "aliases": [
+    "Atë"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q210871",
+   "sl": 35
+  },
+  {
+   "label": "Atropos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q753294",
+   "sl": 35
+  },
+  {
+   "label": "Rodos",
+   "aliases": [
+    "Rhodos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q641286",
+   "sl": 34
+  },
+  {
+   "label": "Britomartis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q831577",
+   "sl": 34
+  },
+  {
+   "label": "Apate",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q617977",
+   "sl": 33
+  },
+  {
+   "label": "Perseis",
+   "aliases": [
+    "Perse"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1333108",
+   "sl": 32
+  },
+  {
+   "label": "Peitho",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q611171",
+   "sl": 32
+  },
+  {
+   "label": "Nephele",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q624551",
+   "sl": 32
+  },
+  {
+   "label": "Clotho",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q829669",
+   "sl": 32
+  },
+  {
+   "label": "Eunomia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q920416",
+   "sl": 32
+  },
+  {
+   "label": "Hesperus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q59697",
+   "sl": 32
+  },
+  {
+   "label": "Thalia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1260484",
+   "sl": 31
+  },
+  {
+   "label": "Caïssa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q580309",
+   "sl": 31
+  },
+  {
+   "label": "Phoroneus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q649624",
+   "sl": 31
+  },
+  {
+   "label": "Melikertes",
+   "aliases": [
+    "Melicertes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q738007",
+   "sl": 31
+  },
+  {
+   "label": "Despoina",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1146978",
+   "sl": 30
+  },
+  {
+   "label": "Philyra",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q398524",
+   "sl": 30
+  },
+  {
+   "label": "Asia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q605744",
+   "sl": 30
+  },
+  {
+   "label": "Salmakis",
+   "aliases": [
+    "Salmacis"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q828579",
+   "sl": 30
+  },
+  {
+   "label": "Syrinks",
+   "aliases": [
+    "Pan flütü",
+    "Syrinx"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q846129",
+   "sl": 30
+  },
+  {
+   "label": "Oenone",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q858671",
+   "sl": 30
+  },
+  {
+   "label": "Klytie",
+   "aliases": [
+    "Clytie"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q866674",
+   "sl": 30
+  },
+  {
+   "label": "Geras",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1052301",
+   "sl": 29
+  },
+  {
+   "label": "Moros",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1065802",
+   "sl": 29
+  },
+  {
+   "label": "Skamander",
+   "aliases": [
+    "Scamander"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1134694",
+   "sl": 29
+  },
+  {
+   "label": "Sabazios",
+   "aliases": [
+    "Sabazius"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1361319",
+   "sl": 29
+  },
+  {
+   "label": "Klymene",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q836792",
+   "sl": 29
+  },
+  {
+   "label": "Pyriphlegethon",
+   "aliases": [
+    "Phlegethon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q868738",
+   "sl": 29
+  },
+  {
+   "label": "Glaucus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q385397",
+   "sl": 28
+  },
+  {
+   "label": "Lachesis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q898947",
+   "sl": 28
+  },
+  {
+   "label": "Trakyalı Rhesos",
+   "aliases": [
+    "Rhesus of Thrace"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1061782",
+   "sl": 27
+  },
+  {
+   "label": "Pheme",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1120723",
+   "sl": 27
+  },
+  {
+   "label": "Pasithea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1235379",
+   "sl": 27
+  },
+  {
+   "label": "Peneos",
+   "aliases": [
+    "Peneios",
+    "Peneius",
+    "Pinios",
+    "Salamvrias",
+    "Peneus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1364612",
+   "sl": 27
+  },
+  {
+   "label": "Castalia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q170053",
+   "sl": 27
+  },
+  {
+   "label": "Nilus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q685243",
+   "sl": 27
+  },
+  {
+   "label": "Eurus",
+   "aliases": [
+    "Euros"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q836518",
+   "sl": 27
+  },
+  {
+   "label": "Thoosa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q843514",
+   "sl": 27
+  },
+  {
+   "label": "Philotes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q975581",
+   "sl": 27
+  },
+  {
+   "label": "Ourea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1191947",
+   "sl": 26
+  },
+  {
+   "label": "Zagreos",
+   "aliases": [
+    "Zagreus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q140406",
+   "sl": 26
+  },
+  {
+   "label": "Aion",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q164846",
+   "sl": 26
+  },
+  {
+   "label": "Fosforus",
+   "aliases": [
+    "Phosphorus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1775444",
+   "sl": 26
+  },
+  {
+   "label": "Agdistis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q392120",
+   "sl": 26
+  },
+  {
+   "label": "Alkyoneos",
+   "aliases": [
+    "Alcyoneus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q653681",
+   "sl": 26
+  },
+  {
+   "label": "Atlas kızı Elektra",
+   "aliases": [
+    "Electra"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q858663",
+   "sl": 26
+  },
+  {
+   "label": "Notos",
+   "aliases": [
+    "Notus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q903273",
+   "sl": 26
+  },
+  {
+   "label": "Mimas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1045732",
+   "sl": 25
+  },
+  {
+   "label": "Orithyia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1129489",
+   "sl": 25
+  },
+  {
+   "label": "Eridanos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1135146",
+   "sl": 25
+  },
+  {
+   "label": "Callirhoe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q913161",
+   "sl": 25
+  },
+  {
+   "label": "Phantasos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q936486",
+   "sl": 25
+  },
+  {
+   "label": "Phobetor",
+   "aliases": [
+    "Fobetor",
+    "Icelus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1133738",
+   "sl": 24
+  },
+  {
+   "label": "Porphyrion",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1421201",
+   "sl": 24
+  },
+  {
+   "label": "Himeros",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1425549",
+   "sl": 24
+  },
+  {
+   "label": "Okeanos kızı Elektra",
+   "aliases": [
+    "Electra"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1438693",
+   "sl": 24
+  },
+  {
+   "label": "Glykon",
+   "aliases": [
+    "Glycon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1532491",
+   "sl": 24
+  },
+  {
+   "label": "Sterope",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q748963",
+   "sl": 24
+  },
+  {
+   "label": "Polybotes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1233841",
+   "sl": 23
+  },
+  {
+   "label": "Arete",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q265823",
+   "sl": 23
+  },
+  {
+   "label": "İakkhos",
+   "aliases": [
+    "Iacchus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q690603",
+   "sl": 23
+  },
+  {
+   "label": "Pandia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1073827",
+   "sl": 22
+  },
+  {
+   "label": "Dysnomia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1138207",
+   "sl": 22
+  },
+  {
+   "label": "Oizys",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1365927",
+   "sl": 22
+  },
+  {
+   "label": "Minthe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1546353",
+   "sl": 22
+  },
+  {
+   "label": "Bendis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q792732",
+   "sl": 22
+  },
+  {
+   "label": "Briareus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q849647",
+   "sl": 22
+  },
+  {
+   "label": "Dryope",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q910403",
+   "sl": 22
+  },
+  {
+   "label": "Sparta",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2296243",
+   "sl": 21
+  },
+  {
+   "label": "Halie",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3611629",
+   "sl": 21
+  },
+  {
+   "label": "Aphaea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q618401",
+   "sl": 21
+  },
+  {
+   "label": "Kelaeno",
+   "aliases": [
+    "Celaeno"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q686174",
+   "sl": 21
+  },
+  {
+   "label": "Aura",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q774101",
+   "sl": 21
+  },
+  {
+   "label": "Enipeos",
+   "aliases": [
+    "Enipeus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q949290",
+   "sl": 21
+  },
+  {
+   "label": "Lyssa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1084868",
+   "sl": 20
+  },
+  {
+   "label": "Sinope",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1539539",
+   "sl": 20
+  },
+  {
+   "label": "Ersa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q180325",
+   "sl": 20
+  },
+  {
+   "label": "Elpis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2633131",
+   "sl": 20
+  },
+  {
+   "label": "Merope",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q735518",
+   "sl": 20
+  },
+  {
+   "label": "Alcyone",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q763268",
+   "sl": 20
+  },
+  {
+   "label": "Eidyia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2293877",
+   "sl": 19
+  },
+  {
+   "label": "Melinoe",
+   "aliases": [
+    "Melione"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3178796",
+   "sl": 19
+  },
+  {
+   "label": "Nerites",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3564989",
+   "sl": 19
+  },
+  {
+   "label": "Anhiroe",
+   "aliases": [
+    "Anchiroe"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3615214",
+   "sl": 19
+  },
+  {
+   "label": "Alala",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q391089",
+   "sl": 19
+  },
+  {
+   "label": "Agathodaemon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q391553",
+   "sl": 19
+  },
+  {
+   "label": "Ḫepat",
+   "aliases": [
+    "Hepat"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q425430",
+   "sl": 19
+  },
+  {
+   "label": "Benthesikyme",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q793088",
+   "sl": 19
+  },
+  {
+   "label": "Khloris",
+   "aliases": [
+    "Chloris"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1075258",
+   "sl": 18
+  },
+  {
+   "label": "Metope",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1237258",
+   "sl": 18
+  },
+  {
+   "label": "Lampetia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1638536",
+   "sl": 18
+  },
+  {
+   "label": "Ponos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q174190",
+   "sl": 18
+  },
+  {
+   "label": "Paean",
+   "aliases": [
+    "Paeon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1862189",
+   "sl": 18
+  },
+  {
+   "label": "Pallas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2463695",
+   "sl": 18
+  },
+  {
+   "label": "Thalia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3086495",
+   "sl": 18
+  },
+  {
+   "label": "Venus Anadyomene",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q483760",
+   "sl": 18
+  },
+  {
+   "label": "Orseis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q979627",
+   "sl": 18
+  },
+  {
+   "label": "Telesphoros",
+   "aliases": [
+    "Telesphorus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1294659",
+   "sl": 17
+  },
+  {
+   "label": "Cebren",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1417280",
+   "sl": 17
+  },
+  {
+   "label": "Liriope",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1815682",
+   "sl": 17
+  },
+  {
+   "label": "Simoeis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2479077",
+   "sl": 17
+  },
+  {
+   "label": "Achlys",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q340545",
+   "sl": 17
+  },
+  {
+   "label": "Akeso",
+   "aliases": [
+    "Aceso"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q605797",
+   "sl": 17
+  },
+  {
+   "label": "Himalia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q764777",
+   "sl": 17
+  },
+  {
+   "label": "Kymopoleia",
+   "aliases": [
+    "Cymopoleia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q844867",
+   "sl": 17
+  },
+  {
+   "label": "Aphroditos",
+   "aliases": [
+    "Aphroditus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1247904",
+   "sl": 16
+  },
+  {
+   "label": "Makris",
+   "aliases": [
+    "Macris"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1301614",
+   "sl": 16
+  },
+  {
+   "label": "Stilbe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1576404",
+   "sl": 16
+  },
+  {
+   "label": "Comus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1780711",
+   "sl": 16
+  },
+  {
+   "label": "Adikia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2824393",
+   "sl": 16
+  },
+  {
+   "label": "Pirene",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4843985",
+   "sl": 16
+  },
+  {
+   "label": "Poros",
+   "aliases": [
+    "Porus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q966521",
+   "sl": 16
+  },
+  {
+   "label": "Limos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q10514702",
+   "sl": 15
+  },
+  {
+   "label": "Lysithea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1244430",
+   "sl": 15
+  },
+  {
+   "label": "Salamis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2349443",
+   "sl": 15
+  },
+  {
+   "label": "Kotys",
+   "aliases": [
+    "Cotys"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2709208",
+   "sl": 15
+  },
+  {
+   "label": "Polemos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2713002",
+   "sl": 15
+  },
+  {
+   "label": "Antheia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3312821",
+   "sl": 15
+  },
+  {
+   "label": "Adranus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q366533",
+   "sl": 15
+  },
+  {
+   "label": "Aganippe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q390448",
+   "sl": 15
+  },
+  {
+   "label": "Aidos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q404076",
+   "sl": 15
+  },
+  {
+   "label": "Adrasteia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4057954",
+   "sl": 15
+  },
+  {
+   "label": "Leuke",
+   "aliases": [
+    "Leuce"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q582643",
+   "sl": 15
+  },
+  {
+   "label": "Karpo",
+   "aliases": [
+    "Carpo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q676834",
+   "sl": 15
+  },
+  {
+   "label": "Phaethosa",
+   "aliases": [
+    "Phaethusa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1119537",
+   "sl": 14
+  },
+  {
+   "label": "Klytios",
+   "aliases": [
+    "Clytius"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1206054",
+   "sl": 14
+  },
+  {
+   "label": "Thallo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1245211",
+   "sl": 14
+  },
+  {
+   "label": "Eurynomos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1378534",
+   "sl": 14
+  },
+  {
+   "label": "Kyane",
+   "aliases": [
+    "Cyane"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1423058",
+   "sl": 14
+  },
+  {
+   "label": "Zeuxo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q197039",
+   "sl": 14
+  },
+  {
+   "label": "Idaea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2007963",
+   "sl": 14
+  },
+  {
+   "label": "Lotis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2465677",
+   "sl": 14
+  },
+  {
+   "label": "Ida",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3147753",
+   "sl": 14
+  },
+  {
+   "label": "Harpina",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3200444",
+   "sl": 14
+  },
+  {
+   "label": "Adephagia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q356321",
+   "sl": 14
+  },
+  {
+   "label": "Aergia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3844469",
+   "sl": 14
+  },
+  {
+   "label": "Penia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3899052",
+   "sl": 14
+  },
+  {
+   "label": "Plouto",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q662968",
+   "sl": 14
+  },
+  {
+   "label": "Sophrosyne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q830031",
+   "sl": 14
+  },
+  {
+   "label": "Damysos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q901487",
+   "sl": 14
+  },
+  {
+   "label": "Helone",
+   "aliases": [
+    "Chelone"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1069104",
+   "sl": 13
+  },
+  {
+   "label": "Enyalius",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1345963",
+   "sl": 13
+  },
+  {
+   "label": "Pothos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1539632",
+   "sl": 13
+  },
+  {
+   "label": "Hieromneme",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1617512",
+   "sl": 13
+  },
+  {
+   "label": "Poene",
+   "aliases": [
+    "Poena"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2992411",
+   "sl": 13
+  },
+  {
+   "label": "Damasen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3012621",
+   "sl": 13
+  },
+  {
+   "label": "Lelantos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3270327",
+   "sl": 13
+  },
+  {
+   "label": "Eleos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q364688",
+   "sl": 13
+  },
+  {
+   "label": "Krinisos",
+   "aliases": [
+    "Crinisus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q631865",
+   "sl": 13
+  },
+  {
+   "label": "Auxo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q789715",
+   "sl": 13
+  },
+  {
+   "label": "Thyia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q949266",
+   "sl": 13
+  },
+  {
+   "label": "Gyges",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1187298",
+   "sl": 12
+  },
+  {
+   "label": "Dolos",
+   "aliases": [
+    "Dolus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1236399",
+   "sl": 12
+  },
+  {
+   "label": "Larissa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1275070",
+   "sl": 12
+  },
+  {
+   "label": "Aletheia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1317994",
+   "sl": 12
+  },
+  {
+   "label": "Old Man of the Sea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1398720",
+   "sl": 12
+  },
+  {
+   "label": "Akheloos kızı Kallirhoe",
+   "aliases": [
+    "Kallirhoe"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1722503",
+   "sl": 12
+  },
+  {
+   "label": "Meander",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1787973",
+   "sl": 12
+  },
+  {
+   "label": "Keroessa",
+   "aliases": [
+    "Ceroessa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2723170",
+   "sl": 12
+  },
+  {
+   "label": "Sperheos",
+   "aliases": [
+    "Spercheus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2890661",
+   "sl": 12
+  },
+  {
+   "label": "Aba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q304227",
+   "sl": 12
+  },
+  {
+   "label": "Neikea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3289828",
+   "sl": 12
+  },
+  {
+   "label": "Euthenia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3314298",
+   "sl": 12
+  },
+  {
+   "label": "Cottus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3318918",
+   "sl": 12
+  },
+  {
+   "label": "Pitys",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3493090",
+   "sl": 12
+  },
+  {
+   "label": "Daeira",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4154083",
+   "sl": 12
+  },
+  {
+   "label": "Alastor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q576123",
+   "sl": 12
+  },
+  {
+   "label": "Anytos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q614030",
+   "sl": 12
+  },
+  {
+   "label": "Aetna",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q634575",
+   "sl": 12
+  },
+  {
+   "label": "Corcyra",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q644692",
+   "sl": 12
+  },
+  {
+   "label": "Kyllene",
+   "aliases": [
+    "Cyllene"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7595427",
+   "sl": 12
+  },
+  {
+   "label": "Thaleia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1241338",
+   "sl": 11
+  },
+  {
+   "label": "Telesto",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1267349",
+   "sl": 11
+  },
+  {
+   "label": "Hippothoe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1498745",
+   "sl": 11
+  },
+  {
+   "label": "Praxidice",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2250469",
+   "sl": 11
+  },
+  {
+   "label": "Kithaeron",
+   "aliases": [
+    "Cithaeron"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2974445",
+   "sl": 11
+  },
+  {
+   "label": "Athos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3314441",
+   "sl": 11
+  },
+  {
+   "label": "Borysthenes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3493453",
+   "sl": 11
+  },
+  {
+   "label": "Strymon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3625559",
+   "sl": 11
+  },
+  {
+   "label": "Arke",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4069374",
+   "sl": 11
+  },
+  {
+   "label": "Kydoimos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q636428",
+   "sl": 11
+  },
+  {
+   "label": "Brizo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q921527",
+   "sl": 11
+  },
+  {
+   "label": "Sardus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1276974",
+   "sl": 10
+  },
+  {
+   "label": "Praksithea",
+   "aliases": [
+    "Praxithea"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q13058657",
+   "sl": 10
+  },
+  {
+   "label": "Hybris",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14321610",
+   "sl": 10
+  },
+  {
+   "label": "Kephissos",
+   "aliases": [
+    "Cephissus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1478704",
+   "sl": 10
+  },
+  {
+   "label": "Melite",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q16933131",
+   "sl": 10
+  },
+  {
+   "label": "Karme",
+   "aliases": [
+    "Carme"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1734053",
+   "sl": 10
+  },
+  {
+   "label": "Kaliadne",
+   "aliases": [
+    "Caliadne"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2559167",
+   "sl": 10
+  },
+  {
+   "label": "Adamanthea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2718640",
+   "sl": 10
+  },
+  {
+   "label": "Abarbarea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q279782",
+   "sl": 10
+  },
+  {
+   "label": "Angelos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2849878",
+   "sl": 10
+  },
+  {
+   "label": "Eukleia",
+   "aliases": [
+    "Eucleia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3314305",
+   "sl": 10
+  },
+  {
+   "label": "Philophrosyne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3321564",
+   "sl": 10
+  },
+  {
+   "label": "Phoebus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3382132",
+   "sl": 10
+  },
+  {
+   "label": "Khrysopeleia",
+   "aliases": [
+    "Chrysopeleia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3697327",
+   "sl": 10
+  },
+  {
+   "label": "Admete",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4679171",
+   "sl": 10
+  },
+  {
+   "label": "Krotos",
+   "aliases": [
+    "Crotus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q625051",
+   "sl": 10
+  },
+  {
+   "label": "Nana",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q761106",
+   "sl": 10
+  },
+  {
+   "label": "Philomelus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1128685",
+   "sl": 9
+  },
+  {
+   "label": "Kreosa",
+   "aliases": [
+    "Creusa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1232622",
+   "sl": 9
+  },
+  {
+   "label": "Ephialtes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1249106",
+   "sl": 9
+  },
+  {
+   "label": "Eurymedon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q143457",
+   "sl": 9
+  },
+  {
+   "label": "Orphne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1538275",
+   "sl": 9
+  },
+  {
+   "label": "Adrasteia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q16737262",
+   "sl": 9
+  },
+  {
+   "label": "Nemea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1977078",
+   "sl": 9
+  },
+  {
+   "label": "Polykso",
+   "aliases": [
+    "Polyxo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2103187",
+   "sl": 9
+  },
+  {
+   "label": "Beroe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2930007",
+   "sl": 9
+  },
+  {
+   "label": "Kaystros",
+   "aliases": [
+    "Caystrus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2943528",
+   "sl": 9
+  },
+  {
+   "label": "Kaeros",
+   "aliases": [
+    "Caerus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2991388",
+   "sl": 9
+  },
+  {
+   "label": "Algos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3320210",
+   "sl": 9
+  },
+  {
+   "label": "Aegle",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3586199",
+   "sl": 9
+  },
+  {
+   "label": "Aethra",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q410531",
+   "sl": 9
+  },
+  {
+   "label": "Acaste",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4668463",
+   "sl": 9
+  },
+  {
+   "label": "Anaideia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4750926",
+   "sl": 9
+  },
+  {
+   "label": "Anapos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q486110",
+   "sl": 9
+  },
+  {
+   "label": "Korykia",
+   "aliases": [
+    "Corycia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q520551",
+   "sl": 9
+  },
+  {
+   "label": "Kakia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6349433",
+   "sl": 9
+  },
+  {
+   "label": "Kynosura",
+   "aliases": [
+    "Cynosura"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q106963795",
+   "sl": 8
+  },
+  {
+   "label": "Sangarios",
+   "aliases": [
+    "Sangarius"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1158902",
+   "sl": 8
+  },
+  {
+   "label": "Phthonus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1465871",
+   "sl": 8
+  },
+  {
+   "label": "Keltos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1477143",
+   "sl": 8
+  },
+  {
+   "label": "Hesperia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1615646",
+   "sl": 8
+  },
+  {
+   "label": "Hippolytos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1620048",
+   "sl": 8
+  },
+  {
+   "label": "Kourotrophos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1785582",
+   "sl": 8
+  },
+  {
+   "label": "Meliboea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2602177",
+   "sl": 8
+  },
+  {
+   "label": "Melaena",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2659035",
+   "sl": 8
+  },
+  {
+   "label": "Calu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2934408",
+   "sl": 8
+  },
+  {
+   "label": "Kleoharia",
+   "aliases": [
+    "Cleocharia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2980753",
+   "sl": 8
+  },
+  {
+   "label": "Teledike",
+   "aliases": [
+    "Teledice"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3564956",
+   "sl": 8
+  },
+  {
+   "label": "Hagno",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3606663",
+   "sl": 8
+  },
+  {
+   "label": "Atlantia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3626277",
+   "sl": 8
+  },
+  {
+   "label": "Asterion",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4810678",
+   "sl": 8
+  },
+  {
+   "label": "Bolbe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4810860",
+   "sl": 8
+  },
+  {
+   "label": "Penthus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4862163",
+   "sl": 8
+  },
+  {
+   "label": "Anhiale",
+   "aliases": [
+    "Anchiale"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q489104",
+   "sl": 8
+  },
+  {
+   "label": "Epiphron",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5383161",
+   "sl": 8
+  },
+  {
+   "label": "Gelos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5530498",
+   "sl": 8
+  },
+  {
+   "label": "Melia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q59554817",
+   "sl": 8
+  },
+  {
+   "label": "Alpos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q926123",
+   "sl": 8
+  },
+  {
+   "label": "Aeolos",
+   "aliases": [
+    "Aeolus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q10396307",
+   "sl": 7
+  },
+  {
+   "label": "Thisbe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q10696861",
+   "sl": 7
+  },
+  {
+   "label": "Artemis of Ephesus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q10858700",
+   "sl": 7
+  },
+  {
+   "label": "Damia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1158425",
+   "sl": 7
+  },
+  {
+   "label": "Hydros",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12656482",
+   "sl": 7
+  },
+  {
+   "label": "Crataeis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12725881",
+   "sl": 7
+  },
+  {
+   "label": "Lethe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1375734",
+   "sl": 7
+  },
+  {
+   "label": "Sosipolis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1432941",
+   "sl": 7
+  },
+  {
+   "label": "Hylates",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1640518",
+   "sl": 7
+  },
+  {
+   "label": "Lips",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1740184",
+   "sl": 7
+  },
+  {
+   "label": "Neda",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1984901",
+   "sl": 7
+  },
+  {
+   "label": "Idotea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2024668",
+   "sl": 7
+  },
+  {
+   "label": "Hegetoria",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2188311",
+   "sl": 7
+  },
+  {
+   "label": "Amphiro",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2197827",
+   "sl": 7
+  },
+  {
+   "label": "Apeliotes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2245728",
+   "sl": 7
+  },
+  {
+   "label": "Anaks",
+   "aliases": [
+    "Anax"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2303713",
+   "sl": 7
+  },
+  {
+   "label": "Kanthos",
+   "aliases": [
+    "Caanthus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2305446",
+   "sl": 7
+  },
+  {
+   "label": "Akantha",
+   "aliases": [
+    "Acantha"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2370052",
+   "sl": 7
+  },
+  {
+   "label": "Methe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2391464",
+   "sl": 7
+  },
+  {
+   "label": "Ekekheiria",
+   "aliases": [
+    "Ekecheiria"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3049600",
+   "sl": 7
+  },
+  {
+   "label": "Othreis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3357642",
+   "sl": 7
+  },
+  {
+   "label": "Athis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3514860",
+   "sl": 7
+  },
+  {
+   "label": "Galaxaura",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3567491",
+   "sl": 7
+  },
+  {
+   "label": "Nomia",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3621995",
+   "sl": 7
+  }
+ ],
+ "built": true
+}

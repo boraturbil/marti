@@ -1,0 +1,3469 @@
+{
+ "pool": "anime",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "vizyon",
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Naruto",
+   "aliases": [],
+   "year": 1999,
+   "src": "Q26971382",
+   "sl": 122,
+   "approx": false
+  },
+  {
+   "label": "Doraemon",
+   "aliases": [],
+   "year": 1969,
+   "src": "Q235311",
+   "sl": 115,
+   "approx": false
+  },
+  {
+   "label": "Ruhların Kaçışı",
+   "aliases": [
+    "Spirited Away"
+   ],
+   "year": 2001,
+   "src": "Q155653",
+   "sl": 110,
+   "approx": false
+  },
+  {
+   "label": "One Piece",
+   "aliases": [],
+   "year": 1997,
+   "src": "Q28667972",
+   "sl": 102,
+   "approx": false
+  },
+  {
+   "label": "Death Note",
+   "aliases": [],
+   "year": 2003,
+   "src": "Q1834",
+   "sl": 93,
+   "approx": false
+  },
+  {
+   "label": "Titan'a Saldırı",
+   "aliases": [
+    "Attack on Titan",
+    "Titana Saldırı",
+    "Shingeki no Kyojin"
+   ],
+   "year": 2009,
+   "src": "Q586025",
+   "sl": 88,
+   "approx": false
+  },
+  {
+   "label": "Prenses Mononoke",
+   "aliases": [
+    "Princess Mononoke",
+    "Mononoke-hime"
+   ],
+   "year": 1997,
+   "src": "Q186572",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Neon Genesis Evangelion",
+   "aliases": [
+    "Evangelion",
+    "NGE",
+    "Shin Seiki Evangelion",
+    "Shinseiki Evangelion"
+   ],
+   "year": 1995,
+   "src": "Q662",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Senin Adın",
+   "aliases": [
+    "Your Name"
+   ],
+   "year": 2016,
+   "src": "Q21697406",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Dragon Ball Z",
+   "aliases": [],
+   "year": 1989,
+   "src": "Q477916",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Komşum Totoro",
+   "aliases": [
+    "My Neighbor Totoro",
+    "Tonari no Totoro"
+   ],
+   "year": 1988,
+   "src": "Q39571",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Yürüyen Şato",
+   "aliases": [
+    "Howl's Moving Castle",
+    "Howl'ın Yürüyen Şatosu"
+   ],
+   "year": 2004,
+   "src": "Q29011",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Ay Savaşçısı",
+   "aliases": [
+    "Sailor Moon"
+   ],
+   "year": 1991,
+   "src": "Q1643098",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "İblis Keser",
+   "aliases": [
+    "Demon Slayer: Kimetsu no Yaiba",
+    "Demon Slayer",
+    "Kimetsu no Yaiba"
+   ],
+   "year": 2016,
+   "src": "Q24862683",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "InuYasha",
+   "aliases": [
+    "Inuyasha"
+   ],
+   "year": 1996,
+   "src": "Q182056",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Çelik Simyacı",
+   "aliases": [
+    "Fullmetal Alchemist",
+    "FMA",
+    "Alchemist of Steel",
+    "Full metal",
+    "Full metal alchemist",
+    "Fullmetal",
+    "Hagane no Renkinjutsushi",
+    "Hagaren"
+   ],
+   "year": 2001,
+   "src": "Q189562",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Ateş Böceklerinin Mezarı",
+   "aliases": [
+    "Ateşböceklerinin Mezarı",
+    "Grave of the Fireflies",
+    "Hotaru no Haka"
+   ],
+   "year": 1988,
+   "src": "Q274520",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Gökteki Kale",
+   "aliases": [
+    "Castle in the Sky"
+   ],
+   "year": 1986,
+   "src": "Q498577",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Küçük Deniz Kızı Ponyo",
+   "aliases": [
+    "Ponyo"
+   ],
+   "year": 2008,
+   "src": "Q236728",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Rüzgârlı Vadi",
+   "aliases": [
+    "Rüzgarlı Vadi",
+    "Nausicaä of the Valley of the Wind"
+   ],
+   "year": 1984,
+   "src": "Q8885676",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Cowboy Bebop",
+   "aliases": [],
+   "year": 1998,
+   "src": "Q101244908",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Kırmızı Kanatlar",
+   "aliases": [
+    "Kırmızı kanatlar",
+    "Porco Rosso"
+   ],
+   "year": 1992,
+   "src": "Q498375",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Küçük Cadı Kiki",
+   "aliases": [
+    "Kiki's Delivery Service"
+   ],
+   "year": 1989,
+   "src": "Q196602",
+   "sl": 54,
+   "approx": false
+  },
+  {
+   "label": "Dedektif Conan",
+   "aliases": [
+    "Case Closed"
+   ],
+   "year": 1994,
+   "src": "Q3853685",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "JoJo's Bizarre Adventure",
+   "aliases": [],
+   "year": 1987,
+   "src": "Q696918",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Rüzgâr Yükseliyor",
+   "aliases": [
+    "Rüzgar Yükseliyor",
+    "The Wind Rises"
+   ],
+   "year": 2013,
+   "src": "Q888131",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Crayon Shin-chan",
+   "aliases": [],
+   "year": 1990,
+   "src": "Q120300",
+   "sl": 50,
+   "approx": false
+  },
+  {
+   "label": "Hunter × Hunter",
+   "aliases": [
+    "Hunter x Hunter"
+   ],
+   "year": 1998,
+   "src": "Q696071",
+   "sl": 50,
+   "approx": false
+  },
+  {
+   "label": "Kahramanlık Akademim",
+   "aliases": [
+    "My Hero Academia"
+   ],
+   "year": 2014,
+   "src": "Q18047903",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Elfen Lied",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q214771",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Aşırıcılar",
+   "aliases": [
+    "Arrietty"
+   ],
+   "year": 2010,
+   "src": "Q699835",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Fairy Tail",
+   "aliases": [],
+   "year": 2006,
+   "src": "Q18796",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Sihirli Kedi",
+   "aliases": [
+    "Baron: Kedi Döner",
+    "The Cat Returns"
+   ],
+   "year": 2002,
+   "src": "Q51543",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Tokyo Gûl",
+   "aliases": [
+    "Tokyo Ghoul"
+   ],
+   "year": 2011,
+   "src": "Q11102941",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Berserk",
+   "aliases": [],
+   "year": 1989,
+   "src": "Q18558978",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Pokémon",
+   "aliases": [],
+   "year": 1997,
+   "src": "Q239937",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Ranma ½",
+   "aliases": [],
+   "year": 1987,
+   "src": "Q272015",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Çocuk ve Balıkçıl",
+   "aliases": [
+    "Çocuk Ve Balıkçıl",
+    "The Boy and the Heron"
+   ],
+   "year": 2023,
+   "src": "Q47482560",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Shaman King",
+   "aliases": [
+    "Şaman Kral"
+   ],
+   "year": 1998,
+   "src": "Q219610",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Jujutsu Kaisen",
+   "aliases": [
+    "JJK"
+   ],
+   "year": 2018,
+   "src": "Q55522899",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Seninle Bir İklim",
+   "aliases": [
+    "Hava Durumunun Çocuğu",
+    "Weathering with You"
+   ],
+   "year": 2019,
+   "src": "Q59692464",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Cardcaptor Sakura",
+   "aliases": [],
+   "year": 1996,
+   "src": "Q49182",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Stand by Me Doraemon",
+   "aliases": [
+    "Doraemon"
+   ],
+   "year": 2014,
+   "src": "Q15293047",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "Rurouni Kenshin",
+   "aliases": [
+    "Kenshin",
+    "Rurouni Kenşin",
+    "Samurai X"
+   ],
+   "year": null,
+   "src": "Q216439",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "Akira",
+   "aliases": [],
+   "year": 1988,
+   "src": "Q1905968",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Hellsing",
+   "aliases": [],
+   "year": 1997,
+   "src": "Q223155",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Saint Seiya",
+   "aliases": [],
+   "year": 1986,
+   "src": "Q275956",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Soul Eater",
+   "aliases": [],
+   "year": 2004,
+   "src": "Q537389",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Ghost in the Shell",
+   "aliases": [],
+   "year": 1995,
+   "src": "Q1066948",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Saniyede 5 Santimetre",
+   "aliases": [
+    "Byōsoku 5 Centimeter",
+    "5 Centimeters Per Second",
+    "5 Centimeters per Second"
+   ],
+   "year": 2007,
+   "src": "Q143513",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Dragon Ball Super",
+   "aliases": [],
+   "year": 2015,
+   "src": "Q19839121",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Fruits Basket",
+   "aliases": [
+    "Furuba",
+    "Meyve Sepeti"
+   ],
+   "year": 1998,
+   "src": "Q216204",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Sonic X",
+   "aliases": [],
+   "year": 2003,
+   "src": "Q428130",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Great Teacher Onizuka",
+   "aliases": [],
+   "year": 1997,
+   "src": "Q457981",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Spy × Family",
+   "aliases": [
+    "Spy x Family",
+    "SxF"
+   ],
+   "year": 2019,
+   "src": "Q65231576",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Gin Tama",
+   "aliases": [
+    "Gintama",
+    "Gümüş Ruh",
+    "Silver Soul"
+   ],
+   "year": null,
+   "src": "Q764135",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Nana",
+   "aliases": [],
+   "year": 2000,
+   "src": "Q423658",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Kaptan Tsubasa",
+   "aliases": [
+    "Captain Tsubasa",
+    "Captain tsubasa",
+    "Kojiro Hyuga",
+    "Küçük golcü"
+   ],
+   "year": 1981,
+   "src": "Q647486",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Chainsaw Man",
+   "aliases": [],
+   "year": 2018,
+   "src": "Q65240543",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Digimon Adventure",
+   "aliases": [],
+   "year": 1999,
+   "src": "Q689114",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Azumanga Daiō",
+   "aliases": [
+    "Azumanga Daioh"
+   ],
+   "year": 1999,
+   "src": "Q80873",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Serial Experiments Lain",
+   "aliases": [],
+   "year": 1998,
+   "src": "Q858387",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Dün Gibi",
+   "aliases": [
+    "Only Yesterday"
+   ],
+   "year": 1991,
+   "src": "Q1045889",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Suzume no Tojimari",
+   "aliases": [
+    "Suzume o Tojimari",
+    "Suzume"
+   ],
+   "year": 2022,
+   "src": "Q110126272",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Oruchuban Ebichu",
+   "aliases": [],
+   "year": 1990,
+   "src": "Q1813828",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Haikyū!!",
+   "aliases": [
+    "Haikyuu",
+    "Haikyu!!"
+   ],
+   "year": 2012,
+   "src": "Q326642",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Lupin III: Cagliostro Kalesi",
+   "aliases": [
+    "The Castle of Cagliostro"
+   ],
+   "year": 1979,
+   "src": "Q608079",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Yüreğinin Sesi",
+   "aliases": [
+    "Whisper of the Heart"
+   ],
+   "year": 1995,
+   "src": "Q842292",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Monster",
+   "aliases": [],
+   "year": 1994,
+   "src": "Q858384",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Büyücü Kız Madoka Magica",
+   "aliases": [
+    "Mahou Shoujo Madoka Magica",
+    "Puella Magi Madoka Magica"
+   ],
+   "year": 2011,
+   "src": "Q53353",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Yu Yu Hakusho",
+   "aliases": [
+    "YuYu Hakusho"
+   ],
+   "year": 1990,
+   "src": "Q18225473",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Final Fantasy VII: Advent Children",
+   "aliases": [],
+   "year": 2005,
+   "src": "Q387674",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Slam Dunk",
+   "aliases": [],
+   "year": 1990,
+   "src": "Q714760",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Yerdeniz Öyküleri",
+   "aliases": [
+    "Tales from Earthsea",
+    "Gedo Senki"
+   ],
+   "year": 2006,
+   "src": "Q721737",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Marnie Oradayken",
+   "aliases": [
+    "When Marnie Was There"
+   ],
+   "year": 2014,
+   "src": "Q15303700",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Love Hina",
+   "aliases": [],
+   "year": 1998,
+   "src": "Q322613",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Zamanda Sıçrayan Kız",
+   "aliases": [
+    "The Girl Who Leapt Through Time"
+   ],
+   "year": 2006,
+   "src": "Q336012",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Dragon Ball GT",
+   "aliases": [],
+   "year": 1996,
+   "src": "Q735669",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Prenses Kaguya Masalı",
+   "aliases": [
+    "The Tale of the Princess Kaguya"
+   ],
+   "year": 2013,
+   "src": "Q888136",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Büyük Rakun Savaşı",
+   "aliases": [
+    "Pom Poko"
+   ],
+   "year": 1994,
+   "src": "Q167206",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Tokyo Mew Mew",
+   "aliases": [],
+   "year": 2000,
+   "src": "Q392125",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Astro Boy",
+   "aliases": [],
+   "year": 1952,
+   "src": "Q673036",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Kuzey Yıldızı’nın Yumruğu",
+   "aliases": [
+    "Hokuto no Ken",
+    "Fist of the North Star"
+   ],
+   "year": 1983,
+   "src": "Q733498",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Nisan Yalanı",
+   "aliases": [
+    "Shigatsu wa Kimi no Uso",
+    "Your Lie in April"
+   ],
+   "year": 2011,
+   "src": "Q11419997",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Kill la Kill",
+   "aliases": [
+    "killl la kill"
+   ],
+   "year": 2013,
+   "src": "Q13637192",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Tepedeki Ev",
+   "aliases": [
+    "From Up on Poppy Hill"
+   ],
+   "year": 2011,
+   "src": "Q194726",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Vampire Knight",
+   "aliases": [
+    "Vampir Şövalye"
+   ],
+   "year": 2004,
+   "src": "Q270595",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Hetalia: Axis Powers",
+   "aliases": [],
+   "year": 2009,
+   "src": "Q518169",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Pokémon: İlk Film",
+   "aliases": [
+    "Pokémon: The First Movie"
+   ],
+   "year": 1998,
+   "src": "Q834799",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Samurai Champloo",
+   "aliases": [],
+   "year": 2004,
+   "src": "Q143276",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Suikast Sınıfı",
+   "aliases": [
+    "Assassination Classroom"
+   ],
+   "year": 2012,
+   "src": "Q3277067",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Vinland Saga",
+   "aliases": [],
+   "year": 2005,
+   "src": "Q930990",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Demon Slayer: Kimetsu no Yaiba the Movie: Mugen Train",
+   "aliases": [
+    "Demon Slayer: Kimetsu no Yaiba – The Movie: Mugen Train"
+   ],
+   "year": 2020,
+   "src": "Q96376192",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Gurren Lagann",
+   "aliases": [],
+   "year": 2007,
+   "src": "Q4277",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Mobile Suit Gundam",
+   "aliases": [],
+   "year": 1979,
+   "src": "Q1134906",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Kurt Çocuklar",
+   "aliases": [
+    "Wolf Children Ame and Yuki",
+    "Wolf Children"
+   ],
+   "year": 2012,
+   "src": "Q1371768",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Black Clover",
+   "aliases": [],
+   "year": 2015,
+   "src": "Q20638503",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Chobits",
+   "aliases": [],
+   "year": 2000,
+   "src": "Q221369",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Angel Beats!",
+   "aliases": [],
+   "year": 2010,
+   "src": "Q531552",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Kelimelerin Bahçesi",
+   "aliases": [
+    "The Garden of Words"
+   ],
+   "year": 2013,
+   "src": "Q6434185",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Kara Kâhya",
+   "aliases": [
+    "Kara Kahya",
+    "Black Butler",
+    "Kuroshitsuji"
+   ],
+   "year": 2006,
+   "src": "Q696302",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Pokémon 2: En Güçlü O",
+   "aliases": [
+    "Pokémon The Movie 2000",
+    "Pokémon the Movie 2000"
+   ],
+   "year": 1999,
+   "src": "Q868048",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Yedi Ölümcül Günah",
+   "aliases": [
+    "The Seven Deadly Sins",
+    "Nanatsu no Taizai"
+   ],
+   "year": 2012,
+   "src": "Q9048543",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Ghost in the Shell 2: Innocence",
+   "aliases": [],
+   "year": 2004,
+   "src": "Q1058469",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "En Sevdiğim Komşularım",
+   "aliases": [
+    "My Neighbors the Yamadas"
+   ],
+   "year": 1999,
+   "src": "Q1418326",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Initial D",
+   "aliases": [],
+   "year": 1995,
+   "src": "Q164883",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "D.Gray-man",
+   "aliases": [],
+   "year": 2004,
+   "src": "Q170019",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Mermaid Melody Pichi Pichi Pitch",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q275953",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Ölümcül Deney: Dejenerasyon",
+   "aliases": [
+    "Resident Evil: Degeneration"
+   ],
+   "year": 2008,
+   "src": "Q284042",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Ouran Kōkō Host Club",
+   "aliases": [
+    "Ouran High School Host Club",
+    "Ouran high"
+   ],
+   "year": 2002,
+   "src": "Q327773",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Ah! Tanrıçam",
+   "aliases": [
+    "Oh My Goddess!"
+   ],
+   "year": 1988,
+   "src": "Q467681",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Claymore",
+   "aliases": [],
+   "year": 2007,
+   "src": "Q476230",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Kuroko'nun Basketbolu",
+   "aliases": [
+    "Kuroko no Basket",
+    "Kuroko's Basketball"
+   ],
+   "year": 2008,
+   "src": "Q482715",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Mirai Nikki",
+   "aliases": [
+    "Future Diary"
+   ],
+   "year": 2006,
+   "src": "Q494357",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Hikaru no Go",
+   "aliases": [],
+   "year": 1999,
+   "src": "Q582763",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Bakuman",
+   "aliases": [],
+   "year": 2008,
+   "src": "Q804555",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Boruto: Naruto Next Generations",
+   "aliases": [
+    "Boruto"
+   ],
+   "year": null,
+   "src": "Q100774936",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Perfect Blue",
+   "aliases": [
+    "Kusursuz Mavi"
+   ],
+   "year": 1997,
+   "src": "Q1205051",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Sessizliğin Sesi",
+   "aliases": [
+    "A Silent Voice"
+   ],
+   "year": 2016,
+   "src": "Q23925035",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Dragon Ball",
+   "aliases": [
+    "Dragonball"
+   ],
+   "year": 1986,
+   "src": "Q239506",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Vadedilmiş Yokyer",
+   "aliases": [
+    "The Promised Neverland",
+    "Yakusoku no Neverland"
+   ],
+   "year": 2016,
+   "src": "Q28682687",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "K-On!",
+   "aliases": [],
+   "year": 2007,
+   "src": "Q482482",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Şeker Kız Candy",
+   "aliases": [
+    "Candy Candy"
+   ],
+   "year": 1975,
+   "src": "Q699643",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Ergo Proxy",
+   "aliases": [],
+   "year": 2006,
+   "src": "Q832098",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Tokyo Godfathers",
+   "aliases": [],
+   "year": 2003,
+   "src": "Q917278",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Frieren",
+   "aliases": [],
+   "year": 2020,
+   "src": "Q98642652",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Eşsiz Beşizler",
+   "aliases": [
+    "Go-Tōbun no Hanayome",
+    "The Quintessential Quintuplets"
+   ],
+   "year": 2017,
+   "src": "Q38277250",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Black Lagoon",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q423652",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Gelecekteki Mirai",
+   "aliases": [
+    "Mirai of the Future",
+    "Mirai"
+   ],
+   "year": 2018,
+   "src": "Q45865176",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Paprika",
+   "aliases": [],
+   "year": 2006,
+   "src": "Q578595",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Bakugan",
+   "aliases": [
+    "Bakugan Battle Brawlers"
+   ],
+   "year": 2007,
+   "src": "Q632746",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Tokyo Revengers",
+   "aliases": [
+    "Tokyo İntikamcıları"
+   ],
+   "year": 2017,
+   "src": "Q63981675",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Urusei Yatsura",
+   "aliases": [],
+   "year": 1978,
+   "src": "Q715723",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Büyülü Dalgalar",
+   "aliases": [
+    "Ocean Waves"
+   ],
+   "year": 1993,
+   "src": "Q740339",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Savaş Meleği Alita",
+   "aliases": [
+    "Gunnm",
+    "Battle Angel Alita"
+   ],
+   "year": 1990,
+   "src": "Q810987",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Lucky Star",
+   "aliases": [],
+   "year": 2003,
+   "src": "Q839091",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Oshi no Ko",
+   "aliases": [
+    "My Star",
+    "Seçtiğim Yıldız",
+    "Oşi no Ko"
+   ],
+   "year": 2020,
+   "src": "Q97310775",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Girls und Panzer",
+   "aliases": [],
+   "year": 2012,
+   "src": "Q28219",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Yıldızları Takip Eden Çocuklar",
+   "aliases": [
+    "Children Who Chase Lost Voices"
+   ],
+   "year": 2011,
+   "src": "Q1072777",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Dandadan",
+   "aliases": [],
+   "year": 2021,
+   "src": "Q108069627",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Psycho-Pass",
+   "aliases": [],
+   "year": 2012,
+   "src": "Q1315951",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Kakegurui",
+   "aliases": [],
+   "year": null,
+   "src": "Q18700981",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Yu-Gi-Oh! GX",
+   "aliases": [],
+   "year": 2004,
+   "src": "Q527316",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Çavuş Keroro",
+   "aliases": [
+    "Sgt. Frog"
+   ],
+   "year": 1999,
+   "src": "Q582630",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Geleceğin Çocuğu Conan",
+   "aliases": [
+    "Future Boy Conan"
+   ],
+   "year": 1978,
+   "src": "Q697616",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Versay'ın Gülü",
+   "aliases": [
+    "The Rose of Versailles"
+   ],
+   "year": 1972,
+   "src": "Q699631",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Hajime no Ippo",
+   "aliases": [],
+   "year": 1989,
+   "src": "Q715193",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Wolf's Rain",
+   "aliases": [],
+   "year": 2003,
+   "src": "Q747417",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Kaptan Harlock",
+   "aliases": [
+    "Harlock: Space Pirate"
+   ],
+   "year": 2013,
+   "src": "Q7572454",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Maison Ikkoku",
+   "aliases": [],
+   "year": 1980,
+   "src": "Q862351",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "20th Century Boys",
+   "aliases": [],
+   "year": 1999,
+   "src": "Q91458",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Akame, Keser!",
+   "aliases": [
+    "Akame ga Kill!"
+   ],
+   "year": 2010,
+   "src": "Q1525793",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Ninja Hattori-kun",
+   "aliases": [],
+   "year": 1964,
+   "src": "Q2318999",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Beyblade",
+   "aliases": [],
+   "year": null,
+   "src": "Q24045769",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "XxxHolic",
+   "aliases": [
+    "xxxHolic"
+   ],
+   "year": 2003,
+   "src": "Q308035",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Beastars",
+   "aliases": [],
+   "year": 2016,
+   "src": "Q30924292",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Darling in the Franxx",
+   "aliases": [],
+   "year": 2018,
+   "src": "Q36498848",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Ano Hi Mita Hana no Namae o Bokutachi wa Mada Shiranai.",
+   "aliases": [
+    "Anohana"
+   ],
+   "year": 2011,
+   "src": "Q483943",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Kanojo, Okarishimasu",
+   "aliases": [
+    "Rent-A-Girlfriend"
+   ],
+   "year": 2017,
+   "src": "Q55695988",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Blue Lock",
+   "aliases": [],
+   "year": 2018,
+   "src": "Q62414782",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Oyuncak Bebek Sevgilim",
+   "aliases": [
+    "Sono Bisque Doll wa Koi o Suru",
+    "My Dress-Up Darling"
+   ],
+   "year": 2018,
+   "src": "Q65235036",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Tsubasa: Reservoir Chronicle",
+   "aliases": [
+    "Tsubasa chronicle"
+   ],
+   "year": 2003,
+   "src": "Q696006",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "City Hunter",
+   "aliases": [],
+   "year": 1985,
+   "src": "Q714064",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Millennium Actress",
+   "aliases": [],
+   "year": 2001,
+   "src": "Q939736",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Parazit",
+   "aliases": [
+    "Kiseijū",
+    "Parasyte"
+   ],
+   "year": 1989,
+   "src": "Q945730",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Nodame Cantabile",
+   "aliases": [],
+   "year": 2001,
+   "src": "Q1046959",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Gantz",
+   "aliases": [],
+   "year": 2000,
+   "src": "Q1057617",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Magic Kaito",
+   "aliases": [],
+   "year": 1987,
+   "src": "Q113329",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Arı Maya",
+   "aliases": [
+    "Maya the Honey Bee"
+   ],
+   "year": 1975,
+   "src": "Q1564651",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Çocuk ve Canavar",
+   "aliases": [
+    "The Boy and the Beast"
+   ],
+   "year": 2015,
+   "src": "Q18684117",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Charlotte",
+   "aliases": [],
+   "year": 2015,
+   "src": "Q18692527",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Dr. Stone",
+   "aliases": [],
+   "year": 2017,
+   "src": "Q38275959",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Yotsuba&!",
+   "aliases": [],
+   "year": 2003,
+   "src": "Q390279",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "School Rumble",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q482472",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Bulutların Ötesinde Vaat Edilen Yer",
+   "aliases": [
+    "The Place Promised in Our Early Days"
+   ],
+   "year": 2004,
+   "src": "Q484176",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Summer Wars",
+   "aliases": [],
+   "year": 2009,
+   "src": "Q715526",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Heidi, Alpler'deki Kız",
+   "aliases": [
+    "Heidi",
+    "Heidi, Girl of the Alps"
+   ],
+   "year": 1974,
+   "src": "Q715718",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Magi",
+   "aliases": [
+    "Magi: The Labyrinth of Magic"
+   ],
+   "year": 2009,
+   "src": "Q761921",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Katekyō Hitman Reborn!",
+   "aliases": [
+    "Reborn!"
+   ],
+   "year": 2004,
+   "src": "Q862850",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Belle",
+   "aliases": [],
+   "year": 2021,
+   "src": "Q104184744",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Noragami",
+   "aliases": [],
+   "year": 2010,
+   "src": "Q11147846",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Demon Slayer: Kimetsu no Yaiba – Infinity Castle",
+   "aliases": [
+    "Demon Slayer: Kimetsu no Yaiba – The Movie: Infinity Castle"
+   ],
+   "year": 2025,
+   "src": "Q126948105",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Cowboy Bebop: The Movie",
+   "aliases": [],
+   "year": 2001,
+   "src": "Q1334287",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Uzumaki",
+   "aliases": [],
+   "year": null,
+   "src": "Q1342891",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Edebiyatın Sokak Köpekleri",
+   "aliases": [
+    "Bungō Stray Dogs",
+    "Bungo Stray Dogs"
+   ],
+   "year": null,
+   "src": "Q17215635",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Hataraku Saibō",
+   "aliases": [
+    "Cells at Work!"
+   ],
+   "year": 2015,
+   "src": "Q22123892",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Mary ve Cadı Çiçeği",
+   "aliases": [
+    "Mary and the Witch's Flower"
+   ],
+   "year": 2017,
+   "src": "Q28021116",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Devil May Cry",
+   "aliases": [
+    "Devil May Cry: The Animated Series"
+   ],
+   "year": 2007,
+   "src": "Q386361",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Dragon Ball Super: Broly",
+   "aliases": [],
+   "year": 2018,
+   "src": "Q48781975",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Zatch Bell!",
+   "aliases": [],
+   "year": 2001,
+   "src": "Q531298",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Fushigi Yûgi",
+   "aliases": [
+    "Fuşigi Yuugi",
+    "Fushigi Yuugi"
+   ],
+   "year": 1991,
+   "src": "Q696210",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Hamtaro",
+   "aliases": [],
+   "year": null,
+   "src": "Q696310",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Naruto: Kar Prensesi'nin Ninja Sanatları",
+   "aliases": [
+    "Naruto the Movie: Ninja Clash in the Land of Snow",
+    "Naruto the Movie",
+    "Naruto film: Kar Prensesi'nin Ninja Sanatları Kitabı!!"
+   ],
+   "year": 2004,
+   "src": "Q696351",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Mavi Suyun Esrarı",
+   "aliases": [
+    "Nadia: The Secret of Blue Water"
+   ],
+   "year": 1990,
+   "src": "Q696455",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "The Prince of Tennis",
+   "aliases": [],
+   "year": 1999,
+   "src": "Q706167",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Yu-Gi-Oh! 5D's",
+   "aliases": [],
+   "year": 2008,
+   "src": "Q714031",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Sayonara Zetsubō Sensei",
+   "aliases": [
+    "Sayonara, Zetsubou-Sensei"
+   ],
+   "year": null,
+   "src": "Q844599",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Demashita! Powerpuff Girls Z",
+   "aliases": [
+    "Powerpuff Girls Z"
+   ],
+   "year": 2006,
+   "src": "Q865498",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Pokémon 3: The Movie",
+   "aliases": [],
+   "year": 2000,
+   "src": "Q890665",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Planetes",
+   "aliases": [],
+   "year": 2001,
+   "src": "Q95063",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Sakamoto Days",
+   "aliases": [],
+   "year": 2020,
+   "src": "Q105087026",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Mushishi",
+   "aliases": [],
+   "year": 1999,
+   "src": "Q1055370",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Kingdom",
+   "aliases": [],
+   "year": 2006,
+   "src": "Q1058984",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Nils ve Uçan Kaz",
+   "aliases": [
+    "The Wonderful Adventures of Nils"
+   ],
+   "year": 1980,
+   "src": "Q1072208",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Death Parade",
+   "aliases": [],
+   "year": 2015,
+   "src": "Q11320614",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Imawa no Kuni no Alice",
+   "aliases": [
+    "Alice in Borderland"
+   ],
+   "year": 2010,
+   "src": "Q11377464",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Neon Genesis Evangelion: The End of Evangelion",
+   "aliases": [
+    "The End of Evangelion"
+   ],
+   "year": 1997,
+   "src": "Q1151814",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Seraph of the End: Kıyamet Meleği",
+   "aliases": [
+    "Owari no Seraph",
+    "Seraph of the End"
+   ],
+   "year": 2012,
+   "src": "Q11606274",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Steamboy",
+   "aliases": [
+    "SteamBoy"
+   ],
+   "year": 2004,
+   "src": "Q1315185",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Made in Abyss",
+   "aliases": [],
+   "year": 2012,
+   "src": "Q18335422",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Dungeon Meshi",
+   "aliases": [
+    "Delicious in Dungeon"
+   ],
+   "year": 2014,
+   "src": "Q20016948",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Ormanın Kitabı",
+   "aliases": [
+    "The Jungle Book"
+   ],
+   "year": 1989,
+   "src": "Q2296189",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Basilisk",
+   "aliases": [],
+   "year": 2003,
+   "src": "Q282464",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Hanimişler Vadisi",
+   "aliases": [
+    "Moomin"
+   ],
+   "year": 1990,
+   "src": "Q2914480",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Ao no Exorcist",
+   "aliases": [
+    "Blue Exorcist",
+    "Ao no Futsumashi"
+   ],
+   "year": 2009,
+   "src": "Q495919",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Sihirli Notalar",
+   "aliases": [
+    "Ojamajo Doremi"
+   ],
+   "year": 1999,
+   "src": "Q498847",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Mahō Sensei Negima!",
+   "aliases": [
+    "Negima! Magister Negi Magi"
+   ],
+   "year": 2003,
+   "src": "Q642944",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Sihirli Şövalyeler",
+   "aliases": [
+    "Magic Knight Rayearth"
+   ],
+   "year": 1993,
+   "src": "Q696236",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Digimon Tamers",
+   "aliases": [],
+   "year": 2001,
+   "src": "Q696346",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Shōjo Kakumei Utena",
+   "aliases": [
+    "Revolutionary Girl Utena"
+   ],
+   "year": 1997,
+   "src": "Q696377",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Chibi Maruko-chan",
+   "aliases": [],
+   "year": 1986,
+   "src": "Q701050",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Digimon Adventure 02",
+   "aliases": [],
+   "year": 2000,
+   "src": "Q715731",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Jigoku Shōjo",
+   "aliases": [
+    "Hell Girl"
+   ],
+   "year": 2005,
+   "src": "Q753729",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Highschool of the Dead",
+   "aliases": [
+    "Gakuen Mokushiroku",
+    "H.O.T.D"
+   ],
+   "year": 2006,
+   "src": "Q830771",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Rozen Maiden",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q865487",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Paranoia Agent",
+   "aliases": [],
+   "year": 2004,
+   "src": "Q947799",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Barefoot Gen",
+   "aliases": [],
+   "year": 1973,
+   "src": "Q4347",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Doraemon Filmi: Nobita'nın Küçük Yıldız Savaşları 2021",
+   "aliases": [
+    "Doraemon: Nobita's Little Star Wars 2021"
+   ],
+   "year": 2022,
+   "src": "Q101863729",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Hikaru'nun Veda Ettiği Yaz",
+   "aliases": [
+    "The Summer Hikaru Died"
+   ],
+   "year": 2021,
+   "src": "Q114494831",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Baki the Grappler",
+   "aliases": [],
+   "year": 1991,
+   "src": "Q1197213",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Ölümcül Deney: Lanetli Ulus",
+   "aliases": [
+    "Resident Evil: Damnation"
+   ],
+   "year": 2012,
+   "src": "Q150044",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Prison School",
+   "aliases": [
+    "Prison school"
+   ],
+   "year": 2011,
+   "src": "Q15392994",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Zankyō no Terror",
+   "aliases": [
+    "Terror in Resonance"
+   ],
+   "year": 2014,
+   "src": "Q15975972",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Boku dake ga Inai Machi",
+   "aliases": [
+    "Erased"
+   ],
+   "year": 2012,
+   "src": "Q17230217",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Dragon Ball Z: F'nin Dirilişi",
+   "aliases": [
+    "Dragon Ball Z: Resurrection 'F'"
+   ],
+   "year": 2015,
+   "src": "Q17476655",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Kobayaşi Hanesi'nin Hizmetçi Ejderhası",
+   "aliases": [
+    "Kobayashi-san Chi no Maid Dragon",
+    "Miss Kobayashi's Dragon Maid"
+   ],
+   "year": 2013,
+   "src": "Q17991408",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Kōtetsujō no Kabaneri",
+   "aliases": [
+    "Kabaneri of the Iron Fortress"
+   ],
+   "year": 2016,
+   "src": "Q18579178",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Yuri!!! on Ice",
+   "aliases": [
+    "Yuri on Ice"
+   ],
+   "year": 2016,
+   "src": "Q25104182",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Komi Konuşmaktan Korkuyor",
+   "aliases": [
+    "Komi Can't Communicate",
+    "Komi İletişim Kuramaz",
+    "Komi-san İletişimde Kötüdür"
+   ],
+   "year": 2016,
+   "src": "Q28068926",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Nichijō",
+   "aliases": [
+    "Nichijou"
+   ],
+   "year": 2006,
+   "src": "Q483120",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Guilty Crown",
+   "aliases": [],
+   "year": 2011,
+   "src": "Q494610",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Pokémon: Kader Deoksileri",
+   "aliases": [
+    "Pokémon: Destiny Deoxys"
+   ],
+   "year": 2004,
+   "src": "Q515045",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Honey and Clover",
+   "aliases": [],
+   "year": null,
+   "src": "Q546916",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Zombie Land Saga",
+   "aliases": [],
+   "year": 2018,
+   "src": "Q55638261",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Witch Hat Atelier",
+   "aliases": [],
+   "year": 2016,
+   "src": "Q56346242",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Metropolis",
+   "aliases": [],
+   "year": 2001,
+   "src": "Q640695",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Natsume Yūjin-chō",
+   "aliases": [
+    "Natsume's Book of Friends"
+   ],
+   "year": 2003,
+   "src": "Q641767",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Mobile Suit Gundam 00",
+   "aliases": [
+    "Gundam 00"
+   ],
+   "year": 2007,
+   "src": "Q696062",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Mobile Suit Gundam SEED",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q696206",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Hana Yori Dango",
+   "aliases": [
+    "Boys Over Flowers"
+   ],
+   "year": 1992,
+   "src": "Q714078",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Chrono Crusade",
+   "aliases": [],
+   "year": 1998,
+   "src": "Q715519",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Kimi ni Todoke",
+   "aliases": [],
+   "year": 2006,
+   "src": "Q715800",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Stand by Me Doraemon 2",
+   "aliases": [],
+   "year": 2020,
+   "src": "Q78185552",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Pokémon: Daima! Ormanın Sesi",
+   "aliases": [
+    "Pokémon 4Ever"
+   ],
+   "year": 2001,
+   "src": "Q82579",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Food Wars: Shokugeki no Soma",
+   "aliases": [
+    "Food Wars!: Shokugeki no Soma"
+   ],
+   "year": 2012,
+   "src": "Q8376373",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Pandora Hearts",
+   "aliases": [],
+   "year": 2006,
+   "src": "Q868899",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Mugen no Jūnin",
+   "aliases": [
+    "Blade of the Immortal"
+   ],
+   "year": 1993,
+   "src": "Q881041",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Pokémon: Lucario ve Miyav'ın Gizemi",
+   "aliases": [
+    "Pokémon: Lucario and the Mystery of Mew"
+   ],
+   "year": 2005,
+   "src": "Q890720",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Aria",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q91802",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Galaxy Express 999",
+   "aliases": [],
+   "year": 1977,
+   "src": "Q92576",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Yu-Gi-Oh!: Işık Piramidi",
+   "aliases": [
+    "Yu-Gi-Oh! The Movie: Pyramid of Light"
+   ],
+   "year": 2004,
+   "src": "Q962917",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "One Piece Film: Red",
+   "aliases": [],
+   "year": 2022,
+   "src": "Q109638221",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Lycoris Recoil",
+   "aliases": [],
+   "year": 2022,
+   "src": "Q110361884",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Watashi ga Motenai no wa Dō Kangaetemo Omaera ga Warui!",
+   "aliases": [],
+   "year": null,
+   "src": "Q1113182",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Saiki Kusuo no Psi-nan",
+   "aliases": [
+    "The Disastrous Life of Saiki K."
+   ],
+   "year": 2012,
+   "src": "Q11180148",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Sazae-san",
+   "aliases": [],
+   "year": 1946,
+   "src": "Q1140442",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Kaichō wa Maid-sama!",
+   "aliases": [
+    "Maid Sama!"
+   ],
+   "year": 2005,
+   "src": "Q1141838",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Himōto! Umaru-chan",
+   "aliases": [
+    "Himouto! Umaru-chan"
+   ],
+   "year": 2013,
+   "src": "Q11481912",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Dragon Ball Z: Tanrıların Savaşı",
+   "aliases": [
+    "Dragon Ball Z: Battle of Gods"
+   ],
+   "year": 2013,
+   "src": "Q1150595",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Hayate no Gotoku!",
+   "aliases": [
+    "Hayate the Combat Butler"
+   ],
+   "year": 2004,
+   "src": "Q116122",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Dedektif Conan: Saatli Bombalanmış Gökdelen",
+   "aliases": [
+    "Case Closed: The Time Bombed Skyscraper"
+   ],
+   "year": 1997,
+   "src": "Q1195711",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Kirby",
+   "aliases": [
+    "Kirby: Right Back at Ya!"
+   ],
+   "year": 2001,
+   "src": "Q1205191",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Black Jack",
+   "aliases": [],
+   "year": 1973,
+   "src": "Q133691",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Orange",
+   "aliases": [],
+   "year": 2012,
+   "src": "Q18788443",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Yıldızın Sesi",
+   "aliases": [
+    "Voices of a Distant Star"
+   ],
+   "year": 2002,
+   "src": "Q264812",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Tuvalet Hayaleti Hanako-kun",
+   "aliases": [
+    "Toilet-Bound Hanako-kun",
+    "Jibaku Shōnen Hanako-kun"
+   ],
+   "year": 2014,
+   "src": "Q28684168",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Huzurlu Kamp",
+   "aliases": [
+    "Yuru Camp",
+    "Laid-Back Camp",
+    "Yurukyan"
+   ],
+   "year": 2015,
+   "src": "Q28691353",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Dedektif Conan: Cennete Geri Sayım",
+   "aliases": [
+    "Case Closed: Countdown to Heaven"
+   ],
+   "year": 2001,
+   "src": "Q287096",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Digimon Frontier",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q311940",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Deadman Wonderland",
+   "aliases": [],
+   "year": 2007,
+   "src": "Q482790",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Beni Aya Götür",
+   "aliases": [
+    "Tonikaku Kawaii",
+    "Fly Me to the Moon"
+   ],
+   "year": 2018,
+   "src": "Q56352475",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Blood+",
+   "aliases": [],
+   "year": 2005,
+   "src": "Q615245",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "D.N.Angel",
+   "aliases": [],
+   "year": 1997,
+   "src": "Q643266",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Boççi the Rock!",
+   "aliases": [
+    "Bocchi the Rock!"
+   ],
+   "year": 2017,
+   "src": "Q65235667",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Skip Beat!",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q696202",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Midori no Hibi",
+   "aliases": [
+    "Midori Days"
+   ],
+   "year": 2002,
+   "src": "Q696318",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Vikingler",
+   "aliases": [
+    "Vicky the Viking"
+   ],
+   "year": 1974,
+   "src": "Q713578",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "X",
+   "aliases": [],
+   "year": 1992,
+   "src": "Q730229",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Banana Fish",
+   "aliases": [],
+   "year": null,
+   "src": "Q806077",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Kaiju No. 8",
+   "aliases": [],
+   "year": 2020,
+   "src": "Q103888159",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Ninja Scroll",
+   "aliases": [],
+   "year": 1993,
+   "src": "Q1052531",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Higashi no Eden",
+   "aliases": [
+    "Eden of the East"
+   ],
+   "year": 2009,
+   "src": "Q1069002",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Ateş Böceklerinin Işıldayan Ormanlarına",
+   "aliases": [
+    "Hotarubi no Mori e"
+   ],
+   "year": null,
+   "src": "Q1116103",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Sherlock Holmes",
+   "aliases": [
+    "Sherlock Hound"
+   ],
+   "year": 1984,
+   "src": "Q1150791",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "The Fragrant Flower Blooms with Dignity",
+   "aliases": [],
+   "year": 2021,
+   "src": "Q117005561",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Dedektif Conan: Antik Başkentte Kavşak",
+   "aliases": [
+    "Detective Conan: Crossroad in the Ancient Capital"
+   ],
+   "year": 2003,
+   "src": "Q1195701",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Pluto",
+   "aliases": [
+    "Pluto: Urasawa x Tezuka"
+   ],
+   "year": null,
+   "src": "Q1197216",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Free!",
+   "aliases": [],
+   "year": 2013,
+   "src": "Q12019559",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "My Deer Friend Nokotan",
+   "aliases": [],
+   "year": 2019,
+   "src": "Q124811464",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Excel Saga",
+   "aliases": [],
+   "year": 1996,
+   "src": "Q1338812",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Pokémon Origins",
+   "aliases": [],
+   "year": 2013,
+   "src": "Q14870116",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Ajin: Yarı İnsan",
+   "aliases": [
+    "Ajin: Yarı-İnsan",
+    "Ajin",
+    "Ajin: Demi-Human"
+   ],
+   "year": 2012,
+   "src": "Q15732099",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Citrus",
+   "aliases": [],
+   "year": 2012,
+   "src": "Q16958608",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Busō Renkin",
+   "aliases": [
+    "Buso Renkin"
+   ],
+   "year": 2003,
+   "src": "Q177333",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Fire Force: Alev Gücü",
+   "aliases": [
+    "Fire Force",
+    "En'en no Shōbōtai",
+    "Enen no Shōbōtai",
+    "Enen no Shouboutai"
+   ],
+   "year": 2015,
+   "src": "Q24636973",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Kaguya-sama: Aşk Savaştır",
+   "aliases": [
+    "Kaguya-sama: Love Is War"
+   ],
+   "year": 2015,
+   "src": "Q24867647",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Pokémon Filmi: Seni Seçtim!",
+   "aliases": [
+    "Pokémon the Movie: I Choose You!"
+   ],
+   "year": 2017,
+   "src": "Q28016163",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Horisan ile Miyamurakun",
+   "aliases": [
+    "Hori-san to Miyamura-kun"
+   ],
+   "year": 2007,
+   "src": "Q3786774",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Uzay Korsanı Kaptan Harlock",
+   "aliases": [
+    "KAPTAN HARLOCK",
+    "Captain Harlock"
+   ],
+   "year": 1977,
+   "src": "Q393501",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Fullmetal Alchemist: Brotherhood",
+   "aliases": [],
+   "year": 2009,
+   "src": "Q437808",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Yeşilin Kızı Anne",
+   "aliases": [
+    "Anne of Green Gables"
+   ],
+   "year": 1979,
+   "src": "Q514043",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Edens Zero",
+   "aliases": [],
+   "year": 2021,
+   "src": "Q54667228",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Evangelion: 1.0 You Are (Not) Alone",
+   "aliases": [
+    "Evangelion: 1.0 You Are Alone"
+   ],
+   "year": 2007,
+   "src": "Q579209",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Shugo Chara!",
+   "aliases": [],
+   "year": 2005,
+   "src": "Q602721",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Touch",
+   "aliases": [],
+   "year": 1981,
+   "src": "Q619500",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Samurai Deeper Kyo",
+   "aliases": [],
+   "year": 1999,
+   "src": "Q621603",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Yaiba",
+   "aliases": [
+    "Yaiba: Samurai Legend"
+   ],
+   "year": 1988,
+   "src": "Q626947",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Rave",
+   "aliases": [
+    "Rave Master"
+   ],
+   "year": 1999,
+   "src": "Q6294066",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Naruto 2. film: Büyük Çarpışma! Dünya'nın Derinliklerindeki Hayali Kalıntılar",
+   "aliases": [
+    "Naruto the Movie: Legend of the Stone of Gelel",
+    "Naruto 2. film"
+   ],
+   "year": 2005,
+   "src": "Q696366",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Naruto 3. film: Hilal Adası'nın Hayvan Kargaşası",
+   "aliases": [
+    "Naruto the Movie: Guardians of the Crescent Moon Kingdom",
+    "Naruto 3. film"
+   ],
+   "year": 2006,
+   "src": "Q696646",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Ashita no Joe",
+   "aliases": [],
+   "year": 1968,
+   "src": "Q697000",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Naruto: Shippuuden film",
+   "aliases": [
+    "Naruto Shippuden the Movie"
+   ],
+   "year": 2007,
+   "src": "Q75690",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Kochira Katsushika-ku Kameari Kōen Mae Hashutsujo",
+   "aliases": [
+    "KochiKame: Tokyo Beat Cops"
+   ],
+   "year": 1976,
+   "src": "Q777791",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Rosario + Vampire",
+   "aliases": [
+    "Rosario vampire"
+   ],
+   "year": 2004,
+   "src": "Q857261",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Sugar Sugar Rune",
+   "aliases": [],
+   "year": 2003,
+   "src": "Q865603",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Pokémon 5: Kahramanlar",
+   "aliases": [
+    "Pokémon Heroes"
+   ],
+   "year": 2002,
+   "src": "Q890656",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Pokémon: Giratina ve Gökyüzü Savaşçısı",
+   "aliases": [
+    "Pokémon: Giratina & the Sky Warrior"
+   ],
+   "year": 2008,
+   "src": "Q890657",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Gunslinger Girl",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q907885",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Dartanyan ve Üç Havhavlar",
+   "aliases": [
+    "Dogtanian and the Three Muskehounds"
+   ],
+   "year": 1981,
+   "src": "Q930079",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Earwig and the Witch",
+   "aliases": [],
+   "year": 2020,
+   "src": "Q96031360",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Pokémon Adventures",
+   "aliases": [],
+   "year": null,
+   "src": "Q964721",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Neon Genesis Evangelion: Death & Rebirth",
+   "aliases": [],
+   "year": 1997,
+   "src": "Q967664",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Gakuen Alice",
+   "aliases": [],
+   "year": 2003,
+   "src": "Q1050266",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Blue Box",
+   "aliases": [],
+   "year": 2021,
+   "src": "Q106447820",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Panty & Stocking with Garterbelt",
+   "aliases": [],
+   "year": 2010,
+   "src": "Q1077331",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Mob Psycho 100",
+   "aliases": [
+    "Mob Psycho"
+   ],
+   "year": 2012,
+   "src": "Q11344543",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Futari wa Pretty Cure",
+   "aliases": [
+    "Pretty Cure"
+   ],
+   "year": 2004,
+   "src": "Q1151646",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Yu-Gi-Oh! Duel Monsters",
+   "aliases": [],
+   "year": 2000,
+   "src": "Q1186025",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Güneşin Oğlu Esteban",
+   "aliases": [
+    "The Mysterious Cities of Gold"
+   ],
+   "year": 1982,
+   "src": "Q1218397",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Dragon Ball Daima",
+   "aliases": [],
+   "year": 2024,
+   "src": "Q123022503",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Chainsaw Man – The Movie: Reze Arc",
+   "aliases": [],
+   "year": 2025,
+   "src": "Q123906765",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Smile PreCure!",
+   "aliases": [],
+   "year": 2012,
+   "src": "Q1368327",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Jin-Roh: Kurt Tugayı",
+   "aliases": [
+    "Jin-Roh: The Wolf Brigade"
+   ],
+   "year": 1999,
+   "src": "Q1689499",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Ghost in the Shell: Stand Alone Complex",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q1776982",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Dünyanın Bu Köşesinde",
+   "aliases": [
+    "In This Corner of the World"
+   ],
+   "year": 2016,
+   "src": "Q18125913",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Mahō Tsukai no Yome",
+   "aliases": [
+    "The Ancient Magus' Bride"
+   ],
+   "year": 2013,
+   "src": "Q18460519",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Golden Kamuy",
+   "aliases": [],
+   "year": 2014,
+   "src": "Q19781419",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Vampire Hunter D: Bloodlust",
+   "aliases": [],
+   "year": 2000,
+   "src": "Q2073279",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Tamako Market",
+   "aliases": [],
+   "year": 2013,
+   "src": "Q211183",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Dororo",
+   "aliases": [],
+   "year": null,
+   "src": "Q250526",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Dedektif Conan: Yüzyılın Son Büyücüsü",
+   "aliases": [
+    "Case Closed: The Last Wizard of the Century"
+   ],
+   "year": 1999,
+   "src": "Q260821",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Gin no Saji",
+   "aliases": [
+    "Silver Spoon"
+   ],
+   "year": 2011,
+   "src": "Q2626587",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Drifters",
+   "aliases": [],
+   "year": 2009,
+   "src": "Q2702432",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Digimon Fusion",
+   "aliases": [],
+   "year": 2010,
+   "src": "Q275676",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Dedektif Conan: Gözlerinde Yakalanmış",
+   "aliases": [
+    "Case Closed: Captured in Her Eyes"
+   ],
+   "year": 2000,
+   "src": "Q2840937",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Kyōkai no Rinne",
+   "aliases": [
+    "Rin-ne"
+   ],
+   "year": 2009,
+   "src": "Q370132",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Afro Samuray",
+   "aliases": [
+    "Afro Samurai"
+   ],
+   "year": null,
+   "src": "Q388128",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Noir",
+   "aliases": [],
+   "year": 2001,
+   "src": "Q400096",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Air Gear",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q407275",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Mairimashita! Iruma-kun",
+   "aliases": [
+    "Welcome to Demon School! Iruma-kun"
+   ],
+   "year": 2017,
+   "src": "Q43238003",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Dragon Ball Z: Dead Zone",
+   "aliases": [],
+   "year": 1989,
+   "src": "Q475559",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Loveless",
+   "aliases": [],
+   "year": 2001,
+   "src": "Q520175",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Tenşi Kinryōku",
+   "aliases": [
+    "Angel Sanctuary",
+    "Tenshi Kinryōku"
+   ],
+   "year": 1994,
+   "src": "Q531892",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Angelic Layer",
+   "aliases": [],
+   "year": 1999,
+   "src": "Q533886",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Non Non Biyori",
+   "aliases": [],
+   "year": 2009,
+   "src": "Q5364072",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Dragon Ball Z: Broly – The Legendary Super Saiyan",
+   "aliases": [],
+   "year": 1993,
+   "src": "Q543064",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Ijiranaide, Nagatoro-san",
+   "aliases": [
+    "Don't Toy With Me, Miss Nagatoro",
+    "Don't Toy with Me, Miss Nagatoro"
+   ],
+   "year": 2017,
+   "src": "Q55075088",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Minami-ke",
+   "aliases": [],
+   "year": 2004,
+   "src": "Q593049",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Mewtwo İntikam Peşinde - Evrim",
+   "aliases": [
+    "Pokémon: Mewtwo Strikes Back – Evolution"
+   ],
+   "year": 2019,
+   "src": "Q60332508",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Evangelion: 2.0 You Can (Not) Advance",
+   "aliases": [
+    "Evangelion: 2.0 You Can Advance"
+   ],
+   "year": 2009,
+   "src": "Q614200",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Evangelion: 3.0+1.0",
+   "aliases": [
+    "Evangelion: 3.0+1.0 Thrice Upon a Time"
+   ],
+   "year": 2021,
+   "src": "Q6434144",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Golden Boy",
+   "aliases": [],
+   "year": null,
+   "src": "Q646748",
+   "sl": 21,
+   "approx": false
+  }
+ ]
+}

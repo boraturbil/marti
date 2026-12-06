@@ -1,0 +1,1158 @@
+{
+ "pool": "yanardag",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Kilimanjaro Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7296",
+   "sl": 188
+  },
+  {
+   "label": "Fuji Dağı",
+   "aliases": [
+    "Mount Fuji"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39231",
+   "sl": 147
+  },
+  {
+   "label": "Vezüv Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q524",
+   "sl": 136
+  },
+  {
+   "label": "Etna Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q16990",
+   "sl": 125
+  },
+  {
+   "label": "Ağrı Dağı",
+   "aliases": [
+    "Ararat",
+    "Büyük Ağrı Dağı",
+    "Ararat Dağı",
+    "Büyük Ağrı",
+    "Cebel ül Haris",
+    "Kuh-i Nuh"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q72303",
+   "sl": 112
+  },
+  {
+   "label": "Teide Yanardağı",
+   "aliases": [
+    "Pico del Teide",
+    "Teide",
+    "Teide dağı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38954",
+   "sl": 105
+  },
+  {
+   "label": "Mauna Kea",
+   "aliases": [
+    "Mauna Kea Dağı",
+    "Maunakea"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131230",
+   "sl": 87
+  },
+  {
+   "label": "Chimborazo",
+   "aliases": [
+    "Çimbaroso"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q14081",
+   "sl": 84
+  },
+  {
+   "label": "St. Helens Yanardağı",
+   "aliases": [
+    "Saint Helen Yanardağı",
+    "St. Helens Dağı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4675",
+   "sl": 82
+  },
+  {
+   "label": "Merapi Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q134108",
+   "sl": 80
+  },
+  {
+   "label": "Demavend Dağı",
+   "aliases": [
+    "Demavent Dağı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q40758",
+   "sl": 79
+  },
+  {
+   "label": "Mauna Loa Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q159762",
+   "sl": 78
+  },
+  {
+   "label": "Baekdu Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q107635",
+   "sl": 77
+  },
+  {
+   "label": "Tambora",
+   "aliases": [
+    "Tambora Dağı",
+    "Tamboro"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q168714",
+   "sl": 73
+  },
+  {
+   "label": "Popocatépetl Yanardağı",
+   "aliases": [
+    "Don Goyo",
+    "El Popo",
+    "Popocatepeti",
+    "Popocatépetl"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q181157",
+   "sl": 72
+  },
+  {
+   "label": "Mayon Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1484",
+   "sl": 71
+  },
+  {
+   "label": "Pinatubo Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1451",
+   "sl": 70
+  },
+  {
+   "label": "Erebus Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q188982",
+   "sl": 69
+  },
+  {
+   "label": "Rainier Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q194057",
+   "sl": 69
+  },
+  {
+   "label": "Cotopaxi",
+   "aliases": [
+    "Cotopaksi",
+    "Cotopaxi dağı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q181476",
+   "sl": 65
+  },
+  {
+   "label": "Kilauea Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q188698",
+   "sl": 65
+  },
+  {
+   "label": "İle Amsterdam",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q194215",
+   "sl": 65
+  },
+  {
+   "label": "Kazbek Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q207680",
+   "sl": 63
+  },
+  {
+   "label": "Hekla",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q184975",
+   "sl": 62
+  },
+  {
+   "label": "Klyuçevskaya Sopka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q210252",
+   "sl": 62
+  },
+  {
+   "label": "Pelée Dağı",
+   "aliases": [
+    "Pelée",
+    "Pelee",
+    "Pelée yanardağı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q76309",
+   "sl": 62
+  },
+  {
+   "label": "Vulcano Adası",
+   "aliases": [
+    "isola di Vulcano"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q207323",
+   "sl": 59
+  },
+  {
+   "label": "Semeru Yanardağı",
+   "aliases": [
+    "Mahameru",
+    "Mahameru Dağı",
+    "Mahameru Yanardağı",
+    "Semeru",
+    "Semeru Dağı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q270158",
+   "sl": 58
+  },
+  {
+   "label": "Paricutín",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q231620",
+   "sl": 57
+  },
+  {
+   "label": "Llullaillaco",
+   "aliases": [
+    "Llullaillabur",
+    "Llullaillaco dağı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q214916",
+   "sl": 56
+  },
+  {
+   "label": "Saint-Paul Adası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q204821",
+   "sl": 55
+  },
+  {
+   "label": "Nevado del Ruiz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q233351",
+   "sl": 54
+  },
+  {
+   "label": "Ruapehu Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q207284",
+   "sl": 52
+  },
+  {
+   "label": "Asama Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q242730",
+   "sl": 52
+  },
+  {
+   "label": "Taal Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q818475",
+   "sl": 52
+  },
+  {
+   "label": "Erciyes Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q126804",
+   "sl": 50
+  },
+  {
+   "label": "sakurajima yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q128841",
+   "sl": 50
+  },
+  {
+   "label": "Grímsvötn",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q182913",
+   "sl": 50
+  },
+  {
+   "label": "Aso Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q733710",
+   "sl": 50
+  },
+  {
+   "label": "Ball's Pyramid",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q152872",
+   "sl": 49
+  },
+  {
+   "label": "Fuego Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q859376",
+   "sl": 49
+  },
+  {
+   "label": "Halla Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q494645",
+   "sl": 48
+  },
+  {
+   "label": "Erta Ale",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q903",
+   "sl": 48
+  },
+  {
+   "label": "Snæfellsjökull",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1315012",
+   "sl": 47
+  },
+  {
+   "label": "Tungurahua",
+   "aliases": [
+    "Tungurahua dağı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q207421",
+   "sl": 47
+  },
+  {
+   "label": "Iztaccihuatl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q664059",
+   "sl": 47
+  },
+  {
+   "label": "Avaça Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q791652",
+   "sl": 47
+  },
+  {
+   "label": "Galeras",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q235062",
+   "sl": 46
+  },
+  {
+   "label": "Pico do Fogo Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q499108",
+   "sl": 45
+  },
+  {
+   "label": "Beerenberg Yanardağı",
+   "aliases": [
+    "Beerenberg"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q814113",
+   "sl": 45
+  },
+  {
+   "label": "Elgon Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q732838",
+   "sl": 44
+  },
+  {
+   "label": "Inaccessible Adası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q914225",
+   "sl": 44
+  },
+  {
+   "label": "Emi Koussi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q257441",
+   "sl": 43
+  },
+  {
+   "label": "Hood Dağı",
+   "aliases": [
+    "Mount Hood"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q275662",
+   "sl": 43
+  },
+  {
+   "label": "Copahue Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q312930",
+   "sl": 43
+  },
+  {
+   "label": "Unzen Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q620860",
+   "sl": 43
+  },
+  {
+   "label": "Koryak Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q839630",
+   "sl": 43
+  },
+  {
+   "label": "Ontake Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1754806",
+   "sl": 42
+  },
+  {
+   "label": "Parinacota Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q255010",
+   "sl": 42
+  },
+  {
+   "label": "Haleakala Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q515719",
+   "sl": 42
+  },
+  {
+   "label": "Karisimbi Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q737859",
+   "sl": 42
+  },
+  {
+   "label": "Pico Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q928681",
+   "sl": 42
+  },
+  {
+   "label": "Şiveluç Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q48877",
+   "sl": 42
+  },
+  {
+   "label": "Novarupta",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q692922",
+   "sl": 40
+  },
+  {
+   "label": "Taranaki Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q850051",
+   "sl": 40
+  },
+  {
+   "label": "Osorno",
+   "aliases": [
+    "Osorno dağı",
+    "Osorno Volkanı",
+    "Volcán Osorno"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q858808",
+   "sl": 39
+  },
+  {
+   "label": "La Soufrière",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q26544",
+   "sl": 39
+  },
+  {
+   "label": "Villarrica Yanardağı",
+   "aliases": [
+    "Villarrica",
+    "Villarrica dağı",
+    "Volcán Villarrica"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1048225",
+   "sl": 38
+  },
+  {
+   "label": "Piton de la Fournaise",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1049644",
+   "sl": 38
+  },
+  {
+   "label": "Cerro Acotango",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q117822",
+   "sl": 38
+  },
+  {
+   "label": "Hasandağı",
+   "aliases": [
+    "Hasan Dağı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1302768",
+   "sl": 38
+  },
+  {
+   "label": "Eldfell",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q217274",
+   "sl": 38
+  },
+  {
+   "label": "Vogelsberg",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q317074",
+   "sl": 38
+  },
+  {
+   "label": "Licancabur",
+   "aliases": [
+    "Licancabur dağı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q422713",
+   "sl": 38
+  },
+  {
+   "label": "Cayambe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q754734",
+   "sl": 38
+  },
+  {
+   "label": "Tupungato",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q756244",
+   "sl": 38
+  },
+  {
+   "label": "Atlasov Adası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q757314",
+   "sl": 38
+  },
+  {
+   "label": "Tajumulco Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q818467",
+   "sl": 38
+  },
+  {
+   "label": "Terör Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1056741",
+   "sl": 37
+  },
+  {
+   "label": "Misti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q572865",
+   "sl": 37
+  },
+  {
+   "label": "Yellowstone Kalderası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q650836",
+   "sl": 37
+  },
+  {
+   "label": "Huaynaputina",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q946750",
+   "sl": 37
+  },
+  {
+   "label": "Chaitén Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q152380",
+   "sl": 36
+  },
+  {
+   "label": "Puyehue Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q577700",
+   "sl": 36
+  },
+  {
+   "label": "Haniş Adaları",
+   "aliases": [
+    "Hanish adaları"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1417843",
+   "sl": 35
+  },
+  {
+   "label": "Marapi Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1960702",
+   "sl": 35
+  },
+  {
+   "label": "Ijen",
+   "aliases": [
+    "Gunung Ijen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q548489",
+   "sl": 35
+  },
+  {
+   "label": "Momotombo",
+   "aliases": [
+    "Momotombo Yanardağı",
+    "Volcán Momotombo",
+    "Mamea"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q575891",
+   "sl": 35
+  },
+  {
+   "label": "Pichincha",
+   "aliases": [
+    "Pichincha dağı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q742216",
+   "sl": 35
+  },
+  {
+   "label": "Calbuco Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1026302",
+   "sl": 34
+  },
+  {
+   "label": "Cumbre Vieja",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1143757",
+   "sl": 34
+  },
+  {
+   "label": "Incahuasi Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1478849",
+   "sl": 34
+  },
+  {
+   "label": "Llaima Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q164121",
+   "sl": 34
+  },
+  {
+   "label": "puy de Sancy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q778597",
+   "sl": 34
+  },
+  {
+   "label": "Redoubt Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q840735",
+   "sl": 34
+  },
+  {
+   "label": "Adams Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q267646",
+   "sl": 33
+  },
+  {
+   "label": "Bandai Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q714605",
+   "sl": 33
+  },
+  {
+   "label": "Lassen Peak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q859354",
+   "sl": 33
+  },
+  {
+   "label": "Nemrut Dağı",
+   "aliases": [
+    "Nemrut Stratovolkanı",
+    "Nemrut Volkanı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q948747",
+   "sl": 33
+  },
+  {
+   "label": "Pinta Adası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1064098",
+   "sl": 32
+  },
+  {
+   "label": "Socorro adası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1361324",
+   "sl": 32
+  },
+  {
+   "label": "Haku Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2639098",
+   "sl": 32
+  },
+  {
+   "label": "Antsiferov Adası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q614531",
+   "sl": 32
+  },
+  {
+   "label": "Ferdinandea Adası",
+   "aliases": [
+    "Isola Ferdinandea"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q833975",
+   "sl": 32
+  },
+  {
+   "label": "Concepción Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1067452",
+   "sl": 31
+  },
+  {
+   "label": "Zavodovski Adası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q166972",
+   "sl": 31
+  },
+  {
+   "label": "Lanín Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q389121",
+   "sl": 31
+  },
+  {
+   "label": "Mismi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q578777",
+   "sl": 31
+  },
+  {
+   "label": "Cleveland Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q783798",
+   "sl": 31
+  },
+  {
+   "label": "Coropuna",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q946035",
+   "sl": 31
+  },
+  {
+   "label": "Antisana",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14082",
+   "sl": 31
+  },
+  {
+   "label": "Izalco Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1049619",
+   "sl": 30
+  },
+  {
+   "label": "Katmai Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1053435",
+   "sl": 30
+  },
+  {
+   "label": "Kama‘ehuakanaloa denizaltı dağ dizisi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1133111",
+   "sl": 30
+  },
+  {
+   "label": "Suribachi Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1373738",
+   "sl": 30
+  },
+  {
+   "label": "Süphan Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1433508",
+   "sl": 30
+  },
+  {
+   "label": "Guallatiri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q252081",
+   "sl": 30
+  },
+  {
+   "label": "Antofalla",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q312866",
+   "sl": 30
+  },
+  {
+   "label": "Illiniza",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q734280",
+   "sl": 30
+  },
+  {
+   "label": "Cerro Hudson",
+   "aliases": [
+    "Hudson Dağı",
+    "Hudson Yanardağı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1055899",
+   "sl": 29
+  },
+  {
+   "label": "Hayli Gubbi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1058401",
+   "sl": 29
+  },
+  {
+   "label": "Maderas Yanardağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1156943",
+   "sl": 29
+  },
+  {
+   "label": "Uturuncu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q639727",
+   "sl": 29
+  },
+  {
+   "label": "Salak Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q669559",
+   "sl": 29
+  },
+  {
+   "label": "Yōtei Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q713619",
+   "sl": 29
+  },
+  {
+   "label": "Kronotski Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q862760",
+   "sl": 29
+  },
+  {
+   "label": "Maipo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q906358",
+   "sl": 29
+  },
+  {
+   "label": "Ubinas",
+   "aliases": [
+    "Ubinas dağı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1075162",
+   "sl": 28
+  },
+  {
+   "label": "Liamuiga Dağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1269774",
+   "sl": 28
+  },
+  {
+   "label": "Maat Mons Yanardağı",
+   "aliases": [
+    "Maat Mons"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1478283",
+   "sl": 28
+  },
+  {
+   "label": "Asahi-dake",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2271725",
+   "sl": 28
+  },
+  {
+   "label": "Akarbakar",
+   "aliases": [
+    "Porak"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2360985",
+   "sl": 28
+  }
+ ]
+}

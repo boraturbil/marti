@@ -1,0 +1,1790 @@
+{
+ "pool": "tr_golu",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Van Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q126307",
+   "sl": 90
+  },
+  {
+   "label": "Haliç",
+   "aliases": [
+    "Altın Boynuz"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q179839",
+   "sl": 63
+  },
+  {
+   "label": "Tuz Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q211823",
+   "sl": 49
+  },
+  {
+   "label": "Eğirdir Gölü",
+   "aliases": [
+    "Hoyran Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1334148",
+   "sl": 36
+  },
+  {
+   "label": "Beyşehir Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q369923",
+   "sl": 36
+  },
+  {
+   "label": "İznik Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q192369",
+   "sl": 29
+  },
+  {
+   "label": "Burdur Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1010475",
+   "sl": 26
+  },
+  {
+   "label": "Aktaş Gölü",
+   "aliases": [
+    "Hazapin Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q421825",
+   "sl": 26
+  },
+  {
+   "label": "Çıldır Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q272986",
+   "sl": 25
+  },
+  {
+   "label": "Uzungöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1095336",
+   "sl": 22
+  },
+  {
+   "label": "Akdoğan Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q30681483",
+   "sl": 22
+  },
+  {
+   "label": "Salda Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3234128",
+   "sl": 22
+  },
+  {
+   "label": "Akşehir Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q424815",
+   "sl": 22
+  },
+  {
+   "label": "Köyceğiz Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2661366",
+   "sl": 21
+  },
+  {
+   "label": "Bafa Gölü",
+   "aliases": [
+    "Çamiçi Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q799781",
+   "sl": 21
+  },
+  {
+   "label": "Hazar Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2380189",
+   "sl": 20
+  },
+  {
+   "label": "Abant Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q305501",
+   "sl": 20
+  },
+  {
+   "label": "Manyas Kuşgölü",
+   "aliases": [
+    "Kuş Gölü",
+    "Kuşgölü",
+    "Manyas Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1891954",
+   "sl": 19
+  },
+  {
+   "label": "Arpaçay Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3457705",
+   "sl": 19
+  },
+  {
+   "label": "Nemrut Gölü",
+   "aliases": [
+    "Nemrut Krater Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2988251",
+   "sl": 18
+  },
+  {
+   "label": "Erçek Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1366366",
+   "sl": 17
+  },
+  {
+   "label": "Acıgöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2666527",
+   "sl": 17
+  },
+  {
+   "label": "Sapanca Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q868012",
+   "sl": 16
+  },
+  {
+   "label": "Nazik Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2478029",
+   "sl": 15
+  },
+  {
+   "label": "Küçükçekmece Gölü",
+   "aliases": [
+    "Küçük Çekmece Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1797436",
+   "sl": 14
+  },
+  {
+   "label": "Balık Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3675845",
+   "sl": 14
+  },
+  {
+   "label": "Uluabat Gölü",
+   "aliases": [
+    "Apollo gölü",
+    "Apollon gölü",
+    "Apollont Gölü",
+    "Apolont Gölü",
+    "Apolyon Gölü",
+    "Apolyont Gölü",
+    "Öka",
+    "Ulubat Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4809067",
+   "sl": 14
+  },
+  {
+   "label": "Marmara Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q601695",
+   "sl": 14
+  },
+  {
+   "label": "Büyükçekmece Gölü",
+   "aliases": [
+    "Büyük Çekmece Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1021881",
+   "sl": 13
+  },
+  {
+   "label": "Işıklı Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1676200",
+   "sl": 13
+  },
+  {
+   "label": "Eber Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1278759",
+   "sl": 12
+  },
+  {
+   "label": "Mogan Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4810216",
+   "sl": 12
+  },
+  {
+   "label": "Ladik Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6587092",
+   "sl": 12
+  },
+  {
+   "label": "Boraboy Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q893292",
+   "sl": 12
+  },
+  {
+   "label": "Amik Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3656281",
+   "sl": 11
+  },
+  {
+   "label": "Akyatan Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4702037",
+   "sl": 11
+  },
+  {
+   "label": "Durusu Gölü",
+   "aliases": [
+    "Durusu",
+    "Terkos",
+    "Terkos Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4171154",
+   "sl": 10
+  },
+  {
+   "label": "Suğla Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6111551",
+   "sl": 10
+  },
+  {
+   "label": "Eymir Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4810695",
+   "sl": 9
+  },
+  {
+   "label": "Balıklıgöl",
+   "aliases": [
+    "Aynzeliha Gölü",
+    "Balıklı göl",
+    "Halil-ür Rahman Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q805908",
+   "sl": 9
+  },
+  {
+   "label": "Düden Gölü",
+   "aliases": [
+    "Kulu Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20470414",
+   "sl": 8
+  },
+  {
+   "label": "Arin Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20470564",
+   "sl": 8
+  },
+  {
+   "label": "Yarışlı Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20475022",
+   "sl": 8
+  },
+  {
+   "label": "Narlıgöl",
+   "aliases": [
+    "Nar Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20988477",
+   "sl": 8
+  },
+  {
+   "label": "Çavuşçu Gölü",
+   "aliases": [
+    "Ilgın Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q272701",
+   "sl": 8
+  },
+  {
+   "label": "Bolluk Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q30636395",
+   "sl": 8
+  },
+  {
+   "label": "Tortum Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49313576",
+   "sl": 8
+  },
+  {
+   "label": "Seyfe Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6048583",
+   "sl": 8
+  },
+  {
+   "label": "Gölcük Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14395861",
+   "sl": 7
+  },
+  {
+   "label": "Keşiş Gölü",
+   "aliases": [
+    "Turna",
+    "Rusa",
+    "Turna Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1740373",
+   "sl": 7
+  },
+  {
+   "label": "Karataş Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6004690",
+   "sl": 7
+  },
+  {
+   "label": "Haçlı Gölü",
+   "aliases": [
+    "Bulanık Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6030769",
+   "sl": 7
+  },
+  {
+   "label": "Palas Tuzla Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6090377",
+   "sl": 7
+  },
+  {
+   "label": "Aygır Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20471086",
+   "sl": 6
+  },
+  {
+   "label": "Çöl Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20476870",
+   "sl": 6
+  },
+  {
+   "label": "Beymelek Lagünü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q30634494",
+   "sl": 6
+  },
+  {
+   "label": "Tuzla Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q30680477",
+   "sl": 6
+  },
+  {
+   "label": "Uyuz Gölü",
+   "aliases": [
+    "Kömüşini Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31190767",
+   "sl": 6
+  },
+  {
+   "label": "Atatürk Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34876740",
+   "sl": 6
+  },
+  {
+   "label": "Meke Krater Gölü",
+   "aliases": [
+    "Meke Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6065286",
+   "sl": 6
+  },
+  {
+   "label": "Deniz Gölü",
+   "aliases": [
+    "Büyük Deniz Gölü",
+    "Peshevit"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q61076554",
+   "sl": 6
+  },
+  {
+   "label": "Atar Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q123166081",
+   "sl": 5
+  },
+  {
+   "label": "Karakız Göleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12716020",
+   "sl": 5
+  },
+  {
+   "label": "Kuyucuk Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17515431",
+   "sl": 5
+  },
+  {
+   "label": "Kovada Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1785613",
+   "sl": 5
+  },
+  {
+   "label": "Simenit Gölü",
+   "aliases": [
+    "Simenlik Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20470550",
+   "sl": 5
+  },
+  {
+   "label": "Yumurtalık Lagünü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20476308",
+   "sl": 5
+  },
+  {
+   "label": "Yay Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20476882",
+   "sl": 5
+  },
+  {
+   "label": "Akgöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21695023",
+   "sl": 5
+  },
+  {
+   "label": "Aygır Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21695302",
+   "sl": 5
+  },
+  {
+   "label": "Akyayan Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q30622293",
+   "sl": 5
+  },
+  {
+   "label": "Dil Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6044485",
+   "sl": 5
+  },
+  {
+   "label": "Paradeniz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7134113",
+   "sl": 5
+  },
+  {
+   "label": "Gerendal Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q108936763",
+   "sl": 4
+  },
+  {
+   "label": "Aygır Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q125618501",
+   "sl": 4
+  },
+  {
+   "label": "Sülük Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19612605",
+   "sl": 4
+  },
+  {
+   "label": "Kızören Obruğu",
+   "aliases": [
+    "Kızören Gölü",
+    "Kızören Obruk Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20473015",
+   "sl": 4
+  },
+  {
+   "label": "Poyrazlar Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20474791",
+   "sl": 4
+  },
+  {
+   "label": "Sünnet Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29644082",
+   "sl": 4
+  },
+  {
+   "label": "Keban Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34894335",
+   "sl": 4
+  },
+  {
+   "label": "Gala Gölü",
+   "aliases": [
+    "Çeltik Gölü",
+    "Yala Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6028091",
+   "sl": 4
+  },
+  {
+   "label": "Karamık Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6094921",
+   "sl": 4
+  },
+  {
+   "label": "Aşağıkaraören Göleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6454808",
+   "sl": 4
+  },
+  {
+   "label": "Arslanköy Göleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q87432177",
+   "sl": 4
+  },
+  {
+   "label": "Karagöl Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q123694567",
+   "sl": 3
+  },
+  {
+   "label": "Karagöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1422549",
+   "sl": 3
+  },
+  {
+   "label": "Gövelek Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1529378",
+   "sl": 3
+  },
+  {
+   "label": "Efteni Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19611082",
+   "sl": 3
+  },
+  {
+   "label": "Balık Gölü, Samsun",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20471536",
+   "sl": 3
+  },
+  {
+   "label": "Yeniçağa Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20476974",
+   "sl": 3
+  },
+  {
+   "label": "Gölcük Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21523662",
+   "sl": 3
+  },
+  {
+   "label": "Menzelet Baraj Gölü",
+   "aliases": [
+    "Menzelet Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34907104",
+   "sl": 3
+  },
+  {
+   "label": "Gölhisar Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35704578",
+   "sl": 3
+  },
+  {
+   "label": "Kaz Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35717973",
+   "sl": 3
+  },
+  {
+   "label": "Yenişehir Gölü",
+   "aliases": [
+    "Reyhanlı Yenişehir Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q48791929",
+   "sl": 3
+  },
+  {
+   "label": "Süphan Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49312867",
+   "sl": 3
+  },
+  {
+   "label": "Gökçeada Lagünü",
+   "aliases": [
+    "Gökçeada Dalyanı",
+    "Gökçeada Tuz Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q49314090",
+   "sl": 3
+  },
+  {
+   "label": "Sera Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6078473",
+   "sl": 3
+  },
+  {
+   "label": "Karagöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6367919",
+   "sl": 3
+  },
+  {
+   "label": "Gölcük Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q65220312",
+   "sl": 3
+  },
+  {
+   "label": "Batmış Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q97217841",
+   "sl": 3
+  },
+  {
+   "label": "Gökpınar Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q118946773",
+   "sl": 2
+  },
+  {
+   "label": "Girdev Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q119442870",
+   "sl": 2
+  },
+  {
+   "label": "Eğrigöl, Antalya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q120761952",
+   "sl": 2
+  },
+  {
+   "label": "Hıdırmenteş Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q123026909",
+   "sl": 2
+  },
+  {
+   "label": "Aygır Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q123243592",
+   "sl": 2
+  },
+  {
+   "label": "Bahri Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q123310246",
+   "sl": 2
+  },
+  {
+   "label": "Ahır Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q123310255",
+   "sl": 2
+  },
+  {
+   "label": "Çubuklu Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12812809",
+   "sl": 2
+  },
+  {
+   "label": "Acıgöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q18713516",
+   "sl": 2
+  },
+  {
+   "label": "Küçük Akgöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19611798",
+   "sl": 2
+  },
+  {
+   "label": "Taşkısığı Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19612665",
+   "sl": 2
+  },
+  {
+   "label": "Avlan Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20470881",
+   "sl": 2
+  },
+  {
+   "label": "Putka Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20474833",
+   "sl": 2
+  },
+  {
+   "label": "Sarıkum Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21526912",
+   "sl": 2
+  },
+  {
+   "label": "Lavaş Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21695305",
+   "sl": 2
+  },
+  {
+   "label": "Karagöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188243",
+   "sl": 2
+  },
+  {
+   "label": "Samsam Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31190791",
+   "sl": 2
+  },
+  {
+   "label": "Akgöl",
+   "aliases": [
+    "Çorak Göl"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31193276",
+   "sl": 2
+  },
+  {
+   "label": "Ak Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34797604",
+   "sl": 2
+  },
+  {
+   "label": "Ak Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34797610",
+   "sl": 2
+  },
+  {
+   "label": "Seyhan Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34922820",
+   "sl": 2
+  },
+  {
+   "label": "Tahtalı Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34929625",
+   "sl": 2
+  },
+  {
+   "label": "Tahtalı Göleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34929634",
+   "sl": 2
+  },
+  {
+   "label": "Gebekirse Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35700181",
+   "sl": 2
+  },
+  {
+   "label": "Ili Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4529389",
+   "sl": 2
+  },
+  {
+   "label": "Eşen Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q48791507",
+   "sl": 2
+  },
+  {
+   "label": "Dalyan Gölü, Edirne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49301350",
+   "sl": 2
+  },
+  {
+   "label": "Tersakan Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49313166",
+   "sl": 2
+  },
+  {
+   "label": "Zinav",
+   "aliases": [
+    "Zinav Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6000752",
+   "sl": 2
+  },
+  {
+   "label": "Hafik Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6014179",
+   "sl": 2
+  },
+  {
+   "label": "Çakalburnu Lagünü",
+   "aliases": [
+    "Çakalburnu Dalyanı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6038772",
+   "sl": 2
+  },
+  {
+   "label": "Gaga Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6043333",
+   "sl": 2
+  },
+  {
+   "label": "Tödürge Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6051934",
+   "sl": 2
+  },
+  {
+   "label": "Karagöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6100677",
+   "sl": 2
+  },
+  {
+   "label": "Akgöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q61071758",
+   "sl": 2
+  },
+  {
+   "label": "Küçük Hamurpet",
+   "aliases": [
+    "Küçük Akdoğan Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6954608",
+   "sl": 2
+  },
+  {
+   "label": "Limni Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q96023275",
+   "sl": 2
+  },
+  {
+   "label": "Kaz Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q97321105",
+   "sl": 2
+  },
+  {
+   "label": "Karakaya Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q101552090",
+   "sl": 1
+  },
+  {
+   "label": "Sülüklü Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q104850893",
+   "sl": 1
+  },
+  {
+   "label": "Sülüklü Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q104855148",
+   "sl": 1
+  },
+  {
+   "label": "Karkamış Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q108319294",
+   "sl": 1
+  },
+  {
+   "label": "Reisler Okçular Gölü",
+   "aliases": [
+    "Müzezzinler Göleti",
+    "Okçular Barajı",
+    "Okçular Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q110779563",
+   "sl": 1
+  },
+  {
+   "label": "Karagöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q116266062",
+   "sl": 1
+  },
+  {
+   "label": "Kızılçan Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q124654403",
+   "sl": 1
+  },
+  {
+   "label": "Emre Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q130297167",
+   "sl": 1
+  },
+  {
+   "label": "Abbasgöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20514762",
+   "sl": 1
+  },
+  {
+   "label": "Erhacı Gölü",
+   "aliases": [
+    "Kanzoba Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q21199042",
+   "sl": 1
+  },
+  {
+   "label": "Yaraşlı Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q30680540",
+   "sl": 1
+  },
+  {
+   "label": "Karagöl, Elmalı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31190146",
+   "sl": 1
+  },
+  {
+   "label": "Birecik Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q32828956",
+   "sl": 1
+  },
+  {
+   "label": "Bostaniçi Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34801507",
+   "sl": 1
+  },
+  {
+   "label": "Karacaören-1 Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34853740",
+   "sl": 1
+  },
+  {
+   "label": "Asartepe Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34876680",
+   "sl": 1
+  },
+  {
+   "label": "Beşpınar Göleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34877709",
+   "sl": 1
+  },
+  {
+   "label": "Burç Göleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34878898",
+   "sl": 1
+  },
+  {
+   "label": "Gayt Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34879263",
+   "sl": 1
+  },
+  {
+   "label": "Darıözü Sulama Göleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34882508",
+   "sl": 1
+  },
+  {
+   "label": "Demirköprü Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34883032",
+   "sl": 1
+  },
+  {
+   "label": "Dumluca Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34884233",
+   "sl": 1
+  },
+  {
+   "label": "Göksu Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34888360",
+   "sl": 1
+  },
+  {
+   "label": "Gölbaşı Göleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34888373",
+   "sl": 1
+  },
+  {
+   "label": "Hirfanlı Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34890163",
+   "sl": 1
+  },
+  {
+   "label": "Karaboğaz Göleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34893984",
+   "sl": 1
+  },
+  {
+   "label": "Kayaboğazı Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34894273",
+   "sl": 1
+  },
+  {
+   "label": "Sarıyar Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34921888",
+   "sl": 1
+  },
+  {
+   "label": "Sipahiler Göleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34924070",
+   "sl": 1
+  },
+  {
+   "label": "Soydan Sulama Göleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34927280",
+   "sl": 1
+  },
+  {
+   "label": "Topraksu Sulama Göleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34930870",
+   "sl": 1
+  },
+  {
+   "label": "Yaylakavak Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34936460",
+   "sl": 1
+  },
+  {
+   "label": "Yağızlar Göleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34936471",
+   "sl": 1
+  },
+  {
+   "label": "Çerkeşli Gölet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34937009",
+   "sl": 1
+  },
+  {
+   "label": "Özlüce Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34937042",
+   "sl": 1
+  },
+  {
+   "label": "Şerefli Sulama Göleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34937690",
+   "sl": 1
+  },
+  {
+   "label": "Elekçi Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35695576",
+   "sl": 1
+  },
+  {
+   "label": "Engir Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35695908",
+   "sl": 1
+  },
+  {
+   "label": "Gernek Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35700408",
+   "sl": 1
+  },
+  {
+   "label": "Gölbaşı Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35704565",
+   "sl": 1
+  },
+  {
+   "label": "Koca Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35719112",
+   "sl": 1
+  },
+  {
+   "label": "Koca Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35719119",
+   "sl": 1
+  },
+  {
+   "label": "Köpek Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35720717",
+   "sl": 1
+  },
+  {
+   "label": "Büyük Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49300135",
+   "sl": 1
+  },
+  {
+   "label": "Dalyan Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49301349",
+   "sl": 1
+  },
+  {
+   "label": "Demirci Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49301573",
+   "sl": 1
+  },
+  {
+   "label": "Demiryurt Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49301574",
+   "sl": 1
+  },
+  {
+   "label": "Dipsiz Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49301695",
+   "sl": 1
+  },
+  {
+   "label": "Dumanlı Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49302014",
+   "sl": 1
+  },
+  {
+   "label": "Liman Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49304106",
+   "sl": 1
+  },
+  {
+   "label": "Melen Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49305642",
+   "sl": 1
+  },
+  {
+   "label": "Pamuklu Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49307922",
+   "sl": 1
+  },
+  {
+   "label": "Tuz Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49309759",
+   "sl": 1
+  },
+  {
+   "label": "Sığırcı Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49310647",
+   "sl": 1
+  },
+  {
+   "label": "Sülüngür Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49312865",
+   "sl": 1
+  },
+  {
+   "label": "Tatlı Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49313021",
+   "sl": 1
+  },
+  {
+   "label": "Tuzla Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49314098",
+   "sl": 1
+  },
+  {
+   "label": "Tuzla Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49314099",
+   "sl": 1
+  },
+  {
+   "label": "Tuzla Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49314104",
+   "sl": 1
+  },
+  {
+   "label": "Uzun Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49314696",
+   "sl": 1
+  },
+  {
+   "label": "Çatal Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49316540",
+   "sl": 1
+  },
+  {
+   "label": "Örmeli Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49316755",
+   "sl": 1
+  },
+  {
+   "label": "Yanyanlı Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49318654",
+   "sl": 1
+  },
+  {
+   "label": "İris Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49318661",
+   "sl": 1
+  },
+  {
+   "label": "Acı Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49318665",
+   "sl": 1
+  },
+  {
+   "label": "Akgöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49318667",
+   "sl": 1
+  },
+  {
+   "label": "Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q55703467",
+   "sl": 1
+  },
+  {
+   "label": "Dalyan Gölü, Bursa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6006575",
+   "sl": 1
+  },
+  {
+   "label": "Kestel Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6008681",
+   "sl": 1
+  },
+  {
+   "label": "Çamaltı Tuzlası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6017790",
+   "sl": 1
+  },
+  {
+   "label": "Dipsiz Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6023590",
+   "sl": 1
+  },
+  {
+   "label": "Simav gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6035403",
+   "sl": 1
+  },
+  {
+   "label": "Kâmil Abduş Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6067162",
+   "sl": 1
+  }
+ ]
+}

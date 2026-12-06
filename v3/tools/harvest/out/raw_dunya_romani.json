@@ -1,0 +1,2637 @@
+{
+ "pool": "dunya_romani",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "vizyon",
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Don Kişot",
+   "aliases": [
+    "Don Quixote"
+   ],
+   "year": 1605,
+   "src": "Q480",
+   "sl": 147,
+   "approx": false
+  },
+  {
+   "label": "Bin Dokuz Yüz Seksen Dört",
+   "aliases": [
+    "Nineteen Eighty-Four"
+   ],
+   "year": 1948,
+   "src": "Q208460",
+   "sl": 138,
+   "approx": false
+  },
+  {
+   "label": "Alice Harikalar Diyarında",
+   "aliases": [
+    "Alis Harikalar Diyarında",
+    "Alice's Adventures in Wonderland"
+   ],
+   "year": 1865,
+   "src": "Q92640",
+   "sl": 124,
+   "approx": false
+  },
+  {
+   "label": "Hayvan Çiftliği",
+   "aliases": [
+    "Animal Farm",
+    "Hayvanlar Çiftliği"
+   ],
+   "year": 1945,
+   "src": "Q1396889",
+   "sl": 123,
+   "approx": false
+  },
+  {
+   "label": "Hobbit",
+   "aliases": [
+    "The Hobbit"
+   ],
+   "year": 1937,
+   "src": "Q74287",
+   "sl": 117,
+   "approx": false
+  },
+  {
+   "label": "Kızıl Köşkün Rüyası",
+   "aliases": [
+    "Dream of the Red Chamber"
+   ],
+   "year": 1791,
+   "src": "Q8265",
+   "sl": 117,
+   "approx": false
+  },
+  {
+   "label": "Anna Karenina",
+   "aliases": [],
+   "year": 1877,
+   "src": "Q147787",
+   "sl": 109,
+   "approx": false
+  },
+  {
+   "label": "Suç ve Ceza",
+   "aliases": [
+    "Crime and Punishment"
+   ],
+   "year": 1866,
+   "src": "Q165318",
+   "sl": 109,
+   "approx": false
+  },
+  {
+   "label": "Harry Potter ve Felsefe Taşı",
+   "aliases": [
+    "Harry Potter and the Philosopher's Stone"
+   ],
+   "year": 1990,
+   "src": "Q43361",
+   "sl": 105,
+   "approx": false
+  },
+  {
+   "label": "Yüzyıllık Yalnızlık",
+   "aliases": [
+    "One Hundred Years of Solitude"
+   ],
+   "year": 1967,
+   "src": "Q178869",
+   "sl": 103,
+   "approx": false
+  },
+  {
+   "label": "Gurur ve Önyargı",
+   "aliases": [
+    "Pride and Prejudice",
+    "Aşk ve gurur"
+   ],
+   "year": 1813,
+   "src": "Q170583",
+   "sl": 100,
+   "approx": false
+  },
+  {
+   "label": "Robinson Crusoe",
+   "aliases": [],
+   "year": 1719,
+   "src": "Q483034",
+   "sl": 99,
+   "approx": false
+  },
+  {
+   "label": "Sefiller",
+   "aliases": [
+    "Les Misérables",
+    "Les Misarebles"
+   ],
+   "year": 1862,
+   "src": "Q180736",
+   "sl": 98,
+   "approx": false
+  },
+  {
+   "label": "Savaş ve Barış",
+   "aliases": [
+    "War and Peace"
+   ],
+   "year": 1869,
+   "src": "Q161531",
+   "sl": 97,
+   "approx": false
+  },
+  {
+   "label": "Simyacı",
+   "aliases": [
+    "The Alchemist"
+   ],
+   "year": 1988,
+   "src": "Q179021",
+   "sl": 92,
+   "approx": false
+  },
+  {
+   "label": "Karamazov Kardeşler",
+   "aliases": [
+    "The Brothers Karamazov",
+    "Karamozof Kardeşler"
+   ],
+   "year": 1880,
+   "src": "Q183157",
+   "sl": 91,
+   "approx": false
+  },
+  {
+   "label": "Moby Dick",
+   "aliases": [
+    "Moby-Dick"
+   ],
+   "year": 1851,
+   "src": "Q174596",
+   "sl": 90,
+   "approx": false
+  },
+  {
+   "label": "Üç Silahşorlar",
+   "aliases": [
+    "The Three Musketeers",
+    "Üç Silahşörler"
+   ],
+   "year": 1844,
+   "src": "Q140527",
+   "sl": 88,
+   "approx": false
+  },
+  {
+   "label": "Frankenstein",
+   "aliases": [
+    "Frankenstein; or, The Modern Prometheus",
+    "Frankeştayn",
+    "Frekenştayn",
+    "Modern Prometheus"
+   ],
+   "year": 1818,
+   "src": "Q150827",
+   "sl": 88,
+   "approx": false
+  },
+  {
+   "label": "Yabancı",
+   "aliases": [
+    "The Stranger"
+   ],
+   "year": 1942,
+   "src": "Q163297",
+   "sl": 86,
+   "approx": false
+  },
+  {
+   "label": "Çavdar Tarlasında Çocuklar",
+   "aliases": [
+    "Gönülçelen",
+    "The Catcher in the Rye"
+   ],
+   "year": 1951,
+   "src": "Q183883",
+   "sl": 86,
+   "approx": false
+  },
+  {
+   "label": "Gulliver'in Gezileri",
+   "aliases": [
+    "Gulliver's Travels"
+   ],
+   "year": 1726,
+   "src": "Q181488",
+   "sl": 85,
+   "approx": false
+  },
+  {
+   "label": "Define Adası",
+   "aliases": [
+    "Treasure Island",
+    "Hazine Adası"
+   ],
+   "year": 1883,
+   "src": "Q185118",
+   "sl": 85,
+   "approx": false
+  },
+  {
+   "label": "Muhteşem Gatsby",
+   "aliases": [
+    "The Great Gatsby"
+   ],
+   "year": 1925,
+   "src": "Q214371",
+   "sl": 84,
+   "approx": false
+  },
+  {
+   "label": "Ulysses",
+   "aliases": [],
+   "year": 1922,
+   "src": "Q6511",
+   "sl": 84,
+   "approx": false
+  },
+  {
+   "label": "Oliver Twist",
+   "aliases": [],
+   "year": 1838,
+   "src": "Q164974",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Charlotte'un Sevgi Ağı",
+   "aliases": [
+    "Charlotte's Web"
+   ],
+   "year": 1952,
+   "src": "Q45735",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Dorian Gray'in Portresi",
+   "aliases": [
+    "The Picture of Dorian Gray"
+   ],
+   "year": 1890,
+   "src": "Q82464",
+   "sl": 82,
+   "approx": false
+  },
+  {
+   "label": "Uğultulu Tepeler",
+   "aliases": [
+    "Wuthering Heights"
+   ],
+   "year": 1847,
+   "src": "Q202975",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Seksen Günde Devriâlem",
+   "aliases": [
+    "Seksen Günde Devr-i Âlem",
+    "Around the World in Eighty Days"
+   ],
+   "year": 1872,
+   "src": "Q1219561",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Usta ile Margarita",
+   "aliases": [
+    "The Master and Margarita"
+   ],
+   "year": 1967,
+   "src": "Q188538",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Monte Kristo Kontu",
+   "aliases": [
+    "The Count of Monte Cristo",
+    "Monte cristo contu",
+    "Monte Cristo Kontu",
+    "Monte Kristo"
+   ],
+   "year": 1844,
+   "src": "Q191838",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Batı'ya Yolculuk",
+   "aliases": [
+    "Batıya Yolculuk",
+    "Journey to the West"
+   ],
+   "year": 1592,
+   "src": "Q70784",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Lolita",
+   "aliases": [],
+   "year": 1955,
+   "src": "Q127149",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Denizler Altında Yirmi Bin Fersah",
+   "aliases": [
+    "Twenty Thousand Leagues Under the Sea",
+    "Twenty Thousand Leagues Under the Seas"
+   ],
+   "year": 1869,
+   "src": "Q183565",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Dune",
+   "aliases": [
+    "Çöl Gezegeni Dune"
+   ],
+   "year": 1965,
+   "src": "Q190192",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Notre Dame'ın Kamburu",
+   "aliases": [
+    "The Hunchback of Notre Dame",
+    "The Hunchback of Notre-Dame"
+   ],
+   "year": 1831,
+   "src": "Q191380",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Tom Sawyer'ın Maceraları",
+   "aliases": [
+    "Tom Sawyer'in Maceraları",
+    "The Adventures of Tom Sawyer"
+   ],
+   "year": 1876,
+   "src": "Q326914",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Drakula",
+   "aliases": [
+    "Dracula"
+   ],
+   "year": 1897,
+   "src": "Q41542",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Cesur Yeni Dünya",
+   "aliases": [
+    "Brave New World"
+   ],
+   "year": 1932,
+   "src": "Q191949",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Madame Bovary",
+   "aliases": [
+    "Madam Bovary",
+    "Bayan Bovary"
+   ],
+   "year": 1857,
+   "src": "Q193417",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Üç Krallığın Hikâyesi",
+   "aliases": [
+    "The Romance of the Three Kingdoms",
+    "Romance of the Three Kingdoms"
+   ],
+   "year": 1350,
+   "src": "Q70806",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Huckleberry Finn'in Maceraları",
+   "aliases": [
+    "Adventures of Huckleberry Finn"
+   ],
+   "year": 1884,
+   "src": "Q215410",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Dava",
+   "aliases": [
+    "The Trial",
+    "Yargı"
+   ],
+   "year": 1925,
+   "src": "Q36097",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Tom Amca'nın Kulübesi",
+   "aliases": [
+    "Uncle Tom's Cabin"
+   ],
+   "year": 1852,
+   "src": "Q2222",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Yevgeni Onegin",
+   "aliases": [
+    "Eugene Onegin"
+   ],
+   "year": 1833,
+   "src": "Q50948",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Jane Eyre",
+   "aliases": [],
+   "year": 1847,
+   "src": "Q182961",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Budala",
+   "aliases": [
+    "The Idiot"
+   ],
+   "year": 1869,
+   "src": "Q210784",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Büyük Umutlar",
+   "aliases": [
+    "Great Expectations"
+   ],
+   "year": 1861,
+   "src": "Q219552",
+   "sl": 69,
+   "approx": false
+  },
+  {
+   "label": "David Copperfield",
+   "aliases": [],
+   "year": 1849,
+   "src": "Q189811",
+   "sl": 68,
+   "approx": false
+  },
+  {
+   "label": "Bülbülü Öldürmek",
+   "aliases": [
+    "To Kill a Mockingbird"
+   ],
+   "year": 1960,
+   "src": "Q212340",
+   "sl": 68,
+   "approx": false
+  },
+  {
+   "label": "Oz Büyücüsü",
+   "aliases": [
+    "The Wonderful Wizard of Oz"
+   ],
+   "year": 1900,
+   "src": "Q130295",
+   "sl": 67,
+   "approx": false
+  },
+  {
+   "label": "Fahrenheit 451",
+   "aliases": [],
+   "year": 1951,
+   "src": "Q202009",
+   "sl": 67,
+   "approx": false
+  },
+  {
+   "label": "Batı Cephesinde Yeni Bir Şey Yok",
+   "aliases": [
+    "All Quiet on the Western Front"
+   ],
+   "year": 1928,
+   "src": "Q207332",
+   "sl": 67,
+   "approx": false
+  },
+  {
+   "label": "Gülün Adı",
+   "aliases": [
+    "The Name of the Rose"
+   ],
+   "year": 1980,
+   "src": "Q172850",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Çanlar Kimin İçin Çalıyor",
+   "aliases": [
+    "For Whom the Bell Tolls"
+   ],
+   "year": 1940,
+   "src": "Q200920",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "İki Şehrin Hikâyesi",
+   "aliases": [
+    "İki Şehrin Hikayesi",
+    "A Tale of Two Cities"
+   ],
+   "year": 1859,
+   "src": "Q308918",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Dünyaların Savaşı",
+   "aliases": [
+    "The War of the Worlds",
+    "Dünyalar Savaşı"
+   ],
+   "year": 1897,
+   "src": "Q213019",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "Gazap Üzümleri",
+   "aliases": [
+    "The Grapes of Wrath"
+   ],
+   "year": 1939,
+   "src": "Q215983",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "Şeytan Ayetleri",
+   "aliases": [
+    "The Satanic Verses"
+   ],
+   "year": 1988,
+   "src": "Q191288",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Dünyanın Merkezine Seyahat",
+   "aliases": [
+    "Dünyanın Merkezine Yolculuk",
+    "A Journey to the Centre of the Earth",
+    "Journey to the Centre of the Earth",
+    "Dünya'nın Merkezine Yolculuk"
+   ],
+   "year": 1864,
+   "src": "Q219457",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Rüzgâr Gibi Geçti",
+   "aliases": [
+    "Gone with the Wind"
+   ],
+   "year": 1936,
+   "src": "Q2870",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Yüzük Kardeşliği",
+   "aliases": [
+    "The Fellowship of the Ring"
+   ],
+   "year": 1954,
+   "src": "Q208002",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Baskervillerin Köpeği",
+   "aliases": [
+    "The Hound of the Baskervilles"
+   ],
+   "year": 1902,
+   "src": "Q45192",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Sineklerin Tanrısı",
+   "aliases": [
+    "Lord of the Flies",
+    "Jack Merridew"
+   ],
+   "year": 1954,
+   "src": "Q271764",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Veba",
+   "aliases": [
+    "The Plague"
+   ],
+   "year": 1947,
+   "src": "Q320372",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Su Kenarı",
+   "aliases": [
+    "Water Margin"
+   ],
+   "year": 1400,
+   "src": "Q70827",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Aynanın İçinden",
+   "aliases": [
+    "Through the Looking-Glass"
+   ],
+   "year": 1871,
+   "src": "Q220331",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Kızıl Dosya",
+   "aliases": [
+    "A Study in Scarlet",
+    "Kızıl Soruşturma",
+    "Kızıl Takip"
+   ],
+   "year": 1887,
+   "src": "Q223131",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Goriot Baba",
+   "aliases": [
+    "Père Goriot",
+    "Le Père Goriot"
+   ],
+   "year": 1835,
+   "src": "Q240617",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Ölü Canlar",
+   "aliases": [
+    "Dead Souls"
+   ],
+   "year": 1835,
+   "src": "Q647379",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Dr. Jekyll ile Bay Hyde",
+   "aliases": [
+    "Strange Case of Dr Jekyll and Mr Hyde"
+   ],
+   "year": 1885,
+   "src": "Q217352",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Siddhartha",
+   "aliases": [],
+   "year": 1922,
+   "src": "Q457289",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Kayıp Zamanın İzinde",
+   "aliases": [
+    "In Search of Lost Time"
+   ],
+   "year": 1913,
+   "src": "Q464928",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Bozkırkurdu",
+   "aliases": [
+    "Steppenwolf",
+    "Bozkır Kurdu"
+   ],
+   "year": 1927,
+   "src": "Q217073",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "İki Kule",
+   "aliases": [
+    "The Two Towers"
+   ],
+   "year": 1954,
+   "src": "Q332388",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Aslan, Cadı ve Dolap",
+   "aliases": [
+    "The Lion, the Witch, and the Wardrobe",
+    "The Lion, the Witch and the Wardrobe"
+   ],
+   "year": 1950,
+   "src": "Q485093",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Doktor Jivago",
+   "aliases": [
+    "Doctor Zhivago"
+   ],
+   "year": 1957,
+   "src": "Q206870",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Sağduyu ve Duyarlık",
+   "aliases": [
+    "Akıl ve Tutku",
+    "Sense and Sensibility"
+   ],
+   "year": 1811,
+   "src": "Q274744",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Varolmanın Dayanılmaz Hafifliği",
+   "aliases": [
+    "The Unbearable Lightness of Being"
+   ],
+   "year": 1984,
+   "src": "Q917055",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Aslan Asker Şvayk",
+   "aliases": [
+    "The Good Soldier Švejk"
+   ],
+   "year": 1921,
+   "src": "Q208622",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Ecinniler",
+   "aliases": [
+    "Demons"
+   ],
+   "year": 1872,
+   "src": "Q329989",
+   "sl": 54,
+   "approx": false
+  },
+  {
+   "label": "Vahşetin Çağrısı",
+   "aliases": [
+    "The Call of the Wild",
+    "Yabanın Çağrısı"
+   ],
+   "year": 1903,
+   "src": "Q476871",
+   "sl": 54,
+   "approx": false
+  },
+  {
+   "label": "Kolera Günlerinde Aşk",
+   "aliases": [
+    "Love in the Time of Cholera"
+   ],
+   "year": 1985,
+   "src": "Q499396",
+   "sl": 54,
+   "approx": false
+  },
+  {
+   "label": "On Kişiydiler",
+   "aliases": [
+    "On Küçük Zenci",
+    "And Then There Were None"
+   ],
+   "year": 1939,
+   "src": "Q214132",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Solaris",
+   "aliases": [],
+   "year": 1961,
+   "src": "Q261281",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Madde 22",
+   "aliases": [
+    "Catch-22"
+   ],
+   "year": 1961,
+   "src": "Q278208",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Esrarlı Ada",
+   "aliases": [
+    "The Mysterious Island"
+   ],
+   "year": 1874,
+   "src": "Q471005",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Kırmızı ve Siyah",
+   "aliases": [
+    "The Red and the Black",
+    "Kızıl ile Kara"
+   ],
+   "year": 1830,
+   "src": "Q192649",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Baba",
+   "aliases": [
+    "The Godfather"
+   ],
+   "year": 1969,
+   "src": "Q243556",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Kralın Dönüşü",
+   "aliases": [
+    "The Return of the King"
+   ],
+   "year": 1955,
+   "src": "Q332581",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Son Mohikan",
+   "aliases": [
+    "The Last of the Mohicans"
+   ],
+   "year": 1824,
+   "src": "Q493574",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Küçük Kadınlar",
+   "aliases": [
+    "Little Women"
+   ],
+   "year": 1868,
+   "src": "Q523076",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Otomatik Portakal",
+   "aliases": [
+    "A Clockwork Orange"
+   ],
+   "year": 1962,
+   "src": "Q692557",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Güneş de Doğar",
+   "aliases": [
+    "The Sun Also Rises"
+   ],
+   "year": 1926,
+   "src": "Q501351",
+   "sl": 51,
+   "approx": false
+  },
+  {
+   "label": "Ivanhoe",
+   "aliases": [],
+   "year": 1819,
+   "src": "Q840974",
+   "sl": 51,
+   "approx": false
+  },
+  {
+   "label": "Doğu Ekspresinde Cinayet",
+   "aliases": [
+    "Murder on the Orient Express",
+    "Şark Ekspresinde Cinayet"
+   ],
+   "year": 1934,
+   "src": "Q845889",
+   "sl": 50,
+   "approx": false
+  },
+  {
+   "label": "Martin Eden",
+   "aliases": [],
+   "year": 1909,
+   "src": "Q1317839",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Prens Caspian",
+   "aliases": [
+    "Prince Caspian"
+   ],
+   "year": 1951,
+   "src": "Q218950",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Kumarbaz",
+   "aliases": [
+    "The Gambler"
+   ],
+   "year": 1866,
+   "src": "Q223688",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Emma",
+   "aliases": [],
+   "year": 1815,
+   "src": "Q223880",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "O",
+   "aliases": [
+    "It"
+   ],
+   "year": 1986,
+   "src": "Q602288",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Altın Eşek",
+   "aliases": [
+    "The Golden Ass"
+   ],
+   "year": 170,
+   "src": "Q1044767",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Beyaz Diş",
+   "aliases": [
+    "White Fang"
+   ],
+   "year": 1906,
+   "src": "Q152267",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Buddenbrook Ailesi",
+   "aliases": [
+    "Buddenbrooks"
+   ],
+   "year": 1901,
+   "src": "Q326909",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Gecenin Sonuna Yolculuk",
+   "aliases": [
+    "Journey to the End of the Night"
+   ],
+   "year": 1932,
+   "src": "Q774233",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Cennetin Doğusu",
+   "aliases": [
+    "East of Eden"
+   ],
+   "year": 1952,
+   "src": "Q849701",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "İnsancıklar",
+   "aliases": [
+    "Poor Folk"
+   ],
+   "year": 1844,
+   "src": "Q117293",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Kaptan Grant'ın Çocukları",
+   "aliases": [
+    "In Search of the Castaways"
+   ],
+   "year": 1864,
+   "src": "Q1213902",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Roger Ackroyd Cinayeti",
+   "aliases": [
+    "The Murder of Roger Ackroyd"
+   ],
+   "year": 1926,
+   "src": "Q224078",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Mezbaha No 5",
+   "aliases": [
+    "Mezbaha No. 5",
+    "Slaughterhouse-Five"
+   ],
+   "year": 1969,
+   "src": "Q265954",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Atlas Silkindi",
+   "aliases": [
+    "Atlas Shrugged",
+    "Atlas Vazgeçti"
+   ],
+   "year": 1957,
+   "src": "Q374098",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Dörtlerin İşareti",
+   "aliases": [
+    "The Sign of Four",
+    "The Sign of the Four"
+   ],
+   "year": 1890,
+   "src": "Q500688",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Hayatın Kaynağı",
+   "aliases": [
+    "The Fountainhead"
+   ],
+   "year": 1943,
+   "src": "Q612688",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Geceyarısı Çocukları",
+   "aliases": [
+    "Midnight's Children"
+   ],
+   "year": 1981,
+   "src": "Q625764",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Şato",
+   "aliases": [
+    "The Castle",
+    "Das Schloß"
+   ],
+   "year": 1926,
+   "src": "Q682733",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Yolda",
+   "aliases": [
+    "On the Road"
+   ],
+   "year": 1951,
+   "src": "Q743180",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Jurassic Park",
+   "aliases": [],
+   "year": 1990,
+   "src": "Q756866",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Kamelyalı Kadın",
+   "aliases": [
+    "The Lady of the Camellias"
+   ],
+   "year": 1848,
+   "src": "Q898795",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Babalar ve Oğullar",
+   "aliases": [
+    "Fathers and Sons"
+   ],
+   "year": 1860,
+   "src": "Q29424",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Wildfell Konağı Kiracısı",
+   "aliases": [
+    "Şatodaki Kadın",
+    "The Tenant of Wildfell Hall",
+    "Wildfell Hall’ın Kiracısı"
+   ],
+   "year": 1848,
+   "src": "Q44701",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Damızlık Kızın Öyküsü",
+   "aliases": [
+    "The Handmaid's Tale"
+   ],
+   "year": 1985,
+   "src": "Q1541914",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Büyülü Dağ",
+   "aliases": [
+    "The Magic Mountain"
+   ],
+   "year": 1924,
+   "src": "Q212898",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Operadaki Hayalet",
+   "aliases": [
+    "The Phantom of the Opera"
+   ],
+   "year": 1910,
+   "src": "Q272506",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Otostopçunun Galaksi Rehberi",
+   "aliases": [
+    "The Hitchhiker's Guide to the Galaxy"
+   ],
+   "year": 1979,
+   "src": "Q3107329",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "İkna",
+   "aliases": [
+    "Persuasion"
+   ],
+   "year": 1817,
+   "src": "Q333179",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Sanatçının Gençlik Portresi",
+   "aliases": [
+    "Sanatçının Bir Genç Adam Olarak Portresi",
+    "A Portrait of the Artist as a Young Man"
+   ],
+   "year": 1916,
+   "src": "Q465360",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Büyücünün Yeğeni",
+   "aliases": [
+    "The Magician's Nephew"
+   ],
+   "year": 1955,
+   "src": "Q477831",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Lady Chatterley'in Sevgilisi",
+   "aliases": [
+    "Lady Chatterley's Lover"
+   ],
+   "year": 1928,
+   "src": "Q750670",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "İmkânsızın Şarkısı",
+   "aliases": [
+    "Norwegian Wood"
+   ],
+   "year": 1987,
+   "src": "Q751348",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Demian",
+   "aliases": [],
+   "year": 1919,
+   "src": "Q860577",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Quo Vadis",
+   "aliases": [],
+   "year": 1896,
+   "src": "Q335315",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Medyum",
+   "aliases": [
+    "The Shining"
+   ],
+   "year": 1977,
+   "src": "Q470937",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Nils Holgersson'un Serüvenleri",
+   "aliases": [
+    "The Wonderful Adventures of Nils"
+   ],
+   "year": 1906,
+   "src": "Q726254",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Kırmızı Leke",
+   "aliases": [
+    "The Scarlet Letter"
+   ],
+   "year": 1850,
+   "src": "Q907568",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Söğütlükte Rüzgâr",
+   "aliases": [
+    "Söğütlükte Rüzgar",
+    "The Wind in the Willows"
+   ],
+   "year": 1908,
+   "src": "Q936276",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Ay'a Seyahat",
+   "aliases": [
+    "Ay'a Yolculuk",
+    "From the Earth to the Moon"
+   ],
+   "year": 1865,
+   "src": "Q53592",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Ses ve Öfke",
+   "aliases": [
+    "The Sound and the Fury"
+   ],
+   "year": 1929,
+   "src": "Q135515",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Yüzbaşının Kızı",
+   "aliases": [
+    "The Captain's Daughter"
+   ],
+   "year": 1836,
+   "src": "Q144569",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Diriliş",
+   "aliases": [
+    "Resurrection"
+   ],
+   "year": 1899,
+   "src": "Q146866",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Görünmez Adam",
+   "aliases": [
+    "The Invisible Man"
+   ],
+   "year": 1897,
+   "src": "Q1539509",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Bitmeyecek Öykü",
+   "aliases": [
+    "The Neverending Story"
+   ],
+   "year": 1979,
+   "src": "Q463108",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Mansfield Parkı",
+   "aliases": [
+    "Mansfield Park"
+   ],
+   "year": 1814,
+   "src": "Q469690",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Ölüm Sessiz Geldi",
+   "aliases": [
+    "Styles'teki Esrarengiz Vaka",
+    "The Mysterious Affair at Styles"
+   ],
+   "year": 1916,
+   "src": "Q472228",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Deniz Feneri",
+   "aliases": [
+    "To the Lighthouse"
+   ],
+   "year": 1927,
+   "src": "Q478016",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Gurur Dünyası",
+   "aliases": [
+    "Vanity Fair"
+   ],
+   "year": 1848,
+   "src": "Q612836",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Biz",
+   "aliases": [
+    "We"
+   ],
+   "year": 1924,
+   "src": "Q83799",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Germinal",
+   "aliases": [],
+   "year": 1885,
+   "src": "Q137869",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "At ve Çocuk",
+   "aliases": [
+    "The Horse and His Boy"
+   ],
+   "year": 1954,
+   "src": "Q157360",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "Android'ler Elektrikli Koyun Düşler mi?",
+   "aliases": [
+    "Androidler Elektrikli Koyun Düşler Mi?",
+    "Do Androids Dream of Electric Sheep?"
+   ],
+   "year": 1968,
+   "src": "Q605249",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "Balonla Beş Hafta",
+   "aliases": [
+    "Cinq Semaines en ballon",
+    "Five Weeks in a Balloon"
+   ],
+   "year": 1863,
+   "src": "Q622634",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "Çalınan Taç",
+   "aliases": [
+    "The Prince and the Pauper"
+   ],
+   "year": 1881,
+   "src": "Q869725",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "Ölüler Evinden Anılar",
+   "aliases": [
+    "The House of the Dead"
+   ],
+   "year": 1860,
+   "src": "Q1161171",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Şafak Yıldızının Yolculuğu",
+   "aliases": [
+    "The Voyage of the Dawn Treader"
+   ],
+   "year": 1952,
+   "src": "Q331656",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Gümüş Sandalye",
+   "aliases": [
+    "The Silver Chair"
+   ],
+   "year": 1953,
+   "src": "Q331669",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Göz",
+   "aliases": [
+    "Carrie"
+   ],
+   "year": 1974,
+   "src": "Q623394",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Yüksek Şatodaki Adam",
+   "aliases": [
+    "Yüksek Şato'daki Adam",
+    "The Man in the High Castle"
+   ],
+   "year": 1962,
+   "src": "Q749783",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Mrs. Dalloway",
+   "aliases": [
+    "Mrs Dalloway"
+   ],
+   "year": 1925,
+   "src": "Q752584",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Ve Durgun Akardı Don",
+   "aliases": [
+    "And Quiet Flows the Don",
+    "Durgun Don"
+   ],
+   "year": 1925,
+   "src": "Q75840",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Ana",
+   "aliases": [
+    "Mat'",
+    "Mother"
+   ],
+   "year": 1890,
+   "src": "Q169632",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Nil'de Ölüm",
+   "aliases": [
+    "Death on the Nile"
+   ],
+   "year": 1937,
+   "src": "Q381756",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Koku",
+   "aliases": [
+    "Perfume",
+    "Jean-Baptiste Grenouille"
+   ],
+   "year": 1949,
+   "src": "Q459303",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "La Celestina",
+   "aliases": [],
+   "year": 1500,
+   "src": "Q583705",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Finneganın Vahı",
+   "aliases": [
+    "Finnegans Wake"
+   ],
+   "year": 1939,
+   "src": "Q6507",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Hazreti Süleyman'ın Hazineleri",
+   "aliases": [
+    "King Solomon's Mines"
+   ],
+   "year": 1885,
+   "src": "Q1137494",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Son Savaş",
+   "aliases": [
+    "The Last Battle"
+   ],
+   "year": 1956,
+   "src": "Q289130",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Mr. Pickwick'in Serüvenleri",
+   "aliases": [
+    "The Pickwick Papers"
+   ],
+   "year": 1836,
+   "src": "Q460583",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Lord Jim",
+   "aliases": [],
+   "year": 1900,
+   "src": "Q727408",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Jin Ping Mei",
+   "aliases": [],
+   "year": 1610,
+   "src": "Q753535",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Günden Kalanlar",
+   "aliases": [
+    "The Remains of the Day"
+   ],
+   "year": 1989,
+   "src": "Q829934",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Teneke Trampet",
+   "aliases": [
+    "The Tin Drum"
+   ],
+   "year": 1959,
+   "src": "Q899334",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Casino Royale",
+   "aliases": [],
+   "year": 1953,
+   "src": "Q1047711",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Mişel Strogof",
+   "aliases": [
+    "Michael Strogoff"
+   ],
+   "year": 1876,
+   "src": "Q1121567",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Ronja: Haydut Kızı",
+   "aliases": [
+    "Haydudun Kızı Ronja",
+    "Ronja, the Robber's Daughter",
+    "Ronja rövardotter"
+   ],
+   "year": 1981,
+   "src": "Q1144655",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Mahşer",
+   "aliases": [
+    "The Stand"
+   ],
+   "year": 1978,
+   "src": "Q149552",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Satyricon",
+   "aliases": [],
+   "year": 60,
+   "src": "Q246732",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Gizli Bahçe",
+   "aliases": [
+    "The Secret Garden"
+   ],
+   "year": 1910,
+   "src": "Q472194",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "15 Yaşında Bir Kaptan",
+   "aliases": [
+    "On Beş Yaşında Bir Kaptan",
+    "Dick Sand, A Captain at Fifteen"
+   ],
+   "year": 1878,
+   "src": "Q472291",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Mısırlı Sinuhe",
+   "aliases": [
+    "Sinuhe'nin Hikâyesi",
+    "Story of Sinuhe",
+    "Sinuhe'nin Hikayesi",
+    "Sinuhe"
+   ],
+   "year": 1945,
+   "src": "Q645904",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Ender'in Oyunu",
+   "aliases": [
+    "Ender's Game"
+   ],
+   "year": 1985,
+   "src": "Q816016",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Korku Vadisi",
+   "aliases": [
+    "The Valley of Fear"
+   ],
+   "year": 1915,
+   "src": "Q863438",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Drina Köprüsü",
+   "aliases": [
+    "The Bridge on the Drina"
+   ],
+   "year": 1945,
+   "src": "Q1247865",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Maymunlar Gezegeni",
+   "aliases": [
+    "Planet of the Apes"
+   ],
+   "year": 1963,
+   "src": "Q2418926",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Foucault Sarkacı",
+   "aliases": [
+    "Foucault's Pendulum"
+   ],
+   "year": 1988,
+   "src": "Q437791",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Yıldız Gemisi Askerleri",
+   "aliases": [
+    "Starship Troopers"
+   ],
+   "year": 1959,
+   "src": "Q492207",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Sadist",
+   "aliases": [
+    "Misery"
+   ],
+   "year": 1987,
+   "src": "Q596874",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Parçalanma",
+   "aliases": [
+    "Things Fall Apart"
+   ],
+   "year": 1958,
+   "src": "Q622400",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Tehlikeli İlişkiler",
+   "aliases": [
+    "Les Liaisons dangereuses"
+   ],
+   "year": 1782,
+   "src": "Q862050",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Kasvetli Ev",
+   "aliases": [
+    "Bleak House"
+   ],
+   "year": 1852,
+   "src": "Q883305",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "İvan Denisoviç'in Yaşamında Bir Gün",
+   "aliases": [
+    "One Day in the Life of Ivan Denisovich"
+   ],
+   "year": 1959,
+   "src": "Q27321",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Nişanlılar",
+   "aliases": [
+    "The Betrothed"
+   ],
+   "year": 1821,
+   "src": "Q28491",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Zorba",
+   "aliases": [
+    "Zorba the Greek"
+   ],
+   "year": 1946,
+   "src": "Q1059553",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Açlık",
+   "aliases": [
+    "Hunger"
+   ],
+   "year": 1890,
+   "src": "Q1062365",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Ay'ın Çevresinde",
+   "aliases": [
+    "Ay'ın Çevresinde Yolculuk",
+    "Around the Moon"
+   ],
+   "year": 1870,
+   "src": "Q1327411",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "On İki Sandalye",
+   "aliases": [
+    "The Twelve Chairs"
+   ],
+   "year": 1927,
+   "src": "Q245194",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Çelik Mağaralar",
+   "aliases": [
+    "The Caves of Steel"
+   ],
+   "year": 1954,
+   "src": "Q482085",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Tess",
+   "aliases": [
+    "Tess of the d'Urbervilles"
+   ],
+   "year": 1891,
+   "src": "Q649409",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Ölüm Çığlığı",
+   "aliases": [
+    "The Murder at the Vicarage"
+   ],
+   "year": 1930,
+   "src": "Q693559",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Dr. Moreau'nun Adası",
+   "aliases": [
+    "The Island of Dr Moreau",
+    "The Island of Doctor Moreau"
+   ],
+   "year": 1895,
+   "src": "Q718268",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Cinayet Alfabesi",
+   "aliases": [
+    "Cinayetler Alfabesi",
+    "The A.B.C. Murders"
+   ],
+   "year": 1936,
+   "src": "Q727861",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Korku Ağı",
+   "aliases": [
+    "'Salem's Lot"
+   ],
+   "year": 1975,
+   "src": "Q753290",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Vakıf",
+   "aliases": [
+    "Foundation"
+   ],
+   "year": 1942,
+   "src": "Q753894",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Ben-Hur: A Tale of the Christ",
+   "aliases": [],
+   "year": 1880,
+   "src": "Q816528",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Mars Yıllıkları",
+   "aliases": [
+    "The Martian Chronicles"
+   ],
+   "year": 1950,
+   "src": "Q918052",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Ezilenler",
+   "aliases": [
+    "Humiliated and Insulted",
+    "Ezilmiş ve aşağılanmışlar"
+   ],
+   "year": 1861,
+   "src": "Q1130546",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Zamanımızın Bir Kahramanı",
+   "aliases": [
+    "A Hero of Our Time"
+   ],
+   "year": 1838,
+   "src": "Q1304649",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Delikanlı",
+   "aliases": [
+    "The Adolescent"
+   ],
+   "year": 1874,
+   "src": "Q2011716",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Kaptan Hatteras'ın Maceraları",
+   "aliases": [
+    "The Adventures of Captain Hatteras"
+   ],
+   "year": 1864,
+   "src": "Q319149",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Northanger Manastırı",
+   "aliases": [
+    "Northanger Abbey"
+   ],
+   "year": 1818,
+   "src": "Q477508",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Siyah İnci",
+   "aliases": [
+    "Black Beauty"
+   ],
+   "year": 1877,
+   "src": "Q880092",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Watership Tepesi",
+   "aliases": [
+    "Watership Down"
+   ],
+   "year": 1972,
+   "src": "Q936801",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Kedi Beşiği",
+   "aliases": [
+    "Cat's Cradle"
+   ],
+   "year": 1963,
+   "src": "Q41359",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Sırça Fanus",
+   "aliases": [
+    "The Bell Jar"
+   ],
+   "year": 1963,
+   "src": "Q1213085",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Yirmi Yıl Sonra",
+   "aliases": [
+    "Twenty Years After"
+   ],
+   "year": 1845,
+   "src": "Q1639633",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "The Big Sleep",
+   "aliases": [],
+   "year": 1939,
+   "src": "Q1649862",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Karanlığın Sol Eli",
+   "aliases": [
+    "The Left Hand of Darkness"
+   ],
+   "year": 1969,
+   "src": "Q2008211",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "The History of Tom Jones, a Foundling",
+   "aliases": [],
+   "year": 1749,
+   "src": "Q248096",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Peter Pan",
+   "aliases": [],
+   "year": 1911,
+   "src": "Q3435337",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Neuromancer",
+   "aliases": [],
+   "year": 1983,
+   "src": "Q662029",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Hayvan Mezarlığı",
+   "aliases": [
+    "Pet Sematary"
+   ],
+   "year": 1983,
+   "src": "Q742226",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Cinayet İlanı",
+   "aliases": [
+    "A Murder Is Announced"
+   ],
+   "year": 1950,
+   "src": "Q745079",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Oblomov",
+   "aliases": [],
+   "year": 1847,
+   "src": "Q842074",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Momo",
+   "aliases": [],
+   "year": 1973,
+   "src": "Q874381",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Le Morte d'Arthur",
+   "aliases": [],
+   "year": 1485,
+   "src": "Q1136104",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "The Life and Opinions of Tristram Shandy, Gentleman",
+   "aliases": [],
+   "year": 1759,
+   "src": "Q1164083",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Salambo",
+   "aliases": [
+    "Salammbô"
+   ],
+   "year": 1862,
+   "src": "Q117182",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Leopar",
+   "aliases": [
+    "The Leopard"
+   ],
+   "year": 1954,
+   "src": "Q1193736",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Niteliksiz Adam",
+   "aliases": [
+    "The Man Without Qualities"
+   ],
+   "year": 1930,
+   "src": "Q1195668",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Duygusal Eğitim",
+   "aliases": [
+    "Sentimental Education"
+   ],
+   "year": 1869,
+   "src": "Q1212285",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Three Comrades",
+   "aliases": [],
+   "year": 1936,
+   "src": "Q1257081",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Rebecca",
+   "aliases": [],
+   "year": 1938,
+   "src": "Q1334940",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Dafnis ile Hloi",
+   "aliases": [
+    "Daphnis and Chloe"
+   ],
+   "year": null,
+   "src": "Q318333",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Bel Ami",
+   "aliases": [
+    "Güzel Dost",
+    "Bel-Ami"
+   ],
+   "year": 1885,
+   "src": "Q339761",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Diken Kuşlar",
+   "aliases": [
+    "The Thorn Birds"
+   ],
+   "year": 1977,
+   "src": "Q606465",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Mavi Trenin Esrarı",
+   "aliases": [
+    "The Mystery of the Blue Train"
+   ],
+   "year": 1928,
+   "src": "Q636815",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Hepimiz Vampiriz",
+   "aliases": [
+    "I Am Legend"
+   ],
+   "year": 1954,
+   "src": "Q734493",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Guguk Kuşu",
+   "aliases": [
+    "One Flew Over the Cuckoo's Nest"
+   ],
+   "year": 1962,
+   "src": "Q857313",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Tilki ve Avcı Köpeği",
+   "aliases": [
+    "The Fox and the Hound"
+   ],
+   "year": 1967,
+   "src": "Q918060",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Max Havelaar",
+   "aliases": [],
+   "year": 1940,
+   "src": "Q919067",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Yaban Diyarlardaki Yabancı",
+   "aliases": [
+    "Stranger in a Strange Land"
+   ],
+   "year": 1951,
+   "src": "Q929821",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Bir Kıyamet Komedisi",
+   "aliases": [
+    "Good Omens"
+   ],
+   "year": 1990,
+   "src": "Q1052459",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Manon Lescaut",
+   "aliases": [],
+   "year": 1731,
+   "src": "Q1141032",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Tılsımlı Deri",
+   "aliases": [
+    "La Peau de chagrin"
+   ],
+   "year": 1830,
+   "src": "Q1142149",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Parma Manastırı",
+   "aliases": [
+    "The Charterhouse of Parma"
+   ],
+   "year": 1838,
+   "src": "Q1165714",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Satranç",
+   "aliases": [
+    "The Royal Game"
+   ],
+   "year": 1942,
+   "src": "Q1513820",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "İki Yıl Okul Tatili",
+   "aliases": [
+    "Two Years' Vacation"
+   ],
+   "year": 1888,
+   "src": "Q232055",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Pollyanna",
+   "aliases": [],
+   "year": 1913,
+   "src": "Q2348190",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Soğuktan Gelen Casus",
+   "aliases": [
+    "The Spy Who Came in from the Cold"
+   ],
+   "year": 1963,
+   "src": "Q468071",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Filler de Hatırlar",
+   "aliases": [
+    "Elephants Can Remember"
+   ],
+   "year": 1972,
+   "src": "Q629438",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Düşüş",
+   "aliases": [
+    "The Fall"
+   ],
+   "year": 1956,
+   "src": "Q690362",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Cesetler Merdiveni",
+   "aliases": [
+    "The Body in the Library"
+   ],
+   "year": 1942,
+   "src": "Q741407",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "The lost world",
+   "aliases": [
+    "The Lost World",
+    "the lost world"
+   ],
+   "year": 1912,
+   "src": "Q785255",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Amerika",
+   "aliases": [
+    "Lost in America"
+   ],
+   "year": 1927,
+   "src": "Q48229",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Ve Çeliğe Su Verildi",
+   "aliases": [
+    "How the Steel Was Tempered"
+   ],
+   "year": 1932,
+   "src": "Q63707",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Sodom'un 120 Günü",
+   "aliases": [
+    "The 120 Days of Sodom"
+   ],
+   "year": 1785,
+   "src": "Q1210734",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Fanny Hill",
+   "aliases": [],
+   "year": 1748,
+   "src": "Q1395765",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Pedro Páramo",
+   "aliases": [
+    "Pedro Páramo Paternina"
+   ],
+   "year": 1955,
+   "src": "Q1427966",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Interview with the Vampire",
+   "aliases": [],
+   "year": 1976,
+   "src": "Q176470",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Yerdeniz Büyücüsü",
+   "aliases": [
+    "A Wizard of Earthsea"
+   ],
+   "year": 1968,
+   "src": "Q1771810",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Sessiz Tanık",
+   "aliases": [
+    "Dumb Witness"
+   ],
+   "year": 1937,
+   "src": "Q337944",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "The Robots of Dawn",
+   "aliases": [],
+   "year": 1983,
+   "src": "Q440784",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Çağrı",
+   "aliases": [
+    "The Dead Zone"
+   ],
+   "year": 1979,
+   "src": "Q466790",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "The Naked Sun",
+   "aliases": [],
+   "year": 1956,
+   "src": "Q469862",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Varlık ve Yokluk",
+   "aliases": [
+    "To Have and Have Not"
+   ],
+   "year": 1937,
+   "src": "Q538390",
+   "sl": 32,
+   "approx": false
+  }
+ ]
+}

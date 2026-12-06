@@ -1,0 +1,31 @@
+(function(r){ (r.PUSULLA_POOLS = r.PUSULLA_POOLS || {})["antalya_ilce"] = {
+  id: "antalya_ilce",
+  asOf: "2026-11",
+  closed: true,
+  expect: 19,
+  yearKind: null,
+  sources: ["wikidata","trwiki","manual"],
+  license: ["CC0","CC BY-SA 4.0"],
+  cols: ["label","aliases","year","src","sl","f"],
+  rows: [
+    ["Alanya",[],null,"Q171810",88,0],
+    ["Kemer",[],null,"Q217047",55,0],
+    ["Manavgat",[],null,"Q81643",53,0],
+    ["Kaş",[],null,"Q1004438",43,0],
+    ["Demre",[],null,"Q188950",42,0],
+    ["Finike",[],null,"Q1012894",39,0],
+    ["Gazipaşa",[],null,"Q844779",37,0],
+    ["Serik",[],null,"Q1012849",33,0],
+    ["Elmalı",[],null,"Q1013462",30,0],
+    ["Korkuteli",[],null,"Q1004462",29,0],
+    ["Kumluca",[],null,"Q1004471",29,0],
+    ["Gündoğmuş",[],null,"Q327508",24,0],
+    ["Akseki",[],null,"Q421462",23,0],
+    ["İbradı",[],null,"Q343180",23,0],
+    ["Aksu",[],null,"Q421618",21,0],
+    ["Konyaaltı",[],null,"Q1783599",19,0],
+    ["Kepez",[],null,"Q727065",18,0],
+    ["Muratpaşa",[],null,"Q1503514",16,0],
+    ["Döşemealtı",[],null,"Q1027553",14,0]
+  ]
+}; })(typeof window!=='undefined'?window:globalThis);

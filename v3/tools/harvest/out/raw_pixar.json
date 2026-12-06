@@ -1,0 +1,362 @@
+{
+  "pool": "pixar",
+  "mode": "k",
+  "expect": 29,
+  "source": [
+    "wikidata"
+  ],
+  "rows": [
+    {
+      "label": "Coco 2",
+      "aliases": [],
+      "year": 2029,
+      "approx": false,
+      "src": "Q133454317",
+      "sl": 5
+    },
+    {
+      "label": "Gatto (film)",
+      "aliases": [],
+      "year": 2027,
+      "approx": false,
+      "src": "Q135001892",
+      "sl": 24
+    },
+    {
+      "label": "VOL-İ",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q104905",
+      "sl": 97
+    },
+    {
+      "label": "Kayıp Balık Nemo",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q132863",
+      "sl": 92
+    },
+    {
+      "label": "Ratatuy",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q170035",
+      "sl": 90
+    },
+    {
+      "label": "Oyuncak Hikâyesi",
+      "aliases": [],
+      "year": 1995,
+      "approx": false,
+      "src": "Q171048",
+      "sl": 116
+    },
+    {
+      "label": "Yukarı Bak",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q174811",
+      "sl": 85
+    },
+    {
+      "label": "Arabalar",
+      "aliases": [
+        "Cars"
+      ],
+      "year": 2006,
+      "approx": true,
+      "src": "Q182153",
+      "sl": 82
+    },
+    {
+      "label": "Oyuncak Hikâyesi 2",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q187266",
+      "sl": 89
+    },
+    {
+      "label": "Oyuncak Hikâyesi 3",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q187278",
+      "sl": 86
+    },
+    {
+      "label": "Sevimli Canavarlar",
+      "aliases": [
+        "Monsters"
+      ],
+      "year": 2001,
+      "approx": false,
+      "src": "Q187726",
+      "sl": 88
+    },
+    {
+      "label": "Arabalar 2",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q192212",
+      "sl": 62
+    },
+    {
+      "label": "İnanılmaz Aile",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q213326",
+      "sl": 84
+    },
+    {
+      "label": "Bir Böceğin Yaşamı",
+      "aliases": [],
+      "year": 1998,
+      "approx": false,
+      "src": "Q216153",
+      "sl": 72
+    },
+    {
+      "label": "Knick Knack",
+      "aliases": [],
+      "year": 1989,
+      "approx": false,
+      "src": "Q508712",
+      "sl": 18
+    },
+    {
+      "label": "Sevimli Canavarlar Üniversitesi",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q641362",
+      "sl": 65
+    },
+    {
+      "label": "Partly Cloudy",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q736938",
+      "sl": 14
+    },
+    {
+      "label": "Uçaklar",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q1657080",
+      "sl": 47
+    },
+    {
+      "label": "Buzz Lightyear of Star Command: The Adventure Begins",
+      "aliases": [],
+      "year": 2000,
+      "approx": false,
+      "src": "Q1703163",
+      "sl": 20
+    },
+    {
+      "label": "Care Bears: Journey to Joke-a-lot",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q3231050",
+      "sl": 7
+    },
+    {
+      "label": "Pixar Short Films Collection Volume 1",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q3283283",
+      "sl": 4
+    },
+    {
+      "label": "Coco",
+      "aliases": [
+        "Koko"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q5815826",
+      "sl": 74
+    },
+    {
+      "label": "Ters Yüz",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q6144664",
+      "sl": 86
+    },
+    {
+      "label": "Light & Heavy",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q6545959",
+      "sl": 2
+    },
+    {
+      "label": "İyi Bir Dinozor",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q7737199",
+      "sl": 60
+    },
+    {
+      "label": "Tiny Toy Stories",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q7808649",
+      "sl": 3
+    },
+    {
+      "label": "Kayıp Balık Dory",
+      "aliases": [
+        "Kayıp Balık Dori"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q9321426",
+      "sl": 68
+    },
+    {
+      "label": "Lava",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q18002980",
+      "sl": 20
+    },
+    {
+      "label": "Oyuncak Hikâyesi 4",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q18517638",
+      "sl": 76
+    },
+    {
+      "label": "Arabalar 3",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q21079862",
+      "sl": 52
+    },
+    {
+      "label": "İnanılmaz Aile 2",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q24832112",
+      "sl": 59
+    },
+    {
+      "label": "Pixar Short Films Collection, Volume 3",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q57901798",
+      "sl": 3
+    },
+    {
+      "label": "Hadi Gidelim",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q59690895",
+      "sl": 54
+    },
+    {
+      "label": "Soul",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q64744044",
+      "sl": 58
+    },
+    {
+      "label": "Luka",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q97925311",
+      "sl": 51
+    },
+    {
+      "label": "Işıkyılı",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q104409060",
+      "sl": 53
+    },
+    {
+      "label": "Kırmızı",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q104845027",
+      "sl": 64
+    },
+    {
+      "label": "A Spark Story",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q108730501",
+      "sl": 3
+    },
+    {
+      "label": "Elemental: Doğanın Güçleri",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q112801489",
+      "sl": 46
+    },
+    {
+      "label": "Oyuncak Hikâyesi 5",
+      "aliases": [],
+      "year": 2026,
+      "approx": false,
+      "src": "Q113641997",
+      "sl": 50
+    },
+    {
+      "label": "Ters Yüz 2",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q113877606",
+      "sl": 52
+    },
+    {
+      "label": "Elio (film)",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q113879962",
+      "sl": 41
+    },
+    {
+      "label": "Hoplayanlar",
+      "aliases": [],
+      "year": 2026,
+      "approx": false,
+      "src": "Q128798957",
+      "sl": 37
+    }
+  ]
+}

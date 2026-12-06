@@ -1,0 +1,984 @@
+{
+  "pool": "turk_markasi",
+  "mode": "a",
+  "expect": null,
+  "target": 500,
+  "source": [
+    "wikidata"
+  ],
+  "trimmed": 0,
+  "rows": [
+    {
+      "label": "Pegasus Hava Yolları",
+      "aliases": [
+        "flypgs",
+        "Pegasus",
+        "Pegasus Airlines",
+        "Pegasus Hava Taşımacılığı",
+        "Pegasus Havayolları"
+      ],
+      "year": 1989,
+      "approx": false,
+      "src": "Q1100424",
+      "sl": 45
+    },
+    {
+      "label": "Turkcell",
+      "aliases": [],
+      "year": 1994,
+      "approx": false,
+      "src": "Q283852",
+      "sl": 33
+    },
+    {
+      "label": "Ülker",
+      "aliases": [
+        "Ülker Bisküvi Sanayi",
+        "Ülker Çikolata San.",
+        "Ülker gıda"
+      ],
+      "year": 1944,
+      "approx": false,
+      "src": "Q334789",
+      "sl": 32
+    },
+    {
+      "label": "Beko",
+      "aliases": [],
+      "year": 1955,
+      "approx": false,
+      "src": "Q631792",
+      "sl": 32
+    },
+    {
+      "label": "TUSAŞ",
+      "aliases": [
+        "TUSAS Aerospace Industries",
+        "Tusaş Aerospace Industry",
+        "Turkish Aerospace Industries"
+      ],
+      "year": 1973,
+      "approx": false,
+      "src": "Q2002470",
+      "sl": 29
+    },
+    {
+      "label": "Türkiye Cumhuriyet Merkez Bankası",
+      "aliases": [
+        "Merkez Bankası",
+        "T.C. Merkez Bankası",
+        "T.C.M.B.",
+        "TC Merkez Bankası",
+        "TCMB",
+        "Türkiye Merkez Bankası"
+      ],
+      "year": 1930,
+      "approx": false,
+      "src": "Q580829",
+      "sl": 29
+    },
+    {
+      "label": "Koç Holding",
+      "aliases": [],
+      "year": 1938,
+      "approx": false,
+      "src": "Q1306571",
+      "sl": 25
+    },
+    {
+      "label": "Vestel",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q2191408",
+      "sl": 25
+    },
+    {
+      "label": "Türk Telekom",
+      "aliases": [
+        "TürkTelekom"
+      ],
+      "year": 1995,
+      "approx": false,
+      "src": "Q263700",
+      "sl": 25
+    },
+    {
+      "label": "Osmanlı Bankası",
+      "aliases": [
+        "Bank-ı Osmanî-i Şahane",
+        "Ottoman Bank"
+      ],
+      "year": 1856,
+      "approx": false,
+      "src": "Q2041453",
+      "sl": 24
+    },
+    {
+      "label": "Arçelik",
+      "aliases": [],
+      "year": 1955,
+      "approx": false,
+      "src": "Q640497",
+      "sl": 23
+    },
+    {
+      "label": "ROKETSAN",
+      "aliases": [],
+      "year": 1988,
+      "approx": false,
+      "src": "Q2548367",
+      "sl": 21
+    },
+    {
+      "label": "ASELSAN",
+      "aliases": [
+        "Askeri Elektronik Sanayi",
+        "Askeri Elektronik Sanayii"
+      ],
+      "year": 1975,
+      "approx": false,
+      "src": "Q297600",
+      "sl": 21
+    },
+    {
+      "label": "Türkiye Cumhuriyeti Ziraat Bankası",
+      "aliases": [
+        "T.C Ziraat Bankası",
+        "TC Ziraat Bank",
+        "TC Ziraat Bankası",
+        "TC Zirat Bankası",
+        "Ziraat Bank",
+        "Ziraat Banka",
+        "Ziraat Bankası",
+        "Ziraatbank",
+        "Zirat bankası"
+      ],
+      "year": 1863,
+      "approx": false,
+      "src": "Q696003",
+      "sl": 21
+    },
+    {
+      "label": "Mavi Akım",
+      "aliases": [
+        "Blue Stream"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q519472",
+      "sl": 19
+    },
+    {
+      "label": "Türkiye İş Bankası",
+      "aliases": [
+        "İş Bankası",
+        "İşbank"
+      ],
+      "year": 1924,
+      "approx": false,
+      "src": "Q909613",
+      "sl": 19
+    },
+    {
+      "label": "Petrol Ofisi",
+      "aliases": [],
+      "year": 1941,
+      "approx": false,
+      "src": "Q1278087",
+      "sl": 18
+    },
+    {
+      "label": "Anadolu Efes",
+      "aliases": [
+        "Efes Beverage Group"
+      ],
+      "year": 1969,
+      "approx": false,
+      "src": "Q2729871",
+      "sl": 18
+    },
+    {
+      "label": "Temsa",
+      "aliases": [],
+      "year": 1968,
+      "approx": false,
+      "src": "Q2094576",
+      "sl": 17
+    },
+    {
+      "label": "Sabancı Holding",
+      "aliases": [
+        "Sabancı grubu"
+      ],
+      "year": 1926,
+      "approx": false,
+      "src": "Q902109",
+      "sl": 17
+    },
+    {
+      "label": "Rumeli Demiryolu",
+      "aliases": [
+        "CFO",
+        "Oriental Railway"
+      ],
+      "year": 1879,
+      "approx": false,
+      "src": "Q1121125",
+      "sl": 16
+    },
+    {
+      "label": "Karsan",
+      "aliases": [],
+      "year": 1966,
+      "approx": false,
+      "src": "Q1734420",
+      "sl": 16
+    },
+    {
+      "label": "Ford Otosan",
+      "aliases": [
+        "Otosan"
+      ],
+      "year": 1928,
+      "approx": true,
+      "src": "Q1790346",
+      "sl": 16
+    },
+    {
+      "label": "BMC Sanayi ve Ticaret A.Ş.",
+      "aliases": [
+        "BMC"
+      ],
+      "year": 1964,
+      "approx": false,
+      "src": "Q796295",
+      "sl": 16
+    },
+    {
+      "label": "Türkiye Vakıflar Bankası",
+      "aliases": [
+        "Vakıfbank",
+        "Vakıflar Bankası"
+      ],
+      "year": 1954,
+      "approx": false,
+      "src": "Q1148521",
+      "sl": 14
+    },
+    {
+      "label": "Erdemir Demir Çelik A.Ş.",
+      "aliases": [
+        "Erdemir"
+      ],
+      "year": 1965,
+      "approx": false,
+      "src": "Q934796",
+      "sl": 14
+    },
+    {
+      "label": "Türksat",
+      "aliases": [
+        "Türksat Uydu Haberleşme"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q12812126",
+      "sl": 13
+    },
+    {
+      "label": "Zorlu Holding",
+      "aliases": [
+        "Zorlu Holding Company"
+      ],
+      "year": 1984,
+      "approx": false,
+      "src": "Q226746",
+      "sl": 13
+    },
+    {
+      "label": "BOTAŞ",
+      "aliases": [],
+      "year": 1974,
+      "approx": false,
+      "src": "Q787604",
+      "sl": 13
+    },
+    {
+      "label": "BİM",
+      "aliases": [
+        "Bim Birleşik Mağazalar",
+        "Birleşmiş Marketler"
+      ],
+      "year": 1995,
+      "approx": false,
+      "src": "Q1022075",
+      "sl": 12
+    },
+    {
+      "label": "Yıldız Holding",
+      "aliases": [],
+      "year": 1944,
+      "approx": false,
+      "src": "Q15043910",
+      "sl": 12
+    },
+    {
+      "label": "Garanti BBVA",
+      "aliases": [
+        "Garanti",
+        "Garanti Bank",
+        "Garanti Bankası",
+        "Garanti Bankası T.A.Ş",
+        "Garanti Mortgage",
+        "T. Garanti Bankası"
+      ],
+      "year": 1946,
+      "approx": false,
+      "src": "Q322962",
+      "sl": 12
+    },
+    {
+      "label": "CJ ENM Türkiye",
+      "aliases": [
+        "CJ Entertainment Turkey",
+        "CJ Entertainment"
+      ],
+      "year": 1995,
+      "approx": true,
+      "src": "Q5012265",
+      "sl": 12
+    },
+    {
+      "label": "Caffe Nero",
+      "aliases": [
+        "Caffè Nero"
+      ],
+      "year": 1997,
+      "approx": false,
+      "src": "Q675808",
+      "sl": 12
+    },
+    {
+      "label": "Denizbank",
+      "aliases": [],
+      "year": 1938,
+      "approx": false,
+      "src": "Q1115064",
+      "sl": 11
+    },
+    {
+      "label": "Türkiye Petrolleri Anonim Ortaklığı",
+      "aliases": [
+        "TPAO",
+        "Turkish Petroleum Corporation"
+      ],
+      "year": 1954,
+      "approx": false,
+      "src": "Q1140939",
+      "sl": 11
+    },
+    {
+      "label": "Doğan Holding",
+      "aliases": [
+        "Aydın Doğan Grubu",
+        "Doğan Grubu",
+        "Doğan Şirketler Grubu",
+        "Doğan Holding Company"
+      ],
+      "year": 1980,
+      "approx": false,
+      "src": "Q3038414",
+      "sl": 11
+    },
+    {
+      "label": "Eczacıbaşı Holding",
+      "aliases": [
+        "Eczacıbaşı"
+      ],
+      "year": 1942,
+      "approx": false,
+      "src": "Q371934",
+      "sl": 11
+    },
+    {
+      "label": "Akbank",
+      "aliases": [
+        "Akbank T.A.Ş"
+      ],
+      "year": 1948,
+      "approx": false,
+      "src": "Q416624",
+      "sl": 11
+    },
+    {
+      "label": "Digiturk",
+      "aliases": [
+        "Digi Turk",
+        "Dijiturk"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q635836",
+      "sl": 11
+    },
+    {
+      "label": "Getir",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q85970774",
+      "sl": 11
+    },
+    {
+      "label": "Doğuş Grubu",
+      "aliases": [
+        "Doğuş Holding",
+        "Doğuş Yayın Holding"
+      ],
+      "year": 1951,
+      "approx": false,
+      "src": "Q1253703",
+      "sl": 10
+    },
+    {
+      "label": "Enka Şirketler Grubu",
+      "aliases": [
+        "ENKA"
+      ],
+      "year": 1957,
+      "approx": false,
+      "src": "Q1343184",
+      "sl": 10
+    },
+    {
+      "label": "Anadol",
+      "aliases": [],
+      "year": 1966,
+      "approx": false,
+      "src": "Q1814507",
+      "sl": 10
+    },
+    {
+      "label": "TÜLOMSAŞ",
+      "aliases": [],
+      "year": 1894,
+      "approx": false,
+      "src": "Q2464379",
+      "sl": 10
+    },
+    {
+      "label": "Legoland Discovery Centre",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q303439",
+      "sl": 10
+    },
+    {
+      "label": "Yapı ve Kredi Bankası A.Ş.",
+      "aliases": [
+        "Yapı Kredi",
+        "Yapı Kredi Bankası",
+        "ykb"
+      ],
+      "year": 1944,
+      "approx": false,
+      "src": "Q8049138",
+      "sl": 10
+    },
+    {
+      "label": "TÜVASAŞ",
+      "aliases": [
+        "Türkiye Vagon Sanayisi"
+      ],
+      "year": 1951,
+      "approx": false,
+      "src": "Q1326855",
+      "sl": 9
+    },
+    {
+      "label": "Metro",
+      "aliases": [
+        "Metro market"
+      ],
+      "year": 1964,
+      "approx": false,
+      "src": "Q13610282",
+      "sl": 9
+    },
+    {
+      "label": "Avea",
+      "aliases": [
+        "TT&TİM İletişim Hizmetleri"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q790324",
+      "sl": 9
+    },
+    {
+      "label": "Doğan Yayın Holding",
+      "aliases": [
+        "Doğan Medya Grubu",
+        "Doğan Yayın Grubu",
+        "Doğan Media Group"
+      ],
+      "year": 1997,
+      "approx": false,
+      "src": "Q1253640",
+      "sl": 8
+    },
+    {
+      "label": "Güleryüz",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q1560098",
+      "sl": 8
+    },
+    {
+      "label": "Çalık Holding",
+      "aliases": [
+        "Çalık Grubu",
+        "Çalık Holding AŞ"
+      ],
+      "year": 1997,
+      "approx": false,
+      "src": "Q272361",
+      "sl": 8
+    },
+    {
+      "label": "TÜPRAŞ",
+      "aliases": [],
+      "year": 1983,
+      "approx": false,
+      "src": "Q3546423",
+      "sl": 8
+    },
+    {
+      "label": "Petkim",
+      "aliases": [
+        "Petkim Petrokimya Holding"
+      ],
+      "year": 1965,
+      "approx": false,
+      "src": "Q4046730",
+      "sl": 8
+    },
+    {
+      "label": "Chemins de Fer Ottomans d'Anatolie",
+      "aliases": [],
+      "year": 1888,
+      "approx": false,
+      "src": "Q488238",
+      "sl": 8
+    },
+    {
+      "label": "HAVELSAN",
+      "aliases": [],
+      "year": 1982,
+      "approx": false,
+      "src": "Q5628993",
+      "sl": 8
+    },
+    {
+      "label": "Çay İşletmeleri Genel Müdürlüğü",
+      "aliases": [
+        "Çay-Kur",
+        "Çaykur"
+      ],
+      "year": 1983,
+      "approx": false,
+      "src": "Q6021512",
+      "sl": 8
+    },
+    {
+      "label": "Sarsılmaz",
+      "aliases": [],
+      "year": 1880,
+      "approx": false,
+      "src": "Q9333938",
+      "sl": 8
+    },
+    {
+      "label": "STM",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q104834924",
+      "sl": 7
+    },
+    {
+      "label": "Limak Holding",
+      "aliases": [],
+      "year": 1976,
+      "approx": false,
+      "src": "Q12810628",
+      "sl": 7
+    },
+    {
+      "label": "QNB",
+      "aliases": [
+        "Finans Bank",
+        "Finansbank",
+        "QNB Bank",
+        "QNB Finansbank",
+        "QNB Türkiye"
+      ],
+      "year": 1987,
+      "approx": false,
+      "src": "Q1416237",
+      "sl": 7
+    },
+    {
+      "label": "HSBC",
+      "aliases": [
+        "HSBC Bank",
+        "HSBC Turkey"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q1565906",
+      "sl": 7
+    },
+    {
+      "label": "Vodafone Türkiye",
+      "aliases": [
+        "Telsim",
+        "Telsim Vodafone",
+        "Vodafone Turkey"
+      ],
+      "year": 1994,
+      "approx": false,
+      "src": "Q1784943",
+      "sl": 7
+    },
+    {
+      "label": "Mavi",
+      "aliases": [
+        "Mavi jeans"
+      ],
+      "year": 1991,
+      "approx": false,
+      "src": "Q1911924",
+      "sl": 7
+    },
+    {
+      "label": "Acıbadem Sağlık Grubu",
+      "aliases": [
+        "Acıbadem",
+        "Acıbadem Hastaneleri",
+        "Acıbadem Hastanesi",
+        "Acıbadem Healthcare Group"
+      ],
+      "year": 1991,
+      "approx": false,
+      "src": "Q19610384",
+      "sl": 7
+    },
+    {
+      "label": "Hatsan",
+      "aliases": [],
+      "year": 1976,
+      "approx": false,
+      "src": "Q3783652",
+      "sl": 7
+    },
+    {
+      "label": "TEKEL",
+      "aliases": [
+        "Tekel İşletmeleri",
+        "Tta"
+      ],
+      "year": 1862,
+      "approx": false,
+      "src": "Q3784942",
+      "sl": 7
+    },
+    {
+      "label": "İhlas Holding",
+      "aliases": [],
+      "year": 1993,
+      "approx": false,
+      "src": "Q4205423",
+      "sl": 7
+    },
+    {
+      "label": "Askam",
+      "aliases": [],
+      "year": 1962,
+      "approx": false,
+      "src": "Q4807118",
+      "sl": 7
+    },
+    {
+      "label": "FNSS",
+      "aliases": [
+        "FNSS Company"
+      ],
+      "year": 1988,
+      "approx": false,
+      "src": "Q5426786",
+      "sl": 7
+    },
+    {
+      "label": "Kardemir Karabük Demir Çelik Sanayi ve Ticaret A.Ş.",
+      "aliases": [
+        "Kardemir"
+      ],
+      "year": 1937,
+      "approx": false,
+      "src": "Q6100799",
+      "sl": 7
+    },
+    {
+      "label": "TTNET",
+      "aliases": [
+        "TTNET Anonim Şirketi",
+        "TTNET AŞ",
+        "Türk Telekom Net",
+        "türktelekom"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q7671959",
+      "sl": 7
+    },
+    {
+      "label": "Türk Ekonomi Bankası",
+      "aliases": [
+        "TEB"
+      ],
+      "year": 1927,
+      "approx": false,
+      "src": "Q7862447",
+      "sl": 7
+    },
+    {
+      "label": "TİSAŞ",
+      "aliases": [],
+      "year": 1993,
+      "approx": false,
+      "src": "Q7862595",
+      "sl": 7
+    },
+    {
+      "label": "Şişecam",
+      "aliases": [],
+      "year": 1935,
+      "approx": false,
+      "src": "Q8082554",
+      "sl": 7
+    },
+    {
+      "label": "Polimeks İnşaat ve Sanayi A.Ş.",
+      "aliases": [
+        "Polimeks"
+      ],
+      "year": 1995,
+      "approx": false,
+      "src": "Q14365850",
+      "sl": 6
+    },
+    {
+      "label": "Coca Cola İçecek A.Ş.",
+      "aliases": [
+        "Coca-Cola İçecek"
+      ],
+      "year": 1964,
+      "approx": false,
+      "src": "Q16988436",
+      "sl": 6
+    },
+    {
+      "label": "Aksa Akrilik Kimya",
+      "aliases": [
+        "Aksa"
+      ],
+      "year": 1968,
+      "approx": false,
+      "src": "Q4701730",
+      "sl": 6
+    },
+    {
+      "label": "Alarko Holding",
+      "aliases": [],
+      "year": 1954,
+      "approx": false,
+      "src": "Q4708378",
+      "sl": 6
+    },
+    {
+      "label": "Sümerbank",
+      "aliases": [
+        "Sumer bank"
+      ],
+      "year": 1933,
+      "approx": false,
+      "src": "Q4832315",
+      "sl": 6
+    },
+    {
+      "label": "Doğuş Yayın Grubu",
+      "aliases": [
+        "Doğuş Media Group"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q6084280",
+      "sl": 6
+    },
+    {
+      "label": "Nurol Holding",
+      "aliases": [
+        "Nurol Holding Company"
+      ],
+      "year": 1989,
+      "approx": false,
+      "src": "Q6095754",
+      "sl": 6
+    },
+    {
+      "label": "Opet",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q7072824",
+      "sl": 6
+    },
+    {
+      "label": "Tekfen Holding",
+      "aliases": [],
+      "year": 1956,
+      "approx": false,
+      "src": "Q7695334",
+      "sl": 6
+    },
+    {
+      "label": "VitrA",
+      "aliases": [
+        "Vitra Banyo",
+        "Vitra Seramik",
+        "Vitra yapı ürünleri"
+      ],
+      "year": 1942,
+      "approx": false,
+      "src": "Q7937213",
+      "sl": 6
+    },
+    {
+      "label": "İskenderun Demir ve Çelik A.Ş.",
+      "aliases": [
+        "İsdemir"
+      ],
+      "year": 1970,
+      "approx": false,
+      "src": "Q8080180",
+      "sl": 6
+    },
+    {
+      "label": "Kalyon Grup",
+      "aliases": [
+        "Kalyon Group"
+      ],
+      "year": 1974,
+      "approx": false,
+      "src": "Q13418161",
+      "sl": 5
+    },
+    {
+      "label": "Kipa",
+      "aliases": [
+        "Kitle Pazarlama",
+        "Tesco Kipa"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q218006",
+      "sl": 5
+    },
+    {
+      "label": "Mars Entertainment Group",
+      "aliases": [
+        "Cinemaximum",
+        "Mars Dağıtım",
+        "Mars Distribution"
+      ],
+      "year": 2001,
+      "approx": false,
+      "src": "Q24914175",
+      "sl": 5
+    },
+    {
+      "label": "Kristal Kola",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q2659408",
+      "sl": 5
+    },
+    {
+      "label": "Bosphorus Gaz Corporation",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q4947455",
+      "sl": 5
+    },
+    {
+      "label": "Ciner Grubu",
+      "aliases": [
+        "Ciner Holding"
+      ],
+      "year": 1978,
+      "approx": false,
+      "src": "Q6048297",
+      "sl": 5
+    },
+    {
+      "label": "Cos",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q60772401",
+      "sl": 5
+    },
+    {
+      "label": "Yapı Merkezi",
+      "aliases": [],
+      "year": 1965,
+      "approx": false,
+      "src": "Q6101440",
+      "sl": 5
+    },
+    {
+      "label": "Türk Hava Yolları Bakım Merkezi",
+      "aliases": [
+        "THY Teknik"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6103564",
+      "sl": 5
+    },
+    {
+      "label": "STFA Grubu",
+      "aliases": [
+        "STFA Group"
+      ],
+      "year": 1938,
+      "approx": false,
+      "src": "Q7394733",
+      "sl": 5
+    },
+    {
+      "label": "Paşabahçe",
+      "aliases": [],
+      "year": 1935,
+      "approx": false,
+      "src": "Q86661237",
+      "sl": 5
+    }
+  ]
+}

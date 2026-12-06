@@ -1,0 +1,17 @@
+[
+ {"id":"abd_baskani","wd":"?i wdt:P39 wd:Q11696 ; wdt:P31 wd:Q5 .","cats":[],"expect":45,"max":80},
+ {"id":"nobel_edebiyat","wd":"?i wdt:P166 wd:Q37922 ; wdt:P31 wd:Q5 .","cats":[],"max":200},
+ {"id":"firavun","wd":"?i wdt:P39 wd:Q37110 .","cats":[],"minSl":8,"max":400},
+ {"id":"yunan_tanri","wd":"?i wdt:P31/wdt:P279* wd:Q22989102 .","cats":[],"minSl":3,"max":400},
+ {"id":"muharebe","wd":"{ ?i wdt:P31 wd:Q178561 } UNION { ?i wdt:P31 wd:Q198 } UNION { ?i wdt:P31 wd:Q188055 }","cats":[],"minSl":25,"max":500},
+ {"id":"filozof","wd":"?i wdt:P106 wd:Q4964182 ; wdt:P31 wd:Q5 .","cats":[],"minSl":55,"max":900},
+ {"id":"ressam","wd":"?i wdt:P106 wd:Q1028181 ; wdt:P31 wd:Q5 .","cats":[],"minSl":45,"max":900},
+ {"id":"kasif","wd":"?i wdt:P106 wd:Q11900058 ; wdt:P31 wd:Q5 .","cats":[],"minSl":20,"max":600},
+ {"id":"dunya_yazari","wd":"hint:Query hint:optimizer \"None\" . ?i wikibase:sitelinks ?x . FILTER(?x >= 110) ?i wdt:P106 ?occ . VALUES ?occ { wd:Q36180 wd:Q6625963 wd:Q49757 wd:Q214917 } ?i wdt:P31 wd:Q5 .","cats":[],"max":900},
+ {"id":"tr_futbolcu","wd":"?i wdt:P106 wd:Q937857 ; wdt:P27 wd:Q43 .","cats":[],"minSl":14,"max":600},
+ {"id":"futbolcu","wd":"?i wdt:P106 wd:Q937857 . ?i wikibase:sitelinks ?x . FILTER(?x >= 65)","cats":[],"max":500},
+ {"id":"tenisci","wd":"?i wdt:P106 wd:Q10833314 ; wdt:P31 wd:Q5 .","cats":[],"minSl":28,"max":450},
+ {"id":"nba_oyuncusu","wd":"?i wdt:P3647 ?nbaid .","cats":[],"minSl":28,"max":450},
+ {"id":"tr_olimpiyat","cats":["Altın Olimpiyat madalyalı Türk sporcular","Gümüş Olimpiyat madalyalı Türk sporcular","Bronz Olimpiyat madalyalı Türk sporcular"],"depth":1,"max":400},
+ {"id":"stadyum","wd":"VALUES ?c { wd:Q483110 wd:Q1154710 } ?i wdt:P31 ?c .","cats":[],"minSl":22,"max":500,"yearProps":["P1619"],"yearKind":"kurulus"}
+]

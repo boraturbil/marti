@@ -1,16 +1,6 @@
 {
  "manual": {},
  "auto": {
-  "ist_ilce_01": [
-   {
-    "answer": "Tuzla",
-    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
-   },
-   {
-    "answer": "Kartal",
-    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
-   }
-  ],
   "ulke_01": [
    {
     "answer": "Türkiye",
@@ -67,12 +57,6 @@
     "reason": "tr: label equals the category word, its interest is the whole category; unranked"
    }
   ],
-  "hayvan_01": [
-   {
-    "answer": "Güney örümcek maymunu",
-    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
-   }
-  ],
   "meslek_01": [
    {
     "answer": "pratisyen hekimlik",
@@ -105,10 +89,6 @@
   ],
   "spor_dali_01": [
    {
-    "answer": "sanat",
-    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
-   },
-   {
     "answer": "atletizm",
     "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
    },
@@ -119,6 +99,10 @@
    {
     "answer": "taekwondo",
     "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "alpinizm",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
    },
    {
     "answer": "bisiklet sporu",
@@ -139,6 +123,46 @@
    {
     "answer": "Türk Hava Yolları",
     "reason": "tr: entity \"Turkish Airlines [Airline]\" may be a different sense, check"
+   },
+   {
+    "answer": "Air France",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "VietJet Air",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "United Airlines",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Norwegian",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "American Airlines",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Qantas",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Air Canada",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Malaysia Airlines",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Austrian Airlines",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Singapore Airlines",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
    },
    {
     "answer": "Türk Hava Yolları",
@@ -285,6 +309,214 @@
    {
     "answer": "Ren",
     "reason": "global: no topic entity of the pool type, unranked (raw term not used)"
+   }
+  ],
+  "market_zinciri_01": [
+   {
+    "answer": "Pehlivanoğlu",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "File Market",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "DiaSA",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Seç Market",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Hakmar",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Onur Market",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Kim Market",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Çağrı Market",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Happy Center",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "Yunus Market",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   }
+  ],
+  "makarna_01": [
+   {
+    "answer": "Orecchiette",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   }
+  ],
+  "kahve_cesidi_01": [
+   {
+    "answer": "Frappuccino",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   }
+  ],
+  "masal_01": [
+   {
+    "answer": "Parmak Kız",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   }
+  ],
+  "dans_01": [
+   {
+    "answer": "Flamenko",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Vals",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Capoeira",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Polka",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Haka dansı",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Salsa",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   }
+  ],
+  "col_01": [
+   {
+    "answer": "Libya Çölü",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Kevir Çölü",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Patagonya Çölü",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   }
+  ],
+  "yanardag_01": [
+   {
+    "answer": "Popocatépetl Yanardağı",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   }
+  ],
+  "gol_01": [
+   {
+    "answer": "Huron Gölü",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Albert Gölü",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Van Gölü",
+    "reason": "tr: dominance cap, 4.5x the runner-up, capped at 3x"
+   }
+  ],
+  "selale_01": [
+   {
+    "answer": "Dettifoss",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Seljalandsfoss",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Kaieteur Şelalesi",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Skógafoss",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Murchison Şelaleleri",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Huangguoshu Şelalesi",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Jägala Şelalesi",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Marmore Şelalesi",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Keila Şelalesi",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Ban Gioc-Detian Şelalesi",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Gocta Şelaleleri",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   }
+  ],
+  "kus_01": [
+   {
+    "answer": "Doğan",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Tavuk",
+    "reason": "tr: dominance cap, 7.7x the runner-up, capped at 3x"
+   }
+  ],
+  "cicek_01": [
+   {
+    "answer": "Gül",
+    "reason": "tr: dominance cap, 3.5x the runner-up, capped at 3x"
+   }
+  ],
+  "ulasim_araci_01": [
+   {
+    "answer": "Zeplin",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Troleybüs",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   }
+  ],
+  "tr_basbakan_01": [
+   {
+    "answer": "Suat Hayri Ürgüplü",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Recep Tayyip Erdoğan",
+    "reason": "tr: dominance cap, 12.1x the runner-up, capped at 3x"
+   }
+  ],
+  "tr_sarkici_01": [
+   {
+    "answer": "Serhat Hacıpaşalıoğlu",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
    }
   ]
  }

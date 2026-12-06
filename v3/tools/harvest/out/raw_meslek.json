@@ -1,0 +1,8145 @@
+{
+  "pool": "meslek",
+  "mode": "a",
+  "expect": null,
+  "target": 800,
+  "source": [
+    "wikidata"
+  ],
+  "trimmed": 0,
+  "rows": [
+    {
+      "label": "oyuncu",
+      "aliases": [
+        "aktör",
+        "kadın oyuncu",
+        "erkek oyuncu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q33999",
+      "sl": 190
+    },
+    {
+      "label": "öğretmen",
+      "aliases": [
+        "muallim",
+        "hoca",
+        "öğretmenler",
+        "öğretmenlik"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q37226",
+      "sl": 179
+    },
+    {
+      "label": "yazar",
+      "aliases": [
+        "kalem erbabı",
+        "müellif",
+        "muharrir"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q36180",
+      "sl": 176
+    },
+    {
+      "label": "şair",
+      "aliases": [
+        "ozan"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q49757",
+      "sl": 173
+    },
+    {
+      "label": "siyasetçi",
+      "aliases": [
+        "politikacı",
+        "politik figür",
+        "politik lider",
+        "siyasi figür",
+        "siyasi lider"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q82955",
+      "sl": 154
+    },
+    {
+      "label": "gazeteci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1930187",
+      "sl": 146
+    },
+    {
+      "label": "kral",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12097",
+      "sl": 143
+    },
+    {
+      "label": "bilim insanı",
+      "aliases": [
+        "bilim adamı",
+        "bilgin",
+        "âlim",
+        "bilim kadını"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q901",
+      "sl": 137
+    },
+    {
+      "label": "peygamber",
+      "aliases": [
+        "peygamberler",
+        "peygamberlik",
+        "yalavaç"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q42857",
+      "sl": 129
+    },
+    {
+      "label": "matematikçi",
+      "aliases": [
+        "matematisyen",
+        "riyaziyeci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q170790",
+      "sl": 124
+    },
+    {
+      "label": "şarkıcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q177220",
+      "sl": 124
+    },
+    {
+      "label": "İmparator",
+      "aliases": [
+        "İmparatoriçe",
+        "İmparatorlar"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q39018",
+      "sl": 124
+    },
+    {
+      "label": "Samuray",
+      "aliases": [
+        "Samurai"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q38142",
+      "sl": 115
+    },
+    {
+      "label": "vali",
+      "aliases": [
+        "guvernör",
+        "ilbay"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q132050",
+      "sl": 111
+    },
+    {
+      "label": "mühendis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q81096",
+      "sl": 110
+    },
+    {
+      "label": "mimar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q42973",
+      "sl": 110
+    },
+    {
+      "label": "tarihçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q201788",
+      "sl": 109
+    },
+    {
+      "label": "Şövalye",
+      "aliases": [
+        "Ritter",
+        "Şövalyelik"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q102083",
+      "sl": 101
+    },
+    {
+      "label": "astronom",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11063",
+      "sl": 98
+    },
+    {
+      "label": "haham",
+      "aliases": [
+        "Hahambaşı",
+        "Rabbi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q133485",
+      "sl": 95
+    },
+    {
+      "label": "Aşçı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q156839",
+      "sl": 95
+    },
+    {
+      "label": "manken",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4610556",
+      "sl": 95
+    },
+    {
+      "label": "fizikçi",
+      "aliases": [
+        "fiziklar"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q169470",
+      "sl": 93
+    },
+    {
+      "label": "itfaiye",
+      "aliases": [
+        "İtfaiyeci",
+        "İtfaye"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q107711",
+      "sl": 87
+    },
+    {
+      "label": "girişimci",
+      "aliases": [
+        "müteşebbis"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q131524",
+      "sl": 87
+    },
+    {
+      "label": "pilot",
+      "aliases": [
+        "Pilotluk"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2095549",
+      "sl": 86
+    },
+    {
+      "label": "balıkçı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q331432",
+      "sl": 86
+    },
+    {
+      "label": "geyşa",
+      "aliases": [
+        "Geisha",
+        "Geişa",
+        "Geygi",
+        "Geyki",
+        "Geyko"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q82723",
+      "sl": 85
+    },
+    {
+      "label": "diplomat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q193391",
+      "sl": 83
+    },
+    {
+      "label": "sporcu",
+      "aliases": [
+        "atlet"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2066131",
+      "sl": 83
+    },
+    {
+      "label": "Terzi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q242468",
+      "sl": 83
+    },
+    {
+      "label": "Ninja",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9402",
+      "sl": 82
+    },
+    {
+      "label": "misyonerlik",
+      "aliases": [
+        "Misyon",
+        "Misyoner",
+        "Misyonerler"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q219477",
+      "sl": 81
+    },
+    {
+      "label": "Paralı asker",
+      "aliases": [
+        "Kiralık asker",
+        "Kiralık askerler",
+        "Ücretli asker",
+        "Ücretli askerler"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q178197",
+      "sl": 79
+    },
+    {
+      "label": "ekonomist",
+      "aliases": [
+        "İktisatçı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q188094",
+      "sl": 79
+    },
+    {
+      "label": "keskin nişancı",
+      "aliases": [
+        "Sniper"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q201948",
+      "sl": 79
+    },
+    {
+      "label": "icra kurulu başkanı",
+      "aliases": [
+        "Chief executive officer",
+        "Mali İşler Koordinatörü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q484876",
+      "sl": 79
+    },
+    {
+      "label": "komedyen",
+      "aliases": [
+        "güldürü ustası",
+        "komik"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q245068",
+      "sl": 78
+    },
+    {
+      "label": "bilgisayar programcılığı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5482740",
+      "sl": 78
+    },
+    {
+      "label": "psikolog",
+      "aliases": [
+        "ruh bilimci",
+        "ruhbilimci",
+        "ruhiyatçı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q212980",
+      "sl": 75
+    },
+    {
+      "label": "denizci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q45199",
+      "sl": 75
+    },
+    {
+      "label": "entelektüel",
+      "aliases": [
+        "entellektüel"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q58968",
+      "sl": 75
+    },
+    {
+      "label": "antrenör",
+      "aliases": [
+        "koç",
+        "menajer",
+        "spor antrenörü",
+        "spor koçu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q41583",
+      "sl": 73
+    },
+    {
+      "label": "Berber",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q107198",
+      "sl": 71
+    },
+    {
+      "label": "orkestra şefi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q158852",
+      "sl": 71
+    },
+    {
+      "label": "tacir",
+      "aliases": [
+        "tüccar",
+        "ticâret",
+        "ticarî"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q215536",
+      "sl": 71
+    },
+    {
+      "label": "kimyager",
+      "aliases": [
+        "kimyacı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q593644",
+      "sl": 70
+    },
+    {
+      "label": "müezzin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q239718",
+      "sl": 69
+    },
+    {
+      "label": "kovboy",
+      "aliases": [
+        "Cow Boy"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q178521",
+      "sl": 68
+    },
+    {
+      "label": "kütüphaneci",
+      "aliases": [
+        "bilgi hizmetlisi",
+        "bilgi profesyoneli",
+        "kütüphane personeli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q182436",
+      "sl": 68
+    },
+    {
+      "label": "mucit",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q205375",
+      "sl": 68
+    },
+    {
+      "label": "kasap",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q329737",
+      "sl": 68
+    },
+    {
+      "label": "tenor",
+      "aliases": [
+        "Spinto tenor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q27914",
+      "sl": 68
+    },
+    {
+      "label": "Cellat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q207651",
+      "sl": 66
+    },
+    {
+      "label": "pastör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q152002",
+      "sl": 65
+    },
+    {
+      "label": "iş insanı",
+      "aliases": [
+        "iş adamı",
+        "iş kadını"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q43845",
+      "sl": 65
+    },
+    {
+      "label": "Ev işçisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q54128",
+      "sl": 65
+    },
+    {
+      "label": "fırıncı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q160131",
+      "sl": 64
+    },
+    {
+      "label": "mangaka",
+      "aliases": [
+        "manga sanatçısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q191633",
+      "sl": 64
+    },
+    {
+      "label": "video yardımcı hakem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q28406836",
+      "sl": 64
+    },
+    {
+      "label": "yönetmen",
+      "aliases": [
+        "rejisör",
+        "sanat direktörü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3455803",
+      "sl": 64
+    },
+    {
+      "label": "şarkı yazarı",
+      "aliases": [
+        "şarkı sözü yazarı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q753110",
+      "sl": 64
+    },
+    {
+      "label": "futbolcu",
+      "aliases": [
+        "futbol oyuncusu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q937857",
+      "sl": 63
+    },
+    {
+      "label": "garson",
+      "aliases": [
+        "garsonluk"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q157195",
+      "sl": 62
+    },
+    {
+      "label": "kadı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q217029",
+      "sl": 62
+    },
+    {
+      "label": "Dedektif",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q842782",
+      "sl": 62
+    },
+    {
+      "label": "futbol hakemi",
+      "aliases": [
+        "Yan hakem",
+        "orta hakem"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q859528",
+      "sl": 62
+    },
+    {
+      "label": "Muhasebeci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q326653",
+      "sl": 60
+    },
+    {
+      "label": "naip",
+      "aliases": [
+        "naiplik"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q477406",
+      "sl": 60
+    },
+    {
+      "label": "Hava hostesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q101539",
+      "sl": 59
+    },
+    {
+      "label": "Paparazi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q156624",
+      "sl": 59
+    },
+    {
+      "label": "Psikiyatr",
+      "aliases": [
+        "alyenist",
+        "Psikiyatrist"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q211346",
+      "sl": 58
+    },
+    {
+      "label": "hakem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q202648",
+      "sl": 57
+    },
+    {
+      "label": "sütanne",
+      "aliases": [
+        "murdia",
+        "murzia"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q472898",
+      "sl": 57
+    },
+    {
+      "label": "Koyun çobanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q81710",
+      "sl": 57
+    },
+    {
+      "label": "kuaför",
+      "aliases": [
+        "saç stilisti"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q55187",
+      "sl": 56
+    },
+    {
+      "label": "broker",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q160117",
+      "sl": 55
+    },
+    {
+      "label": "memur",
+      "aliases": [
+        "görevli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q212238",
+      "sl": 55
+    },
+    {
+      "label": "polis memuru",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q384593",
+      "sl": 55
+    },
+    {
+      "label": "eleştirmen",
+      "aliases": [
+        "eleştirmeci",
+        "münekkit",
+        "tenkitçi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6430706",
+      "sl": 55
+    },
+    {
+      "label": "Aktüerya",
+      "aliases": [
+        "Aktüarya",
+        "Aktüer",
+        "Aktüerlik"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q179985",
+      "sl": 54
+    },
+    {
+      "label": "savaşçı",
+      "aliases": [
+        "asker"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1250916",
+      "sl": 53
+    },
+    {
+      "label": "zanaatkâr",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1294787",
+      "sl": 53
+    },
+    {
+      "label": "korsan gemisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q201559",
+      "sl": 53
+    },
+    {
+      "label": "Sekreter",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q80687",
+      "sl": 53
+    },
+    {
+      "label": "biyolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q864503",
+      "sl": 53
+    },
+    {
+      "label": "coğrafyacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q901402",
+      "sl": 53
+    },
+    {
+      "label": "tefeci",
+      "aliases": [
+        "rehin dükkanı",
+        "rehinci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q176637",
+      "sl": 52
+    },
+    {
+      "label": "Kuyumcu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q211423",
+      "sl": 52
+    },
+    {
+      "label": "Postacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2180295",
+      "sl": 51
+    },
+    {
+      "label": "tesisatçı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q252924",
+      "sl": 51
+    },
+    {
+      "label": "jeolog",
+      "aliases": [
+        "yerbilimci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q520549",
+      "sl": 51
+    },
+    {
+      "label": "bahçıvan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q758780",
+      "sl": 51
+    },
+    {
+      "label": "Yardımcı hakem",
+      "aliases": [
+        "Yan hakem"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q223291",
+      "sl": 50
+    },
+    {
+      "label": "Şerif",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q578478",
+      "sl": 50
+    },
+    {
+      "label": "Elektrikçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q165029",
+      "sl": 49
+    },
+    {
+      "label": "Kılavuz kaptan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q475604",
+      "sl": 49
+    },
+    {
+      "label": "emniyet nöbetçisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q856887",
+      "sl": 49
+    },
+    {
+      "label": "Condottieri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q273108",
+      "sl": 48
+    },
+    {
+      "label": "Figüran",
+      "aliases": [
+        "Figüranlık"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q658371",
+      "sl": 48
+    },
+    {
+      "label": "Webmaster",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q41674",
+      "sl": 48
+    },
+    {
+      "label": "tur rehberi",
+      "aliases": [
+        "kılavuz",
+        "gezi rehberi",
+        "Turizm Rehberliği"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1039099",
+      "sl": 47
+    },
+    {
+      "label": "vicar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q193364",
+      "sl": 47
+    },
+    {
+      "label": "sistem yöneticisi",
+      "aliases": [
+        "sistemci",
+        "sysadmin"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q327353",
+      "sl": 47
+    },
+    {
+      "label": "pratisyen hekimlik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6500773",
+      "sl": 47
+    },
+    {
+      "label": "deniz kaptanı",
+      "aliases": [
+        "kaptan",
+        "usta",
+        "gemi kaptanı",
+        "gemi yöneticisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q849424",
+      "sl": 47
+    },
+    {
+      "label": "askerî personel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q47064",
+      "sl": 47
+    },
+    {
+      "label": "influencer",
+      "aliases": [
+        "sosyal medya fenomeni"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2906862",
+      "sl": 46
+    },
+    {
+      "label": "mekanik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q327029",
+      "sl": 46
+    },
+    {
+      "label": "Şef",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3499072",
+      "sl": 46
+    },
+    {
+      "label": "tasarımcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5322166",
+      "sl": 46
+    },
+    {
+      "label": "Koruma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q851436",
+      "sl": 46
+    },
+    {
+      "label": "hatip",
+      "aliases": [
+        "konuşmacı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q12859263",
+      "sl": 45
+    },
+    {
+      "label": "barista",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q178816",
+      "sl": 45
+    },
+    {
+      "label": "As pilot",
+      "aliases": [
+        "Ace Pilot"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q222982",
+      "sl": 45
+    },
+    {
+      "label": "Japon idolü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q226008",
+      "sl": 45
+    },
+    {
+      "label": "ses mühendisliği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q128124",
+      "sl": 44
+    },
+    {
+      "label": "pin-up kızı",
+      "aliases": [
+        "pin-up modeli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q151092",
+      "sl": 44
+    },
+    {
+      "label": "Şarap garsonu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q191493",
+      "sl": 44
+    },
+    {
+      "label": "muhabir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q42909",
+      "sl": 44
+    },
+    {
+      "label": "yazılım geliştirici",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q183888",
+      "sl": 43
+    },
+    {
+      "label": "beyaz yakalı işçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q255274",
+      "sl": 43
+    },
+    {
+      "label": "animatör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q266569",
+      "sl": 43
+    },
+    {
+      "label": "bürokrat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q572700",
+      "sl": 43
+    },
+    {
+      "label": "bilgisayar bilimci",
+      "aliases": [
+        "bilgisayar uzmanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q82594",
+      "sl": 43
+    },
+    {
+      "label": "Saatçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2700922",
+      "sl": 42
+    },
+    {
+      "label": "Küratör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q674426",
+      "sl": 42
+    },
+    {
+      "label": "Nedime",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q715222",
+      "sl": 42
+    },
+    {
+      "label": "Barmen",
+      "aliases": [
+        "Barman",
+        "İçki Uzmanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q808266",
+      "sl": 42
+    },
+    {
+      "label": "Madenci",
+      "aliases": [
+        "Maden işçisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q820037",
+      "sl": 42
+    },
+    {
+      "label": "dadı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q936969",
+      "sl": 42
+    },
+    {
+      "label": "yönetici",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2462658",
+      "sl": 41
+    },
+    {
+      "label": "Emlakçı",
+      "aliases": [
+        "emlak",
+        "emlak firması",
+        "emlak ofisi",
+        "gayrimenkul danışmanı",
+        "gayrimenkul firması"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q519076",
+      "sl": 41
+    },
+    {
+      "label": "illüstratör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q644687",
+      "sl": 41
+    },
+    {
+      "label": "sözcü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17221",
+      "sl": 41
+    },
+    {
+      "label": "sunucu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q13590141",
+      "sl": 40
+    },
+    {
+      "label": "Siyasi komiser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q168559",
+      "sl": 40
+    },
+    {
+      "label": "Agronomist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1781198",
+      "sl": 39
+    },
+    {
+      "label": "hatun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2272188",
+      "sl": 39
+    },
+    {
+      "label": "İşveren",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3053337",
+      "sl": 39
+    },
+    {
+      "label": "Baca temizleyicisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q506126",
+      "sl": 39
+    },
+    {
+      "label": "grafik tasarımcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q627325",
+      "sl": 39
+    },
+    {
+      "label": "Pandomim sanatçısı",
+      "aliases": [
+        "mim sanatçısı",
+        "Pandomimci",
+        "pantomimci",
+        "sessiz tiyatro oyuncusu",
+        "Taklitçi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q674067",
+      "sl": 39
+    },
+    {
+      "label": "Kadın eskort",
+      "aliases": [
+        "eskort",
+        "escort"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q814356",
+      "sl": 39
+    },
+    {
+      "label": "beyaz şapkalı hacker",
+      "aliases": [
+        "beyaz şapkalı hekır",
+        "etik hacker",
+        "etik hekır"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q18922761",
+      "sl": 38
+    },
+    {
+      "label": "Çırak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q253567",
+      "sl": 38
+    },
+    {
+      "label": "arşivci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q635734",
+      "sl": 38
+    },
+    {
+      "label": "roman yazarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6625963",
+      "sl": 38
+    },
+    {
+      "label": "Hizmetçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q833860",
+      "sl": 38
+    },
+    {
+      "label": "büyük iş insanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q911554",
+      "sl": 38
+    },
+    {
+      "label": "muhabir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1155838",
+      "sl": 37
+    },
+    {
+      "label": "pedagog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1231865",
+      "sl": 37
+    },
+    {
+      "label": "arkeolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3621491",
+      "sl": 37
+    },
+    {
+      "label": "bBorsa acentesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4182927",
+      "sl": 37
+    },
+    {
+      "label": "Mali işler müdürü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q623268",
+      "sl": 37
+    },
+    {
+      "label": "teknik direktör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q628099",
+      "sl": 37
+    },
+    {
+      "label": "kaymakam",
+      "aliases": [
+        "ilçe kaymakamı",
+        "ilçebay"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1137527",
+      "sl": 36
+    },
+    {
+      "label": "askerî ataşe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q302691",
+      "sl": 36
+    },
+    {
+      "label": "Seiyū",
+      "aliases": [
+        "Seiyu",
+        "Seiyuu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q622807",
+      "sl": 36
+    },
+    {
+      "label": "Ansiklopedistler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q744738",
+      "sl": 36
+    },
+    {
+      "label": "Arıcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q852389",
+      "sl": 36
+    },
+    {
+      "label": "Süper model",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q865851",
+      "sl": 36
+    },
+    {
+      "label": "Makyöz",
+      "aliases": [
+        "Makyajcı",
+        "make-up artist"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q935666",
+      "sl": 36
+    },
+    {
+      "label": "Seyrüseferci",
+      "aliases": [
+        "Seyrüsefer subayı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q254651",
+      "sl": 35
+    },
+    {
+      "label": "Sayman",
+      "aliases": [
+        "Hazinedar"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q388338",
+      "sl": 35
+    },
+    {
+      "label": "televizyon yapımcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q578109",
+      "sl": 35
+    },
+    {
+      "label": "balet, balerin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q805221",
+      "sl": 35
+    },
+    {
+      "label": "Jokey",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q846750",
+      "sl": 35
+    },
+    {
+      "label": "Skald",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q947305",
+      "sl": 35
+    },
+    {
+      "label": "köşe yazarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1086863",
+      "sl": 34
+    },
+    {
+      "label": "dilci",
+      "aliases": [
+        "dil bilimci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q14467526",
+      "sl": 34
+    },
+    {
+      "label": "Marangoz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q326358",
+      "sl": 34
+    },
+    {
+      "label": "Seyyar satıcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3555589",
+      "sl": 34
+    },
+    {
+      "label": "vaiz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q432386",
+      "sl": 34
+    },
+    {
+      "label": "Griot",
+      "aliases": [
+        "Griyo"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q511054",
+      "sl": 34
+    },
+    {
+      "label": "Sanat yönetmeni",
+      "aliases": [
+        "Art direktör",
+        "Sanat yönetmenliği"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q706364",
+      "sl": 34
+    },
+    {
+      "label": "Test pilotu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q730242",
+      "sl": 34
+    },
+    {
+      "label": "elçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11051391",
+      "sl": 33
+    },
+    {
+      "label": "mandarin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1126165",
+      "sl": 33
+    },
+    {
+      "label": "yönetici",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1162163",
+      "sl": 33
+    },
+    {
+      "label": "kostüm tasarımcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1323191",
+      "sl": 33
+    },
+    {
+      "label": "Danışman",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15978655",
+      "sl": 33
+    },
+    {
+      "label": "seslendirmen",
+      "aliases": [
+        "seslendirme sanatçısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2405480",
+      "sl": 33
+    },
+    {
+      "label": "Cankurtaran",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q259327",
+      "sl": 33
+    },
+    {
+      "label": "haber spikeri",
+      "aliases": [
+        "haber sunucusu",
+        "haberci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q270389",
+      "sl": 33
+    },
+    {
+      "label": "kantor",
+      "aliases": [
+        "baş ilahici",
+        "başkantor",
+        "protopsaltis"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q330679",
+      "sl": 33
+    },
+    {
+      "label": "Prefect",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q371909",
+      "sl": 33
+    },
+    {
+      "label": "ödül avcısı",
+      "aliases": [
+        "kelle avcısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q621613",
+      "sl": 33
+    },
+    {
+      "label": "Baş işletme görevlisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q623279",
+      "sl": 33
+    },
+    {
+      "label": "Ama",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1577970",
+      "sl": 32
+    },
+    {
+      "label": "Savaş muhabiri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q164236",
+      "sl": 32
+    },
+    {
+      "label": "Kasiyer",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1735282",
+      "sl": 32
+    },
+    {
+      "label": "İslam hukukçusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1999841",
+      "sl": 32
+    },
+    {
+      "label": "Kamyon şoförü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q508846",
+      "sl": 32
+    },
+    {
+      "label": "Baş teknoloji yöneticisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5287861",
+      "sl": 32
+    },
+    {
+      "label": "doğum koçu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q749813",
+      "sl": 32
+    },
+    {
+      "label": "proje yöneticisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q816432",
+      "sl": 32
+    },
+    {
+      "label": "Tutor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q901222",
+      "sl": 32
+    },
+    {
+      "label": "Dizi sorumlusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1440873",
+      "sl": 31
+    },
+    {
+      "label": "chamberlain",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q264323",
+      "sl": 31
+    },
+    {
+      "label": "teknisyen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5352191",
+      "sl": 31
+    },
+    {
+      "label": "dansçı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5716684",
+      "sl": 31
+    },
+    {
+      "label": "Çerçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q638172",
+      "sl": 31
+    },
+    {
+      "label": "bahisçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q664702",
+      "sl": 31
+    },
+    {
+      "label": "web geliştirici",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6859454",
+      "sl": 31
+    },
+    {
+      "label": "hava kontrolörü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q862632",
+      "sl": 31
+    },
+    {
+      "label": "sağlık profesyoneli",
+      "aliases": [
+        "sağlık çalışanı",
+        "sağlık memuru"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q11974939",
+      "sl": 30
+    },
+    {
+      "label": "ilahiyatçı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1234713",
+      "sl": 30
+    },
+    {
+      "label": "süpervizör",
+      "aliases": [
+        "gözetmen",
+        "öncü",
+        "patron",
+        "ustabaşı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1240788",
+      "sl": 30
+    },
+    {
+      "label": "Tren makinisti",
+      "aliases": [
+        "tren operatörü",
+        "tren sürücüsü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1373245",
+      "sl": 30
+    },
+    {
+      "label": "Borsa simsarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1424605",
+      "sl": 30
+    },
+    {
+      "label": "spor spikeri",
+      "aliases": [
+        "maç spikeri"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2986228",
+      "sl": 30
+    },
+    {
+      "label": "sahibe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q540391",
+      "sl": 30
+    },
+    {
+      "label": "boğa dövüşçüsü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q549322",
+      "sl": 30
+    },
+    {
+      "label": "katip",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q738142",
+      "sl": 30
+    },
+    {
+      "label": "İnşaat işçisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q811122",
+      "sl": 30
+    },
+    {
+      "label": "Karakter oyuncusu",
+      "aliases": [
+        "Karakter aktörü",
+        "Karakter aktrisi",
+        "Karakter erkek oyuncusu",
+        "Karakter kadın oyuncusu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q948329",
+      "sl": 30
+    },
+    {
+      "label": "çocuk oyuncu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q970153",
+      "sl": 30
+    },
+    {
+      "label": "Silovik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1197144",
+      "sl": 29
+    },
+    {
+      "label": "televizyon yönetmeni",
+      "aliases": [
+        "TV yönetmeni"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2059704",
+      "sl": 29
+    },
+    {
+      "label": "meteorolog",
+      "aliases": [
+        "hava durumu uzmanı",
+        "meteoroloji uzmanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2310145",
+      "sl": 29
+    },
+    {
+      "label": "konsiyerj",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2664461",
+      "sl": 29
+    },
+    {
+      "label": "Gardiyanlık",
+      "aliases": [
+        "Gardiyan"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q311396",
+      "sl": 29
+    },
+    {
+      "label": "Onna-musha",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4334946",
+      "sl": 29
+    },
+    {
+      "label": "ajan",
+      "aliases": [
+        "casus",
+        "gizli casus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q9352089",
+      "sl": 29
+    },
+    {
+      "label": "Klavyeci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1075651",
+      "sl": 28
+    },
+    {
+      "label": "Striptizci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1141526",
+      "sl": 28
+    },
+    {
+      "label": "siyah şapkalı hacker",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1332289",
+      "sl": 28
+    },
+    {
+      "label": "Mohel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1853585",
+      "sl": 28
+    },
+    {
+      "label": "Bilgi teknolojileri yöneticisi",
+      "aliases": [
+        "CIO"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2589465",
+      "sl": 28
+    },
+    {
+      "label": "biyokimyacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2919046",
+      "sl": 28
+    },
+    {
+      "label": "sulh hakimi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q329455",
+      "sl": 28
+    },
+    {
+      "label": "kiralık katil",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q378770",
+      "sl": 28
+    },
+    {
+      "label": "antropolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4773904",
+      "sl": 28
+    },
+    {
+      "label": "kraliyet muhafızı",
+      "aliases": [
+        "baile",
+        "bailiff",
+        "bailli",
+        "batle",
+        "bayle",
+        "mahkeme memuru",
+        "muhafız"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4848450",
+      "sl": 28
+    },
+    {
+      "label": "armatör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q500251",
+      "sl": 28
+    },
+    {
+      "label": "VJ",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6399436",
+      "sl": 28
+    },
+    {
+      "label": "ağ yöneticisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q680296",
+      "sl": 28
+    },
+    {
+      "label": "bale yönetmeni",
+      "aliases": [
+        "bale eğitmeni",
+        "bale öğretmeni"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q805253",
+      "sl": 28
+    },
+    {
+      "label": "bankacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q806798",
+      "sl": 28
+    },
+    {
+      "label": "Kaynakçı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q836328",
+      "sl": 28
+    },
+    {
+      "label": "Gönüllü Editör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q876864",
+      "sl": 28
+    },
+    {
+      "label": "fedai",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q989678",
+      "sl": 28
+    },
+    {
+      "label": "tercüman",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1136290",
+      "sl": 27
+    },
+    {
+      "label": "enstrümantalist",
+      "aliases": [
+        "müzisyen",
+        "çalgıcı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1278335",
+      "sl": 27
+    },
+    {
+      "label": "Asker imparator",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q129167",
+      "sl": 27
+    },
+    {
+      "label": "spiker",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1371925",
+      "sl": 27
+    },
+    {
+      "label": "Bakırcılık",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1551626",
+      "sl": 27
+    },
+    {
+      "label": "Öğretim yardımcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2070313",
+      "sl": 27
+    },
+    {
+      "label": "Kuklacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2629392",
+      "sl": 27
+    },
+    {
+      "label": "istatistikçi",
+      "aliases": [
+        "istatistikçiler"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2732142",
+      "sl": 27
+    },
+    {
+      "label": "Duvar boyacısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q288728",
+      "sl": 27
+    },
+    {
+      "label": "kari",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3595924",
+      "sl": 27
+    },
+    {
+      "label": "antiküryen",
+      "aliases": [
+        "antikacı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5697103",
+      "sl": 27
+    },
+    {
+      "label": "bilirkişi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q663272",
+      "sl": 27
+    },
+    {
+      "label": "kahya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q833899",
+      "sl": 27
+    },
+    {
+      "label": "Pasta şefi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1191511",
+      "sl": 26
+    },
+    {
+      "label": "İkinci pilot",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123030",
+      "sl": 26
+    },
+    {
+      "label": "Şehir plancısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131062",
+      "sl": 26
+    },
+    {
+      "label": "Liman işçisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1537445",
+      "sl": 26
+    },
+    {
+      "label": "mürebbiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1540278",
+      "sl": 26
+    },
+    {
+      "label": "astrolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q155647",
+      "sl": 26
+    },
+    {
+      "label": "Resepsiyon memuru",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1722406",
+      "sl": 26
+    },
+    {
+      "label": "ormancı",
+      "aliases": [
+        "orman korucusu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1895303",
+      "sl": 26
+    },
+    {
+      "label": "sosyolog",
+      "aliases": [
+        "sosyolok"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2306091",
+      "sl": 26
+    },
+    {
+      "label": "serdümen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2309900",
+      "sl": 26
+    },
+    {
+      "label": "radyo sunucusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2722764",
+      "sl": 26
+    },
+    {
+      "label": "ana yüklenici",
+      "aliases": [
+        "asıl yüklenici",
+        "baş yüklenici",
+        "genel yüklenici"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q289612",
+      "sl": 26
+    },
+    {
+      "label": "Luthier",
+      "aliases": [
+        "Luthierler"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q762707",
+      "sl": 26
+    },
+    {
+      "label": "muhaddis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1172458",
+      "sl": 25
+    },
+    {
+      "label": "siyaset bilimci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1238570",
+      "sl": 25
+    },
+    {
+      "label": "Hospodar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1394172",
+      "sl": 25
+    },
+    {
+      "label": "Hamal",
+      "aliases": [
+        "Hamallık"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1509714",
+      "sl": 25
+    },
+    {
+      "label": "yorumcu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1642960",
+      "sl": 25
+    },
+    {
+      "label": "yazılım mühendisi",
+      "aliases": [
+        "yazılımcı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1709010",
+      "sl": 25
+    },
+    {
+      "label": "teorik fizikçi",
+      "aliases": [
+        "kuramsal fizik uzmanı",
+        "kuramsal fizikçi",
+        "teorik fizik uzmanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19350898",
+      "sl": 25
+    },
+    {
+      "label": "Krupiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q219184",
+      "sl": 25
+    },
+    {
+      "label": "Çevreci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3578589",
+      "sl": 25
+    },
+    {
+      "label": "meddah",
+      "aliases": [
+        "Medah"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q478940",
+      "sl": 25
+    },
+    {
+      "label": "sunucu",
+      "aliases": [
+        "karşılayan görevli",
+        "protokol görevlisi",
+        "seremoni lideri",
+        "takdimci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q497240",
+      "sl": 25
+    },
+    {
+      "label": "Zımpara taşı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4990607",
+      "sl": 25
+    },
+    {
+      "label": "Sofer",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q508743",
+      "sl": 25
+    },
+    {
+      "label": "Sarraf",
+      "aliases": [
+        "Sarraflık"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q961407",
+      "sl": 25
+    },
+    {
+      "label": "İnsan bilgisayar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11202952",
+      "sl": 24
+    },
+    {
+      "label": "Logothetis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1255041",
+      "sl": 24
+    },
+    {
+      "label": "inşaat mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q13582652",
+      "sl": 24
+    },
+    {
+      "label": "Desinatör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15296811",
+      "sl": 24
+    },
+    {
+      "label": "Model",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1630100",
+      "sl": 24
+    },
+    {
+      "label": "avcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1714828",
+      "sl": 24
+    },
+    {
+      "label": "Yönetmen Yardımcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1757008",
+      "sl": 24
+    },
+    {
+      "label": "Temizlikçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1760141",
+      "sl": 24
+    },
+    {
+      "label": "optisyen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1996635",
+      "sl": 24
+    },
+    {
+      "label": "botanikçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2374149",
+      "sl": 24
+    },
+    {
+      "label": "Nazi avcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2462215",
+      "sl": 24
+    },
+    {
+      "label": "ahund",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2632248",
+      "sl": 24
+    },
+    {
+      "label": "tiyatro dekoratörü",
+      "aliases": [
+        "dekoratör"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2707485",
+      "sl": 24
+    },
+    {
+      "label": "edebiyat ajanı",
+      "aliases": [
+        "telif ajanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q278919",
+      "sl": 24
+    },
+    {
+      "label": "peyzaj mimarı",
+      "aliases": [
+        "peyzaj tasarımcısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2815948",
+      "sl": 24
+    },
+    {
+      "label": "ölçümcü",
+      "aliases": [
+        "sürveyan"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q294126",
+      "sl": 24
+    },
+    {
+      "label": "Aparatçik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q376962",
+      "sl": 24
+    },
+    {
+      "label": "dramaturg",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q487596",
+      "sl": 24
+    },
+    {
+      "label": "parfümcü",
+      "aliases": [
+        "parfümör"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q579021",
+      "sl": 24
+    },
+    {
+      "label": "Yaratıcı yönetmen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q667982",
+      "sl": 24
+    },
+    {
+      "label": "Oto tamirci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q706835",
+      "sl": 24
+    },
+    {
+      "label": "Otobüs şoförü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q829020",
+      "sl": 24
+    },
+    {
+      "label": "Kanuni denetçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1051798",
+      "sl": 23
+    },
+    {
+      "label": "vergi tahsildarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1139055",
+      "sl": 23
+    },
+    {
+      "label": "kabzımal",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1666223",
+      "sl": 23
+    },
+    {
+      "label": "Araştırma görevlisi",
+      "aliases": [
+        "Araş. Gör."
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1706722",
+      "sl": 23
+    },
+    {
+      "label": "saraç",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1760988",
+      "sl": 23
+    },
+    {
+      "label": "yapım tasarımcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2962070",
+      "sl": 23
+    },
+    {
+      "label": "deneme yazarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11774202",
+      "sl": 22
+    },
+    {
+      "label": "Yönetici",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1210069",
+      "sl": 22
+    },
+    {
+      "label": "askeri lider",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1402561",
+      "sl": 22
+    },
+    {
+      "label": "sporcu temsilcisi",
+      "aliases": [
+        "spor acentesi",
+        "spor ajansı",
+        "sporcu menajeri"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q144662",
+      "sl": 22
+    },
+    {
+      "label": "Ranger",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1479935",
+      "sl": 22
+    },
+    {
+      "label": "hayat kadını",
+      "aliases": [
+        "fahişe",
+        "seks işçisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q14915751",
+      "sl": 22
+    },
+    {
+      "label": "Tefeci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1975715",
+      "sl": 22
+    },
+    {
+      "label": "akvanot",
+      "aliases": [
+        "hidronot"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2859165",
+      "sl": 22
+    },
+    {
+      "label": "Komiser",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q511138",
+      "sl": 22
+    },
+    {
+      "label": "politika yazarı",
+      "aliases": [
+        "siyaset yazarı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6051619",
+      "sl": 22
+    },
+    {
+      "label": "bekçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7973168",
+      "sl": 22
+    },
+    {
+      "label": "eğitimci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q974144",
+      "sl": 22
+    },
+    {
+      "label": "başhekim",
+      "aliases": [
+        "hastane yöneticisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1068947",
+      "sl": 21
+    },
+    {
+      "label": "Hademe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1090219",
+      "sl": 21
+    },
+    {
+      "label": "Sorumlu pilot",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1146304",
+      "sl": 21
+    },
+    {
+      "label": "kunoiçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1153622",
+      "sl": 21
+    },
+    {
+      "label": "Karabinyer",
+      "aliases": [
+        "carabinier"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q13386767",
+      "sl": 21
+    },
+    {
+      "label": "hokkabaz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15855449",
+      "sl": 21
+    },
+    {
+      "label": "motivasyon konuşmacısı",
+      "aliases": [
+        "motivasyon veren konuşmacı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15982858",
+      "sl": 21
+    },
+    {
+      "label": "paleontolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1662561",
+      "sl": 21
+    },
+    {
+      "label": "mürşit",
+      "aliases": [
+        "Mürşid"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2369218",
+      "sl": 21
+    },
+    {
+      "label": "yayımcı",
+      "aliases": [
+        "editoryal direktör",
+        "yayın yönetmeni"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2516866",
+      "sl": 21
+    },
+    {
+      "label": "istasyon şefi",
+      "aliases": [
+        "istasyon müdürü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2962020",
+      "sl": 21
+    },
+    {
+      "label": "çömlekçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3400050",
+      "sl": 21
+    },
+    {
+      "label": "moda tasarımcısı",
+      "aliases": [
+        "modacı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3501317",
+      "sl": 21
+    },
+    {
+      "label": "mikrobiyolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3779582",
+      "sl": 21
+    },
+    {
+      "label": "Somatophylakes",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q581199",
+      "sl": 21
+    },
+    {
+      "label": "Arabist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q620573",
+      "sl": 21
+    },
+    {
+      "label": "film kurgucusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7042855",
+      "sl": 21
+    },
+    {
+      "label": "Kimya mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7888586",
+      "sl": 21
+    },
+    {
+      "label": "Poskim",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q931732",
+      "sl": 21
+    },
+    {
+      "label": "gri şapkalı hacker",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1132716",
+      "sl": 20
+    },
+    {
+      "label": "Maître d'hôtel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1634473",
+      "sl": 20
+    },
+    {
+      "label": "Bellboy",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2043489",
+      "sl": 20
+    },
+    {
+      "label": "Matador",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2412523",
+      "sl": 20
+    },
+    {
+      "label": "Kopilot",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2465611",
+      "sl": 20
+    },
+    {
+      "label": "Video oyunu yapımcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2702296",
+      "sl": 20
+    },
+    {
+      "label": "Doğal kaynak yönetimi",
+      "aliases": [
+        "doğal kaynaklar yönetimi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3743137",
+      "sl": 20
+    },
+    {
+      "label": "İdol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q521987",
+      "sl": 20
+    },
+    {
+      "label": "Şarap Üreticisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q897317",
+      "sl": 20
+    },
+    {
+      "label": "Yeminli mali müşavir",
+      "aliases": [
+        "YMM"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1056337",
+      "sl": 19
+    },
+    {
+      "label": "uzmanlık",
+      "aliases": [
+        "Konosör"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1126160",
+      "sl": 19
+    },
+    {
+      "label": "sportif direktör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1130252",
+      "sl": 19
+    },
+    {
+      "label": "Yardımcı oyuncu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1416106",
+      "sl": 19
+    },
+    {
+      "label": "Laborant",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1483433",
+      "sl": 19
+    },
+    {
+      "label": "dellal",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1500389",
+      "sl": 19
+    },
+    {
+      "label": "sanat tarihçisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1792450",
+      "sl": 19
+    },
+    {
+      "label": "Makinist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q196721",
+      "sl": 19
+    },
+    {
+      "label": "sokak sanatçısı",
+      "aliases": [
+        "sokak çalgıcısı",
+        "sokak ressamı",
+        "sokak şarkıcısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2914170",
+      "sl": 19
+    },
+    {
+      "label": "Çikolatacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q305012",
+      "sl": 19
+    },
+    {
+      "label": "atıcı",
+      "aliases": [
+        "nişancı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3529376",
+      "sl": 19
+    },
+    {
+      "label": "basketbolcu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3665646",
+      "sl": 19
+    },
+    {
+      "label": "edebiyat eleştirmeni",
+      "aliases": [
+        "edebi tenkitçi",
+        "kitap eleştirmeni"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4263842",
+      "sl": 19
+    },
+    {
+      "label": "finansal analist",
+      "aliases": [
+        "menkul kıymet analisti"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1416279",
+      "sl": 18
+    },
+    {
+      "label": "kartograf",
+      "aliases": [
+        "harita bilimci",
+        "haritacı",
+        "kartografya uzmanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1734662",
+      "sl": 18
+    },
+    {
+      "label": "Muhtesip",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2053562",
+      "sl": 18
+    },
+    {
+      "label": "kriket hakemi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2143894",
+      "sl": 18
+    },
+    {
+      "label": "şifacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2518689",
+      "sl": 18
+    },
+    {
+      "label": "hukuk danışmanı",
+      "aliases": [
+        "Hukuk Müşaviri"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2664701",
+      "sl": 18
+    },
+    {
+      "label": "Sağlık adamı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q266750",
+      "sl": 18
+    },
+    {
+      "label": "müşavir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2994387",
+      "sl": 18
+    },
+    {
+      "label": "vakanüvis",
+      "aliases": [
+        "kronikleri derleyen kimse"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3330547",
+      "sl": 18
+    },
+    {
+      "label": "hayvan bilimci",
+      "aliases": [
+        "zoolijist",
+        "Zoolog"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q350979",
+      "sl": 18
+    },
+    {
+      "label": "yapımcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q47541952",
+      "sl": 18
+    },
+    {
+      "label": "benşi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q513085",
+      "sl": 18
+    },
+    {
+      "label": "sanatçı",
+      "aliases": [
+        "performans sanatçısı",
+        "doğal sanatçı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q713200",
+      "sl": 18
+    },
+    {
+      "label": "Acente",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q835173",
+      "sl": 18
+    },
+    {
+      "label": "dağcı",
+      "aliases": [
+        "alpinist",
+        "dağ tırmanıcısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q9149093",
+      "sl": 18
+    },
+    {
+      "label": "Gig çalışanları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q96619693",
+      "sl": 18
+    },
+    {
+      "label": "Yardımcı veteriner sağlık çalışanları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61341",
+      "sl": 18
+    },
+    {
+      "label": "Gözlemci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1339677",
+      "sl": 17
+    },
+    {
+      "label": "medya patronu",
+      "aliases": [
+        "basın patronu",
+        "basın sahibi",
+        "medya sahibi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1420621",
+      "sl": 17
+    },
+    {
+      "label": "evrimsel biyolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16063497",
+      "sl": 17
+    },
+    {
+      "label": "Sanat simsarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q173950",
+      "sl": 17
+    },
+    {
+      "label": "aktris",
+      "aliases": [
+        "kadın oyuncu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q21169216",
+      "sl": 17
+    },
+    {
+      "label": "Nazi toplama kamplarındaki kadın gardiyanlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2259802",
+      "sl": 17
+    },
+    {
+      "label": "ürün yöneticisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2552738",
+      "sl": 17
+    },
+    {
+      "label": "yetenek",
+      "aliases": [
+        "kabiliyet",
+        "hüner",
+        "hünerli kişi",
+        "kabiliyetli kişi",
+        "yetenekli kişi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2705098",
+      "sl": 17
+    },
+    {
+      "label": "Man at arms",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2889457",
+      "sl": 17
+    },
+    {
+      "label": "okul öncesi öğretmeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3080443",
+      "sl": 17
+    },
+    {
+      "label": "lokantacı",
+      "aliases": [
+        "lokanta işletmecisi",
+        "restoran işletmecisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3427922",
+      "sl": 17
+    },
+    {
+      "label": "kadın edebiyatçı",
+      "aliases": [
+        "kadın yazar"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q381353",
+      "sl": 17
+    },
+    {
+      "label": "dokumacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q437512",
+      "sl": 17
+    },
+    {
+      "label": "camcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q664283",
+      "sl": 17
+    },
+    {
+      "label": "edebiyat araştırmacısı",
+      "aliases": [
+        "edebiyat bilgini",
+        "edebiyatçı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6673651",
+      "sl": 17
+    },
+    {
+      "label": "karikatürist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q715301",
+      "sl": 17
+    },
+    {
+      "label": "orta düzey yönetim",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q999897",
+      "sl": 17
+    },
+    {
+      "label": "tenis oyuncusu",
+      "aliases": [
+        "tenisçi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q10833314",
+      "sl": 16
+    },
+    {
+      "label": "boksör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11338576",
+      "sl": 16
+    },
+    {
+      "label": "gravür idol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1328668",
+      "sl": 16
+    },
+    {
+      "label": "Uçak bakım teknisyeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1430683",
+      "sl": 16
+    },
+    {
+      "label": "sözlükçü",
+      "aliases": [
+        "sözlük yazarı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q14972848",
+      "sl": 16
+    },
+    {
+      "label": "Halk noteri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15479268",
+      "sl": 16
+    },
+    {
+      "label": "tasarım mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1779650",
+      "sl": 16
+    },
+    {
+      "label": "makine mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1906857",
+      "sl": 16
+    },
+    {
+      "label": "jinekolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2640827",
+      "sl": 16
+    },
+    {
+      "label": "entomolog",
+      "aliases": [
+        "entomolojist"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3055126",
+      "sl": 16
+    },
+    {
+      "label": "halkbilimci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3075052",
+      "sl": 16
+    },
+    {
+      "label": "kanunsuz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3190387",
+      "sl": 16
+    },
+    {
+      "label": "Psikanalizci",
+      "aliases": [
+        "Psikanalist"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3410028",
+      "sl": 16
+    },
+    {
+      "label": "muhtar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q42535445",
+      "sl": 16
+    },
+    {
+      "label": "Konservatör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q446966",
+      "sl": 16
+    },
+    {
+      "label": "Sevk memuru",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q570755",
+      "sl": 16
+    },
+    {
+      "label": "seramikçi",
+      "aliases": [
+        "çinici",
+        "seramik ustası",
+        "seramik uzmanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q7541856",
+      "sl": 16
+    },
+    {
+      "label": "Dâî",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q967769",
+      "sl": 16
+    },
+    {
+      "label": "İş analisti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1017553",
+      "sl": 15
+    },
+    {
+      "label": "dizi oyuncusu",
+      "aliases": [
+        "aktör",
+        "tv oyuncusu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q10798782",
+      "sl": 15
+    },
+    {
+      "label": "dublaj sanatçısı",
+      "aliases": [
+        "dublajcı",
+        "seslendirme sanatçısı",
+        "seslendirmeci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q11481802",
+      "sl": 15
+    },
+    {
+      "label": "hava durumu sunucusu",
+      "aliases": [
+        "hava durumu spikeri"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1154500",
+      "sl": 15
+    },
+    {
+      "label": "elektrik mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1326886",
+      "sl": 15
+    },
+    {
+      "label": "Ev tamircisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1552579",
+      "sl": 15
+    },
+    {
+      "label": "tiyatro yapımcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1759246",
+      "sl": 15
+    },
+    {
+      "label": "vokalist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2643890",
+      "sl": 15
+    },
+    {
+      "label": "seksolog",
+      "aliases": [
+        "sexolog"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2920595",
+      "sl": 15
+    },
+    {
+      "label": "kuyumcu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q336221",
+      "sl": 15
+    },
+    {
+      "label": "Stilistlik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3610436",
+      "sl": 15
+    },
+    {
+      "label": "otomobil yarışçısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q378622",
+      "sl": 15
+    },
+    {
+      "label": "istihbaratçı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5121444",
+      "sl": 15
+    },
+    {
+      "label": "eczane teknisyeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q543219",
+      "sl": 15
+    },
+    {
+      "label": "Tavananna",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q647806",
+      "sl": 15
+    },
+    {
+      "label": "Matagi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6785976",
+      "sl": 15
+    },
+    {
+      "label": "hasar eksperi",
+      "aliases": [
+        "eksper"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q691167",
+      "sl": 15
+    },
+    {
+      "label": "Protestan Reformcular",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q763779",
+      "sl": 15
+    },
+    {
+      "label": "Oyun programcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q863368",
+      "sl": 15
+    },
+    {
+      "label": "yarış arabası sürücüsü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10349745",
+      "sl": 14
+    },
+    {
+      "label": "satranç oyuncusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10873124",
+      "sl": 14
+    },
+    {
+      "label": "nesir yazarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12144794",
+      "sl": 14
+    },
+    {
+      "label": "Ornitolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1225716",
+      "sl": 14
+    },
+    {
+      "label": "şovmen",
+      "aliases": [
+        "eğlendiren kimse",
+        "eğlendirici",
+        "gösterici"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q138858",
+      "sl": 14
+    },
+    {
+      "label": "Düğün Planlayıcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1515551",
+      "sl": 14
+    },
+    {
+      "label": "müzik kuramcısı",
+      "aliases": [
+        "müzik teoristi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q16031530",
+      "sl": 14
+    },
+    {
+      "label": "İşletme danışmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16849727",
+      "sl": 14
+    },
+    {
+      "label": "valet de chambre",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1723189",
+      "sl": 14
+    },
+    {
+      "label": "bisiklet sporcusu",
+      "aliases": [
+        "bisikletçi",
+        "bisiklet yarışçısı",
+        "spor binicisi",
+        "spor bisikletçisi",
+        "yarış bisikletçisi",
+        "yarışmacı bisikletçi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2309784",
+      "sl": 14
+    },
+    {
+      "label": "video klip yönetmeni",
+      "aliases": [
+        "müzik klibi yönetmeni",
+        "müzik videosu yönetmeni"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2340668",
+      "sl": 14
+    },
+    {
+      "label": "Gümrük muayene memuru",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q247797",
+      "sl": 14
+    },
+    {
+      "label": "Şov kızı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3482594",
+      "sl": 14
+    },
+    {
+      "label": "Şovmen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q355242",
+      "sl": 14
+    },
+    {
+      "label": "video blog yazarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4110598",
+      "sl": 14
+    },
+    {
+      "label": "savaş sanatçısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q630349",
+      "sl": 14
+    },
+    {
+      "label": "sinirbilimci",
+      "aliases": [
+        "nörolog"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6337803",
+      "sl": 14
+    },
+    {
+      "label": "esnaf",
+      "aliases": [
+        "mağaza sahibi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q7501153",
+      "sl": 14
+    },
+    {
+      "label": "Anlatıcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q755070",
+      "sl": 14
+    },
+    {
+      "label": "biyograf",
+      "aliases": [
+        "biyografi yazarı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q864380",
+      "sl": 14
+    },
+    {
+      "label": "soybilimci",
+      "aliases": [
+        "soy izleme uzmanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q8963721",
+      "sl": 14
+    },
+    {
+      "label": "dokümantasyon teknisyeni",
+      "aliases": [
+        "araştırmacı",
+        "dokümantalist",
+        "öğretmen kütüphaneci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1235152",
+      "sl": 13
+    },
+    {
+      "label": "gezgin",
+      "aliases": [
+        "seyyah"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q12356615",
+      "sl": 13
+    },
+    {
+      "label": "Hikâye anlatıcısı",
+      "aliases": [
+        "Masal anlatıcısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q12869138",
+      "sl": 13
+    },
+    {
+      "label": "Çamaşırcı kadın",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16624872",
+      "sl": 13
+    },
+    {
+      "label": "edebiyat uzmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17167049",
+      "sl": 13
+    },
+    {
+      "label": "Patolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3368718",
+      "sl": 13
+    },
+    {
+      "label": "Alan uzmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4833645",
+      "sl": 13
+    },
+    {
+      "label": "lepidopterist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q497294",
+      "sl": 13
+    },
+    {
+      "label": "basketbol koçu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5137571",
+      "sl": 13
+    },
+    {
+      "label": "bekçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q680928",
+      "sl": 13
+    },
+    {
+      "label": "genelkurmay başkanı",
+      "aliases": [
+        "kurmay başkan",
+        "personel şefi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q707492",
+      "sl": 13
+    },
+    {
+      "label": "astrofizikçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q752129",
+      "sl": 13
+    },
+    {
+      "label": "stratejist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7621877",
+      "sl": 13
+    },
+    {
+      "label": "Sistem analisti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q942569",
+      "sl": 13
+    },
+    {
+      "label": "foto muhabiri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q957729",
+      "sl": 13
+    },
+    {
+      "label": "etnograf",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12347522",
+      "sl": 12
+    },
+    {
+      "label": "özel hekim",
+      "aliases": [
+        "aile hekimi",
+        "kişisel doktor",
+        "kişisel hekim",
+        "özel doktor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1251349",
+      "sl": 12
+    },
+    {
+      "label": "podcast yayıncısı",
+      "aliases": [
+        "ortam akışı yayıncısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15077007",
+      "sl": 12
+    },
+    {
+      "label": "yerel tarihçi",
+      "aliases": [
+        "lokal tarihçi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1595570",
+      "sl": 12
+    },
+    {
+      "label": "çizer",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17098559",
+      "sl": 12
+    },
+    {
+      "label": "Gayrimenkul geliştiricisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17487600",
+      "sl": 12
+    },
+    {
+      "label": "Aircraft marshalling",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1902809",
+      "sl": 12
+    },
+    {
+      "label": "Buşi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1975935",
+      "sl": 12
+    },
+    {
+      "label": "basketbol hakemi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2182752",
+      "sl": 12
+    },
+    {
+      "label": "editör",
+      "aliases": [
+        "yazı işleri müdürü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2516852",
+      "sl": 12
+    },
+    {
+      "label": "Sabuni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q267027",
+      "sl": 12
+    },
+    {
+      "label": "Sous şef",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3352171",
+      "sl": 12
+    },
+    {
+      "label": "Acil Tıp Uzmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q336641",
+      "sl": 12
+    },
+    {
+      "label": "çocuk romanı yazarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4853732",
+      "sl": 12
+    },
+    {
+      "label": "Hırvat dili ve edebiyatı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q575929",
+      "sl": 12
+    },
+    {
+      "label": "kutval",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6434389",
+      "sl": 12
+    },
+    {
+      "label": "judocu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6665249",
+      "sl": 12
+    },
+    {
+      "label": "müzeci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10333969",
+      "sl": 11
+    },
+    {
+      "label": "Denetçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10949665",
+      "sl": 11
+    },
+    {
+      "label": "nalbantlık",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11204681",
+      "sl": 11
+    },
+    {
+      "label": "elçi",
+      "aliases": [
+        "ortaelçi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1133920",
+      "sl": 11
+    },
+    {
+      "label": "hastabakıcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11848548",
+      "sl": 11
+    },
+    {
+      "label": "hayvan yetiştiricisi",
+      "aliases": [
+        "çoban",
+        "güdücü",
+        "hayvan çobanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1368409",
+      "sl": 11
+    },
+    {
+      "label": "vasıflı işçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1391083",
+      "sl": 11
+    },
+    {
+      "label": "rehber",
+      "aliases": [
+        "kılavuz"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q14290559",
+      "sl": 11
+    },
+    {
+      "label": "öykü yazarı",
+      "aliases": [
+        "hikaye yazarı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15949613",
+      "sl": 11
+    },
+    {
+      "label": "şapkacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1639239",
+      "sl": 11
+    },
+    {
+      "label": "çiçekçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16735601",
+      "sl": 11
+    },
+    {
+      "label": "stand-up komedyeni",
+      "aliases": [
+        "stand-up komedyen",
+        "stand-upcı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q18545066",
+      "sl": 11
+    },
+    {
+      "label": "grafik sanatçısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1925963",
+      "sl": 11
+    },
+    {
+      "label": "Gemi makineleri işletme mühendisliği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2177743",
+      "sl": 11
+    },
+    {
+      "label": "gemi levazımcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2235104",
+      "sl": 11
+    },
+    {
+      "label": "karikatürist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3658608",
+      "sl": 11
+    },
+    {
+      "label": "Borsacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3997173",
+      "sl": 11
+    },
+    {
+      "label": "Yürütme başkanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4139109",
+      "sl": 11
+    },
+    {
+      "label": "balıkçı",
+      "aliases": [
+        "balıkçı dükkanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q550594",
+      "sl": 11
+    },
+    {
+      "label": "Gruppenkommandeur",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5612276",
+      "sl": 11
+    },
+    {
+      "label": "müdendislik uzmanı",
+      "aliases": [
+        "yapım uzmanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q688603",
+      "sl": 11
+    },
+    {
+      "label": "laik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q726710",
+      "sl": 11
+    },
+    {
+      "label": "yanardağ uzmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7940086",
+      "sl": 11
+    },
+    {
+      "label": "cezabilimci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q8142883",
+      "sl": 11
+    },
+    {
+      "label": "Mutfak şefi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10514696",
+      "sl": 10
+    },
+    {
+      "label": "eyalet savcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10726370",
+      "sl": 10
+    },
+    {
+      "label": "Klimatolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1113838",
+      "sl": 10
+    },
+    {
+      "label": "üreticiler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q13235160",
+      "sl": 10
+    },
+    {
+      "label": "etnolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1371378",
+      "sl": 10
+    },
+    {
+      "label": "sokak müzisyeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q14948018",
+      "sl": 10
+    },
+    {
+      "label": "Medya ilişkileri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1916340",
+      "sl": 10
+    },
+    {
+      "label": "Büro idaresi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1966741",
+      "sl": 10
+    },
+    {
+      "label": "operatör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1970438",
+      "sl": 10
+    },
+    {
+      "label": "farmakolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2114605",
+      "sl": 10
+    },
+    {
+      "label": "Özel ajan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2655853",
+      "sl": 10
+    },
+    {
+      "label": "Loadmaster",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2905448",
+      "sl": 10
+    },
+    {
+      "label": "müzik şirketi yöneticisi",
+      "aliases": [
+        "müzik şirketi idarecisi",
+        "plak şirketi idarecisi",
+        "plak şirketi yöneticisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3089940",
+      "sl": 10
+    },
+    {
+      "label": "Oyun sanatçısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3191582",
+      "sl": 10
+    },
+    {
+      "label": "büyük beden model",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3286049",
+      "sl": 10
+    },
+    {
+      "label": "akademisyen",
+      "aliases": [
+        "akademik"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3400985",
+      "sl": 10
+    },
+    {
+      "label": "piroteknik uzmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3411358",
+      "sl": 10
+    },
+    {
+      "label": "tipograf",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q354034",
+      "sl": 10
+    },
+    {
+      "label": "arabulucu",
+      "aliases": [
+        "aracı",
+        "ara bulucu",
+        "uzlaştırıcı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4859473",
+      "sl": 10
+    },
+    {
+      "label": "başyazar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5689489",
+      "sl": 10
+    },
+    {
+      "label": "müderris",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6028540",
+      "sl": 10
+    },
+    {
+      "label": "Şantiye şefi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q811459",
+      "sl": 10
+    },
+    {
+      "label": "Fetiş model",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q8193763",
+      "sl": 10
+    },
+    {
+      "label": "Bira garsonu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q858000",
+      "sl": 10
+    },
+    {
+      "label": "karateci",
+      "aliases": [
+        "karate öğrencisi",
+        "karate-ka",
+        "karateka"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q9017214",
+      "sl": 10
+    },
+    {
+      "label": "Görsel efekt sorumlusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q8311",
+      "sl": 10
+    },
+    {
+      "label": "Gerçek hayat süper kahramanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1143338",
+      "sl": 9
+    },
+    {
+      "label": "hikeshi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11566931",
+      "sl": 9
+    },
+    {
+      "label": "grafiker",
+      "aliases": [
+        "grafikçi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q11569986",
+      "sl": 9
+    },
+    {
+      "label": "buz hokeyi oyuncusu",
+      "aliases": [
+        "hokey oyuncusu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q11774891",
+      "sl": 9
+    },
+    {
+      "label": "kriketçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12299841",
+      "sl": 9
+    },
+    {
+      "label": "bilgi uzmanı",
+      "aliases": [
+        "bilgi bilimcisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1265807",
+      "sl": 9
+    },
+    {
+      "label": "Kıdemli okutman",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1266283",
+      "sl": 9
+    },
+    {
+      "label": "bulaşıkçı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q14376534",
+      "sl": 9
+    },
+    {
+      "label": "herpetolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16271064",
+      "sl": 9
+    },
+    {
+      "label": "sihirbaz",
+      "aliases": [
+        "göz bağcı",
+        "illüzyonist"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1658894",
+      "sl": 9
+    },
+    {
+      "label": "metalürji uzmanı",
+      "aliases": [
+        "metalbilimci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q18576582",
+      "sl": 9
+    },
+    {
+      "label": "küçük gemi kaptanı",
+      "aliases": [
+        "süvari",
+        "reis"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1897112",
+      "sl": 9
+    },
+    {
+      "label": "kültür eleştirmeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20020377",
+      "sl": 9
+    },
+    {
+      "label": "şohet",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2777958",
+      "sl": 9
+    },
+    {
+      "label": "aktar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3133901",
+      "sl": 9
+    },
+    {
+      "label": "Intendant",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3153026",
+      "sl": 9
+    },
+    {
+      "label": "Kardiyolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3264451",
+      "sl": 9
+    },
+    {
+      "label": "ortodontist",
+      "aliases": [
+        "ortodont"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3842067",
+      "sl": 9
+    },
+    {
+      "label": "Bakicilik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q437470",
+      "sl": 9
+    },
+    {
+      "label": "sesen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4448440",
+      "sl": 9
+    },
+    {
+      "label": "Romatolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5997943",
+      "sl": 9
+    },
+    {
+      "label": "veri giriş operatörü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q918751",
+      "sl": 9
+    },
+    {
+      "label": "Motokurye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1049637",
+      "sl": 8
+    },
+    {
+      "label": "jonglör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10540773",
+      "sl": 8
+    },
+    {
+      "label": "hatırat",
+      "aliases": [
+        "otobiyografi türü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q11774156",
+      "sl": 8
+    },
+    {
+      "label": "Sismolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12051314",
+      "sl": 8
+    },
+    {
+      "label": "Ramazan davulcusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12242876",
+      "sl": 8
+    },
+    {
+      "label": "Fullo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1310622",
+      "sl": 8
+    },
+    {
+      "label": "artistik buz patencisi",
+      "aliases": [
+        "artistik patinajcı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q13219587",
+      "sl": 8
+    },
+    {
+      "label": "profesyonel güreşçi",
+      "aliases": [
+        "güreşçi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q13474373",
+      "sl": 8
+    },
+    {
+      "label": "voleybolcu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15117302",
+      "sl": 8
+    },
+    {
+      "label": "bilimi halka sevdiren",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15143191",
+      "sl": 8
+    },
+    {
+      "label": "Saatçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q157798",
+      "sl": 8
+    },
+    {
+      "label": "asurolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19361459",
+      "sl": 8
+    },
+    {
+      "label": "Beatmaker",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19826506",
+      "sl": 8
+    },
+    {
+      "label": "iç mimar",
+      "aliases": [
+        "iç dekoratör",
+        "iç tasarımcı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2133309",
+      "sl": 8
+    },
+    {
+      "label": "satranç hakemi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2229544",
+      "sl": 8
+    },
+    {
+      "label": "mikolojist",
+      "aliases": [
+        "mantar bilimcisi",
+        "mantar biyoloğu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2487799",
+      "sl": 8
+    },
+    {
+      "label": "hanende",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2493398",
+      "sl": 8
+    },
+    {
+      "label": "müzayedeci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2743689",
+      "sl": 8
+    },
+    {
+      "label": "Ticari astronot",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2868586",
+      "sl": 8
+    },
+    {
+      "label": "amigo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q28971125",
+      "sl": 8
+    },
+    {
+      "label": "avrokrat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3060597",
+      "sl": 8
+    },
+    {
+      "label": "bahçıvan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3140857",
+      "sl": 8
+    },
+    {
+      "label": "Faktör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q323336",
+      "sl": 8
+    },
+    {
+      "label": "Moda tasarımı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3237618",
+      "sl": 8
+    },
+    {
+      "label": "pizzaiolo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3389507",
+      "sl": 8
+    },
+    {
+      "label": "Reader",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3445082",
+      "sl": 8
+    },
+    {
+      "label": "Diler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3704253",
+      "sl": 8
+    },
+    {
+      "label": "Bilgisayar tamircisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5157573",
+      "sl": 8
+    },
+    {
+      "label": "sığır çobanı",
+      "aliases": [
+        "sığır güden kişi",
+        "sığır yetiştiren kimse"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5179781",
+      "sl": 8
+    },
+    {
+      "label": "kolluk görevlisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6503343",
+      "sl": 8
+    },
+    {
+      "label": "afişçiler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q739437",
+      "sl": 8
+    },
+    {
+      "label": "müzehhip",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q998628",
+      "sl": 8
+    },
+    {
+      "label": "Kişisel asistan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1096316",
+      "sl": 7
+    },
+    {
+      "label": "endüstri tasarımcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11287574",
+      "sl": 7
+    },
+    {
+      "label": "spor yazarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11313148",
+      "sl": 7
+    },
+    {
+      "label": "jeodezist",
+      "aliases": [
+        "yerölçümcü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q116994205",
+      "sl": 7
+    },
+    {
+      "label": "orman işçisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12335817",
+      "sl": 7
+    },
+    {
+      "label": "hentbolcu",
+      "aliases": [
+        "eltopçu",
+        "hendbolcu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q12840545",
+      "sl": 7
+    },
+    {
+      "label": "kefaletçi",
+      "aliases": [
+        "kefaletnameci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1428011",
+      "sl": 7
+    },
+    {
+      "label": "sosyal bilimci",
+      "aliases": [
+        "sosyal bilim adamı",
+        "sosyal bilim insanı",
+        "toplum bilimci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15319501",
+      "sl": 7
+    },
+    {
+      "label": "moleküler biyolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15839206",
+      "sl": 7
+    },
+    {
+      "label": "dalgıç",
+      "aliases": [
+        "balık adam",
+        "dalıcı",
+        "dalış yapan kimse"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q16004431",
+      "sl": 7
+    },
+    {
+      "label": "onkolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16062369",
+      "sl": 7
+    },
+    {
+      "label": "araknolog",
+      "aliases": [
+        "örümcek bilimci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q17344952",
+      "sl": 7
+    },
+    {
+      "label": "atıcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17486376",
+      "sl": 7
+    },
+    {
+      "label": "ravi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17638669",
+      "sl": 7
+    },
+    {
+      "label": "program yapımcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2548714",
+      "sl": 7
+    },
+    {
+      "label": "Bölüm şefi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2962026",
+      "sl": 7
+    },
+    {
+      "label": "ses tasarımcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3024424",
+      "sl": 7
+    },
+    {
+      "label": "kaligraf",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3303330",
+      "sl": 7
+    },
+    {
+      "label": "vatman",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3566741",
+      "sl": 7
+    },
+    {
+      "label": "su bilimcisi",
+      "aliases": [
+        "hidrolog",
+        "hidrolojist",
+        "su bilimci",
+        "su bilimleri uzmanı",
+        "subilimci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3644587",
+      "sl": 7
+    },
+    {
+      "label": "Traiteur",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q377117",
+      "sl": 7
+    },
+    {
+      "label": "Uçuş öğretmeni",
+      "aliases": [
+        "Uçuş hocası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q379318",
+      "sl": 7
+    },
+    {
+      "label": "Havacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q408832",
+      "sl": 7
+    },
+    {
+      "label": "ikonograf",
+      "aliases": [
+        "ikon ressamı",
+        "ikona ressamı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4199058",
+      "sl": 7
+    },
+    {
+      "label": "aikidoka",
+      "aliases": [
+        "aikidōka"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4696968",
+      "sl": 7
+    },
+    {
+      "label": "Bendahara",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4887021",
+      "sl": 7
+    },
+    {
+      "label": "Komi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5001288",
+      "sl": 7
+    },
+    {
+      "label": "İlişki koçluğu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5227670",
+      "sl": 7
+    },
+    {
+      "label": "etikçi",
+      "aliases": [
+        "etisist"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5403434",
+      "sl": 7
+    },
+    {
+      "label": "benzinci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6048071",
+      "sl": 7
+    },
+    {
+      "label": "müneccimbaşı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6950556",
+      "sl": 7
+    },
+    {
+      "label": "İzleme",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7438308",
+      "sl": 7
+    },
+    {
+      "label": "yer bilimci",
+      "aliases": [
+        "dünya bilimci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q11424604",
+      "sl": 6
+    },
+    {
+      "label": "Belgeselci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1235146",
+      "sl": 6
+    },
+    {
+      "label": "artistik jimnastikçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q13381572",
+      "sl": 6
+    },
+    {
+      "label": "çekiç atıcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q13856320",
+      "sl": 6
+    },
+    {
+      "label": "Kabare sanatçısı",
+      "aliases": [
+        "Kabare performansçısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15214752",
+      "sl": 6
+    },
+    {
+      "label": "kurgu olmayan eser yazarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15980158",
+      "sl": 6
+    },
+    {
+      "label": "Müteahhit",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15982656",
+      "sl": 6
+    },
+    {
+      "label": "çevre bilimci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16529590",
+      "sl": 6
+    },
+    {
+      "label": "etolojist",
+      "aliases": [
+        "davranışsal çevrebilimci",
+        "etholojist",
+        "etolog"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q16831721",
+      "sl": 6
+    },
+    {
+      "label": "bilimkurgu yazarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q18844224",
+      "sl": 6
+    },
+    {
+      "label": "Eğitim teknoloğu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1940036",
+      "sl": 6
+    },
+    {
+      "label": "kalp cerrahı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19842026",
+      "sl": 6
+    },
+    {
+      "label": "UNICEF İyi Niyet Elçisi",
+      "aliases": [
+        "İyi Niyet Elçisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19969187",
+      "sl": 6
+    },
+    {
+      "label": "mücevher tasarımcısı",
+      "aliases": [
+        "takı üreticisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2519376",
+      "sl": 6
+    },
+    {
+      "label": "veri uzmanı",
+      "aliases": [
+        "veri bilimcisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q29169143",
+      "sl": 6
+    },
+    {
+      "label": "islami çalışmalar bilim insanı",
+      "aliases": [
+        "İslami araştırmalar uzmanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3155377",
+      "sl": 6
+    },
+    {
+      "label": "işçi",
+      "aliases": [
+        "el işçisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q33394058",
+      "sl": 6
+    },
+    {
+      "label": "seyahat yazarı",
+      "aliases": [
+        "gezi yazarı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3579035",
+      "sl": 6
+    },
+    {
+      "label": "kısa mesafe koşucu",
+      "aliases": [
+        "kısa mesafe koşucusu",
+        "koşucu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4009406",
+      "sl": 6
+    },
+    {
+      "label": "Kholmogory kemik oymacılığı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4499208",
+      "sl": 6
+    },
+    {
+      "label": "Manasçı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4811136",
+      "sl": 6
+    },
+    {
+      "label": "Toplum Çevirmenliği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5154973",
+      "sl": 6
+    },
+    {
+      "label": "İletişim yöneticisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5280566",
+      "sl": 6
+    },
+    {
+      "label": "spor direktörü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q838476",
+      "sl": 6
+    },
+    {
+      "label": "bilgisayar mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10272926",
+      "sl": 5
+    },
+    {
+      "label": "kickboksçu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11296761",
+      "sl": 5
+    },
+    {
+      "label": "askeri komutan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11545923",
+      "sl": 5
+    },
+    {
+      "label": "belgesel yapımcısı",
+      "aliases": [
+        "belgesel film yapımcısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q11814411",
+      "sl": 5
+    },
+    {
+      "label": "orta mesafe koşucusu",
+      "aliases": [
+        "orta mesafe atleti"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q13381753",
+      "sl": 5
+    },
+    {
+      "label": "yüksek atlamacı",
+      "aliases": [
+        "yüksek atlama sporcusu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q13382122",
+      "sl": 5
+    },
+    {
+      "label": "ragbi birliği oyuncusu",
+      "aliases": [
+        "rugby oyuncusu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q14089670",
+      "sl": 5
+    },
+    {
+      "label": "Olay Subayı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1481090",
+      "sl": 5
+    },
+    {
+      "label": "sözlükbilimci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16314361",
+      "sl": 5
+    },
+    {
+      "label": "bilim felsefecisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16389557",
+      "sl": 5
+    },
+    {
+      "label": "karsinolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16868721",
+      "sl": 5
+    },
+    {
+      "label": "limnolojist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17269204",
+      "sl": 5
+    },
+    {
+      "label": "ufolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q18921227",
+      "sl": 5
+    },
+    {
+      "label": "teorisyen",
+      "aliases": [
+        "kuramcı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q18931911",
+      "sl": 5
+    },
+    {
+      "label": "çalgı yapımcısı",
+      "aliases": [
+        "lutiye",
+        "müzik aleti yapımcısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1955150",
+      "sl": 5
+    },
+    {
+      "label": "koordinatör",
+      "aliases": [
+        "eş güdümcü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q20481199",
+      "sl": 5
+    },
+    {
+      "label": "enstrüman üreticisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2341443",
+      "sl": 5
+    },
+    {
+      "label": "uyuşturucu satıcısı",
+      "aliases": [
+        "torbacı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3020602",
+      "sl": 5
+    },
+    {
+      "label": "Bilgi mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3141282",
+      "sl": 5
+    },
+    {
+      "label": "Öğretim üyesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3151032",
+      "sl": 5
+    },
+    {
+      "label": "renk analiz uzmanı",
+      "aliases": [
+        "renk analisti"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3276037",
+      "sl": 5
+    },
+    {
+      "label": "Dış denetçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3344190",
+      "sl": 5
+    },
+    {
+      "label": "yat yarışçısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q476246",
+      "sl": 5
+    },
+    {
+      "label": "teknoloji uzmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5157565",
+      "sl": 5
+    },
+    {
+      "label": "lise öğretmeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5758653",
+      "sl": 5
+    },
+    {
+      "label": "adli yetkili",
+      "aliases": [
+        "adli görevli",
+        "yargı görevlisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6302990",
+      "sl": 5
+    },
+    {
+      "label": "Yaşam tarzı koçluğu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6545506",
+      "sl": 5
+    },
+    {
+      "label": "Özel sekreter",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7246152",
+      "sl": 5
+    },
+    {
+      "label": "balon pilotu",
+      "aliases": [
+        "baloncu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q728425",
+      "sl": 5
+    },
+    {
+      "label": "Kira",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q76244949",
+      "sl": 5
+    },
+    {
+      "label": "Veteriner tıpta uzmanlık",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7923730",
+      "sl": 5
+    },
+    {
+      "label": "klinik hemşire uzmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q924581",
+      "sl": 5
+    },
+    {
+      "label": "kumarbaz",
+      "aliases": [
+        "profesyonel kumarbaz"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q9286830",
+      "sl": 5
+    },
+    {
+      "label": "hidrograf",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10295465",
+      "sl": 4
+    },
+    {
+      "label": "reklamcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10355417",
+      "sl": 4
+    },
+    {
+      "label": "araba tasarımcısı",
+      "aliases": [
+        "otomotiv tasarımcısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q11295636",
+      "sl": 4
+    },
+    {
+      "label": "mobilya tasarımcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11455387",
+      "sl": 4
+    },
+    {
+      "label": "karma dövüş sanatçısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11607585",
+      "sl": 4
+    },
+    {
+      "label": "hukukçu şair",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1209498",
+      "sl": 4
+    },
+    {
+      "label": "Kelamcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12270170",
+      "sl": 4
+    },
+    {
+      "label": "badminton oyuncusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q13141064",
+      "sl": 4
+    },
+    {
+      "label": "Türkolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q13210922",
+      "sl": 4
+    },
+    {
+      "label": "uzun atlamacı",
+      "aliases": [
+        "uzun atlama sporcusu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q13381428",
+      "sl": 4
+    },
+    {
+      "label": "tekvandocu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q13382533",
+      "sl": 4
+    },
+    {
+      "label": "organizatör",
+      "aliases": [
+        "etkinlik yapımcısı",
+        "kongre organizatörü",
+        "olay planlayıcısı",
+        "parti planlayıcısı",
+        "planlayıcı",
+        "sergi organizatörü",
+        "toplantı organizatörü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1419997",
+      "sl": 4
+    },
+    {
+      "label": "sanat eğitimcisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15977927",
+      "sl": 4
+    },
+    {
+      "label": "vücut geliştirmeci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15982795",
+      "sl": 4
+    },
+    {
+      "label": "etimolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16312408",
+      "sl": 4
+    },
+    {
+      "label": "kinesiyolojist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16521237",
+      "sl": 4
+    },
+    {
+      "label": "plaj voleybolu oyuncusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17361156",
+      "sl": 4
+    },
+    {
+      "label": "Amerikan futbolu oyuncusu",
+      "aliases": [
+        "Amerikalı futbolcu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19204627",
+      "sl": 4
+    },
+    {
+      "label": "Marksoloji",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19828330",
+      "sl": 4
+    },
+    {
+      "label": "ilahiyat uzmanı",
+      "aliases": [
+        "din alimi",
+        "din bilgini"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19829980",
+      "sl": 4
+    },
+    {
+      "label": "satranç antrenörü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2106721",
+      "sl": 4
+    },
+    {
+      "label": "güçlü kadın",
+      "aliases": [
+        "kuvvetli kadın"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q252628",
+      "sl": 4
+    },
+    {
+      "label": "iletişim uzmanı",
+      "aliases": [
+        "iletişim bilimcisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q26759595",
+      "sl": 4
+    },
+    {
+      "label": "motosiklet yarışçısı",
+      "aliases": [
+        "motosiklet yarışı sürücüsü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3014296",
+      "sl": 4
+    },
+    {
+      "label": "fabl yazarı",
+      "aliases": [
+        "fablcı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3064032",
+      "sl": 4
+    },
+    {
+      "label": "Barback",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3214103",
+      "sl": 4
+    },
+    {
+      "label": "Orta ofis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3312628",
+      "sl": 4
+    },
+    {
+      "label": "Britanya'daki halk şifacıları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3400935",
+      "sl": 4
+    },
+    {
+      "label": "robot bilimci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3437279",
+      "sl": 4
+    },
+    {
+      "label": "aforist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3606216",
+      "sl": 4
+    },
+    {
+      "label": "bilim yazarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3745071",
+      "sl": 4
+    },
+    {
+      "label": "tanzim teşhir elemanı",
+      "aliases": [
+        "tanzim teşhir personeli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4291213",
+      "sl": 4
+    },
+    {
+      "label": "Yahudi alimi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5121550",
+      "sl": 4
+    },
+    {
+      "label": "katip",
+      "aliases": [
+        "baş katip",
+        "meclis genel sekreteri"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5131856",
+      "sl": 4
+    },
+    {
+      "label": "müşteri mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5196452",
+      "sl": 4
+    },
+    {
+      "label": "Lehçe Koçu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5270498",
+      "sl": 4
+    },
+    {
+      "label": "elektronik mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q56312763",
+      "sl": 4
+    },
+    {
+      "label": "Veteriner eczacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7923728",
+      "sl": 4
+    },
+    {
+      "label": "dedikodu köşe yazarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10986570",
+      "sl": 3
+    },
+    {
+      "label": "rakugoka",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11620676",
+      "sl": 3
+    },
+    {
+      "label": "osteopat",
+      "aliases": [
+        "çıkıkçı",
+        "kırık çıkıkçı",
+        "kırıkçı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q11885948",
+      "sl": 3
+    },
+    {
+      "label": "grafolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12405001",
+      "sl": 3
+    },
+    {
+      "label": "kozmonot",
+      "aliases": [
+        "fezagir"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q12634815",
+      "sl": 3
+    },
+    {
+      "label": "askeri kuramcı",
+      "aliases": [
+        "askeri teorist",
+        "askeri teorisyen"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q12806039",
+      "sl": 3
+    },
+    {
+      "label": "edebiyat kuramcısı",
+      "aliases": [
+        "edebiyat teorisyeni",
+        "yazın teorikçisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15962340",
+      "sl": 3
+    },
+    {
+      "label": "modern pentatloncu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15972912",
+      "sl": 3
+    },
+    {
+      "label": "toplumdilbilimist",
+      "aliases": [
+        "sosyodilbilimist",
+        "sosyolinguist"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15976717",
+      "sl": 3
+    },
+    {
+      "label": "Klasik Arkeolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15983985",
+      "sl": 3
+    },
+    {
+      "label": "antolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16360440",
+      "sl": 3
+    },
+    {
+      "label": "siyaset felsefecisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q18930007",
+      "sl": 3
+    },
+    {
+      "label": "taksonomist",
+      "aliases": [
+        "taksonomi uzmanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1907198",
+      "sl": 3
+    },
+    {
+      "label": "medikal teknolojisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1916639",
+      "sl": 3
+    },
+    {
+      "label": "Kanadalı futbol oyuncusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19841381",
+      "sl": 3
+    },
+    {
+      "label": "florbol oyuncusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q23868946",
+      "sl": 3
+    },
+    {
+      "label": "sanat yönetmeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q24204895",
+      "sl": 3
+    },
+    {
+      "label": "yoga öğretmeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2600526",
+      "sl": 3
+    },
+    {
+      "label": "spor yöneticisi",
+      "aliases": [
+        "spor lideri",
+        "spor menajeri"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q26481809",
+      "sl": 3
+    },
+    {
+      "label": "kayıkçı",
+      "aliases": [
+        "feribotçu",
+        "tekne operatörü",
+        "tekne ustası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2891167",
+      "sl": 3
+    },
+    {
+      "label": "reklam yönetmeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3029403",
+      "sl": 3
+    },
+    {
+      "label": "hiperpoliglot",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3144189",
+      "sl": 3
+    },
+    {
+      "label": "bölge başyargıcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3438766",
+      "sl": 3
+    },
+    {
+      "label": "Oyuncu koçluğu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4676869",
+      "sl": 3
+    },
+    {
+      "label": "Temizlikçi kadın",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5086996",
+      "sl": 3
+    },
+    {
+      "label": "Diener",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5274945",
+      "sl": 3
+    },
+    {
+      "label": "serbest gazeteci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5394545",
+      "sl": 3
+    },
+    {
+      "label": "el manken",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5647167",
+      "sl": 3
+    },
+    {
+      "label": "medya okutmanı",
+      "aliases": [
+        "medya akademisyeni"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6386271",
+      "sl": 3
+    },
+    {
+      "label": "hattat",
+      "aliases": [
+        "hat sanatçısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6666878",
+      "sl": 3
+    },
+    {
+      "label": "Video editörü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7927905",
+      "sl": 3
+    },
+    {
+      "label": "Lüterci pastör",
+      "aliases": [
+        "Lüterci rahip",
+        "Lüteriyen pastör",
+        "Luteryen papaz",
+        "Luteryen rahip"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q96236305",
+      "sl": 3
+    },
+    {
+      "label": "uygulamalı matematikçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q102038373",
+      "sl": 2
+    },
+    {
+      "label": "askerî bilim insanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q104176943",
+      "sl": 2
+    },
+    {
+      "label": "toponimist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11424130",
+      "sl": 2
+    },
+    {
+      "label": "üniversite kütüphanecisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12008505",
+      "sl": 2
+    },
+    {
+      "label": "dökümcü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12031226",
+      "sl": 2
+    },
+    {
+      "label": "perakendeci",
+      "aliases": [
+        "perakende çalışanı",
+        "perakende işçisi",
+        "perakende satış elemanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q12049274",
+      "sl": 2
+    },
+    {
+      "label": "Avustralya futbolcusu",
+      "aliases": [
+        "Avustralya kurallarındaki futbolcu",
+        "Avustralyalı futbolcu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q13414980",
+      "sl": 2
+    },
+    {
+      "label": "üç adım atlamacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q13848274",
+      "sl": 2
+    },
+    {
+      "label": "Aramiyatçı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q141526872",
+      "sl": 2
+    },
+    {
+      "label": "ragbi ligi oyuncusu",
+      "aliases": [
+        "ragbi ligi futbolcusu",
+        "rugby ligi futbolcusu",
+        "rugby ligi oyuncusu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q14373094",
+      "sl": 2
+    },
+    {
+      "label": "Veledrom bisikletçisi",
+      "aliases": [
+        "pist bisikletçisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15117395",
+      "sl": 2
+    },
+    {
+      "label": "sistem mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1572123",
+      "sl": 2
+    },
+    {
+      "label": "yapay zeka araştırmacısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15976092",
+      "sl": 2
+    },
+    {
+      "label": "adbilimci",
+      "aliases": [
+        "özel ad bilimci",
+        "özel adbilimci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15976327",
+      "sl": 2
+    },
+    {
+      "label": "medya uzmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15980804",
+      "sl": 2
+    },
+    {
+      "label": "spor görevlisi",
+      "aliases": [
+        "spor memuru",
+        "spor yetkilisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15986539",
+      "sl": 2
+    },
+    {
+      "label": "beşeri bilimler uzmanı",
+      "aliases": [
+        "beşeri bilimci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q16727193",
+      "sl": 2
+    },
+    {
+      "label": "snooker oyuncusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17165321",
+      "sl": 2
+    },
+    {
+      "label": "atmosfer bilim insanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17276189",
+      "sl": 2
+    },
+    {
+      "label": "koloni yöneticisi",
+      "aliases": [
+        "koloni memuru"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q17765219",
+      "sl": 2
+    },
+    {
+      "label": "cam ressamı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q18431816",
+      "sl": 2
+    },
+    {
+      "label": "biyomedikal mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19902880",
+      "sl": 2
+    },
+    {
+      "label": "övgü yazarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20825763",
+      "sl": 2
+    },
+    {
+      "label": "orman bilimci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21244999",
+      "sl": 2
+    },
+    {
+      "label": "malzeme bilimci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21329070",
+      "sl": 2
+    },
+    {
+      "label": "kantitatif analist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2565440",
+      "sl": 2
+    },
+    {
+      "label": "miriapodolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q27924982",
+      "sl": 2
+    },
+    {
+      "label": "matematik öğretmeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q29182003",
+      "sl": 2
+    },
+    {
+      "label": "voleybol hakemi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3621345",
+      "sl": 2
+    },
+    {
+      "label": "idari mahkeme yargıcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4683585",
+      "sl": 2
+    },
+    {
+      "label": "İnternet girişimcisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q52228055",
+      "sl": 2
+    },
+    {
+      "label": "Eyüp oyuncakçılığı",
+      "aliases": [
+        "Eyüpsultan oyuncakçılığı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6068080",
+      "sl": 2
+    },
+    {
+      "label": "film ya da televizyon yönetmeni",
+      "aliases": [
+        "film yönetmeni",
+        "TV yönetmeni"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6102247",
+      "sl": 2
+    },
+    {
+      "label": "uzman jandarma",
+      "aliases": [
+        "uzman jandarma adayı",
+        "uzman jandarma okulu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6103713",
+      "sl": 2
+    },
+    {
+      "label": "Lâik okuyucu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6505427",
+      "sl": 2
+    },
+    {
+      "label": "landinspektør",
+      "aliases": [
+        "cand.geom."
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q66499193",
+      "sl": 2
+    },
+    {
+      "label": "Baş harmancı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6785128",
+      "sl": 2
+    },
+    {
+      "label": "yeni medya sanatçısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7016454",
+      "sl": 2
+    },
+    {
+      "label": "mikroskopi uzmanı",
+      "aliases": [
+        "mikroskop uzmanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q71102034",
+      "sl": 2
+    },
+    {
+      "label": "Yeraltı mühendisliği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7632178",
+      "sl": 2
+    },
+    {
+      "label": "Veri analisti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q77293133",
+      "sl": 2
+    },
+    {
+      "label": "işçi",
+      "aliases": [
+        "çalışan",
+        "fabrika işçisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q87285943",
+      "sl": 2
+    },
+    {
+      "label": "satranç tarihçisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q88108742",
+      "sl": 2
+    },
+    {
+      "label": "Şekspir filozofları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q98637226",
+      "sl": 2
+    },
+    {
+      "label": "sigorta uzmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1000156",
+      "sl": 1
+    },
+    {
+      "label": "jōrurikatari",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q100951393",
+      "sl": 1
+    },
+    {
+      "label": "yazma öğretmeni",
+      "aliases": [
+        "yazma eğitmeni"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q104248032",
+      "sl": 1
+    },
+    {
+      "label": "veri mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q104659813",
+      "sl": 1
+    },
+    {
+      "label": "radyo DJ'i",
+      "aliases": [
+        "diskjockey"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q10730252",
+      "sl": 1
+    },
+    {
+      "label": "astronot",
+      "aliases": [
+        "uçurcu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q110209908",
+      "sl": 1
+    },
+    {
+      "label": "kanetataki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11649873",
+      "sl": 1
+    },
+    {
+      "label": "körük yapımı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11779598",
+      "sl": 1
+    },
+    {
+      "label": "tabellio",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11950752",
+      "sl": 1
+    },
+    {
+      "label": "gelişim psikoloğu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q122658333",
+      "sl": 1
+    },
+    {
+      "label": "azeb",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12785336",
+      "sl": 1
+    },
+    {
+      "label": "branş öğretmeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1391411",
+      "sl": 1
+    },
+    {
+      "label": "Laik kişi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15407654",
+      "sl": 1
+    },
+    {
+      "label": "İkameci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15543424",
+      "sl": 1
+    },
+    {
+      "label": "çocuk nöroloğu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15642866",
+      "sl": 1
+    },
+    {
+      "label": "satranç teorisyeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15958307",
+      "sl": 1
+    },
+    {
+      "label": "ansiklopedist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16314501",
+      "sl": 1
+    },
+    {
+      "label": "deniz mühendisi",
+      "aliases": [
+        "gemi inşaat mühendisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1644847",
+      "sl": 1
+    },
+    {
+      "label": "buz dansçısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17361147",
+      "sl": 1
+    },
+    {
+      "label": "modern zaman tarihçisi",
+      "aliases": [
+        "modern tarihçi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q17489339",
+      "sl": 1
+    },
+    {
+      "label": "kısa mesafeli sürat patencisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q18200514",
+      "sl": 1
+    },
+    {
+      "label": "Divan şairi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20474860",
+      "sl": 1
+    },
+    {
+      "label": "bilardo oyuncusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20540007",
+      "sl": 1
+    },
+    {
+      "label": "kōdanshi",
+      "aliases": [
+        "kodanshi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q20895235",
+      "sl": 1
+    },
+    {
+      "label": "kürek koçu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21121588",
+      "sl": 1
+    },
+    {
+      "label": "mali yönetici",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2217507",
+      "sl": 1
+    },
+    {
+      "label": "yarıcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q23045969",
+      "sl": 1
+    },
+    {
+      "label": "powerlifting sporcusu",
+      "aliases": [
+        "güç kaldırışçısı",
+        "güç kaldırma sporcusu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q23845879",
+      "sl": 1
+    },
+    {
+      "label": "mikropaleontolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25123845",
+      "sl": 1
+    },
+    {
+      "label": "fiziki coğrafyacı",
+      "aliases": [
+        "fiziksel coğrafyacı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2560911",
+      "sl": 1
+    },
+    {
+      "label": "organizasyon lideri",
+      "aliases": [
+        "organizasyon yöneticisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q25713832",
+      "sl": 1
+    },
+    {
+      "label": "sağlık yöneticisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q26701778",
+      "sl": 1
+    },
+    {
+      "label": "derleyici",
+      "aliases": [
+        "derleyen"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q29514511",
+      "sl": 1
+    },
+    {
+      "label": "banka müdürü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q32947888",
+      "sl": 1
+    },
+    {
+      "label": "Zabıta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3394208",
+      "sl": 1
+    },
+    {
+      "label": "iş teorisyeni",
+      "aliases": [
+        "işletme kuramcısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q48072011",
+      "sl": 1
+    },
+    {
+      "label": "atletizm direktörü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4813766",
+      "sl": 1
+    },
+    {
+      "label": "demonolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q48558140",
+      "sl": 1
+    },
+    {
+      "label": "betoncu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5159067",
+      "sl": 1
+    },
+    {
+      "label": "Evlilik danışmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6001194",
+      "sl": 1
+    },
+    {
+      "label": "Mülki İdare Amiri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6001801",
+      "sl": 1
+    },
+    {
+      "label": "ulak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6005042",
+      "sl": 1
+    },
+    {
+      "label": "beldar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6016124",
+      "sl": 1
+    },
+    {
+      "label": "Kassam",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6017261",
+      "sl": 1
+    },
+    {
+      "label": "Makastar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6031950",
+      "sl": 1
+    },
+    {
+      "label": "Enerji mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7604342",
+      "sl": 1
+    },
+    {
+      "label": "Cam Temizleyici",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q91536381",
+      "sl": 1
+    },
+    {
+      "label": "bibliyoterapist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9170932",
+      "sl": 1
+    },
+    {
+      "label": "Protestan ilahiyatçı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q98833883",
+      "sl": 1
+    },
+    {
+      "label": "tereyağı makinesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q100166223",
+      "sl": 0
+    },
+    {
+      "label": "uygulamalı bilim insanı",
+      "aliases": [
+        "uygulamalı bilim adamı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q102323692",
+      "sl": 0
+    },
+    {
+      "label": "belediye arşivcisi",
+      "aliases": [
+        "arşiv memuru",
+        "arşiv sorumlusu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q102415474",
+      "sl": 0
+    },
+    {
+      "label": "satıcı",
+      "aliases": [
+        "tüccar"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q104099828",
+      "sl": 0
+    },
+    {
+      "label": "yaşam bilimci",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q104188750",
+      "sl": 0
+    },
+    {
+      "label": "akışkan dinamikçisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q104626036",
+      "sl": 0
+    },
+    {
+      "label": "Sosyal Medya Uzmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q105105508",
+      "sl": 0
+    },
+    {
+      "label": "araştırmacı bilim insanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q105574528",
+      "sl": 0
+    },
+    {
+      "label": "yazılım araştırma mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q106268090",
+      "sl": 0
+    },
+    {
+      "label": "nöroetolojist",
+      "aliases": [
+        "nöroetholojist"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q106530398",
+      "sl": 0
+    },
+    {
+      "label": "gazetecilik öğretmeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q106663866",
+      "sl": 0
+    },
+    {
+      "label": "Raf İstifleme İşlerinde Nitelik Gerektirmeyen İşlerde Çalışanlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q108290774",
+      "sl": 0
+    },
+    {
+      "label": "teknoloji gazetecisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q110857376",
+      "sl": 0
+    },
+    {
+      "label": "muhasebe akademisyeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q111724657",
+      "sl": 0
+    },
+    {
+      "label": "Diez Kontu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q112246349",
+      "sl": 0
+    },
+    {
+      "label": "çevre sağlığı bilimcisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q113827227",
+      "sl": 0
+    },
+    {
+      "label": "görsel iletişim tasarımcısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q113987490",
+      "sl": 0
+    },
+    {
+      "label": "Hırvat dili ve edebiyatı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114342310",
+      "sl": 0
+    },
+    {
+      "label": "xiangqi oyuncusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q117134067",
+      "sl": 0
+    },
+    {
+      "label": "sahaf",
+      "aliases": [
+        "sahhaf"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q119710390",
+      "sl": 0
+    },
+    {
+      "label": "müceddid",
+      "aliases": [
+        "müceddit"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q119982309",
+      "sl": 0
+    },
+    {
+      "label": "metaleksikograf",
+      "aliases": [
+        "meta sözlükçü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q120328703",
+      "sl": 0
+    },
+    {
+      "label": "condirettore",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q120552720",
+      "sl": 0
+    },
+    {
+      "label": "toprak koruma uzmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q122732718",
+      "sl": 0
+    },
+    {
+      "label": "çevresel epidemiyolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q122751836",
+      "sl": 0
+    },
+    {
+      "label": "malzeme fizikçisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q122820165",
+      "sl": 0
+    },
+    {
+      "label": "Master Model Builder",
+      "aliases": [
+        "Lego MMB",
+        "MMB",
+        "Model Yapım Uzmanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q123222279",
+      "sl": 0
+    },
+    {
+      "label": "hukuk psikoloğu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q124516507",
+      "sl": 0
+    },
+    {
+      "label": "paleornitolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q126898493",
+      "sl": 0
+    },
+    {
+      "label": "mimarbaşı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q130685555",
+      "sl": 0
+    },
+    {
+      "label": "Kürdolog",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131426127",
+      "sl": 0
+    },
+    {
+      "label": "bazdar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q135512183",
+      "sl": 0
+    },
+    {
+      "label": "çeribaşı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q136098641",
+      "sl": 0
+    },
+    {
+      "label": "cuma vaizliği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q136130068",
+      "sl": 0
+    },
+    {
+      "label": "reisülkurra",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q136353913",
+      "sl": 0
+    },
+    {
+      "label": "röntgen teknisyeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q141142906",
+      "sl": 0
+    },
+    {
+      "label": "Genel Yayın Yönetmeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q142086552",
+      "sl": 0
+    },
+    {
+      "label": "cyclo-cross bisikletçi",
+      "aliases": [
+        "siklo-çapraz bisikletçi",
+        "siklokros bisikletçi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15117415",
+      "sl": 0
+    },
+    {
+      "label": "uzay bilimci",
+      "aliases": [
+        "uzay bilimcisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15143181",
+      "sl": 0
+    },
+    {
+      "label": "tıbbi genetikçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16404706",
+      "sl": 0
+    },
+    {
+      "label": "disiplinlerarası bilimci",
+      "aliases": [
+        "disiplinlerarası bilim insanı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q17136179",
+      "sl": 0
+    },
+    {
+      "label": "voleybol antrenörü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20730881",
+      "sl": 0
+    },
+    {
+      "label": "biyometrisyen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21550402",
+      "sl": 0
+    },
+    {
+      "label": "sambocu",
+      "aliases": [
+        "sambo savaşçısı",
+        "sambo sporcusu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q23927336",
+      "sl": 0
+    },
+    {
+      "label": "tavla oyuncusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q23929009",
+      "sl": 0
+    },
+    {
+      "label": "bisiklet takımı genel menajeri",
+      "aliases": [
+        "genel menajer"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q23935770",
+      "sl": 0
+    },
+    {
+      "label": "vergi müfettişi",
+      "aliases": [
+        "maliyeci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q24041571",
+      "sl": 0
+    },
+    {
+      "label": "Halı dokumacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q26387816",
+      "sl": 0
+    },
+    {
+      "label": "neyzen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q26831285",
+      "sl": 0
+    },
+    {
+      "label": "akrobatik jimnastik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q26831398",
+      "sl": 0
+    },
+    {
+      "label": "radyokimyacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q27114901",
+      "sl": 0
+    },
+    {
+      "label": "moda illüstratörü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q27943388",
+      "sl": 0
+    },
+    {
+      "label": "kullanıcı arabirimi tasarımcısı",
+      "aliases": [
+        "arayüz tasarımcısı",
+        "kullanıcı arayüzü mühendisi",
+        "UI tasarımcısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q29381289",
+      "sl": 0
+    },
+    {
+      "label": "falerist",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4287237",
+      "sl": 0
+    },
+    {
+      "label": "hafif teknolojiler mühendisi",
+      "aliases": [
+        "aydınlatma teknolojileri mühendisi",
+        "hafif sanayi mühendisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q47589150",
+      "sl": 0
+    },
+    {
+      "label": "felsefe öğretmeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q48930480",
+      "sl": 0
+    },
+    {
+      "label": "cünd",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q52770691",
+      "sl": 0
+    },
+    {
+      "label": "ekonomik coğrafyacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q56759261",
+      "sl": 0
+    },
+    {
+      "label": "bilişim uzmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q60462032",
+      "sl": 0
+    },
+    {
+      "label": "kuralcı gramerci",
+      "aliases": [
+        "dilbilimsel kuralcı",
+        "dilbilimsel normatif",
+        "normatif gramerci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q61963619",
+      "sl": 0
+    },
+    {
+      "label": "betimleyici gramerci",
+      "aliases": [
+        "dilsel betimleyici"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q61963675",
+      "sl": 0
+    },
+    {
+      "label": "müteahhit",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q63755054",
+      "sl": 0
+    },
+    {
+      "label": "kültürel coğrafyacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q63984414",
+      "sl": 0
+    },
+    {
+      "label": "dosya sorumlusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q64272823",
+      "sl": 0
+    },
+    {
+      "label": "güvenlik mühendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q65952601",
+      "sl": 0
+    },
+    {
+      "label": "akademik profesyonel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q66666685",
+      "sl": 0
+    },
+    {
+      "label": "tıbbi kimyager",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q71049973",
+      "sl": 0
+    },
+    {
+      "label": "spor direktörü",
+      "aliases": [
+        "kanal spor müdürü",
+        "tv spor müdürü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q7579842",
+      "sl": 0
+    },
+    {
+      "label": "meta veri kütüphanecisi",
+      "aliases": [
+        "metadatist"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q80490291",
+      "sl": 0
+    },
+    {
+      "label": "Süryaniyatçı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q88113832",
+      "sl": 0
+    },
+    {
+      "label": "atmosfer fizikçisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q91006792",
+      "sl": 0
+    },
+    {
+      "label": "Nassau-Siegen Kontu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q94651587",
+      "sl": 0
+    },
+    {
+      "label": "ekonomi sosyologu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q96945532",
+      "sl": 0
+    },
+    {
+      "label": "matematiksel istatistikçi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97016322",
+      "sl": 0
+    }
+  ]
+}

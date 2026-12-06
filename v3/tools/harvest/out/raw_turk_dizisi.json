@@ -1,0 +1,9871 @@
+{
+  "pool": "turk_dizisi",
+  "mode": "a",
+  "expect": null,
+  "target": 1200,
+  "source": [
+    "wikidata"
+  ],
+  "trimmed": 0,
+  "rows": [
+    {
+      "label": "Muhteşem Yüzyıl",
+      "aliases": [
+        "Magnificent Century"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q176615",
+      "sl": 55
+    },
+    {
+      "label": "Diriliş: Ertuğrul",
+      "aliases": [
+        "Ertuğrul",
+        "Diriliş"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q18338011",
+      "sl": 39
+    },
+    {
+      "label": "Kara Sevda",
+      "aliases": [
+        "Endless Love"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q21205134",
+      "sl": 33
+    },
+    {
+      "label": "Aşk-ı Memnu",
+      "aliases": [
+        "Aski memnun",
+        "Aşkı Memnu",
+        "Aşkımemnu"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q794784",
+      "sl": 33
+    },
+    {
+      "label": "Ezel",
+      "aliases": [
+        "Ezel Dizisi"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q840657",
+      "sl": 33
+    },
+    {
+      "label": "Medcezir",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q15220426",
+      "sl": 32
+    },
+    {
+      "label": "Muhteşem Yüzyıl Kösem",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q20472765",
+      "sl": 31
+    },
+    {
+      "label": "Kuruluş: Osman",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q64878719",
+      "sl": 31
+    },
+    {
+      "label": "Fatmagül'ün Suçu Ne?",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q996707",
+      "sl": 30
+    },
+    {
+      "label": "Binbir Gece",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q373610",
+      "sl": 29
+    },
+    {
+      "label": "Erkenci Kuş",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q59926748",
+      "sl": 28
+    },
+    {
+      "label": "Kara Para Aşk",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q18201645",
+      "sl": 24
+    },
+    {
+      "label": "Paramparça",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q19309513",
+      "sl": 23
+    },
+    {
+      "label": "Kuzey Güney",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q484842",
+      "sl": 23
+    },
+    {
+      "label": "Sen Çal Kapımı",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q97206030",
+      "sl": 23
+    },
+    {
+      "label": "Yalı Çapkını",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114689844",
+      "sl": 22
+    },
+    {
+      "label": "Kurtlar Vadisi",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q13407659",
+      "sl": 22
+    },
+    {
+      "label": "Elif",
+      "aliases": [
+        "Elif dizisi"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q19611103",
+      "sl": 22
+    },
+    {
+      "label": "Hercai",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q63005587",
+      "sl": 22
+    },
+    {
+      "label": "Çalıkuşu",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q15709921",
+      "sl": 21
+    },
+    {
+      "label": "Aşk ve Ceza",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q1266346",
+      "sl": 20
+    },
+    {
+      "label": "Aşk Laftan Anlamaz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25478260",
+      "sl": 20
+    },
+    {
+      "label": "Kurt Seyit ve Şura",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q16389306",
+      "sl": 19
+    },
+    {
+      "label": "Vatanım Sensin",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q27832214",
+      "sl": 19
+    },
+    {
+      "label": "Anne",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q28457677",
+      "sl": 19
+    },
+    {
+      "label": "İstanbullu Gelin",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q29169335",
+      "sl": 19
+    },
+    {
+      "label": "Çukur",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q45504593",
+      "sl": 19
+    },
+    {
+      "label": "Yasak Elma",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q50993123",
+      "sl": 19
+    },
+    {
+      "label": "Adını Feriha Koydum",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q59621",
+      "sl": 19
+    },
+    {
+      "label": "Dinozor Makineler",
+      "aliases": [
+        "Dinotrux"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q20856882",
+      "sl": 18
+    },
+    {
+      "label": "Sıla",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q2395140",
+      "sl": 18
+    },
+    {
+      "label": "İçerde",
+      "aliases": [
+        "İçerde dizisi"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q27184760",
+      "sl": 18
+    },
+    {
+      "label": "Kadın",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q53681847",
+      "sl": 18
+    },
+    {
+      "label": "Sefirin Kızı",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q79089380",
+      "sl": 18
+    },
+    {
+      "label": "Bay Yanlış",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q96677966",
+      "sl": 18
+    },
+    {
+      "label": "Yargı",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q107314167",
+      "sl": 17
+    },
+    {
+      "label": "Yaprak Dökümü",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q1247260",
+      "sl": 17
+    },
+    {
+      "label": "Karagül",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q12810246",
+      "sl": 17
+    },
+    {
+      "label": "Kiralık Aşk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20472611",
+      "sl": 17
+    },
+    {
+      "label": "Cesur ve Güzel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q27826646",
+      "sl": 17
+    },
+    {
+      "label": "Payitaht: Abdülhamid",
+      "aliases": [
+        "Payitaht Abdülhamid dizi",
+        "Payitaht Abdülhamid dizisi"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q28841110",
+      "sl": 17
+    },
+    {
+      "label": "Hakan: Muhafız",
+      "aliases": [
+        "The Protector"
+      ],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52201581",
+      "sl": 17
+    },
+    {
+      "label": "Zalim İstanbul",
+      "aliases": [
+        "Cruel İstanbul"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q65219666",
+      "sl": 17
+    },
+    {
+      "label": "Sadakatsiz",
+      "aliases": [
+        "İhanetçi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q100200874",
+      "sl": 16
+    },
+    {
+      "label": "Kardeşlerim",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q106421366",
+      "sl": 16
+    },
+    {
+      "label": "Gümüş",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q1262654",
+      "sl": 16
+    },
+    {
+      "label": "Kurtlar Vadisi Pusu",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q1542499",
+      "sl": 16
+    },
+    {
+      "label": "Kiraz Mevsimi",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q17456027",
+      "sl": 16
+    },
+    {
+      "label": "Güneşin Kızları",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q20473966",
+      "sl": 16
+    },
+    {
+      "label": "20 Dakika",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q2151506",
+      "sl": 16
+    },
+    {
+      "label": "O Hayat Benim",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q21888085",
+      "sl": 16
+    },
+    {
+      "label": "Fazilet Hanım ve Kızları",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q29582631",
+      "sl": 16
+    },
+    {
+      "label": "Meryem",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q38233975",
+      "sl": 16
+    },
+    {
+      "label": "Arka Sokaklar",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q3234619",
+      "sl": 15
+    },
+    {
+      "label": "Dolunay",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q37160898",
+      "sl": 15
+    },
+    {
+      "label": "Siyah Beyaz Aşk",
+      "aliases": [
+        "Price of Passion"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q45281070",
+      "sl": 15
+    },
+    {
+      "label": "Sen Anlat Karadeniz",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q51291066",
+      "sl": 15
+    },
+    {
+      "label": "Son",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q1276451",
+      "sl": 14
+    },
+    {
+      "label": "Kördüğüm",
+      "aliases": [
+        "Uttaran"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q2004375",
+      "sl": 14
+    },
+    {
+      "label": "Kırgın Çiçekler",
+      "aliases": [
+        "Kırgın Çiçekler 1"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q21526423",
+      "sl": 14
+    },
+    {
+      "label": "Karadayı",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q2739561",
+      "sl": 14
+    },
+    {
+      "label": "Bizim Hikaye",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q47010718",
+      "sl": 14
+    },
+    {
+      "label": "Elimi Bırakma",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q60339418",
+      "sl": 14
+    },
+    {
+      "label": "Mucize Doktor",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q68170225",
+      "sl": 14
+    },
+    {
+      "label": "İki Yabancı",
+      "aliases": [
+        "Saraswatichandra"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q7423292",
+      "sl": 14
+    },
+    {
+      "label": "Yemin",
+      "aliases": [
+        "Yemin dizi"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q8052158",
+      "sl": 14
+    },
+    {
+      "label": "İntikam",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q893000",
+      "sl": 14
+    },
+    {
+      "label": "Gönül Dağı",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q100930223",
+      "sl": 13
+    },
+    {
+      "label": "Aşk Mantık İntikam",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q107693427",
+      "sl": 13
+    },
+    {
+      "label": "Aile",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q116234238",
+      "sl": 13
+    },
+    {
+      "label": "Adım Farah",
+      "aliases": [
+        "Benim Adım Farah"
+      ],
+      "year": 2023,
+      "approx": false,
+      "src": "Q116919686",
+      "sl": 13
+    },
+    {
+      "label": "Asi",
+      "aliases": [
+        "Asi Dizisi"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q1283086",
+      "sl": 13
+    },
+    {
+      "label": "Uzak Şehir",
+      "aliases": [
+        "Distant City"
+      ],
+      "year": 2024,
+      "approx": false,
+      "src": "Q131195670",
+      "sl": 13
+    },
+    {
+      "label": "Fatih Harbiye",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q19611222",
+      "sl": 13
+    },
+    {
+      "label": "Asla Vazgeçmem",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q20470750",
+      "sl": 13
+    },
+    {
+      "label": "Acı Hayat",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q2133268",
+      "sl": 13
+    },
+    {
+      "label": "Hayat Şarkısı",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q23662558",
+      "sl": 13
+    },
+    {
+      "label": "Öyle Bir Geçer Zaman ki",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q557505",
+      "sl": 13
+    },
+    {
+      "label": "Bir Zamanlar Çukurova",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q59779177",
+      "sl": 13
+    },
+    {
+      "label": "Atiye",
+      "aliases": [
+        "The Gift",
+        "Atiye dizi",
+        "Atiye dizisi"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q63540684",
+      "sl": 13
+    },
+    {
+      "label": "Aşk 101",
+      "aliases": [
+        "Aşk 101 dizi",
+        "Aşk 101 dizisi",
+        "Ask101",
+        "Love 101",
+        "Love101"
+      ],
+      "year": 2020,
+      "approx": false,
+      "src": "Q81227567",
+      "sl": 13
+    },
+    {
+      "label": "Maraşlı",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q104784731",
+      "sl": 12
+    },
+    {
+      "label": "Alparslan: Büyük Selçuklu",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q108471018",
+      "sl": 12
+    },
+    {
+      "label": "Pera Palas'ta Gece Yarısı",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q110978820",
+      "sl": 12
+    },
+    {
+      "label": "Duy Beni",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q113193302",
+      "sl": 12
+    },
+    {
+      "label": "Menekşe ile Halil",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q1286773",
+      "sl": 12
+    },
+    {
+      "label": "Kaderimin Yazıldığı Gün",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q19611573",
+      "sl": 12
+    },
+    {
+      "label": "Zil Çalınca",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q2407172",
+      "sl": 12
+    },
+    {
+      "label": "Gecenin Kraliçesi",
+      "aliases": [
+        "Night Queen"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q24526466",
+      "sl": 12
+    },
+    {
+      "label": "Bana Sevmeyi Anlat",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q26906184",
+      "sl": 12
+    },
+    {
+      "label": "Bu Şehir Arkandan Gelecek",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q28553323",
+      "sl": 12
+    },
+    {
+      "label": "Çarpışma",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q59530772",
+      "sl": 12
+    },
+    {
+      "label": "Kuzgun",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q63719015",
+      "sl": 12
+    },
+    {
+      "label": "Afili Aşk",
+      "aliases": [
+        "Afilli Aşk"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q65219240",
+      "sl": 12
+    },
+    {
+      "label": "Adanalı",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q6958476",
+      "sl": 12
+    },
+    {
+      "label": "Her Yerde Sen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q73534191",
+      "sl": 12
+    },
+    {
+      "label": "Destan",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q110287208",
+      "sl": 11
+    },
+    {
+      "label": "Üç Kız Kardeş",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q110287999",
+      "sl": 11
+    },
+    {
+      "label": "Kızılcık Şerbeti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q115343361",
+      "sl": 11
+    },
+    {
+      "label": "Eşref Rüya",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q132801843",
+      "sl": 11
+    },
+    {
+      "label": "Çilek Kokusu",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q20476776",
+      "sl": 11
+    },
+    {
+      "label": "No: 309",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q27964255",
+      "sl": 11
+    },
+    {
+      "label": "Deli Yürek",
+      "aliases": [
+        "Wild Heart"
+      ],
+      "year": 1998,
+      "approx": false,
+      "src": "Q3021601",
+      "sl": 11
+    },
+    {
+      "label": "Dudaktan Kalbe",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q471826",
+      "sl": 11
+    },
+    {
+      "label": "Kızım",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q58808024",
+      "sl": 11
+    },
+    {
+      "label": "Merhamet",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q6071102",
+      "sl": 11
+    },
+    {
+      "label": "Ramo",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q81634295",
+      "sl": 11
+    },
+    {
+      "label": "Doğduğun Ev Kaderindir",
+      "aliases": [
+        "Evim"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q85969867",
+      "sl": 11
+    },
+    {
+      "label": "Üç Kuruş",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q107177829",
+      "sl": 10
+    },
+    {
+      "label": "Kulüp",
+      "aliases": [
+        "The Club"
+      ],
+      "year": 2021,
+      "approx": false,
+      "src": "Q109437152",
+      "sl": 10
+    },
+    {
+      "label": "Aldatmak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114246814",
+      "sl": 10
+    },
+    {
+      "label": "Şahmaran",
+      "aliases": [
+        "Shahmaran"
+      ],
+      "year": 2023,
+      "approx": false,
+      "src": "Q116450102",
+      "sl": 10
+    },
+    {
+      "label": "Bambaşka Biri",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q117468960",
+      "sl": 10
+    },
+    {
+      "label": "Ya Çok Seversen",
+      "aliases": [
+        "Ya Çok Seversin"
+      ],
+      "year": 2023,
+      "approx": false,
+      "src": "Q121258761",
+      "sl": 10
+    },
+    {
+      "label": "Safir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q122452001",
+      "sl": 10
+    },
+    {
+      "label": "O Ses Türkiye",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q1279825",
+      "sl": 10
+    },
+    {
+      "label": "Beni Affet",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q12808813",
+      "sl": 10
+    },
+    {
+      "label": "Poyraz Karayel",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q19612289",
+      "sl": 10
+    },
+    {
+      "label": "Bir Zamanlar Osmanlı",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q2550759",
+      "sl": 10
+    },
+    {
+      "label": "Söz",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q29573154",
+      "sl": 10
+    },
+    {
+      "label": "Siyah İnci",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q40380523",
+      "sl": 10
+    },
+    {
+      "label": "Şahsiyet",
+      "aliases": [
+        "Şahsiyet dizi",
+        "Şahsiyet dizisi",
+        "Personality"
+      ],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52152174",
+      "sl": 10
+    },
+    {
+      "label": "Avrupa Yakası",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q782999",
+      "sl": 10
+    },
+    {
+      "label": "Hekimoğlu",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q81634406",
+      "sl": 10
+    },
+    {
+      "label": "Uyanış: Büyük Selçuklu",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q99463159",
+      "sl": 10
+    },
+    {
+      "label": "Masumlar Apartmanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q99858673",
+      "sl": 10
+    },
+    {
+      "label": "Bir Başkadır",
+      "aliases": [
+        "Ethos"
+      ],
+      "year": 2020,
+      "approx": false,
+      "src": "Q101542419",
+      "sl": 9
+    },
+    {
+      "label": "Alev Alev",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q105201260",
+      "sl": 9
+    },
+    {
+      "label": "Teşkilat",
+      "aliases": [
+        "Organization"
+      ],
+      "year": 2021,
+      "approx": false,
+      "src": "Q105755428",
+      "sl": 9
+    },
+    {
+      "label": "Ada Masalı",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q107316643",
+      "sl": 9
+    },
+    {
+      "label": "Kuş Uçuşu",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q112176958",
+      "sl": 9
+    },
+    {
+      "label": "Zeytin Ağacı",
+      "aliases": [
+        "Another Self"
+      ],
+      "year": 2022,
+      "approx": false,
+      "src": "Q113326229",
+      "sl": 9
+    },
+    {
+      "label": "Yabani",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q122840426",
+      "sl": 9
+    },
+    {
+      "label": "Şahane Hayatım",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q123278073",
+      "sl": 9
+    },
+    {
+      "label": "Gaddar",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q124325780",
+      "sl": 9
+    },
+    {
+      "label": "Lale Devri",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q1249399",
+      "sl": 9
+    },
+    {
+      "label": "Leyla: Hayat… Aşk… Adalet...",
+      "aliases": [
+        "Hayat Hırsızı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q131842568",
+      "sl": 9
+    },
+    {
+      "label": "Taşacak Bu Deniz",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q136559492",
+      "sl": 9
+    },
+    {
+      "label": "Fatih",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q18343211",
+      "sl": 9
+    },
+    {
+      "label": "Aşk Yeniden",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q19610643",
+      "sl": 9
+    },
+    {
+      "label": "Filinta",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q19611285",
+      "sl": 9
+    },
+    {
+      "label": "Güllerin Savaşı",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q19611365",
+      "sl": 9
+    },
+    {
+      "label": "Umutsuz Ev Kadınları",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q2045001",
+      "sl": 9
+    },
+    {
+      "label": "İlişki Durumu: Karışık",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q21528371",
+      "sl": 9
+    },
+    {
+      "label": "Elveda Derken",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q223409",
+      "sl": 9
+    },
+    {
+      "label": "Yabancı Damat",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q3394733",
+      "sl": 9
+    },
+    {
+      "label": "Dila Hanım",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q6064721",
+      "sl": 9
+    },
+    {
+      "label": "İffet",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q6072503",
+      "sl": 9
+    },
+    {
+      "label": "Gülperi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q60998434",
+      "sl": 9
+    },
+    {
+      "label": "Vuslat",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q61077654",
+      "sl": 9
+    },
+    {
+      "label": "Al Yazmalım",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q7736621",
+      "sl": 9
+    },
+    {
+      "label": "Barbaros",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q100260018",
+      "sl": 8
+    },
+    {
+      "label": "Masumiyet",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q105998583",
+      "sl": 8
+    },
+    {
+      "label": "Camdaki Kız",
+      "aliases": [
+        "Chrysalis"
+      ],
+      "year": 2021,
+      "approx": false,
+      "src": "Q106378941",
+      "sl": 8
+    },
+    {
+      "label": "Fatma",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q106471984",
+      "sl": 8
+    },
+    {
+      "label": "Baht Oyunu",
+      "aliases": [
+        "Twist of Fate"
+      ],
+      "year": 2021,
+      "approx": false,
+      "src": "Q107356050",
+      "sl": 8
+    },
+    {
+      "label": "Kalp Yarası",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q107723907",
+      "sl": 8
+    },
+    {
+      "label": "Yakamoz S-245",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q111665905",
+      "sl": 8
+    },
+    {
+      "label": "Gülcemal",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q117349294",
+      "sl": 8
+    },
+    {
+      "label": "Bahar",
+      "aliases": [
+        "Bahar 2024"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q124757667",
+      "sl": 8
+    },
+    {
+      "label": "Deha",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q130325779",
+      "sl": 8
+    },
+    {
+      "label": "Küçük Sırlar",
+      "aliases": [
+        "Little Secrets"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q1797432",
+      "sl": 8
+    },
+    {
+      "label": "Güneşi Beklerken",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q19611374",
+      "sl": 8
+    },
+    {
+      "label": "Eşkıya Dünyaya Hükümdar Olmaz",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q20472041",
+      "sl": 8
+    },
+    {
+      "label": "Asmalı Konak",
+      "aliases": [],
+      "year": 2002,
+      "approx": false,
+      "src": "Q2250216",
+      "sl": 8
+    },
+    {
+      "label": "Tatlı İntikam",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q23711376",
+      "sl": 8
+    },
+    {
+      "label": "Kış Güneşi",
+      "aliases": [
+        "Winter Sun"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q24001247",
+      "sl": 8
+    },
+    {
+      "label": "Gönülçelen",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q2739024",
+      "sl": 8
+    },
+    {
+      "label": "Leyla ile Mecnun",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q3237434",
+      "sl": 8
+    },
+    {
+      "label": "Suskunlar",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q3505694",
+      "sl": 8
+    },
+    {
+      "label": "Hanımın Çiftliği",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q373866",
+      "sl": 8
+    },
+    {
+      "label": "Ufak Tefek Cinayetler",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q42799699",
+      "sl": 8
+    },
+    {
+      "label": "Behzat Ç. Bir Ankara Polisiyesi",
+      "aliases": [
+        "Behzat Ç"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q4881030",
+      "sl": 8
+    },
+    {
+      "label": "Mehmed: Bir Cihan Fatihi",
+      "aliases": [
+        "The Conqueror"
+      ],
+      "year": 2018,
+      "approx": false,
+      "src": "Q50828579",
+      "sl": 8
+    },
+    {
+      "label": "Survivor Türkiye",
+      "aliases": [
+        "Survivor",
+        "Survivor Turkey"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q6333769",
+      "sl": 8
+    },
+    {
+      "label": "Çocuk",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q73461348",
+      "sl": 8
+    },
+    {
+      "label": "Zemheri",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q81615045",
+      "sl": 8
+    },
+    {
+      "label": "Babil",
+      "aliases": [
+        "The Choice"
+      ],
+      "year": 2020,
+      "approx": false,
+      "src": "Q81634158",
+      "sl": 8
+    },
+    {
+      "label": "Arıza",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97725293",
+      "sl": 8
+    },
+    {
+      "label": "Bozkır Arslanı Celaleddin",
+      "aliases": [
+        "I am Jalaliddin"
+      ],
+      "year": 2021,
+      "approx": false,
+      "src": "Q105620963",
+      "sl": 7
+    },
+    {
+      "label": "Aziz",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q110141334",
+      "sl": 7
+    },
+    {
+      "label": "Kudüs Fatihi Selahaddin Eyyubi",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q110174294",
+      "sl": 7
+    },
+    {
+      "label": "Mahkum",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q110291669",
+      "sl": 7
+    },
+    {
+      "label": "Süslü Korkuluk",
+      "aliases": [
+        "The Tailor"
+      ],
+      "year": 2023,
+      "approx": false,
+      "src": "Q110420086",
+      "sl": 7
+    },
+    {
+      "label": "Bir Küçük Gün Işığı",
+      "aliases": [
+        "A Little Daylight"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q113970130",
+      "sl": 7
+    },
+    {
+      "label": "Veda Mektubu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q116926789",
+      "sl": 7
+    },
+    {
+      "label": "Ihlamurlar Altında",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q1170027",
+      "sl": 7
+    },
+    {
+      "label": "Taçsız Prenses",
+      "aliases": [
+        "Little Big Heart"
+      ],
+      "year": 2023,
+      "approx": false,
+      "src": "Q117459183",
+      "sl": 7
+    },
+    {
+      "label": "Hudutsuz Sevda",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q122462860",
+      "sl": 7
+    },
+    {
+      "label": "Kızıl Goncalar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q124247015",
+      "sl": 7
+    },
+    {
+      "label": "Sahipsizler",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q135404686",
+      "sl": 7
+    },
+    {
+      "label": "Yeraltı",
+      "aliases": [],
+      "year": 2026,
+      "approx": false,
+      "src": "Q137887016",
+      "sl": 7
+    },
+    {
+      "label": "Benim İçin Üzülme",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q15299082",
+      "sl": 7
+    },
+    {
+      "label": "Şeref Meselesi",
+      "aliases": [
+        "Matter of Respect"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q19520516",
+      "sl": 7
+    },
+    {
+      "label": "Bodrum Masalı",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q25479540",
+      "sl": 7
+    },
+    {
+      "label": "Babam ve Ailesi",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q27981980",
+      "sl": 7
+    },
+    {
+      "label": "Fi",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q29056778",
+      "sl": 7
+    },
+    {
+      "label": "Ölene Kadar",
+      "aliases": [
+        "Eternal"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q29169331",
+      "sl": 7
+    },
+    {
+      "label": "Kalbimdeki Deniz",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q29582613",
+      "sl": 7
+    },
+    {
+      "label": "Yaşamayanlar",
+      "aliases": [
+        "Immortals"
+      ],
+      "year": 2018,
+      "approx": false,
+      "src": "Q55698761",
+      "sl": 7
+    },
+    {
+      "label": "İnadına Aşk",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q56184139",
+      "sl": 7
+    },
+    {
+      "label": "Bir Çocuk Sevdim",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q6090103",
+      "sl": 7
+    },
+    {
+      "label": "Halka",
+      "aliases": [
+        "The Circle"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q61357077",
+      "sl": 7
+    },
+    {
+      "label": "Yaralı Kuşlar",
+      "aliases": [
+        "Wounded Birds"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q63905369",
+      "sl": 7
+    },
+    {
+      "label": "Azize",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q76921828",
+      "sl": 7
+    },
+    {
+      "label": "Benim Tatlı Yalanım",
+      "aliases": [
+        "My Sweet Lie"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q77424461",
+      "sl": 7
+    },
+    {
+      "label": "Şampiyon",
+      "aliases": [
+        "Şampiyon dizi",
+        "Şampiyon dizisi"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q81634865",
+      "sl": 7
+    },
+    {
+      "label": "Yeni Hayat",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q85856122",
+      "sl": 7
+    },
+    {
+      "label": "Öğretmen",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q85872656",
+      "sl": 7
+    },
+    {
+      "label": "Benim Adım Melek",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q85968808",
+      "sl": 7
+    },
+    {
+      "label": "Tatlı Küçük Yalancılar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q86733550",
+      "sl": 7
+    },
+    {
+      "label": "Kırmızı Oda",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q97725327",
+      "sl": 7
+    },
+    {
+      "label": "Son Yaz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q104775921",
+      "sl": 6
+    },
+    {
+      "label": "Bir Zamanlar Kıbrıs",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q106141414",
+      "sl": 6
+    },
+    {
+      "label": "Aşkın Tarifi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q107363778",
+      "sl": 6
+    },
+    {
+      "label": "Emanet",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q108556185",
+      "sl": 6
+    },
+    {
+      "label": "Baba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q110291725",
+      "sl": 6
+    },
+    {
+      "label": "Kaçış",
+      "aliases": [
+        "Runaway"
+      ],
+      "year": 2022,
+      "approx": false,
+      "src": "Q112032435",
+      "sl": 6
+    },
+    {
+      "label": "Senden Daha Güzel",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q112132512",
+      "sl": 6
+    },
+    {
+      "label": "Seversin",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q112841090",
+      "sl": 6
+    },
+    {
+      "label": "Yürek Çıkmazı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q115408148",
+      "sl": 6
+    },
+    {
+      "label": "Darmaduman",
+      "aliases": [
+        "Gelecek Uzun Sürer"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q115982382",
+      "sl": 6
+    },
+    {
+      "label": "Kırık Hayatlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119167545",
+      "sl": 6
+    },
+    {
+      "label": "Mehmed: Fetihler Sultanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q126476555",
+      "sl": 6
+    },
+    {
+      "label": "Bir Aşk Hikayesi",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q12808880",
+      "sl": 6
+    },
+    {
+      "label": "Kaybolan Yıllar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12957871",
+      "sl": 6
+    },
+    {
+      "label": "Halef: Köklerin Çağrısı",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q136331907",
+      "sl": 6
+    },
+    {
+      "label": "Kuruluş: Orhan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q136432141",
+      "sl": 6
+    },
+    {
+      "label": "Sevdiğim Sensin",
+      "aliases": [],
+      "year": 2026,
+      "approx": false,
+      "src": "Q138289636",
+      "sl": 6
+    },
+    {
+      "label": "Muhtemel Aşk",
+      "aliases": [],
+      "year": 2026,
+      "approx": false,
+      "src": "Q140311717",
+      "sl": 6
+    },
+    {
+      "label": "Sana Bir Sır Vereceğim",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q14911934",
+      "sl": 6
+    },
+    {
+      "label": "Küçük Gelin",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q18542751",
+      "sl": 6
+    },
+    {
+      "label": "Unutulmaz",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q2029785",
+      "sl": 6
+    },
+    {
+      "label": "Yüksek Sosyete",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q26816970",
+      "sl": 6
+    },
+    {
+      "label": "Yahşi Cazibe",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q3067724",
+      "sl": 6
+    },
+    {
+      "label": "Hatırla Sevgili",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q3235474",
+      "sl": 6
+    },
+    {
+      "label": "Kalp Atışı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q33314889",
+      "sl": 6
+    },
+    {
+      "label": "Genco",
+      "aliases": [
+        "The Lost Dream"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q3655962",
+      "sl": 6
+    },
+    {
+      "label": "Aşka Sürgün",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q4116659",
+      "sl": 6
+    },
+    {
+      "label": "Kınalı Kar",
+      "aliases": [],
+      "year": 2002,
+      "approx": false,
+      "src": "Q4119866",
+      "sl": 6
+    },
+    {
+      "label": "Aliye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4119996",
+      "sl": 6
+    },
+    {
+      "label": "Candan Öte",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q5350194",
+      "sl": 6
+    },
+    {
+      "label": "Börü",
+      "aliases": [
+        "Börü dizi",
+        "Wolf"
+      ],
+      "year": 2018,
+      "approx": false,
+      "src": "Q60156204",
+      "sl": 6
+    },
+    {
+      "label": "Kurtlar Vadisi Terör",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q6098199",
+      "sl": 6
+    },
+    {
+      "label": "Rüya",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q61072348",
+      "sl": 6
+    },
+    {
+      "label": "Çalıkuşu",
+      "aliases": [],
+      "year": 1986,
+      "approx": false,
+      "src": "Q6493925",
+      "sl": 6
+    },
+    {
+      "label": "Kuzey Yıldızı İlk Aşk",
+      "aliases": [
+        "Kuzey Yıldızı"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q72719716",
+      "sl": 6
+    },
+    {
+      "label": "50m2",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q83388453",
+      "sl": 6
+    },
+    {
+      "label": "İyi Günde Kötü Günde",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97206782",
+      "sl": 6
+    },
+    {
+      "label": "Acil Aşk Aranıyor",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q106204941",
+      "sl": 5
+    },
+    {
+      "label": "Evlilik Hakkında Her Şey",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q110287733",
+      "sl": 5
+    },
+    {
+      "label": "Yalnız Kurt",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q110291759",
+      "sl": 5
+    },
+    {
+      "label": "Uysallar",
+      "aliases": [
+        "Wild Abandon"
+      ],
+      "year": 2022,
+      "approx": false,
+      "src": "Q111437010",
+      "sl": 5
+    },
+    {
+      "label": "Tozluyaka",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q112764365",
+      "sl": 5
+    },
+    {
+      "label": "Balkan Ninnisi",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q113593625",
+      "sl": 5
+    },
+    {
+      "label": "Dünyayla Benim Aramda",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q113660685",
+      "sl": 5
+    },
+    {
+      "label": "Gecenin Ucunda",
+      "aliases": [
+        "Poison Ivy"
+      ],
+      "year": 2022,
+      "approx": false,
+      "src": "Q114736727",
+      "sl": 5
+    },
+    {
+      "label": "Sıcak Kafa",
+      "aliases": [
+        "Hot Skull",
+        "Sıcak Kafa dizi",
+        "Sıcak Kafa dizisi"
+      ],
+      "year": 2022,
+      "approx": false,
+      "src": "Q115613236",
+      "sl": 5
+    },
+    {
+      "label": "Tuzak",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q116006524",
+      "sl": 5
+    },
+    {
+      "label": "Kavak Yelleri",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q1162150",
+      "sl": 5
+    },
+    {
+      "label": "Esaret",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q116250374",
+      "sl": 5
+    },
+    {
+      "label": "Ateş Kuşları",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q116878354",
+      "sl": 5
+    },
+    {
+      "label": "EGO",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q117090133",
+      "sl": 5
+    },
+    {
+      "label": "Yüz Yıllık Mucize",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q117328113",
+      "sl": 5
+    },
+    {
+      "label": "Kan Çiçekleri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q117476773",
+      "sl": 5
+    },
+    {
+      "label": "Dönence",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q120761862",
+      "sl": 5
+    },
+    {
+      "label": "Sandık Kokusu",
+      "aliases": [
+        "I Am Mother"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q130257339",
+      "sl": 5
+    },
+    {
+      "label": "Yalan Dünya",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q1338756",
+      "sl": 5
+    },
+    {
+      "label": "Daha 17",
+      "aliases": [
+        "Torn Apart"
+      ],
+      "year": 2026,
+      "approx": false,
+      "src": "Q140004956",
+      "sl": 5
+    },
+    {
+      "label": "Kardeş Payı",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q15912478",
+      "sl": 5
+    },
+    {
+      "label": "Benim Hala Umudum Var",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q18085396",
+      "sl": 5
+    },
+    {
+      "label": "A.Ş.K.",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q19610364",
+      "sl": 5
+    },
+    {
+      "label": "Rafadan Tayfa",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q19612308",
+      "sl": 5
+    },
+    {
+      "label": "Adı Mutluluk",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q20087732",
+      "sl": 5
+    },
+    {
+      "label": "Güzel Köylü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20474050",
+      "sl": 5
+    },
+    {
+      "label": "Hayat Devam Ediyor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2553748",
+      "sl": 5
+    },
+    {
+      "label": "Yeni Gelin",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q29121773",
+      "sl": 5
+    },
+    {
+      "label": "Bir İstanbul Masalı",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q3556357",
+      "sl": 5
+    },
+    {
+      "label": "Acemi Cadı",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q4673082",
+      "sl": 5
+    },
+    {
+      "label": "Maral: En Güzel Hikayem",
+      "aliases": [
+        "Maral"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q46998452",
+      "sl": 5
+    },
+    {
+      "label": "Akasya Durağı",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q4700357",
+      "sl": 5
+    },
+    {
+      "label": "Arka Sıradakiler",
+      "aliases": [
+        "Arka Sıradakiler Umut"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q4791649",
+      "sl": 5
+    },
+    {
+      "label": "Kanatsız Kuşlar",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q50052149",
+      "sl": 5
+    },
+    {
+      "label": "Aşk ve Mavi",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q56242385",
+      "sl": 5
+    },
+    {
+      "label": "Hangimiz Sevmedik",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q61072039",
+      "sl": 5
+    },
+    {
+      "label": "8. Gün",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61073701",
+      "sl": 5
+    },
+    {
+      "label": "Kardeş Çocukları",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q61077832",
+      "sl": 5
+    },
+    {
+      "label": "Yer Gök Aşk",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q6522693",
+      "sl": 5
+    },
+    {
+      "label": "Eve Düşen Yıldırım",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q6743346",
+      "sl": 5
+    },
+    {
+      "label": "Sevgili Geçmiş",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q72246956",
+      "sl": 5
+    },
+    {
+      "label": "Mehmetçek Kut'ül Amare",
+      "aliases": [
+        "Mehmetçik Kut'ül-Amare"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q81695929",
+      "sl": 5
+    },
+    {
+      "label": "Kefaret",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q102227832",
+      "sl": 4
+    },
+    {
+      "label": "Sol Yanım",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q105201382",
+      "sl": 4
+    },
+    {
+      "label": "Kahraman Babam",
+      "aliases": [
+        "Kırmızı Kamyon"
+      ],
+      "year": 2021,
+      "approx": false,
+      "src": "Q106322456",
+      "sl": 4
+    },
+    {
+      "label": "Yeşilçam",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q106772756",
+      "sl": 4
+    },
+    {
+      "label": "Cam Tavanlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q106864000",
+      "sl": 4
+    },
+    {
+      "label": "Akrep",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q107156220",
+      "sl": 4
+    },
+    {
+      "label": "Erşan Kuneri",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q108544067",
+      "sl": 4
+    },
+    {
+      "label": "Elkızı",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q110287474",
+      "sl": 4
+    },
+    {
+      "label": "Kaderimin Oyunu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q110287779",
+      "sl": 4
+    },
+    {
+      "label": "Maske Kimsin Sen?",
+      "aliases": [
+        "The Masked Turkey"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q110688135",
+      "sl": 4
+    },
+    {
+      "label": "Kasaba Doktoru",
+      "aliases": [
+        "Town Doctor"
+      ],
+      "year": 2022,
+      "approx": false,
+      "src": "Q111538747",
+      "sl": 4
+    },
+    {
+      "label": "İyilik",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q111795686",
+      "sl": 4
+    },
+    {
+      "label": "Sevmek Zamanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q112166891",
+      "sl": 4
+    },
+    {
+      "label": "Gül Masalı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q113470437",
+      "sl": 4
+    },
+    {
+      "label": "Seni Kalbime Sakladım",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q113513782",
+      "sl": 4
+    },
+    {
+      "label": "Gelsin Hayat Bildiği Gibi",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q113699730",
+      "sl": 4
+    },
+    {
+      "label": "Kusursuz Kiracı",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q113952906",
+      "sl": 4
+    },
+    {
+      "label": "Ben Gri",
+      "aliases": [
+        "The Choice"
+      ],
+      "year": 2022,
+      "approx": false,
+      "src": "Q114840976",
+      "sl": 4
+    },
+    {
+      "label": "Hayat Bugün",
+      "aliases": [
+        "New Amsterdam"
+      ],
+      "year": 2022,
+      "approx": false,
+      "src": "Q115343990",
+      "sl": 4
+    },
+    {
+      "label": "Güzel Günler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q115407929",
+      "sl": 4
+    },
+    {
+      "label": "Bir Peri Masalı",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q115550217",
+      "sl": 4
+    },
+    {
+      "label": "Barbaros Hayreddin: Sultanın Fermanı",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q116457184",
+      "sl": 4
+    },
+    {
+      "label": "Sipahi",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q116626338",
+      "sl": 4
+    },
+    {
+      "label": "Hayaller ve Hayatlar",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q116813319",
+      "sl": 4
+    },
+    {
+      "label": "Acı Aşk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q117074755",
+      "sl": 4
+    },
+    {
+      "label": "Ömer",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q117425169",
+      "sl": 4
+    },
+    {
+      "label": "Kraliçe",
+      "aliases": [
+        "The Queen"
+      ],
+      "year": 2023,
+      "approx": false,
+      "src": "Q119140603",
+      "sl": 4
+    },
+    {
+      "label": "Kendi Düşen Ağlamaz",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q120761878",
+      "sl": 4
+    },
+    {
+      "label": "Ruhun Duymaz",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q121094265",
+      "sl": 4
+    },
+    {
+      "label": "Kirli Sepeti",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q122840419",
+      "sl": 4
+    },
+    {
+      "label": "Sakla Beni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123335005",
+      "sl": 4
+    },
+    {
+      "label": "Kara Ağaç Destanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q124879198",
+      "sl": 4
+    },
+    {
+      "label": "Annem",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q1249357",
+      "sl": 4
+    },
+    {
+      "label": "Valley of Hearts",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q130307445",
+      "sl": 4
+    },
+    {
+      "label": "El Turco",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q133449187",
+      "sl": 4
+    },
+    {
+      "label": "Kral Kaybederse",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q134713407",
+      "sl": 4
+    },
+    {
+      "label": "Kıskanmak",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q136309588",
+      "sl": 4
+    },
+    {
+      "label": "Sahtekarlar",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q136559054",
+      "sl": 4
+    },
+    {
+      "label": "A.B.İ.",
+      "aliases": [],
+      "year": 2026,
+      "approx": false,
+      "src": "Q137845716",
+      "sl": 4
+    },
+    {
+      "label": "Tuzlu Kahve",
+      "aliases": [],
+      "year": 2026,
+      "approx": false,
+      "src": "Q141349348",
+      "sl": 4
+    },
+    {
+      "label": "Güldür Güldür Show",
+      "aliases": [
+        "Güldür Güldür"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q19327454",
+      "sl": 4
+    },
+    {
+      "label": "Kayıp",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q19405157",
+      "sl": 4
+    },
+    {
+      "label": "Beş Kardeş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610749",
+      "sl": 4
+    },
+    {
+      "label": "Kuruluş/Osmancık",
+      "aliases": [],
+      "year": 1986,
+      "approx": false,
+      "src": "Q19611754",
+      "sl": 4
+    },
+    {
+      "label": "Exathlon",
+      "aliases": [
+        "Exatlon"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q20471563",
+      "sl": 4
+    },
+    {
+      "label": "Fırtına",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2180016",
+      "sl": 4
+    },
+    {
+      "label": "46 Yok Olan",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q23788821",
+      "sl": 4
+    },
+    {
+      "label": "Merhaba Hayat",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q2600006",
+      "sl": 4
+    },
+    {
+      "label": "Çok Güzel Hareketler Bunlar",
+      "aliases": [
+        "ÇGHB"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q272872",
+      "sl": 4
+    },
+    {
+      "label": "Kördüğüm",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q29342372",
+      "sl": 4
+    },
+    {
+      "label": "Köstebekgiller",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q4112909",
+      "sl": 4
+    },
+    {
+      "label": "Haziran Gecesi",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q4116879",
+      "sl": 4
+    },
+    {
+      "label": "Türkstar",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q4189239",
+      "sl": 4
+    },
+    {
+      "label": "Kızım Nerede?",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q4811297",
+      "sl": 4
+    },
+    {
+      "label": "Geniş Aile",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q522873",
+      "sl": 4
+    },
+    {
+      "label": "İnsanlık Suçu",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q55777697",
+      "sl": 4
+    },
+    {
+      "label": "Hayat Sevince Güzel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q59556815",
+      "sl": 4
+    },
+    {
+      "label": "Kalbimin Sultanı",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q60853115",
+      "sl": 4
+    },
+    {
+      "label": "Harem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6087898",
+      "sl": 4
+    },
+    {
+      "label": "Cennet Mahallesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6089081",
+      "sl": 4
+    },
+    {
+      "label": "Yetenek Sizsiniz Türkiye",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q6095898",
+      "sl": 4
+    },
+    {
+      "label": "Elveda Rumeli",
+      "aliases": [
+        "Goodbye Rumelia"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6100407",
+      "sl": 4
+    },
+    {
+      "label": "Bir Bulut Olsam",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q6102759",
+      "sl": 4
+    },
+    {
+      "label": "İbi",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q61071883",
+      "sl": 4
+    },
+    {
+      "label": "Ateşböceği",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q61072353",
+      "sl": 4
+    },
+    {
+      "label": "Dip",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61073738",
+      "sl": 4
+    },
+    {
+      "label": "Hayat Bazen Tatlıdır",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61075857",
+      "sl": 4
+    },
+    {
+      "label": "Küçük Ağa",
+      "aliases": [
+        "Little Lord"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q61076830",
+      "sl": 4
+    },
+    {
+      "label": "Muhteşem İkili",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q61076999",
+      "sl": 4
+    },
+    {
+      "label": "Hayatımın Aşkı",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q61077097",
+      "sl": 4
+    },
+    {
+      "label": "Kimse Bilmez",
+      "aliases": [
+        "Kimse Bilmez dizisi"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q71155182",
+      "sl": 4
+    },
+    {
+      "label": "Ferhat ile Şirin",
+      "aliases": [
+        "Ferhat & Sirin",
+        "Ferhat ve Sirin"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q76806219",
+      "sl": 4
+    },
+    {
+      "label": "Güvercin",
+      "aliases": [
+        "Güvercin dizi",
+        "Güvercin dizisi"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q80163120",
+      "sl": 4
+    },
+    {
+      "label": "Beyaz Show",
+      "aliases": [
+        "Beyaz Şov"
+      ],
+      "year": 1996,
+      "approx": false,
+      "src": "Q852943",
+      "sl": 4
+    },
+    {
+      "label": "Baraj",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q85849824",
+      "sl": 4
+    },
+    {
+      "label": "Dilek Taşı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85969786",
+      "sl": 4
+    },
+    {
+      "label": "Kötü Yol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q890083",
+      "sl": 4
+    },
+    {
+      "label": "Maria ile Mustafa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q102228042",
+      "sl": 3
+    },
+    {
+      "label": "İşte Bu Benim Masalım",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q104764831",
+      "sl": 3
+    },
+    {
+      "label": "Annemizi Saklarken",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q110287068",
+      "sl": 3
+    },
+    {
+      "label": "Oğlum",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q110550955",
+      "sl": 3
+    },
+    {
+      "label": "Hakim",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q111495034",
+      "sl": 3
+    },
+    {
+      "label": "Annenin Sırrıdır Çocuk",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q111514802",
+      "sl": 3
+    },
+    {
+      "label": "Kara Tahta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q111889275",
+      "sl": 3
+    },
+    {
+      "label": "Baş Belası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q112776215",
+      "sl": 3
+    },
+    {
+      "label": "Gizli Saklı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q113451950",
+      "sl": 3
+    },
+    {
+      "label": "Ah Nerede",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q113565479",
+      "sl": 3
+    },
+    {
+      "label": "Ben Bu Cihana Sığmazam",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q114071576",
+      "sl": 3
+    },
+    {
+      "label": "O Kız",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q115148996",
+      "sl": 3
+    },
+    {
+      "label": "Canım Annem",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q115800346",
+      "sl": 3
+    },
+    {
+      "label": "Börü 2039",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q116453191",
+      "sl": 3
+    },
+    {
+      "label": "Al Sancak",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q116946441",
+      "sl": 3
+    },
+    {
+      "label": "Sana Söz",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q117314064",
+      "sl": 3
+    },
+    {
+      "label": "Aşkın Yolculuğu: Hacı Bayram-ı Veli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118929823",
+      "sl": 3
+    },
+    {
+      "label": "The Turkish Detective",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q118956717",
+      "sl": 3
+    },
+    {
+      "label": "Mavera",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119168188",
+      "sl": 3
+    },
+    {
+      "label": "Akif",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119788596",
+      "sl": 3
+    },
+    {
+      "label": "Yaz Şarkısı",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q120403620",
+      "sl": 3
+    },
+    {
+      "label": "Benim Güzel Ailem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q120761902",
+      "sl": 3
+    },
+    {
+      "label": "Maviye Sürgün",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q121259145",
+      "sl": 3
+    },
+    {
+      "label": "Kader Bağları",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q123137286",
+      "sl": 3
+    },
+    {
+      "label": "Ne Gemiler Yaktım",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q124155276",
+      "sl": 3
+    },
+    {
+      "label": "Thank You, Next",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q125582356",
+      "sl": 3
+    },
+    {
+      "label": "Kül Masalı",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q125958462",
+      "sl": 3
+    },
+    {
+      "label": "Taş Kağıt Makas",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q126195981",
+      "sl": 3
+    },
+    {
+      "label": "Bitmeyen Şarkı",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q12808901",
+      "sl": 3
+    },
+    {
+      "label": "Bir Gece Masalı",
+      "aliases": [
+        "The Nightfall"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q130298596",
+      "sl": 3
+    },
+    {
+      "label": "Kötü Kan",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q130299386",
+      "sl": 3
+    },
+    {
+      "label": "Kalpazan",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q130629815",
+      "sl": 3
+    },
+    {
+      "label": "Gassal",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q131535477",
+      "sl": 3
+    },
+    {
+      "label": "Sen Ağlama İstanbul",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q135677799",
+      "sl": 3
+    },
+    {
+      "label": "Gözleri KaraDeniz",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q136095225",
+      "sl": 3
+    },
+    {
+      "label": "Çarpıntı",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q136098253",
+      "sl": 3
+    },
+    {
+      "label": "Veliaht",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q136235835",
+      "sl": 3
+    },
+    {
+      "label": "Aynadaki Yabancı",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q136489779",
+      "sl": 3
+    },
+    {
+      "label": "Ben Leman",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q136512953",
+      "sl": 3
+    },
+    {
+      "label": "Arafta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q138012917",
+      "sl": 3
+    },
+    {
+      "label": "Şakir Paşa Ailesi: Mucizeler ve Skandallar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q138349841",
+      "sl": 3
+    },
+    {
+      "label": "Aynı Yağmur Altında",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q138457905",
+      "sl": 3
+    },
+    {
+      "label": "Doktor: Başka Hayatta",
+      "aliases": [],
+      "year": 2026,
+      "approx": false,
+      "src": "Q138679489",
+      "sl": 3
+    },
+    {
+      "label": "Çirkin",
+      "aliases": [],
+      "year": 2026,
+      "approx": false,
+      "src": "Q140317320",
+      "sl": 3
+    },
+    {
+      "label": "Aşk ve Taht",
+      "aliases": [
+        "Love and Throne"
+      ],
+      "year": 2026,
+      "approx": false,
+      "src": "Q141405792",
+      "sl": 3
+    },
+    {
+      "label": "Dadı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16834403",
+      "sl": 3
+    },
+    {
+      "label": "Arkadaşım Hoşgeldin",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q18639104",
+      "sl": 3
+    },
+    {
+      "label": "İşte Benim Stilim",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q18921235",
+      "sl": 3
+    },
+    {
+      "label": "Zümrüdüanka",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q19610751",
+      "sl": 3
+    },
+    {
+      "label": "Kaçak",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q19611660",
+      "sl": 3
+    },
+    {
+      "label": "Kertenkele",
+      "aliases": [
+        "The Lizard"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q19611683",
+      "sl": 3
+    },
+    {
+      "label": "Yeşil Deniz",
+      "aliases": [
+        "Sea of Green"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q19613142",
+      "sl": 3
+    },
+    {
+      "label": "Pembe ve Mavi",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q20474595",
+      "sl": 3
+    },
+    {
+      "label": "Alın Yazım",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q20476297",
+      "sl": 3
+    },
+    {
+      "label": "Analar ve Anneler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21523623",
+      "sl": 3
+    },
+    {
+      "label": "Yanık Koza",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25472675",
+      "sl": 3
+    },
+    {
+      "label": "Masum",
+      "aliases": [
+        "Masum dizisi"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q28823181",
+      "sl": 3
+    },
+    {
+      "label": "Canan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3720584",
+      "sl": 3
+    },
+    {
+      "label": "Ayrılık",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q4118487",
+      "sl": 3
+    },
+    {
+      "label": "Hakkını Helal Et",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4121893",
+      "sl": 3
+    },
+    {
+      "label": "Kayıt Dışı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q42417389",
+      "sl": 3
+    },
+    {
+      "label": "Avlu",
+      "aliases": [
+        "The Yard"
+      ],
+      "year": 2018,
+      "approx": false,
+      "src": "Q53651372",
+      "sl": 3
+    },
+    {
+      "label": "Şefkat Tepe",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q6001409",
+      "sl": 3
+    },
+    {
+      "label": "Mazi Kalbimde Yaradır",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q6028461",
+      "sl": 3
+    },
+    {
+      "label": "Nöbet",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q60576429",
+      "sl": 3
+    },
+    {
+      "label": "Şöhret",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6068692",
+      "sl": 3
+    },
+    {
+      "label": "Yağmur Zamanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6082194",
+      "sl": 3
+    },
+    {
+      "label": "Huzur Sokağı",
+      "aliases": [
+        "Peace street"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6084525",
+      "sl": 3
+    },
+    {
+      "label": "Aşk-ı Memnu",
+      "aliases": [],
+      "year": 1975,
+      "approx": false,
+      "src": "Q6087395",
+      "sl": 3
+    },
+    {
+      "label": "32. Gün",
+      "aliases": [],
+      "year": 1985,
+      "approx": false,
+      "src": "Q6095310",
+      "sl": 3
+    },
+    {
+      "label": "Alemin Kıralı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6095599",
+      "sl": 3
+    },
+    {
+      "label": "Yedi Numara",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6100086",
+      "sl": 3
+    },
+    {
+      "label": "Çılgın Bediş",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q6101177",
+      "sl": 3
+    },
+    {
+      "label": "Seksenler",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q6101572",
+      "sl": 3
+    },
+    {
+      "label": "Çocuklar Duymasın",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6101660",
+      "sl": 3
+    },
+    {
+      "label": "Doktorlar",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q6103574",
+      "sl": 3
+    },
+    {
+      "label": "Küçük Kadınlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6104845",
+      "sl": 3
+    },
+    {
+      "label": "Bir Litre Gözyaşı",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q61071543",
+      "sl": 3
+    },
+    {
+      "label": "Hanım Köylü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61077211",
+      "sl": 3
+    },
+    {
+      "label": "Kızlarım İçin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61077251",
+      "sl": 3
+    },
+    {
+      "label": "Tek Türkiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6112179",
+      "sl": 3
+    },
+    {
+      "label": "Adını Sen Koy",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q61141074",
+      "sl": 3
+    },
+    {
+      "label": "Sırlar Dünyası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6392980",
+      "sl": 3
+    },
+    {
+      "label": "İki Aile",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q6454716",
+      "sl": 3
+    },
+    {
+      "label": "Çok Güzel Hareketler 2",
+      "aliases": [
+        "Çok Güzel Hareketler"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q64590305",
+      "sl": 3
+    },
+    {
+      "label": "Melekler Korusun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6542152",
+      "sl": 3
+    },
+    {
+      "label": "Bıçak Sırtı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6818949",
+      "sl": 3
+    },
+    {
+      "label": "İkinci Bahar",
+      "aliases": [
+        "Second Spring"
+      ],
+      "year": 1998,
+      "approx": false,
+      "src": "Q7443557",
+      "sl": 3
+    },
+    {
+      "label": "Ya İstiklal Ya Ölüm",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q85728330",
+      "sl": 3
+    },
+    {
+      "label": "Alef",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85967797",
+      "sl": 3
+    },
+    {
+      "label": "Leke",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q85972600",
+      "sl": 3
+    },
+    {
+      "label": "Saygı: Bir Ercüment Çözer Dizisi",
+      "aliases": [
+        "Saygı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q85974581",
+      "sl": 3
+    },
+    {
+      "label": "Yarım Kalan Aşklar",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q97567948",
+      "sl": 3
+    },
+    {
+      "label": "Tövbeler Olsun",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q98650044",
+      "sl": 3
+    },
+    {
+      "label": "Şeref Sözü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q105086157",
+      "sl": 2
+    },
+    {
+      "label": "Seni Çok Bekledim",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q105205181",
+      "sl": 2
+    },
+    {
+      "label": "Şeref Bey",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q106695109",
+      "sl": 2
+    },
+    {
+      "label": "Seven Ne Yapmaz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q106961728",
+      "sl": 2
+    },
+    {
+      "label": "Yalancılar ve Mumları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109339829",
+      "sl": 2
+    },
+    {
+      "label": "Elbet Bir Gün",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109479519",
+      "sl": 2
+    },
+    {
+      "label": "Kanunsuz Topraklar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q110287925",
+      "sl": 2
+    },
+    {
+      "label": "Son Nefesime Kadar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q110859415",
+      "sl": 2
+    },
+    {
+      "label": "Gülümse Kaderine",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q111770766",
+      "sl": 2
+    },
+    {
+      "label": "Adı Sevgi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q112117393",
+      "sl": 2
+    },
+    {
+      "label": "İçimizdeki Ateş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q113239712",
+      "sl": 2
+    },
+    {
+      "label": "I Gefyra",
+      "aliases": [
+        "The Bridge"
+      ],
+      "year": 2022,
+      "approx": false,
+      "src": "Q113532848",
+      "sl": 2
+    },
+    {
+      "label": "Mükemmel Eşleşme",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q113870520",
+      "sl": 2
+    },
+    {
+      "label": "Andropoz",
+      "aliases": [
+        "Man on Pause"
+      ],
+      "year": 2022,
+      "approx": false,
+      "src": "Q114668232",
+      "sl": 2
+    },
+    {
+      "label": "Dokuz Oğuz",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q116599868",
+      "sl": 2
+    },
+    {
+      "label": "Çöp Adam",
+      "aliases": [
+        "The Stickman"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q116604891",
+      "sl": 2
+    },
+    {
+      "label": "Erkek Severse",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q116694565",
+      "sl": 2
+    },
+    {
+      "label": "Gönül Hırsızı",
+      "aliases": [],
+      "year": 1972,
+      "approx": true,
+      "src": "Q116821789",
+      "sl": 2
+    },
+    {
+      "label": "İkimizin Sırrı",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q117281304",
+      "sl": 2
+    },
+    {
+      "label": "The Actress",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q118876287",
+      "sl": 2
+    },
+    {
+      "label": "Akıncı",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q118946896",
+      "sl": 2
+    },
+    {
+      "label": "Bir Deli Rüzgar",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q118956346",
+      "sl": 2
+    },
+    {
+      "label": "Hicran",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119166468",
+      "sl": 2
+    },
+    {
+      "label": "Yalancı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119167548",
+      "sl": 2
+    },
+    {
+      "label": "Şubat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119167849",
+      "sl": 2
+    },
+    {
+      "label": "Bozkır",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119168321",
+      "sl": 2
+    },
+    {
+      "label": "Aşk ve Gurur",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119442923",
+      "sl": 2
+    },
+    {
+      "label": "Kısmet",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q120403536",
+      "sl": 2
+    },
+    {
+      "label": "Pars: Narkoterör",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12232143",
+      "sl": 2
+    },
+    {
+      "label": "Bir Derdim Var",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123562420",
+      "sl": 2
+    },
+    {
+      "label": "Biz Kimden Kaçiyorduk Anne?",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123923482",
+      "sl": 2
+    },
+    {
+      "label": "Magarsus",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q124024585",
+      "sl": 2
+    },
+    {
+      "label": "İnci Taneleri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q124363435",
+      "sl": 2
+    },
+    {
+      "label": "Koyu Kırmızı",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q12810423",
+      "sl": 2
+    },
+    {
+      "label": "Küçük Kıyamet",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12810529",
+      "sl": 2
+    },
+    {
+      "label": "Tatar Ramazan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12812086",
+      "sl": 2
+    },
+    {
+      "label": "Yol Arkadaşım",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12812623",
+      "sl": 2
+    },
+    {
+      "label": "İşler Güçler",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q12813032",
+      "sl": 2
+    },
+    {
+      "label": "Asaf",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q131363775",
+      "sl": 2
+    },
+    {
+      "label": "Bir İhtimal Daha Var",
+      "aliases": [
+        "Bet Your Life"
+      ],
+      "year": 2025,
+      "approx": false,
+      "src": "Q132851687",
+      "sl": 2
+    },
+    {
+      "label": "Aşkı Hatırla",
+      "aliases": [
+        "Reminder"
+      ],
+      "year": 2025,
+      "approx": false,
+      "src": "Q134608350",
+      "sl": 2
+    },
+    {
+      "label": "Geleceğe Mektuplar",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q135297611",
+      "sl": 2
+    },
+    {
+      "label": "Cennetin Çocukları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q136929163",
+      "sl": 2
+    },
+    {
+      "label": "Masumiyet Müzesi",
+      "aliases": [
+        "Museum of Innocence"
+      ],
+      "year": 2026,
+      "approx": false,
+      "src": "Q137786390",
+      "sl": 2
+    },
+    {
+      "label": "Rüya Gibi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q137856873",
+      "sl": 2
+    },
+    {
+      "label": "Doğanın Kanunu",
+      "aliases": [],
+      "year": 2026,
+      "approx": false,
+      "src": "Q140381060",
+      "sl": 2
+    },
+    {
+      "label": "Anne Yarısı",
+      "aliases": [],
+      "year": 2026,
+      "approx": false,
+      "src": "Q141555203",
+      "sl": 2
+    },
+    {
+      "label": "Uçurum",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q1426144",
+      "sl": 2
+    },
+    {
+      "label": "Ben de Özledim",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15078837",
+      "sl": 2
+    },
+    {
+      "label": "Leliko",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q15980118",
+      "sl": 2
+    },
+    {
+      "label": "Bahar Dalları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16633696",
+      "sl": 2
+    },
+    {
+      "label": "Karadağlar",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q16852301",
+      "sl": 2
+    },
+    {
+      "label": "X Factor",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q16875459",
+      "sl": 2
+    },
+    {
+      "label": "Çoban Yıldızı",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q16949544",
+      "sl": 2
+    },
+    {
+      "label": "Kocamın Ailesi",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q17488291",
+      "sl": 2
+    },
+    {
+      "label": "Böyle Bitmesin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q18018030",
+      "sl": 2
+    },
+    {
+      "label": "Ulan İstanbul",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q18814852",
+      "sl": 2
+    },
+    {
+      "label": "Sınırlar Arasında",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1905714",
+      "sl": 2
+    },
+    {
+      "label": "Muhteşem Yüzyıl",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q19346978",
+      "sl": 2
+    },
+    {
+      "label": "Muhteşem Yüzyıl",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q19346985",
+      "sl": 2
+    },
+    {
+      "label": "Adını Kalbime Yazdım",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q19610394",
+      "sl": 2
+    },
+    {
+      "label": "Aşktan Kaçılmaz",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q19610647",
+      "sl": 2
+    },
+    {
+      "label": "Cahide",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610872",
+      "sl": 2
+    },
+    {
+      "label": "Cumbadan Rumbaya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610937",
+      "sl": 2
+    },
+    {
+      "label": "Hünkarın Bir Günü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611526",
+      "sl": 2
+    },
+    {
+      "label": "Karaoğlan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611625",
+      "sl": 2
+    },
+    {
+      "label": "Samanyolu",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q19612401",
+      "sl": 2
+    },
+    {
+      "label": "Serçe Sarayı",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q19612466",
+      "sl": 2
+    },
+    {
+      "label": "Sönmüş Ocak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612576",
+      "sl": 2
+    },
+    {
+      "label": "Yazlıkçılar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613090",
+      "sl": 2
+    },
+    {
+      "label": "Yeniden Doğmak",
+      "aliases": [
+        "To Be Reborn"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19613123",
+      "sl": 2
+    },
+    {
+      "label": "Ütopya",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q20087014",
+      "sl": 2
+    },
+    {
+      "label": "Kuzey Rüzgarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20470483",
+      "sl": 2
+    },
+    {
+      "label": "Fesupanallah",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20472434",
+      "sl": 2
+    },
+    {
+      "label": "Kurt Kanunu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20473560",
+      "sl": 2
+    },
+    {
+      "label": "Cinayet",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q20474177",
+      "sl": 2
+    },
+    {
+      "label": "Deniz Yıldızı",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q20474531",
+      "sl": 2
+    },
+    {
+      "label": "Zeytin Tepesi",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q20476444",
+      "sl": 2
+    },
+    {
+      "label": "Yedi Güzel Adam",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20476913",
+      "sl": 2
+    },
+    {
+      "label": "Yersiz Yurtsuz",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q20476989",
+      "sl": 2
+    },
+    {
+      "label": "Baba Candır",
+      "aliases": [
+        "Father Dearest"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q21524172",
+      "sl": 2
+    },
+    {
+      "label": "Hatırla Gönül",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q21526210",
+      "sl": 2
+    },
+    {
+      "label": "Veda",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q21527280",
+      "sl": 2
+    },
+    {
+      "label": "Ötesiz İnsanlar",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q21528332",
+      "sl": 2
+    },
+    {
+      "label": "Big Brother Türkiye",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q21695494",
+      "sl": 2
+    },
+    {
+      "label": "Sungurlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q22284262",
+      "sl": 2
+    },
+    {
+      "label": "Kehribar",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q23296600",
+      "sl": 2
+    },
+    {
+      "label": "Tehlikeli Karım",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q23652113",
+      "sl": 2
+    },
+    {
+      "label": "Hırsız Polis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2491289",
+      "sl": 2
+    },
+    {
+      "label": "Büyük Sürgün Kafkasya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25472345",
+      "sl": 2
+    },
+    {
+      "label": "Seddülbahir 32 Saat",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q25472566",
+      "sl": 2
+    },
+    {
+      "label": "Yeter",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q25478895",
+      "sl": 2
+    },
+    {
+      "label": "Şahane Damat",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q26959521",
+      "sl": 2
+    },
+    {
+      "label": "Adı Efsane",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q29513909",
+      "sl": 2
+    },
+    {
+      "label": "İsimsizler",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q29573218",
+      "sl": 2
+    },
+    {
+      "label": "Umuda Kelepçe Vurulmaz",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q31189273",
+      "sl": 2
+    },
+    {
+      "label": "Yıldızlar Şahidim",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31190895",
+      "sl": 2
+    },
+    {
+      "label": "Savaşçı",
+      "aliases": [
+        "Warrior"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q31193337",
+      "sl": 2
+    },
+    {
+      "label": "Selena",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q4413542",
+      "sl": 2
+    },
+    {
+      "label": "Jet Sosyete",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q47393400",
+      "sl": 2
+    },
+    {
+      "label": "Belalı Baldız",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q4881896",
+      "sl": 2
+    },
+    {
+      "label": "Gece Gündüz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5529598",
+      "sl": 2
+    },
+    {
+      "label": "Bahtiyar Ölmez",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q59203702",
+      "sl": 2
+    },
+    {
+      "label": "Şahin Tepesi",
+      "aliases": [
+        "Şahinler Tepesi",
+        "Falcon Crest"
+      ],
+      "year": 2018,
+      "approx": false,
+      "src": "Q60191812",
+      "sl": 2
+    },
+    {
+      "label": "Kurşun Yarası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6041370",
+      "sl": 2
+    },
+    {
+      "label": "Küçük Hanımefendi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6046465",
+      "sl": 2
+    },
+    {
+      "label": "Zoraki Koca",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6052708",
+      "sl": 2
+    },
+    {
+      "label": "Sensiz Olmuyor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6053605",
+      "sl": 2
+    },
+    {
+      "label": "Zengin Kız Fakir Oğlan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6054224",
+      "sl": 2
+    },
+    {
+      "label": "Vazgeç Gönlüm",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6056433",
+      "sl": 2
+    },
+    {
+      "label": "Ekmek Teknesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6072828",
+      "sl": 2
+    },
+    {
+      "label": "Hepsi1",
+      "aliases": [
+        "Hepsi 1",
+        "Hepsi Bir"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q6073323",
+      "sl": 2
+    },
+    {
+      "label": "Hürrem Sultan",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q6077715",
+      "sl": 2
+    },
+    {
+      "label": "Alacakaranlık",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6079715",
+      "sl": 2
+    },
+    {
+      "label": "Keloğlan Masalları",
+      "aliases": [
+        "Keloğlan"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6080033",
+      "sl": 2
+    },
+    {
+      "label": "Türkan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6080142",
+      "sl": 2
+    },
+    {
+      "label": "Kaynanalar",
+      "aliases": [],
+      "year": 1974,
+      "approx": false,
+      "src": "Q6084249",
+      "sl": 2
+    },
+    {
+      "label": "Komedi Dükkanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6085570",
+      "sl": 2
+    },
+    {
+      "label": "Emir'in Yolu",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q6087471",
+      "sl": 2
+    },
+    {
+      "label": "Ferhunde Hanımlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6088957",
+      "sl": 2
+    },
+    {
+      "label": "Bizim Okul",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6089140",
+      "sl": 2
+    },
+    {
+      "label": "Lise Defteri",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q6090323",
+      "sl": 2
+    },
+    {
+      "label": "Ağır Roman Yeni Dünya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6091035",
+      "sl": 2
+    },
+    {
+      "label": "Tatlı Hayat",
+      "aliases": [
+        "Sweet Life"
+      ],
+      "year": 2001,
+      "approx": false,
+      "src": "Q6093404",
+      "sl": 2
+    },
+    {
+      "label": "Büyük Buluşma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6093536",
+      "sl": 2
+    },
+    {
+      "label": "Olacak O Kadar",
+      "aliases": [
+        "İsmi Lazım Değil"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6094020",
+      "sl": 2
+    },
+    {
+      "label": "Haneler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6095142",
+      "sl": 2
+    },
+    {
+      "label": "Avrupa Avrupa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6095899",
+      "sl": 2
+    },
+    {
+      "label": "Kayıp Şehir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6095978",
+      "sl": 2
+    },
+    {
+      "label": "Kanıt",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q6096748",
+      "sl": 2
+    },
+    {
+      "label": "Beyaz Gelincik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6098431",
+      "sl": 2
+    },
+    {
+      "label": "Bir Demet Tiyatro",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6098493",
+      "sl": 2
+    },
+    {
+      "label": "Türk Malı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6098526",
+      "sl": 2
+    },
+    {
+      "label": "Mavi Kelebekler",
+      "aliases": [
+        "Blue Butterflies"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6099422",
+      "sl": 2
+    },
+    {
+      "label": "Acayip Hikayeler",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q6102583",
+      "sl": 2
+    },
+    {
+      "label": "Bizimkiler",
+      "aliases": [],
+      "year": 1989,
+      "approx": false,
+      "src": "Q6102834",
+      "sl": 2
+    },
+    {
+      "label": "Benim Annem Bir Melek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6103443",
+      "sl": 2
+    },
+    {
+      "label": "Sizinkiler - Çatlak Yumurtalar",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q6104260",
+      "sl": 2
+    },
+    {
+      "label": "Parmaklıklar Ardında",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6105112",
+      "sl": 2
+    },
+    {
+      "label": "Aşkın Bedeli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61071640",
+      "sl": 2
+    },
+    {
+      "label": "Deli Gönül",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q61072351",
+      "sl": 2
+    },
+    {
+      "label": "Cesur Yürek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61077170",
+      "sl": 2
+    },
+    {
+      "label": "İçimdeki Fırtına",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q61077173",
+      "sl": 2
+    },
+    {
+      "label": "Ege'nin Hamsisi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q61077670",
+      "sl": 2
+    },
+    {
+      "label": "Kara Melek",
+      "aliases": [],
+      "year": 1997,
+      "approx": false,
+      "src": "Q6367533",
+      "sl": 2
+    },
+    {
+      "label": "Kim Milyoner Olmak İster",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q6409135",
+      "sl": 2
+    },
+    {
+      "label": "Bez Bebek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6419516",
+      "sl": 2
+    },
+    {
+      "label": "Çemberimde Gül Oya",
+      "aliases": [
+        "Yurdanur Eroğlu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6478338",
+      "sl": 2
+    },
+    {
+      "label": "Bir Aile Hikayesi",
+      "aliases": [
+        "Hayat Gibi"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q65220150",
+      "sl": 2
+    },
+    {
+      "label": "Kırık Kanatlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6588358",
+      "sl": 2
+    },
+    {
+      "label": "Doludizgin Yıllar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6778874",
+      "sl": 2
+    },
+    {
+      "label": "Aşk Ağlatır",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q73913670",
+      "sl": 2
+    },
+    {
+      "label": "Tozkoparan",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q85854582",
+      "sl": 2
+    },
+    {
+      "label": "Hizmetçiler",
+      "aliases": [
+        "Hizmetçiler dizi",
+        "Hizmetçiler dizisi"
+      ],
+      "year": 2020,
+      "approx": false,
+      "src": "Q85856835",
+      "sl": 2
+    },
+    {
+      "label": "Arkadaşlar İyidir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85968150",
+      "sl": 2
+    },
+    {
+      "label": "Beni Bırakma",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q85968795",
+      "sl": 2
+    },
+    {
+      "label": "Can Kırıkları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85969310",
+      "sl": 2
+    },
+    {
+      "label": "Yüzleşme",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85976650",
+      "sl": 2
+    },
+    {
+      "label": "Gençliğim Eyvah",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q96484263",
+      "sl": 2
+    },
+    {
+      "label": "Samanyolu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97014704",
+      "sl": 2
+    },
+    {
+      "label": "Büyük Yalan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97220556",
+      "sl": 2
+    },
+    {
+      "label": "Benim Adım Gültepe",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q97233612",
+      "sl": 2
+    },
+    {
+      "label": "Kara Ekmek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97237071",
+      "sl": 2
+    },
+    {
+      "label": "Servet",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97238024",
+      "sl": 2
+    },
+    {
+      "label": "Uğurlugiller",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97320524",
+      "sl": 2
+    },
+    {
+      "label": "Yüz Yüze",
+      "aliases": [
+        "Face to Face"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q98075934",
+      "sl": 2
+    },
+    {
+      "label": "Kampüsistan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q98091500",
+      "sl": 2
+    },
+    {
+      "label": "Nasreddin Hoca Zaman Yolcusu",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q98091604",
+      "sl": 2
+    },
+    {
+      "label": "Tozkoparan İskender",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q104640061",
+      "sl": 1
+    },
+    {
+      "label": "Ishq o'yinlari",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q106670367",
+      "sl": 1
+    },
+    {
+      "label": "Yuraklar jangi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q106696033",
+      "sl": 1
+    },
+    {
+      "label": "Z Takımı",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q106817692",
+      "sl": 1
+    },
+    {
+      "label": "Sedat Peker'in YouTube videoları",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q106996436",
+      "sl": 1
+    },
+    {
+      "label": "Kazara Aşk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q107477297",
+      "sl": 1
+    },
+    {
+      "label": "Uzak Şehrin Masalı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q108457046",
+      "sl": 1
+    },
+    {
+      "label": "Bebek İşi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q108463591",
+      "sl": 1
+    },
+    {
+      "label": "Vurgun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q108684917",
+      "sl": 1
+    },
+    {
+      "label": "Bana Baba Dedi",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q108864386",
+      "sl": 1
+    },
+    {
+      "label": "Hayal ve Gerçek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109010857",
+      "sl": 1
+    },
+    {
+      "label": "Uy Başuma Gelenler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109383715",
+      "sl": 1
+    },
+    {
+      "label": "Babam Çok Değişti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109383882",
+      "sl": 1
+    },
+    {
+      "label": "Sayın Bakanım",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109383920",
+      "sl": 1
+    },
+    {
+      "label": "İstanbul Muhafızları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109387427",
+      "sl": 1
+    },
+    {
+      "label": "Kezban Yenge",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109390889",
+      "sl": 1
+    },
+    {
+      "label": "Hükümsüz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109391662",
+      "sl": 1
+    },
+    {
+      "label": "Türkan Hanım'ın Konağı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109391693",
+      "sl": 1
+    },
+    {
+      "label": "Böyle mi Olacaktı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109392873",
+      "sl": 1
+    },
+    {
+      "label": "Fırtınalar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109392876",
+      "sl": 1
+    },
+    {
+      "label": "10 Bin Adım",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109393710",
+      "sl": 1
+    },
+    {
+      "label": "Dünya Hali",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109557748",
+      "sl": 1
+    },
+    {
+      "label": "Benim Hayatım",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q109587853",
+      "sl": 1
+    },
+    {
+      "label": "Terim",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q113612009",
+      "sl": 1
+    },
+    {
+      "label": "Gibi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114236564",
+      "sl": 1
+    },
+    {
+      "label": "Ayak İşleri",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q114391590",
+      "sl": 1
+    },
+    {
+      "label": "Hamlet",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q114828446",
+      "sl": 1
+    },
+    {
+      "label": "Bizim Aile",
+      "aliases": [],
+      "year": 1997,
+      "approx": false,
+      "src": "Q115604683",
+      "sl": 1
+    },
+    {
+      "label": "Yorgun Savaşçı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q115868976",
+      "sl": 1
+    },
+    {
+      "label": "Sokağın Çocukları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118929240",
+      "sl": 1
+    },
+    {
+      "label": "Gülümse Yeter",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118929377",
+      "sl": 1
+    },
+    {
+      "label": "Masum Değiliz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118929639",
+      "sl": 1
+    },
+    {
+      "label": "Evlat Kokusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118929642",
+      "sl": 1
+    },
+    {
+      "label": "Klavye Delikanlıları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118929644",
+      "sl": 1
+    },
+    {
+      "label": "Seni Kimler Aldı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118929655",
+      "sl": 1
+    },
+    {
+      "label": "Adım Başı Kafe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118929713",
+      "sl": 1
+    },
+    {
+      "label": "Dayan Yüreğim",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118929879",
+      "sl": 1
+    },
+    {
+      "label": "Bir Mucize Olsun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118929880",
+      "sl": 1
+    },
+    {
+      "label": "Yuvamdaki Düşman",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118929895",
+      "sl": 1
+    },
+    {
+      "label": "Eyvah Halam",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118929937",
+      "sl": 1
+    },
+    {
+      "label": "Etkileyici",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118946405",
+      "sl": 1
+    },
+    {
+      "label": "6 Mantı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118946579",
+      "sl": 1
+    },
+    {
+      "label": "Portatif Hüseyin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118946793",
+      "sl": 1
+    },
+    {
+      "label": "Kızlar Yurdu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118946798",
+      "sl": 1
+    },
+    {
+      "label": "Toprak ile Fidan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118946850",
+      "sl": 1
+    },
+    {
+      "label": "Umut Taksi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118946859",
+      "sl": 1
+    },
+    {
+      "label": "Hayatımın Şansı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118946861",
+      "sl": 1
+    },
+    {
+      "label": "Kağıt Ev",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118946906",
+      "sl": 1
+    },
+    {
+      "label": "Gurbet Kadını",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118947526",
+      "sl": 1
+    },
+    {
+      "label": "Dengi Dengine",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118947698",
+      "sl": 1
+    },
+    {
+      "label": "Gönül İşleri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118947833",
+      "sl": 1
+    },
+    {
+      "label": "Tatlı Bela Fadime",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118948053",
+      "sl": 1
+    },
+    {
+      "label": "Aile Saadeti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118948210",
+      "sl": 1
+    },
+    {
+      "label": "Büyük Sır",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118955976",
+      "sl": 1
+    },
+    {
+      "label": "Gurbetçiler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118955989",
+      "sl": 1
+    },
+    {
+      "label": "Eltiler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118955991",
+      "sl": 1
+    },
+    {
+      "label": "Çekiç ve Gül: Bir Behzat Ç. Hikayesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118956904",
+      "sl": 1
+    },
+    {
+      "label": "Aşk Yakar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118956906",
+      "sl": 1
+    },
+    {
+      "label": "Tetikçinin Oğlu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118958371",
+      "sl": 1
+    },
+    {
+      "label": "Savcı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119166077",
+      "sl": 1
+    },
+    {
+      "label": "Ahmet Abi'nin Vapuru",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119166079",
+      "sl": 1
+    },
+    {
+      "label": "Taşların Sırrı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119166084",
+      "sl": 1
+    },
+    {
+      "label": "Deniz Gurbetçileri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119166139",
+      "sl": 1
+    },
+    {
+      "label": "Başım Belada",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119166346",
+      "sl": 1
+    },
+    {
+      "label": "Mirasyediler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119166630",
+      "sl": 1
+    },
+    {
+      "label": "Bedel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119167231",
+      "sl": 1
+    },
+    {
+      "label": "Pulsar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119167385",
+      "sl": 1
+    },
+    {
+      "label": "Seyyar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119167503",
+      "sl": 1
+    },
+    {
+      "label": "Ayşecik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119167541",
+      "sl": 1
+    },
+    {
+      "label": "Reis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119167828",
+      "sl": 1
+    },
+    {
+      "label": "Saklı",
+      "aliases": [
+        "The Affair"
+      ],
+      "year": 2021,
+      "approx": false,
+      "src": "Q119167856",
+      "sl": 1
+    },
+    {
+      "label": "Hayatımın Rolü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119167895",
+      "sl": 1
+    },
+    {
+      "label": "Misafir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119167957",
+      "sl": 1
+    },
+    {
+      "label": "Yalaza",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119168149",
+      "sl": 1
+    },
+    {
+      "label": "Tozkoparan İskender: Gölge",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119442861",
+      "sl": 1
+    },
+    {
+      "label": "Kıyma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119442878",
+      "sl": 1
+    },
+    {
+      "label": "Search",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q119478409",
+      "sl": 1
+    },
+    {
+      "label": "Sen de Gitme",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119788650",
+      "sl": 1
+    },
+    {
+      "label": "Kızıl Elma",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q119999891",
+      "sl": 1
+    },
+    {
+      "label": "Vermem Seni Ellere",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q120403485",
+      "sl": 1
+    },
+    {
+      "label": "Utanmaz Adam",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q121888017",
+      "sl": 1
+    },
+    {
+      "label": "Kalpsiz Adam",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q12213173",
+      "sl": 1
+    },
+    {
+      "label": "Gelin",
+      "aliases": [
+        "Bride"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q122897458",
+      "sl": 1
+    },
+    {
+      "label": "Kader Bağları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123169106",
+      "sl": 1
+    },
+    {
+      "label": "Sessiz Fırtına",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123493874",
+      "sl": 1
+    },
+    {
+      "label": "Halil İbrahim Sofrası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123562419",
+      "sl": 1
+    },
+    {
+      "label": "Kod Adı Kırlangıç",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123784355",
+      "sl": 1
+    },
+    {
+      "label": "Prens",
+      "aliases": [
+        "The Prince"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q124024473",
+      "sl": 1
+    },
+    {
+      "label": "Mahsun J",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q125085751",
+      "sl": 1
+    },
+    {
+      "label": "Altın Kafes",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q125894818",
+      "sl": 1
+    },
+    {
+      "label": "Yalan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q126287676",
+      "sl": 1
+    },
+    {
+      "label": "Rüyalarda Buluşuruz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q126929964",
+      "sl": 1
+    },
+    {
+      "label": "Beni Böyle Sev",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12808815",
+      "sl": 1
+    },
+    {
+      "label": "Benim İçin Ağlama",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12808818",
+      "sl": 1
+    },
+    {
+      "label": "Beşinci Boyut",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12808852",
+      "sl": 1
+    },
+    {
+      "label": "Emret Komutanım Yeniden",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12809392",
+      "sl": 1
+    },
+    {
+      "label": "Her Şey Yolunda Merkez",
+      "aliases": [
+        "Herşey yolunda merkez",
+        "Her Şey Yolunda"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q12809946",
+      "sl": 1
+    },
+    {
+      "label": "Kalp Gözü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12810190",
+      "sl": 1
+    },
+    {
+      "label": "Kalp Gözü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12810191",
+      "sl": 1
+    },
+    {
+      "label": "Karanlıkta Koşanlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12810253",
+      "sl": 1
+    },
+    {
+      "label": "Kartallar Yüksek Uçar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12810279",
+      "sl": 1
+    },
+    {
+      "label": "Yalancı Romantik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12812535",
+      "sl": 1
+    },
+    {
+      "label": "Derin Sular",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q128802765",
+      "sl": 1
+    },
+    {
+      "label": "Karadut",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q130358303",
+      "sl": 1
+    },
+    {
+      "label": "Creature",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q131150194",
+      "sl": 1
+    },
+    {
+      "label": "Aşk Evlilik Boşanma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131353859",
+      "sl": 1
+    },
+    {
+      "label": "A Round of Applause",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q131353909",
+      "sl": 1
+    },
+    {
+      "label": "Çift Kişilik Oda",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q134545920",
+      "sl": 1
+    },
+    {
+      "label": "İstanbul Ansiklopedisi",
+      "aliases": [
+        "Istanbul Encyclopedia"
+      ],
+      "year": 2025,
+      "approx": false,
+      "src": "Q135449119",
+      "sl": 1
+    },
+    {
+      "label": "Sustalı Ceylan",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q135475133",
+      "sl": 1
+    },
+    {
+      "label": "Aşk ve Gözyaşı",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q136098257",
+      "sl": 1
+    },
+    {
+      "label": "Sekizinci Aile",
+      "aliases": [
+        "The Eighth Family"
+      ],
+      "year": 2025,
+      "approx": false,
+      "src": "Q136927874",
+      "sl": 1
+    },
+    {
+      "label": "To Love, To Lose",
+      "aliases": [],
+      "year": 2026,
+      "approx": false,
+      "src": "Q137455848",
+      "sl": 1
+    },
+    {
+      "label": "Baharı Beklerken",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q137700431",
+      "sl": 1
+    },
+    {
+      "label": "Lonely Hearts",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q137710458",
+      "sl": 1
+    },
+    {
+      "label": "Bize Bi'şey Olmaz",
+      "aliases": [
+        "We'll Be Fine"
+      ],
+      "year": 2026,
+      "approx": false,
+      "src": "Q138819073",
+      "sl": 1
+    },
+    {
+      "label": "Yaşar Yaşamaz",
+      "aliases": [],
+      "year": 1974,
+      "approx": false,
+      "src": "Q140546358",
+      "sl": 1
+    },
+    {
+      "label": "Doruk Altınkaya",
+      "aliases": [],
+      "year": 2026,
+      "approx": false,
+      "src": "Q141330672",
+      "sl": 1
+    },
+    {
+      "label": "Kim 500 Milyar İster?",
+      "aliases": [],
+      "year": 2000,
+      "approx": false,
+      "src": "Q16958801",
+      "sl": 1
+    },
+    {
+      "label": "Acımak",
+      "aliases": [],
+      "year": 1985,
+      "approx": false,
+      "src": "Q19610387",
+      "sl": 1
+    },
+    {
+      "label": "Ahududu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610439",
+      "sl": 1
+    },
+    {
+      "label": "Aldırma Gönül",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610466",
+      "sl": 1
+    },
+    {
+      "label": "Aliş ile Zeynep",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610490",
+      "sl": 1
+    },
+    {
+      "label": "Alçaktan Uçan Güvercin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610505",
+      "sl": 1
+    },
+    {
+      "label": "Annem Annem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610527",
+      "sl": 1
+    },
+    {
+      "label": "Annemi Hatırlıyorum",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610528",
+      "sl": 1
+    },
+    {
+      "label": "Aramızda Kalsın",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610544",
+      "sl": 1
+    },
+    {
+      "label": "Arka Sokaklar",
+      "aliases": [
+        "Arka Sokaklar 6"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19610559",
+      "sl": 1
+    },
+    {
+      "label": "At Gözlüğü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610580",
+      "sl": 1
+    },
+    {
+      "label": "Ateşten Günler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610594",
+      "sl": 1
+    },
+    {
+      "label": "Avrupa'da Türk İzleri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610599",
+      "sl": 1
+    },
+    {
+      "label": "Ayas'ın Maceraları",
+      "aliases": [
+        "RGG Ayas"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q19610606",
+      "sl": 1
+    },
+    {
+      "label": "Ayaşlı ile Kiracıları",
+      "aliases": [],
+      "year": 1989,
+      "approx": false,
+      "src": "Q19610607",
+      "sl": 1
+    },
+    {
+      "label": "Aysarının Zilleri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610622",
+      "sl": 1
+    },
+    {
+      "label": "Aşk Ekmek Hayaller",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610642",
+      "sl": 1
+    },
+    {
+      "label": "Baharın Bittiği Yer",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610660",
+      "sl": 1
+    },
+    {
+      "label": "Bay Alkolü Takdimimdir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610689",
+      "sl": 1
+    },
+    {
+      "label": "Bağdat Hatun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610696",
+      "sl": 1
+    },
+    {
+      "label": "Bağrıyanık Ömer ile Güzel Zeynep",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610701",
+      "sl": 1
+    },
+    {
+      "label": "Başka Olur Ağaların Düğünü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610705",
+      "sl": 1
+    },
+    {
+      "label": "Beyaz Karanfil",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610744",
+      "sl": 1
+    },
+    {
+      "label": "Beyaz Peçeli Kadın İstanbul'da",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610745",
+      "sl": 1
+    },
+    {
+      "label": "Beybaba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610746",
+      "sl": 1
+    },
+    {
+      "label": "Bir Ceza Avukatının Anıları: Emekli Başkan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610772",
+      "sl": 1
+    },
+    {
+      "label": "Bir Filiz Vardı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610775",
+      "sl": 1
+    },
+    {
+      "label": "Bir Kadının Penceresinden",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610782",
+      "sl": 1
+    },
+    {
+      "label": "Bir Milyara Bir Çocuk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610784",
+      "sl": 1
+    },
+    {
+      "label": "Bir Muharrir'in Ölümü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610786",
+      "sl": 1
+    },
+    {
+      "label": "Bir Yabancı Konuk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610790",
+      "sl": 1
+    },
+    {
+      "label": "Bir Yürek Satıldı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610792",
+      "sl": 1
+    },
+    {
+      "label": "Bir Ömrün Bedeli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610793",
+      "sl": 1
+    },
+    {
+      "label": "Bizi Güldürenler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610805",
+      "sl": 1
+    },
+    {
+      "label": "Bizim Ev",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610807",
+      "sl": 1
+    },
+    {
+      "label": "Bizim Ev",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610808",
+      "sl": 1
+    },
+    {
+      "label": "Bizim Mahalle",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610810",
+      "sl": 1
+    },
+    {
+      "label": "Bizim Sınıf",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610812",
+      "sl": 1
+    },
+    {
+      "label": "Boğaziçine Sığınanlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610833",
+      "sl": 1
+    },
+    {
+      "label": "Bugünün Saraylısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610848",
+      "sl": 1
+    },
+    {
+      "label": "Bugünün Saraylısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610849",
+      "sl": 1
+    },
+    {
+      "label": "Can Şenliği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610879",
+      "sl": 1
+    },
+    {
+      "label": "Caniko",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610883",
+      "sl": 1
+    },
+    {
+      "label": "Darısı Başınıza",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610959",
+      "sl": 1
+    },
+    {
+      "label": "Dedem, Gofret ve Ben",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610966",
+      "sl": 1
+    },
+    {
+      "label": "Dilruba Hanım",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611001",
+      "sl": 1
+    },
+    {
+      "label": "Diyet",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611010",
+      "sl": 1
+    },
+    {
+      "label": "Doksanlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611012",
+      "sl": 1
+    },
+    {
+      "label": "Doktorlar",
+      "aliases": [],
+      "year": 1989,
+      "approx": false,
+      "src": "Q19611014",
+      "sl": 1
+    },
+    {
+      "label": "Dokuzuncu Hariciye Koğuşu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611017",
+      "sl": 1
+    },
+    {
+      "label": "Dost Eller",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611021",
+      "sl": 1
+    },
+    {
+      "label": "Dudaktan Kalbe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611030",
+      "sl": 1
+    },
+    {
+      "label": "Dullar Pansiyonu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611032",
+      "sl": 1
+    },
+    {
+      "label": "Duvardaki Kan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611044",
+      "sl": 1
+    },
+    {
+      "label": "Duygu Çemberi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611045",
+      "sl": 1
+    },
+    {
+      "label": "Dönemeç",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611050",
+      "sl": 1
+    },
+    {
+      "label": "Dünya Durdukça-Mimar Sinan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611059",
+      "sl": 1
+    },
+    {
+      "label": "Elif Ana-Ayşe Kız",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611104",
+      "sl": 1
+    },
+    {
+      "label": "Esir Şehrin Gözyaşları - Bir Ferhat ile Şirin Hikayesi",
+      "aliases": [
+        "Esir Şehrin Gözyaşları"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19611152",
+      "sl": 1
+    },
+    {
+      "label": "Esir Şehrin İnsanları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611153",
+      "sl": 1
+    },
+    {
+      "label": "Evdekiler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611173",
+      "sl": 1
+    },
+    {
+      "label": "Eylül",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611189",
+      "sl": 1
+    },
+    {
+      "label": "Fatih Harbiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611223",
+      "sl": 1
+    },
+    {
+      "label": "Fedai",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611227",
+      "sl": 1
+    },
+    {
+      "label": "Ferhunde Kalfa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611263",
+      "sl": 1
+    },
+    {
+      "label": "Ferman",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611268",
+      "sl": 1
+    },
+    {
+      "label": "Fotoğraftakiler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611297",
+      "sl": 1
+    },
+    {
+      "label": "Gazoz Ağacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611316",
+      "sl": 1
+    },
+    {
+      "label": "Gecenin Öteki Yüzü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611317",
+      "sl": 1
+    },
+    {
+      "label": "Gençler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611325",
+      "sl": 1
+    },
+    {
+      "label": "Geçmiş Bahar Mimozaları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611331",
+      "sl": 1
+    },
+    {
+      "label": "Geçmişe Açılan Pencere",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611332",
+      "sl": 1
+    },
+    {
+      "label": "Geçmişin İzleri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611333",
+      "sl": 1
+    },
+    {
+      "label": "Giyim Kuşam Dünyası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611335",
+      "sl": 1
+    },
+    {
+      "label": "Gönül Dostları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611353",
+      "sl": 1
+    },
+    {
+      "label": "Gönül İşi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611356",
+      "sl": 1
+    },
+    {
+      "label": "Gönüller Sultanı Mevlana",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611358",
+      "sl": 1
+    },
+    {
+      "label": "Hacı Arif Bey",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611384",
+      "sl": 1
+    },
+    {
+      "label": "Hacı Bektaşı Veli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611386",
+      "sl": 1
+    },
+    {
+      "label": "Hakem Seyfi Dalmaz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611399",
+      "sl": 1
+    },
+    {
+      "label": "Hayırlı Bir Konu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611478",
+      "sl": 1
+    },
+    {
+      "label": "Hikayelerden Biri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611500",
+      "sl": 1
+    },
+    {
+      "label": "Hisseli Harikalar Kumpanyası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611508",
+      "sl": 1
+    },
+    {
+      "label": "Hüsnü Bey Amca",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611541",
+      "sl": 1
+    },
+    {
+      "label": "Kaldırım Serçesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611591",
+      "sl": 1
+    },
+    {
+      "label": "Kanun Savaşçıları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611604",
+      "sl": 1
+    },
+    {
+      "label": "Kara Elmas",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611612",
+      "sl": 1
+    },
+    {
+      "label": "Kavanozdaki Adam",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611643",
+      "sl": 1
+    },
+    {
+      "label": "Kaçaklar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611662",
+      "sl": 1
+    },
+    {
+      "label": "Kaçaklar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611663",
+      "sl": 1
+    },
+    {
+      "label": "Kınalı Kuzular",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611693",
+      "sl": 1
+    },
+    {
+      "label": "Kırık Hayatlar",
+      "aliases": [],
+      "year": 1985,
+      "approx": false,
+      "src": "Q19611694",
+      "sl": 1
+    },
+    {
+      "label": "Kirli Sarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611697",
+      "sl": 1
+    },
+    {
+      "label": "Kırmızı Işık",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611698",
+      "sl": 1
+    },
+    {
+      "label": "Kıssadan Hisseler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611702",
+      "sl": 1
+    },
+    {
+      "label": "Kurt ve Kuzu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611750",
+      "sl": 1
+    },
+    {
+      "label": "Kuşlu Çorap",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611782",
+      "sl": 1
+    },
+    {
+      "label": "Köy Doktoru",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611790",
+      "sl": 1
+    },
+    {
+      "label": "Köşe Dönücü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611791",
+      "sl": 1
+    },
+    {
+      "label": "Küstüm Çiçeği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611795",
+      "sl": 1
+    },
+    {
+      "label": "Küçük Ağa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611799",
+      "sl": 1
+    },
+    {
+      "label": "Küçük Dünya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611801",
+      "sl": 1
+    },
+    {
+      "label": "Lüküs Hayat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611828",
+      "sl": 1
+    },
+    {
+      "label": "Macide Öğretmen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611835",
+      "sl": 1
+    },
+    {
+      "label": "Mahmut Mangal",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611857",
+      "sl": 1
+    },
+    {
+      "label": "Manken",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611876",
+      "sl": 1
+    },
+    {
+      "label": "Mardin-Münih Hattı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611879",
+      "sl": 1
+    },
+    {
+      "label": "Metamorfoz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611968",
+      "sl": 1
+    },
+    {
+      "label": "Mihriban",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611984",
+      "sl": 1
+    },
+    {
+      "label": "Nehir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612120",
+      "sl": 1
+    },
+    {
+      "label": "Orta Bereket",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612207",
+      "sl": 1
+    },
+    {
+      "label": "Paranın Kiri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612246",
+      "sl": 1
+    },
+    {
+      "label": "Parkta Bir Sonbahar Günüydü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612250",
+      "sl": 1
+    },
+    {
+      "label": "Parmak Damgası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612251",
+      "sl": 1
+    },
+    {
+      "label": "Pembe İncili Kaftan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612261",
+      "sl": 1
+    },
+    {
+      "label": "Peri Kızı",
+      "aliases": [
+        "Peri kezi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19612262",
+      "sl": 1
+    },
+    {
+      "label": "Pertev Bey'in Üç Kızı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612264",
+      "sl": 1
+    },
+    {
+      "label": "Preveze Öncesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612291",
+      "sl": 1
+    },
+    {
+      "label": "Rıza Beyin Polisiye Öyküleri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612345",
+      "sl": 1
+    },
+    {
+      "label": "Roman Havası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612353",
+      "sl": 1
+    },
+    {
+      "label": "Ruhumun Aynası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612357",
+      "sl": 1
+    },
+    {
+      "label": "Saat Sabahın Dokuzu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612366",
+      "sl": 1
+    },
+    {
+      "label": "Saklı Kalan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612392",
+      "sl": 1
+    },
+    {
+      "label": "Sekiz Sütuna Manşet",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612438",
+      "sl": 1
+    },
+    {
+      "label": "Seni Çok Özledim",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612459",
+      "sl": 1
+    },
+    {
+      "label": "Sessiz Film",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612470",
+      "sl": 1
+    },
+    {
+      "label": "Sevda Çiçeği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612474",
+      "sl": 1
+    },
+    {
+      "label": "Sevginin Gücü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612476",
+      "sl": 1
+    },
+    {
+      "label": "Sevgiyi Öğrenen Adam",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612477",
+      "sl": 1
+    },
+    {
+      "label": "Seyahatname",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612478",
+      "sl": 1
+    },
+    {
+      "label": "Sızı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612516",
+      "sl": 1
+    },
+    {
+      "label": "Sizin Dersane",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612517",
+      "sl": 1
+    },
+    {
+      "label": "Sokak Şarkıcıları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612521",
+      "sl": 1
+    },
+    {
+      "label": "Süper Babaanne",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612607",
+      "sl": 1
+    },
+    {
+      "label": "Tatlı Çarşamba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612660",
+      "sl": 1
+    },
+    {
+      "label": "Tohum ve Toprak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612754",
+      "sl": 1
+    },
+    {
+      "label": "Türkmen Düğünü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612870",
+      "sl": 1
+    },
+    {
+      "label": "Uzak Kentin İnsanları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612917",
+      "sl": 1
+    },
+    {
+      "label": "Varsayalım İsmail",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612940",
+      "sl": 1
+    },
+    {
+      "label": "Vatandaş Ahmet Efendi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612950",
+      "sl": 1
+    },
+    {
+      "label": "Yalancı Dünya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613034",
+      "sl": 1
+    },
+    {
+      "label": "Yalnız Efe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613041",
+      "sl": 1
+    },
+    {
+      "label": "Yalnızlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613045",
+      "sl": 1
+    },
+    {
+      "label": "Yarın Artık Bugündür",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613064",
+      "sl": 1
+    },
+    {
+      "label": "Yarına Gülümsemek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613066",
+      "sl": 1
+    },
+    {
+      "label": "Yaz Evi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613084",
+      "sl": 1
+    },
+    {
+      "label": "Yeniden Çalıkuşu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613125",
+      "sl": 1
+    },
+    {
+      "label": "Yerim Seni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613137",
+      "sl": 1
+    },
+    {
+      "label": "Yılanların Öcü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613154",
+      "sl": 1
+    },
+    {
+      "label": "Yılkı Atı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613163",
+      "sl": 1
+    },
+    {
+      "label": "Yuva",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613212",
+      "sl": 1
+    },
+    {
+      "label": "Yuvadan 1 Kuş Uçtu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613214",
+      "sl": 1
+    },
+    {
+      "label": "Zaman Mekan Makinesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613251",
+      "sl": 1
+    },
+    {
+      "label": "Çaylar Şirketten",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613336",
+      "sl": 1
+    },
+    {
+      "label": "Çıplak Ayak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613371",
+      "sl": 1
+    },
+    {
+      "label": "Çok Sesli Bir Ölüm",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613390",
+      "sl": 1
+    },
+    {
+      "label": "Çözülme",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613407",
+      "sl": 1
+    },
+    {
+      "label": "Üç Kadın",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613595",
+      "sl": 1
+    },
+    {
+      "label": "Üç İstanbul",
+      "aliases": [
+        "Three Istanbul"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19613614",
+      "sl": 1
+    },
+    {
+      "label": "İbiş'in Rüyası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613624",
+      "sl": 1
+    },
+    {
+      "label": "İlk Aşk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613717",
+      "sl": 1
+    },
+    {
+      "label": "İslam'ın Şartları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613763",
+      "sl": 1
+    },
+    {
+      "label": "İstanbul",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613813",
+      "sl": 1
+    },
+    {
+      "label": "İstanbul Efendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613822",
+      "sl": 1
+    },
+    {
+      "label": "İttihat ve Terakki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613847",
+      "sl": 1
+    },
+    {
+      "label": "İz Peşinde",
+      "aliases": [
+        "Kanundan Kaçılmaz"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q19613858",
+      "sl": 1
+    },
+    {
+      "label": "İçimizden Biri: Yunus Emre",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613882",
+      "sl": 1
+    },
+    {
+      "label": "Şey Bey",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613962",
+      "sl": 1
+    },
+    {
+      "label": "Şimdi Onlar Düşünsün",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613983",
+      "sl": 1
+    },
+    {
+      "label": "Şıpsevdi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613985",
+      "sl": 1
+    },
+    {
+      "label": "Ayrılsak da Beraberiz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20471172",
+      "sl": 1
+    },
+    {
+      "label": "Makber",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20471237",
+      "sl": 1
+    },
+    {
+      "label": "1 Erkek 1 Kadın 2 Çocuk",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q20471853",
+      "sl": 1
+    },
+    {
+      "label": "Ben Onu Çok Sevdim",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q20472062",
+      "sl": 1
+    },
+    {
+      "label": "Memur Muzaffer",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20472148",
+      "sl": 1
+    },
+    {
+      "label": "IV. Murat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20472777",
+      "sl": 1
+    },
+    {
+      "label": "Bizden Kaçmaz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20472898",
+      "sl": 1
+    },
+    {
+      "label": "Mutlu Ol Yeter",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20472938",
+      "sl": 1
+    },
+    {
+      "label": "Büyük Yalan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20473828",
+      "sl": 1
+    },
+    {
+      "label": "Güzel Çirkin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20474055",
+      "sl": 1
+    },
+    {
+      "label": "Osmanlı Tokadı",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q20474360",
+      "sl": 1
+    },
+    {
+      "label": "Denizin Kanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20474552",
+      "sl": 1
+    },
+    {
+      "label": "Anladık Oldu Teşekkürler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20476665",
+      "sl": 1
+    },
+    {
+      "label": "Heredot Cevdet Saati",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21526236",
+      "sl": 1
+    },
+    {
+      "label": "Pırdino",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21526822",
+      "sl": 1
+    },
+    {
+      "label": "Sen Benimsin",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q21526941",
+      "sl": 1
+    },
+    {
+      "label": "Çarli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21527410",
+      "sl": 1
+    },
+    {
+      "label": "Şehrin Melekleri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21528440",
+      "sl": 1
+    },
+    {
+      "label": "Galip Derviş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21541474",
+      "sl": 1
+    },
+    {
+      "label": "Aile Reisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25472450",
+      "sl": 1
+    },
+    {
+      "label": "Sır Gibi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25472520",
+      "sl": 1
+    },
+    {
+      "label": "Savaşta Barışta Türk Ordusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25473243",
+      "sl": 1
+    },
+    {
+      "label": "Göç Zamanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25473713",
+      "sl": 1
+    },
+    {
+      "label": "Aziz Ahmet",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25475026",
+      "sl": 1
+    },
+    {
+      "label": "Bir Varmış Bir Yokmuş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25478877",
+      "sl": 1
+    },
+    {
+      "label": "Adak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25479151",
+      "sl": 1
+    },
+    {
+      "label": "Canısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25479567",
+      "sl": 1
+    },
+    {
+      "label": "Sırılsıklam",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25479592",
+      "sl": 1
+    },
+    {
+      "label": "Sevda Kuşun Kanadında",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q25480119",
+      "sl": 1
+    },
+    {
+      "label": "Öğretmen Kemal",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q27982240",
+      "sl": 1
+    },
+    {
+      "label": "Gözlerinde Son Gece",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31187843",
+      "sl": 1
+    },
+    {
+      "label": "Yüzyıllık Mühür",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31188050",
+      "sl": 1
+    },
+    {
+      "label": "Seviyor Sevmiyor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31188749",
+      "sl": 1
+    },
+    {
+      "label": "Maysa ve Bulut",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31190868",
+      "sl": 1
+    },
+    {
+      "label": "Tatlı Betüş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31192973",
+      "sl": 1
+    },
+    {
+      "label": "Bir Aşk Uğruna",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31192990",
+      "sl": 1
+    },
+    {
+      "label": "Dur Yolcu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31192999",
+      "sl": 1
+    },
+    {
+      "label": "Nasreddin Hoca",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31193150",
+      "sl": 1
+    },
+    {
+      "label": "Çocuklar Duymasın",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31193209",
+      "sl": 1
+    },
+    {
+      "label": "Şevkat Yerimdar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31193382",
+      "sl": 1
+    },
+    {
+      "label": "Türk Malı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31193392",
+      "sl": 1
+    },
+    {
+      "label": "Son Bahar",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q37800348",
+      "sl": 1
+    },
+    {
+      "label": "Astana - My Love",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q4071552",
+      "sl": 1
+    },
+    {
+      "label": "Bizim Evin Halleri",
+      "aliases": [],
+      "year": 2000,
+      "approx": false,
+      "src": "Q4919418",
+      "sl": 1
+    },
+    {
+      "label": "Disko Kralı",
+      "aliases": [
+        "Kingodisco"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5282326",
+      "sl": 1
+    },
+    {
+      "label": "Korsan TV",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5996018",
+      "sl": 1
+    },
+    {
+      "label": "Gülen Ayva Ağlayan Nar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5998512",
+      "sl": 1
+    },
+    {
+      "label": "Kim Bunlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6007462",
+      "sl": 1
+    },
+    {
+      "label": "Paparazzi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6016291",
+      "sl": 1
+    },
+    {
+      "label": "İki Kız Kardeş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6016331",
+      "sl": 1
+    },
+    {
+      "label": "Uykudan Önce",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6018903",
+      "sl": 1
+    },
+    {
+      "label": "Kuruntu Ailesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6021803",
+      "sl": 1
+    },
+    {
+      "label": "Zirvedekiler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6024614",
+      "sl": 1
+    },
+    {
+      "label": "İstasyondaki Pastane",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6025469",
+      "sl": 1
+    },
+    {
+      "label": "Arka Sokaklar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6027002",
+      "sl": 1
+    },
+    {
+      "label": "Arka Sokaklar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6028008",
+      "sl": 1
+    },
+    {
+      "label": "Arka Sokaklar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6028858",
+      "sl": 1
+    },
+    {
+      "label": "Fırat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6030123",
+      "sl": 1
+    },
+    {
+      "label": "Arka Sokaklar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6032897",
+      "sl": 1
+    },
+    {
+      "label": "Sevgili Dünürüm",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6033648",
+      "sl": 1
+    },
+    {
+      "label": "Sır Dosyası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6035644",
+      "sl": 1
+    },
+    {
+      "label": "Sıcağı Sıcağına",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6035744",
+      "sl": 1
+    },
+    {
+      "label": "Oğlum Adam Olacak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6040255",
+      "sl": 1
+    },
+    {
+      "label": "Seher Vakti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6044768",
+      "sl": 1
+    },
+    {
+      "label": "Marziye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6046342",
+      "sl": 1
+    },
+    {
+      "label": "Kadın İsterse",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6050835",
+      "sl": 1
+    },
+    {
+      "label": "Yasemince",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6054386",
+      "sl": 1
+    },
+    {
+      "label": "Güldünya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6055152",
+      "sl": 1
+    },
+    {
+      "label": "Gerçek Kesit",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6056444",
+      "sl": 1
+    },
+    {
+      "label": "Yaprak Dökümü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6056501",
+      "sl": 1
+    },
+    {
+      "label": "Işın Show",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q6056924",
+      "sl": 1
+    },
+    {
+      "label": "Yeşeren Düşler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q60572644",
+      "sl": 1
+    },
+    {
+      "label": "Gazi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6057781",
+      "sl": 1
+    },
+    {
+      "label": "Aileler Yarışıyor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6058385",
+      "sl": 1
+    },
+    {
+      "label": "Dikkat Şahan Çıkabilir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6059315",
+      "sl": 1
+    },
+    {
+      "label": "Uzaylı Zekiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6059717",
+      "sl": 1
+    },
+    {
+      "label": "Düşman Kardeşler",
+      "aliases": [
+        "Hostile Brothers"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6066891",
+      "sl": 1
+    },
+    {
+      "label": "Yalancı Yarim",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6068202",
+      "sl": 1
+    },
+    {
+      "label": "Kapalıçarşı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6068459",
+      "sl": 1
+    },
+    {
+      "label": "Unutma Beni",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q6070815",
+      "sl": 1
+    },
+    {
+      "label": "Erkek Tarafı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6073422",
+      "sl": 1
+    },
+    {
+      "label": "Zalim",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6074654",
+      "sl": 1
+    },
+    {
+      "label": "Umut Yolcuları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6075241",
+      "sl": 1
+    },
+    {
+      "label": "Altın Kızlar",
+      "aliases": [
+        "The Golden Girls"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q6075736",
+      "sl": 1
+    },
+    {
+      "label": "Gönül",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6076739",
+      "sl": 1
+    },
+    {
+      "label": "Vay Anam Vay",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6077099",
+      "sl": 1
+    },
+    {
+      "label": "Geniş Zamanlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6077313",
+      "sl": 1
+    },
+    {
+      "label": "Tatlı Kaçıklar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6077958",
+      "sl": 1
+    },
+    {
+      "label": "Saygılar Bizden",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6078182",
+      "sl": 1
+    },
+    {
+      "label": "Şeytan Ayrıntıda Gizlidir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6078765",
+      "sl": 1
+    },
+    {
+      "label": "Evlerden Biri",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q6079893",
+      "sl": 1
+    },
+    {
+      "label": "Küçük İbo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6079978",
+      "sl": 1
+    },
+    {
+      "label": "Sıdıka",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6080300",
+      "sl": 1
+    },
+    {
+      "label": "Hanımın Çiftliği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6080559",
+      "sl": 1
+    },
+    {
+      "label": "Bay Kamber",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6080981",
+      "sl": 1
+    },
+    {
+      "label": "Kül ve Ateş",
+      "aliases": [
+        "Iki Kizkardes"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6081665",
+      "sl": 1
+    },
+    {
+      "label": "Sultan Makamı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6082054",
+      "sl": 1
+    },
+    {
+      "label": "Kurşun Bilal",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6083126",
+      "sl": 1
+    },
+    {
+      "label": "Serseri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6084037",
+      "sl": 1
+    },
+    {
+      "label": "Tövbeler Tövbesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6084669",
+      "sl": 1
+    },
+    {
+      "label": "Şaban Askerde",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6085324",
+      "sl": 1
+    },
+    {
+      "label": "Aşağı Yukarı Yemişlililer",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6085445",
+      "sl": 1
+    },
+    {
+      "label": "Gülşen Abi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6085909",
+      "sl": 1
+    },
+    {
+      "label": "Günaydın İstanbul Kardeş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6086170",
+      "sl": 1
+    },
+    {
+      "label": "Güneydoğudan Öyküler Önce Vatan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6087417",
+      "sl": 1
+    },
+    {
+      "label": "Şubat Soğuğu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6087715",
+      "sl": 1
+    },
+    {
+      "label": "Kaygısızlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6087803",
+      "sl": 1
+    },
+    {
+      "label": "Emret Komutanım",
+      "aliases": [
+        "Yes Sir"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6087918",
+      "sl": 1
+    },
+    {
+      "label": "Doksandokuz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6088298",
+      "sl": 1
+    },
+    {
+      "label": "Çocuklar Ne Olacak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6088802",
+      "sl": 1
+    },
+    {
+      "label": "Bir Adam Yaratmak",
+      "aliases": [],
+      "year": 1938,
+      "approx": false,
+      "src": "Q6089018",
+      "sl": 1
+    },
+    {
+      "label": "Şaban ile Şirin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6089027",
+      "sl": 1
+    },
+    {
+      "label": "İbreti Ailem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6089089",
+      "sl": 1
+    },
+    {
+      "label": "Aşkım Aşkım",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6089134",
+      "sl": 1
+    },
+    {
+      "label": "Yamak Ahmet",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6089326",
+      "sl": 1
+    },
+    {
+      "label": "Gülbeyaz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6089561",
+      "sl": 1
+    },
+    {
+      "label": "Dedektif Memoli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6089827",
+      "sl": 1
+    },
+    {
+      "label": "Türk'ün Uzayla İmtihanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6089886",
+      "sl": 1
+    },
+    {
+      "label": "Baba Evi",
+      "aliases": [],
+      "year": 1997,
+      "approx": false,
+      "src": "Q6090258",
+      "sl": 1
+    },
+    {
+      "label": "Koçum Benim",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6090432",
+      "sl": 1
+    },
+    {
+      "label": "Yağmurdan Sonra",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6090493",
+      "sl": 1
+    },
+    {
+      "label": "Keşanlı Ali Destanı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6090723",
+      "sl": 1
+    },
+    {
+      "label": "Şaşıfelek Çıkmazı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6091405",
+      "sl": 1
+    },
+    {
+      "label": "Aynalı Tahir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6091746",
+      "sl": 1
+    },
+    {
+      "label": "Şehnaz Tango",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6092367",
+      "sl": 1
+    },
+    {
+      "label": "Deli Saraylı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6092604",
+      "sl": 1
+    },
+    {
+      "label": "Kollama",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6092940",
+      "sl": 1
+    },
+    {
+      "label": "Çapkın",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6093240",
+      "sl": 1
+    },
+    {
+      "label": "Canım Ailem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6093932",
+      "sl": 1
+    },
+    {
+      "label": "Ustura Kemal",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6094672",
+      "sl": 1
+    },
+    {
+      "label": "Ölüm Çiçekleri-Saraybosna",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6095242",
+      "sl": 1
+    },
+    {
+      "label": "Sıcak Saatler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6095300",
+      "sl": 1
+    },
+    {
+      "label": "Köprü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6095307",
+      "sl": 1
+    },
+    {
+      "label": "Yorgun Savaşçı",
+      "aliases": [],
+      "year": 1980,
+      "approx": false,
+      "src": "Q6095818",
+      "sl": 1
+    },
+    {
+      "label": "İzmir Çetesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6095825",
+      "sl": 1
+    },
+    {
+      "label": "Perihan Abla",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6096368",
+      "sl": 1
+    },
+    {
+      "label": "Sıkı Dostlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6096526",
+      "sl": 1
+    },
+    {
+      "label": "Küçük Besleme",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6096575",
+      "sl": 1
+    },
+    {
+      "label": "Hayat Türküsü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6096643",
+      "sl": 1
+    },
+    {
+      "label": "Ayrılsak da Beraberiz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6097000",
+      "sl": 1
+    },
+    {
+      "label": "Papatyam",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6097306",
+      "sl": 1
+    },
+    {
+      "label": "Baba Ocağı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6097331",
+      "sl": 1
+    },
+    {
+      "label": "Sağır Oda",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6097822",
+      "sl": 1
+    },
+    {
+      "label": "Karayılan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6097888",
+      "sl": 1
+    },
+    {
+      "label": "Kahve Bahane",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6098081",
+      "sl": 1
+    },
+    {
+      "label": "Sakarya Fırat",
+      "aliases": [
+        "Sakaryafırat"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6098703",
+      "sl": 1
+    },
+    {
+      "label": "İnce İnce Yasemince",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6099149",
+      "sl": 1
+    },
+    {
+      "label": "Çiçek Taksi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6099212",
+      "sl": 1
+    },
+    {
+      "label": "Sultan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6099215",
+      "sl": 1
+    },
+    {
+      "label": "En Son Babalar Duyar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6099338",
+      "sl": 1
+    },
+    {
+      "label": "Örümcek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6100133",
+      "sl": 1
+    },
+    {
+      "label": "Ruhsar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6100335",
+      "sl": 1
+    },
+    {
+      "label": "Süper Baba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6100906",
+      "sl": 1
+    },
+    {
+      "label": "Yılan Hikayesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6101060",
+      "sl": 1
+    },
+    {
+      "label": "Hayat Bilgisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6101485",
+      "sl": 1
+    },
+    {
+      "label": "Çocuklar Duymasın",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6101914",
+      "sl": 1
+    },
+    {
+      "label": "Kurtuluş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6102413",
+      "sl": 1
+    },
+    {
+      "label": "Pis Yedili",
+      "aliases": [
+        "Pis Yedili dizisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6103085",
+      "sl": 1
+    },
+    {
+      "label": "Üvey Baba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6103310",
+      "sl": 1
+    },
+    {
+      "label": "Eyvah Kızım Büyüdü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6103739",
+      "sl": 1
+    },
+    {
+      "label": "Zehirli Çiçek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6103804",
+      "sl": 1
+    },
+    {
+      "label": "Mahallenin Muhtarları",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q6103813",
+      "sl": 1
+    },
+    {
+      "label": "Bu Kalp Seni Unutur mu?",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6104472",
+      "sl": 1
+    },
+    {
+      "label": "Yeditepe İstanbul",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61071165",
+      "sl": 1
+    },
+    {
+      "label": "Mahşer-Nabucco'nun Zehri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61071225",
+      "sl": 1
+    },
+    {
+      "label": "Şen Yuva",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61071358",
+      "sl": 1
+    },
+    {
+      "label": "Bayanlar Baylar",
+      "aliases": [
+        "Ladies and Gentlemen"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q61071507",
+      "sl": 1
+    },
+    {
+      "label": "Zerda",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61071594",
+      "sl": 1
+    },
+    {
+      "label": "Belene",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61071736",
+      "sl": 1
+    },
+    {
+      "label": "Kalbim Ege'de Kaldı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61071850",
+      "sl": 1
+    },
+    {
+      "label": "Aşk Kapıyı Çalınca",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61071927",
+      "sl": 1
+    },
+    {
+      "label": "Feride",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61071928",
+      "sl": 1
+    },
+    {
+      "label": "Riziko!",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61071949",
+      "sl": 1
+    },
+    {
+      "label": "Nasreddin Hoca",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61072303",
+      "sl": 1
+    },
+    {
+      "label": "Lise Devriyesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61072355",
+      "sl": 1
+    },
+    {
+      "label": "İki Yalancı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61072407",
+      "sl": 1
+    },
+    {
+      "label": "Tutsak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61072761",
+      "sl": 1
+    },
+    {
+      "label": "Ver Elini Aşk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61072762",
+      "sl": 1
+    },
+    {
+      "label": "Sevda'nın Bahçesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61072769",
+      "sl": 1
+    },
+    {
+      "label": "Gülizar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61073306",
+      "sl": 1
+    },
+    {
+      "label": "Bartu Ben",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61074632",
+      "sl": 1
+    },
+    {
+      "label": "Darısı Başımıza",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61075605",
+      "sl": 1
+    },
+    {
+      "label": "Koca Koca Yalanlar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61076225",
+      "sl": 1
+    },
+    {
+      "label": "Yaparsın Aşkım",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61076793",
+      "sl": 1
+    },
+    {
+      "label": "İkizler Memo-Can",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61076813",
+      "sl": 1
+    },
+    {
+      "label": "Ağlama Anne",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61077047",
+      "sl": 1
+    },
+    {
+      "label": "Kalk Gidelim",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q61077056",
+      "sl": 1
+    },
+    {
+      "label": "Aslan Ailem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61077153",
+      "sl": 1
+    },
+    {
+      "label": "İstanbul Sokakları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61077204",
+      "sl": 1
+    },
+    {
+      "label": "Hayati ve Diğerleri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61077238",
+      "sl": 1
+    },
+    {
+      "label": "Kocaman Ailem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61077239",
+      "sl": 1
+    },
+    {
+      "label": "4N1K İlk Aşk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61077254",
+      "sl": 1
+    },
+    {
+      "label": "Aile İşi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61077358",
+      "sl": 1
+    },
+    {
+      "label": "Hıyanet Sarmalı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61077638",
+      "sl": 1
+    },
+    {
+      "label": "İki Dünya Arasında",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61077642",
+      "sl": 1
+    },
+    {
+      "label": "Yetim Gönüller",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61077648",
+      "sl": 1
+    },
+    {
+      "label": "Zil Çalınca Avı",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q6500014",
+      "sl": 1
+    },
+    {
+      "label": "Hıçkırık",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q65220069",
+      "sl": 1
+    },
+    {
+      "label": "Eski Hikâye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q65220304",
+      "sl": 1
+    },
+    {
+      "label": "Meleklerin Aşkı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q65220492",
+      "sl": 1
+    },
+    {
+      "label": "Tek Yürek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q65220556",
+      "sl": 1
+    },
+    {
+      "label": "Vurgun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q65220560",
+      "sl": 1
+    },
+    {
+      "label": "Sihirli Annem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6577336",
+      "sl": 1
+    },
+    {
+      "label": "Kod Adı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6611703",
+      "sl": 1
+    },
+    {
+      "label": "Sevdim Seni Bir Kere",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q74054472",
+      "sl": 1
+    },
+    {
+      "label": "Tutunamayanlar",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q85844500",
+      "sl": 1
+    },
+    {
+      "label": "Beyaz Karanfil",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85968829",
+      "sl": 1
+    },
+    {
+      "label": "Bir Deli Sevda",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85968907",
+      "sl": 1
+    },
+    {
+      "label": "Bir Deniz Hikayesi",
+      "aliases": [
+        "A Sea Story"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q85968910",
+      "sl": 1
+    },
+    {
+      "label": "Bir Umut Yeter",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85968942",
+      "sl": 1
+    },
+    {
+      "label": "Canevim",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85969333",
+      "sl": 1
+    },
+    {
+      "label": "Eşref Saati",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85970319",
+      "sl": 1
+    },
+    {
+      "label": "Familya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85970365",
+      "sl": 1
+    },
+    {
+      "label": "Gel Dese Aşk",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q85970718",
+      "sl": 1
+    },
+    {
+      "label": "Kaçak Gelinler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85972042",
+      "sl": 1
+    },
+    {
+      "label": "Kurşun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85972330",
+      "sl": 1
+    },
+    {
+      "label": "Kızlar Sınıfı",
+      "aliases": [
+        "The Girls Class"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q85972542",
+      "sl": 1
+    },
+    {
+      "label": "Nefes Nefese",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85973471",
+      "sl": 1
+    },
+    {
+      "label": "Sihirli Safiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85974884",
+      "sl": 1
+    },
+    {
+      "label": "Zapping Ailesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85976690",
+      "sl": 1
+    },
+    {
+      "label": "Zengin ve Yoksul",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85976726",
+      "sl": 1
+    },
+    {
+      "label": "İncir Ağacı",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q86522721",
+      "sl": 1
+    },
+    {
+      "label": "Çıplak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q96827895",
+      "sl": 1
+    },
+    {
+      "label": "Farklı Desenler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97235674",
+      "sl": 1
+    },
+    {
+      "label": "Kafa Doktoru",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97235982",
+      "sl": 1
+    },
+    {
+      "label": "Ferhat ile Sirin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97274473",
+      "sl": 1
+    },
+    {
+      "label": "Bizim Kuruntu Ailesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97320425",
+      "sl": 1
+    },
+    {
+      "label": "Cesaretin Var Mı Aşka",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97321084",
+      "sl": 1
+    },
+    {
+      "label": "Dudullu Postası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97321085",
+      "sl": 1
+    },
+    {
+      "label": "Not Defteri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97567827",
+      "sl": 1
+    },
+    {
+      "label": "Bücür Cadı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97599052",
+      "sl": 1
+    },
+    {
+      "label": "Yarım Elma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97599119",
+      "sl": 1
+    },
+    {
+      "label": "Sıfır Bir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97648766",
+      "sl": 1
+    },
+    {
+      "label": "Zeliha'nın Gözleri",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q98926775",
+      "sl": 1
+    },
+    {
+      "label": "Senden Önce",
+      "aliases": [
+        "Betrayals",
+        "Before You",
+        "Till Death"
+      ],
+      "year": 2024,
+      "approx": false,
+      "src": "Q109298124",
+      "sl": 0
+    },
+    {
+      "label": "Altay",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118689092",
+      "sl": 0
+    },
+    {
+      "label": "Vahşi Şeyler",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q118929232",
+      "sl": 0
+    },
+    {
+      "label": "Sıfırıncı Gün",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q118946473",
+      "sl": 0
+    },
+    {
+      "label": "Sinekli Bakkal",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q120379784",
+      "sl": 0
+    },
+    {
+      "label": "İyi Aile Robotu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q120648482",
+      "sl": 0
+    },
+    {
+      "label": "Ibn-I Sina",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q121889911",
+      "sl": 0
+    },
+    {
+      "label": "Kızlar Yurdu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q122872642",
+      "sl": 0
+    },
+    {
+      "label": "Tanrı Misafiri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q122872845",
+      "sl": 0
+    },
+    {
+      "label": "Deli Divane",
+      "aliases": [],
+      "year": 1997,
+      "approx": false,
+      "src": "Q122897383",
+      "sl": 0
+    },
+    {
+      "label": "Berivan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q122897404",
+      "sl": 0
+    },
+    {
+      "label": "Zehirli Sarmaşık",
+      "aliases": [
+        "Poison Ivy"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q122897425",
+      "sl": 0
+    },
+    {
+      "label": "Sen Allah'ın Bir Lütfusun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q122897437",
+      "sl": 0
+    },
+    {
+      "label": "Ezo Gelin",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q123537757",
+      "sl": 0
+    },
+    {
+      "label": "Aslında Özgürsün",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q124527143",
+      "sl": 0
+    },
+    {
+      "label": "Kuvvetli Bir Alkış",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q124632978",
+      "sl": 0
+    },
+    {
+      "label": "Korkma Ben Yanındayım",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q125142611",
+      "sl": 0
+    },
+    {
+      "label": "Karım ve Annem",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q125274592",
+      "sl": 0
+    },
+    {
+      "label": "Kadın Severse",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12810167",
+      "sl": 0
+    },
+    {
+      "label": "Türkiye'nin Dev Yapıları",
+      "aliases": [
+        "Turkey's Giant Structures"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q130463111",
+      "sl": 0
+    },
+    {
+      "label": "The Graft",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q137636942",
+      "sl": 0
+    },
+    {
+      "label": "Trafiği Öğreniyoruz",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q137948419",
+      "sl": 0
+    },
+    {
+      "label": "Üç Buçuk",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q138545988",
+      "sl": 0
+    },
+    {
+      "label": "Arka Sokaklar Çocuklar",
+      "aliases": [],
+      "year": 2027,
+      "approx": false,
+      "src": "Q140782693",
+      "sl": 0
+    },
+    {
+      "label": "Greta Gümüşlük",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q141492661",
+      "sl": 0
+    },
+    {
+      "label": "Disney Channel Mucizevi Haberler",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q141598967",
+      "sl": 0
+    },
+    {
+      "label": "Kalp Hırsızı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611593",
+      "sl": 0
+    },
+    {
+      "label": "Milat",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q20472439",
+      "sl": 0
+    },
+    {
+      "label": "Dinozor Makineler",
+      "aliases": [
+        "Dinosaur Machines"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q29578445",
+      "sl": 0
+    },
+    {
+      "label": "Bu Ne Bu?",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q29578470",
+      "sl": 0
+    },
+    {
+      "label": "Görünen Adam",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q29983199",
+      "sl": 0
+    },
+    {
+      "label": "29 Numaralı Uçuş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6068299",
+      "sl": 0
+    },
+    {
+      "label": "Hekimoğlu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6086071",
+      "sl": 0
+    },
+    {
+      "label": "Çakıl Taşları",
+      "aliases": [
+        "Pebbles"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6090541",
+      "sl": 0
+    },
+    {
+      "label": "Yeditepe İstanbul",
+      "aliases": [],
+      "year": 2001,
+      "approx": false,
+      "src": "Q6090765",
+      "sl": 0
+    },
+    {
+      "label": "Bizim Yenge",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q6092964",
+      "sl": 0
+    },
+    {
+      "label": "Kılıç Günü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6097033",
+      "sl": 0
+    },
+    {
+      "label": "Doru",
+      "aliases": [
+        "Doru dizi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q85126098",
+      "sl": 0
+    },
+    {
+      "label": "Bir Annenin Günahı",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q85849298",
+      "sl": 0
+    },
+    {
+      "label": "Çarkıfelek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q88683361",
+      "sl": 0
+    },
+    {
+      "label": "Yunus Emre",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q88808028",
+      "sl": 0
+    },
+    {
+      "label": "Hayat Mucizelere Gebe",
+      "aliases": [
+        "Aska Gebe"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q97237029",
+      "sl": 0
+    }
+  ]
+}

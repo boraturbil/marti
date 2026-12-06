@@ -30,7 +30,7 @@ const AUTO = {};                                   // auto-flagged answers: { id
 const flag = (id, answer, reason) => { (AUTO[id] = AUTO[id] || []).push({ answer, reason }); };
 const words = x => String(x).trim().split(/s+/).length;
 
-const QFILES = ['q_demo.js', 'q_demo2.js'].map(f => path.join(V3, 'data', f));
+const QFILES = ['q_demo.js', 'q_demo2.js', 'q_new100.js'].map(f => path.join(V3, 'data', f));
 const PUSH = /^(\s*r\.PUSULLA_QUESTIONS\.push\()(\{.*\})(\);\s*)$/;
 function readQs() {
   const qs = [];

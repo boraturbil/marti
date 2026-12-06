@@ -1,0 +1,664 @@
+[
+ {
+  "id": "tr_gazete_01",
+  "cat": "turkiye",
+  "subject": "TÜRK GAZETESİ",
+  "text": "Bir tane TÜRK GAZETESİ söyle.",
+  "pool": "tr_gazete",
+  "scene": "tr_gazete",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["The New York Times", "The Guardian", "Le Monde", "Der Spiegel", "Bild"],
+    "reason": "Bu yabancı bir gazetedir, Türk gazetesi değildir."
+   },
+   {
+    "aliases": ["TRT 1", "Show TV", "Kanal D", "NTV", "CNN Türk"],
+    "reason": "Bu bir televizyon kanalıdır, gazete değildir."
+   },
+   {
+    "aliases": ["Uykusuz", "Penguen", "Leman", "Kafa", "Atlas"],
+    "reason": "Bu bir dergidir, günlük gazete değildir."
+   }
+  ]
+ },
+ {
+  "id": "tr_tv_kanali_01",
+  "cat": "turkiye",
+  "subject": "TÜRK TELEVİZYON KANALI",
+  "text": "Bir tane TÜRK TELEVİZYON KANALI söyle.",
+  "pool": "tr_tv_kanali",
+  "scene": "tr_tv_kanali",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["BBC", "CNN", "ABC", "NBC", "CBS", "Fox News"],
+    "reason": "Bu yabancı bir televizyon kanalıdır, Türk kanalı değildir."
+   },
+   {
+    "aliases": ["Netflix", "Disney+", "BluTV", "Exxen", "YouTube"],
+    "reason": "Bu bir dijital yayın platformudur, geleneksel televizyon kanalı değildir."
+   },
+   {
+    "aliases": ["Hürriyet", "Milliyet", "Cumhuriyet", "Sözcü"],
+    "reason": "Bu bir gazetedir, televizyon kanalı değildir."
+   }
+  ]
+ },
+ {
+  "id": "tr_banka_01",
+  "cat": "turkiye",
+  "subject": "TÜRKİYE BANKASI",
+  "text": "Bir tane TÜRKİYE BANKASI söyle.",
+  "pool": "tr_banka",
+  "scene": "tr_banka",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["JPMorgan Chase", "Bank of America", "Deutsche Bank", "Barclays", "UBS"],
+    "reason": "Bu yurt dışındaki bir bankadır, Türkiye'de faaliyet gösteren yerel banka değildir."
+   },
+   {
+    "aliases": ["Visa", "Mastercard", "Troy", "Papara", "PayPal"],
+    "reason": "Bu bir ödeme ağı veya elektronik para kuruluşudur, banka değildir."
+   },
+   {
+    "aliases": ["Borsa İstanbul", "SPK", "BDDK", "TMSF"],
+    "reason": "Bu bir finansal kurum veya düzenleyici kuruldur, banka değildir."
+   }
+  ]
+ },
+ {
+  "id": "market_zinciri_01",
+  "cat": "marka",
+  "subject": "TÜRKİYE MARKET ZİNCİRİ",
+  "text": "Bir tane TÜRKİYE MARKET ZİNCİRİ söyle.",
+  "pool": "market_zinciri",
+  "scene": "market_zinciri",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": ["Walmart", "Lidl", "Aldi", "Tesco", "Costco"],
+    "reason": "Bu yurt dışındaki bir market zinciridir, Türkiye'de şubesi yoktur."
+   },
+   {
+    "aliases": ["Trendyol", "Hepsiburada", "Getir", "Yemeksepeti", "Amazon"],
+    "reason": "Bu bir çevrimiçi alışveriş veya hızlı teslimat platformudur, fiziksel market zinciri değildir."
+   },
+   {
+    "aliases": ["Teknosa", "MediaMarkt", "Vatan Bilgisayar", "Koçtaş", "IKEA"],
+    "reason": "Bu elektronik veya yapı marketidir, gıda/süpermarket zinciri değildir."
+   }
+  ]
+ },
+ {
+  "id": "makarna_01",
+  "cat": "mutfak",
+  "subject": "MAKARNA ÇEŞİDİ",
+  "text": "Bir tane MAKARNA ÇEŞİDİ söyle.",
+  "pool": "makarna",
+  "scene": "makarna",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": ["Pesto", "Bolonez", "Alfredo", "Arrabbiata", "Napoliten"],
+    "reason": "Bu bir makarna sosudur, makarna çeşidi değildir."
+   },
+   {
+    "aliases": ["Barilla", "Filiz", "Nuh'un Ankara", "Pastavilla", "Oba"],
+    "reason": "Bu bir makarna markasıdır, makarna çeşidi değildir."
+   },
+   {
+    "aliases": ["Pilav", "Bulgur", "Risotto", "Pizza"],
+    "reason": "Bu başka bir yemek veya tahıl ürünüdür, makarna çeşidi değildir."
+   }
+  ]
+ },
+ {
+  "id": "kahve_cesidi_01",
+  "cat": "mutfak",
+  "subject": "KAHVE ÇEŞİDİ",
+  "text": "Bir tane KAHVE ÇEŞİDİ söyle.",
+  "pool": "kahve_cesidi",
+  "scene": "kahve_cesidi",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": ["Starbucks", "Kahve Dünyası", "EspressoLab", "Tchibo", "Jacobs"],
+    "reason": "Bu bir kahve markası veya zinciridir, kahve çeşidi değildir."
+   },
+   {
+    "aliases": ["Çay", "Yeşil çay", "Ihlamur", "Adaçayı", "Salep", "Sıcak çikolata"],
+    "reason": "Bu başka bir sıcak içecektir, kahve çeşidi değildir."
+   },
+   {
+    "aliases": ["French press", "Chemex", "Moka pot", "Cezve"],
+    "reason": "Bu bir kahve demleme ekipmanıdır, kahve çeşidi değildir."
+   }
+  ]
+ },
+ {
+  "id": "ekmek_hamur_01",
+  "cat": "mutfak",
+  "subject": "EKMEK YA DA HAMUR İŞİ",
+  "text": "Bir tane EKMEK YA DA HAMUR İŞİ söyle.",
+  "pool": "ekmek_hamur",
+  "scene": "ekmek_hamur",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": ["Baklava", "Künefe", "Tulumba", "Revani", "Sütlaç"],
+    "reason": "Bu bir tatlıdır, ekmek veya tuzlu hamur işi değildir."
+   },
+   {
+    "aliases": ["Pilav", "Makarna", "Mercimek çorbası", "Kuru fasulye"],
+    "reason": "Bu bir yemek veya çorbadır, ekmek ya da hamur işi değildir."
+   },
+   {
+    "aliases": ["Un", "Maya", "Hamur", "Buğday"],
+    "reason": "Bu bir malzemedir, pişmiş ekmek ya da hamur işi değildir."
+   }
+  ]
+ },
+ {
+  "id": "dunya_yemegi_01",
+  "cat": "mutfak",
+  "subject": "DÜNYA MUTFAĞINDAN YEMEK",
+  "text": "Bir tane DÜNYA MUTFAĞINDAN YEMEK söyle.",
+  "pool": "dunya_yemegi",
+  "scene": "dunya_yemegi",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": ["Lahmacun", "İskender kebap", "Adana kebap", "Döner", "Mantı", "Karnıyarık", "İmam bayıldı"],
+    "reason": "Bu Türk mutfağına ait bir yemektir; soruda yabancı dünya mutfaklarından yemek istenmektedir."
+   },
+   {
+    "aliases": ["Tiramisu", "Cheesecake", "Makaron", "Churros", "Profiterol"],
+    "reason": "Bu bir tatlıdır, ana yemek değildir."
+   },
+   {
+    "aliases": ["Kola", "Ayran", "Espresso", "Matcha"],
+    "reason": "Bu bir içecektir, yemek değildir."
+   }
+  ]
+ },
+ {
+  "id": "kuruyemis_01",
+  "cat": "mutfak",
+  "subject": "KURUYEMİŞ",
+  "text": "Bir tane KURUYEMİŞ söyle.",
+  "pool": "kuruyemis",
+  "scene": "kuruyemis",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": ["Cips", "Patlamış mısır", "Kraker", "Çubuk kraker", "Bisküvi"],
+    "reason": "Bu paketli atıştırmalıktır, kuruyemiş değildir."
+   },
+   {
+    "aliases": ["Elma", "Muz", "Portakal", "Çilek", "Karpuz"],
+    "reason": "Bu taze meyvedir, kuruyemiş değildir."
+   },
+   {
+    "aliases": ["Nohut", "Mercimek", "Kuru fasulye", "Pirinç"],
+    "reason": "Bu bir bakliyat veya tahıldır, kuruyemiş değildir."
+   }
+  ]
+ },
+ {
+  "id": "sos_01",
+  "cat": "mutfak",
+  "subject": "SOS",
+  "text": "Bir tane SOS söyle.",
+  "pool": "sos",
+  "scene": "sos",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": ["Tuz", "Karabiber", "Pul biber", "Kekik", "Kimyon", "Sumak"],
+    "reason": "Bu bir baharattır, sos değildir."
+   },
+   {
+    "aliases": ["Zeytinyağı", "Tereyağı", "Ayçiçek yağı", "Sirke"],
+    "reason": "Bu temel bir yağ veya sirkedir, hazırlanmış sos değildir."
+   },
+   {
+    "aliases": ["Heinz", "Calve", "Tat", "Hellmann's"],
+    "reason": "Bu bir sos markasıdır, sos çeşidi değildir."
+   }
+  ]
+ },
+ {
+  "id": "zeytinyagli_01",
+  "cat": "mutfak",
+  "subject": "ZEYTİNYAĞLI YEMEK",
+  "text": "Bir tane ZEYTİNYAĞLI YEMEK söyle.",
+  "pool": "zeytinyagli",
+  "scene": "zeytinyagli",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": ["Karnıyarık", "Hünkar beğendi", "Adana kebap", "İskender", "Etli kuru fasulye", "İzmir köfte"],
+    "reason": "Bu etli veya kıymalı bir yemektir, zeytinyağlı yemek değildir."
+   },
+   {
+    "aliases": ["Mercimek çorbası", "Tarhana çorbası", "Yayla çorbası"],
+    "reason": "Bu bir çorbadır, zeytinyağlı yemek değildir."
+   },
+   {
+    "aliases": ["Baklava", "Sütlaç", "Kazandibi", "Revani"],
+    "reason": "Bu bir tatlıdır, zeytinyağlı yemek değildir."
+   }
+  ]
+ },
+ {
+  "id": "meze_01",
+  "cat": "mutfak",
+  "subject": "MEZE",
+  "text": "Bir tane MEZE söyle.",
+  "pool": "meze",
+  "scene": "meze",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": ["Adana kebap", "İskender", "Döner", "Kuru fasulye", "Mantı"],
+    "reason": "Bu bir ana yemektir, meze değildir."
+   },
+   {
+    "aliases": ["Mercimek çorbası", "İşkembe çorbası", "Ezogelin"],
+    "reason": "Bu bir çorbadır, meze değildir."
+   },
+   {
+    "aliases": ["Baklava", "Künefe", "Sütlaç", "Helva"],
+    "reason": "Bu bir tatlıdır, meze değildir."
+   }
+  ]
+ },
+ {
+  "id": "bakliyat_01",
+  "cat": "mutfak",
+  "subject": "BAKLİYAT",
+  "text": "Bir tane BAKLİYAT söyle.",
+  "pool": "bakliyat",
+  "scene": "bakliyat",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": ["Pirinç", "Bulgur", "Buğday", "Arpa", "Yulaf", "Mısır"],
+    "reason": "Bu bir tahıldır, bakliyat (baklagil) değildir."
+   },
+   {
+    "aliases": ["Fındık", "Ceviz", "Badem", "Antep fıstığı", "Kaju"],
+    "reason": "Bu bir kuruyemiştir, bakliyat değildir."
+   },
+   {
+    "aliases": ["Patates", "Domates", "Soğan", "Havuç", "Ispanak"],
+    "reason": "Bu bir sebzedir, bakliyat değildir."
+   }
+  ]
+ },
+ {
+  "id": "cikolata_markasi_01",
+  "cat": "marka",
+  "subject": "ÇİKOLATA MARKASI",
+  "text": "Bir tane ÇİKOLATA MARKASI söyle.",
+  "pool": "cikolata_markasi",
+  "scene": "cikolata_markasi",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["Lay's", "Doritos", "Ruffles", "Pringles", "Cheetos"],
+    "reason": "Bu bir cips markasıdır, çikolata markası değildir."
+   },
+   {
+    "aliases": ["Coca-Cola", "Pepsi", "Fanta", "Red Bull"],
+    "reason": "Bu bir içecek markasıdır, çikolata markası değildir."
+   },
+   {
+    "aliases": ["Bitter", "Sütlü çikolata", "Beyaz çikolata", "Kakao"],
+    "reason": "Bu bir çikolata türü veya ham maddesidir, marka değildir."
+   }
+  ]
+ },
+ {
+  "id": "spor_markasi_01",
+  "cat": "marka",
+  "subject": "SPOR GİYİM MARKASI",
+  "text": "Bir tane SPOR GİYİM MARKASI söyle.",
+  "pool": "spor_markasi",
+  "scene": "spor_markasi",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["Gucci", "Prada", "Louis Vuitton", "Chanel", "Zara", "H&M"],
+    "reason": "Bu genel moda veya lüks giyim markasıdır, spor giyim markası değildir."
+   },
+   {
+    "aliases": ["Futbol", "Basketbol", "Tenis", "Yüzme"],
+    "reason": "Bu bir spor dalıdır, marka değildir."
+   },
+   {
+    "aliases": ["Galatasaray", "Fenerbahçe", "Beşiktaş", "Real Madrid"],
+    "reason": "Bu bir spor kulübüdür, spor giyim markası değildir."
+   }
+  ]
+ },
+ {
+  "id": "uygulama_01",
+  "cat": "teknoloji",
+  "subject": "MOBİL UYGULAMA",
+  "text": "Bir tane MOBİL UYGULAMA söyle.",
+  "pool": "uygulama",
+  "scene": "uygulama",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["Android", "iOS", "Windows", "macOS", "Linux"],
+    "reason": "Bu bir işletim sistemidir, mobil uygulama değildir."
+   },
+   {
+    "aliases": ["iPhone", "Samsung Galaxy", "Xiaomi", "iPad"],
+    "reason": "Bu bir telefon veya tablet donanımıdır, mobil uygulama değildir."
+   },
+   {
+    "aliases": ["AutoCAD", "SolidWorks", "Photoshop", "WinRAR"],
+    "reason": "Bu ağırlıklı olarak masaüstü bilgisayarda kullanılan bir yazılımdır, mobil uygulama değildir."
+   }
+  ]
+ },
+ {
+  "id": "web_sitesi_01",
+  "cat": "teknoloji",
+  "subject": "WEB SİTESİ",
+  "text": "Bir tane WEB SİTESİ söyle.",
+  "pool": "web_sitesi",
+  "scene": "web_sitesi",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["Google Chrome", "Safari", "Firefox", "Opera", "Microsoft Edge"],
+    "reason": "Bu bir web tarayıcısıdır, web sitesi değildir."
+   },
+   {
+    "aliases": ["Windows", "Android", "iOS", "Linux"],
+    "reason": "Bu bir işletim sistemidir, web sitesi değildir."
+   },
+   {
+    "aliases": ["HTML", "CSS", "JavaScript", "HTTP"],
+    "reason": "Bu bir web teknolojisi veya protokolüdür, web sitesi değildir."
+   }
+  ]
+ },
+ {
+  "id": "teknoloji_sirketi_01",
+  "cat": "teknoloji",
+  "subject": "TEKNOLOJİ ŞİRKETİ",
+  "text": "Bir tane TEKNOLOJİ ŞİRKETİ söyle.",
+  "pool": "teknoloji_sirketi",
+  "scene": "teknoloji_sirketi",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["iPhone", "Android", "Windows", "PlayStation", "ChatGPT"],
+    "reason": "Bu bir ürün veya yazılımdır, teknoloji şirketi değildir."
+   },
+   {
+    "aliases": ["Nike", "Adidas", "Coca-Cola", "McDonald's", "Zara"],
+    "reason": "Bu giyim veya gıda şirketidir, teknoloji şirketi değildir."
+   },
+   {
+    "aliases": ["Elon Musk", "Bill Gates", "Steve Jobs", "Mark Zuckerberg"],
+    "reason": "Bu bir teknoloji girişimcisidir, şirket adı değildir."
+   }
+  ]
+ },
+ {
+  "id": "bilgisayar_markasi_01",
+  "cat": "teknoloji",
+  "subject": "BİLGİSAYAR MARKASI",
+  "text": "Bir tane BİLGİSAYAR MARKASI söyle.",
+  "pool": "bilgisayar_markasi",
+  "scene": "bilgisayar_markasi",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["Windows", "macOS", "Linux", "Ubuntu"],
+    "reason": "Bu bir işletim sistemidir, bilgisayar markası değildir."
+   },
+   {
+    "aliases": ["Nvidia", "AMD", "Intel", "Kingston", "Western Digital"],
+    "reason": "Bu bir işlemci, ekran kartı veya bileşen üreticisidir; bilgisayar markası değildir."
+   },
+   {
+    "aliases": ["Google", "Meta", "Netflix", "Spotify"],
+    "reason": "Bu bir internet/yazılım şirketidir, bilgisayar markası değildir."
+   }
+  ]
+ },
+ {
+  "id": "yazilim_01",
+  "cat": "teknoloji",
+  "subject": "YAZILIM PROGRAMI",
+  "text": "Bir tane YAZILIM PROGRAMI söyle.",
+  "pool": "yazilim",
+  "scene": "yazilim",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["Windows", "macOS", "Linux", "Android", "iOS"],
+    "reason": "Bu bir işletim sistemidir, tekil yazılım programı değildir."
+   },
+   {
+    "aliases": ["Python", "Java", "C++", "JavaScript", "Rust"],
+    "reason": "Bu bir programlama dilidir, yazılım programı değildir."
+   },
+   {
+    "aliases": ["İşlemci", "Ekran kartı", "Anakart", "RAM", "Klavye"],
+    "reason": "Bu bir bilgisayar donanım parçasıdır, yazılım değildir."
+   }
+  ]
+ },
+ {
+  "id": "elektronik_markasi_01",
+  "cat": "marka",
+  "subject": "ELEKTRONİK MARKASI",
+  "text": "Bir tane ELEKTRONİK MARKASI söyle.",
+  "pool": "elektronik_markasi",
+  "scene": "elektronik_markasi",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["Televizyon", "Buzdolabı", "Çamaşır makinesi", "Kulaklık", "Telefon"],
+    "reason": "Bu bir cihaz türüdür, elektronik markası değildir."
+   },
+   {
+    "aliases": ["Nike", "Zara", "Gucci", "Coca-Cola", "Ülker"],
+    "reason": "Bu giyim veya gıda markasıdır, elektronik markası değildir."
+   },
+   {
+    "aliases": ["Teknosa", "MediaMarkt", "Vatan Bilgisayar"],
+    "reason": "Bu bir elektronik perakende mağazasıdır, üretici marka değildir."
+   }
+  ]
+ },
+ {
+  "id": "fast_food_01",
+  "cat": "marka",
+  "subject": "FAST FOOD ZİNCİRİ",
+  "text": "Bir tane FAST FOOD ZİNCİRİ söyle.",
+  "pool": "fast_food",
+  "scene": "fast_food",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["Hamburger", "Pizza", "Patates kızartması", "Nugget", "Tost"],
+    "reason": "Bu bir yiyecektir, fast food zinciri değildir."
+   },
+   {
+    "aliases": ["Starbucks", "Gloria Jean's", "Caffè Nero", "Caribou Coffee"],
+    "reason": "Bu bir kahve zinciridir, fast food restoran zinciri değildir."
+   },
+   {
+    "aliases": ["Yemeksepeti", "Getir", "Trendyol Yemek", "Uber Eats"],
+    "reason": "Bu bir yemek sipariş uygulamasıdır, fast food zinciri değildir."
+   }
+  ]
+ },
+ {
+  "id": "moda_markasi_01",
+  "cat": "marka",
+  "subject": "MODA MARKASI",
+  "text": "Bir tane MODA MARKASI söyle.",
+  "pool": "moda_markasi",
+  "scene": "moda_markasi",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["Apple", "Samsung", "Sony", "Toyota", "BMW"],
+    "reason": "Bu bir teknoloji veya otomotiv markasıdır, moda markası değildir."
+   },
+   {
+    "aliases": ["Pantolon", "Elbise", "Ceket", "Gömlek", "Ayakkabı"],
+    "reason": "Bu bir giyim ürünüdür, moda markası değildir."
+   },
+   {
+    "aliases": ["Trendyol", "Hepsiburada", "Amazon", "Boyner"],
+    "reason": "Bu çok markalı bir mağaza veya pazaryeridir, tekil moda markası değildir."
+   }
+  ]
+ },
+ {
+  "id": "gazli_icecek_01",
+  "cat": "marka",
+  "subject": "GAZLI İÇECEK MARKASI",
+  "text": "Bir tane GAZLI İÇECEK MARKASI söyle.",
+  "pool": "gazli_icecek",
+  "scene": "gazli_icecek",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["Erikli", "Saka", "Hayat Su", "Damla Su", "Pınar Su"],
+    "reason": "Bu durgun içme suyu markasıdır, gazlı içecek markası değildir."
+   },
+   {
+    "aliases": ["Cappy", "Dimes", "Tamek", "Lipton Ice Tea", "Fuse Tea"],
+    "reason": "Bu meyve suyu veya soğuk çay markasıdır, gazlı içecek değildir."
+   },
+   {
+    "aliases": ["Efes Pilsen", "Tuborg", "Heineken", "Carlsberg"],
+    "reason": "Bu alkollü içecek (bira) markasıdır, alkolsüz gazlı içecek markası değildir."
+   }
+  ]
+ },
+ {
+  "id": "motosiklet_markasi_01",
+  "cat": "marka",
+  "subject": "MOTOSİKLET MARKASI",
+  "text": "Bir tane MOTOSİKLET MARKASI söyle.",
+  "pool": "motosiklet_markasi",
+  "scene": "motosiklet_markasi",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["Toyota", "Mercedes-Benz", "Volkswagen", "Ford", "Renault", "Fiat", "Ferrari"],
+    "reason": "Bu bir otomobil üreticisidir, motosiklet markası değildir."
+   },
+   {
+    "aliases": ["Salcano", "Bianchi", "Kron", "Carraro", "Trek"],
+    "reason": "Bu bir bisiklet markasıdır, motosiklet markası değildir."
+   },
+   {
+    "aliases": ["Scooter", "Chopper", "Enduro", "Naked"],
+    "reason": "Bu bir motosiklet türüdür, marka değildir."
+   }
+  ]
+ },
+ {
+  "id": "saat_markasi_01",
+  "cat": "marka",
+  "subject": "SAAT MARKASI",
+  "text": "Bir tane SAAT MARKASI söyle.",
+  "pool": "saat_markasi",
+  "scene": "saat_markasi",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["Kronograf", "Otomatik saat", "Akıllı saat", "Cep saati", "Duvar saati"],
+    "reason": "Bu bir saat türüdür, saat markası değildir."
+   },
+   {
+    "aliases": ["Ray-Ban", "Oakley", "Persol", "Carrera"],
+    "reason": "Bu bir gözlük markasıdır, saat markası değildir."
+   },
+   {
+    "aliases": ["Pandora", "Swarovski", "Atasay", "Altınbaş"],
+    "reason": "Bu bir takı veya kuyumculuk markasıdır, saat markası değildir."
+   }
+  ]
+ },
+ {
+  "id": "kozmetik_markasi_01",
+  "cat": "marka",
+  "subject": "KOZMETİK MARKASI",
+  "text": "Bir tane KOZMETİK MARKASI söyle.",
+  "pool": "kozmetik_markasi",
+  "scene": "kozmetik_markasi",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["Ruj", "Rimel", "Fondöten", "Parfüm", "Şampuan", "Krem"],
+    "reason": "Bu bir kozmetik ürünüdür, marka adı değildir."
+   },
+   {
+    "aliases": ["Gratis", "Watsons", "Rossmann", "Eve Shop"],
+    "reason": "Bu bir kişisel bakım mağaza zinciridir, üretici kozmetik markası değildir."
+   },
+   {
+    "aliases": ["Omo", "Ariel", "Fairy", "Domestos", "Cif"],
+    "reason": "Bu bir ev temizlik/deterjan markasıdır, kozmetik markası değildir."
+   }
+  ]
+ },
+ {
+  "id": "oyuncak_markasi_01",
+  "cat": "marka",
+  "subject": "OYUNCAK MARKASI",
+  "text": "Bir tane OYUNCAK MARKASI söyle.",
+  "pool": "oyuncak_markasi",
+  "scene": "oyuncak_markasi",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": ["PlayStation", "Xbox", "Nintendo Switch", "Game Boy"],
+    "reason": "Bu bir video oyun konsoludur, oyuncak markası değildir."
+   },
+   {
+    "aliases": ["Toyzz Shop", "Armağan Oyuncak", "D&R", "Joker"],
+    "reason": "Bu bir oyuncak mağaza zinciridir, oyuncak markası değildir."
+   },
+   {
+    "aliases": ["Peluş ayı", "Oyuncak araba", "Yapboz", "Topaç", "Uçurtma"],
+    "reason": "Bu bir oyuncak türüdür, marka değildir."
+   }
+  ]
+ }
+]

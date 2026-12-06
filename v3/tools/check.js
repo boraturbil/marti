@@ -89,6 +89,24 @@ function main() {
       }
     }
 
+    let manualApproved = null;
+    const manPath = path.join(args.dataDir, 'manual', pid + '.js');
+    if (fs.existsSync(manPath)) {
+      try {
+        delete globalThis.PUSULLA_MANUAL;
+        delete require.cache[require.resolve(manPath)];
+        const mod = require(manPath);
+        const man = (globalThis.PUSULLA_MANUAL && globalThis.PUSULLA_MANUAL[pid]) || (mod && mod[pid]) || mod;
+        const aliasMap = man && (man.alias || man.aliases);
+        if (aliasMap && typeof aliasMap === 'object') {
+          manualApproved = new Map();
+          for (const [k, list] of Object.entries(aliasMap)) {
+            manualApproved.set(matcher.normFold(k), new Set((list || []).map((a) => matcher.normFold(a))));
+          }
+        }
+      } catch (e) { /* ignore */ }
+    }
+
     const otherLabels = new Set(rows.map((r) => matcher.normFold(r.label)));
     for (let i = 0; i < rows.length; i++) {
       const r = rows[i];
@@ -96,20 +114,45 @@ function main() {
       if (r.year !== null && r.year !== undefined && !isValidYear(r.year, 2026)) {
         err(`Havuz ${pid}[${i}] (${r.label}): gecersiz yil (${r.year})`);
       }
+      const appr = manualApproved ? manualApproved.get(matcher.normFold(r.label)) : null;
       for (const al of r.aliases || []) {
         if (!isNfc(al)) err(`Havuz ${pid}[${i}] (${r.label}): alias NFC degil ("${al}")`);
-        // f&8 alias oyunda olmamali
-        if ((r.f & 8) !== 0 && isSuspicious(al, r.label, otherLabels)) {
+        // f&8 alias oyunda olmamali (data/manual ile acikca onaylananlar haric)
+        if ((r.f & 8) !== 0 && isSuspicious(al, r.label, otherLabels) && !(appr && appr.has(matcher.normFold(al)))) {
           err(`Havuz ${pid}[${i}] (${r.label}): supheli alias oyuna yazilmis ("${al}")`);
         }
       }
     }
   }
 
-  // Butce kontrolu
-  const totalBytes = dirSizeBytes(args.dataDir);
-  if (totalBytes > TOTAL_BUDGET_BYTES) {
-    err(`Toplam data/ boyutu butceyi asiyor: ${(totalBytes / 1024).toFixed(1)} KB > ${(TOTAL_BUDGET_BYTES / 1024).toFixed(0)} KB`);
+  // Butce kontrolu: yalniz index.html acilisinda yuklenen veri dosyalari sayilir
+  // (data/manual, data/share ve lazy havuzlar haric; lazy havuz toplami ayri raporlanir).
+  const v3Dir = path.resolve(__dirname, '..');
+  const indexHtmlPath = path.join(v3Dir, 'index.html');
+  let startDataBytes = 0;
+  let lazyPoolBytes = 0;
+  const indexLoadedSet = new Set();
+  if (fs.existsSync(indexHtmlPath)) {
+    const html = fs.readFileSync(indexHtmlPath, 'utf8');
+    for (const m of html.matchAll(/<script\b[^>]*?\bsrc="([^"]+)"/gi)) {
+      const rel = m[1].split('?')[0];
+      if (/^data\//i.test(rel) || /^pool_registry\.js$/i.test(rel)) {
+        const full = path.resolve(v3Dir, rel);
+        if (fs.existsSync(full) && !indexLoadedSet.has(full)) {
+          indexLoadedSet.add(full);
+          startDataBytes += fs.statSync(full).size;
+        }
+      }
+    }
+  } else {
+    startDataBytes = dirSizeBytes(args.dataDir);
+  }
+  for (const pf of poolFiles) {
+    const full = path.join(poolDir, pf);
+    if (!indexLoadedSet.has(full)) lazyPoolBytes += fs.statSync(full).size;
+  }
+  if (startDataBytes > TOTAL_BUDGET_BYTES) {
+    err(`Baslangic veri boyutu butceyi asiyor: ${(startDataBytes / 1024).toFixed(1)} KB > ${(TOTAL_BUDGET_BYTES / 1024).toFixed(0)} KB`);
   }
 
   // 3. Sorulari yukle (data/q_*.js)
@@ -236,15 +279,27 @@ function main() {
       }
 
       // invalid <-> satir cakismasi
+      // strictInvalid: gecersiz yazim yalniz katlama altinda havuzla cakisiyorsa (or. Kaş / Kas)
+      // ve tam normalize edilmis bicimi havuzda yoksa matcher bunu strictInvalid ile ayirir.
       const poolKeySet = new Set();
+      const poolNormSet = new Set();
       for (const r of rows) {
         poolKeySet.add(matcher.normFold(r.label));
-        for (const al of r.aliases || []) poolKeySet.add(matcher.normFold(al));
+        poolNormSet.add(matcher.normalize(r.label));
+        for (const al of r.aliases || []) {
+          poolKeySet.add(matcher.normFold(al));
+          poolNormSet.add(matcher.normalize(al));
+        }
       }
       for (const grp of q.invalid || []) {
         for (const invAl of grp.aliases || []) {
-          if (poolKeySet.has(matcher.normFold(invAl))) {
-            err(`Soru ${q.id}: invalid alias "${invAl}" havuz satiri ile cakisiyor`);
+          const invNorm = matcher.normalize(invAl);
+          const invFold = matcher.fold(invNorm);
+          if (poolKeySet.has(invFold)) {
+            const handledByStrict = invNorm !== invFold && !poolNormSet.has(invNorm);
+            if (!handledByStrict) {
+              err(`Soru ${q.id}: invalid alias "${invAl}" havuz satiri ile cakisiyor`);
+            }
           }
         }
       }
@@ -253,7 +308,7 @@ function main() {
 
   for (const w of warnings) console.warn('UYARI:', w);
   for (const e of errors) console.error('HATA:', e);
-  console.log(`check.js ozet -> Havuz: ${poolFiles.length}, HATA: ${errors.length}, UYARI: ${warnings.length}`);
+  console.log(`check.js ozet -> Havuz: ${poolFiles.length}, Baslangic veri: ${(startDataBytes / 1024).toFixed(1)} KB, Lazy havuz: ${(lazyPoolBytes / 1024).toFixed(1)} KB, HATA: ${errors.length}, UYARI: ${warnings.length}`);
   if (errors.length > 0) process.exit(1);
 }
 

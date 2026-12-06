@@ -1,0 +1,1074 @@
+[
+ {
+  "id": "abd_eyaleti_01",
+  "cat": "cografya",
+  "subject": "ABD EYALETİ",
+  "text": "Bir tane ABD EYALETİ söyle.",
+  "pool": "abd_eyaleti",
+  "scene": "abd_eyaleti",
+  "closed": true,
+  "expect": 50,
+  "scope": "ABD'nin 50 eyaleti",
+  "authority": "ABD federal hükümeti (usa.gov)",
+  "invalid": [
+   {
+    "aliases": [
+     "Los Angeles",
+     "Chicago",
+     "Miami",
+     "Las Vegas",
+     "San Francisco",
+     "Boston",
+     "Houston"
+    ],
+    "reason": "Bu bir ABD şehridir, eyalet değildir."
+   },
+   {
+    "aliases": [
+     "Porto Riko",
+     "Guam",
+     "Washington DC"
+    ],
+    "reason": "Bu bir eyalet değil; federal bölge ya da ABD toprağıdır."
+   },
+   {
+    "aliases": [
+     "Ontario",
+     "Québec",
+     "Alberta"
+    ],
+    "reason": "Bu bir Kanada eyaletidir."
+   }
+  ]
+ },
+ {
+  "id": "alman_eyaleti_01",
+  "cat": "cografya",
+  "subject": "ALMANYA EYALETİ",
+  "text": "Bir tane ALMANYA EYALETİ söyle.",
+  "pool": "alman_eyaleti",
+  "scene": "alman_eyaleti",
+  "closed": true,
+  "expect": 16,
+  "scope": "Almanya'nın 16 eyaleti (Land)",
+  "authority": "Alman Anayasası / Federal Hükümet",
+  "invalid": [
+   {
+    "aliases": [
+     "Münih",
+     "Köln",
+     "Frankfurt",
+     "Stuttgart",
+     "Dortmund",
+     "Düsseldorf",
+     "Leipzig",
+     "Dresden"
+    ],
+    "reason": "Bu bir Alman şehridir, eyalet değildir."
+   },
+   {
+    "aliases": [
+     "Tirol",
+     "Viyana",
+     "Salzburg"
+    ],
+    "reason": "Bu bir Avusturya eyaletidir."
+   },
+   {
+    "aliases": [
+     "Prusya",
+     "Vestfalya",
+     "Frankonya"
+    ],
+    "reason": "Bu tarihi ya da kültürel bir bölgedir, bugünkü bir eyalet değildir."
+   }
+  ]
+ },
+ {
+  "id": "italya_bolgesi_01",
+  "cat": "cografya",
+  "subject": "İTALYA BÖLGESİ",
+  "text": "Bir tane İTALYA BÖLGESİ söyle.",
+  "pool": "italya_bolgesi",
+  "scene": "italya_bolgesi",
+  "closed": true,
+  "expect": 20,
+  "scope": "İtalya'nın 20 idari bölgesi",
+  "authority": "ISTAT",
+  "invalid": [
+   {
+    "aliases": [
+     "Roma",
+     "Milano",
+     "Napoli",
+     "Venedik",
+     "Floransa",
+     "Torino",
+     "Palermo",
+     "Bologna"
+    ],
+    "reason": "Bu bir İtalyan şehridir, bölge değildir."
+   },
+   {
+    "aliases": [
+     "Provence",
+     "Katalonya",
+     "Endülüs",
+     "Bavyera"
+    ],
+    "reason": "Bu bölge İtalya'da değildir."
+   }
+  ]
+ },
+ {
+  "id": "kanada_eyalet_01",
+  "cat": "cografya",
+  "subject": "KANADA EYALETİ veya BÖLGESİ",
+  "text": "Bir tane KANADA EYALETİ veya BÖLGESİ söyle.",
+  "pool": "kanada_eyalet",
+  "scene": "kanada_eyalet",
+  "closed": true,
+  "expect": 13,
+  "scope": "10 eyalet ve 3 bölge",
+  "authority": "Kanada Hükümeti",
+  "invalid": [
+   {
+    "aliases": [
+     "Toronto",
+     "Vancouver",
+     "Montreal",
+     "Ottawa",
+     "Calgary"
+    ],
+    "reason": "Bu bir Kanada şehridir."
+   },
+   {
+    "aliases": [
+     "Alaska",
+     "Washington",
+     "Michigan"
+    ],
+    "reason": "Bu bir ABD eyaletidir."
+   }
+  ]
+ },
+ {
+  "id": "col_01",
+  "cat": "cografya",
+  "subject": "ÇÖL",
+  "text": "Bir tane ÇÖL söyle.",
+  "pool": "col",
+  "scene": "col",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Serengeti",
+     "Pampa",
+     "Sibirya Tundrası"
+    ],
+    "reason": "Burası savan, bozkır ya da tundradır; çöl olarak sayılmaz."
+   },
+   {
+    "aliases": [
+     "Amazon",
+     "Kongo Havzası"
+    ],
+    "reason": "Burası yağmur ormanıdır."
+   }
+  ]
+ },
+ {
+  "id": "yanardag_01",
+  "cat": "cografya",
+  "subject": "YANARDAĞ",
+  "text": "Bir tane YANARDAĞ söyle.",
+  "pool": "yanardag",
+  "scene": "yanardag",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Everest",
+     "K2",
+     "Mont Blanc",
+     "Matterhorn",
+     "Uludağ"
+    ],
+    "reason": "Bu bir yanardağ değildir."
+   },
+   {
+    "aliases": [
+     "Pompeii",
+     "Herculaneum"
+    ],
+    "reason": "Bu, yanardağ patlamasından etkilenen bir yerleşimdir."
+   }
+  ]
+ },
+ {
+  "id": "gol_01",
+  "cat": "cografya",
+  "subject": "GÖL",
+  "text": "Bir tane GÖL söyle.",
+  "pool": "gol",
+  "scene": "gol",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Karadeniz",
+     "Akdeniz",
+     "Ege Denizi",
+     "Marmara Denizi",
+     "Baltık Denizi"
+    ],
+    "reason": "Bu bir denizdir."
+   },
+   {
+    "aliases": [
+     "Nil",
+     "Amazon",
+     "Tuna",
+     "Kızılırmak",
+     "Fırat"
+    ],
+    "reason": "Bu bir nehirdir."
+   }
+  ]
+ },
+ {
+  "id": "selale_01",
+  "cat": "cografya",
+  "subject": "ŞELALE",
+  "text": "Bir tane ŞELALE söyle.",
+  "pool": "selale",
+  "scene": "selale",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Nil",
+     "Amazon",
+     "Zambezi",
+     "Manavgat Çayı"
+    ],
+    "reason": "Bu bir akarsudur, şelale değildir."
+   },
+   {
+    "aliases": [
+     "Pamukkale Travertenleri",
+     "Damlataş Mağarası"
+    ],
+    "reason": "Bu bir şelale değildir."
+   }
+  ]
+ },
+ {
+  "id": "dil_01",
+  "cat": "toplum",
+  "subject": "DİL",
+  "text": "Bir tane DİL söyle.",
+  "pool": "dil",
+  "scene": "dil",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Latin alfabesi",
+     "Kiril alfabesi",
+     "Kiril",
+     "Hiragana",
+     "Katakana"
+    ],
+    "reason": "Bu bir alfabe ya da yazı sistemidir, dil değildir."
+   },
+   {
+    "aliases": [
+     "Python",
+     "Java",
+     "JavaScript"
+    ],
+    "reason": "Bu bir programlama dilidir."
+   },
+   {
+    "aliases": [
+     "Brezilyaca",
+     "Amerikanca",
+     "İsviçrece",
+     "Belçikaca",
+     "Hintli"
+    ],
+    "reason": "Bu adda ayrı bir dil yoktur."
+   }
+  ]
+ },
+ {
+  "id": "kus_01",
+  "cat": "doga",
+  "subject": "KUŞ",
+  "text": "Bir tane KUŞ söyle.",
+  "pool": "kus",
+  "scene": "kus",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Yarasa"
+    ],
+    "reason": "Yarasa uçan bir memelidir, kuş değildir."
+   },
+   {
+    "aliases": [
+     "Kelebek",
+     "Arı",
+     "Yusufçuk"
+    ],
+    "reason": "Bu bir böcektir, kuş değildir."
+   }
+  ]
+ },
+ {
+  "id": "kopek_irki_01",
+  "cat": "doga",
+  "subject": "KÖPEK IRKI",
+  "text": "Bir tane KÖPEK IRKI söyle.",
+  "pool": "kopek_irki",
+  "scene": "kopek_irki",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Kurt",
+     "Çakal",
+     "Tilki",
+     "Dingo",
+     "Sırtlan"
+    ],
+    "reason": "Bu yabani bir hayvandır, köpek ırkı değildir."
+   },
+   {
+    "aliases": [
+     "Siyam",
+     "Maine Coon"
+    ],
+    "reason": "Bu bir kedi ırkıdır."
+   }
+  ]
+ },
+ {
+  "id": "kedi_irki_01",
+  "cat": "doga",
+  "subject": "KEDİ IRKI",
+  "text": "Bir tane KEDİ IRKI söyle.",
+  "pool": "kedi_irki",
+  "scene": "kedi_irki",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Aslan",
+     "Kaplan",
+     "Leopar",
+     "Çita",
+     "Puma",
+     "Vaşak"
+    ],
+    "reason": "Bu yabani bir kedigildir, evcil kedi ırkı değildir."
+   },
+   {
+    "aliases": [
+     "Kangal",
+     "Golden Retriever",
+     "Poodle"
+    ],
+    "reason": "Bu bir köpek ırkıdır."
+   }
+  ]
+ },
+ {
+  "id": "balik_01",
+  "cat": "doga",
+  "subject": "BALIK",
+  "text": "Bir tane BALIK söyle.",
+  "pool": "balik",
+  "scene": "balik",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Yunus",
+     "Balina",
+     "Mavi balina",
+     "Fok"
+    ],
+    "reason": "Bu bir deniz memelisidir, balık değildir."
+   },
+   {
+    "aliases": [
+     "Ahtapot",
+     "Kalamar",
+     "Karides",
+     "Yengeç",
+     "Istakoz",
+     "Midye",
+     "Denizanası",
+     "Deniz yıldızı"
+    ],
+    "reason": "Bu omurgasız bir deniz canlısıdır, balık değildir."
+   }
+  ]
+ },
+ {
+  "id": "bocek_01",
+  "cat": "doga",
+  "subject": "BÖCEK",
+  "text": "Bir tane BÖCEK söyle.",
+  "pool": "bocek",
+  "scene": "bocek",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Örümcek",
+     "Akrep",
+     "Tarantula"
+    ],
+    "reason": "Bu bir eklembacaklıdır ama böcek değil, örümceğimsidir."
+   },
+   {
+    "aliases": [
+     "Solucan",
+     "Salyangoz",
+     "Kırkayak",
+     "Çıyan",
+     "Sümüklü böcek"
+    ],
+    "reason": "Altı bacaklı böcekler sınıfından değildir."
+   }
+  ]
+ },
+ {
+  "id": "cicek_01",
+  "cat": "doga",
+  "subject": "ÇİÇEK",
+  "text": "Bir tane ÇİÇEK söyle.",
+  "pool": "cicek",
+  "scene": "cicek",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Çam",
+     "Meşe",
+     "Kavak",
+     "Çınar"
+    ],
+    "reason": "Bu bir ağaçtır."
+   },
+   {
+    "aliases": [
+     "Maydanoz",
+     "Marul",
+     "Ispanak"
+    ],
+    "reason": "Bu bir sebze ya da ottur, çiçek olarak sayılmaz."
+   }
+  ]
+ },
+ {
+  "id": "agac_01",
+  "cat": "doga",
+  "subject": "AĞAÇ",
+  "text": "Bir tane AĞAÇ söyle.",
+  "pool": "agac",
+  "scene": "agac",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Gül",
+     "Lale",
+     "Papatya",
+     "Orkide"
+    ],
+    "reason": "Bu bir çiçektir."
+   },
+   {
+    "aliases": [
+     "Buğday",
+     "Mısır",
+     "Domates",
+     "Çilek",
+     "Karpuz"
+    ],
+    "reason": "Bu bir otsu bitkidir, ağaç değildir."
+   }
+  ]
+ },
+ {
+  "id": "dinozor_01",
+  "cat": "doga",
+  "subject": "DİNOZOR",
+  "text": "Bir tane DİNOZOR söyle.",
+  "pool": "dinozor",
+  "scene": "dinozor",
+  "closed": false,
+  "yearKind": "kesif",
+  "note": "[DOĞRULANMALI] Yıl, cinsin bilimsel adlandırma yılıdır (ilk fosil buluntusu değil).",
+  "invalid": [
+   {
+    "aliases": [
+     "Pteranodon",
+     "Pterodaktil",
+     "Pterodactylus",
+     "Quetzalcoatlus"
+    ],
+    "reason": "Bu uçan bir sürüngendir (pterozor), dinozor değildir."
+   },
+   {
+    "aliases": [
+     "Mosasaurus",
+     "Plesiosaurus",
+     "Pliosaurus",
+     "Ichthyosaurus"
+    ],
+    "reason": "Bu bir deniz sürüngenidir, dinozor değildir."
+   },
+   {
+    "aliases": [
+     "Mamut",
+     "Dimetrodon",
+     "Megalodon",
+     "Smilodon"
+    ],
+    "reason": "Bu tarih öncesi bir canlıdır ama dinozor değildir."
+   }
+  ]
+ },
+ {
+  "id": "vitamin_01",
+  "cat": "doga",
+  "subject": "VİTAMİN",
+  "text": "Bir tane VİTAMİN söyle.",
+  "pool": "vitamin",
+  "scene": "vitamin",
+  "closed": true,
+  "expect": 13,
+  "scope": "İnsan için tanımlı 13 vitamin",
+  "authority": "Genel biyokimya sınıflandırması (13 vitamin)",
+  "yearKind": "kesif",
+  "invalid": [
+   {
+    "aliases": [
+     "Kalsiyum",
+     "Demir",
+     "Magnezyum",
+     "Çinko",
+     "Potasyum",
+     "İyot",
+     "Fosfor"
+    ],
+    "reason": "Bu bir mineraldir, vitamin değildir."
+   },
+   {
+    "aliases": [
+     "Omega 3",
+     "Protein",
+     "Kolajen",
+     "Kreatin"
+    ],
+    "reason": "Bu bir besin ögesi ya da takviyedir, vitamin değildir."
+   }
+  ]
+ },
+ {
+  "id": "olcu_birimi_01",
+  "cat": "doga",
+  "subject": "ÖLÇÜ BİRİMİ",
+  "text": "Bir tane ÖLÇÜ BİRİMİ söyle.",
+  "pool": "olcu_birimi",
+  "scene": "olcu_birimi",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Cetvel",
+     "Terazi",
+     "Termometre",
+     "Kronometre",
+     "Mezura"
+    ],
+    "reason": "Bu bir ölçüm aletidir, birim değildir."
+   },
+   {
+    "aliases": [
+     "Uzunluk",
+     "Ağırlık",
+     "Sıcaklık",
+     "Hız",
+     "Hacim"
+    ],
+    "reason": "Bu bir büyüklüktür, ölçü birimi değildir."
+   }
+  ]
+ },
+ {
+  "id": "burc_01",
+  "cat": "toplum",
+  "subject": "BURÇ",
+  "text": "Bir tane BURÇ söyle.",
+  "pool": "burc",
+  "scene": "burc",
+  "closed": true,
+  "expect": 12,
+  "scope": "Zodyakın 12 burcu",
+  "authority": "Batı astrolojisi zodyak kuşağı",
+  "invalid": [
+   {
+    "aliases": [
+     "Ejderha",
+     "Fare",
+     "Maymun",
+     "Kaplan",
+     "Tavşan"
+    ],
+    "reason": "Bu bir Çin zodyağı hayvanıdır; 12 Batı burcu soruluyor."
+   },
+   {
+    "aliases": [
+     "Yılancı",
+     "Büyük Ayı",
+     "Orion"
+    ],
+    "reason": "Bu bir takımyıldızdır, 12 burçtan biri değildir."
+   },
+   {
+    "aliases": [
+     "Merkür",
+     "Venüs",
+     "Mars",
+     "Jüpiter",
+     "Güneş"
+    ],
+    "reason": "Bu bir gök cismidir, burç değildir."
+   }
+  ]
+ },
+ {
+  "id": "ulasim_araci_01",
+  "cat": "toplum",
+  "subject": "ULAŞIM ARACI",
+  "text": "Bir tane ULAŞIM ARACI söyle.",
+  "pool": "ulasim_araci",
+  "scene": "ulasim_araci",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Köprü",
+     "Tünel",
+     "Otoyol",
+     "Havalimanı",
+     "İskele",
+     "Durak"
+    ],
+    "reason": "Bu bir ulaşım yapısıdır, araç değildir."
+   },
+   {
+    "aliases": [
+     "Tekerlek",
+     "Direksiyon",
+     "Pervane"
+    ],
+    "reason": "Bu bir araç parçasıdır."
+   }
+  ]
+ },
+ {
+  "id": "izmir_ilce_01",
+  "cat": "turkiye",
+  "subject": "İZMİR İLÇESİ",
+  "text": "Bir tane İZMİR İLÇESİ söyle.",
+  "pool": "izmir_ilce",
+  "scene": "izmir_ilce",
+  "closed": true,
+  "expect": 30,
+  "scope": "İzmir'in 30 ilçesi",
+  "authority": "İçişleri Bakanlığı / TÜİK",
+  "invalid": [
+   {
+    "aliases": [
+     "Alsancak",
+     "Göztepe",
+     "Alaçatı",
+     "Şirinyer",
+     "Hatay",
+     "Bostanlı",
+     "Mavişehir",
+     "Basmane",
+     "Kordon"
+    ],
+    "reason": "Bu bir İzmir semti veya mahallesidir, ilçe değildir."
+   },
+   {
+    "aliases": [
+     "Kadıköy",
+     "Beşiktaş",
+     "Çankaya",
+     "Keçiören",
+     "Odunpazarı",
+     "Seyhan",
+     "Pamukkale"
+    ],
+    "reason": "Bu ilçe İzmir dışında başka bir ildedir."
+   }
+  ]
+ },
+ {
+  "id": "antalya_ilce_01",
+  "cat": "turkiye",
+  "subject": "ANTALYA İLÇESİ",
+  "text": "Bir tane ANTALYA İLÇESİ söyle.",
+  "pool": "antalya_ilce",
+  "scene": "antalya_ilce",
+  "closed": true,
+  "expect": 19,
+  "scope": "Antalya'nın 19 ilçesi",
+  "authority": "İçişleri Bakanlığı / TÜİK",
+  "invalid": [
+   {
+    "aliases": [
+     "Lara",
+     "Belek",
+     "Side",
+     "Kalkan",
+     "Olimpos",
+     "Çıralı",
+     "Kundu",
+     "Beldibi",
+     "Kaleiçi",
+     "Adrasan"
+    ],
+    "reason": "Bu bir Antalya beldesi, semti veya mahallesidir, ilçe değildir."
+   },
+   {
+    "aliases": [
+     "Kadıköy",
+     "Beşiktaş",
+     "Çankaya",
+     "Keçiören",
+     "Odunpazarı",
+     "Seyhan",
+     "Pamukkale"
+    ],
+    "reason": "Bu ilçe Antalya dışında başka bir ildedir."
+   }
+  ]
+ },
+ {
+  "id": "bursa_ilce_01",
+  "cat": "turkiye",
+  "subject": "BURSA İLÇESİ",
+  "text": "Bir tane BURSA İLÇESİ söyle.",
+  "pool": "bursa_ilce",
+  "scene": "bursa_ilce",
+  "closed": true,
+  "expect": 17,
+  "scope": "Bursa'nın 17 ilçesi",
+  "authority": "İçişleri Bakanlığı / TÜİK",
+  "invalid": [
+   {
+    "aliases": [
+     "Çekirge",
+     "Cumalıkızık",
+     "Heykel",
+     "Görükle",
+     "Tirilye",
+     "Uludağ"
+    ],
+    "reason": "Bu bir Bursa semti, köyü ya da yeridir, ilçe değildir."
+   },
+   {
+    "aliases": [
+     "Kadıköy",
+     "Beşiktaş",
+     "Çankaya",
+     "Keçiören",
+     "Odunpazarı",
+     "Seyhan",
+     "Pamukkale"
+    ],
+    "reason": "Bu ilçe Bursa dışında başka bir ildedir."
+   }
+  ]
+ },
+ {
+  "id": "ist_semti_01",
+  "cat": "turkiye",
+  "subject": "İSTANBUL SEMTİ",
+  "text": "Bir tane İSTANBUL SEMTİ söyle.",
+  "pool": "ist_semti",
+  "scene": "ist_semti",
+  "closed": false,
+  "note": "İlçe adları geçersiz sayıldı; ürün kararı gerekebilir.",
+  "invalid": [
+   {
+    "aliases": [
+     "Çankaya",
+     "Kızılay",
+     "Alsancak",
+     "Konak",
+     "Nilüfer"
+    ],
+    "reason": "Burası İstanbul dışındadır."
+   },
+   {
+    "aliases": [
+     "İstiklal Caddesi",
+     "Bağdat Caddesi",
+     "Galata Köprüsü",
+     "Galata Kulesi"
+    ],
+    "reason": "Bu bir cadde ya da yapıdır, semt değildir."
+   },
+   {
+    "aliases": [
+     "Adalar",
+     "Ataşehir",
+     "Avcılar",
+     "Bağcılar",
+     "Bahçelievler",
+     "Bakırköy",
+     "Başakşehir",
+     "Bayrampaşa",
+     "Beşiktaş",
+     "Beykoz",
+     "Beylikdüzü",
+     "Beyoğlu",
+     "Büyükçekmece",
+     "Çatalca",
+     "Çekmeköy",
+     "Esenler",
+     "Esenyurt",
+     "Eyüpsultan",
+     "Fatih",
+     "Gaziosmanpaşa",
+     "Güngören",
+     "Kadıköy",
+     "Kağıthane",
+     "Kartal",
+     "Küçükçekmece",
+     "Maltepe",
+     "Pendik",
+     "Sancaktepe",
+     "Sarıyer",
+     "Silivri",
+     "Sultanbeyli",
+     "Sultangazi",
+     "Şile",
+     "Şişli",
+     "Tuzla",
+     "Ümraniye",
+     "Üsküdar",
+     "Zeytinburnu"
+    ],
+    "reason": "Bu bir İstanbul ilçesidir; semt soruluyor."
+   }
+  ]
+ },
+ {
+  "id": "tr_golu_01",
+  "cat": "turkiye",
+  "subject": "TÜRKİYE GÖLÜ",
+  "text": "Bir tane TÜRKİYE GÖLÜ söyle.",
+  "pool": "tr_golu",
+  "scene": "tr_golu",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Hazar Denizi",
+     "Baykal Gölü",
+     "Sevan Gölü",
+     "Urmiye Gölü",
+     "Ohri Gölü"
+    ],
+    "reason": "Bu göl Türkiye'de değildir."
+   },
+   {
+    "aliases": [
+     "Kızılırmak",
+     "Fırat",
+     "Sakarya",
+     "Dicle",
+     "Haliç"
+    ],
+    "reason": "Bu bir göl değildir."
+   }
+  ]
+ },
+ {
+  "id": "tr_basbakan_01",
+  "cat": "turkiye",
+  "subject": "TÜRKİYE BAŞBAKANI",
+  "text": "Bir tane TÜRKİYE BAŞBAKANI söyle.",
+  "pool": "tr_basbakan",
+  "scene": "tr_basbakan",
+  "closed": true,
+  "expect": 27,
+  "scope": "1923-2018 arasında görev yapan Türkiye Cumhuriyeti başbakanları (kişi sayısı)",
+  "authority": "TBMM / Türkiye başbakanları listesi",
+  "note": "[DOĞRULANMALI] 27 kişi sayısı resmi TBMM listesiyle doğrulanmalı.",
+  "invalid": [
+   {
+    "aliases": [
+     "Kenan Evren",
+     "Turhan Feyzioğlu",
+     "Ahmet Necdet Sezer",
+     "Fahri Korutürk",
+     "Cevdet Sunay"
+    ],
+    "reason": "Bu kişi Türkiye Cumhuriyeti başbakanlığı yapmadı."
+   },
+   {
+    "aliases": [
+     "Kemal Kılıçdaroğlu",
+     "Devlet Bahçeli",
+     "Deniz Baykal",
+     "Alparslan Türkeş"
+    ],
+    "reason": "Bu bir parti lideridir ama başbakanlık yapmadı."
+   },
+   {
+    "aliases": [
+     "Atatürk",
+     "Mustafa Kemal Atatürk"
+    ],
+    "reason": "Atatürk Cumhuriyet döneminde başbakanlık yapmadı; cumhurbaşkanıydı."
+   }
+  ]
+ },
+ {
+  "id": "tr_sairi_01",
+  "cat": "turkiye",
+  "subject": "TÜRK ŞAİRİ",
+  "text": "Bir tane TÜRK ŞAİRİ söyle.",
+  "pool": "tr_sairi",
+  "scene": "tr_sairi",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Orhan Pamuk",
+     "Ömer Seyfettin",
+     "Reşat Nuri Güntekin",
+     "Peyami Safa"
+    ],
+    "reason": "Bu kişi şair olarak değil, romancı ya da öykücü olarak bilinir."
+   },
+   {
+    "aliases": [
+     "Pablo Neruda",
+     "Shakespeare",
+     "Puşkin",
+     "Ömer Hayyam"
+    ],
+    "reason": "Bu Türk olmayan bir şairdir."
+   }
+  ]
+ },
+ {
+  "id": "tr_sarkici_01",
+  "cat": "turkiye",
+  "subject": "TÜRK ŞARKICI",
+  "text": "Bir tane TÜRK ŞARKICI söyle.",
+  "pool": "tr_sarkici",
+  "scene": "tr_sarkici",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Duman",
+     "MFÖ",
+     "Manga",
+     "maNga",
+     "Mor ve Ötesi",
+     "Athena",
+     "Gripin",
+     "Moğollar"
+    ],
+    "reason": "Bu bir müzik grubudur, tek bir şarkıcı değildir."
+   },
+   {
+    "aliases": [
+     "Michael Jackson",
+     "Shakira",
+     "Adele",
+     "Rihanna"
+    ],
+    "reason": "Bu Türk olmayan bir şarkıcıdır."
+   }
+  ]
+ },
+ {
+  "id": "tr_oyuncu_01",
+  "cat": "turkiye",
+  "subject": "TÜRK OYUNCU",
+  "text": "Bir tane TÜRK OYUNCU söyle.",
+  "pool": "tr_oyuncu",
+  "scene": "tr_oyuncu",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Polat Alemdar",
+     "İnek Şaban",
+     "Behzat Ç",
+     "Recep İvedik",
+     "Burhan Altıntop"
+    ],
+    "reason": "Bu bir karakter adıdır; oyuncunun kendi adı soruluyor."
+   },
+   {
+    "aliases": [
+     "Brad Pitt",
+     "Johnny Depp",
+     "Angelina Jolie",
+     "Tom Cruise"
+    ],
+    "reason": "Bu Türk olmayan bir oyuncudur."
+   }
+  ]
+ },
+ {
+  "id": "tr_halk_oyunu_01",
+  "cat": "turkiye",
+  "subject": "TÜRK HALK OYUNU",
+  "text": "Bir tane TÜRK HALK OYUNU söyle.",
+  "pool": "tr_halk_oyunu",
+  "scene": "tr_halk_oyunu",
+  "closed": false,
+  "note": "[DOĞRULANMALI] Liste adlandırılmış bir kaynaktan alınmadı; MEB/Kültür Bakanlığı kaynaklarıyla kontrol edilmeli.",
+  "invalid": [
+   {
+    "aliases": [
+     "Vals",
+     "Tango",
+     "Salsa",
+     "Samba",
+     "Flamenko"
+    ],
+    "reason": "Bu bir Türk halk oyunu değildir."
+   },
+   {
+    "aliases": [
+     "Cirit",
+     "Yağlı güreş",
+     "Aşık atma"
+    ],
+    "reason": "Bu bir spor ya da oyundur, halk dansı değildir."
+   }
+  ]
+ }
+]

@@ -1,0 +1,249 @@
+{
+ "pool": "tr_unesco",
+ "mode": "k",
+ "expect": 22,
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Göreme Millî Parkı ve Kapadokya",
+   "aliases": [
+    "Kapadokya",
+    "Göreme",
+    "Göreme Tarihî Millî Parkı"
+   ],
+   "year": null,
+   "src": "Q620593",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Divriği Ulu Camii ve Darüşşifası",
+   "aliases": [
+    "Divriği Ulu Camii",
+    "Divriği"
+   ],
+   "year": null,
+   "src": "Q581641",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "İstanbul'un Tarihî Alanları",
+   "aliases": [
+    "İstanbul'un Tarihi Yarımadası",
+    "Tarihi Yarımada"
+   ],
+   "year": null,
+   "src": "Q5773394",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Hattuşa",
+   "aliases": [
+    "Boğazköy",
+    "Hattuşaş"
+   ],
+   "year": null,
+   "src": "Q181007",
+   "sl": 69,
+   "approx": false
+  },
+  {
+   "label": "Nemrut Dağı",
+   "aliases": [
+    "Nemrut"
+   ],
+   "year": null,
+   "src": "Q207917",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Hierapolis-Pamukkale",
+   "aliases": [
+    "Pamukkale",
+    "Hierapolis"
+   ],
+   "year": null,
+   "src": "Q7428276",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Xanthos-Letoon",
+   "aliases": [
+    "Ksanthos",
+    "Xanthos",
+    "Letoon"
+   ],
+   "year": null,
+   "src": "Q464936",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Safranbolu",
+   "aliases": [
+    "Safranbolu Şehri"
+   ],
+   "year": null,
+   "src": "Q192501",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Truva Antik Kenti",
+   "aliases": [
+    "Truva",
+    "Troya",
+    "Troia"
+   ],
+   "year": null,
+   "src": "Q22647",
+   "sl": 112,
+   "approx": false
+  },
+  {
+   "label": "Selimiye Camii ve Külliyesi",
+   "aliases": [
+    "Selimiye Camii",
+    "Selimiye"
+   ],
+   "year": null,
+   "src": "Q184534",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Çatalhöyük",
+   "aliases": [],
+   "year": null,
+   "src": "Q192522",
+   "sl": 67,
+   "approx": false
+  },
+  {
+   "label": "Bergama Çok Katmanlı Kültürel Peyzajı",
+   "aliases": [
+    "Bergama",
+    "Pergamon"
+   ],
+   "year": null,
+   "src": "Q18986",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Bursa ve Cumalıkızık",
+   "aliases": [
+    "Cumalıkızık",
+    "Bursa"
+   ],
+   "year": null,
+   "src": "Q1897419",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Diyarbakır Kalesi ve Hevsel Bahçeleri",
+   "aliases": [
+    "Diyarbakır Surları",
+    "Hevsel Bahçeleri",
+    "Diyarbakır Kalesi"
+   ],
+   "year": null,
+   "src": "Q7060882",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Efes",
+   "aliases": [
+    "Efes Antik Kenti",
+    "Ephesus"
+   ],
+   "year": null,
+   "src": "Q47611",
+   "sl": 90,
+   "approx": false
+  },
+  {
+   "label": "Ani Arkeolojik Alanı",
+   "aliases": [
+    "Ani Harabeleri",
+    "Ani"
+   ],
+   "year": null,
+   "src": "Q546010",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Afrodisias",
+   "aliases": [
+    "Aphrodisias"
+   ],
+   "year": null,
+   "src": "Q618495",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Göbeklitepe",
+   "aliases": [
+    "Göbekli Tepe"
+   ],
+   "year": null,
+   "src": "Q214944",
+   "sl": 77,
+   "approx": false
+  },
+  {
+   "label": "Arslantepe Höyüğü",
+   "aliases": [
+    "Arslantepe"
+   ],
+   "year": null,
+   "src": "Q705132",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Gordion",
+   "aliases": [
+    "Gordiyon"
+   ],
+   "year": null,
+   "src": "Q542854",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Anadolu'nun Ahşap Hipostil Camileri",
+   "aliases": [
+    "Ahşap Direkli Camiler",
+    "Ahşap Hipostil Camiler"
+   ],
+   "year": null,
+   "src": "Q64735123",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Sardes ve Bin Tepe Lidya Tümülüsleri",
+   "aliases": [
+    "Sardes",
+    "Sardis",
+    "Bin Tepeler"
+   ],
+   "year": null,
+   "src": "Q232615",
+   "sl": 57,
+   "approx": false
+  }
+ ]
+}

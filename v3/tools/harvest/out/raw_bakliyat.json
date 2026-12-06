@@ -1,0 +1,286 @@
+{
+ "pool": "bakliyat",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Nohut",
+   "aliases": [
+    "Chickpea"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q81375",
+   "sl": 119
+  },
+  {
+   "label": "Kuru fasulye",
+   "aliases": [
+    "Fasulye",
+    "Beyaz fasulye"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q16906849",
+   "sl": 10
+  },
+  {
+   "label": "Kırmızı mercimek",
+   "aliases": [
+    "Mercimek"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131226",
+   "sl": 108
+  },
+  {
+   "label": "Yeşil mercimek",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 108
+  },
+  {
+   "label": "Sarı mercimek",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 108
+  },
+  {
+   "label": "Siyah mercimek",
+   "aliases": [
+    "Beluga mercimeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Barbunya",
+   "aliases": [
+    "Barbunya fasulyesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5992818",
+   "sl": 1
+  },
+  {
+   "label": "Börülce",
+   "aliases": [
+    "Kuru börülce",
+    "Karnıkara"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q498940",
+   "sl": 60
+  },
+  {
+   "label": "Bakla",
+   "aliases": [
+    "Kuru bakla"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131342",
+   "sl": 105
+  },
+  {
+   "label": "Bezelye",
+   "aliases": [
+    "Kuru bezelye"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25237",
+   "sl": 146
+  },
+  {
+   "label": "Maş fasulyesi",
+   "aliases": [
+    "Mung bean"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q118956098",
+   "sl": 1
+  },
+  {
+   "label": "Soya fasulyesi",
+   "aliases": [
+    "Soya"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q11006",
+   "sl": 152
+  },
+  {
+   "label": "Meksika fasulyesi",
+   "aliases": [
+    "Kırmızı fasulye",
+    "Kidney bean"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q18175531",
+   "sl": 27
+  },
+  {
+   "label": "Siyah fasulye",
+   "aliases": [
+    "Black bean"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q15062992",
+   "sl": 12
+  },
+  {
+   "label": "Acı bakla",
+   "aliases": [
+    "Termiye",
+    "Lupin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q156811",
+   "sl": 72
+  },
+  {
+   "label": "Azuki fasulyesi",
+   "aliases": [
+    "Adzuki"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q380279",
+   "sl": 44
+  },
+  {
+   "label": "Lima fasulyesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1166136",
+   "sl": 48
+  },
+  {
+   "label": "Pinto fasulyesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q323635",
+   "sl": 16
+  },
+  {
+   "label": "Horoz fasulyesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Dermason fasulye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17141829",
+   "sl": 16
+  },
+  {
+   "label": "İspir fasulyesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6003670",
+   "sl": 1
+  },
+  {
+   "label": "Bomba fasulye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Çalı fasulyesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2987371",
+   "sl": 47
+  },
+  {
+   "label": "Mürdümük",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q157209",
+   "sl": 59
+  },
+  {
+   "label": "Burçak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q163064",
+   "sl": 37
+  },
+  {
+   "label": "Fiğ",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q157071",
+   "sl": 55
+  },
+  {
+   "label": "Güvercin bezelyesi",
+   "aliases": [
+    "Pigeon pea"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q632559",
+   "sl": 76
+  },
+  {
+   "label": "Çiçek fasulyesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q159753",
+   "sl": 41
+  },
+  {
+   "label": "Şeker fasulye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q42339",
+   "sl": 118
+  },
+  {
+   "label": "Sarı bezelye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2265406",
+   "sl": 8
+  }
+ ]
+}

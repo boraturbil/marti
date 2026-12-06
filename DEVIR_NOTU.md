@@ -1,3 +1,13 @@
+## UPDATE 2026-12-06 (dal `claude/new100-finish`; read first)
+- 100 new questions wired: data/q_new100.js + data/pool/<100 ids>.js (plan/briefs/reports: v3/rev/new100/PLAN_FINISH.md, N1/N2/P2_report.md). Playable 78 (36 year axis, 42 Trends share axis). 22 have `modes: []` until shares exist: 19 Trends-blocked (list in P2_report.md §4), bakliyat_01 (entity check), market_zinciri_01 + dans_01 (coverage <60%). Next: rerun 92_trends_v2.js for those 19 when Google unblocks.
+- Lazy pool loading (user decision): pool_loader.js + pool_registry.js (tools/gen_pool_registry.js); start data 1647 KB -> ~212 KB incl. q_new100. Note: notlar/2026-12-06_lazy_pool_loading.md.
+- Harvester `mul` label bug fixed (lib/open_util.js, 45_generic.js). Do NOT --force re-harvest W2/W3/W4 pools (raws curated; now committed under tools/harvest/out/raw_*.json).
+- Matcher folds non-Turkish accents (Pelé=Pele). check.js counts real start load and accepts the kaş case. game_smoke EPOCH test date-independent.
+- Cross modes: 14 eligible questions (was 4), daily route 0 repeats.
+- User decisions: "Dünya ..." pools accept Turkish names. ballon_dor = men only.
+- check.js HATA 52 = 30 old (no axis / share sum, existed before) + 22 above. Tests: v2 868/868, game_smoke 11/11, tier_full 315/315, match 24/24, daily_sim, walk_sync, plates72, scene_pick, invalid, countdown, pool_loader pass.
+- Open: satranc_sampiyon recheck after 12 Dec (Sindarov win -> 23 rows); market_zinciri small; app/site/software tail years sampled only; W3 tr_sarkici/tr_oyuncu/tr_sairi mul recheck not reported; phone perf not measured.
+
 ## UPDATE 2026-12-05 (dal `claude/geri-sayim` -> entegrasyon; read first)
 - Mod tanıtımı (`ui/question.js` `mode:intro`, `game.js introThenQuestion`): günün rotasında her modun ilk sorusundan önce soru kartının içinde, aynı boyutta ~3,5 sn mod adı (mod renginde, yön oku) + kuralı; sonra soru aynı karta gelir. Düğme/Enter yok (tuşlar yutulur, Esc menü). Serbest oyunda ve yarıda kalan moda dönüşte yok; `MODE_INTRO_MS` (3500), `?nointro` ile kapanır. Kullanıcı ayrı ekran + büyük pusula denemesini istemedi (kaldırıldı). Not: `notlar/2026-12-05_mod_tanitim_karti.md`.
 - Kasma düzeltmeleri, görüntü değişmeden (`notlar/2026-12-05_kasma_olcum.md`): (1) levha her karede yeniden ölçeklenmiyor (diorama `place` transform scale); (2) kağıt modda eski piksel motoru (`scenes/core.js`) artık gizli tuvallere çizmiyor (her yeni soruda 55 ms / yavaş cihazda ~225 ms donma kalktı; `?bg=pixel` aynı); (3) Oyna'dan sonraki donma 2,8 sn → 0,06 sn (`engine.js trLower` önbellekli tr küçük harf, `game.js axesFor` soru başına axesOf önbelleği, `warmAxes` menüde boşta önden hesap). Kullanıcı kuralı: arka plan görsel kalitesi/çözünürlüğü düşürülmez (küçültme denendi, reddedildi).

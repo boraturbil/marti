@@ -1,0 +1,31 @@
+(function(r){ (r.PUSULLA_POOLS = r.PUSULLA_POOLS || {})["dk_ev_sahibi"] = {
+  id: "dk_ev_sahibi",
+  asOf: "2026-11",
+  closed: true,
+  expect: 19,
+  yearKind: null,
+  sources: ["wikidata","manual"],
+  license: ["CC0"],
+  cols: ["label","aliases","year","src","sl","f"],
+  rows: [
+    ["Uruguay",[],null,"Q77",325,0],
+    ["İtalya",["Italy"],null,"Q38",409,0],
+    ["Fransa",["France"],null,"Q142",428,0],
+    ["Brezilya",["Brazil"],null,"Q155",387,0],
+    ["İsviçre",["Switzerland"],null,"Q39",387,0],
+    ["İsveç",["Sweden"],null,"Q34",370,0],
+    ["Şili",["Chile"],null,"Q298",384,0],
+    ["İngiltere",["England"],null,"Q21",328,0],
+    ["Meksika",["Mexico"],null,"Q96",402,0],
+    ["Almanya",["Batı Almanya","Germany"],null,"Q183",405,0],
+    ["Arjantin",["Argentina"],null,"Q414",372,0],
+    ["İspanya",["Spain"],null,"Q29",397,0],
+    ["Amerika Birleşik Devletleri",["ABD","Amerika","United States"],null,"Q30",427,0],
+    ["Güney Kore",["Kore","South Korea"],null,"Q884",356,0],
+    ["Japonya",["Japan"],null,"Q17",419,0],
+    ["Güney Afrika",["Güney Afrika Cumhuriyeti","South Africa"],null,"Q258",368,0],
+    ["Rusya",["Russia"],null,"Q159",421,0],
+    ["Katar",["Qatar"],null,"Q846",291,0],
+    ["Kanada",["Canada"],null,"Q16",398,0]
+  ]
+}; })(typeof window!=='undefined'?window:globalThis);

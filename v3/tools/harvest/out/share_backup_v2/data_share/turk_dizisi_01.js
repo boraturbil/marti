@@ -1,0 +1,4 @@
+(function (r) {
+  'use strict';
+  (r.PUSULLA_SHARES = r.PUSULLA_SHARES || {})["turk_dizisi_01"] = {"real":true,"estimated":false,"layer":"T2","scope":"tr","lang":"topic","geo":"TR","confidence":"medium","by":"Google Trends 3y (2026-11-29), scope tr; tr: topic, anchor Aşk-ı Memnu, 25/25 with signal; answers without signal are unranked","list":[["Kızılcık Şerbeti",18.52],["Arka Sokaklar",10.94],["Kurtlar Vadisi",8.13],["Yalı Çapkını",7.96],["Çukur",7.87],["Yargı",5.47],["Kuruluş: Osman",5.45],["Gönül Dağı",5.09],["Yaprak Dökümü",4.49],["Ezel",3.32],["Muhteşem Yüzyıl",3.32],["Medcezir",2.94],["Aşk-ı Memnu",2.62],["İçerde",2.34],["Diriliş: Ertuğrul",1.54],["Kara Sevda",1.42],["Kiralık Aşk",1.39],["Öyle Bir Geçer Zaman ki",1.24],["Kuzey Güney",1.15],["Adını Feriha Koydum",1.11],["Mucize Doktor",0.94],["Poyraz Karayel",0.9],["Sadakatsiz",0.78],["Fatmagül'ün Suçu Ne?",0.56],["Sen Çal Kapımı",0.51]]};
+})(typeof window !== 'undefined' ? window : globalThis);

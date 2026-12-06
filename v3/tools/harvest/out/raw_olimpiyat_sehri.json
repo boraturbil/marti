@@ -1,0 +1,261 @@
+{
+  "pool": "olimpiyat_sehri",
+  "mode": "k",
+  "expect": 29,
+  "source": [
+    "wikidata"
+  ],
+  "rows": [
+    {
+      "label": "Los Angeles Memorial Coliseum",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q849784",
+      "sl": 37
+    },
+    {
+      "label": "Münih Olimpiyat Stadyumu",
+      "aliases": [
+        "Münih Olimpiyat Stadı",
+        "Olimpiyat Stadyumu",
+        "Olympic Stadium"
+      ],
+      "year": 1972,
+      "approx": false,
+      "src": "Q131610",
+      "sl": 56
+    },
+    {
+      "label": "Üniversite Olimpiyat Stadyumu",
+      "aliases": [],
+      "year": 1968,
+      "approx": false,
+      "src": "Q767558",
+      "sl": 32
+    },
+    {
+      "label": "Montreal Olimpiyat Stadyumu",
+      "aliases": [
+        "Montreal Olimpik Stadyumu",
+        "Olimpiyat Stadyumu"
+      ],
+      "year": 1976,
+      "approx": false,
+      "src": "Q285467",
+      "sl": 36
+    },
+    {
+      "label": "Seul Olimpiyat Stadyumu",
+      "aliases": [],
+      "year": 1988,
+      "approx": false,
+      "src": "Q392086",
+      "sl": 33
+    },
+    {
+      "label": "Atina Olimpiyat Stadyumu",
+      "aliases": [
+        "Olympic Stadium",
+        "Atina Olimpiyat Stadı",
+        "Olimpiyat Stadyumu"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q189663",
+      "sl": 52
+    },
+    {
+      "label": "Amsterdam",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q727",
+      "sl": 286
+    },
+    {
+      "label": "Tokyo",
+      "aliases": [],
+      "year": 1940,
+      "approx": true,
+      "src": "Q1490",
+      "sl": 304
+    },
+    {
+      "label": "Atina",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q1524",
+      "sl": 289
+    },
+    {
+      "label": "Stockholm",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1754",
+      "sl": 279
+    },
+    {
+      "label": "Helsinki",
+      "aliases": [],
+      "year": 1940,
+      "approx": false,
+      "src": "Q1757",
+      "sl": 293
+    },
+    {
+      "label": "Melbourne",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3141",
+      "sl": 210
+    },
+    {
+      "label": "Anvers",
+      "aliases": [
+        "Diamantstad",
+        "Scheldestad"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q12892",
+      "sl": 164
+    },
+    {
+      "label": "Berlin",
+      "aliases": [],
+      "year": 1916,
+      "approx": false,
+      "src": "Q64",
+      "sl": 335
+    },
+    {
+      "label": "Los Angeles",
+      "aliases": [],
+      "year": 2028,
+      "approx": false,
+      "src": "Q65",
+      "sl": 280
+    },
+    {
+      "label": "Londra",
+      "aliases": [],
+      "year": 1944,
+      "approx": true,
+      "src": "Q84",
+      "sl": 357
+    },
+    {
+      "label": "Paris",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q90",
+      "sl": 367
+    },
+    {
+      "label": "Roma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q220",
+      "sl": 344
+    },
+    {
+      "label": "St. Louis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q38022",
+      "sl": 139
+    },
+    {
+      "label": "Meksiko",
+      "aliases": [],
+      "year": 1968,
+      "approx": false,
+      "src": "Q1489",
+      "sl": 260
+    },
+    {
+      "label": "Montreal",
+      "aliases": [],
+      "year": 1976,
+      "approx": false,
+      "src": "Q340",
+      "sl": 195
+    },
+    {
+      "label": "Moskova",
+      "aliases": [
+        "Moskof"
+      ],
+      "year": 1980,
+      "approx": false,
+      "src": "Q649",
+      "sl": 338
+    },
+    {
+      "label": "Seul",
+      "aliases": [],
+      "year": 1988,
+      "approx": false,
+      "src": "Q8684",
+      "sl": 260
+    },
+    {
+      "label": "Barselona",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q1492",
+      "sl": 246
+    },
+    {
+      "label": "Atlanta",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q23556",
+      "sl": 209
+    },
+    {
+      "label": "Sidney",
+      "aliases": [],
+      "year": 2000,
+      "approx": false,
+      "src": "Q3130",
+      "sl": 266
+    },
+    {
+      "label": "Pekin",
+      "aliases": [
+        "Hanbalık",
+        "Peiping"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q956",
+      "sl": 306
+    },
+    {
+      "label": "Rio de Janeiro",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q8678",
+      "sl": 303
+    },
+    {
+      "label": "Brisbane",
+      "aliases": [],
+      "year": 2032,
+      "approx": false,
+      "src": "Q34932",
+      "sl": 168
+    }
+  ]
+}

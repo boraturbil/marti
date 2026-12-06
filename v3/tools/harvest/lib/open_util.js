@@ -53,16 +53,17 @@ async function getP31Distribution(seedQids, opts = {}) {
 
   if (dist.length > 0) {
     const classVals = dist.map(d => `wd:${d.qid}`).join(' ');
-    const lq = `SELECT ?i ?lt ?le WHERE {
+    const lq = `SELECT ?i ?lt ?lm ?le WHERE {
   VALUES ?i { ${classVals} }
   OPTIONAL { ?i rdfs:label ?lt FILTER(LANG(?lt)="tr") }
+  OPTIONAL { ?i rdfs:label ?lm FILTER(LANG(?lm)="mul") }
   OPTIONAL { ?i rdfs:label ?le FILTER(LANG(?le)="en") }
 }`;
     const lrows = await querySparql(lq, opts);
     const labelMap = {};
     for (const r of lrows) {
       const qid = qidOf(val(r, 'i'));
-      if (qid) labelMap[qid] = val(r, 'lt') || val(r, 'le') || qid;
+      if (qid) labelMap[qid] = val(r, 'lt') || val(r, 'lm') || val(r, 'le') || qid;
     }
     for (const d of dist) d.label = labelMap[d.qid] || d.qid;
   }
@@ -147,16 +148,17 @@ async function runBatchWithRetry(qids, buildQueryFn, opts = {}) {
 async function fetchEntitiesDetails(qids, yearProps = ['P571', 'P577'], opts = {}) {
   const map = {};
   for (const q of qids) {
-    map[q] = { qid: q, trLabel: null, enLabel: null, trAliases: [], enAliases: [], dates: [] };
+    map[q] = { qid: q, trLabel: null, mulLabel: null, enLabel: null, trAliases: [], mulAliases: [], enAliases: [], dates: [] };
   }
   if (qids.length === 0) return map;
 
-  // 1. Etiketler (tr + en)
+  // 1. Etiketler (tr + mul + en)
   const labelRows = await runBatchWithRetry(qids, (chunk) => {
     const vals = chunk.map(q => `wd:${q}`).join(' ');
-    return `SELECT ?i ?lt ?le WHERE {
+    return `SELECT ?i ?lt ?lm ?le WHERE {
   VALUES ?i { ${vals} }
   OPTIONAL { ?i rdfs:label ?lt FILTER(LANG(?lt)="tr") }
+  OPTIONAL { ?i rdfs:label ?lm FILTER(LANG(?lm)="mul") }
   OPTIONAL { ?i rdfs:label ?le FILTER(LANG(?le)="en") }
 }`;
   }, opts);
@@ -165,16 +167,17 @@ async function fetchEntitiesDetails(qids, yearProps = ['P571', 'P577'], opts = {
     const q = qidOf(val(r, 'i'));
     if (!q || !map[q]) continue;
     const lt = val(r, 'lt');
+    const lm = val(r, 'lm');
     const le = val(r, 'le');
     if (lt) map[q].trLabel = lt;
+    if (lm) map[q].mulLabel = lm;
     if (le) map[q].enLabel = le;
   }
 
-  // 2. Aliaslar (tr ve gerekiyorsa en)
-  const aliasLangs = opts.includeEnAliases ? '("tr","en")' : '("tr")';
+  // 2. Aliaslar (tr, mul ve gerekiyorsa en)
   const aliasFilter = opts.includeEnAliases
-    ? 'FILTER(LANG(?a) IN ("tr","en"))'
-    : 'FILTER(LANG(?a)="tr")';
+    ? 'FILTER(LANG(?a) IN ("tr","mul","en"))'
+    : 'FILTER(LANG(?a) IN ("tr","mul"))';
   const aliasRows = await runBatchWithRetry(qids, (chunk) => {
     const vals = chunk.map(q => `wd:${q}`).join(' ');
     return `SELECT ?i ?a (LANG(?a) AS ?al) WHERE {
@@ -191,6 +194,7 @@ async function fetchEntitiesDetails(qids, yearProps = ['P571', 'P577'], opts = {
     const al = val(r, 'al');
     if (!a) continue;
     if (al === 'tr') map[q].trAliases.push(a);
+    else if (al === 'mul') map[q].mulAliases.push(a);
     else if (al === 'en') map[q].enAliases.push(a);
   }
 
@@ -233,7 +237,7 @@ function buildRawRows(items, opts = {}) {
   const labelFolds = new Set();
 
   for (const it of items) {
-    const rawLabel = it.trLabel || (latinFallback ? it.enLabel : null);
+    const rawLabel = it.trLabel || it.mulLabel || (latinFallback ? it.enLabel : null);
     if (!rawLabel) continue;
     const label = stripParens(rawLabel);
     if (!label) continue;
@@ -250,9 +254,13 @@ function buildRawRows(items, opts = {}) {
 
     const candidates = [
       ...(it.trAliases || []),
+      ...(it.mulAliases || []),
       ...(latinFallback ? (it.enAliases || []) : []),
       ...(it.extraAliases || [])
     ];
+    if (it.trLabel && it.mulLabel && fold(it.trLabel) !== fold(it.mulLabel)) {
+      candidates.push(it.mulLabel);
+    }
     if (it.trLabel && it.enLabel && fold(it.trLabel) !== fold(it.enLabel)) {
       if (latinFallback) candidates.push(it.enLabel);
     }

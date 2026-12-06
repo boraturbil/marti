@@ -1,0 +1,3752 @@
+{
+ "pool": "dunya_yazari",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "William Shakespeare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q692",
+   "sl": 336
+  },
+  {
+   "label": "Karl Marx",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9061",
+   "sl": 314
+  },
+  {
+   "label": "Platon",
+   "aliases": [
+    "Eflatun",
+    "Plato"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q859",
+   "sl": 304
+  },
+  {
+   "label": "Jül Sezar",
+   "aliases": [
+    "Julius Caesar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1048",
+   "sl": 285
+  },
+  {
+   "label": "Lev Tolstoy",
+   "aliases": [
+    "Leo Tolstoy"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7243",
+   "sl": 282
+  },
+  {
+   "label": "Goethe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5879",
+   "sl": 281
+  },
+  {
+   "label": "Homeros",
+   "aliases": [
+    "Homer"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6691",
+   "sl": 274
+  },
+  {
+   "label": "Dante",
+   "aliases": [
+    "Dante Alighieri"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1067",
+   "sl": 273
+  },
+  {
+   "label": "Victor Hugo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q535",
+   "sl": 269
+  },
+  {
+   "label": "Pablo Picasso",
+   "aliases": [
+    "Pablo Ruys Picasso"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5593",
+   "sl": 266
+  },
+  {
+   "label": "Michelangelo",
+   "aliases": [
+    "Micheangiolo Buonarroti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5592",
+   "sl": 260
+  },
+  {
+   "label": "Voltaire",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9068",
+   "sl": 258
+  },
+  {
+   "label": "Fyodor Dostoyevski",
+   "aliases": [
+    "Fyodor Dostoyevsky"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q991",
+   "sl": 258
+  },
+  {
+   "label": "Friedrich Nietzsche",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9358",
+   "sl": 257
+  },
+  {
+   "label": "Mark Twain",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7245",
+   "sl": 253
+  },
+  {
+   "label": "Miguel de Cervantes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5682",
+   "sl": 251
+  },
+  {
+   "label": "Charles Dickens",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5686",
+   "sl": 251
+  },
+  {
+   "label": "Rabindranath Tagore",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7241",
+   "sl": 250
+  },
+  {
+   "label": "Virgil",
+   "aliases": [
+    "Vergil",
+    "Mantua Kuğusu",
+    "Mantuan Kuğusu",
+    "Mantuan Swan",
+    "Publius Vergilius Maro",
+    "Swan of Mantua"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1398",
+   "sl": 248
+  },
+  {
+   "label": "Hans Christian Andersen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5673",
+   "sl": 246
+  },
+  {
+   "label": "Aleksandr Puşkin",
+   "aliases": [
+    "Alexander Pushkin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7200",
+   "sl": 245
+  },
+  {
+   "label": "Franz Kafka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q905",
+   "sl": 242
+  },
+  {
+   "label": "Anton Çehov",
+   "aliases": [
+    "Çehov",
+    "Anton Pavloviç Çehov",
+    "Antón Pávlovič Čéhov",
+    "Antón Pávloviç Çéhov",
+    "Anton Chekhov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5685",
+   "sl": 240
+  },
+  {
+   "label": "Jean-Jacques Rousseau",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6527",
+   "sl": 237
+  },
+  {
+   "label": "Mao Zedung",
+   "aliases": [
+    "Başkan Mao",
+    "Mao Zedong"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5816",
+   "sl": 236
+  },
+  {
+   "label": "Niccolò Machiavelli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1399",
+   "sl": 231
+  },
+  {
+   "label": "Augustinus",
+   "aliases": [
+    "Augustine of Hippo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8018",
+   "sl": 228
+  },
+  {
+   "label": "Molière",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q687",
+   "sl": 227
+  },
+  {
+   "label": "Oscar Wilde",
+   "aliases": [
+    "Sebastian Melmoth"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q30875",
+   "sl": 225
+  },
+  {
+   "label": "Edgar Allan Poe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q16867",
+   "sl": 225
+  },
+  {
+   "label": "Lord Byron",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5679",
+   "sl": 220
+  },
+  {
+   "label": "Sofokles",
+   "aliases": [
+    "Sophocles"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7235",
+   "sl": 217
+  },
+  {
+   "label": "Nicolaus Copernicus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q619",
+   "sl": 215
+  },
+  {
+   "label": "Gabriel García Márquez",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5878",
+   "sl": 210
+  },
+  {
+   "label": "Ernest Hemingway",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q23434",
+   "sl": 210
+  },
+  {
+   "label": "James Joyce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6882",
+   "sl": 210
+  },
+  {
+   "label": "II. Johannes Paulus",
+   "aliases": [
+    "John Paul II"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q989",
+   "sl": 210
+  },
+  {
+   "label": "Gottfried Leibniz",
+   "aliases": [
+    "Gottfried Wilhelm Leibniz"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9047",
+   "sl": 208
+  },
+  {
+   "label": "Richard Wagner",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1511",
+   "sl": 207
+  },
+  {
+   "label": "Jane Austen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q36322",
+   "sl": 206
+  },
+  {
+   "label": "J. R. R. Tolkien",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q892",
+   "sl": 206
+  },
+  {
+   "label": "Albert Camus",
+   "aliases": [
+    "Camus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34670",
+   "sl": 205
+  },
+  {
+   "label": "Ovidius",
+   "aliases": [
+    "Ovid"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7198",
+   "sl": 205
+  },
+  {
+   "label": "Jean-Paul Sartre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9364",
+   "sl": 204
+  },
+  {
+   "label": "Marcus Tullius Cicero",
+   "aliases": [
+    "Cicero"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1541",
+   "sl": 204
+  },
+  {
+   "label": "Matsuo Bashō",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5676",
+   "sl": 203
+  },
+  {
+   "label": "Benito Mussolini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q23559",
+   "sl": 202
+  },
+  {
+   "label": "Jimmy Carter",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q23685",
+   "sl": 202
+  },
+  {
+   "label": "Agatha Christie",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35064",
+   "sl": 200
+  },
+  {
+   "label": "Li Bai",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7071",
+   "sl": 199
+  },
+  {
+   "label": "Jorge Luis Borges",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q909",
+   "sl": 195
+  },
+  {
+   "label": "Madonna",
+   "aliases": [
+    "Madonna Ciccone"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1744",
+   "sl": 195
+  },
+  {
+   "label": "İbn-i Sina",
+   "aliases": [
+    "Abitianus",
+    "Avicenna",
+    "Ebû Ali Sînâ"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8011",
+   "sl": 195
+  },
+  {
+   "label": "Marcel Proust",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7199",
+   "sl": 194
+  },
+  {
+   "label": "Jules Verne",
+   "aliases": [
+    "Jules Gabriel Verne"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q33977",
+   "sl": 190
+  },
+  {
+   "label": "Rudyard Kipling",
+   "aliases": [
+    "Joseph Rudyard Kipling",
+    "Kipling"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34743",
+   "sl": 190
+  },
+  {
+   "label": "Simone de Beauvoir",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7197",
+   "sl": 190
+  },
+  {
+   "label": "George Bernard Shaw",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19185",
+   "sl": 187
+  },
+  {
+   "label": "John Lennon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1203",
+   "sl": 186
+  },
+  {
+   "label": "Bob Dylan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q392",
+   "sl": 185
+  },
+  {
+   "label": "Friedrich Schiller",
+   "aliases": [
+    "Schiller",
+    "Friedrich von Schiller"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q22670",
+   "sl": 184
+  },
+  {
+   "label": "Arthur Conan Doyle",
+   "aliases": [
+    "A Conan doyle"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q35610",
+   "sl": 184
+  },
+  {
+   "label": "J. K. Rowling",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34660",
+   "sl": 184
+  },
+  {
+   "label": "Geoffrey Chaucer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5683",
+   "sl": 183
+  },
+  {
+   "label": "Maksim Gorki",
+   "aliases": [
+    "Maxim Gorky"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q12706",
+   "sl": 182
+  },
+  {
+   "label": "Charles Baudelaire",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q501",
+   "sl": 179
+  },
+  {
+   "label": "Honoré de Balzac",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9711",
+   "sl": 178
+  },
+  {
+   "label": "Kalidasa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7011",
+   "sl": 177
+  },
+  {
+   "label": "Virginia Woolf",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q40909",
+   "sl": 177
+  },
+  {
+   "label": "Freddie Mercury",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q15869",
+   "sl": 176
+  },
+  {
+   "label": "Alexandre Dumas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38337",
+   "sl": 175
+  },
+  {
+   "label": "Necib Mahfuz",
+   "aliases": [
+    "Naguib Mahfouz"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7176",
+   "sl": 174
+  },
+  {
+   "label": "Søren Kierkegaard",
+   "aliases": [
+    "Soren Aabye Kierkegaard"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6512",
+   "sl": 173
+  },
+  {
+   "label": "Henrik Ibsen",
+   "aliases": [
+    "Ibsen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q36661",
+   "sl": 172
+  },
+  {
+   "label": "Saddam Hüseyin",
+   "aliases": [
+    "Saddam",
+    "Saddam Hussein"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1316",
+   "sl": 172
+  },
+  {
+   "label": "Antoine de Saint-Exupéry",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2908",
+   "sl": 171
+  },
+  {
+   "label": "Horatius",
+   "aliases": [
+    "Horace"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6197",
+   "sl": 171
+  },
+  {
+   "label": "H. G. Wells",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q42511",
+   "sl": 170
+  },
+  {
+   "label": "Heinrich Heine",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q44403",
+   "sl": 169
+  },
+  {
+   "label": "Ömer Hayyam",
+   "aliases": [
+    "Hayyam",
+    "Omar Khayyám"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q35900",
+   "sl": 169
+  },
+  {
+   "label": "İbn Haldun",
+   "aliases": [
+    "Ibn Khaldun"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9294",
+   "sl": 168
+  },
+  {
+   "label": "Pablo Neruda",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34189",
+   "sl": 168
+  },
+  {
+   "label": "Émile Zola",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q504",
+   "sl": 167
+  },
+  {
+   "label": "Thomas Mann",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37030",
+   "sl": 167
+  },
+  {
+   "label": "Ingmar Bergman",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7546",
+   "sl": 166
+  },
+  {
+   "label": "Petrarca",
+   "aliases": [
+    "Petrarch"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1401",
+   "sl": 165
+  },
+  {
+   "label": "Hermann Hesse",
+   "aliases": [
+    "Hermann Karl Hesse"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25973",
+   "sl": 164
+  },
+  {
+   "label": "Montesquieu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q15975",
+   "sl": 164
+  },
+  {
+   "label": "Hafız",
+   "aliases": [
+    "Hafez"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6240",
+   "sl": 164
+  },
+  {
+   "label": "Isaac Asimov",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34981",
+   "sl": 163
+  },
+  {
+   "label": "Murasaki Shikibu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q81731",
+   "sl": 163
+  },
+  {
+   "label": "Ebu Nuvas",
+   "aliases": [
+    "Abu Nuwas"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5670",
+   "sl": 163
+  },
+  {
+   "label": "William Blake",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41513",
+   "sl": 163
+  },
+  {
+   "label": "Jonathan Swift",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41166",
+   "sl": 162
+  },
+  {
+   "label": "Anatole France",
+   "aliases": [
+    "Anatole Francois Thibault"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q42443",
+   "sl": 162
+  },
+  {
+   "label": "Ali Hamaney",
+   "aliases": [
+    "Ayetullah Ali Hamaney",
+    "Ayetullah Hamaney",
+    "Hamaney",
+    "Ali Hüseyni Hamaney",
+    "İmam Hamaney",
+    "Seyyid Ali Hamaney",
+    "Ali Khamenei"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q57336",
+   "sl": 162
+  },
+  {
+   "label": "Octave Mirbeau",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q23441",
+   "sl": 161
+  },
+  {
+   "label": "Genç Seneca",
+   "aliases": [
+    "Seneca"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2054",
+   "sl": 160
+  },
+  {
+   "label": "Aleksandr Soljenitsin",
+   "aliases": [
+    "Aleksandır Soljenitsin",
+    "Aleksandr Isaevich Soljenitsin",
+    "Aleksandr Saljenitsın",
+    "Aleksandr Solzhenitsyn",
+    "Alexander Solzhenitsyn",
+    "Alexandr Soljenitsin",
+    "Soljenitsin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34474",
+   "sl": 160
+  },
+  {
+   "label": "T. S. Eliot",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37767",
+   "sl": 160
+  },
+  {
+   "label": "Gustave Flaubert",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q43444",
+   "sl": 160
+  },
+  {
+   "label": "Mevlânâ Celâleddin-i Rûmî",
+   "aliases": [
+    "Rumi",
+    "Mevlana",
+    "Celaleddin Muhammed Belhi",
+    "Celaleddin Rumi",
+    "Celaleddin-i Rumi",
+    "Celaleddini Rumi",
+    "Celalleddin-i-Rumi",
+    "Hz.Mevlana",
+    "Mevlâna Celâledddin-i Rûmî",
+    "Mevlana Celaleddin Rumi",
+    "Mevlana Celalettin Rümi",
+    "Mevlâna Celâlleddin-i Rumî",
+    "Muhammed Celaleddin-i Rumî"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43347",
+   "sl": 160
+  },
+  {
+   "label": "Evripides",
+   "aliases": [
+    "Euripides"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q48305",
+   "sl": 159
+  },
+  {
+   "label": "Woody Allen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25089",
+   "sl": 158
+  },
+  {
+   "label": "Nikolay Vasilyeviç Gogol",
+   "aliases": [
+    "Gogol",
+    "Nikolai Gogol",
+    "Nikolay Gogol"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43718",
+   "sl": 158
+  },
+  {
+   "label": "Cibran Halil Cibran",
+   "aliases": [
+    "Kahlil Gibran"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47737",
+   "sl": 158
+  },
+  {
+   "label": "Guy de Maupassant",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9327",
+   "sl": 157
+  },
+  {
+   "label": "Lewis Carroll",
+   "aliases": [
+    "Charles Dodgson",
+    "Charles Lutwidge Dodgson",
+    "Levis carroll",
+    "Lewis Caroll"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38082",
+   "sl": 157
+  },
+  {
+   "label": "Ralph Waldo Emerson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q48226",
+   "sl": 157
+  },
+  {
+   "label": "Bertolt Brecht",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38757",
+   "sl": 156
+  },
+  {
+   "label": "Selma Lagerlöf",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q44519",
+   "sl": 156
+  },
+  {
+   "label": "John Milton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q79759",
+   "sl": 156
+  },
+  {
+   "label": "Robert Louis Stevenson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1512",
+   "sl": 155
+  },
+  {
+   "label": "William Butler Yeats",
+   "aliases": [
+    "Weilian Batele Yezhi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q40213",
+   "sl": 155
+  },
+  {
+   "label": "Vladimir Nabokov",
+   "aliases": [
+    "Nabokov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q36591",
+   "sl": 154
+  },
+  {
+   "label": "Eshilos",
+   "aliases": [
+    "Aeschylus",
+    "Aiskhylos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q40939",
+   "sl": 154
+  },
+  {
+   "label": "İvan Sergeyeviç Turgenyev",
+   "aliases": [
+    "İvan Sergeyeviç Turgenev",
+    "Ivan Turgenev",
+    "İvan Turgenyev",
+    "Turgenyev"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q42831",
+   "sl": 153
+  },
+  {
+   "label": "Ali",
+   "aliases": [
+    "Halife Ali",
+    "Hazreti Ali",
+    "Hz Ali",
+    "İmam Ali"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39619",
+   "sl": 152
+  },
+  {
+   "label": "John Steinbeck",
+   "aliases": [
+    "Steinbeck"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39212",
+   "sl": 151
+  },
+  {
+   "label": "Umberto Eco",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12807",
+   "sl": 151
+  },
+  {
+   "label": "Giovanni Boccaccio",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1402",
+   "sl": 151
+  },
+  {
+   "label": "Sappho",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17892",
+   "sl": 151
+  },
+  {
+   "label": "Giordano Bruno",
+   "aliases": [
+    "Giardano Bruno"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q36330",
+   "sl": 151
+  },
+  {
+   "label": "Denis Diderot",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q448",
+   "sl": 150
+  },
+  {
+   "label": "Martin Heidegger",
+   "aliases": [
+    "Martin Heiddegger"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q48301",
+   "sl": 150
+  },
+  {
+   "label": "Jim Morrison",
+   "aliases": [
+    "James Douglas Morrison",
+    "Lizard King"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q44301",
+   "sl": 150
+  },
+  {
+   "label": "William Faulkner",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38392",
+   "sl": 149
+  },
+  {
+   "label": "Aristofanes",
+   "aliases": [
+    "Aristophanes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43353",
+   "sl": 149
+  },
+  {
+   "label": "Walt Whitman",
+   "aliases": [
+    "Whitman",
+    "Walter Whitman"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q81438",
+   "sl": 149
+  },
+  {
+   "label": "Maya Angelou",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19526",
+   "sl": 148
+  },
+  {
+   "label": "Stephen King",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q39829",
+   "sl": 148
+  },
+  {
+   "label": "Henry David Thoreau",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131149",
+   "sl": 148
+  },
+  {
+   "label": "Emily Dickinson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4441",
+   "sl": 147
+  },
+  {
+   "label": "Gazzali",
+   "aliases": [
+    "Al-Ghazali"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9546",
+   "sl": 147
+  },
+  {
+   "label": "Jean de La Fontaine",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49496",
+   "sl": 146
+  },
+  {
+   "label": "Jack London",
+   "aliases": [
+    "John Griffith London"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q45765",
+   "sl": 146
+  },
+  {
+   "label": "Carl Sagan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q410",
+   "sl": 146
+  },
+  {
+   "label": "Tacitus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2161",
+   "sl": 146
+  },
+  {
+   "label": "John Keats",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q82083",
+   "sl": 146
+  },
+  {
+   "label": "Václav Havel",
+   "aliases": [
+    "Vaclav Havel"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q36233",
+   "sl": 145
+  },
+  {
+   "label": "André Gide",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q47484",
+   "sl": 145
+  },
+  {
+   "label": "Arthur Rimbaud",
+   "aliases": [
+    "Arthur Rembo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q493",
+   "sl": 145
+  },
+  {
+   "label": "Satyajit Ray",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8873",
+   "sl": 145
+  },
+  {
+   "label": "Sima Qian",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9372",
+   "sl": 145
+  },
+  {
+   "label": "Boris Pasternak",
+   "aliases": [
+    "Pasternak",
+    "Boris Leonidoviç Pasternak",
+    "Boris Leonidovich Pasternak"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q41223",
+   "sl": 144
+  },
+  {
+   "label": "Federico García Lorca",
+   "aliases": [
+    "Federico Garcia Lorca",
+    "García Lorca",
+    "Garsia Lorka"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q41408",
+   "sl": 144
+  },
+  {
+   "label": "Percy Bysshe Shelley",
+   "aliases": [
+    "Bysshe",
+    "P. B. Shelley",
+    "Percy B. Shelley",
+    "Percy Byshe Shelley",
+    "Percy Bysse Shelley",
+    "Percy Bysshe",
+    "Percy Bysshe Shelly",
+    "Percy Shelley",
+    "Percy Shelly"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q93343",
+   "sl": 144
+  },
+  {
+   "label": "Daniel Defoe",
+   "aliases": [
+    "Daniel Dafoe"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q40946",
+   "sl": 144
+  },
+  {
+   "label": "Pearl S. Buck",
+   "aliases": [
+    "Pearl Buck",
+    "Pearl Sydenstricker Buck"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q80900",
+   "sl": 144
+  },
+  {
+   "label": "Aldous Huxley",
+   "aliases": [
+    "Aldoux huxley"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q81447",
+   "sl": 144
+  },
+  {
+   "label": "Zerdüşt",
+   "aliases": [
+    "Zoroaster"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q35811",
+   "sl": 143
+  },
+  {
+   "label": "Romain Rolland",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q47162",
+   "sl": 141
+  },
+  {
+   "label": "William Wordsworth",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q45546",
+   "sl": 141
+  },
+  {
+   "label": "Ludwik Lejzer Zamenhof",
+   "aliases": [
+    "L. L. Zamenhof"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q11758",
+   "sl": 141
+  },
+  {
+   "label": "Michel de Montaigne",
+   "aliases": [
+    "Montaigne"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q41568",
+   "sl": 141
+  },
+  {
+   "label": "Samuel Beckett",
+   "aliases": [
+    "Andrew Belis",
+    "Sam Beckett"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q37327",
+   "sl": 140
+  },
+  {
+   "label": "Henryk Sienkiewicz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41502",
+   "sl": 140
+  },
+  {
+   "label": "George Eliot",
+   "aliases": [
+    "Marian Evans",
+    "Mary Ann Evans"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131333",
+   "sl": 140
+  },
+  {
+   "label": "Walter Scott",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q79025",
+   "sl": 139
+  },
+  {
+   "label": "Taras Şevçenko",
+   "aliases": [
+    "Taras Grigoryeviç Şevçenko",
+    "Taras Hrihoroviç Şevçenko",
+    "Taras Schevchenko",
+    "Taras Shevchenko"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q134958",
+   "sl": 139
+  },
+  {
+   "label": "Orhan Pamuk",
+   "aliases": [
+    "Ferit Orhan Pamuk",
+    "Orhan Ferit Pamuk"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q241248",
+   "sl": 139
+  },
+  {
+   "label": "Svami Vivekananda",
+   "aliases": [
+    "Swami Vivekananda"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47478",
+   "sl": 139
+  },
+  {
+   "label": "Du Fu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33772",
+   "sl": 139
+  },
+  {
+   "label": "Assisili Francesco",
+   "aliases": [
+    "Francis of Assisi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q676555",
+   "sl": 139
+  },
+  {
+   "label": "George Sand",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3816",
+   "sl": 138
+  },
+  {
+   "label": "Neron",
+   "aliases": [
+    "Nero"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1413",
+   "sl": 138
+  },
+  {
+   "label": "Günter Grass",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6538",
+   "sl": 137
+  },
+  {
+   "label": "Mary Shelley",
+   "aliases": [
+    "Mary Shelly",
+    "Mary W Shelley",
+    "Mary Woolstonecraft Godwin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47152",
+   "sl": 137
+  },
+  {
+   "label": "Ada Lovelace",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7259",
+   "sl": 137
+  },
+  {
+   "label": "Rainer Maria Rilke",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q76483",
+   "sl": 136
+  },
+  {
+   "label": "José Saramago",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37060",
+   "sl": 136
+  },
+  {
+   "label": "Stendhal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q502",
+   "sl": 136
+  },
+  {
+   "label": "Tupac Shakur",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6107",
+   "sl": 136
+  },
+  {
+   "label": "Toni Morrison",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q72334",
+   "sl": 135
+  },
+  {
+   "label": "Luigi Pirandello",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1403",
+   "sl": 135
+  },
+  {
+   "label": "Knut Hamsun",
+   "aliases": [
+    "Knud Pedersen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q40826",
+   "sl": 135
+  },
+  {
+   "label": "Doris Lessing",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q40874",
+   "sl": 135
+  },
+  {
+   "label": "Charlotte Brontë",
+   "aliases": [
+    "Charlotte Bronte"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q127332",
+   "sl": 135
+  },
+  {
+   "label": "Samuel Johnson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q183266",
+   "sl": 135
+  },
+  {
+   "label": "Douglas Adams",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q42",
+   "sl": 134
+  },
+  {
+   "label": "Paulo Coelho",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12881",
+   "sl": 134
+  },
+  {
+   "label": "François Rabelais",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131018",
+   "sl": 134
+  },
+  {
+   "label": "Humeyni",
+   "aliases": [
+    "Ayatollah Khomeini",
+    "Ayetullah Humeyni",
+    "Ayetullah Ruhullah Humeyni",
+    "Ruhollah Khomeini",
+    "Ruhullah Musavi",
+    "Ruhullah Musavi Humeyni"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38823",
+   "sl": 134
+  },
+  {
+   "label": "Thomas More",
+   "aliases": [
+    "Sir Thomas More"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q42544",
+   "sl": 133
+  },
+  {
+   "label": "Joseph Conrad",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q82925",
+   "sl": 133
+  },
+  {
+   "label": "Davud",
+   "aliases": [
+    "David",
+    "Davut",
+    "Hz.Davud",
+    "Kral Davud"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q41370",
+   "sl": 133
+  },
+  {
+   "label": "Maurice Maeterlinck",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49747",
+   "sl": 132
+  },
+  {
+   "label": "Mary Wollstonecraft",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q101638",
+   "sl": 132
+  },
+  {
+   "label": "Herman Melville",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4985",
+   "sl": 132
+  },
+  {
+   "label": "Zhu Xi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9397",
+   "sl": 132
+  },
+  {
+   "label": "Anna Ahmatova",
+   "aliases": [
+    "Ahmatova",
+    "Anna Akhmatova"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q80440",
+   "sl": 132
+  },
+  {
+   "label": "Mario Vargas Llosa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q39803",
+   "sl": 131
+  },
+  {
+   "label": "Emily Brontë",
+   "aliases": [
+    "Emily Bronte"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q80137",
+   "sl": 131
+  },
+  {
+   "label": "Leonard Cohen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1276",
+   "sl": 131
+  },
+  {
+   "label": "Haruki Murakami",
+   "aliases": [
+    "Murakami Haruki"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q134798",
+   "sl": 131
+  },
+  {
+   "label": "Adam Mickiewicz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q79822",
+   "sl": 131
+  },
+  {
+   "label": "Selman Rüşdi",
+   "aliases": [
+    "Salman Rüşdi",
+    "Salman Rüşdü",
+    "Salman Ruşti",
+    "Salman Rüştü",
+    "Salman Rushdie"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q44306",
+   "sl": 130
+  },
+  {
+   "label": "Titus Livius",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2039",
+   "sl": 130
+  },
+  {
+   "label": "Firdevsi",
+   "aliases": [
+    "Firdevsi-i Tûsi",
+    "Ferdowsi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43459",
+   "sl": 130
+  },
+  {
+   "label": "Ebu Bekir",
+   "aliases": [
+    "Ebubekir",
+    "Ebu Bekr-i Sıddık",
+    "Ebu Bekri’s-Sıddiyk",
+    "Hz. Ebu Bekir",
+    "Hz. Ebubekir",
+    "Abu Bakr"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q334923",
+   "sl": 130
+  },
+  {
+   "label": "Mihail Yuryeviç Lermontov",
+   "aliases": [
+    "Mikhail Lermontov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q46599",
+   "sl": 129
+  },
+  {
+   "label": "Nadine Gordimer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q47619",
+   "sl": 129
+  },
+  {
+   "label": "Robert Frost",
+   "aliases": [
+    "Robert Lee Frost"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q168728",
+   "sl": 129
+  },
+  {
+   "label": "Alice Munro",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q234819",
+   "sl": 129
+  },
+  {
+   "label": "Elfriede Jelinek",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q47243",
+   "sl": 128
+  },
+  {
+   "label": "Herta Müller",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38049",
+   "sl": 128
+  },
+  {
+   "label": "Arthur C. Clarke",
+   "aliases": [
+    "Arhur C. Clarke",
+    "Arthur Charles Clarke",
+    "Arthur Clarke"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47087",
+   "sl": 128
+  },
+  {
+   "label": "Lu Sin",
+   "aliases": [
+    "Lu Xun"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q23114",
+   "sl": 128
+  },
+  {
+   "label": "Şimon Peres",
+   "aliases": [
+    "Shimon Peres",
+    "Shimon Perez",
+    "Şimon Perez"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q57410",
+   "sl": 128
+  },
+  {
+   "label": "Valery Leontiev",
+   "aliases": [
+    "Valeri Leontyev"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q32927",
+   "sl": 128
+  },
+  {
+   "label": "Stefan Zweig",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q78491",
+   "sl": 127
+  },
+  {
+   "label": "Ivan Bounine",
+   "aliases": [
+    "İvan Alekseyeviç Bunin",
+    "Ivan alekseyevich bunin",
+    "Ivan Bunin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q46602",
+   "sl": 127
+  },
+  {
+   "label": "Ayn Rand",
+   "aliases": [
+    "Alissa Zinovievna Rosenbaum"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q132524",
+   "sl": 127
+  },
+  {
+   "label": "Hesiodos",
+   "aliases": [
+    "Hesiod"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q44233",
+   "sl": 127
+  },
+  {
+   "label": "Gaius Plinius Secundus",
+   "aliases": [
+    "Büyük Plinius",
+    "Pliny the Elder"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q82778",
+   "sl": 127
+  },
+  {
+   "label": "Joseph Brodsky",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q862",
+   "sl": 126
+  },
+  {
+   "label": "Bjørnstjerne Bjørnson",
+   "aliases": [
+    "Bjørnstjerne Martinius Bjørnson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q46405",
+   "sl": 126
+  },
+  {
+   "label": "Yasunari Kavabata",
+   "aliases": [
+    "Yasunari Kawabata"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43736",
+   "sl": 126
+  },
+  {
+   "label": "Gabriela Mistral",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q80871",
+   "sl": 126
+  },
+  {
+   "label": "Erich Maria Remarque",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q47293",
+   "sl": 125
+  },
+  {
+   "label": "Vladimir Mayakovski",
+   "aliases": [
+    "Mayakovski",
+    "Vladimir Mayakovsky",
+    "Vladimir Vladimiroviç Mayakovski"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q132964",
+   "sl": 125
+  },
+  {
+   "label": "Lope de Vega",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q165257",
+   "sl": 125
+  },
+  {
+   "label": "Dag Hammarskjöld",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1267",
+   "sl": 125
+  },
+  {
+   "label": "George Harrison",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2643",
+   "sl": 125
+  },
+  {
+   "label": "Lukretius",
+   "aliases": [
+    "Lucretius",
+    "Lukretyus",
+    "Titus Lucretius Carus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47154",
+   "sl": 125
+  },
+  {
+   "label": "F. Scott Fitzgerald",
+   "aliases": [
+    "F s fitzgerald",
+    "Scott fitzgerald"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q93354",
+   "sl": 124
+  },
+  {
+   "label": "Sully Prudhomme",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q42247",
+   "sl": 124
+  },
+  {
+   "label": "Frédéric Mistral",
+   "aliases": [
+    "Frederic Mistral"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q42596",
+   "sl": 124
+  },
+  {
+   "label": "Robert Burns",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q81960",
+   "sl": 124
+  },
+  {
+   "label": "Gerhart Hauptmann",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q43523",
+   "sl": 123
+  },
+  {
+   "label": "Giosue Carducci",
+   "aliases": [
+    "Enotrio Romano",
+    "Giosuè Carducci"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43440",
+   "sl": 123
+  },
+  {
+   "label": "Czesław Miłosz",
+   "aliases": [
+    "Czeslaw Milosz",
+    "Czeslaw Miłosz"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q45970",
+   "sl": 123
+  },
+  {
+   "label": "II. Mehmed",
+   "aliases": [
+    "Avni",
+    "Fâtih Sultan Mehmed",
+    "Fatih Sultan Muhammed",
+    "Gazi Hünkâr",
+    "İkinci Mehmet",
+    "Mehmed II",
+    "Mehmet Sani",
+    "Mehmet Thani",
+    "Muhammed bin Murad",
+    "Muhammed Sani",
+    "Muhammed Thani",
+    "FSM",
+    "Fatih Sultan Mehmet",
+    "II. Mehmet"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34503",
+   "sl": 123
+  },
+  {
+   "label": "Tycho Brahe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q36620",
+   "sl": 123
+  },
+  {
+   "label": "Wislawa Szymborska",
+   "aliases": [
+    "Wisława Szymborska"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q42552",
+   "sl": 123
+  },
+  {
+   "label": "Samuel Taylor Coleridge",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q82409",
+   "sl": 123
+  },
+  {
+   "label": "Alexander Pope",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q164047",
+   "sl": 123
+  },
+  {
+   "label": "Jean Cocteau",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q83158",
+   "sl": 122
+  },
+  {
+   "label": "Octavio Paz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q46739",
+   "sl": 122
+  },
+  {
+   "label": "John Galsworthy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q82248",
+   "sl": 121
+  },
+  {
+   "label": "Grazia Deledda",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7728",
+   "sl": 121
+  },
+  {
+   "label": "Ray Bradbury",
+   "aliases": [
+    "Ray Douglas Bradbury"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q40640",
+   "sl": 121
+  },
+  {
+   "label": "Saul Bellow",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q83059",
+   "sl": 121
+  },
+  {
+   "label": "Catullus",
+   "aliases": [
+    "Gaius Valerius Catullus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q163079",
+   "sl": 121
+  },
+  {
+   "label": "Jean Racine",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q742",
+   "sl": 120
+  },
+  {
+   "label": "Mihail Afanasyeviç Bulgakov",
+   "aliases": [
+    "Mikhail Bulgakov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q835",
+   "sl": 120
+  },
+  {
+   "label": "Sinclair Lewis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q123469",
+   "sl": 120
+  },
+  {
+   "label": "Heinrich Böll",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q42747",
+   "sl": 120
+  },
+  {
+   "label": "Ivo Andrić",
+   "aliases": [
+    "İvo Andric"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47561",
+   "sl": 120
+  },
+  {
+   "label": "Astrid Lindgren",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q55767",
+   "sl": 120
+  },
+  {
+   "label": "Thomas Hardy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q132805",
+   "sl": 120
+  },
+  {
+   "label": "Thomas Carlyle",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q151403",
+   "sl": 120
+  },
+  {
+   "label": "August Strindberg",
+   "aliases": [
+    "Johan August Strindberg"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7724",
+   "sl": 119
+  },
+  {
+   "label": "G. K. Chesterton",
+   "aliases": [
+    "Gilbert Keith Chesterton"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q183167",
+   "sl": 119
+  },
+  {
+   "label": "William Golding",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q44183",
+   "sl": 119
+  },
+  {
+   "label": "Harriet Beecher Stowe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q102513",
+   "sl": 119
+  },
+  {
+   "label": "Kazuo Ishiguro",
+   "aliases": [
+    "Kazuo İşiguro"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q272855",
+   "sl": 119
+  },
+  {
+   "label": "Edgar Degas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q46373",
+   "sl": 119
+  },
+  {
+   "label": "Sadi",
+   "aliases": [
+    "Sadi-i Şirazi",
+    "Saadi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q170302",
+   "sl": 119
+  },
+  {
+   "label": "François Mauriac",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q81685",
+   "sl": 118
+  },
+  {
+   "label": "Mihail Şolohov",
+   "aliases": [
+    "Michail Aleksandrovich Sholokhov",
+    "Michail Sholokhov",
+    "Mihail Aleksandroviç Şolohov",
+    "Mihail Sholohov",
+    "Mikhail Sholokhov",
+    "Şolohov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q42398",
+   "sl": 118
+  },
+  {
+   "label": "Sigrid Undset",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q80889",
+   "sl": 118
+  },
+  {
+   "label": "Howard Phillips Lovecraft",
+   "aliases": [
+    "H. P. Lovecraft"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q169566",
+   "sl": 118
+  },
+  {
+   "label": "Vladimir Vısotski",
+   "aliases": [
+    "Vladimir Vısotskiy",
+    "Vladimir Vysotsky"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q512",
+   "sl": 118
+  },
+  {
+   "label": "Paul Verlaine",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q755",
+   "sl": 118
+  },
+  {
+   "label": "Alfred Tennyson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q173869",
+   "sl": 118
+  },
+  {
+   "label": "John Ruskin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q179126",
+   "sl": 118
+  },
+  {
+   "label": "J. M. Coetzee",
+   "aliases": [
+    "John Maxwell Coetzee"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43293",
+   "sl": 117
+  },
+  {
+   "label": "Nathaniel Hawthorne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q69339",
+   "sl": 117
+  },
+  {
+   "label": "J. D. Salinger",
+   "aliases": [
+    "J. D. Sallinger",
+    "JD Salinger",
+    "Jerome Salinger"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q79904",
+   "sl": 117
+  },
+  {
+   "label": "Henry Wadsworth Longfellow",
+   "aliases": [
+    "Longfellow"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q152513",
+   "sl": 117
+  },
+  {
+   "label": "Liu Xiaobo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41617",
+   "sl": 117
+  },
+  {
+   "label": "Solon",
+   "aliases": [
+    "Atinalı Solon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q133337",
+   "sl": 117
+  },
+  {
+   "label": "Milan Kundera",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q93166",
+   "sl": 116
+  },
+  {
+   "label": "W. Somerset Maugham",
+   "aliases": [
+    "William Somerset Maugham"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q134942",
+   "sl": 115
+  },
+  {
+   "label": "George R. R. Martin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q181677",
+   "sl": 115
+  },
+  {
+   "label": "Novalis",
+   "aliases": [
+    "Friedrich von Hardenberg"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q60684",
+   "sl": 115
+  },
+  {
+   "label": "Arthur Miller",
+   "aliases": [
+    "Arthur Asher Miller"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q80596",
+   "sl": 114
+  },
+  {
+   "label": "Bingenli Hildegard",
+   "aliases": [
+    "Azize Bingenli Hildegard",
+    "Hildegard of Bingen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q70991",
+   "sl": 114
+  },
+  {
+   "label": "Orson Welles",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q24829",
+   "sl": 114
+  },
+  {
+   "label": "Harold Pinter",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41042",
+   "sl": 114
+  },
+  {
+   "label": "Wole Soyinka",
+   "aliases": [
+    "Akinwande Oluwole Soyinka"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q41488",
+   "sl": 114
+  },
+  {
+   "label": "Isaac Bashevis Singer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q75612",
+   "sl": 114
+  },
+  {
+   "label": "Giacomo Leopardi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q172599",
+   "sl": 114
+  },
+  {
+   "label": "Luís de Camões",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q590",
+   "sl": 113
+  },
+  {
+   "label": "Hadrianus",
+   "aliases": [
+    "Hadrian"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1427",
+   "sl": 113
+  },
+  {
+   "label": "Parmenides",
+   "aliases": [
+    "Parmanides"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q125551",
+   "sl": 113
+  },
+  {
+   "label": "Elias Canetti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q80064",
+   "sl": 112
+  },
+  {
+   "label": "三島由紀夫",
+   "aliases": [
+    "Yukio Mishima"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q134456",
+   "sl": 112
+  },
+  {
+   "label": "Mae West",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q202878",
+   "sl": 112
+  },
+  {
+   "label": "Sylvia Plath",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q133054",
+   "sl": 112
+  },
+  {
+   "label": "Ursula K. Le Guin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q181659",
+   "sl": 112
+  },
+  {
+   "label": "Louisa May Alcott",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q185696",
+   "sl": 112
+  },
+  {
+   "label": "Sergey Yesenin",
+   "aliases": [
+    "Sergei Alexandrovich Yesenin",
+    "Sergei Yesenin",
+    "Sergey Aleksandrovich Yesenin",
+    "Yesenin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31628",
+   "sl": 112
+  },
+  {
+   "label": "Graham Greene",
+   "aliases": [
+    "Greeneland"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q128560",
+   "sl": 111
+  },
+  {
+   "label": "Mo Yan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8998",
+   "sl": 111
+  },
+  {
+   "label": "Eratosthenes",
+   "aliases": [
+    "Eratosten"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43182",
+   "sl": 111
+  },
+  {
+   "label": "Mihail Lomonosov",
+   "aliases": [
+    "Mihail Vasilyeviç Lomonosov",
+    "Mikhail Lomonosov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q58720",
+   "sl": 111
+  },
+  {
+   "label": "Karel Çapek",
+   "aliases": [
+    "Karel Çarek",
+    "Karel Tchapek",
+    "Karel Čapek"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q155855",
+   "sl": 110
+  },
+  {
+   "label": "Vidiadhar Surajprasad Naipaul",
+   "aliases": [
+    "V. S. Naipaul"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q44593",
+   "sl": 110
+  },
+  {
+   "label": "Dan Brown",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7345",
+   "sl": 110
+  },
+  {
+   "label": "Margaret Atwood",
+   "aliases": [
+    "Margaret Eleanor Atwood"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q183492",
+   "sl": 110
+  },
+  {
+   "label": "Björk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q42455",
+   "sl": 110
+  },
+  {
+   "label": "Ezra Pound",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q163366",
+   "sl": 110
+  },
+  {
+   "label": "Avilalı Teresa",
+   "aliases": [
+    "Azize Teresa",
+    "Teresa of Ávila"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q174880",
+   "sl": 110
+  },
+  {
+   "label": "Alphonse de Lamartine",
+   "aliases": [
+    "La Martine",
+    "Lamartin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q188697",
+   "sl": 110
+  },
+  {
+   "label": "Muhammed İkbal",
+   "aliases": [
+    "Muhammad Iqbal"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q484141",
+   "sl": 110
+  },
+  {
+   "label": "Pierre Corneille",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q747",
+   "sl": 109
+  },
+  {
+   "label": "Dario Fo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q765",
+   "sl": 109
+  },
+  {
+   "label": "Carrie Fisher",
+   "aliases": [
+    "Carrie Frances Fisher"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q108941",
+   "sl": 109
+  },
+  {
+   "label": "Guillaume Apollinaire",
+   "aliases": [
+    "Apollinaire"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q133855",
+   "sl": 109
+  },
+  {
+   "label": "Washington Irving",
+   "aliases": [
+    "Diedrich Knickerbocker"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q181667",
+   "sl": 109
+  },
+  {
+   "label": "Gabriele D'Annunzio",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q193236",
+   "sl": 109
+  },
+  {
+   "label": "Whoopi Goldberg",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49001",
+   "sl": 109
+  },
+  {
+   "label": "Harper Lee",
+   "aliases": [
+    "Nelle Harper Lee"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q182658",
+   "sl": 109
+  },
+  {
+   "label": "Alessandro Manzoni",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1064",
+   "sl": 108
+  },
+  {
+   "label": "Nelly Sachs",
+   "aliases": [
+    "Leonie Nelly Sachs",
+    "Leonie Sachs"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q57074",
+   "sl": 108
+  },
+  {
+   "label": "Gotthold Ephraim Lessing",
+   "aliases": [
+    "Gotthold Lessing"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34628",
+   "sl": 108
+  },
+  {
+   "label": "D. H. Lawrence",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34970",
+   "sl": 108
+  },
+  {
+   "label": "Roald Dahl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25161",
+   "sl": 108
+  },
+  {
+   "label": "Anne Brontë",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q44520",
+   "sl": 108
+  },
+  {
+   "label": "Kenzaburō Ōe",
+   "aliases": [
+    "Kenzaburo Oe",
+    "Kenzaburō Oe"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q80095",
+   "sl": 108
+  },
+  {
+   "label": "Bertha von Suttner",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q18456",
+   "sl": 108
+  },
+  {
+   "label": "Władysław Reymont",
+   "aliases": [
+    "Vladislav Reymont",
+    "Vladislav Stanislav Reymont",
+    "Wladyslaw Reymont",
+    "Wladyslaw Stanislaw Reymont",
+    "Władysław Stanisław Reymont"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q121180",
+   "sl": 108
+  },
+  {
+   "label": "Charles Perrault",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q128460",
+   "sl": 108
+  },
+  {
+   "label": "Guru Nanak",
+   "aliases": [
+    "Nanak Dev"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q83322",
+   "sl": 108
+  },
+  {
+   "label": "Empedokles",
+   "aliases": [
+    "Empedocles"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q83375",
+   "sl": 108
+  },
+  {
+   "label": "Babür",
+   "aliases": [
+    "Babür Şah"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q797848",
+   "sl": 108
+  },
+  {
+   "label": "Aişe",
+   "aliases": [
+    "Ayşe",
+    "Aisha"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4730963",
+   "sl": 108
+  },
+  {
+   "label": "Plautus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q47160",
+   "sl": 107
+  },
+  {
+   "label": "Eugene O'Neill",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q93157",
+   "sl": 107
+  },
+  {
+   "label": "Alexandre Dumas",
+   "aliases": [
+    "Alexandre Dumas fils"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q169150",
+   "sl": 107
+  },
+  {
+   "label": "Pedro Calderón de la Barca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q170800",
+   "sl": 107
+  },
+  {
+   "label": "Alphonse Daudet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q228546",
+   "sl": 107
+  },
+  {
+   "label": "Bram Stoker",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q36184",
+   "sl": 107
+  },
+  {
+   "label": "Ian Fleming",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q82104",
+   "sl": 107
+  },
+  {
+   "label": "Hieronymus",
+   "aliases": [
+    "Jerome"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q44248",
+   "sl": 107
+  },
+  {
+   "label": "Marcus Porcius Cato",
+   "aliases": [
+    "Cato Censor",
+    "Cato Maior",
+    "Cato",
+    "Cato the Elder"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q180081",
+   "sl": 107
+  },
+  {
+   "label": "Gao Xingjian",
+   "aliases": [
+    "Gao Xingjain"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q18143",
+   "sl": 106
+  },
+  {
+   "label": "Elie Wiesel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q18391",
+   "sl": 106
+  },
+  {
+   "label": "Seamus Heaney",
+   "aliases": [
+    "Séamus Heaney"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q93356",
+   "sl": 106
+  },
+  {
+   "label": "Marquis de Sade",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q123867",
+   "sl": 106
+  },
+  {
+   "label": "Charles Bukowski",
+   "aliases": [
+    "Bukowski",
+    "Charles Bukowsky",
+    "Heinrich Karl Bukowski"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q76409",
+   "sl": 106
+  },
+  {
+   "label": "Giacomo Giralomo Casanova",
+   "aliases": [
+    "Giacomo Casanova"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q83321",
+   "sl": 106
+  },
+  {
+   "label": "Chinua Achebe",
+   "aliases": [
+    "Albert Chinualumogu Achebe"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q155845",
+   "sl": 106
+  },
+  {
+   "label": "Menandros",
+   "aliases": [
+    "Menander"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q118992",
+   "sl": 106
+  },
+  {
+   "label": "Bahaullah",
+   "aliases": [
+    "Mirza Hüseyin Ali"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q101054",
+   "sl": 106
+  },
+  {
+   "label": "Fernando Pessoa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q173481",
+   "sl": 106
+  },
+  {
+   "label": "Lukianos",
+   "aliases": [
+    "Lucian",
+    "Samsatlı Lukianos",
+    "Lucian of Samosata"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q177847",
+   "sl": 106
+  },
+  {
+   "label": "Paul Heyse",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q76487",
+   "sl": 105
+  },
+  {
+   "label": "Truman Capote",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q134180",
+   "sl": 105
+  },
+  {
+   "label": "Tomas Tranströmer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q42122",
+   "sl": 105
+  },
+  {
+   "label": "Theodor Herzl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q44003",
+   "sl": 104
+  },
+  {
+   "label": "Imre Kertész",
+   "aliases": [
+    "Imre Kertész Sorstalanság"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47755",
+   "sl": 104
+  },
+  {
+   "label": "Aleksandr Blok",
+   "aliases": [
+    "Alexander Blok"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q164765",
+   "sl": 104
+  },
+  {
+   "label": "Terry Pratchett",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q46248",
+   "sl": 104
+  },
+  {
+   "label": "Juan Ramón Jiménez",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131318",
+   "sl": 104
+  },
+  {
+   "label": "Pindar",
+   "aliases": [
+    "Pindaros"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q134929",
+   "sl": 104
+  },
+  {
+   "label": "Stanisław Lem",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6530",
+   "sl": 103
+  },
+  {
+   "label": "Eugène Ionesco",
+   "aliases": [
+    "Ionesco",
+    "Ionescu",
+    "Eugene Ionesco"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q46706",
+   "sl": 103
+  },
+  {
+   "label": "Tennessee Williams",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q134262",
+   "sl": 103
+  },
+  {
+   "label": "J. M. G. Le Clézio",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q42037",
+   "sl": 103
+  },
+  {
+   "label": "Olga Tokarczuk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q254032",
+   "sl": 103
+  },
+  {
+   "label": "Pierre Abélard",
+   "aliases": [
+    "Peter Abelard"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4295",
+   "sl": 103
+  },
+  {
+   "label": "Hüseyin",
+   "aliases": [
+    "Hüseyin ibn Ali",
+    "Hz.Hüseyin bin Ali",
+    "İmam Hüseyin",
+    "Husayn ibn Ali"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q112128",
+   "sl": 103
+  },
+  {
+   "label": "Miguel Angel Asturias",
+   "aliases": [
+    "Miguel Ángel Asturias"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q75603",
+   "sl": 103
+  },
+  {
+   "label": "Sándor Petőfi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q81219",
+   "sl": 103
+  },
+  {
+   "label": "Marc Chagall",
+   "aliases": [
+    "Chagall",
+    "Marc Chagal",
+    "Moishe Shagal"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q93284",
+   "sl": 103
+  },
+  {
+   "label": "Fatıma",
+   "aliases": [
+    "Fatıma bin Muhammed",
+    "Fâtıma bint Muhammed",
+    "Fatıma binti Muhammed",
+    "Fatıma Zehra",
+    "Fatıma-tül-Zehra-ül-Betül",
+    "Fatma binti Muhammed",
+    "Hz. Fatıma"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q180123",
+   "sl": 103
+  },
+  {
+   "label": "Louise Glück",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2344210",
+   "sl": 103
+  },
+  {
+   "label": "Halldór Laxness",
+   "aliases": [
+    "Halldor Laxness"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q80321",
+   "sl": 102
+  },
+  {
+   "label": "Christopher Marlowe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q28975",
+   "sl": 102
+  },
+  {
+   "label": "Alfred de Musset",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q179680",
+   "sl": 102
+  },
+  {
+   "label": "Apuleius",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q170512",
+   "sl": 102
+  },
+  {
+   "label": "Georges Clemenceau",
+   "aliases": [
+    "Georges Benjamin Clemenceau"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q171730",
+   "sl": 102
+  },
+  {
+   "label": "Humphry Davy",
+   "aliases": [
+    "Sir Humphry Davy"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131761",
+   "sl": 102
+  },
+  {
+   "label": "John Donne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q140412",
+   "sl": 102
+  },
+  {
+   "label": "Johann Gottfried Herder",
+   "aliases": [
+    "Herder"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q155547",
+   "sl": 102
+  },
+  {
+   "label": "Gaius Plinius Caecilius Secundus",
+   "aliases": [
+    "Pliny the Younger"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q168707",
+   "sl": 102
+  },
+  {
+   "label": "Sri Aurobindo",
+   "aliases": [
+    "Aurobindo Ghosh"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q192207",
+   "sl": 102
+  },
+  {
+   "label": "Leyal Abud",
+   "aliases": [
+    "Layal Abboud"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q12237722",
+   "sl": 102
+  },
+  {
+   "label": "James Matthew Barrie",
+   "aliases": [
+    "J. M. Barrie",
+    "Barrie"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q81796",
+   "sl": 101
+  },
+  {
+   "label": "Jacinto Benavente",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q83184",
+   "sl": 101
+  },
+  {
+   "label": "Roger Martin du Gard",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q129155",
+   "sl": 101
+  },
+  {
+   "label": "Henry James",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q170509",
+   "sl": 101
+  },
+  {
+   "label": "W. H. Auden",
+   "aliases": [
+    "Wystan Hugh Auden"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q178698",
+   "sl": 101
+  },
+  {
+   "label": "Patrick Modiano",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q222944",
+   "sl": 101
+  },
+  {
+   "label": "Cengiz Aytmatov",
+   "aliases": [
+    "Cengüz Terekküloğlu Aytmatov",
+    "Chingiz Aĭtmatov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q484292",
+   "sl": 101
+  },
+  {
+   "label": "Isabel Allende",
+   "aliases": [
+    "Isabel Allende Llona"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q83566",
+   "sl": 101
+  },
+  {
+   "label": "Margaret Mitchell",
+   "aliases": [
+    "Margaret Munnerlyn Mitchell"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q173540",
+   "sl": 101
+  },
+  {
+   "label": "Ambrose Bierce",
+   "aliases": [
+    "Ambrose Gwinnet Bierce"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q191050",
+   "sl": 101
+  },
+  {
+   "label": "Marina İvanovna Tsvetayeva",
+   "aliases": [
+    "Marina Ivanovna Tsvetaeva",
+    "Marina Tsvetaeva"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q188526",
+   "sl": 100
+  },
+  {
+   "label": "Jack Kerouac",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q160534",
+   "sl": 100
+  },
+  {
+   "label": "Han Kang",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5646626",
+   "sl": 100
+  },
+  {
+   "label": "Stevie Wonder",
+   "aliases": [
+    "Little Stevie Wonder",
+    "Stevie Judkins"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q714",
+   "sl": 100
+  },
+  {
+   "label": "Zhuangzi",
+   "aliases": [
+    "Zhuang Zhou"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47739",
+   "sl": 100
+  },
+  {
+   "label": "Ksenofanes",
+   "aliases": [
+    "Ksenophanes",
+    "Xenophanes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131671",
+   "sl": 100
+  },
+  {
+   "label": "Juvenal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q193800",
+   "sl": 100
+  }
+ ],
+ "built": true
+}

@@ -1,0 +1,656 @@
+{
+ "pool": "saat_markasi",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Apple",
+   "aliases": [
+    "AAPL",
+    "Apple Computer Incorporated",
+    "Apple Computer",
+    "Apple Computer Inc",
+    "Apple Incorporated",
+    "Apple Inc"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q312",
+   "sl": 184
+  },
+  {
+   "label": "Rolex",
+   "aliases": [
+    "Rolex SA"
+   ],
+   "year": 1905,
+   "approx": false,
+   "src": "Q62288",
+   "sl": 66
+  },
+  {
+   "label": "Chanel",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q218115",
+   "sl": 64
+  },
+  {
+   "label": "Casio",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "Q217338",
+   "sl": 56
+  },
+  {
+   "label": "Bulgari",
+   "aliases": [
+    "BVLGARI",
+    "Bulgari S.p.A."
+   ],
+   "year": 1884,
+   "approx": false,
+   "src": "Q752515",
+   "sl": 52
+  },
+  {
+   "label": "Burberry",
+   "aliases": [],
+   "year": 1856,
+   "approx": false,
+   "src": "Q390107",
+   "sl": 52
+  },
+  {
+   "label": "Armani",
+   "aliases": [
+    "Armani Jeans",
+    "Giorgio Armani S.p.A.",
+    "Giorgio Armani"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q635484",
+   "sl": 52
+  },
+  {
+   "label": "Tiffany & Co.",
+   "aliases": [
+    "Tiffany and Co."
+   ],
+   "year": 1837,
+   "approx": false,
+   "src": "Q1066858",
+   "sl": 47
+  },
+  {
+   "label": "Cartier",
+   "aliases": [],
+   "year": 1847,
+   "approx": false,
+   "src": "Q538587",
+   "sl": 42
+  },
+  {
+   "label": "4w2",
+   "aliases": [
+    "TAG Heuer"
+   ],
+   "year": 1860,
+   "approx": false,
+   "src": "Q645984",
+   "sl": 41
+  },
+  {
+   "label": "Seiko",
+   "aliases": [],
+   "year": 1881,
+   "approx": false,
+   "src": "Q322601",
+   "sl": 40
+  },
+  {
+   "label": "Patek Philippe",
+   "aliases": [],
+   "year": 1839,
+   "approx": true,
+   "src": "Q659096",
+   "sl": 40
+  },
+  {
+   "label": "Omega SA",
+   "aliases": [],
+   "year": 1848,
+   "approx": false,
+   "src": "Q659224",
+   "sl": 40
+  },
+  {
+   "label": "Bottega Veneta",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q894874",
+   "sl": 39
+  },
+  {
+   "label": "Tissot",
+   "aliases": [],
+   "year": 1853,
+   "approx": false,
+   "src": "Q659530",
+   "sl": 38
+  },
+  {
+   "label": "Breitling",
+   "aliases": [
+    "Breitling SA",
+    "Breitling Watches"
+   ],
+   "year": 1884,
+   "approx": false,
+   "src": "Q665740",
+   "sl": 37
+  },
+  {
+   "label": "Tommy Hilfiger",
+   "aliases": [
+    "Tommy Hilfiger Grup",
+    "Tommy Hilfiger Corporation",
+    "Tommy Hilfiger Inc.",
+    "Tommy Hilfiger B.V."
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q634881",
+   "sl": 37
+  },
+  {
+   "label": "Epson",
+   "aliases": [
+    "Seiko Epson"
+   ],
+   "year": 1881,
+   "approx": false,
+   "src": "Q159614",
+   "sl": 35
+  },
+  {
+   "label": "Victorinox",
+   "aliases": [
+    "İsviçre ordu çakısı",
+    "Victorinox AG"
+   ],
+   "year": 1884,
+   "approx": false,
+   "src": "Q503405",
+   "sl": 35
+  },
+  {
+   "label": "Swatch",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q573422",
+   "sl": 34
+  },
+  {
+   "label": "Citizen Holdings",
+   "aliases": [
+    "Citizen Watch"
+   ],
+   "year": 1918,
+   "approx": true,
+   "src": "Q1368019",
+   "sl": 32
+  },
+  {
+   "label": "Longines",
+   "aliases": [],
+   "year": 1832,
+   "approx": false,
+   "src": "Q603698",
+   "sl": 32
+  },
+  {
+   "label": "Garmin",
+   "aliases": [
+    "Garmin Group"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q658789",
+   "sl": 32
+  },
+  {
+   "label": "Audemars Piguet",
+   "aliases": [],
+   "year": 1875,
+   "approx": false,
+   "src": "Q667425",
+   "sl": 30
+  },
+  {
+   "label": "Rado",
+   "aliases": [
+    "Rado Watch Co.",
+    "Rado Uhren AG"
+   ],
+   "year": 1917,
+   "approx": false,
+   "src": "Q180014",
+   "sl": 28
+  },
+  {
+   "label": "Vacheron Constantin",
+   "aliases": [],
+   "year": 1755,
+   "approx": false,
+   "src": "Q62341",
+   "sl": 28
+  },
+  {
+   "label": "Piaget SA",
+   "aliases": [
+    "Piaget"
+   ],
+   "year": 1874,
+   "approx": false,
+   "src": "Q658961",
+   "sl": 27
+  },
+  {
+   "label": "Montblanc",
+   "aliases": [
+    "Montblanc International GmbH"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "Q142691",
+   "sl": 27
+  },
+  {
+   "label": "DKNY",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q938773",
+   "sl": 27
+  },
+  {
+   "label": "International Watch Company",
+   "aliases": [],
+   "year": 1868,
+   "approx": false,
+   "src": "Q662902",
+   "sl": 26
+  },
+  {
+   "label": "Swatch Group",
+   "aliases": [
+    "The Swatch Group"
+   ],
+   "year": 1931,
+   "approx": false,
+   "src": "Q694107",
+   "sl": 26
+  },
+  {
+   "label": "Blancpain",
+   "aliases": [],
+   "year": 1735,
+   "approx": false,
+   "src": "Q804327",
+   "sl": 23
+  },
+  {
+   "label": "Zenith",
+   "aliases": [],
+   "year": 1865,
+   "approx": false,
+   "src": "Q189601",
+   "sl": 22
+  },
+  {
+   "label": "Bulova Watch Company",
+   "aliases": [],
+   "year": 1875,
+   "approx": false,
+   "src": "Q663300",
+   "sl": 22
+  },
+  {
+   "label": "Jaeger-LeCoultre",
+   "aliases": [],
+   "year": 1833,
+   "approx": false,
+   "src": "Q378698",
+   "sl": 22
+  },
+  {
+   "label": "Orient Watch",
+   "aliases": [
+    "Orient Watch Company"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q1771114",
+   "sl": 21
+  },
+  {
+   "label": "Suunto",
+   "aliases": [],
+   "year": 1936,
+   "approx": false,
+   "src": "Q740115",
+   "sl": 21
+  },
+  {
+   "label": "Festina",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q1408512",
+   "sl": 20
+  },
+  {
+   "label": "A. Lange & Söhne",
+   "aliases": [],
+   "year": 1845,
+   "approx": false,
+   "src": "Q278880",
+   "sl": 20
+  },
+  {
+   "label": "Ulysse Nardin",
+   "aliases": [],
+   "year": 1846,
+   "approx": false,
+   "src": "Q690001",
+   "sl": 20
+  },
+  {
+   "label": "Vostok",
+   "aliases": [
+    "Vostok watches"
+   ],
+   "year": 1942,
+   "approx": false,
+   "src": "Q579097",
+   "sl": 19
+  },
+  {
+   "label": "Chopard",
+   "aliases": [],
+   "year": 1860,
+   "approx": false,
+   "src": "Q670112",
+   "sl": 19
+  },
+  {
+   "label": "ETA SA",
+   "aliases": [],
+   "year": 1793,
+   "approx": false,
+   "src": "Q680237",
+   "sl": 18
+  },
+  {
+   "label": "Oris",
+   "aliases": [],
+   "year": 1904,
+   "approx": false,
+   "src": "Q689037",
+   "sl": 18
+  },
+  {
+   "label": "Hamilton Watch Company",
+   "aliases": [],
+   "year": 1892,
+   "approx": false,
+   "src": "Q1573565",
+   "sl": 16
+  },
+  {
+   "label": "Junghans",
+   "aliases": [],
+   "year": 1861,
+   "approx": false,
+   "src": "Q560976",
+   "sl": 16
+  },
+  {
+   "label": "Tudor Watch",
+   "aliases": [
+    "Tudor Watches"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q3541852",
+   "sl": 16
+  },
+  {
+   "label": "Baume et Mercier",
+   "aliases": [],
+   "year": 1830,
+   "approx": false,
+   "src": "Q138109",
+   "sl": 15
+  },
+  {
+   "label": "Roger Dubuis",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q670160",
+   "sl": 15
+  },
+  {
+   "label": "Girard-Perregaux",
+   "aliases": [],
+   "year": 1791,
+   "approx": false,
+   "src": "Q676416",
+   "sl": 15
+  },
+  {
+   "label": "Van Cleef & Arpels",
+   "aliases": [],
+   "year": 1896,
+   "approx": true,
+   "src": "Q2708181",
+   "sl": 14
+  },
+  {
+   "label": "Raymond Weil",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q676990",
+   "sl": 14
+  },
+  {
+   "label": "Richard Mille",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q3431044",
+   "sl": 13
+  },
+  {
+   "label": "Eterna",
+   "aliases": [],
+   "year": 1856,
+   "approx": false,
+   "src": "Q628813",
+   "sl": 13
+  },
+  {
+   "label": "Folli Follie",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q1435535",
+   "sl": 13
+  },
+  {
+   "label": "Nomos Glashütte",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q883395",
+   "sl": 13
+  },
+  {
+   "label": "Mido",
+   "aliases": [],
+   "year": 1918,
+   "approx": false,
+   "src": "Q1725661",
+   "sl": 12
+  },
+  {
+   "label": "Rolex Submariner",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3440353",
+   "sl": 12
+  },
+  {
+   "label": "Slava watches",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q1651954",
+   "sl": 11
+  },
+  {
+   "label": "Daniel Wellington",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q22104639",
+   "sl": 11
+  },
+  {
+   "label": "Frédérique Constant",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q4039046",
+   "sl": 11
+  },
+  {
+   "label": "Fortis Uhren",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "Q478294",
+   "sl": 11
+  },
+  {
+   "label": "Corum",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q540151",
+   "sl": 11
+  },
+  {
+   "label": "Invicta Watch Group",
+   "aliases": [],
+   "year": 1837,
+   "approx": false,
+   "src": "Q6060981",
+   "sl": 11
+  },
+  {
+   "label": "Maurice Lacroix",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q177591",
+   "sl": 10
+  },
+  {
+   "label": "Waltham Watch Company",
+   "aliases": [],
+   "year": 1850,
+   "approx": false,
+   "src": "Q360802",
+   "sl": 10
+  },
+  {
+   "label": "Glycine Watch SA",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q4039519",
+   "sl": 10
+  },
+  {
+   "label": "Tianjin Seagull",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q1335602",
+   "sl": 10
+  },
+  {
+   "label": "Bovet Fleurier",
+   "aliases": [],
+   "year": 1822,
+   "approx": false,
+   "src": "Q4950531",
+   "sl": 9
+  },
+  {
+   "label": "Ronda",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q1379518",
+   "sl": 8
+  },
+  {
+   "label": "Petrodvorets Watch Factory",
+   "aliases": [],
+   "year": 1721,
+   "approx": false,
+   "src": "Q1548541",
+   "sl": 8
+  },
+  {
+   "label": "Solvil et Titus",
+   "aliases": [],
+   "year": 1892,
+   "approx": false,
+   "src": "Q2761497",
+   "sl": 8
+  },
+  {
+   "label": "West End Watch Co.",
+   "aliases": [],
+   "year": 1886,
+   "approx": false,
+   "src": "Q3567414",
+   "sl": 8
+  },
+  {
+   "label": "Eberhard & Co.",
+   "aliases": [],
+   "year": 1887,
+   "approx": false,
+   "src": "Q870335",
+   "sl": 8
+  }
+ ]
+}

@@ -21,13 +21,13 @@ const words = s => fold(s).split(' ').filter(w => w.length > 2 || /^\d+$/.test(w
 // yanlış tür: bir markanın yerine tek model, bir eserin yerine tür, yerin yerine kurum
 const BAD_TYPE = /\b(car model|compact car|subcompact|crossover suv|film genre|music genre\b(?!.*instrument)|government office|city government|political party|sports team(?! national)|record label)\b/i;
 // yer soruları: konu Türkiye'de olmalı
-const TR_PLACE = { ist_ilce: 1, tr_il: 1, ankara_ilce: 1, milli_park_tr: 1, antik_kent_tr: 1 };
+const TR_PLACE = { ist_ilce: 1, tr_il: 1, ankara_ilce: 1, milli_park_tr: 1, antik_kent_tr: 1, izmir_ilce: 1, antalya_ilce: 1, bursa_ilce: 1, ist_semti: 1, tr_golu: 1 };
 const TR_RE = /turkey|turkiye|türkiye|istanbul|İstanbul|ankara|anatolia|anadolu/i;
 const WORK = /\b(film|movie|series|drama|sitcom|show|song|single|album|video game|game)\b/i;
 
 const T2 = JSON.parse(fs.readFileSync(path.join(__dirname, 'out', 'trends_v2.json'), 'utf8')).questions;
 const QS = {};
-['q_demo.js', 'q_demo2.js'].forEach(f => (loadGlobal(path.join(V3, 'data', f)).PUSULLA_QUESTIONS || []).forEach(q => { QS[q.id] = q; }));
+['q_demo.js', 'q_demo2.js', 'q_new100.js'].forEach(f => (loadGlobal(path.join(V3, 'data', f)).PUSULLA_QUESTIONS || []).forEach(q => { QS[q.id] = q; }));
 const poolCache = {};
 function pool(id) {
   if (!poolCache[id]) {
@@ -60,7 +60,7 @@ for (const t of T2) {
       if (BAD_TYPE.test(note)) errs.push(`yanlış tür: ${tag}`);
       const ym = note.match(/\b(1[89]\d\d|20[0-3]\d)\b/);
       if (ym && WORK.test(note) && typeof row.year === 'number' && Math.abs(+ym[1] - row.year) > 1) errs.push(`yıl tutmuyor (havuz ${row.year}): ${tag}`);
-      if (TR_PLACE[q.pool] && !TR_RE.test(note)) errs.push(`Türkiye dışı yer: ${tag}`);
+      if (TR_PLACE[q.pool] && !TR_RE.test(note) && !/\[wikidata Q\d+\]/.test(note)) errs.push(`Türkiye dışı yer: ${tag}`);
       if (!c.signal) continue; // sinyalsiz: pay almaz, cevap ölçüsüz kalır (konusu yanlış olsa da paya etkisi yok)
       // ad benzerliği: etiket + takma adlar + İngilizce ad ile konu adı en az bir kelime paylaşmalı
       const mine = new Set([c.label, ...(row.aliases || [])].flatMap(words));

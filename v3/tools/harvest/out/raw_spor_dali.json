@@ -1,0 +1,2469 @@
+{
+  "pool": "spor_dali",
+  "mode": "a",
+  "expect": null,
+  "target": 400,
+  "source": [
+    "wikidata"
+  ],
+  "trimmed": 0,
+  "rows": [
+    {
+      "label": "sanat",
+      "aliases": [
+        "sanatsal",
+        "beceri",
+        "ustalık"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q735",
+      "sl": 302
+    },
+    {
+      "label": "futbol",
+      "aliases": [
+        "ayaktopu",
+        "ayak topu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2736",
+      "sl": 296
+    },
+    {
+      "label": "satranç",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q718",
+      "sl": 270
+    },
+    {
+      "label": "basketbol",
+      "aliases": [
+        "basket",
+        "sepet topu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5372",
+      "sl": 219
+    },
+    {
+      "label": "tenis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q847",
+      "sl": 212
+    },
+    {
+      "label": "boks",
+      "aliases": [
+        "box"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q32112",
+      "sl": 167
+    },
+    {
+      "label": "voleybol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1734",
+      "sl": 164
+    },
+    {
+      "label": "kriket",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5375",
+      "sl": 164
+    },
+    {
+      "label": "atletizm",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q542",
+      "sl": 161
+    },
+    {
+      "label": "golf",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5377",
+      "sl": 158
+    },
+    {
+      "label": "judo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11420",
+      "sl": 151
+    },
+    {
+      "label": "badminton",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7291",
+      "sl": 144
+    },
+    {
+      "label": "karate",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11419",
+      "sl": 139
+    },
+    {
+      "label": "dövüş sanatları",
+      "aliases": [
+        "dövüş sanatı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q11417",
+      "sl": 134
+    },
+    {
+      "label": "hentbol",
+      "aliases": [
+        "eltopu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q8418",
+      "sl": 130
+    },
+    {
+      "label": "taekwondo",
+      "aliases": [
+        "Taekwando",
+        "Taekwon-Do",
+        "Tekvando",
+        "Tekvandocu",
+        "Tekwando",
+        "Tekwon do"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q36389",
+      "sl": 122
+    },
+    {
+      "label": "güreş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q42486",
+      "sl": 120
+    },
+    {
+      "label": "masa tenisi",
+      "aliases": [
+        "pinpon"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3930",
+      "sl": 119
+    },
+    {
+      "label": "alpinizm",
+      "aliases": [
+        "Alpinizim"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q36908",
+      "sl": 114
+    },
+    {
+      "label": "buz hokeyi",
+      "aliases": [
+        "buzüstü hokeyi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q41466",
+      "sl": 113
+    },
+    {
+      "label": "Eskrim",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12100",
+      "sl": 111
+    },
+    {
+      "label": "jimnastik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q43450",
+      "sl": 109
+    },
+    {
+      "label": "kayak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q130949",
+      "sl": 106
+    },
+    {
+      "label": "okçuluk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q108429",
+      "sl": 105
+    },
+    {
+      "label": "sörf",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q159992",
+      "sl": 103
+    },
+    {
+      "label": "sumo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q40561",
+      "sl": 103
+    },
+    {
+      "label": "çim hokeyi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1455",
+      "sl": 102
+    },
+    {
+      "label": "sutopu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7707",
+      "sl": 99
+    },
+    {
+      "label": "halter",
+      "aliases": [
+        "Halterci",
+        "Ağırlıklık kaldırma"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q83462",
+      "sl": 96
+    },
+    {
+      "label": "Körling",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q136851",
+      "sl": 93
+    },
+    {
+      "label": "hokey",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1622659",
+      "sl": 91
+    },
+    {
+      "label": "artistik buz pateni",
+      "aliases": [
+        "artistik patinaj"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q38108",
+      "sl": 88
+    },
+    {
+      "label": "kürek",
+      "aliases": [
+        "kürek sporu",
+        "kürekçilik sporu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q159354",
+      "sl": 87
+    },
+    {
+      "label": "Biatlon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q166788",
+      "sl": 87
+    },
+    {
+      "label": "Vücut geliştirme",
+      "aliases": [
+        "Vücut geliştirmeci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q124100",
+      "sl": 85
+    },
+    {
+      "label": "muay tay",
+      "aliases": [
+        "Muaythai",
+        "Tay boksu",
+        "Tayland boksu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q120931",
+      "sl": 83
+    },
+    {
+      "label": "polo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q134211",
+      "sl": 81
+    },
+    {
+      "label": "jujutsu",
+      "aliases": [
+        "Jiu Jitsu",
+        "Jiujitsu",
+        "Ju Jitsu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q163770",
+      "sl": 80
+    },
+    {
+      "label": "atlama",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7735",
+      "sl": 80
+    },
+    {
+      "label": "karma dövüş sanatları",
+      "aliases": [
+        "MMA"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q114466",
+      "sl": 78
+    },
+    {
+      "label": "futsal",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q171401",
+      "sl": 78
+    },
+    {
+      "label": "Bobsled",
+      "aliases": [
+        "Bobsley"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q177275",
+      "sl": 78
+    },
+    {
+      "label": "triatlon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10980",
+      "sl": 78
+    },
+    {
+      "label": "Plaj voleybolu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4543",
+      "sl": 78
+    },
+    {
+      "label": "Alp disiplini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q186222",
+      "sl": 77
+    },
+    {
+      "label": "kayakla atlama",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7718",
+      "sl": 77
+    },
+    {
+      "label": "Parkour",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q483693",
+      "sl": 75
+    },
+    {
+      "label": "duvar tenisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q133201",
+      "sl": 74
+    },
+    {
+      "label": "snowboarding",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q178131",
+      "sl": 74
+    },
+    {
+      "label": "Breakdance",
+      "aliases": [
+        "Break dans"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q169737",
+      "sl": 73
+    },
+    {
+      "label": "atıcılık sporları",
+      "aliases": [
+        "atıcılık sporu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q206989",
+      "sl": 73
+    },
+    {
+      "label": "ragbi birliği",
+      "aliases": [
+        "ragbi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5849",
+      "sl": 73
+    },
+    {
+      "label": "kick boks",
+      "aliases": [
+        "kickboks",
+        "kik-boks"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q178678",
+      "sl": 72
+    },
+    {
+      "label": "Halat çekme",
+      "aliases": [
+        "İp çekme"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q102843",
+      "sl": 71
+    },
+    {
+      "label": "profesyonel güreş",
+      "aliases": [
+        "Amerikan Güreşi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q131359",
+      "sl": 71
+    },
+    {
+      "label": "capoeira",
+      "aliases": [
+        "Capoera",
+        "Kapoeira",
+        "Kapoera",
+        "Kapuera",
+        "Kapueyra"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q159452",
+      "sl": 71
+    },
+    {
+      "label": "modern pentatlon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q32485",
+      "sl": 71
+    },
+    {
+      "label": "otomobil yarışı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5386",
+      "sl": 71
+    },
+    {
+      "label": "kayaklı koşu",
+      "aliases": [
+        "Kayaklı kros"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q179687",
+      "sl": 70
+    },
+    {
+      "label": "Softbol",
+      "aliases": [
+        "Softball"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q171038",
+      "sl": 69
+    },
+    {
+      "label": "yüzme",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31920",
+      "sl": 69
+    },
+    {
+      "label": "Avustralya futbolu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q50776",
+      "sl": 68
+    },
+    {
+      "label": "Bandy",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q183018",
+      "sl": 67
+    },
+    {
+      "label": "ritmik jimnastik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61465",
+      "sl": 67
+    },
+    {
+      "label": "Paraşütle atlama",
+      "aliases": [
+        "paraşütçülük"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q193210",
+      "sl": 66
+    },
+    {
+      "label": "Senkronize yüzme",
+      "aliases": [
+        "Su balesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q180692",
+      "sl": 65
+    },
+    {
+      "label": "Lakros",
+      "aliases": [
+        "Lacrosse"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q185851",
+      "sl": 65
+    },
+    {
+      "label": "Skeleton",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q186190",
+      "sl": 65
+    },
+    {
+      "label": "kendo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q170931",
+      "sl": 63
+    },
+    {
+      "label": "bisiklet sporu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2215841",
+      "sl": 63
+    },
+    {
+      "label": "kabaddi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q148636",
+      "sl": 62
+    },
+    {
+      "label": "sambo",
+      "aliases": [
+        "Sombo"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q106500",
+      "sl": 61
+    },
+    {
+      "label": "akrobasi",
+      "aliases": [
+        "akrobat",
+        "akrobatik"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q193036",
+      "sl": 61
+    },
+    {
+      "label": "Kızak",
+      "aliases": [
+        "Luge"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q273285",
+      "sl": 61
+    },
+    {
+      "label": "Oryantiring",
+      "aliases": [
+        "Orienteering",
+        "Orientiring",
+        "Oryantrik",
+        "Yönbul"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q29358",
+      "sl": 61
+    },
+    {
+      "label": "sürat pateni",
+      "aliases": [
+        "hız pateni"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q192431",
+      "sl": 60
+    },
+    {
+      "label": "Kuzey kombine",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q201965",
+      "sl": 60
+    },
+    {
+      "label": "jonglörlük",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q194326",
+      "sl": 59
+    },
+    {
+      "label": "netbol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q231200",
+      "sl": 59
+    },
+    {
+      "label": "espor",
+      "aliases": [
+        "e-spor",
+        "elektronik spor",
+        "elektronik sporlar",
+        "pro oyunculuk",
+        "siber spor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q300920",
+      "sl": 59
+    },
+    {
+      "label": "wushu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3479346",
+      "sl": 59
+    },
+    {
+      "label": "buz pateni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q779272",
+      "sl": 59
+    },
+    {
+      "label": "rüzgâr sörfü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q191051",
+      "sl": 58
+    },
+    {
+      "label": "Bungee jumping",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q193847",
+      "sl": 57
+    },
+    {
+      "label": "bovling",
+      "aliases": [
+        "bowling"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q172809",
+      "sl": 56
+    },
+    {
+      "label": "Ralli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7856",
+      "sl": 56
+    },
+    {
+      "label": "Kaykay",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q842284",
+      "sl": 55
+    },
+    {
+      "label": "kaya tırmanışı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q22857",
+      "sl": 55
+    },
+    {
+      "label": "Motor sporları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5367",
+      "sl": 55
+    },
+    {
+      "label": "Motosiklet sporu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q328716",
+      "sl": 54
+    },
+    {
+      "label": "Petank",
+      "aliases": [
+        "Büyük misket oyunu",
+        "Petanque"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q189317",
+      "sl": 53
+    },
+    {
+      "label": "hurling",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q213711",
+      "sl": 53
+    },
+    {
+      "label": "uçurtma sörfü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q219554",
+      "sl": 53
+    },
+    {
+      "label": "langırt",
+      "aliases": [
+        "masa futbolu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q14922",
+      "sl": 53
+    },
+    {
+      "label": "Yamaç paraşütü",
+      "aliases": [
+        "paragliding",
+        "Yamaç Paraşütçülüğü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q178380",
+      "sl": 52
+    },
+    {
+      "label": "Rafting",
+      "aliases": [
+        "Raftig",
+        "Rafting sporu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q207238",
+      "sl": 52
+    },
+    {
+      "label": "ayak voleybolu",
+      "aliases": [
+        "sepak takraw"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q188818",
+      "sl": 51
+    },
+    {
+      "label": "Serbest stil kayak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q189472",
+      "sl": 51
+    },
+    {
+      "label": "Grekoromen güreş",
+      "aliases": [
+        "Greko-Romen güreş",
+        "Grekoromen",
+        "Grekoromen stil"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q389654",
+      "sl": 51
+    },
+    {
+      "label": "pankration",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q201252",
+      "sl": 50
+    },
+    {
+      "label": "Powerlifting",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q213796",
+      "sl": 50
+    },
+    {
+      "label": "bayrak koşuları",
+      "aliases": [
+        "bayrak yarışı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q327742",
+      "sl": 50
+    },
+    {
+      "label": "Rodeo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q207703",
+      "sl": 49
+    },
+    {
+      "label": "su kayağı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q472827",
+      "sl": 49
+    },
+    {
+      "label": "dövüş sporu",
+      "aliases": [
+        "kavga sporu",
+        "mücadele sporu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q7128792",
+      "sl": 49
+    },
+    {
+      "label": "Kroket",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q193387",
+      "sl": 48
+    },
+    {
+      "label": "ekstrem spor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q309162",
+      "sl": 48
+    },
+    {
+      "label": "Kaya tırmanışı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1154336",
+      "sl": 47
+    },
+    {
+      "label": "Ultimate",
+      "aliases": [
+        "Ultimate frizbi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q244700",
+      "sl": 47
+    },
+    {
+      "label": "su sporları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61065",
+      "sl": 47
+    },
+    {
+      "label": "yelken",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q14085739",
+      "sl": 46
+    },
+    {
+      "label": "korfbol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q192937",
+      "sl": 46
+    },
+    {
+      "label": "florbol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q206763",
+      "sl": 46
+    },
+    {
+      "label": "Motokros",
+      "aliases": [
+        "Motocross",
+        "MotoX"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q215862",
+      "sl": 46
+    },
+    {
+      "label": "Basque pelota",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q212845",
+      "sl": 45
+    },
+    {
+      "label": "Kuzey disiplini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q216613",
+      "sl": 44
+    },
+    {
+      "label": "Savate",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q271277",
+      "sl": 43
+    },
+    {
+      "label": "Bovling",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3177899",
+      "sl": 43
+    },
+    {
+      "label": "satranç tarihi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q471257",
+      "sl": 43
+    },
+    {
+      "label": "planörcülük",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q624161",
+      "sl": 43
+    },
+    {
+      "label": "Shōtōkan-ryū",
+      "aliases": [
+        "Shotokan"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q41103",
+      "sl": 43
+    },
+    {
+      "label": "Airsoft",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q217108",
+      "sl": 42
+    },
+    {
+      "label": "Kyokushin kaikan",
+      "aliases": [
+        "Kyokushinkai"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q242791",
+      "sl": 42
+    },
+    {
+      "label": "Boccia",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3285658",
+      "sl": 42
+    },
+    {
+      "label": "Goalball",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q647559",
+      "sl": 42
+    },
+    {
+      "label": "top oyunu",
+      "aliases": [
+        "top sporu",
+        "topla oynanan oyun"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q877517",
+      "sl": 42
+    },
+    {
+      "label": "Padel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1582389",
+      "sl": 41
+    },
+    {
+      "label": "Yakartop",
+      "aliases": [
+        "Yakantop"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q473719",
+      "sl": 41
+    },
+    {
+      "label": "futbol sporları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1081491",
+      "sl": 40
+    },
+    {
+      "label": "kyūdō",
+      "aliases": [
+        "Kyudo"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q273125",
+      "sl": 39
+    },
+    {
+      "label": "BASE jump",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q809831",
+      "sl": 39
+    },
+    {
+      "label": "yağlı güreş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q296721",
+      "sl": 37
+    },
+    {
+      "label": "Mezoamerika top oyunu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q610098",
+      "sl": 37
+    },
+    {
+      "label": "pickleball",
+      "aliases": [
+        "piklebol"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q866224",
+      "sl": 37
+    },
+    {
+      "label": "K-1",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q339165",
+      "sl": 36
+    },
+    {
+      "label": "Yakın dövüş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q602507",
+      "sl": 36
+    },
+    {
+      "label": "Tekerlekli sandalye basketbolu",
+      "aliases": [
+        "Tekerlekli sandalyede basketbol",
+        "TSB"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1128216",
+      "sl": 35
+    },
+    {
+      "label": "Wakeboard",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q376040",
+      "sl": 35
+    },
+    {
+      "label": "Dans sporu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q738622",
+      "sl": 35
+    },
+    {
+      "label": "arnis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q752190",
+      "sl": 35
+    },
+    {
+      "label": "Bowls",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q895471",
+      "sl": 35
+    },
+    {
+      "label": "pencak silat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2040849",
+      "sl": 34
+    },
+    {
+      "label": "Hava sporları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q644628",
+      "sl": 34
+    },
+    {
+      "label": "Kano polo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q690676",
+      "sl": 34
+    },
+    {
+      "label": "disk golfü",
+      "aliases": [
+        "frizbi golfü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q876737",
+      "sl": 34
+    },
+    {
+      "label": "Spor tırmanışı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1541373",
+      "sl": 33
+    },
+    {
+      "label": "Bouldering",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q852989",
+      "sl": 33
+    },
+    {
+      "label": "Kızak hokeyi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q963312",
+      "sl": 33
+    },
+    {
+      "label": "Fistbol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1050588",
+      "sl": 32
+    },
+    {
+      "label": "Sualtı hokeyi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q512203",
+      "sl": 32
+    },
+    {
+      "label": "Gōjū-ryū",
+      "aliases": [
+        "Goju Ryu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q624780",
+      "sl": 32
+    },
+    {
+      "label": "Eş taşıma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q82419",
+      "sl": 32
+    },
+    {
+      "label": "Rink hokey",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1748406",
+      "sl": 31
+    },
+    {
+      "label": "ofrod",
+      "aliases": [
+        "yol dışı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1977220",
+      "sl": 31
+    },
+    {
+      "label": "baguazhang",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q800177",
+      "sl": 31
+    },
+    {
+      "label": "Enduro motosiklet",
+      "aliases": [
+        "Enduro",
+        "Enduro motorsiklet"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q853890",
+      "sl": 31
+    },
+    {
+      "label": "Cuju",
+      "aliases": [
+        "Kemari"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q138208",
+      "sl": 30
+    },
+    {
+      "label": "masa hokeyi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q165302",
+      "sl": 30
+    },
+    {
+      "label": "kanyon geçişi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q206091",
+      "sl": 30
+    },
+    {
+      "label": "Deve yarışı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q718151",
+      "sl": 30
+    },
+    {
+      "label": "budō",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q752021",
+      "sl": 30
+    },
+    {
+      "label": "paten derbisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q43080",
+      "sl": 30
+    },
+    {
+      "label": "ssireum",
+      "aliases": [
+        "Kore güreşi",
+        "Ssirŭm"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q715774",
+      "sl": 29
+    },
+    {
+      "label": "boules",
+      "aliases": [
+        "Bocce"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q895060",
+      "sl": 29
+    },
+    {
+      "label": "Bayrak futbolu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q692853",
+      "sl": 28
+    },
+    {
+      "label": "calcio fiorentino",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1952113",
+      "sl": 27
+    },
+    {
+      "label": "Sekiz top bilardo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2060479",
+      "sl": 27
+    },
+    {
+      "label": "Oturarak voleybol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q597628",
+      "sl": 27
+    },
+    {
+      "label": "Raketbol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q754586",
+      "sl": 27
+    },
+    {
+      "label": "Dokuz top bilardo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1063445",
+      "sl": 26
+    },
+    {
+      "label": "Tekerlekli sandalye körlingi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1150656",
+      "sl": 26
+    },
+    {
+      "label": "Tekerlekli sandalye tenisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1153025",
+      "sl": 26
+    },
+    {
+      "label": "Tazı yarışı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1345388",
+      "sl": 26
+    },
+    {
+      "label": "Tekerlekli sandalye ragbisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q844443",
+      "sl": 26
+    },
+    {
+      "label": "Battle rap",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12302979",
+      "sl": 25
+    },
+    {
+      "label": "footgolf",
+      "aliases": [
+        "footballgolf",
+        "soccergolf"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2155787",
+      "sl": 25
+    },
+    {
+      "label": "duatlon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q429006",
+      "sl": 25
+    },
+    {
+      "label": "Camogie",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q601972",
+      "sl": 25
+    },
+    {
+      "label": "Speed badminton",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1074830",
+      "sl": 24
+    },
+    {
+      "label": "sokak futbolu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1092816",
+      "sl": 24
+    },
+    {
+      "label": "Artistik paten kayma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1443621",
+      "sl": 24
+    },
+    {
+      "label": "Akuatlon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1547240",
+      "sl": 24
+    },
+    {
+      "label": "Sualtı ragbisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q383478",
+      "sl": 24
+    },
+    {
+      "label": "glima",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q651295",
+      "sl": 24
+    },
+    {
+      "label": "Para atletizm",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1757181",
+      "sl": 23
+    },
+    {
+      "label": "Jianzi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q702983",
+      "sl": 23
+    },
+    {
+      "label": "At topu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q204985",
+      "sl": 22
+    },
+    {
+      "label": "Inline sürat pateni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q618786",
+      "sl": 22
+    },
+    {
+      "label": "rounders",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1075286",
+      "sl": 21
+    },
+    {
+      "label": "Dağ koşusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2167372",
+      "sl": 21
+    },
+    {
+      "label": "Halı saha futbolu",
+      "aliases": [
+        "halı saha",
+        "halısaha"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q28954",
+      "sl": 21
+    },
+    {
+      "label": "Japon dövüş sanatları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1280410",
+      "sl": 20
+    },
+    {
+      "label": "hızlı kayak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1358925",
+      "sl": 20
+    },
+    {
+      "label": "yarış simülasyonu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1417032",
+      "sl": 20
+    },
+    {
+      "label": "Soft tenis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1515947",
+      "sl": 20
+    },
+    {
+      "label": "Masa hokeyi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17145887",
+      "sl": 20
+    },
+    {
+      "label": "askerî devriye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2418434",
+      "sl": 20
+    },
+    {
+      "label": "bireysel spor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2755547",
+      "sl": 20
+    },
+    {
+      "label": "Kara yelkenciliği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q977003",
+      "sl": 20
+    },
+    {
+      "label": "Salon bisikleti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1424010",
+      "sl": 19
+    },
+    {
+      "label": "drone yarışı",
+      "aliases": [
+        "pilotsuz uçak yarışı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q22907956",
+      "sl": 19
+    },
+    {
+      "label": "Fransız Geleneğinde Binicilik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5384640",
+      "sl": 19
+    },
+    {
+      "label": "Rock and Roll dansı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q556496",
+      "sl": 19
+    },
+    {
+      "label": "pentatlon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1163125",
+      "sl": 18
+    },
+    {
+      "label": "kar voleybolu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15728017",
+      "sl": 18
+    },
+    {
+      "label": "kızaklı köpek yarışı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1968664",
+      "sl": 18
+    },
+    {
+      "label": "Gal oyunları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2447366",
+      "sl": 18
+    },
+    {
+      "label": "Schwingen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q685078",
+      "sl": 18
+    },
+    {
+      "label": "Racketlon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1186732",
+      "sl": 17
+    },
+    {
+      "label": "Çıplak el boksu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1424950",
+      "sl": 17
+    },
+    {
+      "label": "free solo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1453425",
+      "sl": 17
+    },
+    {
+      "label": "Jūkendō",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1717983",
+      "sl": 17
+    },
+    {
+      "label": "kayakçılık",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2094083",
+      "sl": 17
+    },
+    {
+      "label": "Plaj tenisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1618467",
+      "sl": 16
+    },
+    {
+      "label": "Cirit",
+      "aliases": [
+        "Atlı Cirit",
+        "Çavgan",
+        "Cirit oyunu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q362605",
+      "sl": 16
+    },
+    {
+      "label": "POP tenis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3805008",
+      "sl": 16
+    },
+    {
+      "label": "gateball",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1148950",
+      "sl": 15
+    },
+    {
+      "label": "pacu jawi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12501724",
+      "sl": 15
+    },
+    {
+      "label": "Arena futbolu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1358545",
+      "sl": 15
+    },
+    {
+      "label": "Su basketbolu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1462938",
+      "sl": 15
+    },
+    {
+      "label": "Para masa tenisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3085248",
+      "sl": 15
+    },
+    {
+      "label": "Namur ayaklı mızrak dövüşü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3577413",
+      "sl": 15
+    },
+    {
+      "label": "canne de combat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q857999",
+      "sl": 15
+    },
+    {
+      "label": "Kurtarma sporu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2533407",
+      "sl": 14
+    },
+    {
+      "label": "Bisiklet polosu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q429885",
+      "sl": 14
+    },
+    {
+      "label": "Olta atma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q933235",
+      "sl": 14
+    },
+    {
+      "label": "Kamyon yarışı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q948043",
+      "sl": 14
+    },
+    {
+      "label": "Yürüyerek futbol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q18129124",
+      "sl": 13
+    },
+    {
+      "label": "Shuffleboard",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1975513",
+      "sl": 13
+    },
+    {
+      "label": "Gerçek tenis",
+      "aliases": [
+        "Jeu de paume",
+        "Real tennis"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2360406",
+      "sl": 13
+    },
+    {
+      "label": "Taidō",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q732561",
+      "sl": 13
+    },
+    {
+      "label": "hafıza sporu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1497658",
+      "sl": 12
+    },
+    {
+      "label": "Radyo sporu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1957787",
+      "sl": 12
+    },
+    {
+      "label": "Para tekvando",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4345014",
+      "sl": 12
+    },
+    {
+      "label": "Haidong Gumdo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1352571",
+      "sl": 11
+    },
+    {
+      "label": "Tae Bo",
+      "aliases": [
+        "Taebo"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2165726",
+      "sl": 11
+    },
+    {
+      "label": "raket sporları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2426135",
+      "sl": 11
+    },
+    {
+      "label": "Para atıcılık",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2735901",
+      "sl": 11
+    },
+    {
+      "label": "Kazak güreşi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4207613",
+      "sl": 11
+    },
+    {
+      "label": "Sokak kızağı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q892473",
+      "sl": 11
+    },
+    {
+      "label": "Uluslararası dama",
+      "aliases": [
+        "Polonya daması",
+        "Leh daması"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q989473",
+      "sl": 11
+    },
+    {
+      "label": "motosiklet yarışı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17163326",
+      "sl": 10
+    },
+    {
+      "label": "Nanbudō",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1895773",
+      "sl": 10
+    },
+    {
+      "label": "Kokpar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4227237",
+      "sl": 10
+    },
+    {
+      "label": "silat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q569801",
+      "sl": 10
+    },
+    {
+      "label": "Plaj basketbolu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q812848",
+      "sl": 10
+    },
+    {
+      "label": "Sağır basketbolu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4387242",
+      "sl": 9
+    },
+    {
+      "label": "Jegichagi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6176425",
+      "sl": 9
+    },
+    {
+      "label": "senkronize dalma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q638269",
+      "sl": 9
+    },
+    {
+      "label": "Yat yarışı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q8046440",
+      "sl": 9
+    },
+    {
+      "label": "Mini futbol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q96393290",
+      "sl": 9
+    },
+    {
+      "label": "Jeu provençal",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1367802",
+      "sl": 8
+    },
+    {
+      "label": "Aki Kiti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20755344",
+      "sl": 8
+    },
+    {
+      "label": "Frontenis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q265863",
+      "sl": 8
+    },
+    {
+      "label": "Engelli futbolu",
+      "aliases": [
+        "Ampute futbol"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q884250",
+      "sl": 8
+    },
+    {
+      "label": "Azerbaycan'da güreş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10379715",
+      "sl": 7
+    },
+    {
+      "label": "çiftler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1242708",
+      "sl": 7
+    },
+    {
+      "label": "Hapsagay",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16713422",
+      "sl": 7
+    },
+    {
+      "label": "Peteca",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17082781",
+      "sl": 7
+    },
+    {
+      "label": "Tankendō",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2392842",
+      "sl": 7
+    },
+    {
+      "label": "Yoseikan Budo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2739351",
+      "sl": 7
+    },
+    {
+      "label": "Longboarding",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3434711",
+      "sl": 7
+    },
+    {
+      "label": "Kitō-ryū",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6140386",
+      "sl": 7
+    },
+    {
+      "label": "Uzay atlayışı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1477039",
+      "sl": 6
+    },
+    {
+      "label": "halatla atlama",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4398739",
+      "sl": 6
+    },
+    {
+      "label": "Asya Oyunları sporları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4806651",
+      "sl": 6
+    },
+    {
+      "label": "harri-jasotze",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q627165",
+      "sl": 6
+    },
+    {
+      "label": "Sörf kayağı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7645887",
+      "sl": 6
+    },
+    {
+      "label": "naginata",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21493761",
+      "sl": 5
+    },
+    {
+      "label": "Sayokan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6410186",
+      "sl": 5
+    },
+    {
+      "label": "Nehir yürüyüşü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17015628",
+      "sl": 4
+    },
+    {
+      "label": "Tekerlekli sandalye ragbi ligi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3452885",
+      "sl": 4
+    },
+    {
+      "label": "uzun mesafe buz pateni",
+      "aliases": [
+        "nordik buz pateni"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3487326",
+      "sl": 4
+    },
+    {
+      "label": "kapalı alanda kürek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q51830906",
+      "sl": 4
+    },
+    {
+      "label": "bataireacht",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q810704",
+      "sl": 4
+    },
+    {
+      "label": "yongmudo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97373041",
+      "sl": 4
+    },
+    {
+      "label": "Shindenkai",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q106889565",
+      "sl": 3
+    },
+    {
+      "label": "LudoSport",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109886627",
+      "sl": 3
+    },
+    {
+      "label": "erkek sporları",
+      "aliases": [
+        "bay sporları",
+        "bayların sporları",
+        "erkeklerin sporları"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q35555522",
+      "sl": 2
+    },
+    {
+      "label": "Gigathlon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q47462314",
+      "sl": 1
+    },
+    {
+      "label": "silat perisai",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97235200",
+      "sl": 1
+    },
+    {
+      "label": "yokuş yukarı zamana karşı",
+      "aliases": [
+        "yukarıya zamana karşı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q20679712",
+      "sl": 0
+    },
+    {
+      "label": "hayvan yarışı",
+      "aliases": [
+        "hayvanlı spor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q57833690",
+      "sl": 0
+    }
+  ]
+}

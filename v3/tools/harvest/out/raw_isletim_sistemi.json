@@ -1,0 +1,9646 @@
+{
+  "pool": "isletim_sistemi",
+  "mode": "a",
+  "expect": null,
+  "target": 300,
+  "source": [
+    "wikidata"
+  ],
+  "trimmed": 0,
+  "rows": [
+    {
+      "label": "Windows 7",
+      "aliases": [
+        "Vienna",
+        "Windows 7 SP1",
+        "Windows Seven"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q11215",
+      "sl": 103
+    },
+    {
+      "label": "Windows 10",
+      "aliases": [
+        "W-10",
+        "W10"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q18168774",
+      "sl": 99
+    },
+    {
+      "label": "Windows 8",
+      "aliases": [
+        "WİNDOWS8"
+      ],
+      "year": 2012,
+      "approx": false,
+      "src": "Q5046",
+      "sl": 90
+    },
+    {
+      "label": "GNU",
+      "aliases": [],
+      "year": 1983,
+      "approx": false,
+      "src": "Q44571",
+      "sl": 83
+    },
+    {
+      "label": "Windows 95",
+      "aliases": [
+        "Windows doksan beş",
+        "Microsoft Windows 95"
+      ],
+      "year": 1995,
+      "approx": false,
+      "src": "Q83370",
+      "sl": 81
+    },
+    {
+      "label": "Windows 1.0",
+      "aliases": [
+        "Windows 1.01",
+        "Windows 1.03",
+        "Microsoft Windows 1.0",
+        "Windows 1.00",
+        "Windows 1.02",
+        "Windows 1.04"
+      ],
+      "year": 1985,
+      "approx": false,
+      "src": "Q58378",
+      "sl": 66
+    },
+    {
+      "label": "Windows 2.0",
+      "aliases": [
+        "Microsoft Windows 2.0",
+        "Windows 2.00",
+        "Windows 2.01",
+        "Windows 2.02",
+        "Windows 2.03"
+      ],
+      "year": 1987,
+      "approx": false,
+      "src": "Q485021",
+      "sl": 59
+    },
+    {
+      "label": "Slackware",
+      "aliases": [
+        "Slack",
+        "Slackware Linux"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q58436",
+      "sl": 57
+    },
+    {
+      "label": "Windows 8.1",
+      "aliases": [
+        "Microsoft Windows 8.1x",
+        "Windows 8.1x"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q3569290",
+      "sl": 56
+    },
+    {
+      "label": "Windows Server 2003",
+      "aliases": [
+        "Win2003",
+        "Windows 2003",
+        "Windows 2003 Server"
+      ],
+      "year": 2003,
+      "approx": false,
+      "src": "Q11246",
+      "sl": 55
+    },
+    {
+      "label": "BeOS",
+      "aliases": [],
+      "year": 1995,
+      "approx": false,
+      "src": "Q62563",
+      "sl": 54
+    },
+    {
+      "label": "Windows Mobile",
+      "aliases": [
+        "Microsoft Windows Mobile"
+      ],
+      "year": 2000,
+      "approx": false,
+      "src": "Q21207",
+      "sl": 50
+    },
+    {
+      "label": "Windows NT 4.0",
+      "aliases": [
+        "Windows NT 4",
+        "Windows NT 96"
+      ],
+      "year": 1996,
+      "approx": false,
+      "src": "Q488978",
+      "sl": 49
+    },
+    {
+      "label": "Haiku",
+      "aliases": [],
+      "year": 2002,
+      "approx": false,
+      "src": "Q215448",
+      "sl": 47
+    },
+    {
+      "label": "Windows Server 2008",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q11233",
+      "sl": 47
+    },
+    {
+      "label": "Windows 3.0",
+      "aliases": [
+        "Windows 3.00",
+        "Windows 3.01",
+        "Windows 3.03"
+      ],
+      "year": 1988,
+      "approx": false,
+      "src": "Q491546",
+      "sl": 46
+    },
+    {
+      "label": "CP/M",
+      "aliases": [
+        "Control Program/Monitor"
+      ],
+      "year": 1974,
+      "approx": false,
+      "src": "Q219528",
+      "sl": 45
+    },
+    {
+      "label": "Windows 10 Mobile",
+      "aliases": [
+        "Windows Phone 10",
+        "Windows Phone 8.2",
+        "Windows Phone 9"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q18845397",
+      "sl": 43
+    },
+    {
+      "label": "FreeDOS",
+      "aliases": [
+        "Free-DOS",
+        "PD-DOS"
+      ],
+      "year": 1998,
+      "approx": false,
+      "src": "Q473751",
+      "sl": 43
+    },
+    {
+      "label": "Android 7.0",
+      "aliases": [
+        "Android 7.0 Nougat",
+        "Android N",
+        "Android Nougat",
+        "Nougat"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q22274379",
+      "sl": 42
+    },
+    {
+      "label": "Android Marshmallow",
+      "aliases": [
+        "Android 6.0",
+        "Android 6.0 Marshmallow",
+        "Android 6.0.1"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q19862344",
+      "sl": 40
+    },
+    {
+      "label": "Android O",
+      "aliases": [
+        "Android Oreo"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q29000531",
+      "sl": 40
+    },
+    {
+      "label": "Windows CE",
+      "aliases": [
+        "Microsoft Windows CE",
+        "WinCE",
+        "Windows Embedded CE",
+        "Windows Embedded Compact"
+      ],
+      "year": 1996,
+      "approx": false,
+      "src": "Q488244",
+      "sl": 39
+    },
+    {
+      "label": "Android Lollipop",
+      "aliases": [
+        "Android 5.0",
+        "Lollipop"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q17305518",
+      "sl": 38
+    },
+    {
+      "label": "Windows NT 3.1",
+      "aliases": [
+        "Windows NT 3.1x"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q748319",
+      "sl": 38
+    },
+    {
+      "label": "Android TV",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q17298682",
+      "sl": 36
+    },
+    {
+      "label": "AmigaOS",
+      "aliases": [
+        "Amiga"
+      ],
+      "year": 1985,
+      "approx": false,
+      "src": "Q380526",
+      "sl": 36
+    },
+    {
+      "label": "OpenVMS",
+      "aliases": [
+        "VMS",
+        "VAX/VMS",
+        "Virtual Memory System"
+      ],
+      "year": 1977,
+      "approx": false,
+      "src": "Q479882",
+      "sl": 36
+    },
+    {
+      "label": "Multics",
+      "aliases": [],
+      "year": 1965,
+      "approx": true,
+      "src": "Q739186",
+      "sl": 35
+    },
+    {
+      "label": "Palm OS",
+      "aliases": [
+        "PalmOS"
+      ],
+      "year": 1996,
+      "approx": false,
+      "src": "Q274582",
+      "sl": 34
+    },
+    {
+      "label": "Windows 3.1x",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q29017752",
+      "sl": 34
+    },
+    {
+      "label": "Windows FLP",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q719171",
+      "sl": 34
+    },
+    {
+      "label": "Windows Neptune",
+      "aliases": [
+        "Microsoft Neptune",
+        "Microsoft Windows Neptune",
+        "Win2001",
+        "Windows 2001"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q828318",
+      "sl": 34
+    },
+    {
+      "label": "Windows Home Server",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q33499",
+      "sl": 34
+    },
+    {
+      "label": "İOS 8",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q16973176",
+      "sl": 33
+    },
+    {
+      "label": "Android Auto",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q17318432",
+      "sl": 33
+    },
+    {
+      "label": "Bada",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q242157",
+      "sl": 33
+    },
+    {
+      "label": "Google Fuchsia",
+      "aliases": [
+        "Fuchsia"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q26267190",
+      "sl": 33
+    },
+    {
+      "label": "Android P",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q50364330",
+      "sl": 33
+    },
+    {
+      "label": "Windows 3.x",
+      "aliases": [
+        "Microsoft Windows 3.x"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q737508",
+      "sl": 33
+    },
+    {
+      "label": "Android 11",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q85684089",
+      "sl": 33
+    },
+    {
+      "label": "Windows RT",
+      "aliases": [
+        "Windows 8 RT"
+      ],
+      "year": 2012,
+      "approx": false,
+      "src": "Q17424",
+      "sl": 33
+    },
+    {
+      "label": "Windows Server 2016",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q19754851",
+      "sl": 32
+    },
+    {
+      "label": "IOS 10",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q24575997",
+      "sl": 32
+    },
+    {
+      "label": "Android KitKat",
+      "aliases": [
+        "Shahriar",
+        "KitKat"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q2846920",
+      "sl": 32
+    },
+    {
+      "label": "webOS",
+      "aliases": [
+        "HP webOS",
+        "LG webOS",
+        "Open webOS",
+        "Palm webOS",
+        "LGTV OS",
+        "web OS",
+        "LG OS",
+        "LG TVOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q305873",
+      "sl": 32
+    },
+    {
+      "label": "Windows 2.1x",
+      "aliases": [
+        "Windows/286",
+        "Windows/386",
+        "Windows/486",
+        "Windows 2.1"
+      ],
+      "year": 1988,
+      "approx": false,
+      "src": "Q1209367",
+      "sl": 31
+    },
+    {
+      "label": "Mac OS",
+      "aliases": [
+        "Classic MacOS",
+        "Mac OS Classic",
+        "Macintosh OS Classic",
+        "MacOS Classic",
+        "old Mac OS",
+        "Macintosh System Software",
+        "Classic Mac OS"
+      ],
+      "year": 1984,
+      "approx": false,
+      "src": "Q13522376",
+      "sl": 31
+    },
+    {
+      "label": "TempleOS",
+      "aliases": [
+        "J Operating System",
+        "LoseThos",
+        "SparrowOS"
+      ],
+      "year": 2005,
+      "approx": true,
+      "src": "Q19961543",
+      "sl": 31
+    },
+    {
+      "label": "İOS 9",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q20033286",
+      "sl": 31
+    },
+    {
+      "label": "Mac OS X v10.5",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q222996",
+      "sl": 31
+    },
+    {
+      "label": "Android Ice Cream Sandwich",
+      "aliases": [
+        "Ice Cream Sandwich"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q2846919",
+      "sl": 31
+    },
+    {
+      "label": "Mac OS X Lion",
+      "aliases": [
+        "OS X 10.7",
+        "OS X Lion",
+        "OS X v10.7"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q476915",
+      "sl": 31
+    },
+    {
+      "label": "Android 10",
+      "aliases": [
+        "Android Queen Cake",
+        "Android Quince Tart",
+        "Queen Cake"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q62059755",
+      "sl": 31
+    },
+    {
+      "label": "QNX",
+      "aliases": [],
+      "year": 1982,
+      "approx": false,
+      "src": "Q676052",
+      "sl": 31
+    },
+    {
+      "label": "Novell NetWare",
+      "aliases": [
+        "Netware"
+      ],
+      "year": 1983,
+      "approx": false,
+      "src": "Q691990",
+      "sl": 31
+    },
+    {
+      "label": "BlackBerry OS",
+      "aliases": [
+        "BlackBerry işletim sistemi"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q880016",
+      "sl": 31
+    },
+    {
+      "label": "İOS 16",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q112252770",
+      "sl": 30
+    },
+    {
+      "label": "İOS 26",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q134778552",
+      "sl": 30
+    },
+    {
+      "label": "Mac OS X Snow Leopard",
+      "aliases": [
+        "Snow Leopard",
+        "OS X 10.6"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q381215",
+      "sl": 30
+    },
+    {
+      "label": "Huawei EMUI",
+      "aliases": [
+        "EMUI"
+      ],
+      "year": 2012,
+      "approx": false,
+      "src": "Q4040805",
+      "sl": 30
+    },
+    {
+      "label": "Windows NT 3.5",
+      "aliases": [
+        "Microsoft Windows 3.5",
+        "Win3.5",
+        "Windows 3.5"
+      ],
+      "year": 1994,
+      "approx": false,
+      "src": "Q771202",
+      "sl": 30
+    },
+    {
+      "label": "Mac OS X 10.0",
+      "aliases": [],
+      "year": 2001,
+      "approx": false,
+      "src": "Q912481",
+      "sl": 30
+    },
+    {
+      "label": "İOS 17",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q118174932",
+      "sl": 29
+    },
+    {
+      "label": "İOS 18",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q126392721",
+      "sl": 29
+    },
+    {
+      "label": "Android Cupcake",
+      "aliases": [
+        "Cupcake"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q15621498",
+      "sl": 29
+    },
+    {
+      "label": "Android Gingerbread",
+      "aliases": [
+        "Gingerbread",
+        "Android 2.3 Gingerbread",
+        "Android 2.3.3",
+        "Android 2.3.7"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q2846916",
+      "sl": 29
+    },
+    {
+      "label": "Mac OS X 10.1",
+      "aliases": [],
+      "year": 2001,
+      "approx": false,
+      "src": "Q478451",
+      "sl": 29
+    },
+    {
+      "label": "Mac OS X 10.2",
+      "aliases": [],
+      "year": 2002,
+      "approx": false,
+      "src": "Q570216",
+      "sl": 29
+    },
+    {
+      "label": "Windows NT 3.51",
+      "aliases": [
+        "Microsoft Windows 3.51",
+        "Win3.51",
+        "Windows 3.51"
+      ],
+      "year": 1995,
+      "approx": false,
+      "src": "Q858368",
+      "sl": 29
+    },
+    {
+      "label": "Mac OS 9",
+      "aliases": [
+        "Classic 9"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q904519",
+      "sl": 29
+    },
+    {
+      "label": "KolibriOS",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q1290448",
+      "sl": 28
+    },
+    {
+      "label": "İOS 11",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q30136207",
+      "sl": 28
+    },
+    {
+      "label": "İOS 12",
+      "aliases": [
+        "Apple iOS 12",
+        "Apple iOS Twelve",
+        "Apple iOS XII",
+        "iOS Twelve",
+        "iOS XII"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q54809618",
+      "sl": 28
+    },
+    {
+      "label": "MenuetOS",
+      "aliases": [],
+      "year": 2000,
+      "approx": false,
+      "src": "Q587135",
+      "sl": 28
+    },
+    {
+      "label": "UNIX System V",
+      "aliases": [
+        "System V",
+        "SysV"
+      ],
+      "year": 1983,
+      "approx": false,
+      "src": "Q633192",
+      "sl": 28
+    },
+    {
+      "label": "Mac OS X Tiger",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q693478",
+      "sl": 28
+    },
+    {
+      "label": "macOS Big Sur",
+      "aliases": [
+        "macOS 11.0",
+        "Big Sur"
+      ],
+      "year": 2020,
+      "approx": false,
+      "src": "Q96583789",
+      "sl": 28
+    },
+    {
+      "label": "OS X Mountain Lion",
+      "aliases": [
+        "Mountain Lion",
+        "OS X 10.8",
+        "OS X v10.8"
+      ],
+      "year": 2012,
+      "approx": false,
+      "src": "Q63734",
+      "sl": 28
+    },
+    {
+      "label": "OS X El Capitan",
+      "aliases": [
+        "OS X 10.11"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q20056454",
+      "sl": 27
+    },
+    {
+      "label": "Mac OS X Panther",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q747434",
+      "sl": 27
+    },
+    {
+      "label": "IBM PC-DOS",
+      "aliases": [
+        "IBM-DOS",
+        "PC DOS",
+        "Personal Computer DOS"
+      ],
+      "year": 1981,
+      "approx": false,
+      "src": "Q863568",
+      "sl": 27
+    },
+    {
+      "label": "OS X Mavericks",
+      "aliases": [
+        "OS X 10.9",
+        "OS X v10.9"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q13426234",
+      "sl": 26
+    },
+    {
+      "label": "Android Honeycomb",
+      "aliases": [
+        "Android 3.0",
+        "Android 3.1",
+        "Android 3.2"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q2846918",
+      "sl": 26
+    },
+    {
+      "label": "Android-x86",
+      "aliases": [],
+      "year": 2010,
+      "approx": true,
+      "src": "Q877084",
+      "sl": 26
+    },
+    {
+      "label": "GhostBSD",
+      "aliases": [
+        "Ghost BSD"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q1190822",
+      "sl": 25
+    },
+    {
+      "label": "QDOS",
+      "aliases": [],
+      "year": 1980,
+      "approx": false,
+      "src": "Q1550345",
+      "sl": 25
+    },
+    {
+      "label": "Android Eclair",
+      "aliases": [
+        "Eclair",
+        "Android 2.0",
+        "Android 2.1",
+        "Android Éclair"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q15621504",
+      "sl": 25
+    },
+    {
+      "label": "Proxmox",
+      "aliases": [
+        "PVE",
+        "Proxmox Virtual Environment"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q344376",
+      "sl": 25
+    },
+    {
+      "label": "Windows 96",
+      "aliases": [
+        "Windows doksan altı",
+        "Microsoft Windows '96",
+        "Microsoft Windows 1996",
+        "Microsoft Windows 96",
+        "Win96",
+        "Windows '96",
+        "Windows 1996",
+        "Windows 4.1",
+        "Windows Nashville"
+      ],
+      "year": 1996,
+      "approx": false,
+      "src": "Q1064344",
+      "sl": 24
+    },
+    {
+      "label": "Cairo",
+      "aliases": [
+        "Microsoft Cairo",
+        "Microsoft Windows Cairo",
+        "Windows Cairo"
+      ],
+      "year": 1991,
+      "approx": false,
+      "src": "Q1148740",
+      "sl": 24
+    },
+    {
+      "label": "OS X Yosemite",
+      "aliases": [
+        "OS X 10.10"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q17107792",
+      "sl": 24
+    },
+    {
+      "label": "Windows Phone 7.x",
+      "aliases": [
+        "WP7"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q1854343",
+      "sl": 24
+    },
+    {
+      "label": "Android Donut",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q20741039",
+      "sl": 24
+    },
+    {
+      "label": "MacOS Sierra",
+      "aliases": [
+        "Sierra",
+        "Mac OS Sierra",
+        "macOS 10.12 Sierra",
+        "OS X 10.12",
+        "OS X Sierra"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q22095865",
+      "sl": 24
+    },
+    {
+      "label": "Samsung Experience",
+      "aliases": [
+        "SɅMSUNG Experience"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q28829422",
+      "sl": 24
+    },
+    {
+      "label": "antiX",
+      "aliases": [
+        "Antix Linux"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q3618804",
+      "sl": 24
+    },
+    {
+      "label": "KDE neon",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q52056988",
+      "sl": 24
+    },
+    {
+      "label": "RISC OS",
+      "aliases": [],
+      "year": 1987,
+      "approx": false,
+      "src": "Q1202514",
+      "sl": 23
+    },
+    {
+      "label": "TrueNAS",
+      "aliases": [
+        "FreeNAS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1328132",
+      "sl": 23
+    },
+    {
+      "label": "Mac OS 8",
+      "aliases": [
+        "Classic 8"
+      ],
+      "year": 1997,
+      "approx": false,
+      "src": "Q1343889",
+      "sl": 23
+    },
+    {
+      "label": "OxygenOS",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q21041344",
+      "sl": 23
+    },
+    {
+      "label": "Android Froyo",
+      "aliases": [
+        "Android 2.2",
+        "Froyo"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q22021703",
+      "sl": 23
+    },
+    {
+      "label": "MacOS Catalina",
+      "aliases": [
+        "Catalina",
+        "Apple macOS 10.15",
+        "Apple macOS Catalina",
+        "mac OS 10.15",
+        "mac OS Catalina",
+        "macOS 10.15"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q64351129",
+      "sl": 23
+    },
+    {
+      "label": "DR-DOS",
+      "aliases": [
+        "Novell DOS 7.0",
+        "OpenDOS",
+        "Digital Research DOS",
+        "Novell DOS 7"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1046873",
+      "sl": 22
+    },
+    {
+      "label": "MacOS Ventura",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q112257668",
+      "sl": 22
+    },
+    {
+      "label": "MacOS Sonoma",
+      "aliases": [
+        "macOS 14",
+        "macOS 14 Sonoma"
+      ],
+      "year": 2023,
+      "approx": false,
+      "src": "Q119104560",
+      "sl": 22
+    },
+    {
+      "label": "Windows Odyssey",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1193687",
+      "sl": 22
+    },
+    {
+      "label": "iOS 27",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q138789898",
+      "sl": 22
+    },
+    {
+      "label": "MacOS High Sierra",
+      "aliases": [
+        "macOS 10.13"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q30134996",
+      "sl": 22
+    },
+    {
+      "label": "BlackBerry 10",
+      "aliases": [
+        "BB10",
+        "BlackBerry BBX"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q879989",
+      "sl": 22
+    },
+    {
+      "label": "MacOS Monterey",
+      "aliases": [
+        "Monterey",
+        "macOS 12",
+        "macOS 12 Monterey"
+      ],
+      "year": 2021,
+      "approx": false,
+      "src": "Q107140155",
+      "sl": 21
+    },
+    {
+      "label": "Windows Preinstallation Environment",
+      "aliases": [
+        "Windows PE",
+        "WinPE"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q206188",
+      "sl": 21
+    },
+    {
+      "label": "MacOS Mojave",
+      "aliases": [
+        "macOS 10.14"
+      ],
+      "year": 2018,
+      "approx": false,
+      "src": "Q54807273",
+      "sl": 21
+    },
+    {
+      "label": "Windows Server 2025",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q124368037",
+      "sl": 20
+    },
+    {
+      "label": "Windows Embedded",
+      "aliases": [
+        "Windows IoT"
+      ],
+      "year": 1994,
+      "approx": false,
+      "src": "Q1314632",
+      "sl": 20
+    },
+    {
+      "label": "MacOS Server",
+      "aliases": [
+        "OS X Server"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q719621",
+      "sl": 20
+    },
+    {
+      "label": "DesktopBSD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1052272",
+      "sl": 19
+    },
+    {
+      "label": "Mac OS X Public Beta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1350156",
+      "sl": 19
+    },
+    {
+      "label": "Windows Server 2012 R2",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q15222398",
+      "sl": 19
+    },
+    {
+      "label": "Seri 40",
+      "aliases": [
+        "S40",
+        "Nokia S 40",
+        "Nokia S40",
+        "Nokia Series 40",
+        "S 40",
+        "Series 40"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1995656",
+      "sl": 19
+    },
+    {
+      "label": "Singularity",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q604792",
+      "sl": 19
+    },
+    {
+      "label": "A/UX",
+      "aliases": [],
+      "year": 1988,
+      "approx": false,
+      "src": "Q1140097",
+      "sl": 18
+    },
+    {
+      "label": "Ubuntu GNOME",
+      "aliases": [
+        "Ubuntu GNOME Remix"
+      ],
+      "year": 2012,
+      "approx": true,
+      "src": "Q13402878",
+      "sl": 18
+    },
+    {
+      "label": "Windows XP Professional x64 Edition",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q245793",
+      "sl": 18
+    },
+    {
+      "label": "System 7",
+      "aliases": [
+        "Apple System 7",
+        "Mac OS 7",
+        "Macintosh System 7"
+      ],
+      "year": 1991,
+      "approx": false,
+      "src": "Q420384",
+      "sl": 18
+    },
+    {
+      "label": "CTSS",
+      "aliases": [
+        "Compatible Time-Sharing System"
+      ],
+      "year": 1961,
+      "approx": false,
+      "src": "Q1121396",
+      "sl": 17
+    },
+    {
+      "label": "Rockbox",
+      "aliases": [],
+      "year": 2001,
+      "approx": false,
+      "src": "Q1143754",
+      "sl": 17
+    },
+    {
+      "label": "Joli OS",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q12025814",
+      "sl": 17
+    },
+    {
+      "label": "FreeSBIE",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q1257507",
+      "sl": 17
+    },
+    {
+      "label": "Windows Home Server 2011",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1665888",
+      "sl": 17
+    },
+    {
+      "label": "Redox",
+      "aliases": [
+        "Redox OS",
+        "RedoxOS"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q23665359",
+      "sl": 17
+    },
+    {
+      "label": "Windows XP Media Center Edition",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2643528",
+      "sl": 17
+    },
+    {
+      "label": "Midori",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1049148",
+      "sl": 16
+    },
+    {
+      "label": "iPadOS 15",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q107139679",
+      "sl": 16
+    },
+    {
+      "label": "iPadOS 16",
+      "aliases": [
+        "Apple iPadOS 16"
+      ],
+      "year": 2022,
+      "approx": false,
+      "src": "Q112257801",
+      "sl": 16
+    },
+    {
+      "label": "Windows Embedded CE 6.0",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q1152115",
+      "sl": 16
+    },
+    {
+      "label": "Kylin",
+      "aliases": [
+        "Kylin OS",
+        "KylinOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1438024",
+      "sl": 16
+    },
+    {
+      "label": "OS/360",
+      "aliases": [
+        "Al Ciriello"
+      ],
+      "year": 1966,
+      "approx": false,
+      "src": "Q1690495",
+      "sl": 16
+    },
+    {
+      "label": "System 6",
+      "aliases": [
+        "Classic 6",
+        "System Software 6"
+      ],
+      "year": 1988,
+      "approx": false,
+      "src": "Q420785",
+      "sl": 16
+    },
+    {
+      "label": "Apple DOS",
+      "aliases": [
+        "Apple DOS 3.1",
+        "Apple DOS 3.2",
+        "Apple DOS 3.3",
+        "DOS 3.1",
+        "DOS 3.2",
+        "DOS 3.3",
+        "DOS 3.x"
+      ],
+      "year": 1978,
+      "approx": false,
+      "src": "Q621234",
+      "sl": 16
+    },
+    {
+      "label": "Apple ProDOS",
+      "aliases": [
+        "P16",
+        "Apple ProDOS 16",
+        "Apple ProDOS 8",
+        "ProDOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q621328",
+      "sl": 16
+    },
+    {
+      "label": "AtheOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q754972",
+      "sl": 16
+    },
+    {
+      "label": "Minix 3",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q770573",
+      "sl": 16
+    },
+    {
+      "label": "Atari TOS",
+      "aliases": [
+        "The Operating System",
+        "Tramiel Operating System"
+      ],
+      "year": 1985,
+      "approx": false,
+      "src": "Q1574899",
+      "sl": 15
+    },
+    {
+      "label": "Ultrix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q542726",
+      "sl": 15
+    },
+    {
+      "label": "Android Automotive",
+      "aliases": [
+        "AAOS",
+        "Android Automotive OS"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q65066507",
+      "sl": 15
+    },
+    {
+      "label": "MVS",
+      "aliases": [
+        "IBM MVS",
+        "Multiple Virtual Storage",
+        "MVS operating system"
+      ],
+      "year": 1974,
+      "approx": false,
+      "src": "Q781443",
+      "sl": 15
+    },
+    {
+      "label": "Windows Essential Business Server 2008",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q961486",
+      "sl": 15
+    },
+    {
+      "label": "SunOS",
+      "aliases": [
+        "Sun OS"
+      ],
+      "year": 1982,
+      "approx": false,
+      "src": "Q1208460",
+      "sl": 14
+    },
+    {
+      "label": "Zeta",
+      "aliases": [
+        "magnussoft ZETA"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q136062",
+      "sl": 14
+    },
+    {
+      "label": "TOPS-20",
+      "aliases": [
+        "Twenex"
+      ],
+      "year": 1973,
+      "approx": true,
+      "src": "Q1481861",
+      "sl": 14
+    },
+    {
+      "label": "UNIX System III",
+      "aliases": [
+        "System III"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1664482",
+      "sl": 14
+    },
+    {
+      "label": "MidnightBSD",
+      "aliases": [
+        "mnbsd"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q1978306",
+      "sl": 14
+    },
+    {
+      "label": "Android Things",
+      "aliases": [
+        "Project Brillo"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q20058659",
+      "sl": 14
+    },
+    {
+      "label": "Microsoft Forefront",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2312791",
+      "sl": 14
+    },
+    {
+      "label": "Rhapsody",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q264020",
+      "sl": 14
+    },
+    {
+      "label": "CP/M-86",
+      "aliases": [],
+      "year": 1981,
+      "approx": false,
+      "src": "Q2706791",
+      "sl": 14
+    },
+    {
+      "label": "Mac OS X Server 1.0",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q580984",
+      "sl": 14
+    },
+    {
+      "label": "PlayStation 3 sistem yazılımı",
+      "aliases": [
+        "PS3 system software"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q925362",
+      "sl": 14
+    },
+    {
+      "label": "Windows Embedded Compact 7",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1087636",
+      "sl": 13
+    },
+    {
+      "label": "Windows XP Embedded",
+      "aliases": [
+        "Xpe",
+        "Windows Embedded Standard"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1087971",
+      "sl": 13
+    },
+    {
+      "label": "Copland",
+      "aliases": [],
+      "year": 1994,
+      "approx": false,
+      "src": "Q1131259",
+      "sl": 13
+    },
+    {
+      "label": "iPadOS 17",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q119104531",
+      "sl": 13
+    },
+    {
+      "label": "iPadOS 18",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q126488241",
+      "sl": 13
+    },
+    {
+      "label": "PlayStation 2 Linux",
+      "aliases": [
+        "PS2 Linux"
+      ],
+      "year": 2002,
+      "approx": false,
+      "src": "Q1322715",
+      "sl": 13
+    },
+    {
+      "label": "MkLinux",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q1348118",
+      "sl": 13
+    },
+    {
+      "label": "TOPS-10",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1670222",
+      "sl": 13
+    },
+    {
+      "label": "BlackBerry Tablet OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2160367",
+      "sl": 13
+    },
+    {
+      "label": "Windows ce 5.0",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2427309",
+      "sl": 13
+    },
+    {
+      "label": "THE multiprogramming system",
+      "aliases": [
+        "THE Operation System"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2629686",
+      "sl": 13
+    },
+    {
+      "label": "Version 7 Unix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2740168",
+      "sl": 13
+    },
+    {
+      "label": "Parsix",
+      "aliases": [
+        "Parsix GNU/Linux"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2742192",
+      "sl": 13
+    },
+    {
+      "label": "ECos",
+      "aliases": [],
+      "year": 1998,
+      "approx": false,
+      "src": "Q285237",
+      "sl": 13
+    },
+    {
+      "label": "openMosix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q578685",
+      "sl": 13
+    },
+    {
+      "label": "Ubuntu for Android",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q39308",
+      "sl": 13
+    },
+    {
+      "label": "Newton OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1185591",
+      "sl": 12
+    },
+    {
+      "label": "Googlebook OS",
+      "aliases": [
+        "ALOS",
+        "Aluminium OS",
+        "Aluminum OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q137958205",
+      "sl": 12
+    },
+    {
+      "label": "UNICOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1752081",
+      "sl": 12
+    },
+    {
+      "label": "Oberon",
+      "aliases": [],
+      "year": 1987,
+      "approx": false,
+      "src": "Q1999119",
+      "sl": 12
+    },
+    {
+      "label": "PTS-DOS",
+      "aliases": [],
+      "year": 1993,
+      "approx": false,
+      "src": "Q2044798",
+      "sl": 12
+    },
+    {
+      "label": "Qt Extended",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2116784",
+      "sl": 12
+    },
+    {
+      "label": "Cosmos",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2354375",
+      "sl": 12
+    },
+    {
+      "label": "Windows Embedded Industry",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3277228",
+      "sl": 12
+    },
+    {
+      "label": "Open Enterprise Server",
+      "aliases": [
+        "OES"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q1197839",
+      "sl": 11
+    },
+    {
+      "label": "HarmonyOS NEXT",
+      "aliases": [
+        "HarmonyOS"
+      ],
+      "year": 2023,
+      "approx": false,
+      "src": "Q123469520",
+      "sl": 11
+    },
+    {
+      "label": "Android XR",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131436502",
+      "sl": 11
+    },
+    {
+      "label": "PlayStation Portable sistem yazılımı",
+      "aliases": [
+        "PSP system software"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q1366936",
+      "sl": 11
+    },
+    {
+      "label": "z/VM",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1399696",
+      "sl": 11
+    },
+    {
+      "label": "PlayStation 4 sistem yazılımı",
+      "aliases": [
+        "Orbis OS",
+        "PS4 system software"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15205044",
+      "sl": 11
+    },
+    {
+      "label": "RSX-11",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1637948",
+      "sl": 11
+    },
+    {
+      "label": "Incompatible Timesharing System",
+      "aliases": [
+        "ITS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1660989",
+      "sl": 11
+    },
+    {
+      "label": "JavaOS",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q1684163",
+      "sl": 11
+    },
+    {
+      "label": "OS/390",
+      "aliases": [],
+      "year": 1995,
+      "approx": false,
+      "src": "Q1726891",
+      "sl": 11
+    },
+    {
+      "label": "Pocket PC 2000",
+      "aliases": [
+        "PocketPC 2000"
+      ],
+      "year": 2000,
+      "approx": false,
+      "src": "Q21043341",
+      "sl": 11
+    },
+    {
+      "label": "RT-11",
+      "aliases": [],
+      "year": 1970,
+      "approx": false,
+      "src": "Q305216",
+      "sl": 11
+    },
+    {
+      "label": "HelenOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3243004",
+      "sl": 11
+    },
+    {
+      "label": "AmigaOS 4",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q3300674",
+      "sl": 11
+    },
+    {
+      "label": "Apple GS/OS",
+      "aliases": [
+        "GS/OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q352308",
+      "sl": 11
+    },
+    {
+      "label": "Visopsys",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q595656",
+      "sl": 11
+    },
+    {
+      "label": "OSx86",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6047784",
+      "sl": 11
+    },
+    {
+      "label": "BeIA",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q812801",
+      "sl": 11
+    },
+    {
+      "label": "GEOS",
+      "aliases": [],
+      "year": 1990,
+      "approx": false,
+      "src": "Q1210707",
+      "sl": 10
+    },
+    {
+      "label": "Windows Embedded Automotive",
+      "aliases": [],
+      "year": 1998,
+      "approx": false,
+      "src": "Q1385958",
+      "sl": 10
+    },
+    {
+      "label": "General Comprehensive Operating System",
+      "aliases": [
+        "GCOS",
+        "GECOS"
+      ],
+      "year": 1962,
+      "approx": false,
+      "src": "Q1501565",
+      "sl": 10
+    },
+    {
+      "label": "machine code monitor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1780522",
+      "sl": 10
+    },
+    {
+      "label": "Seri 30",
+      "aliases": [
+        "S30+",
+        "Series 30+"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q19599580",
+      "sl": 10
+    },
+    {
+      "label": "OS-9",
+      "aliases": [
+        "OS-9000"
+      ],
+      "year": 1979,
+      "approx": false,
+      "src": "Q2008085",
+      "sl": 10
+    },
+    {
+      "label": "TRIPOS",
+      "aliases": [],
+      "year": 1978,
+      "approx": false,
+      "src": "Q2140719",
+      "sl": 10
+    },
+    {
+      "label": "Amiga Unix",
+      "aliases": [
+        "Amix",
+        "Commodore Amiga Unix"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q295179",
+      "sl": 10
+    },
+    {
+      "label": "Nintendo 3DS sistem yazılımı",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q3138061",
+      "sl": 10
+    },
+    {
+      "label": "MP/M",
+      "aliases": [],
+      "year": 1979,
+      "approx": false,
+      "src": "Q3317219",
+      "sl": 10
+    },
+    {
+      "label": "Junos",
+      "aliases": [],
+      "year": 1998,
+      "approx": false,
+      "src": "Q4041744",
+      "sl": 10
+    },
+    {
+      "label": "xv6",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4053414",
+      "sl": 10
+    },
+    {
+      "label": "Atari DOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q753609",
+      "sl": 10
+    },
+    {
+      "label": "System 1",
+      "aliases": [
+        "Macintosh System Software"
+      ],
+      "year": 1984,
+      "approx": false,
+      "src": "Q7663614",
+      "sl": 10
+    },
+    {
+      "label": "MuLinux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q769134",
+      "sl": 10
+    },
+    {
+      "label": "Nokia X platform",
+      "aliases": [
+        "Nokia X"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q15814161",
+      "sl": 9
+    },
+    {
+      "label": "ChibiOS/RT",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1603924",
+      "sl": 9
+    },
+    {
+      "label": "TinyOS",
+      "aliases": [],
+      "year": 2000,
+      "approx": false,
+      "src": "Q1934217",
+      "sl": 9
+    },
+    {
+      "label": "CAINE Linux",
+      "aliases": [
+        "CAINE"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q20013688",
+      "sl": 9
+    },
+    {
+      "label": "Feather Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2104205",
+      "sl": 9
+    },
+    {
+      "label": "Android 1.1",
+      "aliases": [
+        "Petit Four"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q23310067",
+      "sl": 9
+    },
+    {
+      "label": "Android 1.0",
+      "aliases": [
+        "Android Base"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q23310070",
+      "sl": 9
+    },
+    {
+      "label": "VSE",
+      "aliases": [
+        "DOS/VSE",
+        "Z/Virtual System Environment",
+        "z/VSE"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q289345",
+      "sl": 9
+    },
+    {
+      "label": "Vinux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2893624",
+      "sl": 9
+    },
+    {
+      "label": "Apple SOS",
+      "aliases": [
+        "Sophisticated Operating System"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q352106",
+      "sl": 9
+    },
+    {
+      "label": "Mastercam",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q371822",
+      "sl": 9
+    },
+    {
+      "label": "Windows Mobile 6.0",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4163181",
+      "sl": 9
+    },
+    {
+      "label": "VM",
+      "aliases": [
+        "CP-370",
+        "VM/370"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5013572",
+      "sl": 9
+    },
+    {
+      "label": "Xinu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q615787",
+      "sl": 9
+    },
+    {
+      "label": "ChorusOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q670316",
+      "sl": 9
+    },
+    {
+      "label": "PlayStation Vita sistem yazılımı",
+      "aliases": [
+        "Vita system software"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q1103710",
+      "sl": 8
+    },
+    {
+      "label": "Zeroshell",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1152242",
+      "sl": 8
+    },
+    {
+      "label": "Transaction Processing Facility",
+      "aliases": [
+        "TPF"
+      ],
+      "year": 1979,
+      "approx": false,
+      "src": "Q1426122",
+      "sl": 8
+    },
+    {
+      "label": "Windows for Workgroups 3.11",
+      "aliases": [
+        "WfW 3.11"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q1996630",
+      "sl": 8
+    },
+    {
+      "label": "Webconverger",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q2002261",
+      "sl": 8
+    },
+    {
+      "label": "RSTS/E",
+      "aliases": [],
+      "year": 1970,
+      "approx": false,
+      "src": "Q2366908",
+      "sl": 8
+    },
+    {
+      "label": "Armbian",
+      "aliases": [
+        "Armbian Linux"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q25025335",
+      "sl": 8
+    },
+    {
+      "label": "Sinclair QDOS",
+      "aliases": [
+        "kudos"
+      ],
+      "year": 1984,
+      "approx": false,
+      "src": "Q2712090",
+      "sl": 8
+    },
+    {
+      "label": "LibreELEC",
+      "aliases": [
+        "Linux media center",
+        "LibreELEC distro",
+        "LibreELEC HTPC",
+        "LibreELEC multimedia center",
+        "Linux LibreELEC",
+        "OpenELEC fork"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q28449365",
+      "sl": 8
+    },
+    {
+      "label": "BSD/OS",
+      "aliases": [
+        "BSD/386",
+        "BSDi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q336773",
+      "sl": 8
+    },
+    {
+      "label": "Venix",
+      "aliases": [],
+      "year": 1983,
+      "approx": false,
+      "src": "Q4052638",
+      "sl": 8
+    },
+    {
+      "label": "Dartmouth Time Sharing System",
+      "aliases": [
+        "DTSS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4348530",
+      "sl": 8
+    },
+    {
+      "label": "audioOS",
+      "aliases": [
+        "HomePod Software",
+        "HomePod OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q62594685",
+      "sl": 8
+    },
+    {
+      "label": "OpenGEU",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q654288",
+      "sl": 8
+    },
+    {
+      "label": "Pocket PC 2002",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7206413",
+      "sl": 8
+    },
+    {
+      "label": "Banyan VINES",
+      "aliases": [],
+      "year": 1984,
+      "approx": false,
+      "src": "Q731220",
+      "sl": 8
+    },
+    {
+      "label": "Windows Mobile 2003",
+      "aliases": [
+        "Pocket PC 2003"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q8024430",
+      "sl": 8
+    },
+    {
+      "label": "Windows Mobile 5.0",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q8024431",
+      "sl": 8
+    },
+    {
+      "label": "Windows Mobile 6.5",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q8024433",
+      "sl": 8
+    },
+    {
+      "label": "Poseidon Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q869456",
+      "sl": 8
+    },
+    {
+      "label": "OpenHarmony",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q102553047",
+      "sl": 7
+    },
+    {
+      "label": "Embeddable Linux Kernel Subset",
+      "aliases": [
+        "ELKS"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q1331667",
+      "sl": 7
+    },
+    {
+      "label": "KERNAL",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1362489",
+      "sl": 7
+    },
+    {
+      "label": "JNode",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1368582",
+      "sl": 7
+    },
+    {
+      "label": "LUnix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1413437",
+      "sl": 7
+    },
+    {
+      "label": "Wii U sistem yazılımı",
+      "aliases": [
+        "Cafe OS"
+      ],
+      "year": 2012,
+      "approx": false,
+      "src": "Q15628543",
+      "sl": 7
+    },
+    {
+      "label": "OS/400",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1571860",
+      "sl": 7
+    },
+    {
+      "label": "MiNT",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1926549",
+      "sl": 7
+    },
+    {
+      "label": "FlexOS",
+      "aliases": [],
+      "year": 1986,
+      "approx": false,
+      "src": "Q2560413",
+      "sl": 7
+    },
+    {
+      "label": "Elastix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2613117",
+      "sl": 7
+    },
+    {
+      "label": "RMX",
+      "aliases": [
+        "Intel iRMX86",
+        "iRMX",
+        "iRMX-86",
+        "iRMX86"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q285845",
+      "sl": 7
+    },
+    {
+      "label": "leJOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q287456",
+      "sl": 7
+    },
+    {
+      "label": "ArcaOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q29342781",
+      "sl": 7
+    },
+    {
+      "label": "OPhone",
+      "aliases": [
+        "OMS",
+        "Open Mobile System"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3124912",
+      "sl": 7
+    },
+    {
+      "label": "PWB/UNIX",
+      "aliases": [
+        "Programmer's Workbench"
+      ],
+      "year": 1977,
+      "approx": false,
+      "src": "Q3359914",
+      "sl": 7
+    },
+    {
+      "label": "Version 6 Unix",
+      "aliases": [],
+      "year": 1975,
+      "approx": false,
+      "src": "Q3547270",
+      "sl": 7
+    },
+    {
+      "label": "Coherent",
+      "aliases": [],
+      "year": 1983,
+      "approx": false,
+      "src": "Q380473",
+      "sl": 7
+    },
+    {
+      "label": "LG UX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q39049705",
+      "sl": 7
+    },
+    {
+      "label": "Android Open Source Project",
+      "aliases": [
+        "AOSP"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q52161560",
+      "sl": 7
+    },
+    {
+      "label": "ISIS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5973993",
+      "sl": 7
+    },
+    {
+      "label": "Windows XP 64-Bit Edition",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q6072277",
+      "sl": 7
+    },
+    {
+      "label": "StartOS",
+      "aliases": [
+        "Ylmf OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q671295",
+      "sl": 7
+    },
+    {
+      "label": "Barrelfish",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q808858",
+      "sl": 7
+    },
+    {
+      "label": "FydeOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97311773",
+      "sl": 7
+    },
+    {
+      "label": "V operating system",
+      "aliases": [
+        "V-System",
+        "Verex"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1030951",
+      "sl": 6
+    },
+    {
+      "label": "Origin OS",
+      "aliases": [
+        "orıgınos"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q109410952",
+      "sl": 6
+    },
+    {
+      "label": "Xbox 360 sistem yazılımı",
+      "aliases": [
+        "Xbox 360 Dashboard",
+        "Xbox 360 OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1103226",
+      "sl": 6
+    },
+    {
+      "label": "BESYS",
+      "aliases": [
+        "Bell Operating System"
+      ],
+      "year": 1957,
+      "approx": false,
+      "src": "Q1152431",
+      "sl": 6
+    },
+    {
+      "label": "Lisa OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1361477",
+      "sl": 6
+    },
+    {
+      "label": "SINIX",
+      "aliases": [],
+      "year": 1984,
+      "approx": false,
+      "src": "Q1361960",
+      "sl": 6
+    },
+    {
+      "label": "VyOS",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q15575251",
+      "sl": 6
+    },
+    {
+      "label": "FLEX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16993476",
+      "sl": 6
+    },
+    {
+      "label": "Xbox One sistem yazılımı",
+      "aliases": [
+        "Xbox OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q17048762",
+      "sl": 6
+    },
+    {
+      "label": "Apple Pascal",
+      "aliases": [
+        "Apple II Pascal"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q178896",
+      "sl": 6
+    },
+    {
+      "label": "ANDOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1962569",
+      "sl": 6
+    },
+    {
+      "label": "TR-DOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1963389",
+      "sl": 6
+    },
+    {
+      "label": "Dynix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1973127",
+      "sl": 6
+    },
+    {
+      "label": "MULTOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2337892",
+      "sl": 6
+    },
+    {
+      "label": "UNIX System Services",
+      "aliases": [],
+      "year": 2001,
+      "approx": false,
+      "src": "Q2496511",
+      "sl": 6
+    },
+    {
+      "label": "SUPER-UX",
+      "aliases": [
+        "SuperUx"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2665351",
+      "sl": 6
+    },
+    {
+      "label": "Funtouch OS",
+      "aliases": [
+        "JoviOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q28411488",
+      "sl": 6
+    },
+    {
+      "label": "TENEX",
+      "aliases": [],
+      "year": 1969,
+      "approx": false,
+      "src": "Q2992529",
+      "sl": 6
+    },
+    {
+      "label": "GM-NAA I/O",
+      "aliases": [],
+      "year": 1956,
+      "approx": false,
+      "src": "Q3093244",
+      "sl": 6
+    },
+    {
+      "label": "Hikarunix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3135511",
+      "sl": 6
+    },
+    {
+      "label": "Super OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3179557",
+      "sl": 6
+    },
+    {
+      "label": "Multiuser DOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3867065",
+      "sl": 6
+    },
+    {
+      "label": "Phantom OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4119302",
+      "sl": 6
+    },
+    {
+      "label": "Linux Unified Kernel",
+      "aliases": [
+        "Longene"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4330428",
+      "sl": 6
+    },
+    {
+      "label": "AVLinux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4655055",
+      "sl": 6
+    },
+    {
+      "label": "Caldera OpenLinux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5019035",
+      "sl": 6
+    },
+    {
+      "label": "MUSIC/SP",
+      "aliases": [],
+      "year": 1972,
+      "approx": false,
+      "src": "Q629795",
+      "sl": 6
+    },
+    {
+      "label": "Nintendo DSi sistem yazılımı",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q7039149",
+      "sl": 6
+    },
+    {
+      "label": "Windows Mobile 6.1",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q8024432",
+      "sl": 6
+    },
+    {
+      "label": "Proxmox Backup Server",
+      "aliases": [
+        "PBS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q104882439",
+      "sl": 5
+    },
+    {
+      "label": "SymbOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1077493",
+      "sl": 5
+    },
+    {
+      "label": "Coyote Linux",
+      "aliases": [],
+      "year": 1998,
+      "approx": false,
+      "src": "Q1204934",
+      "sl": 5
+    },
+    {
+      "label": "Burroughs MCP",
+      "aliases": [
+        "Master Control Program",
+        "Unisys MCP"
+      ],
+      "year": 1961,
+      "approx": false,
+      "src": "Q1326534",
+      "sl": 5
+    },
+    {
+      "label": "Siemens Sinumerik",
+      "aliases": [
+        "Sinumerik"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1450936",
+      "sl": 5
+    },
+    {
+      "label": "L4Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1667277",
+      "sl": 5
+    },
+    {
+      "label": "MirOS BSD",
+      "aliases": [
+        "MirBSD",
+        "MirOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2026337",
+      "sl": 5
+    },
+    {
+      "label": "FreeVMS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2275219",
+      "sl": 5
+    },
+    {
+      "label": "LANtastic",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2506043",
+      "sl": 5
+    },
+    {
+      "label": "watchOS 3",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q29342767",
+      "sl": 5
+    },
+    {
+      "label": "watchOS 2",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q29342769",
+      "sl": 5
+    },
+    {
+      "label": "watchOS 1",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q29342770",
+      "sl": 5
+    },
+    {
+      "label": "UNIX/32V",
+      "aliases": [],
+      "year": 1979,
+      "approx": false,
+      "src": "Q3066702",
+      "sl": 5
+    },
+    {
+      "label": "watchOS 4",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q30898869",
+      "sl": 5
+    },
+    {
+      "label": "Xebian",
+      "aliases": [
+        "Xebian Sid"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3250835",
+      "sl": 5
+    },
+    {
+      "label": "BS2000",
+      "aliases": [
+        "BS2000/OSD"
+      ],
+      "year": 1975,
+      "approx": false,
+      "src": "Q338229",
+      "sl": 5
+    },
+    {
+      "label": "puredyne",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3410942",
+      "sl": 5
+    },
+    {
+      "label": "RTX",
+      "aliases": [],
+      "year": 1995,
+      "approx": false,
+      "src": "Q3415794",
+      "sl": 5
+    },
+    {
+      "label": "System 5",
+      "aliases": [
+        "System Software 5"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3509118",
+      "sl": 5
+    },
+    {
+      "label": "TRSDOS",
+      "aliases": [],
+      "year": 1970,
+      "approx": false,
+      "src": "Q3512353",
+      "sl": 5
+    },
+    {
+      "label": "Unununium",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3552052",
+      "sl": 5
+    },
+    {
+      "label": "Versatile Real-Time Executive",
+      "aliases": [
+        "VRTX"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q372163",
+      "sl": 5
+    },
+    {
+      "label": "Cobalt Qube",
+      "aliases": [
+        "Qube"
+      ],
+      "year": 1998,
+      "approx": false,
+      "src": "Q4036343",
+      "sl": 5
+    },
+    {
+      "label": "DEMOS",
+      "aliases": [
+        "UNAS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4153388",
+      "sl": 5
+    },
+    {
+      "label": "Incognito",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q4169849",
+      "sl": 5
+    },
+    {
+      "label": "Idris",
+      "aliases": [],
+      "year": 1979,
+      "approx": false,
+      "src": "Q427593",
+      "sl": 5
+    },
+    {
+      "label": "Molinux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4893681",
+      "sl": 5
+    },
+    {
+      "label": "Data General AOS",
+      "aliases": [
+        "AOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5227169",
+      "sl": 5
+    },
+    {
+      "label": "Element OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5358836",
+      "sl": 5
+    },
+    {
+      "label": "Motoblur",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5361585",
+      "sl": 5
+    },
+    {
+      "label": "watchOS 5",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q56320074",
+      "sl": 5
+    },
+    {
+      "label": "BSD",
+      "aliases": [
+        "BSD operating system",
+        "BSD derivative",
+        "BSD descendant",
+        "BSD system",
+        "BSD-based"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q58636917",
+      "sl": 5
+    },
+    {
+      "label": "HomeOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5887954",
+      "sl": 5
+    },
+    {
+      "label": "Kuki Linux",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q6442477",
+      "sl": 5
+    },
+    {
+      "label": "Interactive Unix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q655624",
+      "sl": 5
+    },
+    {
+      "label": "OS/8",
+      "aliases": [],
+      "year": 1971,
+      "approx": false,
+      "src": "Q7072964",
+      "sl": 5
+    },
+    {
+      "label": "Fiwix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q720930",
+      "sl": 5
+    },
+    {
+      "label": "JX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q751898",
+      "sl": 5
+    },
+    {
+      "label": "Windows XP Tablet PC Edition",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7886748",
+      "sl": 5
+    },
+    {
+      "label": "WatchOS 6",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q83983551",
+      "sl": 5
+    },
+    {
+      "label": "Miracle Linux",
+      "aliases": [],
+      "year": 2000,
+      "approx": false,
+      "src": "Q840623",
+      "sl": 5
+    },
+    {
+      "label": "PixelExperience",
+      "aliases": [
+        "Pixel Experience"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q89532510",
+      "sl": 5
+    },
+    {
+      "label": "Cosmoe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q904298",
+      "sl": 5
+    },
+    {
+      "label": "System 2",
+      "aliases": [
+        "Mac System Software"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q9350444",
+      "sl": 5
+    },
+    {
+      "label": "WatchOS 7",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q96608864",
+      "sl": 5
+    },
+    {
+      "label": "Convergent Technologies Operating System",
+      "aliases": [
+        "BTOS",
+        "CTOS",
+        "Starsys"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1024509",
+      "sl": 4
+    },
+    {
+      "label": "Xbox system software",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q104841976",
+      "sl": 4
+    },
+    {
+      "label": "SONiC",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q104868759",
+      "sl": 4
+    },
+    {
+      "label": "Windows 365",
+      "aliases": [
+        "Cloud PC"
+      ],
+      "year": 2021,
+      "approx": false,
+      "src": "Q109455637",
+      "sl": 4
+    },
+    {
+      "label": "Control Program Facility",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1129169",
+      "sl": 4
+    },
+    {
+      "label": "NomadBSD",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q115210637",
+      "sl": 4
+    },
+    {
+      "label": "DG/UX",
+      "aliases": [],
+      "year": 1985,
+      "approx": false,
+      "src": "Q1172217",
+      "sl": 4
+    },
+    {
+      "label": "Meta Horizon OS",
+      "aliases": [
+        "Horizon OS",
+        "Meta Quest OS",
+        "Meta Quest Platform"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q124650763",
+      "sl": 4
+    },
+    {
+      "label": "Cherry OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132175322",
+      "sl": 4
+    },
+    {
+      "label": "Gentoo/FreeBSD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1502668",
+      "sl": 4
+    },
+    {
+      "label": "LeWa OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16253351",
+      "sl": 4
+    },
+    {
+      "label": "Windows Longhorn",
+      "aliases": [
+        "Microsoft Windows Longhorn",
+        "Windows Codename Longhorn"
+      ],
+      "year": 2002,
+      "approx": false,
+      "src": "Q16531915",
+      "sl": 4
+    },
+    {
+      "label": "Nokia FastLane",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q16796217",
+      "sl": 4
+    },
+    {
+      "label": "MEDINA",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1745725",
+      "sl": 4
+    },
+    {
+      "label": "Minerva",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1777670",
+      "sl": 4
+    },
+    {
+      "label": "MagiC",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1884068",
+      "sl": 4
+    },
+    {
+      "label": "IS-DOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1939543",
+      "sl": 4
+    },
+    {
+      "label": "Nokia IPSO",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1995599",
+      "sl": 4
+    },
+    {
+      "label": "ContactOffice",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2115520",
+      "sl": 4
+    },
+    {
+      "label": "WinLinux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2506853",
+      "sl": 4
+    },
+    {
+      "label": "Windows 10 Version 1607",
+      "aliases": [
+        "RS1",
+        "Anniversary Update",
+        "Redstone 1",
+        "Windows 10 RS1",
+        "Windows 10.0.14393"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q25383266",
+      "sl": 4
+    },
+    {
+      "label": "Cloud",
+      "aliases": [
+        "Bulut işletim sistemi",
+        "Cloud OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2979721",
+      "sl": 4
+    },
+    {
+      "label": "Wii sistem yazılımı",
+      "aliases": [
+        "IOS",
+        "Wii system software"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q3257946",
+      "sl": 4
+    },
+    {
+      "label": "NOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3338564",
+      "sl": 4
+    },
+    {
+      "label": "ScreenOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3476443",
+      "sl": 4
+    },
+    {
+      "label": "DEC BATCH-11/DOS-11",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3499440",
+      "sl": 4
+    },
+    {
+      "label": "Trix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3539757",
+      "sl": 4
+    },
+    {
+      "label": "BareMetal",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3634939",
+      "sl": 4
+    },
+    {
+      "label": "House",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q3786996",
+      "sl": 4
+    },
+    {
+      "label": "K42",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q381745",
+      "sl": 4
+    },
+    {
+      "label": "Pilot",
+      "aliases": [],
+      "year": 1981,
+      "approx": false,
+      "src": "Q4046962",
+      "sl": 4
+    },
+    {
+      "label": "RDOS",
+      "aliases": [],
+      "year": 1972,
+      "approx": false,
+      "src": "Q4047826",
+      "sl": 4
+    },
+    {
+      "label": "Russian Fedora Remix",
+      "aliases": [
+        "Fedora",
+        "RFRemix"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q4048618",
+      "sl": 4
+    },
+    {
+      "label": "Spring",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4049965",
+      "sl": 4
+    },
+    {
+      "label": "Thinstation",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4051409",
+      "sl": 4
+    },
+    {
+      "label": "Unity Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4117833",
+      "sl": 4
+    },
+    {
+      "label": "Visi On",
+      "aliases": [],
+      "year": 1983,
+      "approx": false,
+      "src": "Q462519",
+      "sl": 4
+    },
+    {
+      "label": "IBM TopView",
+      "aliases": [],
+      "year": 1985,
+      "approx": false,
+      "src": "Q4891880",
+      "sl": 4
+    },
+    {
+      "label": "CP/CMS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5013590",
+      "sl": 4
+    },
+    {
+      "label": "Domain/OS",
+      "aliases": [
+        "AEGIS"
+      ],
+      "year": 1981,
+      "approx": false,
+      "src": "Q5289795",
+      "sl": 4
+    },
+    {
+      "label": "GalliumOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q54151974",
+      "sl": 4
+    },
+    {
+      "label": "GNU-Darwin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5514019",
+      "sl": 4
+    },
+    {
+      "label": "AMSDOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q577303",
+      "sl": 4
+    },
+    {
+      "label": "PelicanHPC",
+      "aliases": [
+        "ParallelKnoppix"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6070987",
+      "sl": 4
+    },
+    {
+      "label": "IBM 7090/94 IBSYS",
+      "aliases": [
+        "IBSYS"
+      ],
+      "year": 1960,
+      "approx": false,
+      "src": "Q620465",
+      "sl": 4
+    },
+    {
+      "label": "MOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6717144",
+      "sl": 4
+    },
+    {
+      "label": "Magic Cap",
+      "aliases": [],
+      "year": 1994,
+      "approx": false,
+      "src": "Q6730657",
+      "sl": 4
+    },
+    {
+      "label": "NewOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q683703",
+      "sl": 4
+    },
+    {
+      "label": "Michigan Terminal System",
+      "aliases": [
+        "MTS"
+      ],
+      "year": 1967,
+      "approx": false,
+      "src": "Q6837755",
+      "sl": 4
+    },
+    {
+      "label": "PC-UX",
+      "aliases": [],
+      "year": 1984,
+      "approx": false,
+      "src": "Q7118474",
+      "sl": 4
+    },
+    {
+      "label": "QP",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7265518",
+      "sl": 4
+    },
+    {
+      "label": "RedSleeve",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7303569",
+      "sl": 4
+    },
+    {
+      "label": "SHARE İşletim Sistemi",
+      "aliases": [
+        "SHARE Operating System"
+      ],
+      "year": 1959,
+      "approx": false,
+      "src": "Q7390171",
+      "sl": 4
+    },
+    {
+      "label": "Sunwah Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7641715",
+      "sl": 4
+    },
+    {
+      "label": "SuperGamer",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7642016",
+      "sl": 4
+    },
+    {
+      "label": "Cray Operating System",
+      "aliases": [
+        "COS",
+        "Cray OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q844259",
+      "sl": 4
+    },
+    {
+      "label": "Online OS",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q848728",
+      "sl": 4
+    },
+    {
+      "label": "A2",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q885978",
+      "sl": 4
+    },
+    {
+      "label": "Rodos",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9008707",
+      "sl": 4
+    },
+    {
+      "label": "HDOS",
+      "aliases": [],
+      "year": 1978,
+      "approx": false,
+      "src": "Q913744",
+      "sl": 4
+    },
+    {
+      "label": "XOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q96415674",
+      "sl": 4
+    },
+    {
+      "label": "TwisterOS",
+      "aliases": [
+        "Twister OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q106880300",
+      "sl": 3
+    },
+    {
+      "label": "Microsoft Windows 98 Second Edition",
+      "aliases": [
+        "Windows 98 SE"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q107693921",
+      "sl": 3
+    },
+    {
+      "label": "HardenedBSD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109038645",
+      "sl": 3
+    },
+    {
+      "label": "One UI Core",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109355085",
+      "sl": 3
+    },
+    {
+      "label": "Windows 12",
+      "aliases": [
+        "Hudson Valley",
+        "Next Valley"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q111371387",
+      "sl": 3
+    },
+    {
+      "label": "DR-WebSpyder",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11196260",
+      "sl": 3
+    },
+    {
+      "label": "INtime",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11224206",
+      "sl": 3
+    },
+    {
+      "label": "MNOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11690072",
+      "sl": 3
+    },
+    {
+      "label": "visionOS 2",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q126488917",
+      "sl": 3
+    },
+    {
+      "label": "Windows Embedded 8",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q13464828",
+      "sl": 3
+    },
+    {
+      "label": "Nokia OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1537332",
+      "sl": 3
+    },
+    {
+      "label": "Nanolinux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15887984",
+      "sl": 3
+    },
+    {
+      "label": "Windows Server 2003 R2",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15926623",
+      "sl": 3
+    },
+    {
+      "label": "TSS/360",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q15956143",
+      "sl": 3
+    },
+    {
+      "label": "LinuxBBQ",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17064873",
+      "sl": 3
+    },
+    {
+      "label": "OSv",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17141440",
+      "sl": 3
+    },
+    {
+      "label": "MS-DOS 4.0",
+      "aliases": [
+        "Multi-tasking MS-DOS 4.0"
+      ],
+      "year": 1986,
+      "approx": false,
+      "src": "Q17146052",
+      "sl": 3
+    },
+    {
+      "label": "IOS XR",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1956317",
+      "sl": 3
+    },
+    {
+      "label": "Bitrig",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q19867217",
+      "sl": 3
+    },
+    {
+      "label": "MilaX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1997417",
+      "sl": 3
+    },
+    {
+      "label": "OsFree",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2007901",
+      "sl": 3
+    },
+    {
+      "label": "PRIMOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2109710",
+      "sl": 3
+    },
+    {
+      "label": "SMSQ/E",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2141338",
+      "sl": 3
+    },
+    {
+      "label": "Apache Mynewt OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25110481",
+      "sl": 3
+    },
+    {
+      "label": "Subgraph OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25339797",
+      "sl": 3
+    },
+    {
+      "label": "IServ",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25377662",
+      "sl": 3
+    },
+    {
+      "label": "Coyotos",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2729894",
+      "sl": 3
+    },
+    {
+      "label": "Issabel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q28146749",
+      "sl": 3
+    },
+    {
+      "label": "Augustux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2871730",
+      "sl": 3
+    },
+    {
+      "label": "Splashtop OS",
+      "aliases": [
+        "SplashTop"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q28955224",
+      "sl": 3
+    },
+    {
+      "label": "DexOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3025607",
+      "sl": 3
+    },
+    {
+      "label": "Wolvix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3028548",
+      "sl": 3
+    },
+    {
+      "label": "Genera",
+      "aliases": [],
+      "year": 1982,
+      "approx": false,
+      "src": "Q3100483",
+      "sl": 3
+    },
+    {
+      "label": "IBM Airline Control Program",
+      "aliases": [
+        "ACP",
+        "Airline Control Program"
+      ],
+      "year": 1968,
+      "approx": false,
+      "src": "Q3146515",
+      "sl": 3
+    },
+    {
+      "label": "MonaOS",
+      "aliases": [
+        "Mona"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3276752",
+      "sl": 3
+    },
+    {
+      "label": "MediaHighway",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3303981",
+      "sl": 3
+    },
+    {
+      "label": "Windows CE 3.0",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3317169",
+      "sl": 3
+    },
+    {
+      "label": "68K/OS",
+      "aliases": [],
+      "year": 1984,
+      "approx": false,
+      "src": "Q3447656",
+      "sl": 3
+    },
+    {
+      "label": "MikeOS",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q3505049",
+      "sl": 3
+    },
+    {
+      "label": "Bayanihan Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3546403",
+      "sl": 3
+    },
+    {
+      "label": "MDOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3841258",
+      "sl": 3
+    },
+    {
+      "label": "AO-DOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4033038",
+      "sl": 3
+    },
+    {
+      "label": "CSI-DOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4035692",
+      "sl": 3
+    },
+    {
+      "label": "OpenSolaris for System z",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4045882",
+      "sl": 3
+    },
+    {
+      "label": "TurboDOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4051867",
+      "sl": 3
+    },
+    {
+      "label": "UNIVAC EXEC 8",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4052139",
+      "sl": 3
+    },
+    {
+      "label": "ICL VME",
+      "aliases": [
+        "Virtual Machine Environment"
+      ],
+      "year": 1970,
+      "approx": false,
+      "src": "Q4052546",
+      "sl": 3
+    },
+    {
+      "label": "Sintran",
+      "aliases": [],
+      "year": 1968,
+      "approx": false,
+      "src": "Q4566456",
+      "sl": 3
+    },
+    {
+      "label": "AOS/VS II",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4653162",
+      "sl": 3
+    },
+    {
+      "label": "Arthur operating system",
+      "aliases": [
+        "Arthur"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q471172",
+      "sl": 3
+    },
+    {
+      "label": "BLIS/COBOL",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4835853",
+      "sl": 3
+    },
+    {
+      "label": "BOS/360",
+      "aliases": [],
+      "year": 1965,
+      "approx": false,
+      "src": "Q4836225",
+      "sl": 3
+    },
+    {
+      "label": "BTRON",
+      "aliases": [
+        "Business TRON"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4836724",
+      "sl": 3
+    },
+    {
+      "label": "BioSLAX",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q4914650",
+      "sl": 3
+    },
+    {
+      "label": "Black Lab Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4921124",
+      "sl": 3
+    },
+    {
+      "label": "CB UNIX",
+      "aliases": [
+        "Columbus UNIX"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5009390",
+      "sl": 3
+    },
+    {
+      "label": "DNIX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5205789",
+      "sl": 3
+    },
+    {
+      "label": "GeckOS",
+      "aliases": [
+        "GeckOS/A65",
+        "OS/A",
+        "OS/A65"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5529608",
+      "sl": 3
+    },
+    {
+      "label": "GlobalView",
+      "aliases": [],
+      "year": 1986,
+      "approx": false,
+      "src": "Q5570064",
+      "sl": 3
+    },
+    {
+      "label": "Atlas Supervisor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5710907",
+      "sl": 3
+    },
+    {
+      "label": "Operating System Embedded",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5951064",
+      "sl": 3
+    },
+    {
+      "label": "IBM CP-40",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5968785",
+      "sl": 3
+    },
+    {
+      "label": "IBM Workplace OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5969165",
+      "sl": 3
+    },
+    {
+      "label": "IMDOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5971990",
+      "sl": 3
+    },
+    {
+      "label": "Star Trek project",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q606881",
+      "sl": 3
+    },
+    {
+      "label": "Ufficio Zero",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q6155239",
+      "sl": 3
+    },
+    {
+      "label": "MachTen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6723313",
+      "sl": 3
+    },
+    {
+      "label": "Amazon Linux",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q68223191",
+      "sl": 3
+    },
+    {
+      "label": "MicroC/OS-III",
+      "aliases": [
+        "Micro-Controller Operating Systems"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6839097",
+      "sl": 3
+    },
+    {
+      "label": "Not Another Completely Heuristic Operating System",
+      "aliases": [
+        "NachOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q7062048",
+      "sl": 3
+    },
+    {
+      "label": "pSOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7120741",
+      "sl": 3
+    },
+    {
+      "label": "PenPoint OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7162080",
+      "sl": 3
+    },
+    {
+      "label": "REX OS",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q7276408",
+      "sl": 3
+    },
+    {
+      "label": "rPath",
+      "aliases": [
+        "RPath Linux"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q7277604",
+      "sl": 3
+    },
+    {
+      "label": "AskoziaPBX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q732296",
+      "sl": 3
+    },
+    {
+      "label": "TI‐RTOS",
+      "aliases": [
+        "SYS/BIOS"
+      ],
+      "year": 1985,
+      "approx": false,
+      "src": "Q7395272",
+      "sl": 3
+    },
+    {
+      "label": "Semplice Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7449802",
+      "sl": 3
+    },
+    {
+      "label": "Smarterphone",
+      "aliases": [],
+      "year": 1993,
+      "approx": false,
+      "src": "Q7544115",
+      "sl": 3
+    },
+    {
+      "label": "SpareMiNT",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7573556",
+      "sl": 3
+    },
+    {
+      "label": "Stratus VOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7622298",
+      "sl": 3
+    },
+    {
+      "label": "Sx-window",
+      "aliases": [],
+      "year": 1989,
+      "approx": false,
+      "src": "Q7659402",
+      "sl": 3
+    },
+    {
+      "label": "T-Kernel",
+      "aliases": [],
+      "year": 2002,
+      "approx": false,
+      "src": "Q7667807",
+      "sl": 3
+    },
+    {
+      "label": "Tin Hat Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7807752",
+      "sl": 3
+    },
+    {
+      "label": "Tor-ramdisk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7825228",
+      "sl": 3
+    },
+    {
+      "label": "XTS-400",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q8042513",
+      "sl": 3
+    },
+    {
+      "label": "Z-DOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q8062805",
+      "sl": 3
+    },
+    {
+      "label": "BlueEyedOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q840656",
+      "sl": 3
+    },
+    {
+      "label": "BKUNIX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q849506",
+      "sl": 3
+    },
+    {
+      "label": "Overledger",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q89201015",
+      "sl": 3
+    },
+    {
+      "label": "System 3",
+      "aliases": [
+        "Mac System Software"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q9350446",
+      "sl": 3
+    },
+    {
+      "label": "System 4",
+      "aliases": [
+        "System Software 2.0"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q9350447",
+      "sl": 3
+    },
+    {
+      "label": "Conversational Monitor System",
+      "aliases": [],
+      "year": 1972,
+      "approx": false,
+      "src": "Q944135",
+      "sl": 3
+    },
+    {
+      "label": "NASLite",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q969410",
+      "sl": 3
+    },
+    {
+      "label": "Freedows OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1003770",
+      "sl": 2
+    },
+    {
+      "label": "IDEDOS",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q1059864",
+      "sl": 2
+    },
+    {
+      "label": "AT&T UNIX",
+      "aliases": [
+        "UNIX"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q105994387",
+      "sl": 2
+    },
+    {
+      "label": "Windows 10, version 21H1",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q106909474",
+      "sl": 2
+    },
+    {
+      "label": "Windows 10, version 20H2",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q106909499",
+      "sl": 2
+    },
+    {
+      "label": "OSASK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10854766",
+      "sl": 2
+    },
+    {
+      "label": "Autoware",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109595626",
+      "sl": 2
+    },
+    {
+      "label": "watchOS 8",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q110465517",
+      "sl": 2
+    },
+    {
+      "label": "EWS-UX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11197926",
+      "sl": 2
+    },
+    {
+      "label": "Human68k",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11223583",
+      "sl": 2
+    },
+    {
+      "label": "UXP/DS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11252183",
+      "sl": 2
+    },
+    {
+      "label": "watchOS 9",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q113815811",
+      "sl": 2
+    },
+    {
+      "label": "SISNE plus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114367451",
+      "sl": 2
+    },
+    {
+      "label": "Dolphin OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114809757",
+      "sl": 2
+    },
+    {
+      "label": "Danix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11774260",
+      "sl": 2
+    },
+    {
+      "label": "Alinex",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11839073",
+      "sl": 2
+    },
+    {
+      "label": "Java Card OpenPlatform",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119653",
+      "sl": 2
+    },
+    {
+      "label": "LNX-BBC",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12032405",
+      "sl": 2
+    },
+    {
+      "label": "RedWall Firewall",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12049038",
+      "sl": 2
+    },
+    {
+      "label": "LainOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12178830",
+      "sl": 2
+    },
+    {
+      "label": "Debian 12 \"bookworm\"",
+      "aliases": [
+        "Debian Bookworm",
+        "Debian 12"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q124898527",
+      "sl": 2
+    },
+    {
+      "label": "Windows 10, version 21H2",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q126616240",
+      "sl": 2
+    },
+    {
+      "label": "Windows 10, version 22H2",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q130534124",
+      "sl": 2
+    },
+    {
+      "label": "VIDAA",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131702197",
+      "sl": 2
+    },
+    {
+      "label": "QNodeOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q133446267",
+      "sl": 2
+    },
+    {
+      "label": "NothingOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q133521435",
+      "sl": 2
+    },
+    {
+      "label": "VibeOS",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q138636003",
+      "sl": 2
+    },
+    {
+      "label": "PC-MOS/386",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1420923",
+      "sl": 2
+    },
+    {
+      "label": "Version 8 Unix",
+      "aliases": [
+        "UNIX Time-Sharing System"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q14521969",
+      "sl": 2
+    },
+    {
+      "label": "I5 OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15637567",
+      "sl": 2
+    },
+    {
+      "label": "China Operating System",
+      "aliases": [
+        "COS",
+        "China Operate System"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q15934787",
+      "sl": 2
+    },
+    {
+      "label": "Siris 8",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15965339",
+      "sl": 2
+    },
+    {
+      "label": "UCSD p-System",
+      "aliases": [],
+      "year": 1977,
+      "approx": false,
+      "src": "Q16531649",
+      "sl": 2
+    },
+    {
+      "label": "Hybryde Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16642576",
+      "sl": 2
+    },
+    {
+      "label": "AdJ",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q16960316",
+      "sl": 2
+    },
+    {
+      "label": "Emdebian Grip",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16971958",
+      "sl": 2
+    },
+    {
+      "label": "iMAX 432",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17142945",
+      "sl": 2
+    },
+    {
+      "label": "KallistiOS",
+      "aliases": [
+        "KOS"
+      ],
+      "year": 2000,
+      "approx": false,
+      "src": "Q1722492",
+      "sl": 2
+    },
+    {
+      "label": "Eumel",
+      "aliases": [
+        "EMUEL",
+        "Liedtke 2"
+      ],
+      "year": 1979,
+      "approx": false,
+      "src": "Q1797809",
+      "sl": 2
+    },
+    {
+      "label": "Arch BSD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q18215837",
+      "sl": 2
+    },
+    {
+      "label": "Xanadu GNU/Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q18417571",
+      "sl": 2
+    },
+    {
+      "label": "MUNIX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1882031",
+      "sl": 2
+    },
+    {
+      "label": "NonStop OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19598151",
+      "sl": 2
+    },
+    {
+      "label": "BlackBuntu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19942509",
+      "sl": 2
+    },
+    {
+      "label": "Cambridge Distributed Computing System",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20127848",
+      "sl": 2
+    },
+    {
+      "label": "YaMB",
+      "aliases": [
+        "Yaroshevskoy Mariny Borisovny",
+        "Yazyk Mashin Bukhgalterskikh"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q20184295",
+      "sl": 2
+    },
+    {
+      "label": "Abitti",
+      "aliases": [
+        "DigabiOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q20917596",
+      "sl": 2
+    },
+    {
+      "label": "+3DOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21564076",
+      "sl": 2
+    },
+    {
+      "label": "HamoniKR OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21825364",
+      "sl": 2
+    },
+    {
+      "label": "OPENSTEP",
+      "aliases": [
+        "NeXTSTEP 4"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q23817629",
+      "sl": 2
+    },
+    {
+      "label": "Time Sharing Operating System",
+      "aliases": [
+        "TSOS"
+      ],
+      "year": 1968,
+      "approx": false,
+      "src": "Q2384995",
+      "sl": 2
+    },
+    {
+      "label": "Windows 95 OSR2",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q2403431",
+      "sl": 2
+    },
+    {
+      "label": "Matuntu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q24287189",
+      "sl": 2
+    },
+    {
+      "label": "Unix/NS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2496500",
+      "sl": 2
+    },
+    {
+      "label": "Uhuru Mobile",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25345996",
+      "sl": 2
+    },
+    {
+      "label": "OSMC",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25429379",
+      "sl": 2
+    },
+    {
+      "label": "NCR VRX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2615989",
+      "sl": 2
+    },
+    {
+      "label": "Windows Embedded Standard 7",
+      "aliases": [
+        "WES 7"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q26260337",
+      "sl": 2
+    },
+    {
+      "label": "Windows Vista Starter",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q2629271",
+      "sl": 2
+    },
+    {
+      "label": "Phoenix OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q28416026",
+      "sl": 2
+    },
+    {
+      "label": "Windows 10 S",
+      "aliases": [
+        "Windows 10 Cloud"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q28659237",
+      "sl": 2
+    },
+    {
+      "label": "Glass OS",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q28955182",
+      "sl": 2
+    },
+    {
+      "label": "Windows XP Professional",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3011333",
+      "sl": 2
+    },
+    {
+      "label": "MS-DOS 7",
+      "aliases": [
+        "MS-DOS 7.x"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q30674327",
+      "sl": 2
+    },
+    {
+      "label": "SIBO",
+      "aliases": [
+        "Sixteen Bit Organiser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3088241",
+      "sl": 2
+    },
+    {
+      "label": "Novell DOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3345389",
+      "sl": 2
+    },
+    {
+      "label": "Paipix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3360623",
+      "sl": 2
+    },
+    {
+      "label": "Pick operating system",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3382499",
+      "sl": 2
+    },
+    {
+      "label": "Viperr",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3560530",
+      "sl": 2
+    },
+    {
+      "label": "Symbian",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3635987",
+      "sl": 2
+    },
+    {
+      "label": "BeRTOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3637132",
+      "sl": 2
+    },
+    {
+      "label": "Soft Hard Real-Time Kernel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q377819",
+      "sl": 2
+    },
+    {
+      "label": "NX-OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3869717",
+      "sl": 2
+    },
+    {
+      "label": "Unslung",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4006074",
+      "sl": 2
+    },
+    {
+      "label": "CDC Kronos",
+      "aliases": [],
+      "year": 1970,
+      "approx": false,
+      "src": "Q4035589",
+      "sl": 2
+    },
+    {
+      "label": "CDC SCOPE",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4035590",
+      "sl": 2
+    },
+    {
+      "label": "Embox",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4038023",
+      "sl": 2
+    },
+    {
+      "label": "MINIMOP",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4043430",
+      "sl": 2
+    },
+    {
+      "label": "MK-DOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4043437",
+      "sl": 2
+    },
+    {
+      "label": "Miraculix",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q4044344",
+      "sl": 2
+    },
+    {
+      "label": "NORD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4044981",
+      "sl": 2
+    },
+    {
+      "label": "OSL",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4045601",
+      "sl": 2
+    },
+    {
+      "label": "PascalDOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4046510",
+      "sl": 2
+    },
+    {
+      "label": "RISC iX",
+      "aliases": [],
+      "year": 1988,
+      "approx": false,
+      "src": "Q4047860",
+      "sl": 2
+    },
+    {
+      "label": "TSX-Plus",
+      "aliases": [],
+      "year": 1970,
+      "approx": false,
+      "src": "Q4050618",
+      "sl": 2
+    },
+    {
+      "label": "Windows CE 4.0",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4053164",
+      "sl": 2
+    },
+    {
+      "label": "XOberon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4053328",
+      "sl": 2
+    },
+    {
+      "label": "OS ES",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4329002",
+      "sl": 2
+    },
+    {
+      "label": "OS2000",
+      "aliases": [
+        "Baget"
+      ],
+      "year": 2002,
+      "approx": false,
+      "src": "Q4337337",
+      "sl": 2
+    },
+    {
+      "label": "Acorn MOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4674556",
+      "sl": 2
+    },
+    {
+      "label": "Advanced Comprehensive Operating System",
+      "aliases": [
+        "ACOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4686161",
+      "sl": 2
+    },
+    {
+      "label": "AmiKit",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q4746072",
+      "sl": 2
+    },
+    {
+      "label": "ArchOne",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4785287",
+      "sl": 2
+    },
+    {
+      "label": "BeOS R5",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4875457",
+      "sl": 2
+    },
+    {
+      "label": "Berkeley Timesharing System",
+      "aliases": [],
+      "year": 1964,
+      "approx": false,
+      "src": "Q4892120",
+      "sl": 2
+    },
+    {
+      "label": "ONTAP",
+      "aliases": [
+        "cDOT",
+        "Clustered Data ONTAP",
+        "Data ONTAP",
+        "Data ONTAP 7-Mode"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q48988760",
+      "sl": 2
+    },
+    {
+      "label": "Moon OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4932680",
+      "sl": 2
+    },
+    {
+      "label": "CNK operating system",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5013120",
+      "sl": 2
+    },
+    {
+      "label": "COSIX",
+      "aliases": [],
+      "year": 1989,
+      "approx": false,
+      "src": "Q5013512",
+      "sl": 2
+    },
+    {
+      "label": "CP-67",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5013581",
+      "sl": 2
+    },
+    {
+      "label": "Catamount",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5051407",
+      "sl": 2
+    },
+    {
+      "label": "Citrix WinFrame",
+      "aliases": [],
+      "year": 1995,
+      "approx": false,
+      "src": "Q5122840",
+      "sl": 2
+    },
+    {
+      "label": "DioneOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5279317",
+      "sl": 2
+    },
+    {
+      "label": "FireballISO",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5451708",
+      "sl": 2
+    },
+    {
+      "label": "Gentoo/Alt",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5533767",
+      "sl": 2
+    },
+    {
+      "label": "Fuzix OS",
+      "aliases": [
+        "FUZIX",
+        "FuzixOS"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q56321053",
+      "sl": 2
+    },
+    {
+      "label": "EdulibreOs",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5819952",
+      "sl": 2
+    },
+    {
+      "label": "GEORGE",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q582845",
+      "sl": 2
+    },
+    {
+      "label": "Jazz Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5928470",
+      "sl": 2
+    },
+    {
+      "label": "Hydra",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5954168",
+      "sl": 2
+    },
+    {
+      "label": "IBM 4690 OS",
+      "aliases": [],
+      "year": 1993,
+      "approx": false,
+      "src": "Q5968682",
+      "sl": 2
+    },
+    {
+      "label": "IBM Basic Programming Support",
+      "aliases": [
+        "BPS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5968765",
+      "sl": 2
+    },
+    {
+      "label": "INK",
+      "aliases": [
+        "I/O Node Kernel"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5972334",
+      "sl": 2
+    },
+    {
+      "label": "Immunix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6005466",
+      "sl": 2
+    },
+    {
+      "label": "Pardus 1.0",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q6060600",
+      "sl": 2
+    },
+    {
+      "label": "Halium",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q60788043",
+      "sl": 2
+    },
+    {
+      "label": "ROCK Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6095789",
+      "sl": 2
+    },
+    {
+      "label": "X-Evian",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6168432",
+      "sl": 2
+    },
+    {
+      "label": "BBN Time-Sharing System",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q63862312",
+      "sl": 2
+    },
+    {
+      "label": "KeyKOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6398001",
+      "sl": 2
+    },
+    {
+      "label": "LOCUS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6459479",
+      "sl": 2
+    },
+    {
+      "label": "Meltemi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6863035",
+      "sl": 2
+    },
+    {
+      "label": "Multi-Environment Real-Time",
+      "aliases": [
+        "UNIX/RT"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6934384",
+      "sl": 2
+    },
+    {
+      "label": "Nemesis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6991133",
+      "sl": 2
+    },
+    {
+      "label": "NewDos/80",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7005105",
+      "sl": 2
+    },
+    {
+      "label": "OS/VS1",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7072966",
+      "sl": 2
+    },
+    {
+      "label": "OS/VS2",
+      "aliases": [],
+      "year": 1972,
+      "approx": false,
+      "src": "Q7072968",
+      "sl": 2
+    },
+    {
+      "label": "OS 2200",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q7073066",
+      "sl": 2
+    },
+    {
+      "label": "Operating System Projects",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7096689",
+      "sl": 2
+    },
+    {
+      "label": "Phoenix-RTOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7186742",
+      "sl": 2
+    },
+    {
+      "label": "Plurix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7205572",
+      "sl": 2
+    },
+    {
+      "label": "RC 4000 Multiprogramming System",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7276156",
+      "sl": 2
+    },
+    {
+      "label": "SOX Unix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7392165",
+      "sl": 2
+    },
+    {
+      "label": "SharpOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7490287",
+      "sl": 2
+    },
+    {
+      "label": "Sintran III",
+      "aliases": [],
+      "year": 1974,
+      "approx": false,
+      "src": "Q7525148",
+      "sl": 2
+    },
+    {
+      "label": "Smartisan OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7544134",
+      "sl": 2
+    },
+    {
+      "label": "THEOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7670242",
+      "sl": 2
+    },
+    {
+      "label": "TSS-8",
+      "aliases": [],
+      "year": 1968,
+      "approx": false,
+      "src": "Q7671637",
+      "sl": 2
+    },
+    {
+      "label": "UNIVAC EXEC II",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7865336",
+      "sl": 2
+    },
+    {
+      "label": "UniFLEX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7884641",
+      "sl": 2
+    },
+    {
+      "label": "VAXELN",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7906552",
+      "sl": 2
+    },
+    {
+      "label": "Version 9 Unix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7922686",
+      "sl": 2
+    },
+    {
+      "label": "WAITS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7946483",
+      "sl": 2
+    },
+    {
+      "label": "Windows Mobile Smartphone",
+      "aliases": [
+        "Microsoft Smartphone 2002"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q8024435",
+      "sl": 2
+    },
+    {
+      "label": "XMK",
+      "aliases": [
+        "eXtreme Minimal Kernel"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q8042307",
+      "sl": 2
+    },
+    {
+      "label": "Càtix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q8465350",
+      "sl": 2
+    },
+    {
+      "label": "DiskStation Manager",
+      "aliases": [
+        "DSM",
+        "DSM OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q85872746",
+      "sl": 2
+    },
+    {
+      "label": "VortexBox",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9369153",
+      "sl": 2
+    },
+    {
+      "label": "DigitaOS",
+      "aliases": [],
+      "year": 1998,
+      "approx": false,
+      "src": "Q96418328",
+      "sl": 2
+    },
+    {
+      "label": "PlayStation 5 system software",
+      "aliases": [
+        "PS5 system software"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q99461848",
+      "sl": 2
+    },
+    {
+      "label": "Thoth",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q100251723",
+      "sl": 1
+    },
+    {
+      "label": "Pi-KVM",
+      "aliases": [
+        "pikvm"
+      ],
+      "year": 2020,
+      "approx": false,
+      "src": "Q102254658",
+      "sl": 1
+    },
+    {
+      "label": "Cromix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10261777",
+      "sl": 1
+    },
+    {
+      "label": "Unics",
+      "aliases": [],
+      "year": 1969,
+      "approx": false,
+      "src": "Q10387650",
+      "sl": 1
+    },
+    {
+      "label": "VirtuOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10391771",
+      "sl": 1
+    },
+    {
+      "label": "HarmonyOS 2.0",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q104137562",
+      "sl": 1
+    },
+    {
+      "label": "emteria.OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q104844732",
+      "sl": 1
+    },
+    {
+      "label": "Interactive Application System",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q104857441",
+      "sl": 1
+    },
+    {
+      "label": "Version 10 Unix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q106062229",
+      "sl": 1
+    },
+    {
+      "label": "Real VMX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10650047",
+      "sl": 1
+    },
+    {
+      "label": "ZDOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10724012",
+      "sl": 1
+    },
+    {
+      "label": "Open client",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10852035",
+      "sl": 1
+    },
+    {
+      "label": "Qomo Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10852233",
+      "sl": 1
+    },
+    {
+      "label": "ZXVGS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10857009",
+      "sl": 1
+    },
+    {
+      "label": "Zex/OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q10857984",
+      "sl": 1
+    },
+    {
+      "label": "tvOS 15",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q110465434",
+      "sl": 1
+    },
+    {
+      "label": "Commodore BASIC V2",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1115899",
+      "sl": 1
+    },
+    {
+      "label": "ACOS-6",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11188878",
+      "sl": 1
+    },
+    {
+      "label": "ACOS-4",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11188879",
+      "sl": 1
+    },
+    {
+      "label": "CTRON",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11194160",
+      "sl": 1
+    },
+    {
+      "label": "SOL",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q111983178",
+      "sl": 1
+    },
+    {
+      "label": "Windows 3.2",
+      "aliases": [],
+      "year": 1993,
+      "approx": false,
+      "src": "Q112180810",
+      "sl": 1
+    },
+    {
+      "label": "Regret",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11241728",
+      "sl": 1
+    },
+    {
+      "label": "StartCom Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11247183",
+      "sl": 1
+    },
+    {
+      "label": "VOS3",
+      "aliases": [
+        "Hitachi VOS3"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q11252810",
+      "sl": 1
+    },
+    {
+      "label": "Little Susie feat. KDE3",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1130559",
+      "sl": 1
+    },
+    {
+      "label": "UwUntu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q113574524",
+      "sl": 1
+    },
+    {
+      "label": "tvOS 16",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q113953811",
+      "sl": 1
+    },
+    {
+      "label": "TOSS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q113954247",
+      "sl": 1
+    },
+    {
+      "label": "B-right/V",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11636282",
+      "sl": 1
+    },
+    {
+      "label": "DIP-DOS",
+      "aliases": [
+        "DIP Operating System"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q11692533",
+      "sl": 1
+    },
+    {
+      "label": "Egzekutor RTX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11696360",
+      "sl": 1
+    },
+    {
+      "label": "helloSystem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q117075007",
+      "sl": 1
+    },
+    {
+      "label": "Icaros Desktop",
+      "aliases": [
+        "VmwAROS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q11710920",
+      "sl": 1
+    },
+    {
+      "label": "Icon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11710953",
+      "sl": 1
+    },
+    {
+      "label": "Komputer Biurowy",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11742070",
+      "sl": 1
+    },
+    {
+      "label": "LinnexOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11757581",
+      "sl": 1
+    },
+    {
+      "label": "MSO 300",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11765044",
+      "sl": 1
+    },
+    {
+      "label": "DerrickOS",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q11774632",
+      "sl": 1
+    },
+    {
+      "label": "NITDroid",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11774917",
+      "sl": 1
+    },
+    {
+      "label": "Mikros",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11781072",
+      "sl": 1
+    },
+    {
+      "label": "Open-E DSS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11798489",
+      "sl": 1
+    },
+    {
+      "label": "NeoKylin",
+      "aliases": [
+        "COSIX Linux",
+        "NeoShine Linux"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q118798513",
+      "sl": 1
+    },
+    {
+      "label": "NonStop Kernel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11884703",
+      "sl": 1
+    },
+    {
+      "label": "OS/4",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118874565",
+      "sl": 1
+    },
+    {
+      "label": "Tukaani Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11898473",
+      "sl": 1
+    },
+    {
+      "label": "watchOS 10",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119116335",
+      "sl": 1
+    },
+    {
+      "label": "tvOS 17",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q119171406",
+      "sl": 1
+    },
+    {
+      "label": "Arachne",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11958518",
+      "sl": 1
+    },
+    {
+      "label": "Miru directory server",
+      "aliases": [
+        "ocean"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q12038080",
+      "sl": 1
+    },
+    {
+      "label": "Saxana.cz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12050994",
+      "sl": 1
+    },
+    {
+      "label": "Maya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q121908446",
+      "sl": 1
+    },
+    {
+      "label": "Buenos",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12304613",
+      "sl": 1
+    },
+    {
+      "label": "Windows Polaris",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q123294077",
+      "sl": 1
+    },
+    {
+      "label": "Kuliax",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12492870",
+      "sl": 1
+    },
+    {
+      "label": "openSUSE MicroOS",
+      "aliases": [
+        "Micro Service OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q125623671",
+      "sl": 1
+    },
+    {
+      "label": "No1.Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12590237",
+      "sl": 1
+    },
+    {
+      "label": "AnNyung Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12605576",
+      "sl": 1
+    },
+    {
+      "label": "SMSQ",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12641537",
+      "sl": 1
+    },
+    {
+      "label": "watchOS 11",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q126871743",
+      "sl": 1
+    },
+    {
+      "label": "BlindUbuntu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12763289",
+      "sl": 1
+    },
+    {
+      "label": "EXOS",
+      "aliases": [
+        "Enterprise EXOS"
+      ],
+      "year": 1983,
+      "approx": false,
+      "src": "Q128210132",
+      "sl": 1
+    },
+    {
+      "label": "FreeBSD LiveCD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q13081914",
+      "sl": 1
+    },
+    {
+      "label": "MiniBSD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q13085438",
+      "sl": 1
+    },
+    {
+      "label": "AOSC OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131911854",
+      "sl": 1
+    },
+    {
+      "label": "Windows CPC",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131986998",
+      "sl": 1
+    },
+    {
+      "label": "UHU-Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1329609",
+      "sl": 1
+    },
+    {
+      "label": "OS/2 Warp Server",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1329867",
+      "sl": 1
+    },
+    {
+      "label": "BluOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q134269644",
+      "sl": 1
+    },
+    {
+      "label": "visionOS 26",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q134778634",
+      "sl": 1
+    },
+    {
+      "label": "Single User Control Program",
+      "aliases": [
+        "SCP"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1367676",
+      "sl": 1
+    },
+    {
+      "label": "Linuxcare Bootable Toolbox",
+      "aliases": [
+        "LBT"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q138455869",
+      "sl": 1
+    },
+    {
+      "label": "Advanced XPerience OS",
+      "aliases": [
+        "AXP OS",
+        "AXP OS Pro",
+        "AXP OS Slim"
+      ],
+      "year": 2023,
+      "approx": false,
+      "src": "Q138680377",
+      "sl": 1
+    },
+    {
+      "label": "Ageless Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q139073406",
+      "sl": 1
+    },
+    {
+      "label": "visionOS 27",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q140163240",
+      "sl": 1
+    },
+    {
+      "label": "TTP-OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1407509",
+      "sl": 1
+    },
+    {
+      "label": "Penbex OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q141656615",
+      "sl": 1
+    },
+    {
+      "label": "HomeOS",
+      "aliases": [
+        "HomeView OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q141725015",
+      "sl": 1
+    },
+    {
+      "label": "Windows NT 3.1 Advanced Server",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1465118",
+      "sl": 1
+    },
+    {
+      "label": "Windows NT Server 4.0",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1465126",
+      "sl": 1
+    },
+    {
+      "label": "Windows NT Server 4.0 Enterprise Edition",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1465127",
+      "sl": 1
+    },
+    {
+      "label": "GEOS-SC",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1485197",
+      "sl": 1
+    },
+    {
+      "label": "SECCOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1499756",
+      "sl": 1
+    },
+    {
+      "label": "TOPSY",
+      "aliases": [
+        "Teachable OPerating SYstem"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1520935",
+      "sl": 1
+    },
+    {
+      "label": "PEN/GEOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1557615",
+      "sl": 1
+    },
+    {
+      "label": "Rasdroid",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15715650",
+      "sl": 1
+    },
+    {
+      "label": "MS/8",
+      "aliases": [],
+      "year": 1966,
+      "approx": false,
+      "src": "Q15924637",
+      "sl": 1
+    },
+    {
+      "label": "AlliedWare Plus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16002581",
+      "sl": 1
+    },
+    {
+      "label": "OS 901",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16115194",
+      "sl": 1
+    },
+    {
+      "label": "Arabian Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16120580",
+      "sl": 1
+    },
+    {
+      "label": "TeleSec Chipcard Operating System",
+      "aliases": [
+        "TCOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1614941",
+      "sl": 1
+    },
+    {
+      "label": "SPIN",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16314510",
+      "sl": 1
+    },
+    {
+      "label": "Atari System V",
+      "aliases": [
+        "SVR4"
+      ],
+      "year": 1991,
+      "approx": false,
+      "src": "Q16525953",
+      "sl": 1
+    },
+    {
+      "label": "Miosix",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q16578764",
+      "sl": 1
+    },
+    {
+      "label": "Proyecto Mer",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16622688",
+      "sl": 1
+    },
+    {
+      "label": "Yandex.Kit",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q16723295",
+      "sl": 1
+    },
+    {
+      "label": "MacMach",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16910329",
+      "sl": 1
+    },
+    {
+      "label": "BeOS R5.1d0",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16927951",
+      "sl": 1
+    },
+    {
+      "label": "Cr OS Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16988795",
+      "sl": 1
+    },
+    {
+      "label": "HyperSpace",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16996207",
+      "sl": 1
+    },
+    {
+      "label": "PDOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17027431",
+      "sl": 1
+    },
+    {
+      "label": "Vino",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17121337",
+      "sl": 1
+    },
+    {
+      "label": "NOS/VE",
+      "aliases": [],
+      "year": 1980,
+      "approx": false,
+      "src": "Q17136341",
+      "sl": 1
+    },
+    {
+      "label": "HeliOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17152696",
+      "sl": 1
+    },
+    {
+      "label": "Tizen for Wearable",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17401472",
+      "sl": 1
+    },
+    {
+      "label": "CCDOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17437954",
+      "sl": 1
+    },
+    {
+      "label": "Astlinux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q17462708",
+      "sl": 1
+    },
+    {
+      "label": "Honeywell CP-6",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q18148810",
+      "sl": 1
+    },
+    {
+      "label": "Kaleidoscope",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q18153801",
+      "sl": 1
+    },
+    {
+      "label": "PrivatOS",
+      "aliases": [
+        "Silent OS"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q18155010",
+      "sl": 1
+    },
+    {
+      "label": "MS-Net",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q18351115",
+      "sl": 1
+    },
+    {
+      "label": "MER-DOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q18431749",
+      "sl": 1
+    },
+    {
+      "label": "Altimit OS",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q18646887",
+      "sl": 1
+    },
+    {
+      "label": "MicroOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1931434",
+      "sl": 1
+    },
+    {
+      "label": "Tencent OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19855079",
+      "sl": 1
+    },
+    {
+      "label": "Windows Azure",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19906308",
+      "sl": 1
+    },
+    {
+      "label": "Labarinux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20017064",
+      "sl": 1
+    },
+    {
+      "label": "Windows NT Server 3.51",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20440054",
+      "sl": 1
+    },
+    {
+      "label": "Prologue",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2044589",
+      "sl": 1
+    },
+    {
+      "label": "Z9001-OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20828880",
+      "sl": 1
+    },
+    {
+      "label": "KOBRA",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20850950",
+      "sl": 1
+    },
+    {
+      "label": "Chromixium",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20860696",
+      "sl": 1
+    },
+    {
+      "label": "Rainbow-OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2127905",
+      "sl": 1
+    },
+    {
+      "label": "NextBSD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q22096333",
+      "sl": 1
+    },
+    {
+      "label": "360 OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q22099630",
+      "sl": 1
+    },
+    {
+      "label": "MoKee OpenSource",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q22099677",
+      "sl": 1
+    },
+    {
+      "label": "Event Driven Executive",
+      "aliases": [
+        "EDX"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q22696100",
+      "sl": 1
+    },
+    {
+      "label": "Turtlebot",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q22909508",
+      "sl": 1
+    },
+    {
+      "label": "uNETix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q22909541",
+      "sl": 1
+    },
+    {
+      "label": "Cisco IOS XE",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q23016711",
+      "sl": 1
+    },
+    {
+      "label": "Symobi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2374648",
+      "sl": 1
+    },
+    {
+      "label": "SO",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q23925845",
+      "sl": 1
+    },
+    {
+      "label": "Hyperpanel OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25384028",
+      "sl": 1
+    },
+    {
+      "label": "GNUinOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25402933",
+      "sl": 1
+    },
+    {
+      "label": "DeepStyle",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25442323",
+      "sl": 1
+    },
+    {
+      "label": "MonkeyLinux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25449496",
+      "sl": 1
+    },
+    {
+      "label": "Windows Small Business Server 2008",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2583806",
+      "sl": 1
+    },
+    {
+      "label": "Windows XP Home",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q26161904",
+      "sl": 1
+    },
+    {
+      "label": "ASRI Edu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2819466",
+      "sl": 1
+    },
+    {
+      "label": "Vibrante",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q28448403",
+      "sl": 1
+    },
+    {
+      "label": "Ghost",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q28451611",
+      "sl": 1
+    },
+    {
+      "label": "Android 7.1",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q28502259",
+      "sl": 1
+    },
+    {
+      "label": "Windows 10 Version 1703",
+      "aliases": [
+        "Windows 10 RS2",
+        "Windows 10.0.15063",
+        "RS2",
+        "Creators Update",
+        "Redstone 2"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q28502279",
+      "sl": 1
+    },
+    {
+      "label": "BoliviaOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2888635",
+      "sl": 1
+    },
+    {
+      "label": "AFROS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q292163",
+      "sl": 1
+    },
+    {
+      "label": "tvOS 10",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q29342772",
+      "sl": 1
+    },
+    {
+      "label": "tvOS 9",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q29342773",
+      "sl": 1
+    },
+    {
+      "label": "Minimal Linux Live",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q29342779",
+      "sl": 1
+    },
+    {
+      "label": "MS-DOS 6.22",
+      "aliases": [],
+      "year": 1994,
+      "approx": false,
+      "src": "Q29342785",
+      "sl": 1
+    },
+    {
+      "label": "Commotion",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2986836",
+      "sl": 1
+    },
+    {
+      "label": "DuinOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3041051",
+      "sl": 1
+    },
+    {
+      "label": "Edutice",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3048413",
+      "sl": 1
+    },
+    {
+      "label": "DNA-OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q30676327",
+      "sl": 1
+    },
+    {
+      "label": "Floppyfw",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3073833",
+      "sl": 1
+    },
+    {
+      "label": "Fortran Monitor System",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3078520",
+      "sl": 1
+    },
+    {
+      "label": "tvOS 11",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q30898872",
+      "sl": 1
+    },
+    {
+      "label": "Fully Automated Nagios",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3090794",
+      "sl": 1
+    },
+    {
+      "label": "GMOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3093249",
+      "sl": 1
+    },
+    {
+      "label": "Gnobsd",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3109476",
+      "sl": 1
+    },
+    {
+      "label": "IMOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3146730",
+      "sl": 1
+    },
+    {
+      "label": "Kdmix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3194558",
+      "sl": 1
+    },
+    {
+      "label": "Windows Server 2000",
+      "aliases": [
+        "Windows 2000 Server"
+      ],
+      "year": 2000,
+      "approx": false,
+      "src": "Q3340004",
+      "sl": 1
+    },
+    {
+      "label": "Odebian",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3349120",
+      "sl": 1
+    },
+    {
+      "label": "Polippix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3394258",
+      "sl": 1
+    },
+    {
+      "label": "SymplyOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3507930",
+      "sl": 1
+    },
+    {
+      "label": "Windows Trust",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3569295",
+      "sl": 1
+    },
+    {
+      "label": "ZFSGuru",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3574364",
+      "sl": 1
+    },
+    {
+      "label": "Cosmos",
+      "aliases": [],
+      "year": 1974,
+      "approx": false,
+      "src": "Q3695205",
+      "sl": 1
+    },
+    {
+      "label": "DEFT Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3700327",
+      "sl": 1
+    },
+    {
+      "label": "FUSS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3737390",
+      "sl": 1
+    },
+    {
+      "label": "Femto OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3742398",
+      "sl": 1
+    },
+    {
+      "label": "ITIX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3789886",
+      "sl": 1
+    },
+    {
+      "label": "Myarc Disk Operating System",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3841260",
+      "sl": 1
+    },
+    {
+      "label": "Microsoft Daytona",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3857013",
+      "sl": 1
+    },
+    {
+      "label": "Möbius",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3869245",
+      "sl": 1
+    },
+    {
+      "label": "Windows NT Server 3.5",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3917153",
+      "sl": 1
+    },
+    {
+      "label": "Brew Mobile Platform",
+      "aliases": [
+        "Brew MP",
+        "BrewMP"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4035406",
+      "sl": 1
+    },
+    {
+      "label": "CDOS",
+      "aliases": [
+        "C-DOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4035542",
+      "sl": 1
+    },
+    {
+      "label": "DOSB10",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4036931",
+      "sl": 1
+    },
+    {
+      "label": "DX-DOS",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q4036948",
+      "sl": 1
+    },
+    {
+      "label": "DreamShell",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q4037601",
+      "sl": 1
+    },
+    {
+      "label": "FreeDOS-32",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4038976",
+      "sl": 1
+    },
+    {
+      "label": "Jessy",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4041831",
+      "sl": 1
+    },
+    {
+      "label": "KMON",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4041993",
+      "sl": 1
+    },
+    {
+      "label": "NORTON-BK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4044982",
+      "sl": 1
+    },
+    {
+      "label": "OZONE",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4045614",
+      "sl": 1
+    },
+    {
+      "label": "USIX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4052166",
+      "sl": 1
+    },
+    {
+      "label": "INMOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4195160",
+      "sl": 1
+    },
+    {
+      "label": "MicroDOS",
+      "aliases": [],
+      "year": 1985,
+      "approx": false,
+      "src": "Q4293107",
+      "sl": 1
+    },
+    {
+      "label": "Armed Forces mobile system",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q4298989",
+      "sl": 1
+    },
+    {
+      "label": "Pocket Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4356253",
+      "sl": 1
+    },
+    {
+      "label": "RAMON",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4386437",
+      "sl": 1
+    },
+    {
+      "label": "ROM-DOS",
+      "aliases": [
+        "Datalight DOS"
+      ],
+      "year": 1989,
+      "approx": false,
+      "src": "Q45170588",
+      "sl": 1
+    },
+    {
+      "label": "4K Disk Monitor System",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4638922",
+      "sl": 1
+    },
+    {
+      "label": "A/ROSE",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4648765",
+      "sl": 1
+    },
+    {
+      "label": "Aurora SPARC Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4822602",
+      "sl": 1
+    },
+    {
+      "label": "Commercial Operating System",
+      "aliases": [
+        "COS",
+        "COS-3xx"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q48977074",
+      "sl": 1
+    },
+    {
+      "label": "IncludeOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q48989546",
+      "sl": 1
+    },
+    {
+      "label": "Billix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4912015",
+      "sl": 1
+    },
+    {
+      "label": "brickOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4965878",
+      "sl": 1
+    },
+    {
+      "label": "Business Operating System",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5001770",
+      "sl": 1
+    },
+    {
+      "label": "CapROS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5034416",
+      "sl": 1
+    },
+    {
+      "label": "Chippewa Operating System",
+      "aliases": [
+        "COS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5101674",
+      "sl": 1
+    },
+    {
+      "label": "Cisco Security Monitoring, Analysis, and Response System",
+      "aliases": [
+        "MARS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5122168",
+      "sl": 1
+    },
+    {
+      "label": "PCUNIX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q51764182",
+      "sl": 1
+    },
+    {
+      "label": "Cray Time Sharing System",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5183024",
+      "sl": 1
+    },
+    {
+      "label": "DC/OSx",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5204457",
+      "sl": 1
+    },
+    {
+      "label": "DSOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5206162",
+      "sl": 1
+    },
+    {
+      "label": "DX10",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5206575",
+      "sl": 1
+    },
+    {
+      "label": "Edos",
+      "aliases": [
+        "Edos/VS",
+        "Edos/VSE"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5322860",
+      "sl": 1
+    },
+    {
+      "label": "EOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5323796",
+      "sl": 1
+    },
+    {
+      "label": "ERIKA Enterprise",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5324042",
+      "sl": 1
+    },
+    {
+      "label": "Edinburgh Multiple Access System",
+      "aliases": [
+        "EMAS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5338225",
+      "sl": 1
+    },
+    {
+      "label": "Mandriva InstantOn",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5406776",
+      "sl": 1
+    },
+    {
+      "label": "ExtremeXOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5422303",
+      "sl": 1
+    },
+    {
+      "label": "FMI/OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5426637",
+      "sl": 1
+    },
+    {
+      "label": "Fabric OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5428124",
+      "sl": 1
+    },
+    {
+      "label": "Flame-Sim",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5457116",
+      "sl": 1
+    },
+    {
+      "label": "GNO/ME",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q5513970",
+      "sl": 1
+    },
+    {
+      "label": "GNOSIS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5513976",
+      "sl": 1
+    },
+    {
+      "label": "Galileo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5518617",
+      "sl": 1
+    },
+    {
+      "label": "Group Control System",
+      "aliases": [
+        "GCS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5611132",
+      "sl": 1
+    },
+    {
+      "label": "OS/7",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q56281870",
+      "sl": 1
+    },
+    {
+      "label": "tvOS 12",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q56322831",
+      "sl": 1
+    },
+    {
+      "label": "ABC GNU/Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5653495",
+      "sl": 1
+    },
+    {
+      "label": "Aquamorph",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5701900",
+      "sl": 1
+    },
+    {
+      "label": "Wheels",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5720959",
+      "sl": 1
+    },
+    {
+      "label": "MIUI for POCO",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q57235001",
+      "sl": 1
+    },
+    {
+      "label": "ComFusion",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5778143",
+      "sl": 1
+    },
+    {
+      "label": "GNUStep LiveCD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5872911",
+      "sl": 1
+    },
+    {
+      "label": "ICABIAN",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5906746",
+      "sl": 1
+    },
+    {
+      "label": "Julex",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5954625",
+      "sl": 1
+    },
+    {
+      "label": "LUC3M",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5961782",
+      "sl": 1
+    },
+    {
+      "label": "IBM 8100 DPCX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5968740",
+      "sl": 1
+    },
+    {
+      "label": "IBM 8100 DPPX",
+      "aliases": [
+        "DPPX"
+      ],
+      "year": 1978,
+      "approx": false,
+      "src": "Q5968743",
+      "sl": 1
+    },
+    {
+      "label": "IBM Academic Operating System",
+      "aliases": [
+        "AOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5968751",
+      "sl": 1
+    },
+    {
+      "label": "IBM System/34, 36 System Support Product",
+      "aliases": [
+        "SSP"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5969041",
+      "sl": 1
+    },
+    {
+      "label": "ILIOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5971767",
+      "sl": 1
+    },
+    {
+      "label": "Mandriva Linux One Gnome",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5991306",
+      "sl": 1
+    },
+    {
+      "label": "Mijitt OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6016004",
+      "sl": 1
+    },
+    {
+      "label": "Inquisitor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6036911",
+      "sl": 1
+    },
+    {
+      "label": "Instant WebKiosk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6038809",
+      "sl": 1
+    },
+    {
+      "label": "RadiOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6096078",
+      "sl": 1
+    },
+    {
+      "label": "SO3",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6116241",
+      "sl": 1
+    },
+    {
+      "label": "TiMOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6146324",
+      "sl": 1
+    },
+    {
+      "label": "Tiflobuntu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6146801",
+      "sl": 1
+    },
+    {
+      "label": "Toro kernel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6149941",
+      "sl": 1
+    },
+    {
+      "label": "TumiX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6153798",
+      "sl": 1
+    },
+    {
+      "label": "Wando linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6166339",
+      "sl": 1
+    },
+    {
+      "label": "Wave OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6166581",
+      "sl": 1
+    },
+    {
+      "label": "Apple CP/M",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q621220",
+      "sl": 1
+    },
+    {
+      "label": "KaeilOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6345939",
+      "sl": 1
+    },
+    {
+      "label": "EVuntu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6425849",
+      "sl": 1
+    },
+    {
+      "label": "LOUD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6459611",
+      "sl": 1
+    },
+    {
+      "label": "Z80-RIO",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q65067192",
+      "sl": 1
+    },
+    {
+      "label": "Lites",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6647805",
+      "sl": 1
+    },
+    {
+      "label": "Livermore Time Sharing System",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6658258",
+      "sl": 1
+    },
+    {
+      "label": "MIMIC Simulator",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6716130",
+      "sl": 1
+    },
+    {
+      "label": "MONECS",
+      "aliases": [],
+      "year": 1974,
+      "approx": false,
+      "src": "Q6717061",
+      "sl": 1
+    },
+    {
+      "label": "MQX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6717408",
+      "sl": 1
+    },
+    {
+      "label": "MTS system architecture",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6718546",
+      "sl": 1
+    },
+    {
+      "label": "vw.os",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q67584473",
+      "sl": 1
+    },
+    {
+      "label": "MicroBSD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6839094",
+      "sl": 1
+    },
+    {
+      "label": "Micro T-Kernel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6839184",
+      "sl": 1
+    },
+    {
+      "label": "Multiple Console Time Sharing System",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6934886",
+      "sl": 1
+    },
+    {
+      "label": "NCOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6953165",
+      "sl": 1
+    },
+    {
+      "label": "NLTSS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6954684",
+      "sl": 1
+    },
+    {
+      "label": "Nitix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7041331",
+      "sl": 1
+    },
+    {
+      "label": "Novell S-Net",
+      "aliases": [],
+      "year": 1983,
+      "approx": false,
+      "src": "Q7064566",
+      "sl": 1
+    },
+    {
+      "label": "OASIS operating system",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7072296",
+      "sl": 1
+    },
+    {
+      "label": "ORVYL and WYLBUR",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q7072951",
+      "sl": 1
+    },
+    {
+      "label": "OS4000",
+      "aliases": [],
+      "year": 1977,
+      "approx": false,
+      "src": "Q7072970",
+      "sl": 1
+    },
+    {
+      "label": "OSIAN",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q7073018",
+      "sl": 1
+    },
+    {
+      "label": "Olivetti X/OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7088007",
+      "sl": 1
+    },
+    {
+      "label": "OpenComRTOS",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q7095758",
+      "sl": 1
+    },
+    {
+      "label": "OpenTag",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q7095893",
+      "sl": 1
+    },
+    {
+      "label": "Oryx/Pecos",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7105322",
+      "sl": 1
+    },
+    {
+      "label": "PTDOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7120961",
+      "sl": 1
+    },
+    {
+      "label": "Panos",
+      "aliases": [],
+      "year": 1984,
+      "approx": false,
+      "src": "Q7131535",
+      "sl": 1
+    },
+    {
+      "label": "tvOS 13",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q71858733",
+      "sl": 1
+    },
+    {
+      "label": "Prex",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7242451",
+      "sl": 1
+    },
+    {
+      "label": "RTMOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7277860",
+      "sl": 1
+    },
+    {
+      "label": "RTXC Quadros",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7277909",
+      "sl": 1
+    },
+    {
+      "label": "Kid operating system",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q736168",
+      "sl": 1
+    },
+    {
+      "label": "Sacix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7396798",
+      "sl": 1
+    },
+    {
+      "label": "SalineOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7404676",
+      "sl": 1
+    },
+    {
+      "label": "Scout",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7438307",
+      "sl": 1
+    },
+    {
+      "label": "SlugOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7542213",
+      "sl": 1
+    },
+    {
+      "label": "SpartaDOS X",
+      "aliases": [
+        "SpartaDOS 4.0"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q7573817",
+      "sl": 1
+    },
+    {
+      "label": "Spri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7580326",
+      "sl": 1
+    },
+    {
+      "label": "Debian GNU/OpenBSD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q76460448",
+      "sl": 1
+    },
+    {
+      "label": "Debian GNU/w32",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q76462571",
+      "sl": 1
+    },
+    {
+      "label": "Debian GNU/FreeDOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q76503712",
+      "sl": 1
+    },
+    {
+      "label": "Debian GNU/Plan9",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q76554138",
+      "sl": 1
+    },
+    {
+      "label": "TSX-32",
+      "aliases": [],
+      "year": 1989,
+      "approx": false,
+      "src": "Q7671762",
+      "sl": 1
+    },
+    {
+      "label": "Tinix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7808296",
+      "sl": 1
+    },
+    {
+      "label": "Transaction Management eXecutive",
+      "aliases": [
+        "TMX"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q7833708",
+      "sl": 1
+    },
+    {
+      "label": "TrueCookPlus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7847311",
+      "sl": 1
+    },
+    {
+      "label": "UNIVAC EXEC I",
+      "aliases": [
+        "EXEC I"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q7865335",
+      "sl": 1
+    },
+    {
+      "label": "UTS",
+      "aliases": [],
+      "year": 1981,
+      "approx": false,
+      "src": "Q7876034",
+      "sl": 1
+    },
+    {
+      "label": "Universal Time-Sharing System",
+      "aliases": [],
+      "year": 1966,
+      "approx": false,
+      "src": "Q7894085",
+      "sl": 1
+    },
+    {
+      "label": "University of Michigan Executive System",
+      "aliases": [
+        "UMES"
+      ],
+      "year": 1958,
+      "approx": false,
+      "src": "Q7895756",
+      "sl": 1
+    },
+    {
+      "label": "FuryBSD",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q79027338",
+      "sl": 1
+    },
+    {
+      "label": "VM-CP",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7907169",
+      "sl": 1
+    },
+    {
+      "label": "VM/386",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7907170",
+      "sl": 1
+    },
+    {
+      "label": "VP/CSS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7907414",
+      "sl": 1
+    },
+    {
+      "label": "VPS/VM",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7907437",
+      "sl": 1
+    },
+    {
+      "label": "VS/9",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q7907539",
+      "sl": 1
+    },
+    {
+      "label": "Versados",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7922612",
+      "sl": 1
+    },
+    {
+      "label": "Verve",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7923009",
+      "sl": 1
+    },
+    {
+      "label": "Whitix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q7996528",
+      "sl": 1
+    },
+    {
+      "label": "Wireless identification and sensing platform",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q8026889",
+      "sl": 1
+    },
+    {
+      "label": "Woof",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q8033733",
+      "sl": 1
+    },
+    {
+      "label": "Xerox Operating System",
+      "aliases": [],
+      "year": 1969,
+      "approx": false,
+      "src": "Q8043904",
+      "sl": 1
+    },
+    {
+      "label": "Zapple Monitor",
+      "aliases": [],
+      "year": 1976,
+      "approx": false,
+      "src": "Q8066486",
+      "sl": 1
+    },
+    {
+      "label": "ΜnOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q8083992",
+      "sl": 1
+    },
+    {
+      "label": "Maemo Leste",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q89531076",
+      "sl": 1
+    },
+    {
+      "label": "GNU/Hurd",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q89580282",
+      "sl": 1
+    },
+    {
+      "label": "LinEspa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9022668",
+      "sl": 1
+    },
+    {
+      "label": "Windows XP N",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9096135",
+      "sl": 1
+    },
+    {
+      "label": "CP/J",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9184132",
+      "sl": 1
+    },
+    {
+      "label": "CPM/R",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9184135",
+      "sl": 1
+    },
+    {
+      "label": "EMOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9249884",
+      "sl": 1
+    },
+    {
+      "label": "EXEC",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9249989",
+      "sl": 1
+    },
+    {
+      "label": "RedBSD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9305040",
+      "sl": 1
+    },
+    {
+      "label": "SOWA",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9332246",
+      "sl": 1
+    },
+    {
+      "label": "UDOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9363991",
+      "sl": 1
+    },
+    {
+      "label": "Ładowacz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9393929",
+      "sl": 1
+    },
+    {
+      "label": "Cromemco DOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q96375688",
+      "sl": 1
+    },
+    {
+      "label": "tvOS 14",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q96621103",
+      "sl": 1
+    },
+    {
+      "label": "ekkoBSD",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q988578",
+      "sl": 1
+    },
+    {
+      "label": "Harmony",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q99485424",
+      "sl": 1
+    },
+    {
+      "label": "McKernel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q103820524",
+      "sl": 0
+    },
+    {
+      "label": "Theseus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q104784109",
+      "sl": 0
+    },
+    {
+      "label": "skiftOS",
+      "aliases": [
+        "skift OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q105069425",
+      "sl": 0
+    },
+    {
+      "label": "OKI UX",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q107924327",
+      "sl": 0
+    },
+    {
+      "label": "Elbrus Linux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q108446635",
+      "sl": 0
+    },
+    {
+      "label": "ITsART",
+      "aliases": [
+        "ITsART Spa"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q109732892",
+      "sl": 0
+    },
+    {
+      "label": "Ubuntu 18.04 LTS",
+      "aliases": [
+        "Bionic Beaver"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q110146494",
+      "sl": 0
+    },
+    {
+      "label": "Ubuntu 18.04.1 LTS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q110234321",
+      "sl": 0
+    },
+    {
+      "label": "Essence",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q110607509",
+      "sl": 0
+    },
+    {
+      "label": "Xous",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q112074918",
+      "sl": 0
+    },
+    {
+      "label": "opuntiaOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q112181360",
+      "sl": 0
+    },
+    {
+      "label": "EmuELEC",
+      "aliases": [
+        "EmuELEC OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q113474159",
+      "sl": 0
+    },
+    {
+      "label": "CoreELEC",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q113474165",
+      "sl": 0
+    },
+    {
+      "label": "SlapOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q113950544",
+      "sl": 0
+    },
+    {
+      "label": "CubiOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114395334",
+      "sl": 0
+    },
+    {
+      "label": "Towns OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114395939",
+      "sl": 0
+    },
+    {
+      "label": "Portfolio",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114474980",
+      "sl": 0
+    },
+    {
+      "label": "JungleOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114476722",
+      "sl": 0
+    },
+    {
+      "label": "CD-RTOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114476907",
+      "sl": 0
+    },
+    {
+      "label": "Analogue OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114539577",
+      "sl": 0
+    },
+    {
+      "label": "Retroid OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114562260",
+      "sl": 0
+    },
+    {
+      "label": "Dreamcast system software",
+      "aliases": [
+        "Dreamcast BIOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q114725907",
+      "sl": 0
+    },
+    {
+      "label": "GPOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114835757",
+      "sl": 0
+    },
+    {
+      "label": "GP32 System Software",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114924789",
+      "sl": 0
+    },
+    {
+      "label": "Uenux",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q114951755",
+      "sl": 0
+    },
+    {
+      "label": "Nintendo IOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q11682781",
+      "sl": 0
+    },
+    {
+      "label": "Dusk OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q117080499",
+      "sl": 0
+    },
+    {
+      "label": "R9",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118512674",
+      "sl": 0
+    },
+    {
+      "label": "Greenbone OS",
+      "aliases": [
+        "GOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q118669989",
+      "sl": 0
+    },
+    {
+      "label": "bullx SCS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123054250",
+      "sl": 0
+    },
+    {
+      "label": "os.bf",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123566308",
+      "sl": 0
+    },
+    {
+      "label": "PlayStation Portal system software",
+      "aliases": [
+        "PSP system software"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q123982348",
+      "sl": 0
+    },
+    {
+      "label": "Contiki-NG",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q125458900",
+      "sl": 0
+    },
+    {
+      "label": "PICO OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q125960754",
+      "sl": 0
+    },
+    {
+      "label": "OS 703",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12638690",
+      "sl": 0
+    },
+    {
+      "label": "Ubuntu 24.04",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q128543567",
+      "sl": 0
+    },
+    {
+      "label": "Sophos Firewall OS",
+      "aliases": [
+        "SFOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q128799473",
+      "sl": 0
+    },
+    {
+      "label": "Robigalia",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q130311839",
+      "sl": 0
+    },
+    {
+      "label": "Snap OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q130685556",
+      "sl": 0
+    },
+    {
+      "label": "Tri-Lab Operating System",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q130724262",
+      "sl": 0
+    },
+    {
+      "label": "Persia OS",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q131376435",
+      "sl": 0
+    },
+    {
+      "label": "SLES15 SP2",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131390028",
+      "sl": 0
+    },
+    {
+      "label": "nOS",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q133517339",
+      "sl": 0
+    },
+    {
+      "label": "MS-DOS 2.0",
+      "aliases": [],
+      "year": 1983,
+      "approx": false,
+      "src": "Q133942894",
+      "sl": 0
+    },
+    {
+      "label": "MineHarmony OS",
+      "aliases": [
+        "MineHarmony"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q136262468",
+      "sl": 0
+    },
+    {
+      "label": "ZRouter",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q138417069",
+      "sl": 0
+    },
+    {
+      "label": "AdiOS",
+      "aliases": [
+        "AdiOS Platform",
+        "AdiOS AI OS",
+        "AdiOS Operating System"
+      ],
+      "year": 2026,
+      "approx": false,
+      "src": "Q139501276",
+      "sl": 0
+    },
+    {
+      "label": "CircusOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q139549245",
+      "sl": 0
+    },
+    {
+      "label": "RunnerOn",
+      "aliases": [],
+      "year": 2026,
+      "approx": false,
+      "src": "Q139800451",
+      "sl": 0
+    },
+    {
+      "label": "openKylin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q140001973",
+      "sl": 0
+    },
+    {
+      "label": "Gentoo GNU/Hurd",
+      "aliases": [
+        "Gentoo Hurd"
+      ],
+      "year": 2026,
+      "approx": false,
+      "src": "Q140206676",
+      "sl": 0
+    },
+    {
+      "label": "GarminOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q141183548",
+      "sl": 0
+    },
+    {
+      "label": "KeshOS",
+      "aliases": [
+        "Kesh OS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q141568302",
+      "sl": 0
+    },
+    {
+      "label": "AstraOS",
+      "aliases": [
+        "Astra OS"
+      ],
+      "year": 2026,
+      "approx": false,
+      "src": "Q142070757",
+      "sl": 0
+    },
+    {
+      "label": "Windows Server 2028",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q142206364",
+      "sl": 0
+    },
+    {
+      "label": "MIDIbox Operating System",
+      "aliases": [
+        "MIOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q21597544",
+      "sl": 0
+    },
+    {
+      "label": "Windows 10 Version 1511",
+      "aliases": [
+        "TH2",
+        "November Update",
+        "Threshold 2",
+        "Windows 10 1511",
+        "Windows 10 TH2",
+        "Windows 10.0.10586"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q22686609",
+      "sl": 0
+    },
+    {
+      "label": "Wang VSOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q22696010",
+      "sl": 0
+    },
+    {
+      "label": "IBM 4680 OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q22704983",
+      "sl": 0
+    },
+    {
+      "label": "Computer System Operating System",
+      "aliases": [
+        "CSOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q22808416",
+      "sl": 0
+    },
+    {
+      "label": "Hitachi VOS",
+      "aliases": [
+        "VOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q24082804",
+      "sl": 0
+    },
+    {
+      "label": "OSIV/MSP",
+      "aliases": [
+        "MSP-EX"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q24082825",
+      "sl": 0
+    },
+    {
+      "label": "Windows 10 Version 1507",
+      "aliases": [
+        "TH1",
+        "Threshold 1",
+        "Windows 10 TH1",
+        "Windows 10.0.10240"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q26740625",
+      "sl": 0
+    },
+    {
+      "label": "S5-DOS/MT",
+      "aliases": [
+        "Siemens S5-DOS/MT"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q28057084",
+      "sl": 0
+    },
+    {
+      "label": "MS-DOS 5 Beta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q28455540",
+      "sl": 0
+    },
+    {
+      "label": "SabineOS",
+      "aliases": [
+        "Doscthbm",
+        "Sabine 1.5",
+        "Sabine 1.7",
+        "Sabine 2.0",
+        "SabineOS 1.0",
+        "SabOS"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q29858629",
+      "sl": 0
+    },
+    {
+      "label": "Cooperation-iws",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2996584",
+      "sl": 0
+    },
+    {
+      "label": "NorthStar DOS",
+      "aliases": [
+        "NS DOS",
+        "NSDOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q30337303",
+      "sl": 0
+    },
+    {
+      "label": "Solaris version 1.x",
+      "aliases": [
+        "Solaris 1.x"
+      ],
+      "year": 1991,
+      "approx": false,
+      "src": "Q30376547",
+      "sl": 0
+    },
+    {
+      "label": "Solaris version 2.0",
+      "aliases": [
+        "Solaris 2.0"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q30376734",
+      "sl": 0
+    },
+    {
+      "label": "Solaris version 7 update 3/99",
+      "aliases": [
+        "Solaris 7 3/99"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q30382917",
+      "sl": 0
+    },
+    {
+      "label": "Solaris version 8 update 6/00",
+      "aliases": [
+        "Solaris 8 6/00"
+      ],
+      "year": 2000,
+      "approx": false,
+      "src": "Q30385868",
+      "sl": 0
+    },
+    {
+      "label": "Solaris version 9",
+      "aliases": [
+        "Solaris 9"
+      ],
+      "year": 2002,
+      "approx": false,
+      "src": "Q30388001",
+      "sl": 0
+    },
+    {
+      "label": "Solaris version 10",
+      "aliases": [
+        "Solaris 10"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q30390761",
+      "sl": 0
+    },
+    {
+      "label": "Solaris version 11 Express 2010.11",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q30391362",
+      "sl": 0
+    },
+    {
+      "label": "Solaris version 11.1",
+      "aliases": [
+        "Solaris 11.1"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q30391372",
+      "sl": 0
+    },
+    {
+      "label": "Solaris version 11.2",
+      "aliases": [
+        "Solaris 11.2"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q30391382",
+      "sl": 0
+    },
+    {
+      "label": "Solaris version 11.3",
+      "aliases": [
+        "Solaris 11.3"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q30391393",
+      "sl": 0
+    },
+    {
+      "label": "EOLE",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3046024",
+      "sl": 0
+    },
+    {
+      "label": "MASTAR",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3272716",
+      "sl": 0
+    },
+    {
+      "label": "Windows 8.1 with Bing",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q36400095",
+      "sl": 0
+    },
+    {
+      "label": "Windows 97",
+      "aliases": [
+        "Windows doksan yedi",
+        "Microsoft Windows '97",
+        "Microsoft Windows 1997",
+        "Microsoft Windows 97",
+        "Win97",
+        "Windows '97",
+        "Windows 1997"
+      ],
+      "year": 1997,
+      "approx": false,
+      "src": "Q4020349",
+      "sl": 0
+    },
+    {
+      "label": "TASiS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4050567",
+      "sl": 0
+    },
+    {
+      "label": "PowerNex",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q40890714",
+      "sl": 0
+    },
+    {
+      "label": "Windows 10 Version 1803",
+      "aliases": [
+        "RS4",
+        "Redstone 4",
+        "Windows 10 RS4"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q41515017",
+      "sl": 0
+    },
+    {
+      "label": "Windows 10 Version 1709",
+      "aliases": [
+        "RS3",
+        "Fall Creators Update",
+        "Redstone 3",
+        "Windows 10.0.16299",
+        "Windows NT 10.0.16299"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q41515094",
+      "sl": 0
+    },
+    {
+      "label": "PiPlay",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q43655373",
+      "sl": 0
+    },
+    {
+      "label": "Kali Linux for Raspberry PI",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q43656065",
+      "sl": 0
+    },
+    {
+      "label": "AlphaMicro Operating System",
+      "aliases": [
+        "AMOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q47168442",
+      "sl": 0
+    },
+    {
+      "label": "BSD Router Project",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4836584",
+      "sl": 0
+    },
+    {
+      "label": "Celerra",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5057823",
+      "sl": 0
+    },
+    {
+      "label": "Windows 7 Home Premium",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q55443535",
+      "sl": 0
+    },
+    {
+      "label": "Windows 7 Ultimate",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q55443542",
+      "sl": 0
+    },
+    {
+      "label": "OS/2 Warp 4",
+      "aliases": [
+        "Warp 4"
+      ],
+      "year": 1996,
+      "approx": false,
+      "src": "Q56560443",
+      "sl": 0
+    },
+    {
+      "label": "PAN-OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q56728812",
+      "sl": 0
+    },
+    {
+      "label": "FortiOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q56729972",
+      "sl": 0
+    },
+    {
+      "label": "Windows 10 Version 1809",
+      "aliases": [
+        "RS5",
+        "October 2018 Update",
+        "Redstone 5"
+      ],
+      "year": 2018,
+      "approx": false,
+      "src": "Q59617943",
+      "sl": 0
+    },
+    {
+      "label": "PenDOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61997221",
+      "sl": 0
+    },
+    {
+      "label": "Playdate OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q64830438",
+      "sl": 0
+    },
+    {
+      "label": "Time Warp Operating System",
+      "aliases": [
+        "TWOS"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q64969613",
+      "sl": 0
+    },
+    {
+      "label": "Mcube Kernel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q66124556",
+      "sl": 0
+    },
+    {
+      "label": "Windows 10 Version 1903",
+      "aliases": [
+        "May 2019 Update",
+        "Version 1903"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q66287877",
+      "sl": 0
+    },
+    {
+      "label": "Shrine",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q66711881",
+      "sl": 0
+    },
+    {
+      "label": "Erythros",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q66809454",
+      "sl": 0
+    },
+    {
+      "label": "Mezzano",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q66809460",
+      "sl": 0
+    },
+    {
+      "label": "Minoca OS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q66819346",
+      "sl": 0
+    },
+    {
+      "label": "Akaros",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q66819368",
+      "sl": 0
+    },
+    {
+      "label": "MIDAS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6715988",
+      "sl": 0
+    },
+    {
+      "label": "Windows 10 Version 1909",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q67995935",
+      "sl": 0
+    },
+    {
+      "label": "MagicSix",
+      "aliases": [
+        "Magic 6"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q72429796",
+      "sl": 0
+    },
+    {
+      "label": "Lilith",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q79435553",
+      "sl": 0
+    },
+    {
+      "label": "MirageOS",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q88879487",
+      "sl": 0
+    },
+    {
+      "label": "webOS Open Source Edition",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q89596288",
+      "sl": 0
+    },
+    {
+      "label": "Yurix",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9097307",
+      "sl": 0
+    },
+    {
+      "label": "MS-DOS 4.0",
+      "aliases": [],
+      "year": 1988,
+      "approx": false,
+      "src": "Q97870394",
+      "sl": 0
+    },
+    {
+      "label": "Svarog386",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q98545376",
+      "sl": 0
+    }
+  ]
+}

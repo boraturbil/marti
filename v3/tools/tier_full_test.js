@@ -3,7 +3,7 @@ var fs = require('fs'), path = require('path');
 var V3 = path.join(__dirname, '..');
 global.window = global; global.localStorage = { getItem: function () { return null; }, setItem: function () {} };
 ['config.js', 'bus.js', 'store.js', 'daily.js', 'matcher.js', 'engine.js'].forEach(function (f) { require(path.join(V3, f)); });
-['q_demo.js', 'q_demo2.js'].forEach(function (f) { require(path.join(V3, 'data', f)); });
+['q_demo.js', 'q_demo2.js', 'q_new100.js'].forEach(function (f) { require(path.join(V3, 'data', f)); });
 fs.readdirSync(path.join(V3, 'data', 'pool')).forEach(function (f) { if (/\.js$/.test(f)) require(path.join(V3, 'data', 'pool', f)); });
 fs.readdirSync(path.join(V3, 'data', 'share')).forEach(function (f) { if (/\.js$/.test(f)) try { require(path.join(V3, 'data', 'share', f)); } catch (e) {} });
 var P = global.PUSULLA, E = P.engine;

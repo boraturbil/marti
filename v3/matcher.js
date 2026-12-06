@@ -1,7 +1,7 @@
 (function (root) {
   'use strict';
 
-  var TR_FOLD_MAP = {
+  var SPECIAL_FOLD_MAP = {
     'ç': 'c',
     'ğ': 'g',
     'ı': 'i',
@@ -10,7 +10,14 @@
     'ü': 'u',
     'â': 'a',
     'î': 'i',
-    'û': 'u'
+    'û': 'u',
+    'ø': 'o',
+    'ł': 'l',
+    'đ': 'd',
+    'ð': 'd',
+    'ß': 'ss',
+    'æ': 'ae',
+    'œ': 'oe'
   };
 
   var GENERIC_WORDS = [
@@ -197,9 +204,14 @@
   }
 
   function fold(normalizedStr) {
-    return String(normalizedStr || '').replace(/[çğıöşüâîû]/g, function (ch) {
-      return TR_FOLD_MAP[ch] || ch;
-    });
+    var s = String(normalizedStr || '');
+    if (!/[^\x00-\x7f]/.test(s)) return s;
+    return s
+      .replace(/[çğıöşüâîûøłđðßæœ]/g, function (ch) {
+        return SPECIAL_FOLD_MAP[ch] || ch;
+      })
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '');
   }
 
   function normFold(input) {

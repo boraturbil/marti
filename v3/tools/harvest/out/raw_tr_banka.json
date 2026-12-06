@@ -1,0 +1,1366 @@
+{
+ "pool": "tr_banka",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Citibank",
+   "aliases": [
+    "Citi"
+   ],
+   "year": 1812,
+   "approx": true,
+   "src": "Q857063",
+   "sl": 47
+  },
+  {
+   "label": "Türkiye Cumhuriyet Merkez Bankası",
+   "aliases": [
+    "Merkez Bankası",
+    "T.C. Merkez Bankası",
+    "T.C.M.B.",
+    "TC Merkez Bankası",
+    "TCMB",
+    "Türkiye Merkez Bankası"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q580829",
+   "sl": 29
+  },
+  {
+   "label": "Osmanlı Bankası",
+   "aliases": [
+    "Bank-ı Osmanî-i Şahane",
+    "Ottoman Bank"
+   ],
+   "year": 1856,
+   "approx": false,
+   "src": "Q2041453",
+   "sl": 24
+  },
+  {
+   "label": "Türkiye Cumhuriyeti Ziraat Bankası",
+   "aliases": [
+    "T.C Ziraat Bankası",
+    "TC Ziraat Bank",
+    "TC Ziraat Bankası",
+    "TC Zirat Bankası",
+    "Ziraat Bank",
+    "Ziraat Banka",
+    "Ziraatbank",
+    "Zirat bankası"
+   ],
+   "year": 1863,
+   "approx": false,
+   "src": "Q696003",
+   "sl": 21
+  },
+  {
+   "label": "Türkiye İş Bankası",
+   "aliases": [
+    "İş Bankası",
+    "İşbank"
+   ],
+   "year": 1924,
+   "approx": false,
+   "src": "Q909613",
+   "sl": 19
+  },
+  {
+   "label": "Türkiye Halk Bankası",
+   "aliases": [
+    "Halkbank",
+    "Halk bankası"
+   ],
+   "year": 1933,
+   "approx": false,
+   "src": "Q5642504",
+   "sl": 15
+  },
+  {
+   "label": "Türkiye Vakıflar Bankası",
+   "aliases": [
+    "Vakıfbank",
+    "Vakıflar Bankası"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "Q1148521",
+   "sl": 14
+  },
+  {
+   "label": "İş Kuleleri",
+   "aliases": [
+    "İş Bankası Kuleleri",
+    "İşbank Kulesi 1",
+    "Isbank Tower 1"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q344564",
+   "sl": 14
+  },
+  {
+   "label": "Ziraat Bankası Erkek Voleybol Takımı",
+   "aliases": [
+    "Ziraat Bankası Ankara"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q3025188",
+   "sl": 13
+  },
+  {
+   "label": "Garanti BBVA",
+   "aliases": [
+    "Garanti",
+    "Garanti Bank",
+    "Garanti Bankası",
+    "Garanti Bankası T.A.Ş",
+    "Garanti Mortgage",
+    "T. Garanti Bankası"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q322962",
+   "sl": 12
+  },
+  {
+   "label": "Halkbank Spor Kulübü Erkek Voleybol Takımı",
+   "aliases": [
+    "Halkbank",
+    "Halkbank Ankara"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q16562645",
+   "sl": 12
+  },
+  {
+   "label": "Denizbank",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "Q1115064",
+   "sl": 11
+  },
+  {
+   "label": "Akbank",
+   "aliases": [
+    "Akbank T.A.Ş"
+   ],
+   "year": 1948,
+   "approx": false,
+   "src": "Q416624",
+   "sl": 11
+  },
+  {
+   "label": "Yapı ve Kredi Bankası A.Ş.",
+   "aliases": [
+    "Yapı Kredi",
+    "Yapı Kredi Bankası",
+    "ykb"
+   ],
+   "year": 1944,
+   "approx": false,
+   "src": "Q8049138",
+   "sl": 10
+  },
+  {
+   "label": "QNB",
+   "aliases": [
+    "Finans Bank",
+    "Finansbank",
+    "QNB Bank",
+    "QNB Finansbank",
+    "QNB Türkiye"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q1416237",
+   "sl": 7
+  },
+  {
+   "label": "HSBC",
+   "aliases": [
+    "HSBC Bank",
+    "HSBC Turkey"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1565906",
+   "sl": 7
+  },
+  {
+   "label": "Şekerbank",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q6088369",
+   "sl": 7
+  },
+  {
+   "label": "Türk Ekonomi Bankası",
+   "aliases": [
+    "TEB"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "Q7862447",
+   "sl": 7
+  },
+  {
+   "label": "Alternatif Bank",
+   "aliases": [
+    "ABank",
+    "Alternatifbank"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q4736403",
+   "sl": 6
+  },
+  {
+   "label": "Tekstilbank",
+   "aliases": [
+    "ICBC Turkey Bank"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q6068974",
+   "sl": 6
+  },
+  {
+   "label": "Deutsche Orientbank",
+   "aliases": [],
+   "year": 1906,
+   "approx": false,
+   "src": "Q1112802",
+   "sl": 6
+  },
+  {
+   "label": "Albaraka Türk Katılım Bankası",
+   "aliases": [
+    "Albaraka",
+    "Albaraka türk"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q4709417",
+   "sl": 5
+  },
+  {
+   "label": "Bank Asya",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q4855899",
+   "sl": 5
+  },
+  {
+   "label": "Fibabanka",
+   "aliases": [
+    "Fiba banka"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q5446343",
+   "sl": 5
+  },
+  {
+   "label": "İlbank",
+   "aliases": [
+    "İller Bankası"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q6099045",
+   "sl": 5
+  },
+  {
+   "label": "Burgan Bank",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q4120212",
+   "sl": 5
+  },
+  {
+   "label": "Demirbank",
+   "aliases": [
+    "Demir Bank"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q4817574",
+   "sl": 5
+  },
+  {
+   "label": "Türkiye İş Bankası Müzesi",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q6053818",
+   "sl": 5
+  },
+  {
+   "label": "Halkbank Kadın Voleybol",
+   "aliases": [
+    "Halkbank",
+    "Halkbank Ankara"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q14865095",
+   "sl": 5
+  },
+  {
+   "label": "Türkiye İş Bankası İktisadi Bağımsızlık Müzesi",
+   "aliases": [
+    "İktisadi Bağımsızlık Müzesi"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q63485357",
+   "sl": 5
+  },
+  {
+   "label": "ING",
+   "aliases": [
+    "ING Bank",
+    "ING Bank Türkiye",
+    "ING Türkiye",
+    "Oyak Bank",
+    "Oyakbank"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q12811293",
+   "sl": 4
+  },
+  {
+   "label": "Dünya Katılım",
+   "aliases": [
+    "Dünya Katılım Bankası"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q4678329",
+   "sl": 4
+  },
+  {
+   "label": "Birleşik Fon Bankası",
+   "aliases": [
+    "BFB",
+    "Fon bankası"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q4916554",
+   "sl": 4
+  },
+  {
+   "label": "Türkiye Emlak Katılım Bankası",
+   "aliases": [
+    "Emlak Bankası",
+    "Emlak Katılım Bankası",
+    "Emlak participation bank"
+   ],
+   "year": 1988,
+   "approx": true,
+   "src": "Q6049738",
+   "sl": 4
+  },
+  {
+   "label": "Türk Ticaret Bankası",
+   "aliases": [
+    "TTB",
+    "Adapazarı Ticaret Müzesi",
+    "Türkbank"
+   ],
+   "year": 1913,
+   "approx": false,
+   "src": "Q6069493",
+   "sl": 4
+  },
+  {
+   "label": "Pamukbank",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q6085129",
+   "sl": 4
+  },
+  {
+   "label": "Anadolubank",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q4750773",
+   "sl": 4
+  },
+  {
+   "label": "İktisat Bankası",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "Q6020252",
+   "sl": 4
+  },
+  {
+   "label": "Ziraat Katılım",
+   "aliases": [
+    "Ziraat Katılım Bankası"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20476458",
+   "sl": 4
+  },
+  {
+   "label": "Türkbank skandalı",
+   "aliases": [
+    "Türkbank scandal"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q18639830",
+   "sl": 4
+  },
+  {
+   "label": "Atatürklü İş Bankası reklamı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q579840",
+   "sl": 4
+  },
+  {
+   "label": "Karaköy Palas",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "Q21278766",
+   "sl": 4
+  },
+  {
+   "label": "Selanik Bankası",
+   "aliases": [
+    "Banque de Salonique"
+   ],
+   "year": 1886,
+   "approx": false,
+   "src": "Q107564667",
+   "sl": 3
+  },
+  {
+   "label": "Etibank",
+   "aliases": [
+    "Eti Mine Works"
+   ],
+   "year": 1935,
+   "approx": false,
+   "src": "Q5404525",
+   "sl": 3
+  },
+  {
+   "label": "Tütünbank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6030478",
+   "sl": 3
+  },
+  {
+   "label": "Kuveyt Türk Katılım Bankası A.Ş.",
+   "aliases": [
+    "Kuveyt Türk",
+    "Kuveyt Turk Katılım",
+    "KuveytTürk"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q6036058",
+   "sl": 3
+  },
+  {
+   "label": "Türkiye Öğretmenler Bankası",
+   "aliases": [
+    "Töbank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6036180",
+   "sl": 3
+  },
+  {
+   "label": "İnterbank",
+   "aliases": [],
+   "year": 1888,
+   "approx": false,
+   "src": "Q6101546",
+   "sl": 3
+  },
+  {
+   "label": "Turkish Bank",
+   "aliases": [],
+   "year": 1901,
+   "approx": false,
+   "src": "Q7855238",
+   "sl": 3
+  },
+  {
+   "label": "Türkiye Sınai Kalkınma Bankası",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q85975817",
+   "sl": 3
+  },
+  {
+   "label": "İstanbul Bankası",
+   "aliases": [
+    "İstanbul Bank"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q31193170",
+   "sl": 3
+  },
+  {
+   "label": "Türkiye Kalkınma Bankası",
+   "aliases": [
+    "Turkey Development Bank"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q61073759",
+   "sl": 3
+  },
+  {
+   "label": "Tarişbank",
+   "aliases": [
+    "Milli Aydın Bank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31188870",
+   "sl": 3
+  },
+  {
+   "label": "T.C. Ziraat Bankası Karaköy Binası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q118581339",
+   "sl": 2
+  },
+  {
+   "label": "Efesbank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188861",
+   "sl": 2
+  },
+  {
+   "label": "Vakıf Katılım",
+   "aliases": [
+    "Vakıf Katılım Bankası"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q31188912",
+   "sl": 2
+  },
+  {
+   "label": "Enpara",
+   "aliases": [
+    "Enpara.com",
+    "Enpara Bank"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q31189787",
+   "sl": 2
+  },
+  {
+   "label": "Nurol Yatırım Bankası",
+   "aliases": [
+    "Nurol Bank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q48791072",
+   "sl": 2
+  },
+  {
+   "label": "Odeabank",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q6036742",
+   "sl": 2
+  },
+  {
+   "label": "Takasbank",
+   "aliases": [
+    "Takas bank"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q6043697",
+   "sl": 2
+  },
+  {
+   "label": "Türkiye Finans",
+   "aliases": [
+    "Finans Katılım"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q6073140",
+   "sl": 2
+  },
+  {
+   "label": "Koçbank",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q6435460",
+   "sl": 2
+  },
+  {
+   "label": "Anadolu Bankası",
+   "aliases": [
+    "Anadolu Bank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6027899",
+   "sl": 2
+  },
+  {
+   "label": "Egebank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12809343",
+   "sl": 2
+  },
+  {
+   "label": "Raybank",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q31188900",
+   "sl": 2
+  },
+  {
+   "label": "Esbank",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "Q5396777",
+   "sl": 2
+  },
+  {
+   "label": "Türkiye Millî Bankası",
+   "aliases": [],
+   "year": 1909,
+   "approx": false,
+   "src": "Q48965152",
+   "sl": 2
+  },
+  {
+   "label": "Ziraat Bankası Müzesi",
+   "aliases": [
+    "Ziraat Bank Museum"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q6062588",
+   "sl": 2
+  },
+  {
+   "label": "Türkiye İş Bankası Resim Heykel Müzesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q123249842",
+   "sl": 2
+  },
+  {
+   "label": "HSBC",
+   "aliases": [
+    "HSBC Bank",
+    "HSBC Türkiye",
+    "HSBC Turkey"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q12060584",
+   "sl": 1
+  },
+  {
+   "label": "Turkland Bank",
+   "aliases": [
+    "T-Bank",
+    "Turk land bank"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q20471547",
+   "sl": 1
+  },
+  {
+   "label": "Denizcilik Bankası",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "Q20474542",
+   "sl": 1
+  },
+  {
+   "label": "Türkiye Sınai Kalkınma Bankası",
+   "aliases": [
+    "TSKB",
+    "Sınai Yatırım Bankası"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q28465260",
+   "sl": 1
+  },
+  {
+   "label": "Marmara Bankası",
+   "aliases": [
+    "Netbank",
+    "Marmarabank",
+    "Marmara Bank"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q31188871",
+   "sl": 1
+  },
+  {
+   "label": "Niğde Bankası",
+   "aliases": [
+    "Niğde Bank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31188891",
+   "sl": 1
+  },
+  {
+   "label": "Türkiye Bağcılar Bankası",
+   "aliases": [
+    "Turkey Bağcılar Bank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31188905",
+   "sl": 1
+  },
+  {
+   "label": "Arap Türk Bankası",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q4784177",
+   "sl": 1
+  },
+  {
+   "label": "Kentbank",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q6037435",
+   "sl": 1
+  },
+  {
+   "label": "Türk Eximbank",
+   "aliases": [
+    "Eximbank"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q6067290",
+   "sl": 1
+  },
+  {
+   "label": "Tekstilbank",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q118792119",
+   "sl": 1
+  },
+  {
+   "label": "Emlak ve Eytam Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6045650",
+   "sl": 1
+  },
+  {
+   "label": "Aktif Bank",
+   "aliases": [
+    "Aktif Yatırım Bankası",
+    "AktifBank"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q18712731",
+   "sl": 1
+  },
+  {
+   "label": "EGS Bank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6041349",
+   "sl": 1
+  },
+  {
+   "label": "Bank Ekspres",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12808741",
+   "sl": 1
+  },
+  {
+   "label": "Bankpozitif",
+   "aliases": [
+    "Bank pozitif"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q20471726",
+   "sl": 1
+  },
+  {
+   "label": "Konya Milli İktisat Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188849",
+   "sl": 1
+  },
+  {
+   "label": "Birleşik Türk Körfez Bankası",
+   "aliases": [
+    "Körfezbank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31188855",
+   "sl": 1
+  },
+  {
+   "label": "İstanbul Emniyet Sandığı",
+   "aliases": [
+    "İstanbul Safety Box"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31188859",
+   "sl": 1
+  },
+  {
+   "label": "Kıbrıs Kredi Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188867",
+   "sl": 1
+  },
+  {
+   "label": "Lüleburgaz Birlik Ticaret Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188868",
+   "sl": 1
+  },
+  {
+   "label": "Maden Kredi Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188869",
+   "sl": 1
+  },
+  {
+   "label": "Türkiye Kredi Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188874",
+   "sl": 1
+  },
+  {
+   "label": "GSD Yatırım Bankası",
+   "aliases": [
+    "GSD Bank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q85970640",
+   "sl": 1
+  },
+  {
+   "label": "Habib Bank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q85971108",
+   "sl": 1
+  },
+  {
+   "label": "Diler Yatırım Bankası",
+   "aliases": [
+    "Dilerbank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q85969791",
+   "sl": 1
+  },
+  {
+   "label": "Standard Chartered Yatırım Bankası Türk",
+   "aliases": [
+    "Standard Chartered Türkiye"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q85975045",
+   "sl": 1
+  },
+  {
+   "label": "D Yatırım Bankası",
+   "aliases": [
+    "Doğan Investment Bank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q118956108",
+   "sl": 1
+  },
+  {
+   "label": "Golden Global Bank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q118957234",
+   "sl": 1
+  },
+  {
+   "label": "İstanbul Esnaf Bankası T.A.Ş",
+   "aliases": [
+    "İstanbul Esnaf Bankası",
+    "İstanbul Artisan Bank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6009716",
+   "sl": 1
+  },
+  {
+   "label": "Yaşarbank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6053381",
+   "sl": 1
+  },
+  {
+   "label": "Bayındırbank",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q6035370",
+   "sl": 1
+  },
+  {
+   "label": "Yurtbank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6046756",
+   "sl": 1
+  },
+  {
+   "label": "Bank Kapital",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6050015",
+   "sl": 1
+  },
+  {
+   "label": "Ulusal Bank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6042280",
+   "sl": 1
+  },
+  {
+   "label": "Dışbank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6046229",
+   "sl": 1
+  },
+  {
+   "label": "İhlas Finans",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6025138",
+   "sl": 1
+  },
+  {
+   "label": "İstanbul Bankası",
+   "aliases": [
+    "İstanbul Bank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31193167",
+   "sl": 1
+  },
+  {
+   "label": "Adapazarı Emniyet Bankası",
+   "aliases": [
+    "Adapazarı Safety Bank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31188851",
+   "sl": 1
+  },
+  {
+   "label": "Akseki Ticaret Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188854",
+   "sl": 1
+  },
+  {
+   "label": "Akşehir Bankası",
+   "aliases": [
+    "Akşehir Bank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31188853",
+   "sl": 1
+  },
+  {
+   "label": "Ankara Halk Sandığı",
+   "aliases": [
+    "Ankara Public Chest"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31188852",
+   "sl": 1
+  },
+  {
+   "label": "Atlas Yatırım Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188857",
+   "sl": 1
+  },
+  {
+   "label": "Birleşik Yatırım Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188856",
+   "sl": 1
+  },
+  {
+   "label": "Bor Zürra ve Tüccar Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188860",
+   "sl": 1
+  },
+  {
+   "label": "Doğubank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31193169",
+   "sl": 1
+  },
+  {
+   "label": "Esnaf Kredi Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188858",
+   "sl": 1
+  },
+  {
+   "label": "İstanbul Halk Sandığı",
+   "aliases": [
+    "İstanbul Public Chest"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31188863",
+   "sl": 1
+  },
+  {
+   "label": "İşçi Kredi Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188864",
+   "sl": 1
+  },
+  {
+   "label": "İzmir Halk Sandığı",
+   "aliases": [
+    "İzmir Public Chest"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31188865",
+   "sl": 1
+  },
+  {
+   "label": "TYT Bank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188873",
+   "sl": 1
+  },
+  {
+   "label": "Impexbank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188882",
+   "sl": 1
+  },
+  {
+   "label": "Türkiye Cumhuriyeti Turizm Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188884",
+   "sl": 1
+  },
+  {
+   "label": "Tutum Bankası",
+   "aliases": [
+    "Tutum Bank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31188906",
+   "sl": 1
+  },
+  {
+   "label": "Türkiye İmar Bankası T.A.Ş",
+   "aliases": [
+    "Türkiye İmar Bankası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6102227",
+   "sl": 1
+  },
+  {
+   "label": "Kaynak Kullanımı Destekleme Fonu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6013438",
+   "sl": 1
+  },
+  {
+   "label": "Türkiye Emlak Kredi Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6049835",
+   "sl": 1
+  },
+  {
+   "label": "Toprakbank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6033681",
+   "sl": 1
+  },
+  {
+   "label": "Halkbank SK Erkek Plaj Voleybol Takımı",
+   "aliases": [
+    "Halkbank"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q20471305",
+   "sl": 1
+  },
+  {
+   "label": "Türkiye İş Bankası Kültür Yayınları",
+   "aliases": [
+    "İş Bankası Yayınları"
+   ],
+   "year": 1956,
+   "approx": false,
+   "src": "Q25477689",
+   "sl": 1
+  },
+  {
+   "label": "Türkiye Sanayi ve Maadin Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188844",
+   "sl": 1
+  },
+  {
+   "label": "Türkiye Sanayi Kredi Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188848",
+   "sl": 1
+  },
+  {
+   "label": "Türkiye Turizm Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188875",
+   "sl": 1
+  },
+  {
+   "label": "Türkiye Maden Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188876",
+   "sl": 1
+  },
+  {
+   "label": "Okan Yatırım Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188893",
+   "sl": 1
+  },
+  {
+   "label": "Ortadoğu İktisat Bankası",
+   "aliases": [
+    "Ortadoğu İktisat Bank"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31188896",
+   "sl": 1
+  },
+  {
+   "label": "Park Yatırım Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188897",
+   "sl": 1
+  },
+  {
+   "label": "Türkiye Birleşik Tasarruf ve Kredi Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188908",
+   "sl": 1
+  },
+  {
+   "label": "Türkiye Eski Muharipler Bankası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188909",
+   "sl": 1
+  },
+  {
+   "label": "Memleket Sandıkları",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31192564",
+   "sl": 1
+  },
+  {
+   "label": "Ziraat Sahnesi",
+   "aliases": [
+    "Ziraat Stage"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q61073534",
+   "sl": 1
+  },
+  {
+   "label": "Ziraat Bankası",
+   "aliases": [
+    "Ziraat Bankası S.C."
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q97219543",
+   "sl": 1
+  },
+  {
+   "label": "Ziraat Bankası Genel Müdürlük Binası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6064434",
+   "sl": 1
+  },
+  {
+   "label": "Türkiye Cumhuriyet Merkez Bankası Beklenti Anketi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q118929254",
+   "sl": 1
+  },
+  {
+   "label": "Gazi Mustafa Kemal Çiftçiler Arasında",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "Q138052787",
+   "sl": 1
+  }
+ ]
+}

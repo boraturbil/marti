@@ -1,0 +1,2964 @@
+{
+ "pool": "futbolcu",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Lionel Messi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q615",
+   "sl": 228
+  },
+  {
+   "label": "Cristiano Ronaldo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11571",
+   "sl": 215
+  },
+  {
+   "label": "Albert Camus",
+   "aliases": [
+    "Camus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34670",
+   "sl": 205
+  },
+  {
+   "label": "Niels Bohr",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7085",
+   "sl": 187
+  },
+  {
+   "label": "Pele",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12897",
+   "sl": 185
+  },
+  {
+   "label": "Diego Maradona",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17515",
+   "sl": 176
+  },
+  {
+   "label": "Neymar",
+   "aliases": [
+    "Neymar Jr."
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q142794",
+   "sl": 160
+  },
+  {
+   "label": "Zinedine Zidane",
+   "aliases": [
+    "Zinedine Yazid Zidane",
+    "Zizou"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1835",
+   "sl": 147
+  },
+  {
+   "label": "Sean Connery",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4573",
+   "sl": 146
+  },
+  {
+   "label": "David Beckham",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q10520",
+   "sl": 140
+  },
+  {
+   "label": "Kylian Mbappé",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21621995",
+   "sl": 134
+  },
+  {
+   "label": "Johan Cruyff",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17163",
+   "sl": 128
+  },
+  {
+   "label": "Francesco Totti",
+   "aliases": [
+    "Il Bimbo d'Oro",
+    "Il Capitano",
+    "Pupone",
+    "Totti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20110",
+   "sl": 126
+  },
+  {
+   "label": "Ronaldo",
+   "aliases": [
+    "Ronaldo Nazário"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q529207",
+   "sl": 125
+  },
+  {
+   "label": "Zlatan Ibrahimović",
+   "aliases": [
+    "Ibra"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q46896",
+   "sl": 120
+  },
+  {
+   "label": "Viktor Orbán",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q57641",
+   "sl": 117
+  },
+  {
+   "label": "Franz Beckenbauer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4457",
+   "sl": 116
+  },
+  {
+   "label": "Ronaldinho",
+   "aliases": [
+    "Ronaldinho Gaucho",
+    "Ronaldinho Gaúcho",
+    "Ronaldinyo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39444",
+   "sl": 115
+  },
+  {
+   "label": "Gianluigi Buffon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q68060",
+   "sl": 114
+  },
+  {
+   "label": "Alex Ferguson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q44980",
+   "sl": 114
+  },
+  {
+   "label": "Luka Modrić",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q483837",
+   "sl": 113
+  },
+  {
+   "label": "Luis Suárez",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q26517",
+   "sl": 113
+  },
+  {
+   "label": "José Mourinho",
+   "aliases": [
+    "Jose Mourinho",
+    "The Special One",
+    "Mou",
+    "Mourinho"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q79983",
+   "sl": 112
+  },
+  {
+   "label": "Karim Benzema",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1912",
+   "sl": 108
+  },
+  {
+   "label": "Mesut Özil",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q83488",
+   "sl": 107
+  },
+  {
+   "label": "Muhammed Salah",
+   "aliases": [
+    "Mohamed Salah"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1354960",
+   "sl": 106
+  },
+  {
+   "label": "Robert Lewandowski",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q151269",
+   "sl": 106
+  },
+  {
+   "label": "Elie Wiesel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q18391",
+   "sl": 106
+  },
+  {
+   "label": "Andrés Iniesta",
+   "aliases": [
+    "Iniesta",
+    "Andres Iniesta",
+    "Andrés Iniesta Luján"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43729",
+   "sl": 105
+  },
+  {
+   "label": "Frank Lampard",
+   "aliases": [
+    "Frank James Lampard"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q41533",
+   "sl": 104
+  },
+  {
+   "label": "Michel Platini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4261",
+   "sl": 104
+  },
+  {
+   "label": "Thierry Henry",
+   "aliases": [
+    "Thierry Daniel Henry"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q45901",
+   "sl": 104
+  },
+  {
+   "label": "Lamine Yamal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q113704154",
+   "sl": 102
+  },
+  {
+   "label": "Wayne Rooney",
+   "aliases": [
+    "Wayne Mark Rooney"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q266613",
+   "sl": 101
+  },
+  {
+   "label": "Miroslav Klose",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q80471",
+   "sl": 101
+  },
+  {
+   "label": "Iker Casillas",
+   "aliases": [
+    "Iker Casillas Fernández"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q11584",
+   "sl": 101
+  },
+  {
+   "label": "Antoine Griezmann",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q455462",
+   "sl": 100
+  },
+  {
+   "label": "Kaka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q531814",
+   "sl": 100
+  },
+  {
+   "label": "Manuel Neuer",
+   "aliases": [
+    "Manuel Peter Neuer"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q107365",
+   "sl": 99
+  },
+  {
+   "label": "Erling Haaland",
+   "aliases": [
+    "Haaland",
+    "Erling Braut Haaland",
+    "Erling Braut Håland",
+    "Erling Håland"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q28967995",
+   "sl": 99
+  },
+  {
+   "label": "Harry Kane",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q969725",
+   "sl": 98
+  },
+  {
+   "label": "Robin van Persie",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2339",
+   "sl": 98
+  },
+  {
+   "label": "Jason Statham",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q169963",
+   "sl": 97
+  },
+  {
+   "label": "Steven Gerrard",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q459830",
+   "sl": 97
+  },
+  {
+   "label": "Xavi",
+   "aliases": [
+    "Xavier Hernández Creus",
+    "Xavi Hernández"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q17500",
+   "sl": 96
+  },
+  {
+   "label": "Eusébio",
+   "aliases": [
+    "Eusebio"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q162043",
+   "sl": 95
+  },
+  {
+   "label": "Josep Guardiola",
+   "aliases": [
+    "Pep Guardiola"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q164038",
+   "sl": 95
+  },
+  {
+   "label": "George Weah",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q173139",
+   "sl": 94
+  },
+  {
+   "label": "Gareth Bale",
+   "aliases": [
+    "Gareth Frank Bale"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q184586",
+   "sl": 94
+  },
+  {
+   "label": "Kevin De Bruyne",
+   "aliases": [
+    "De Bruyne"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q357984",
+   "sl": 94
+  },
+  {
+   "label": "Ferenc Puskás",
+   "aliases": [
+    "Ferenc Puskas",
+    "Puskas",
+    "Ferenc Purczeld",
+    "Ferenc puscas",
+    "Ferenc Puskas Biro",
+    "Puskas Ferenc",
+    "Puskás Ferenc",
+    "Puskás Öcsi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q482931",
+   "sl": 94
+  },
+  {
+   "label": "Thomas Müller",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q43666",
+   "sl": 94
+  },
+  {
+   "label": "Paul Pogba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q129027",
+   "sl": 93
+  },
+  {
+   "label": "Eden Hazard",
+   "aliases": [
+    "Eden Michael Hazard"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q214204",
+   "sl": 93
+  },
+  {
+   "label": "Arjen Robben",
+   "aliases": [
+    "Robben"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43913",
+   "sl": 93
+  },
+  {
+   "label": "Mario Balotelli",
+   "aliases": [
+    "Mario Barwuah Balotelli"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q129700",
+   "sl": 92
+  },
+  {
+   "label": "Sadio Mané",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q209942",
+   "sl": 92
+  },
+  {
+   "label": "Fernando Torres",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q42731",
+   "sl": 92
+  },
+  {
+   "label": "Didier Drogba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q48892",
+   "sl": 92
+  },
+  {
+   "label": "Samuel Eto'o",
+   "aliases": [
+    "Eto'o",
+    "Samuel Etoo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1255625",
+   "sl": 91
+  },
+  {
+   "label": "James Rodríguez",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q368441",
+   "sl": 91
+  },
+  {
+   "label": "Roberto Baggio",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q67964",
+   "sl": 91
+  },
+  {
+   "label": "Gerard Piqué",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17507",
+   "sl": 91
+  },
+  {
+   "label": "Gerd Müller",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q43744",
+   "sl": 91
+  },
+  {
+   "label": "Sergio Agüero",
+   "aliases": [
+    "Kun Agüero"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q119562",
+   "sl": 90
+  },
+  {
+   "label": "Lukas Podolski",
+   "aliases": [
+    "Lukas Josef Podolski",
+    "Lukasz Podolski",
+    "Łukasz Podolski"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q134976",
+   "sl": 90
+  },
+  {
+   "label": "Alfredo Di Stéfano",
+   "aliases": [
+    "Alfredo Di Stefano"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q164546",
+   "sl": 90
+  },
+  {
+   "label": "Carlo Ancelotti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q174614",
+   "sl": 90
+  },
+  {
+   "label": "Sergio Ramos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q483309",
+   "sl": 90
+  },
+  {
+   "label": "Javier Milei",
+   "aliases": [
+    "Javier Gerardo Milei"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q52395487",
+   "sl": 90
+  },
+  {
+   "label": "Romelu Lukaku",
+   "aliases": [
+    "Romelu Lukaku Bolingoli"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q313316",
+   "sl": 89
+  },
+  {
+   "label": "Marco van Basten",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q483629",
+   "sl": 89
+  },
+  {
+   "label": "Olivier Giroud",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1911",
+   "sl": 89
+  },
+  {
+   "label": "Franck Ribéry",
+   "aliases": [
+    "Franck Pierre Ribéry"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1918",
+   "sl": 89
+  },
+  {
+   "label": "Gary Lineker",
+   "aliases": [
+    "Gary Winston Lineker"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47778",
+   "sl": 89
+  },
+  {
+   "label": "George Best",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q164521",
+   "sl": 88
+  },
+  {
+   "label": "Lev Yashin",
+   "aliases": [
+    "Lev İvanoviç Yaşin",
+    "Yev Lashin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q167828",
+   "sl": 88
+  },
+  {
+   "label": "Marcus Rashford",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q22951255",
+   "sl": 88
+  },
+  {
+   "label": "Thibaut Courtois",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q73360",
+   "sl": 88
+  },
+  {
+   "label": "Jürgen Klopp",
+   "aliases": [
+    "Jürgen Norbert Klopp",
+    "Kloppo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q83106",
+   "sl": 88
+  },
+  {
+   "label": "Ryan Giggs",
+   "aliases": [
+    "Ryan Joseph Giggs"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q10524",
+   "sl": 88
+  },
+  {
+   "label": "Andriy Şevçenko",
+   "aliases": [
+    "Andri Şevçenko",
+    "Andriy Mikolayoviç Şevçenko",
+    "Andriy Mikolayoviç Shevchenko",
+    "Andriy Mıkolaovıç Shechenko",
+    "Andriy Mıkolaovıç Shevchenko",
+    "Andriy Schevchenko",
+    "Andriy Shevchenco",
+    "Andriy Shevchenko",
+    "Andry Shevchenko"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q41244",
+   "sl": 88
+  },
+  {
+   "label": "Julio Iglesias",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q122003",
+   "sl": 87
+  },
+  {
+   "label": "Xabi Alonso",
+   "aliases": [
+    "Xabier Alonso Alano",
+    "Xabier Alonso Olano"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q208104",
+   "sl": 87
+  },
+  {
+   "label": "Diego Forlán",
+   "aliases": [
+    "Diego Forlán Corazo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q261534",
+   "sl": 87
+  },
+  {
+   "label": "Philipp Lahm",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q43682",
+   "sl": 87
+  },
+  {
+   "label": "Alessandro Del Piero",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q624",
+   "sl": 87
+  },
+  {
+   "label": "Ousmane Dembélé",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20851003",
+   "sl": 86
+  },
+  {
+   "label": "Andrea Pirlo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q43926",
+   "sl": 86
+  },
+  {
+   "label": "Toni Kroos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131234",
+   "sl": 85
+  },
+  {
+   "label": "Edinson Cavani",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q167790",
+   "sl": 85
+  },
+  {
+   "label": "Dani Alves",
+   "aliases": [
+    "Daniel Alves"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q172720",
+   "sl": 85
+  },
+  {
+   "label": "Ahmed bin Billah",
+   "aliases": [
+    "Ahmad ibn Billah"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q179908",
+   "sl": 85
+  },
+  {
+   "label": "Ángel Di María",
+   "aliases": [
+    "Angel Di Maria"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q251683",
+   "sl": 85
+  },
+  {
+   "label": "David Villa",
+   "aliases": [
+    "David Villa Sanchez"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q83006",
+   "sl": 85
+  },
+  {
+   "label": "Cesc Fàbregas",
+   "aliases": [
+    "Cesc Fabregas",
+    "Francesc Fabregas Soler",
+    "Francesc Fàbregas Soler"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q17499",
+   "sl": 85
+  },
+  {
+   "label": "Fabio Cannavaro",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q102027",
+   "sl": 84
+  },
+  {
+   "label": "Joao Grimaldo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q108153171",
+   "sl": 84
+  },
+  {
+   "label": "Hugo Lloris",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1907",
+   "sl": 84
+  },
+  {
+   "label": "Percy Liza",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q107674650",
+   "sl": 83
+  },
+  {
+   "label": "Gianni Infantino",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q124138",
+   "sl": 83
+  },
+  {
+   "label": "Oliver Kahn",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131261",
+   "sl": 83
+  },
+  {
+   "label": "Bobby Charlton",
+   "aliases": [
+    "Robert Charlton",
+    "Sir Bobby Charlton",
+    "Sir Robert Charlton"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q171583",
+   "sl": 83
+  },
+  {
+   "label": "Vinicius Júnior",
+   "aliases": [
+    "Vinícius Júnior"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q28973866",
+   "sl": 83
+  },
+  {
+   "label": "Roberto Carlos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q429039",
+   "sl": 83
+  },
+  {
+   "label": "Raúl González Blanco",
+   "aliases": [
+    "Raul",
+    "Raúl",
+    "Raul Gonzalez",
+    "Raúl Gonzalez",
+    "Raul Gonzalez Blanco",
+    "Raúl Gonzalez Blanco"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q11576",
+   "sl": 83
+  },
+  {
+   "label": "Michael Ballack",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11948",
+   "sl": 83
+  },
+  {
+   "label": "David de Gea",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q150268",
+   "sl": 82
+  },
+  {
+   "label": "Paolo Maldini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q483027",
+   "sl": 82
+  },
+  {
+   "label": "Joachim Löw",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4462",
+   "sl": 82
+  },
+  {
+   "label": "Jude Bellingham",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q66241169",
+   "sl": 81
+  },
+  {
+   "label": "Sergio Busquets",
+   "aliases": [
+    "Sergio Busquets Burgos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q49704",
+   "sl": 81
+  },
+  {
+   "label": "Ivan Rakitić",
+   "aliases": [
+    "Ivan Rakitic"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q115453",
+   "sl": 80
+  },
+  {
+   "label": "Michael Owen",
+   "aliases": [
+    "Michael James Owen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q128829",
+   "sl": 80
+  },
+  {
+   "label": "Paulo Dybala",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q166317",
+   "sl": 80
+  },
+  {
+   "label": "Éric Cantona",
+   "aliases": [
+    "Eric Cantona"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q170328",
+   "sl": 80
+  },
+  {
+   "label": "Romário",
+   "aliases": [
+    "Romario"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q178649",
+   "sl": 80
+  },
+  {
+   "label": "Luís Figo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q483145",
+   "sl": 80
+  },
+  {
+   "label": "Casemiro",
+   "aliases": [
+    "Carlos Henrique Casemiro"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q616664",
+   "sl": 80
+  },
+  {
+   "label": "John Terry",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q83456",
+   "sl": 80
+  },
+  {
+   "label": "Marcelo Vieira",
+   "aliases": [
+    "Marcelo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38136",
+   "sl": 80
+  },
+  {
+   "label": "Jérôme Boateng",
+   "aliases": [
+    "Jerome Boateng"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q151260",
+   "sl": 79
+  },
+  {
+   "label": "Garrincha",
+   "aliases": [
+    "Garinca",
+    "Garincha",
+    "Garrinca"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q180642",
+   "sl": 79
+  },
+  {
+   "label": "Jordi Alba",
+   "aliases": [
+    "Alba España",
+    "Jordi Alba Ramos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q187159",
+   "sl": 79
+  },
+  {
+   "label": "Son Heung-min",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q439722",
+   "sl": 79
+  },
+  {
+   "label": "Rivaldo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q483577",
+   "sl": 79
+  },
+  {
+   "label": "Carles Puyol",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17158",
+   "sl": 79
+  },
+  {
+   "label": "Marco Reus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q152377",
+   "sl": 78
+  },
+  {
+   "label": "Hernán Crespo",
+   "aliases": [
+    "Hernan Crespo",
+    "Hernan Jorge Crespo",
+    "Hernán Jorge Crespo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q160206",
+   "sl": 78
+  },
+  {
+   "label": "Nemanja Vidić",
+   "aliases": [
+    "Nemanja Vidic",
+    "Nemanya Vidiç"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q163564",
+   "sl": 78
+  },
+  {
+   "label": "Edwin van der Sar",
+   "aliases": [
+    "Van Der Sar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q482955",
+   "sl": 78
+  },
+  {
+   "label": "Raphaël Varane",
+   "aliases": [
+    "Raphael Varane"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q489039",
+   "sl": 78
+  },
+  {
+   "label": "Didier Deschamps",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q508711",
+   "sl": 78
+  },
+  {
+   "label": "Riyad Mahrez",
+   "aliases": [
+    "Riyad Karim Mahrez"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8338725",
+   "sl": 78
+  },
+  {
+   "label": "Mario Götze",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q104454",
+   "sl": 77
+  },
+  {
+   "label": "Wesley Sneijder",
+   "aliases": [
+    "Sneijder"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q124086",
+   "sl": 77
+  },
+  {
+   "label": "N'Golo Kanté",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q16665941",
+   "sl": 77
+  },
+  {
+   "label": "Dennis Bergkamp",
+   "aliases": [
+    "Bergkamp"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q185389",
+   "sl": 77
+  },
+  {
+   "label": "Louis van Gaal",
+   "aliases": [
+    "Luis Van Gaal"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q207431",
+   "sl": 77
+  },
+  {
+   "label": "Jordan Henderson",
+   "aliases": [
+    "Jordan Brian Henderson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q273715",
+   "sl": 77
+  },
+  {
+   "label": "Michael Olise",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q62050484",
+   "sl": 77
+  },
+  {
+   "label": "Jürgen Klinsmann",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q57079",
+   "sl": 77
+  },
+  {
+   "label": "Robinho",
+   "aliases": [
+    "Robson de Souza",
+    "Róbson de Souza"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q58441",
+   "sl": 77
+  },
+  {
+   "label": "David Silva",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q161069",
+   "sl": 76
+  },
+  {
+   "label": "Yaya Touré",
+   "aliases": [
+    "Gnegneri Yaya Touré",
+    "Toure Yaya",
+    "Touré Yaya",
+    "Yaya Toure"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q184277",
+   "sl": 76
+  },
+  {
+   "label": "Mario Mandžukić",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q187171",
+   "sl": 76
+  },
+  {
+   "label": "Arturo Vidal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q192671",
+   "sl": 76
+  },
+  {
+   "label": "Diego Godín",
+   "aliases": [
+    "Diego Godin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q214903",
+   "sl": 76
+  },
+  {
+   "label": "Philippe Coutinho",
+   "aliases": [
+    "Coutinho",
+    "Philippe Coutinho Correia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q311872",
+   "sl": 76
+  },
+  {
+   "label": "Raheem Sterling",
+   "aliases": [
+    "Raheem Shaquille Sterling"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q312157",
+   "sl": 76
+  },
+  {
+   "label": "Gonzalo Higuaín",
+   "aliases": [
+    "Gonzalo Higuain"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q483846",
+   "sl": 76
+  },
+  {
+   "label": "Pepe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q485697",
+   "sl": 76
+  },
+  {
+   "label": "Bastian Schweinsteiger",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q44298",
+   "sl": 76
+  },
+  {
+   "label": "Ruud van Nistelrooy",
+   "aliases": [
+    "Ruud van Nistelrooij",
+    "Van Nistelrooy"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q45626",
+   "sl": 76
+  },
+  {
+   "label": "Zico",
+   "aliases": [
+    "Arthur Antunes Coimbra",
+    "Arthur Zico"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47526",
+   "sl": 76
+  },
+  {
+   "label": "Carlos Tévez",
+   "aliases": [
+    "Carlos Tevez"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q50600",
+   "sl": 76
+  },
+  {
+   "label": "Sami Khedira",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q54094",
+   "sl": 76
+  },
+  {
+   "label": "Mats Hummels",
+   "aliases": [
+    "Mats Julian Hummels"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q110053",
+   "sl": 75
+  },
+  {
+   "label": "Pepe Reina",
+   "aliases": [
+    "Jose Manuel Reina",
+    "José Manuel Reina"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q163666",
+   "sl": 75
+  },
+  {
+   "label": "Ruud Gullit",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q173972",
+   "sl": 75
+  },
+  {
+   "label": "Keisuke Honda",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q202054",
+   "sl": 75
+  },
+  {
+   "label": "Rodri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20994118",
+   "sl": 75
+  },
+  {
+   "label": "Thiago Emiliano da Silva",
+   "aliases": [
+    "Thiago Silva"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q210453",
+   "sl": 75
+  },
+  {
+   "label": "Petr Čech",
+   "aliases": [
+    "Petr Cech"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q483137",
+   "sl": 75
+  },
+  {
+   "label": "Rio Ferdinand",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q483417",
+   "sl": 75
+  },
+  {
+   "label": "Alan Shearer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q483583",
+   "sl": 75
+  },
+  {
+   "label": "Virgil van Dijk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q133903",
+   "sl": 74
+  },
+  {
+   "label": "Juan Mata",
+   "aliases": [
+    "Juan Manuel Mata"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q168740",
+   "sl": 74
+  },
+  {
+   "label": "Lilian Thuram",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q180326",
+   "sl": 74
+  },
+  {
+   "label": "Alexis Sánchez",
+   "aliases": [
+    "Alexis Alejandro Sanchez",
+    "Alexis Alejandro Sánchez",
+    "Alexis Sanchez"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q180553",
+   "sl": 74
+  },
+  {
+   "label": "Alisson",
+   "aliases": [
+    "Alisson Becker"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q18237361",
+   "sl": 74
+  },
+  {
+   "label": "Henrih Mhitaryan",
+   "aliases": [
+    "Henrih Hamleti Mhitaryan",
+    "Henrikh Mkhitaryan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q196219",
+   "sl": 74
+  },
+  {
+   "label": "Achraf Hakimi",
+   "aliases": [
+    "Eşref Hakimi",
+    "Eşref Hakimi Muh"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q26932598",
+   "sl": 74
+  },
+  {
+   "label": "Nani",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q482947",
+   "sl": 74
+  },
+  {
+   "label": "Víctor Valdés",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q47548",
+   "sl": 74
+  },
+  {
+   "label": "Boyko Borisov",
+   "aliases": [
+    "Borisov",
+    "Boyko Metodiev Borisov",
+    "Boyko Borissov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q57775",
+   "sl": 74
+  },
+  {
+   "label": "Ashley Cole",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q133556",
+   "sl": 73
+  },
+  {
+   "label": "Kevin Keegan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q152832",
+   "sl": 73
+  },
+  {
+   "label": "Javier Mascherano",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q161571",
+   "sl": 73
+  },
+  {
+   "label": "David Luiz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q193706",
+   "sl": 73
+  },
+  {
+   "label": "Diogo Jota",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19518278",
+   "sl": 73
+  },
+  {
+   "label": "Diego Costa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q459707",
+   "sl": 73
+  },
+  {
+   "label": "Giorgio Chiellini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q80306",
+   "sl": 73
+  },
+  {
+   "label": "Pierre-Emerick Aubameyang",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q44977",
+   "sl": 73
+  },
+  {
+   "label": "Paul Scholes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q45613",
+   "sl": 73
+  },
+  {
+   "label": "Patrick Vieira",
+   "aliases": [
+    "Patrick Donalé Vieira"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q46347",
+   "sl": 73
+  },
+  {
+   "label": "Hidetoshi Nakata",
+   "aliases": [
+    "Hidetoşi Nakata"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q128725",
+   "sl": 72
+  },
+  {
+   "label": "Ivan Perišić",
+   "aliases": [
+    "Ivan perisić"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q161054",
+   "sl": 72
+  },
+  {
+   "label": "Harry Maguire",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q165772",
+   "sl": 72
+  },
+  {
+   "label": "Wojciech Szczęsny",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q188997",
+   "sl": 72
+  },
+  {
+   "label": "Aaron Ramsey",
+   "aliases": [
+    "Aaron James Ramsey"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q213427",
+   "sl": 72
+  },
+  {
+   "label": "Arda Turan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q487459",
+   "sl": 72
+  },
+  {
+   "label": "Bukayo Saka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q59306386",
+   "sl": 72
+  },
+  {
+   "label": "Roberto Firmino",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q602525",
+   "sl": 72
+  },
+  {
+   "label": "Keylor Navas",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q969423",
+   "sl": 72
+  },
+  {
+   "label": "Mario Gómez",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q45766",
+   "sl": 72
+  },
+  {
+   "label": "Javier Zanetti",
+   "aliases": [
+    "Javier Adelmar Zanetti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q52876",
+   "sl": 72
+  },
+  {
+   "label": "Joshua Kimmich",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13865408",
+   "sl": 71
+  },
+  {
+   "label": "Edvard Beneš",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q152274",
+   "sl": 71
+  },
+  {
+   "label": "Paolo Rossi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q178628",
+   "sl": 71
+  },
+  {
+   "label": "Hristo Stoiçkov",
+   "aliases": [
+    "Hristo Stoichkov",
+    "Hristo Stoitchkov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q187125",
+   "sl": 71
+  },
+  {
+   "label": "Leonardo Bonucci",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q208050",
+   "sl": 71
+  },
+  {
+   "label": "Álvaro Arbeloa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q250901",
+   "sl": 71
+  },
+  {
+   "label": "Xherdan Shaqiri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q252190",
+   "sl": 71
+  },
+  {
+   "label": "Megan Rapinoe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q260725",
+   "sl": 71
+  },
+  {
+   "label": "Emmanuel Adebayor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q386876",
+   "sl": 71
+  },
+  {
+   "label": "Bruno Fernandes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4979316",
+   "sl": 71
+  },
+  {
+   "label": "Pedri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q66606355",
+   "sl": 71
+  },
+  {
+   "label": "Andrey Arşavin",
+   "aliases": [
+    "Arshavin",
+    "Andrei Arşavin",
+    "Andrei Arshavin",
+    "Andrei Sergeevic Arşavin",
+    "Andrei Sergeeviç Arshavin",
+    "Andrei Sergeevich Arşavin",
+    "Andrei Sergeevich Arshavin",
+    "Andrey Arshavin",
+    "Andrey Sergeeviç Arşavin",
+    "Andrey Sergeeviç Arshavin",
+    "Andrey Sergeevich Arşavin",
+    "Andrey Sergeevich Arshavin",
+    "Andrey Sergeyeviç Arşavin",
+    "Andrey Sergeyevic Arshavin",
+    "Arşavin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47230",
+   "sl": 71
+  },
+  {
+   "label": "Álvaro Morata",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q48770",
+   "sl": 71
+  },
+  {
+   "label": "Dani Carvajal",
+   "aliases": [
+    "Carvajal",
+    "Daniel Carvajal"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q127452",
+   "sl": 70
+  },
+  {
+   "label": "Frank Rijkaard",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q169098",
+   "sl": 70
+  },
+  {
+   "label": "Mario Kempes",
+   "aliases": [
+    "Mario Alberto Kempes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q180649",
+   "sl": 70
+  },
+  {
+   "label": "David Trezeguet",
+   "aliases": [
+    "David Trézéguet",
+    "Trezeguet"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q183967",
+   "sl": 70
+  },
+  {
+   "label": "Mikel Arteta",
+   "aliases": [
+    "Mikel Arteta Amatriain"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q185572",
+   "sl": 70
+  },
+  {
+   "label": "Michael Laudrup",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q188720",
+   "sl": 70
+  },
+  {
+   "label": "Deco",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q659634",
+   "sl": 70
+  },
+  {
+   "label": "Ashley Young",
+   "aliases": [
+    "Ashley Simon Young"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q10602",
+   "sl": 70
+  },
+  {
+   "label": "Nicolas Anelka",
+   "aliases": [
+    "Nicolas Sebastien Anelka"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1939",
+   "sl": 70
+  },
+  {
+   "label": "Klaas-Jan Huntelaar",
+   "aliases": [
+    "Huntelaar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q26069",
+   "sl": 70
+  },
+  {
+   "label": "Michael Carrick",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29566",
+   "sl": 70
+  },
+  {
+   "label": "André Schürrle",
+   "aliases": [
+    "André Horst Schürrle"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q58377",
+   "sl": 70
+  },
+  {
+   "label": "Edin Džeko",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q153786",
+   "sl": 69
+  },
+  {
+   "label": "Shinji Kagawa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q154708",
+   "sl": 69
+  },
+  {
+   "label": "Marc-André ter Stegen",
+   "aliases": [
+    "Marc-Andre ter Stegen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q160472",
+   "sl": 69
+  },
+  {
+   "label": "Javier Hernández Balcázar",
+   "aliases": [
+    "Chicharito",
+    "Javier Hernández",
+    "Javier Hernandez Balcazar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q165125",
+   "sl": 69
+  },
+  {
+   "label": "Gabriel Batistuta",
+   "aliases": [
+    "Gabriel Omar Batistuta"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q170376",
+   "sl": 69
+  },
+  {
+   "label": "Ronald Koeman",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q192635",
+   "sl": 69
+  },
+  {
+   "label": "Charles Scott Sherrington",
+   "aliases": [
+    "Charles Sherrington",
+    "Sir Charles Sherrington"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q213504",
+   "sl": 69
+  },
+  {
+   "label": "Dunga",
+   "aliases": [
+    "Carlos Dunga"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q215890",
+   "sl": 69
+  },
+  {
+   "label": "Christian Eriksen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q294951",
+   "sl": 69
+  },
+  {
+   "label": "Memphis Depay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1894",
+   "sl": 69
+  },
+  {
+   "label": "Patrice Évra",
+   "aliases": [
+    "Patrice Evra"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1916",
+   "sl": 69
+  },
+  {
+   "label": "Éric Abidal",
+   "aliases": [
+    "Eric Abidal"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1935",
+   "sl": 69
+  },
+  {
+   "label": "Dino Zoff",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q180661",
+   "sl": 68
+  },
+  {
+   "label": "Vincent Kompany",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q201381",
+   "sl": 68
+  },
+  {
+   "label": "Luis Enrique",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q222789",
+   "sl": 68
+  },
+  {
+   "label": "Veronica Guerin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q237541",
+   "sl": 68
+  },
+  {
+   "label": "Salvatore Schillaci",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q295307",
+   "sl": 68
+  },
+  {
+   "label": "Shinji Okazaki",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q310612",
+   "sl": 68
+  },
+  {
+   "label": "Ferran Torres",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q44297797",
+   "sl": 68
+  },
+  {
+   "label": "Samuel Umtiti",
+   "aliases": [
+    "Samuel Yves Umtiti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q13308",
+   "sl": 68
+  },
+  {
+   "label": "David Alaba",
+   "aliases": [
+    "David Olatukunbo Alaba"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q31981",
+   "sl": 68
+  },
+  {
+   "label": "Raúl Albiol",
+   "aliases": [
+    "Raul Albiol"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4599",
+   "sl": 68
+  },
+  {
+   "label": "Park Ji-Sung",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q50603",
+   "sl": 68
+  },
+  {
+   "label": "Gavi",
+   "aliases": [
+    "Pablo Gavi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q108111889",
+   "sl": 67
+  },
+  {
+   "label": "Filippo Inzaghi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q126503",
+   "sl": 67
+  },
+  {
+   "label": "Jordan Pickford",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13014035",
+   "sl": 67
+  },
+  {
+   "label": "Radamel Falcao",
+   "aliases": [
+    "El Tigre"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q138172",
+   "sl": 67
+  },
+  {
+   "label": "Rafael van der Vaart",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q163974",
+   "sl": 67
+  },
+  {
+   "label": "Makoto Hasebe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q164676",
+   "sl": 67
+  },
+  {
+   "label": "Mikel John Obi",
+   "aliases": [
+    "John Obi Mikel"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q166984",
+   "sl": 67
+  },
+  {
+   "label": "Gheorghe Hagi",
+   "aliases": [
+    "George Hagi",
+    "Hagi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q189892",
+   "sl": 67
+  },
+  {
+   "label": "Giuseppe Meazza",
+   "aliases": [
+    "Guiseppe Meazza"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q192131",
+   "sl": 67
+  },
+  {
+   "label": "Diego Simeone",
+   "aliases": [
+    "Diego Pablo Simeone"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q258115",
+   "sl": 67
+  },
+  {
+   "label": "Kai Havertz",
+   "aliases": [
+    "Kai Lukas Havertz"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q27310755",
+   "sl": 67
+  },
+  {
+   "label": "Yūto Nagatomo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q281734",
+   "sl": 67
+  },
+  {
+   "label": "Julian Draxler",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q315697",
+   "sl": 67
+  },
+  {
+   "label": "Dejan Lovren",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q349125",
+   "sl": 67
+  },
+  {
+   "label": "Jamie Vardy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6147586",
+   "sl": 67
+  },
+  {
+   "label": "Per Mertesacker",
+   "aliases": [
+    "Per Mertezacker"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q70550",
+   "sl": 67
+  },
+  {
+   "label": "Takumi Minamino",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q776878",
+   "sl": 67
+  },
+  {
+   "label": "Theo Walcott",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29516",
+   "sl": 67
+  },
+  {
+   "label": "Jens Lehmann",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q57114",
+   "sl": 67
+  },
+  {
+   "label": "Hulk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q62786",
+   "sl": 67
+  },
+  {
+   "label": "Wataru Endō",
+   "aliases": [
+    "Endo Wataru",
+    "Endō Wataru",
+    "Endou Wataru",
+    "Wataru Endo",
+    "Wataru Endou"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q10526787",
+   "sl": 66
+  },
+  {
+   "label": "İlkay Gündoğan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q161089",
+   "sl": 66
+  },
+  {
+   "label": "Oleh Blohin",
+   "aliases": [
+    "Oleg Blohin",
+    "Oleg Vladimiroviç Blohin",
+    "Oleh Volodomiroviç Blohin",
+    "Oleh Blokhin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q186691",
+   "sl": 66
+  },
+  {
+   "label": "Davor Šuker",
+   "aliases": [
+    "Davor Suker"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q189217",
+   "sl": 66
+  },
+  {
+   "label": "Federico Valverde",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19509544",
+   "sl": 66
+  },
+  {
+   "label": "İgor Akinfeev",
+   "aliases": [
+    "İgor Akinfeyev"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q203002",
+   "sl": 66
+  },
+  {
+   "label": "Bill Shankly",
+   "aliases": [
+    "William Shankly"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q207457",
+   "sl": 66
+  },
+  {
+   "label": "Gianluigi Donnarumma",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20830808",
+   "sl": 66
+  },
+  {
+   "label": "Lautaro Martínez",
+   "aliases": [
+    "Lautaro Javier Martínez",
+    "Lautaro Martinez"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q21484126",
+   "sl": 66
+  },
+  {
+   "label": "Dirk Kuyt",
+   "aliases": [
+    "Dirk Kuijt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q294214",
+   "sl": 66
+  },
+  {
+   "label": "César Azpilicueta",
+   "aliases": [
+    "Cesar Azpilicueta",
+    "César Azpilicueta Tanco"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q294806",
+   "sl": 66
+  },
+  {
+   "label": "Guus Hiddink",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q484534",
+   "sl": 66
+  },
+  {
+   "label": "Clarence Seedorf",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q484909",
+   "sl": 66
+  },
+  {
+   "label": "Hviça Kvaratshelia",
+   "aliases": [
+    "Khvicha Kvaratskhelia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q61780902",
+   "sl": 66
+  },
+  {
+   "label": "Ansu Fati",
+   "aliases": [
+    "Anssumane Fati Vieira"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q66743376",
+   "sl": 66
+  },
+  {
+   "label": "Luke Shaw",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q93563",
+   "sl": 66
+  },
+  {
+   "label": "Antonio Rüdiger",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q96755",
+   "sl": 66
+  },
+  {
+   "label": "Michael Essien",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q969520",
+   "sl": 66
+  },
+  {
+   "label": "Fredrik Ljungberg",
+   "aliases": [
+    "Karl Fredrik Ljungberg",
+    "Freddie Ljungberg"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q10560",
+   "sl": 66
+  },
+  {
+   "label": "Ole Gunnar Solskjær",
+   "aliases": [
+    "Ole Gunnar Solkskjaer",
+    "Ole Gunnar Solskjaer"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q18976",
+   "sl": 66
+  },
+  {
+   "label": "Samir Nasri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1920",
+   "sl": 66
+  },
+  {
+   "label": "Alan Dzagoyev",
+   "aliases": [
+    "Alan Dzagoev"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20469",
+   "sl": 66
+  },
+  {
+   "label": "Takashi Inui",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q61886",
+   "sl": 66
+  },
+  {
+   "label": "Dele Alli",
+   "aliases": [
+    "Bamidele Jermaine Alli"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q10553748",
+   "sl": 65
+  },
+  {
+   "label": "Arda Güler",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q108159340",
+   "sl": 65
+  },
+  {
+   "label": "Gennaro Gattuso",
+   "aliases": [
+    "Gennaro Ivan Gattuso"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q116980",
+   "sl": 65
+  },
+  {
+   "label": "Mauro Icardi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q136986",
+   "sl": 65
+  },
+  {
+   "label": "Karl-Heinz Rummenigge",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q152871",
+   "sl": 65
+  },
+  {
+   "label": "Pavel Nedvěd",
+   "aliases": [
+    "Nedved",
+    "Pavel Nedved",
+    "Pavel Nedvyied"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q171295",
+   "sl": 65
+  },
+  {
+   "label": "Jamie Carragher",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q172211",
+   "sl": 65
+  },
+  {
+   "label": "Antonio Valencia",
+   "aliases": [
+    "Luis Antonio Valencia",
+    "Luiz Antonio Valencia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q174486",
+   "sl": 65
+  },
+  {
+   "label": "Cafu",
+   "aliases": [
+    "Cafú"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q178683",
+   "sl": 65
+  },
+  {
+   "label": "Branislav Ivanović",
+   "aliases": [
+    "Branislav Ivanovic"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q181921",
+   "sl": 65
+  },
+  {
+   "label": "Peter Schmeichel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q182314",
+   "sl": 65
+  },
+  {
+   "label": "Alberto Gilardino",
+   "aliases": [
+    "Gilardino"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q182451",
+   "sl": 65
+  },
+  {
+   "label": "Jesús Navas",
+   "aliases": [
+    "Jesus Navas",
+    "Jesús Navas González"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q185093",
+   "sl": 65
+  },
+  {
+   "label": "Tim Cahill",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q187238",
+   "sl": 65
+  },
+  {
+   "label": "Ricardo Quaresma",
+   "aliases": [
+    "Quaresma",
+    "Ricardo Andrade Quaresma"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q188241",
+   "sl": 65
+  },
+  {
+   "label": "Marek Hamšík",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q201825",
+   "sl": 65
+  },
+  {
+   "label": "Bebeto",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q204825",
+   "sl": 65
+  },
+  {
+   "label": "Mia Hamm",
+   "aliases": [
+    "Mariel Margaret Hamm"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q222086",
+   "sl": 65
+  },
+  {
+   "label": "Marta Vieira da Silva",
+   "aliases": [
+    "Marta"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q228616",
+   "sl": 65
+  },
+  {
+   "label": "Declan Rice",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q30007142",
+   "sl": 65
+  },
+  {
+   "label": "Phil Foden",
+   "aliases": [
+    "Philip Walter Foden"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q30729096",
+   "sl": 65
+  },
+  {
+   "label": "Gary Neville",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q348857",
+   "sl": 65
+  },
+  {
+   "label": "Divock Origi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4254043",
+   "sl": 65
+  },
+  {
+   "label": "Fábio Coentrão",
+   "aliases": [
+    "Fabio Coentrao"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q484384",
+   "sl": 65
+  },
+  {
+   "label": "Ricardo Carvalho",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q570811",
+   "sl": 65
+  },
+  {
+   "label": "Julián Álvarez",
+   "aliases": [
+    "Julian Alvarez",
+    "Julián Alvarez"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q59381180",
+   "sl": 65
+  },
+  {
+   "label": "Shkodran Mustafi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q694014",
+   "sl": 65
+  },
+  {
+   "label": "Isco",
+   "aliases": [
+    "Francisco Román Alarcón",
+    "Isco",
+    "Isco Suarez"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q80892",
+   "sl": 65
+  },
+  {
+   "label": "Cole Palmer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q99760796",
+   "sl": 65
+  },
+  {
+   "label": "Thiago Alcántara",
+   "aliases": [
+    "Thiago Alcantara"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q17493",
+   "sl": 65
+  },
+  {
+   "label": "Roberto Mancini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q48330",
+   "sl": 65
+  }
+ ],
+ "built": true
+}

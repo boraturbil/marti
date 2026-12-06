@@ -1,0 +1,820 @@
+{
+ "pool": "kus",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Tavuk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q780",
+   "sl": 247
+  },
+  {
+   "label": "Baykuş",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25222",
+   "sl": 187
+  },
+  {
+   "label": "Kartal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2092297",
+   "sl": 168
+  },
+  {
+   "label": "Ördek",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3736439",
+   "sl": 155
+  },
+  {
+   "label": "Penguen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9147",
+   "sl": 153
+  },
+  {
+   "label": "Kuğu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29564928",
+   "sl": 151
+  },
+  {
+   "label": "Devekuşu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17592",
+   "sl": 149
+  },
+  {
+   "label": "Papağan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31431",
+   "sl": 147
+  },
+  {
+   "label": "Kırlangıç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q39861",
+   "sl": 139
+  },
+  {
+   "label": "Kuzgun",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25357",
+   "sl": 137
+  },
+  {
+   "label": "Yeşilbaş",
+   "aliases": [
+    "Yaban ördeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25348",
+   "sl": 134
+  },
+  {
+   "label": "İbibik",
+   "aliases": [
+    "Hüthüt",
+    "Çavuş kuşu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25247",
+   "sl": 133
+  },
+  {
+   "label": "Hindi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q43794",
+   "sl": 130
+  },
+  {
+   "label": "Karatavuk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25234",
+   "sl": 129
+  },
+  {
+   "label": "Serçe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q28922",
+   "sl": 126
+  },
+  {
+   "label": "Balıkçıl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q18789",
+   "sl": 124
+  },
+  {
+   "label": "Kızılgerdan",
+   "aliases": [
+    "Nar bülbülü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25334",
+   "sl": 122
+  },
+  {
+   "label": "Pelikan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19413",
+   "sl": 118
+  },
+  {
+   "label": "Dodo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q43502",
+   "sl": 117
+  },
+  {
+   "label": "Doğan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q43489",
+   "sl": 115
+  },
+  {
+   "label": "Sığırcık",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25469",
+   "sl": 114
+  },
+  {
+   "label": "Sinek kuşu",
+   "aliases": [
+    "Kolibri",
+    "Sinekkuşu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43624",
+   "sl": 114
+  },
+  {
+   "label": "Büyük baştankara",
+   "aliases": [
+    "Baştankara"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25485",
+   "sl": 113
+  },
+  {
+   "label": "Kaya kartalı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41181",
+   "sl": 110
+  },
+  {
+   "label": "Gökdoğan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q30535",
+   "sl": 109
+  },
+  {
+   "label": "Atmaca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25380",
+   "sl": 108
+  },
+  {
+   "label": "Leylek",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25352",
+   "sl": 108
+  },
+  {
+   "label": "Karabatak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25440",
+   "sl": 108
+  },
+  {
+   "label": "Puhu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q130933",
+   "sl": 108
+  },
+  {
+   "label": "Balık kartalı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25332",
+   "sl": 107
+  },
+  {
+   "label": "Saka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25418",
+   "sl": 106
+  },
+  {
+   "label": "Bülbül",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25393",
+   "sl": 101
+  },
+  {
+   "label": "Flamingo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41994",
+   "sl": 101
+  },
+  {
+   "label": "Turna",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25365",
+   "sl": 100
+  },
+  {
+   "label": "Horoz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2216236",
+   "sl": 99
+  },
+  {
+   "label": "Albatros",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q55805",
+   "sl": 99
+  },
+  {
+   "label": "Ardıç kuşu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q26050",
+   "sl": 98
+  },
+  {
+   "label": "Emu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q93208",
+   "sl": 97
+  },
+  {
+   "label": "Sakallı akbaba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q126167",
+   "sl": 97
+  },
+  {
+   "label": "Kivi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q43642",
+   "sl": 96
+  },
+  {
+   "label": "Kukumav",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q129958",
+   "sl": 96
+  },
+  {
+   "label": "Tarla kuşu",
+   "aliases": [
+    "Toygar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25961",
+   "sl": 95
+  },
+  {
+   "label": "Akbaba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q123120",
+   "sl": 94
+  },
+  {
+   "label": "Kakadu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31448",
+   "sl": 94
+  },
+  {
+   "label": "Guguk kuşu",
+   "aliases": [
+    "Guguk"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q26381",
+   "sl": 93
+  },
+  {
+   "label": "Kel kartal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q127216",
+   "sl": 93
+  },
+  {
+   "label": "Çil keklik",
+   "aliases": [
+    "Çil"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q26106",
+   "sl": 93
+  },
+  {
+   "label": "Ebabil",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25377",
+   "sl": 92
+  },
+  {
+   "label": "Angıt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q170723",
+   "sl": 92
+  },
+  {
+   "label": "Cennet kuşu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q179333",
+   "sl": 92
+  },
+  {
+   "label": "Kumru",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q54696",
+   "sl": 90
+  },
+  {
+   "label": "Kızıl akbaba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q177856",
+   "sl": 90
+  },
+  {
+   "label": "Örümcek kuşu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q171052",
+   "sl": 90
+  },
+  {
+   "label": "Muhabbet kuşu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q121221",
+   "sl": 89
+  },
+  {
+   "label": "Delice",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25876",
+   "sl": 89
+  },
+  {
+   "label": "Çulluk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q26114",
+   "sl": 89
+  },
+  {
+   "label": "Üveyik",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q168514",
+   "sl": 87
+  },
+  {
+   "label": "Tukan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1325045",
+   "sl": 86
+  },
+  {
+   "label": "Kaz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q16529344",
+   "sl": 84
+  },
+  {
+   "label": "Kondor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q170598",
+   "sl": 84
+  },
+  {
+   "label": "Uzunbacak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q178821",
+   "sl": 84
+  },
+  {
+   "label": "Ketenkuşu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q27075852",
+   "sl": 84
+  },
+  {
+   "label": "Kuyruksallayan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q230042",
+   "sl": 83
+  },
+  {
+   "label": "Yalıçapkını",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8154335",
+   "sl": 82
+  },
+  {
+   "label": "Florya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q27075785",
+   "sl": 80
+  },
+  {
+   "label": "Sumru",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33140745",
+   "sl": 78
+  },
+  {
+   "label": "Toy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q171655",
+   "sl": 78
+  },
+  {
+   "label": "Şah kartal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q168976",
+   "sl": 78
+  },
+  {
+   "label": "Tavus kuşu",
+   "aliases": [
+    "Tavus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q201251",
+   "sl": 73
+  },
+  {
+   "label": "Sultan papağanı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q514809",
+   "sl": 72
+  },
+  {
+   "label": "Kaşıkçı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q208488",
+   "sl": 72
+  },
+  {
+   "label": "Telli turna",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q191683",
+   "sl": 72
+  },
+  {
+   "label": "Kanarya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q192524",
+   "sl": 68
+  },
+  {
+   "label": "Pufla",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q26696",
+   "sl": 67
+  },
+  {
+   "label": "Kiraz kuşu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q206630",
+   "sl": 66
+  },
+  {
+   "label": "Şahin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q235152",
+   "sl": 61
+  },
+  {
+   "label": "Dalgıç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3758978",
+   "sl": 60
+  },
+  {
+   "label": "Bıldırcın",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6072584",
+   "sl": 59
+  },
+  {
+   "label": "Fırtına kuşu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q27461",
+   "sl": 57
+  },
+  {
+   "label": "Kelaynak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q245414",
+   "sl": 56
+  },
+  {
+   "label": "Martı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2699803",
+   "sl": 54
+  },
+  {
+   "label": "Çaylak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q208342",
+   "sl": 54
+  },
+  {
+   "label": "Çalıkuşu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q208716",
+   "sl": 51
+  },
+  {
+   "label": "İspinoz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q581391",
+   "sl": 50
+  },
+  {
+   "label": "Ağaçkakan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q310935",
+   "sl": 48
+  },
+  {
+   "label": "Peçeli baykuş",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q375716",
+   "sl": 46
+  },
+  {
+   "label": "Kılıçgaga",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q286072",
+   "sl": 46
+  },
+  {
+   "label": "Arı kuşu",
+   "aliases": [
+    "Arıkuşu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q269203",
+   "sl": 44
+  },
+  {
+   "label": "Marabu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q577346",
+   "sl": 44
+  },
+  {
+   "label": "Keklik",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q732775",
+   "sl": 42
+  },
+  {
+   "label": "Güvercin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q204179",
+   "sl": 41
+  },
+  {
+   "label": "Karga",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q388450",
+   "sl": 34
+  },
+  {
+   "label": "Yelkovan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q511566",
+   "sl": 34
+  },
+  {
+   "label": "Sülün",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q214169",
+   "sl": 33
+  },
+  {
+   "label": "Saksağan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2495957",
+   "sl": 28
+  },
+  {
+   "label": "Kerkenez",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2488588",
+   "sl": 27
+  },
+  {
+   "label": "Kız kuşu",
+   "aliases": [
+    "Kızkuşu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q289448",
+   "sl": 23
+  },
+  {
+   "label": "Alakarga",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q10968813",
+   "sl": 20
+  }
+ ]
+}

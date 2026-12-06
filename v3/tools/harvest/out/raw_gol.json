@@ -1,0 +1,1474 @@
+{
+ "pool": "gol",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Hazar Denizi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5484",
+   "sl": 207
+  },
+  {
+   "label": "Baykal Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5513",
+   "sl": 185
+  },
+  {
+   "label": "Victoria Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5505",
+   "sl": 163
+  },
+  {
+   "label": "Tanganika Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5511",
+   "sl": 151
+  },
+  {
+   "label": "Titikaka Gölü",
+   "aliases": [
+    "Titicaca gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q35342",
+   "sl": 133
+  },
+  {
+   "label": "Superior Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1066",
+   "sl": 112
+  },
+  {
+   "label": "Ontario Gölü",
+   "aliases": [
+    "Amerika Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1062",
+   "sl": 108
+  },
+  {
+   "label": "Michigan Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1169",
+   "sl": 107
+  },
+  {
+   "label": "Malavi Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5532",
+   "sl": 107
+  },
+  {
+   "label": "Çad Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q125309",
+   "sl": 105
+  },
+  {
+   "label": "Erie Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5492",
+   "sl": 102
+  },
+  {
+   "label": "Huron Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1383",
+   "sl": 100
+  },
+  {
+   "label": "Ladoga Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q15288",
+   "sl": 99
+  },
+  {
+   "label": "Balaton Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6383",
+   "sl": 97
+  },
+  {
+   "label": "Albert Gölü",
+   "aliases": [
+    "Albert Nyanza"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q125888",
+   "sl": 89
+  },
+  {
+   "label": "Balkaş Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q134485",
+   "sl": 89
+  },
+  {
+   "label": "Issık Göl",
+   "aliases": [
+    "Isık Göl",
+    "Issık gölü",
+    "Issık Köl",
+    "Issıkgöl",
+    "Issıkköl"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q42191",
+   "sl": 88
+  },
+  {
+   "label": "Garda Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6414",
+   "sl": 88
+  },
+  {
+   "label": "Onega Gölü",
+   "aliases": [
+    "Onega",
+    "Onego Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q166162",
+   "sl": 84
+  },
+  {
+   "label": "Kivu Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q125912",
+   "sl": 82
+  },
+  {
+   "label": "Maggiore Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14379",
+   "sl": 81
+  },
+  {
+   "label": "Loch Ness",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q49650",
+   "sl": 80
+  },
+  {
+   "label": "Vänern Gölü",
+   "aliases": [
+    "Vänern",
+    "Vanern Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q173596",
+   "sl": 79
+  },
+  {
+   "label": "Nikaragua Gölü",
+   "aliases": [
+    "Cocibolca Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q173862",
+   "sl": 78
+  },
+  {
+   "label": "Tana Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q116685",
+   "sl": 77
+  },
+  {
+   "label": "Saimaa Gölü",
+   "aliases": [
+    "Saimaa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q192770",
+   "sl": 77
+  },
+  {
+   "label": "Sevan Gölü",
+   "aliases": [
+    "Gökçe Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q181932",
+   "sl": 76
+  },
+  {
+   "label": "Edward Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q125211",
+   "sl": 75
+  },
+  {
+   "label": "Winnipeg Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3272",
+   "sl": 75
+  },
+  {
+   "label": "Büyük Ayı Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5525",
+   "sl": 74
+  },
+  {
+   "label": "Maracaibo Gölü",
+   "aliases": [
+    "Lago de Maracaibo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q182137",
+   "sl": 72
+  },
+  {
+   "label": "Koko Nor",
+   "aliases": [
+    "Qinghai Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q201294",
+   "sl": 72
+  },
+  {
+   "label": "Eyre Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q179970",
+   "sl": 71
+  },
+  {
+   "label": "Mweru Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q504433",
+   "sl": 68
+  },
+  {
+   "label": "Peipus Gölü",
+   "aliases": [
+    "Peipsi Gölü",
+    "Peipsi-Pihkva"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19253",
+   "sl": 67
+  },
+  {
+   "label": "Poyang Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q207690",
+   "sl": 66
+  },
+  {
+   "label": "Vättern Gölü",
+   "aliases": [
+    "Vättern"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q188195",
+   "sl": 65
+  },
+  {
+   "label": "Mälaren Gölü",
+   "aliases": [
+    "Mälaren"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q184492",
+   "sl": 64
+  },
+  {
+   "label": "Lugano Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14418",
+   "sl": 64
+  },
+  {
+   "label": "Ohri Gölü",
+   "aliases": [
+    "Ohrid Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q156258",
+   "sl": 63
+  },
+  {
+   "label": "Tonlé Sap",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q199938",
+   "sl": 63
+  },
+  {
+   "label": "Zürih Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14407",
+   "sl": 63
+  },
+  {
+   "label": "Manasarovar Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q233627",
+   "sl": 62
+  },
+  {
+   "label": "İnari gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q203137",
+   "sl": 61
+  },
+  {
+   "label": "Dört kanton Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14381",
+   "sl": 60
+  },
+  {
+   "label": "Trasimeno Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q188487",
+   "sl": 59
+  },
+  {
+   "label": "Prespa Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q204392",
+   "sl": 59
+  },
+  {
+   "label": "Batı Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q502371",
+   "sl": 59
+  },
+  {
+   "label": "Khanka Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q201843",
+   "sl": 58
+  },
+  {
+   "label": "Athabasca Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q272463",
+   "sl": 58
+  },
+  {
+   "label": "Chiemsee",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4138",
+   "sl": 58
+  },
+  {
+   "label": "Neuchâtel Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14375",
+   "sl": 56
+  },
+  {
+   "label": "İşkodra Gölü",
+   "aliases": [
+    "Scutari Gölü",
+    "Skadar Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q203811",
+   "sl": 55
+  },
+  {
+   "label": "Bled Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q648902",
+   "sl": 55
+  },
+  {
+   "label": "Lomond Gölü",
+   "aliases": [
+    "Loch Lomond"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q208926",
+   "sl": 54
+  },
+  {
+   "label": "Dongting Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q216083",
+   "sl": 53
+  },
+  {
+   "label": "Krater Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q329266",
+   "sl": 53
+  },
+  {
+   "label": "Poopó Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q464945",
+   "sl": 53
+  },
+  {
+   "label": "Tai Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q140712",
+   "sl": 52
+  },
+  {
+   "label": "İlmen Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q203462",
+   "sl": 52
+  },
+  {
+   "label": "Lough Neagh",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q206942",
+   "sl": 52
+  },
+  {
+   "label": "Iseo Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q15648",
+   "sl": 51
+  },
+  {
+   "label": "Võrtsjärv",
+   "aliases": [
+    "Vortsjarv",
+    "Võrtsjärv Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q211516",
+   "sl": 50
+  },
+  {
+   "label": "Starnberg Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131615",
+   "sl": 49
+  },
+  {
+   "label": "Namtso",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q651294",
+   "sl": 49
+  },
+  {
+   "label": "Champlain Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q68467",
+   "sl": 49
+  },
+  {
+   "label": "Königssee",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q156715",
+   "sl": 48
+  },
+  {
+   "label": "Pangong Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1032254",
+   "sl": 47
+  },
+  {
+   "label": "Zaysan Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q216621",
+   "sl": 47
+  },
+  {
+   "label": "Sarıkamış Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q257416",
+   "sl": 47
+  },
+  {
+   "label": "Ülemiste Gölü",
+   "aliases": [
+    "Ülemiste"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q334761",
+   "sl": 47
+  },
+  {
+   "label": "Taymır Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q845868",
+   "sl": 47
+  },
+  {
+   "label": "Ritsa Gölü",
+   "aliases": [
+    "Ritsa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q946194",
+   "sl": 47
+  },
+  {
+   "label": "Mývatn",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q212051",
+   "sl": 46
+  },
+  {
+   "label": "Altın Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q217109",
+   "sl": 46
+  },
+  {
+   "label": "Bangweulu Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q673169",
+   "sl": 46
+  },
+  {
+   "label": "Mjøsa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q212209",
+   "sl": 45
+  },
+  {
+   "label": "Śniardwy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q387256",
+   "sl": 45
+  },
+  {
+   "label": "Biel Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14429",
+   "sl": 45
+  },
+  {
+   "label": "Chaubunagungamaug Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q337",
+   "sl": 45
+  },
+  {
+   "label": "Doyran Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q158077",
+   "sl": 44
+  },
+  {
+   "label": "Päijänne Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q213769",
+   "sl": 44
+  },
+  {
+   "label": "Argentino Gölü",
+   "aliases": [
+    "Lago Argentino"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q753898",
+   "sl": 44
+  },
+  {
+   "label": "Thun Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14426",
+   "sl": 44
+  },
+  {
+   "label": "Müritz Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3369",
+   "sl": 44
+  },
+  {
+   "label": "Hjälmaren Gölü",
+   "aliases": [
+    "Hjälmaren",
+    "Hjalmaren Gölü",
+    "Meren Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q211425",
+   "sl": 43
+  },
+  {
+   "label": "St. Clair Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q736707",
+   "sl": 43
+  },
+  {
+   "label": "Chilwa Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q746975",
+   "sl": 43
+  },
+  {
+   "label": "Brienz Gölü",
+   "aliases": [
+    "Brienzersee"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q14442",
+   "sl": 43
+  },
+  {
+   "label": "Hulun Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q537374",
+   "sl": 42
+  },
+  {
+   "label": "Bosten Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q611206",
+   "sl": 42
+  },
+  {
+   "label": "Bohinj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q831903",
+   "sl": 42
+  },
+  {
+   "label": "Naivasha Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1365115",
+   "sl": 41
+  },
+  {
+   "label": "Ammersee",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q265336",
+   "sl": 41
+  },
+  {
+   "label": "Þingvallavatn",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q335432",
+   "sl": 41
+  },
+  {
+   "label": "General Carrera Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q503842",
+   "sl": 41
+  },
+  {
+   "label": "Alaotra Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q575679",
+   "sl": 41
+  },
+  {
+   "label": "Baringo Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q790453",
+   "sl": 41
+  },
+  {
+   "label": "Texcoco Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13700",
+   "sl": 41
+  },
+  {
+   "label": "Murten Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14448",
+   "sl": 41
+  },
+  {
+   "label": "Okeechobee Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q202905",
+   "sl": 40
+  },
+  {
+   "label": "Hillier Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q498671",
+   "sl": 40
+  },
+  {
+   "label": "Zug Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14436",
+   "sl": 40
+  },
+  {
+   "label": "Orta Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q63141",
+   "sl": 40
+  },
+  {
+   "label": "Trihonida Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1422965",
+   "sl": 39
+  },
+  {
+   "label": "Hornindalsvatnet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q200003",
+   "sl": 39
+  },
+  {
+   "label": "Wörthersee",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q546146",
+   "sl": 39
+  },
+  {
+   "label": "Moraine Gölü",
+   "aliases": [
+    "Lake Moraine",
+    "Moraine Lake"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1072342",
+   "sl": 38
+  },
+  {
+   "label": "Karun Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1330952",
+   "sl": 38
+  },
+  {
+   "label": "Oulujärvi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q580019",
+   "sl": 38
+  },
+  {
+   "label": "Beyaz Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q953140",
+   "sl": 38
+  },
+  {
+   "label": "Zell Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q187763",
+   "sl": 37
+  },
+  {
+   "label": "İmandra Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q265997",
+   "sl": 37
+  },
+  {
+   "label": "Windermere",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q390370",
+   "sl": 37
+  },
+  {
+   "label": "Büyük Acı Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q526440",
+   "sl": 37
+  },
+  {
+   "label": "Patos Lagünü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q661235",
+   "sl": 37
+  },
+  {
+   "label": "Llanquihue Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q826464",
+   "sl": 37
+  },
+  {
+   "label": "Karaçay Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q827202",
+   "sl": 37
+  },
+  {
+   "label": "Lough Corrib",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q848917",
+   "sl": 37
+  },
+  {
+   "label": "Paravani Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q120352",
+   "sl": 36
+  },
+  {
+   "label": "Eğirdir Gölü",
+   "aliases": [
+    "Hoyran Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1334148",
+   "sl": 36
+  },
+  {
+   "label": "Alagöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q310547",
+   "sl": 36
+  },
+  {
+   "label": "Beyşehir Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q369923",
+   "sl": 36
+  },
+  {
+   "label": "Rakshastal Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q628327",
+   "sl": 36
+  },
+  {
+   "label": "Güneş Ay Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q716206",
+   "sl": 36
+  },
+  {
+   "label": "Naraç Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q747554",
+   "sl": 36
+  },
+  {
+   "label": "Storsjön Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q629354",
+   "sl": 35
+  },
+  {
+   "label": "Seliger Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q746304",
+   "sl": 35
+  },
+  {
+   "label": "Tengiz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q931708",
+   "sl": 35
+  },
+  {
+   "label": "Yamdrok Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q939604",
+   "sl": 35
+  },
+  {
+   "label": "Walen Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14444",
+   "sl": 35
+  },
+  {
+   "label": "Fagnano Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1315570",
+   "sl": 34
+  },
+  {
+   "label": "Torneträsk",
+   "aliases": [
+    "Torne träsk",
+    "Torne Träsk Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q215818",
+   "sl": 34
+  },
+  {
+   "label": "Siljan Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q217430",
+   "sl": 34
+  },
+  {
+   "label": "Traunsee",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q250907",
+   "sl": 34
+  },
+  {
+   "label": "Drukşiai Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q597311",
+   "sl": 34
+  },
+  {
+   "label": "Näsijärvi Gölü",
+   "aliases": [
+    "Naesijaervi",
+    "Nasijarvi",
+    "Näsijärvi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q824371",
+   "sl": 34
+  },
+  {
+   "label": "Mamry Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1330800",
+   "sl": 33
+  },
+  {
+   "label": "Achensee",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q615711",
+   "sl": 33
+  },
+  {
+   "label": "Pielinen Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q845891",
+   "sl": 33
+  },
+  {
+   "label": "Tjörnin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q945753",
+   "sl": 33
+  },
+  {
+   "label": "Vıgozero Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1315765",
+   "sl": 32
+  },
+  {
+   "label": "Pontchartrain Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1331750",
+   "sl": 32
+  },
+  {
+   "label": "Pühajärv",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1515717",
+   "sl": 32
+  },
+  {
+   "label": "Ebinur Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1922031",
+   "sl": 32
+  },
+  {
+   "label": "Son Göl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2298945",
+   "sl": 32
+  },
+  {
+   "label": "Erhai Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q83628",
+   "sl": 32
+  },
+  {
+   "label": "Hornavan Gölü",
+   "aliases": [
+    "Hornavan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q845880",
+   "sl": 32
+  },
+  {
+   "label": "Sørvágsvatn",
+   "aliases": [
+    "Sorvagsvatn",
+    "Sørvágsvatn Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q932408",
+   "sl": 32
+  },
+  {
+   "label": "Kasumigaura Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1077984",
+   "sl": 31
+  },
+  {
+   "label": "Hongze Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1154914",
+   "sl": 31
+  },
+  {
+   "label": "Lanao Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1384940",
+   "sl": 31
+  },
+  {
+   "label": "Kurile Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1471913",
+   "sl": 31
+  },
+  {
+   "label": "Schwerin Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q311217",
+   "sl": 31
+  },
+  {
+   "label": "Tyrifjorden",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q696445",
+   "sl": 31
+  },
+  {
+   "label": "Topozero Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q709323",
+   "sl": 31
+  },
+  {
+   "label": "Ayding Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q792880",
+   "sl": 31
+  },
+  {
+   "label": "Junin Gölü",
+   "aliases": [
+    "Chinchayqucha",
+    "Lago Junín"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q941342",
+   "sl": 31
+  },
+  {
+   "label": "Lough Erne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1324180",
+   "sl": 30
+  },
+  {
+   "label": "Femund",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1324437",
+   "sl": 30
+  },
+  {
+   "label": "Saadjärv",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1456246",
+   "sl": 30
+  },
+  {
+   "label": "Kubena Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1463552",
+   "sl": 30
+  },
+  {
+   "label": "Veisjärv",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1717706",
+   "sl": 30
+  },
+  {
+   "label": "Kanas Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1723644",
+   "sl": 30
+  },
+  {
+   "label": "O'Higgins/San Martín Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2005708",
+   "sl": 30
+  },
+  {
+   "label": "Nokoué Gölü",
+   "aliases": [
+    "Nokoue Gölü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q268631",
+   "sl": 30
+  },
+  {
+   "label": "Kuzey Aral Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3358037",
+   "sl": 30
+  },
+  {
+   "label": "Tunus Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q576856",
+   "sl": 30
+  },
+  {
+   "label": "Bodom Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q826447",
+   "sl": 30
+  },
+  {
+   "label": "Lough Derg",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q918349",
+   "sl": 30
+  },
+  {
+   "label": "Yellowstone Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q923693",
+   "sl": 30
+  },
+  {
+   "label": "Sempach Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14459",
+   "sl": 30
+  },
+  {
+   "label": "Sils Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14512",
+   "sl": 30
+  }
+ ]
+}

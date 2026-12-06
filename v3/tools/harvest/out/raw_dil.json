@@ -1,0 +1,1103 @@
+{
+ "pool": "dil",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "İngilizce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1860",
+   "sl": 397
+  },
+  {
+   "label": "Almanca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q188",
+   "sl": 356
+  },
+  {
+   "label": "Fransızca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q150",
+   "sl": 353
+  },
+  {
+   "label": "İspanyolca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1321",
+   "sl": 351
+  },
+  {
+   "label": "Rusça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7737",
+   "sl": 320
+  },
+  {
+   "label": "Arapça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13955",
+   "sl": 311
+  },
+  {
+   "label": "Latince",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q397",
+   "sl": 308
+  },
+  {
+   "label": "İtalyanca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q652",
+   "sl": 304
+  },
+  {
+   "label": "Japonca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5287",
+   "sl": 300
+  },
+  {
+   "label": "Portekizce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5146",
+   "sl": 297
+  },
+  {
+   "label": "Esperanto",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q143",
+   "sl": 283
+  },
+  {
+   "label": "Farsça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9168",
+   "sl": 268
+  },
+  {
+   "label": "Çince",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7850",
+   "sl": 266
+  },
+  {
+   "label": "Yunanca",
+   "aliases": [
+    "Rumca"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9129",
+   "sl": 266
+  },
+  {
+   "label": "İbranice",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9288",
+   "sl": 264
+  },
+  {
+   "label": "Felemenkçe",
+   "aliases": [
+    "Hollandaca",
+    "Flemenkçe"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7411",
+   "sl": 257
+  },
+  {
+   "label": "İsveççe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9027",
+   "sl": 253
+  },
+  {
+   "label": "Lehçe",
+   "aliases": [
+    "Polonyaca"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q809",
+   "sl": 252
+  },
+  {
+   "label": "Türkçe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q256",
+   "sl": 248
+  },
+  {
+   "label": "Ukraynaca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8798",
+   "sl": 229
+  },
+  {
+   "label": "Fince",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1412",
+   "sl": 226
+  },
+  {
+   "label": "Sanskritçe",
+   "aliases": [
+    "Sanskrit"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q11059",
+   "sl": 224
+  },
+  {
+   "label": "Hintçe",
+   "aliases": [
+    "Hindi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1568",
+   "sl": 224
+  },
+  {
+   "label": "Çekçe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9056",
+   "sl": 222
+  },
+  {
+   "label": "Urduca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1617",
+   "sl": 219
+  },
+  {
+   "label": "Korece",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9176",
+   "sl": 218
+  },
+  {
+   "label": "Katalanca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7026",
+   "sl": 216
+  },
+  {
+   "label": "Danca",
+   "aliases": [
+    "Danimarkaca"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9035",
+   "sl": 213
+  },
+  {
+   "label": "Rumence",
+   "aliases": [
+    "Romence"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7913",
+   "sl": 212
+  },
+  {
+   "label": "Svahili dili",
+   "aliases": [
+    "Svahili",
+    "Svahilice",
+    "Swahili"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7838",
+   "sl": 210
+  },
+  {
+   "label": "Macarca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9067",
+   "sl": 208
+  },
+  {
+   "label": "Hırvatça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6654",
+   "sl": 202
+  },
+  {
+   "label": "Norveççe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9043",
+   "sl": 202
+  },
+  {
+   "label": "Bengalce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9610",
+   "sl": 202
+  },
+  {
+   "label": "Afrikaans",
+   "aliases": [
+    "Afrikanca"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q14196",
+   "sl": 197
+  },
+  {
+   "label": "Azerice",
+   "aliases": [
+    "Azerbaycan Türkçesi",
+    "Azerbaycanca",
+    "Azeri Türkçesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9292",
+   "sl": 196
+  },
+  {
+   "label": "Bulgarca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7918",
+   "sl": 196
+  },
+  {
+   "label": "Estonca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9072",
+   "sl": 195
+  },
+  {
+   "label": "İrlandaca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9142",
+   "sl": 193
+  },
+  {
+   "label": "Belarusça",
+   "aliases": [
+    "Beyaz Rusça"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9091",
+   "sl": 188
+  },
+  {
+   "label": "Endonezce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9240",
+   "sl": 186
+  },
+  {
+   "label": "İzlandaca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q294",
+   "sl": 185
+  },
+  {
+   "label": "Litvanca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9083",
+   "sl": 184
+  },
+  {
+   "label": "Ermenice",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8785",
+   "sl": 182
+  },
+  {
+   "label": "Slovakça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9058",
+   "sl": 182
+  },
+  {
+   "label": "Arnavutça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8748",
+   "sl": 181
+  },
+  {
+   "label": "Tamilce",
+   "aliases": [
+    "Tamil"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5885",
+   "sl": 181
+  },
+  {
+   "label": "Gürcüce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8108",
+   "sl": 179
+  },
+  {
+   "label": "Baskça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8752",
+   "sl": 179
+  },
+  {
+   "label": "Sırpça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9299",
+   "sl": 175
+  },
+  {
+   "label": "Letonca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9078",
+   "sl": 175
+  },
+  {
+   "label": "Tayca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9217",
+   "sl": 172
+  },
+  {
+   "label": "Slovence",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9063",
+   "sl": 170
+  },
+  {
+   "label": "Vietnamca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9199",
+   "sl": 168
+  },
+  {
+   "label": "Kazakça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9252",
+   "sl": 167
+  },
+  {
+   "label": "Oksitanca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14185",
+   "sl": 167
+  },
+  {
+   "label": "Galce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9309",
+   "sl": 165
+  },
+  {
+   "label": "Malayca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9237",
+   "sl": 164
+  },
+  {
+   "label": "Makedonca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9296",
+   "sl": 156
+  },
+  {
+   "label": "Yidiş",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8641",
+   "sl": 156
+  },
+  {
+   "label": "Kürtçe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q36368",
+   "sl": 147
+  },
+  {
+   "label": "Pencapça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q58635",
+   "sl": 145
+  },
+  {
+   "label": "Galiçyaca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9307",
+   "sl": 144
+  },
+  {
+   "label": "Maltaca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9166",
+   "sl": 144
+  },
+  {
+   "label": "Telugu",
+   "aliases": [
+    "Teluguca"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8097",
+   "sl": 144
+  },
+  {
+   "label": "Peştuca",
+   "aliases": [
+    "Puştuca"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q58680",
+   "sl": 144
+  },
+  {
+   "label": "Moğolca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9246",
+   "sl": 144
+  },
+  {
+   "label": "Özbekçe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9264",
+   "sl": 143
+  },
+  {
+   "label": "Tatarca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25285",
+   "sl": 142
+  },
+  {
+   "label": "Boşnakça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9303",
+   "sl": 141
+  },
+  {
+   "label": "Lüksemburgca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9051",
+   "sl": 141
+  },
+  {
+   "label": "Nepalce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33823",
+   "sl": 140
+  },
+  {
+   "label": "İskoç Galcesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9314",
+   "sl": 139
+  },
+  {
+   "label": "Kırgızca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9255",
+   "sl": 137
+  },
+  {
+   "label": "Bretonca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12107",
+   "sl": 137
+  },
+  {
+   "label": "Mandarin",
+   "aliases": [
+    "Mandarin Çincesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9192",
+   "sl": 135
+  },
+  {
+   "label": "Marathi",
+   "aliases": [
+    "Marathice"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1571",
+   "sl": 134
+  },
+  {
+   "label": "Amharca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q28244",
+   "sl": 134
+  },
+  {
+   "label": "Tagalogca",
+   "aliases": [
+    "Tagalog"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34057",
+   "sl": 131
+  },
+  {
+   "label": "Başkurtça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13389",
+   "sl": 129
+  },
+  {
+   "label": "Abhazca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5111",
+   "sl": 128
+  },
+  {
+   "label": "Tacikçe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9260",
+   "sl": 128
+  },
+  {
+   "label": "Birmanca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9228",
+   "sl": 128
+  },
+  {
+   "label": "Cava dili",
+   "aliases": [
+    "Cavaca"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q33549",
+   "sl": 128
+  },
+  {
+   "label": "Maorice",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q36451",
+   "sl": 128
+  },
+  {
+   "label": "Zuluca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q10179",
+   "sl": 128
+  },
+  {
+   "label": "Aramice",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q28602",
+   "sl": 127
+  },
+  {
+   "label": "Uygurca",
+   "aliases": [
+    "Uygur Türkçesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q13263",
+   "sl": 126
+  },
+  {
+   "label": "Gucaratça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5137",
+   "sl": 126
+  },
+  {
+   "label": "Keçuva dili",
+   "aliases": [
+    "Keçuvaca",
+    "Quechua"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5218",
+   "sl": 126
+  },
+  {
+   "label": "Türkmence",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9267",
+   "sl": 125
+  },
+  {
+   "label": "Kmerce",
+   "aliases": [
+    "Kamboçyaca"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9205",
+   "sl": 125
+  },
+  {
+   "label": "Çeçence",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33350",
+   "sl": 125
+  },
+  {
+   "label": "Tibetçe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34271",
+   "sl": 124
+  },
+  {
+   "label": "Hausa dili",
+   "aliases": [
+    "Hausaca",
+    "Hausa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q56475",
+   "sl": 124
+  },
+  {
+   "label": "Zazaca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q10199",
+   "sl": 122
+  },
+  {
+   "label": "Çuvaşça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33348",
+   "sl": 121
+  },
+  {
+   "label": "Osetçe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33968",
+   "sl": 121
+  },
+  {
+   "label": "Hawaii dili",
+   "aliases": [
+    "Hawaiice"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q33569",
+   "sl": 120
+  },
+  {
+   "label": "Somalice",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13275",
+   "sl": 119
+  },
+  {
+   "label": "Guarani dili",
+   "aliases": [
+    "Guarani"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q35876",
+   "sl": 117
+  },
+  {
+   "label": "Kırım Tatarcası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33357",
+   "sl": 116
+  },
+  {
+   "label": "Yakutça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34299",
+   "sl": 115
+  },
+  {
+   "label": "Laoca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9211",
+   "sl": 115
+  },
+  {
+   "label": "Frizce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25325",
+   "sl": 111
+  },
+  {
+   "label": "Seylanca",
+   "aliases": [
+    "Sinhala"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q13267",
+   "sl": 110
+  },
+  {
+   "label": "Romanca",
+   "aliases": [
+    "Romanes",
+    "Çingenece"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q13201",
+   "sl": 109
+  },
+  {
+   "label": "Korsikaca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33111",
+   "sl": 108
+  },
+  {
+   "label": "Avarca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29561",
+   "sl": 105
+  },
+  {
+   "label": "Sicilyaca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33973",
+   "sl": 105
+  },
+  {
+   "label": "Darice",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q178440",
+   "sl": 101
+  },
+  {
+   "label": "Gagavuzca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33457",
+   "sl": 100
+  },
+  {
+   "label": "Tuvaca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34119",
+   "sl": 98
+  },
+  {
+   "label": "Yoruba dili",
+   "aliases": [
+    "Yorubaca",
+    "Yoruba"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34311",
+   "sl": 97
+  },
+  {
+   "label": "Kantonca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9186",
+   "sl": 95
+  },
+  {
+   "label": "Süryanice",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33538",
+   "sl": 93
+  },
+  {
+   "label": "Filipince",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33298",
+   "sl": 91
+  },
+  {
+   "label": "Sümerce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q36790",
+   "sl": 90
+  },
+  {
+   "label": "Karakalpakça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33541",
+   "sl": 88
+  },
+  {
+   "label": "Ladino",
+   "aliases": [
+    "Yahudi İspanyolcası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q36196",
+   "sl": 86
+  },
+  {
+   "label": "Kalmukça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33634",
+   "sl": 78
+  },
+  {
+   "label": "Hakasça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33575",
+   "sl": 77
+  },
+  {
+   "label": "Hititçe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35668",
+   "sl": 75
+  },
+  {
+   "label": "Kumukça",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q36209",
+   "sl": 73
+  },
+  {
+   "label": "Lazca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1160372",
+   "sl": 66
+  },
+  {
+   "label": "Berberice",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35853",
+   "sl": 62
+  },
+  {
+   "label": "Altayca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q28176",
+   "sl": 61
+  },
+  {
+   "label": "Çerkesce",
+   "aliases": [
+    "Çerkezce"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q858543",
+   "sl": 29
+  }
+ ]
+}

@@ -1,0 +1,1069 @@
+{
+  "pool": "corba",
+  "mode": "a",
+  "expect": null,
+  "target": 80,
+  "source": [
+    "trwiki"
+  ],
+  "trimmed": 0,
+  "rows": [
+    {
+      "label": "Çorba",
+      "aliases": [
+        "Çorbalar",
+        "Soğuk çorba"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çorba",
+      "sl": 0
+    },
+    {
+      "label": "Beyran",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Beyran",
+      "sl": 0
+    },
+    {
+      "label": "Et suyu",
+      "aliases": [
+        "Bulyon",
+        "Kemik suyu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Et suyu",
+      "sl": 0
+    },
+    {
+      "label": "Gaspaço",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gaspaço",
+      "sl": 0
+    },
+    {
+      "label": "Harço",
+      "aliases": [
+        "Gürcü Kavurma"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Harço",
+      "sl": 0
+    },
+    {
+      "label": "Harira",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Harira",
+      "sl": 0
+    },
+    {
+      "label": "Hazır çorba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hazır çorba",
+      "sl": 0
+    },
+    {
+      "label": "Joumou çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Joumou çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Köfte çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Köfte çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Kremalı brokoli çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kremalı brokoli çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Mahluta çorbası",
+      "aliases": [
+        "Mahluta"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mahluta çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Sebze çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sebze çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Sodd",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sodd",
+      "sl": 0
+    },
+    {
+      "label": "Suaasat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Suaasat",
+      "sl": 0
+    },
+    {
+      "label": "Suimono",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Suimono",
+      "sl": 0
+    },
+    {
+      "label": "Tırşik çorbası",
+      "aliases": [
+        "Tırşik"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tırşik çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Yenilebilir kuş yuvası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yenilebilir kuş yuvası",
+      "sl": 0
+    },
+    {
+      "label": "Yuvalama",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yuvalama",
+      "sl": 0
+    },
+    {
+      "label": "Erişte çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Erişte çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Japon eriştesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Japon eriştesi",
+      "sl": 0
+    },
+    {
+      "label": "Lagman",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lagman (yemek)",
+      "sl": 0
+    },
+    {
+      "label": "Phở",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Phở",
+      "sl": 0
+    },
+    {
+      "label": "Soba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Soba (gıda)",
+      "sl": 0
+    },
+    {
+      "label": "Tavuk çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tavuk çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Cup-a-Soup",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cup-a-Soup",
+      "sl": 0
+    },
+    {
+      "label": "H. J. Heinz Company",
+      "aliases": [
+        "Heinz Company",
+        "Heinz"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:H. J. Heinz Company",
+      "sl": 0
+    },
+    {
+      "label": "Mrs. Grass",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mrs. Grass",
+      "sl": 0
+    },
+    {
+      "label": "Kissel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kissel",
+      "sl": 0
+    },
+    {
+      "label": "Ajoblanco",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ajoblanco",
+      "sl": 0
+    },
+    {
+      "label": "Borç çorbası",
+      "aliases": [
+        "Borş",
+        "Borş çorbası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Borç çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Okroşka",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Okroşka",
+      "sl": 0
+    },
+    {
+      "label": "Salmorejo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Salmorejo",
+      "sl": 0
+    },
+    {
+      "label": "Solyanka",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Solyanka",
+      "sl": 0
+    },
+    {
+      "label": "Tavşan yahnisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tavşan yahnisi",
+      "sl": 0
+    },
+    {
+      "label": "Mercimek çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mercimek çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Nardan aşı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nardan aşı",
+      "sl": 0
+    },
+    {
+      "label": "Patates çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Patates çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Toğga",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Toğga",
+      "sl": 0
+    },
+    {
+      "label": "Nikujaga",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nikujaga",
+      "sl": 0
+    },
+    {
+      "label": "Köpek balığı yüzgeci çorbası",
+      "aliases": [
+        "Köpekbalığı yüzgeci çorbası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Köpek balığı yüzgeci çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Yumurta damlası çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yumurta damlası çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Balık bulyon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Balık bulyon",
+      "sl": 0
+    },
+    {
+      "label": "Bourride",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bourride",
+      "sl": 0
+    },
+    {
+      "label": "Garbure bearnaise",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Garbure bearnaise",
+      "sl": 0
+    },
+    {
+      "label": "Petite marmite",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Petite marmite",
+      "sl": 0
+    },
+    {
+      "label": "Buridda",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Buridda",
+      "sl": 0
+    },
+    {
+      "label": "Butajiru",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Butajiru",
+      "sl": 0
+    },
+    {
+      "label": "Chankonabe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Chankonabe",
+      "sl": 0
+    },
+    {
+      "label": "Miso çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Miso çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Nabemono",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nabemono",
+      "sl": 0
+    },
+    {
+      "label": "Oden",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Oden",
+      "sl": 0
+    },
+    {
+      "label": "Shabu-shabu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Shabu-shabu",
+      "sl": 0
+    },
+    {
+      "label": "Sukiyaki",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sukiyaki",
+      "sl": 0
+    },
+    {
+      "label": "Tsukemen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tsukemen",
+      "sl": 0
+    },
+    {
+      "label": "Zōni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zōni",
+      "sl": 0
+    },
+    {
+      "label": "Zōsui",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zōsui",
+      "sl": 0
+    },
+    {
+      "label": "Bosintang",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bosintang",
+      "sl": 0
+    },
+    {
+      "label": "Budae-jjigae",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Budae-jjigae",
+      "sl": 0
+    },
+    {
+      "label": "Guk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Guk",
+      "sl": 0
+    },
+    {
+      "label": "Jeongol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Jeongol",
+      "sl": 0
+    },
+    {
+      "label": "Jjigae",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Jjigae",
+      "sl": 0
+    },
+    {
+      "label": "Seolleongtang",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Seolleongtang",
+      "sl": 0
+    },
+    {
+      "label": "Tteokguk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tteokguk",
+      "sl": 0
+    },
+    {
+      "label": "Caldo de pollo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Caldo de pollo",
+      "sl": 0
+    },
+    {
+      "label": "Caldo de queso",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Caldo de queso",
+      "sl": 0
+    },
+    {
+      "label": "Caldo de siete mares",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Caldo de siete mares",
+      "sl": 0
+    },
+    {
+      "label": "Caldo tlalpeño",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Caldo tlalpeño",
+      "sl": 0
+    },
+    {
+      "label": "Caldo Xóchitl",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Caldo Xóchitl",
+      "sl": 0
+    },
+    {
+      "label": "Clemole",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Clemole",
+      "sl": 0
+    },
+    {
+      "label": "Mancha manteles",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mancha manteles",
+      "sl": 0
+    },
+    {
+      "label": "Menudo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Menudo (çorba)",
+      "sl": 0
+    },
+    {
+      "label": "Mole de olla",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mole de olla",
+      "sl": 0
+    },
+    {
+      "label": "Nopalito",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nopalito",
+      "sl": 0
+    },
+    {
+      "label": "Pozole",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pozole",
+      "sl": 0
+    },
+    {
+      "label": "Tortilla çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tortilla çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Uha",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Uha",
+      "sl": 0
+    },
+    {
+      "label": "Tom yam",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tom yam",
+      "sl": 0
+    },
+    {
+      "label": "Tom yum kung",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tom yum kung",
+      "sl": 0
+    },
+    {
+      "label": "Analı kızlı köfte",
+      "aliases": [
+        "Analı kızlı",
+        "Analı Kızlı Çorbası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Analı kızlı köfte",
+      "sl": 0
+    },
+    {
+      "label": "Arabaşı",
+      "aliases": [
+        "Arap aşı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Arabaşı",
+      "sl": 0
+    },
+    {
+      "label": "Aş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Aş",
+      "sl": 0
+    },
+    {
+      "label": "Ayran çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ayran çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Badem çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Badem çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Balık çorbası",
+      "aliases": [
+        "Buğdaylı balık çorbası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Balık çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Bamya çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bamya çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Börek çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Börek çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Bulamaç çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bulamaç çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Cimcik aşı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cimcik aşı",
+      "sl": 0
+    },
+    {
+      "label": "Düğün çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Düğün çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Düğürcük çorbası",
+      "aliases": [
+        "Düurcuk Çorbası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Düğürcük çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Ecevit çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ecevit çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Ekşili çorba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ekşili çorba",
+      "sl": 0
+    },
+    {
+      "label": "Ezogelin çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ezogelin çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Fıtı çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fıtı çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Gemici çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gemici çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Gendüme çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gendüme çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Habenisk çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Habenisk çorbası",
+      "sl": 0
+    },
+    {
+      "label": "İskorpit çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:İskorpit çorbası",
+      "sl": 0
+    },
+    {
+      "label": "İşkembe çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:İşkembe çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Karalahana çorbası",
+      "aliases": [
+        "Kara lahana çorbası",
+        "Perteci"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Karalahana çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Kavut çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kavut çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Kestane çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kestane çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Köfteli çorbalar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Köfteli çorbalar",
+      "sl": 0
+    },
+    {
+      "label": "Kulak çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kulak çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Kumbursiye çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kumbursiye çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Kurut aşı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kurut aşı",
+      "sl": 0
+    },
+    {
+      "label": "Lablabi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lablabi",
+      "sl": 0
+    },
+    {
+      "label": "Lebeniye çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lebeniye çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Maraş ekşili çorba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Maraş ekşili çorba",
+      "sl": 0
+    },
+    {
+      "label": "Maş çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Maş çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Mayiriça çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mayiriça çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Mıcırık aşı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mıcırık aşı",
+      "sl": 0
+    },
+    {
+      "label": "Nohud-âb",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nohud-âb",
+      "sl": 0
+    },
+    {
+      "label": "Omaç aşı çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Omaç aşı çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Omaç çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Omaç çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Sulu köfte",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sulu köfte",
+      "sl": 0
+    },
+    {
+      "label": "Şehriyeli tavuk suyu çorba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şehriyeli tavuk suyu çorba",
+      "sl": 0
+    },
+    {
+      "label": "Tandır çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tandır çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Tarhana çorbası",
+      "aliases": [
+        "Tarhana",
+        "Kızılcık tarhanası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tarhana çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Tarhana köftesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tarhana köftesi",
+      "sl": 0
+    },
+    {
+      "label": "Tarhun çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tarhun çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Tennuri çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tennuri çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Terbiyeli ciğer çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Terbiyeli ciğer çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Tutmaç çorbası",
+      "aliases": [
+        "Tutmaç Aşı",
+        "Kesme çorbası",
+        "Erişte aşı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tutmaç çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Un çorbası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Un çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Yayla çorbası",
+      "aliases": [
+        "Yoğurt Çorbası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yayla çorbası",
+      "sl": 0
+    },
+    {
+      "label": "Hazır erişte",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hazır erişte",
+      "sl": 0
+    }
+  ]
+}

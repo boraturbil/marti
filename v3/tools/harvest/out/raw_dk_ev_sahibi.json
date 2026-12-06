@@ -1,0 +1,206 @@
+{
+ "pool": "dk_ev_sahibi",
+ "mode": "k",
+ "expect": 19,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Uruguay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q77",
+   "sl": 325
+  },
+  {
+   "label": "İtalya",
+   "aliases": [
+    "Italy"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38",
+   "sl": 409
+  },
+  {
+   "label": "Fransa",
+   "aliases": [
+    "France"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q142",
+   "sl": 428
+  },
+  {
+   "label": "Brezilya",
+   "aliases": [
+    "Brazil"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q155",
+   "sl": 387
+  },
+  {
+   "label": "İsviçre",
+   "aliases": [
+    "Switzerland"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39",
+   "sl": 387
+  },
+  {
+   "label": "İsveç",
+   "aliases": [
+    "Sweden"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34",
+   "sl": 370
+  },
+  {
+   "label": "Şili",
+   "aliases": [
+    "Chile"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q298",
+   "sl": 384
+  },
+  {
+   "label": "İngiltere",
+   "aliases": [
+    "England"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q21",
+   "sl": 328
+  },
+  {
+   "label": "Meksika",
+   "aliases": [
+    "Mexico"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q96",
+   "sl": 402
+  },
+  {
+   "label": "Almanya",
+   "aliases": [
+    "Batı Almanya",
+    "Germany"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q183",
+   "sl": 405
+  },
+  {
+   "label": "Arjantin",
+   "aliases": [
+    "Argentina"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q414",
+   "sl": 372
+  },
+  {
+   "label": "İspanya",
+   "aliases": [
+    "Spain"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q29",
+   "sl": 397
+  },
+  {
+   "label": "Amerika Birleşik Devletleri",
+   "aliases": [
+    "ABD",
+    "Amerika",
+    "United States"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q30",
+   "sl": 427
+  },
+  {
+   "label": "Güney Kore",
+   "aliases": [
+    "Kore",
+    "South Korea"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q884",
+   "sl": 356
+  },
+  {
+   "label": "Japonya",
+   "aliases": [
+    "Japan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q17",
+   "sl": 419
+  },
+  {
+   "label": "Güney Afrika",
+   "aliases": [
+    "Güney Afrika Cumhuriyeti",
+    "South Africa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q258",
+   "sl": 368
+  },
+  {
+   "label": "Rusya",
+   "aliases": [
+    "Russia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q159",
+   "sl": 421
+  },
+  {
+   "label": "Katar",
+   "aliases": [
+    "Qatar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q846",
+   "sl": 291
+  },
+  {
+   "label": "Kanada",
+   "aliases": [
+    "Canada"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q16",
+   "sl": 398
+  }
+ ],
+ "built": true
+}

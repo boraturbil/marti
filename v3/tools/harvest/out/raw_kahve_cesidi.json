@@ -1,0 +1,439 @@
+{
+ "pool": "kahve_cesidi",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Türk kahvesi",
+   "aliases": [
+    "Turkish coffee"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43022",
+   "sl": 69
+  },
+  {
+   "label": "Espresso",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q180289",
+   "sl": 73
+  },
+  {
+   "label": "Americano",
+   "aliases": [
+    "Amerikano",
+    "Caffè Americano"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2342866",
+   "sl": 13
+  },
+  {
+   "label": "Latte",
+   "aliases": [
+    "Caffè latte",
+    "Cafe latte"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q841774",
+   "sl": 50
+  },
+  {
+   "label": "Cappuccino",
+   "aliases": [
+    "Kapuçino",
+    "Kappuçino"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q159774",
+   "sl": 77
+  },
+  {
+   "label": "Mocha",
+   "aliases": [
+    "Moka",
+    "Caffè mocha"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q739929",
+   "sl": 42
+  },
+  {
+   "label": "Macchiato",
+   "aliases": [
+    "Makyato",
+    "Espresso macchiato"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q398487",
+   "sl": 10
+  },
+  {
+   "label": "Latte macchiato",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q22929",
+   "sl": 37
+  },
+  {
+   "label": "Flat white",
+   "aliases": [
+    "Flet vayt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q62449",
+   "sl": 26
+  },
+  {
+   "label": "Cortado",
+   "aliases": [
+    "Kortado"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q59072",
+   "sl": 33
+  },
+  {
+   "label": "Ristretto",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q59047",
+   "sl": 28
+  },
+  {
+   "label": "Lungo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q59048",
+   "sl": 25
+  },
+  {
+   "label": "Doppio",
+   "aliases": [
+    "Double espresso"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5297347",
+   "sl": 15
+  },
+  {
+   "label": "Affogato",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q59059",
+   "sl": 38
+  },
+  {
+   "label": "Filtre kahve",
+   "aliases": [
+    "Drip coffee"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1155703",
+   "sl": 26
+  },
+  {
+   "label": "Cold brew",
+   "aliases": [
+    "Soğuk demleme kahve"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5142444",
+   "sl": 23
+  },
+  {
+   "label": "Soğuk kahve",
+   "aliases": [
+    "Iced coffee",
+    "Buzlu kahve"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q968554",
+   "sl": 38
+  },
+  {
+   "label": "Frappé",
+   "aliases": [
+    "Frappe"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q750291",
+   "sl": 39
+  },
+  {
+   "label": "Frappuccino",
+   "aliases": [
+    "Frapuçino"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q766148",
+   "sl": 26
+  },
+  {
+   "label": "Dibek kahvesi",
+   "aliases": [
+    "Dibek"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Menengiç kahvesi",
+   "aliases": [
+    "Menengiç"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6585936",
+   "sl": 18
+  },
+  {
+   "label": "Mırra",
+   "aliases": [
+    "Mırra kahvesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6950939",
+   "sl": 10
+  },
+  {
+   "label": "İrlanda kahvesi",
+   "aliases": [
+    "Irish coffee"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q622954",
+   "sl": 44
+  },
+  {
+   "label": "Viyana kahvesi",
+   "aliases": [
+    "Wiener Melange"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q70461",
+   "sl": 22
+  },
+  {
+   "label": "Café au lait",
+   "aliases": [
+    "Sütlü kahve"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q259109",
+   "sl": 23
+  },
+  {
+   "label": "Café con leche",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1061720",
+   "sl": 14
+  },
+  {
+   "label": "Dalgona kahvesi",
+   "aliases": [
+    "Dalgona"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q89638559",
+   "sl": 25
+  },
+  {
+   "label": "Espresso tonic",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q28683512",
+   "sl": 7
+  },
+  {
+   "label": "Café bombón",
+   "aliases": [
+    "Cafe bombon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3821876",
+   "sl": 8
+  },
+  {
+   "label": "Bicerin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q83539",
+   "sl": 28
+  },
+  {
+   "label": "Galão",
+   "aliases": [
+    "Galao"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q59040",
+   "sl": 19
+  },
+  {
+   "label": "Mazagran",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3303052",
+   "sl": 5
+  },
+  {
+   "label": "Red eye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q200594",
+   "sl": 61
+  },
+  {
+   "label": "Caffè corretto",
+   "aliases": [
+    "Corretto"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q62451",
+   "sl": 21
+  },
+  {
+   "label": "Kopi Luwak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q213908",
+   "sl": 55
+  },
+  {
+   "label": "Vietnam kahvesi",
+   "aliases": [
+    "Cà phê sữa đá"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2673042",
+   "sl": 26
+  },
+  {
+   "label": "Arap kahvesi",
+   "aliases": [
+    "Arabic coffee"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1150728",
+   "sl": 36
+  },
+  {
+   "label": "Kervansaray kahvesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Cilveli kahve",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Süvari kahvesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q116283585",
+   "sl": 0
+  },
+  {
+   "label": "Damla sakızlı kahve",
+   "aliases": [
+    "Sakızlı Türk kahvesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Hazır kahve",
+   "aliases": [
+    "Granül kahve",
+    "Nescafe"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q858049",
+   "sl": 50
+  },
+  {
+   "label": "Kafeinsiz kahve",
+   "aliases": [
+    "Decaf"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3497571",
+   "sl": 27
+  },
+  {
+   "label": "Arabica",
+   "aliases": [
+    "Arabika"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47685",
+   "sl": 64
+  },
+  {
+   "label": "Robusta",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q47532",
+   "sl": 46
+  }
+ ]
+}

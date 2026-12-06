@@ -30,7 +30,7 @@ if (!D || typeof D.hasPlate !== 'function' || typeof D.plateId !== 'function') {
 
 // --- soruları yükle
 global.PUSULLA_QUESTIONS = [];
-['data/q_demo.js', 'data/q_demo2.js'].forEach(function (f) {
+['data/q_demo.js', 'data/q_demo2.js', 'data/q_new100.js'].forEach(function (f) {
   var src = fs.readFileSync(path.join(V3, f), 'utf8');
   new Function('window', 'globalThis', src)(global, global);
 });

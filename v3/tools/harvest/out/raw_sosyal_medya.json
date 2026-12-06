@@ -1,0 +1,1978 @@
+{
+  "pool": "sosyal_medya",
+  "mode": "a",
+  "expect": null,
+  "target": 150,
+  "source": [
+    "wikidata"
+  ],
+  "trimmed": 0,
+  "rows": [
+    {
+      "label": "Facebook",
+      "aliases": [
+        "tr-tr.facebook.com",
+        "m.facebook.com",
+        "web.facebook.com",
+        "www.facebook.com"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q355",
+      "sl": 264
+    },
+    {
+      "label": "YouTube",
+      "aliases": [
+        "www.youtube.com",
+        "youtu.be",
+        "Youtube.com"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q866",
+      "sl": 245
+    },
+    {
+      "label": "X",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q918",
+      "sl": 208
+    },
+    {
+      "label": "TikTok",
+      "aliases": [
+        "Tik Tok"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q48938223",
+      "sl": 139
+    },
+    {
+      "label": "Spotify",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q689141",
+      "sl": 104
+    },
+    {
+      "label": "OpenStreetMap",
+      "aliases": [
+        "ASH",
+        "Açık Sokak Haritası",
+        "OSM project",
+        "OpenStreetMap project"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q936",
+      "sl": 98
+    },
+    {
+      "label": "Reddit",
+      "aliases": [
+        "reddit.com"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q1136",
+      "sl": 92
+    },
+    {
+      "label": "eBay",
+      "aliases": [],
+      "year": 1995,
+      "approx": false,
+      "src": "Q58024",
+      "sl": 91
+    },
+    {
+      "label": "Myspace",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q40629",
+      "sl": 89
+    },
+    {
+      "label": "Vkontakte",
+      "aliases": [
+        "vk.com"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q116933",
+      "sl": 86
+    },
+    {
+      "label": "LinkedIn",
+      "aliases": [],
+      "year": 2002,
+      "approx": false,
+      "src": "Q213660",
+      "sl": 86
+    },
+    {
+      "label": "Snapchat",
+      "aliases": [
+        "Snap",
+        "Snapchat Android app"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q333618",
+      "sl": 82
+    },
+    {
+      "label": "GitHub",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q364",
+      "sl": 81
+    },
+    {
+      "label": "Flickr",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q103204",
+      "sl": 74
+    },
+    {
+      "label": "Blogger",
+      "aliases": [
+        "Blogger.com",
+        "Blogspot",
+        "Blogspot.com",
+        "Buloger",
+        "Bulogır",
+        "Blogger beta",
+        "Google Blogger"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q171186",
+      "sl": 74
+    },
+    {
+      "label": "Baidu",
+      "aliases": [
+        "Baidu Inc.",
+        "Bǎidù",
+        "baidu.com",
+        "BIDU",
+        "Baidu Group"
+      ],
+      "year": 2000,
+      "approx": false,
+      "src": "Q14772",
+      "sl": 71
+    },
+    {
+      "label": "Threads",
+      "aliases": [
+        "Meta Threads",
+        "P92",
+        "Project 92",
+        "threads.net"
+      ],
+      "year": 2023,
+      "approx": false,
+      "src": "Q120281745",
+      "sl": 67
+    },
+    {
+      "label": "Viber",
+      "aliases": [
+        "Rakuten Viber Messenger",
+        "Rakuten Viber"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q332707",
+      "sl": 67
+    },
+    {
+      "label": "SoundCloud",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q568769",
+      "sl": 66
+    },
+    {
+      "label": "WeChat",
+      "aliases": [
+        "Weixin",
+        "Wēixìn"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q283233",
+      "sl": 65
+    },
+    {
+      "label": "Last.fm",
+      "aliases": [],
+      "year": 2002,
+      "approx": false,
+      "src": "Q183718",
+      "sl": 62
+    },
+    {
+      "label": "Vimeo",
+      "aliases": [
+        "vimeo.com"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q156376",
+      "sl": 56
+    },
+    {
+      "label": "Quora",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q51711",
+      "sl": 56
+    },
+    {
+      "label": "ICQ",
+      "aliases": [
+        "I SEE K-YOU",
+        "I SEEK YOU"
+      ],
+      "year": 1996,
+      "approx": false,
+      "src": "Q58166",
+      "sl": 53
+    },
+    {
+      "label": "MyHeritage",
+      "aliases": [
+        "MyHeritage.com"
+      ],
+      "year": 2003,
+      "approx": false,
+      "src": "Q589757",
+      "sl": 52
+    },
+    {
+      "label": "Vine",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q3700238",
+      "sl": 51
+    },
+    {
+      "label": "Truth Social",
+      "aliases": [
+        "TruthSocial"
+      ],
+      "year": 2021,
+      "approx": false,
+      "src": "Q109001687",
+      "sl": 50
+    },
+    {
+      "label": "incel",
+      "aliases": [
+        "incels",
+        "AFC",
+        "involuntary celibate",
+        "love-shy",
+        "permavirgin",
+        "involuntarily celibate",
+        "blue-baller",
+        "incelibate"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q332395",
+      "sl": 49
+    },
+    {
+      "label": "Tinder",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q15078152",
+      "sl": 48
+    },
+    {
+      "label": "Bluesky",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q78194383",
+      "sl": 48
+    },
+    {
+      "label": "Odnoklassniki",
+      "aliases": [
+        "OK.ru"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q1123836",
+      "sl": 47
+    },
+    {
+      "label": "LiveJournal",
+      "aliases": [
+        "livejournal.com"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q219523",
+      "sl": 46
+    },
+    {
+      "label": "Newgrounds",
+      "aliases": [],
+      "year": 1995,
+      "approx": false,
+      "src": "Q263655",
+      "sl": 46
+    },
+    {
+      "label": "İNaturalist",
+      "aliases": [
+        "iNat"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q16958215",
+      "sl": 45
+    },
+    {
+      "label": "Orkut",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q231396",
+      "sl": 44
+    },
+    {
+      "label": "Goodreads",
+      "aliases": [
+        "Good reads",
+        "goodreads.com",
+        "www.goodreads.com"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q2359213",
+      "sl": 43
+    },
+    {
+      "label": "Dailymotion",
+      "aliases": [
+        "dai.ly",
+        "Daily Motion"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q769222",
+      "sl": 42
+    },
+    {
+      "label": "ResearchGate",
+      "aliases": [
+        "researchgate.com",
+        "researchgate.net",
+        "ResearchGate GmbH",
+        "facebook for research"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q754454",
+      "sl": 41
+    },
+    {
+      "label": "Sina Weibo",
+      "aliases": [
+        "Weibo"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q92526",
+      "sl": 41
+    },
+    {
+      "label": "chess.com",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q16829376",
+      "sl": 40
+    },
+    {
+      "label": "Line",
+      "aliases": [
+        "LINE Messenger"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q602471",
+      "sl": 39
+    },
+    {
+      "label": "Rakuten",
+      "aliases": [
+        "Rakuten Group",
+        "Rakuten Kabushiki-gaisha",
+        "Rakuten Kabushiki-kaisha"
+      ],
+      "year": 1997,
+      "approx": false,
+      "src": "Q973054",
+      "sl": 38
+    },
+    {
+      "label": "Academia.edu",
+      "aliases": [
+        "Academia"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q2777905",
+      "sl": 37
+    },
+    {
+      "label": "Ask.fm",
+      "aliases": [
+        "askfm.pro",
+        "ASKfm"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q309959",
+      "sl": 36
+    },
+    {
+      "label": "Lichess",
+      "aliases": [
+        "lichess.org"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q19831807",
+      "sl": 35
+    },
+    {
+      "label": "9GAG",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q277421",
+      "sl": 35
+    },
+    {
+      "label": "Tencent QQ",
+      "aliases": [
+        "k-you-k-you",
+        "KYOUKYOU",
+        "OICQ",
+        "OPEN-ICQ",
+        "OpenICQ",
+        "QICQ"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q857640",
+      "sl": 35
+    },
+    {
+      "label": "Bilibili",
+      "aliases": [
+        "B Site",
+        "Mikufans"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q3077586",
+      "sl": 34
+    },
+    {
+      "label": "Google Buzz",
+      "aliases": [
+        "Google Buzz service",
+        "Buzz by Google"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q476786",
+      "sl": 33
+    },
+    {
+      "label": "Xiaohongshu",
+      "aliases": [
+        "RED",
+        "XHS",
+        "RedNote"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q55637991",
+      "sl": 31
+    },
+    {
+      "label": "Foursquare City Guide",
+      "aliases": [
+        "Foursquare app",
+        "Foursquare Şehir Rehberi",
+        "Foursquare uygulaması"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q62024514",
+      "sl": 31
+    },
+    {
+      "label": "GitLab",
+      "aliases": [
+        "Zoom",
+        "Git Lab"
+      ],
+      "year": 2011,
+      "approx": true,
+      "src": "Q16639197",
+      "sl": 30
+    },
+    {
+      "label": "Letterboxd",
+      "aliases": [
+        "Letterboxd Vote"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q18709181",
+      "sl": 30
+    },
+    {
+      "label": "Parler",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q64852796",
+      "sl": 30
+    },
+    {
+      "label": "YouTube Shorts",
+      "aliases": [
+        "Shorts",
+        "YT Shorts"
+      ],
+      "year": 2020,
+      "approx": false,
+      "src": "Q99438379",
+      "sl": 30
+    },
+    {
+      "label": "Encyclopedia Dramatica",
+      "aliases": [
+        "Encyclopaedia Dramatica"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q159540",
+      "sl": 29
+    },
+    {
+      "label": "Medium",
+      "aliases": [
+        "A Medium Corporation",
+        "medium.com"
+      ],
+      "year": 2012,
+      "approx": false,
+      "src": "Q16186120",
+      "sl": 29
+    },
+    {
+      "label": "Gab",
+      "aliases": [
+        "Gab Social",
+        "gab.ai",
+        "gab.com"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q28134981",
+      "sl": 29
+    },
+    {
+      "label": "Rutube",
+      "aliases": [
+        "rutube.ru"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q372827",
+      "sl": 26
+    },
+    {
+      "label": "NoFap",
+      "aliases": [
+        "fapstinence",
+        "No Fap manospere",
+        "NoFap androsphere community"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q20657453",
+      "sl": 25
+    },
+    {
+      "label": "Bebo",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q813559",
+      "sl": 25
+    },
+    {
+      "label": "Yelp",
+      "aliases": [
+        "Yelp Inc",
+        "Yelp Incorporated",
+        "Yelp.com"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q2299611",
+      "sl": 24
+    },
+    {
+      "label": "XING",
+      "aliases": [
+        "New Work SE"
+      ],
+      "year": 2003,
+      "approx": false,
+      "src": "Q681849",
+      "sl": 24
+    },
+    {
+      "label": "Netlog",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q1138672",
+      "sl": 23
+    },
+    {
+      "label": "Yammer",
+      "aliases": [
+        "Viva Engage"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q131910",
+      "sl": 23
+    },
+    {
+      "label": "Friendster",
+      "aliases": [],
+      "year": 2002,
+      "approx": false,
+      "src": "Q1347103",
+      "sl": 22
+    },
+    {
+      "label": "PlayStation Home",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q1758399",
+      "sl": 22
+    },
+    {
+      "label": "Alumniportal Deutschland",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q255683",
+      "sl": 22
+    },
+    {
+      "label": "Shōsetsuka ni Narō",
+      "aliases": [
+        "syosetu.com",
+        "Syosetu",
+        "Shosetsuka ni Naro",
+        "Shosetsuka ni Narou",
+        "Shousetsuka ni Narou",
+        "Syosetsu"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q3281156",
+      "sl": 22
+    },
+    {
+      "label": "Lemmy",
+      "aliases": [
+        "LemmyNet"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q84777032",
+      "sl": 22
+    },
+    {
+      "label": "BreadTube",
+      "aliases": [
+        "LeftTube"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q97184885",
+      "sl": 22
+    },
+    {
+      "label": "identi.ca",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q28773",
+      "sl": 22
+    },
+    {
+      "label": "Indymedia",
+      "aliases": [
+        "IMC",
+        "Independent Media Center"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q1137514",
+      "sl": 21
+    },
+    {
+      "label": "Moltbook",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q137946832",
+      "sl": 21
+    },
+    {
+      "label": "MyAnimeList",
+      "aliases": [
+        "MAL",
+        "my anime list",
+        "MyAnimeList.net"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q4044680",
+      "sl": 21
+    },
+    {
+      "label": "Douban",
+      "aliases": [
+        "douban.com"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q5299559",
+      "sl": 21
+    },
+    {
+      "label": "Cyworld",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q29760",
+      "sl": 21
+    },
+    {
+      "label": "hi5",
+      "aliases": [
+        "hi5.com"
+      ],
+      "year": 2003,
+      "approx": false,
+      "src": "Q1777270",
+      "sl": 20
+    },
+    {
+      "label": "Behance",
+      "aliases": [
+        "Bēhance",
+        "behance.com",
+        "behance.net"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q4880667",
+      "sl": 20
+    },
+    {
+      "label": "Renren",
+      "aliases": [
+        "renren.com"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q784022",
+      "sl": 20
+    },
+    {
+      "label": "BoardGameGeek",
+      "aliases": [
+        "BGG",
+        "Board Game Geek",
+        "Boardgame Geek"
+      ],
+      "year": 2000,
+      "approx": false,
+      "src": "Q887528",
+      "sl": 20
+    },
+    {
+      "label": "Ello",
+      "aliases": [
+        "Ello.co"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q18136409",
+      "sl": 19
+    },
+    {
+      "label": "Zenodo",
+      "aliases": [
+        "zenodo.org"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q22661177",
+      "sl": 19
+    },
+    {
+      "label": "Kuaishou",
+      "aliases": [
+        "Kwai",
+        "Gif Show",
+        "GifShow",
+        "Snack Video",
+        "Kuàishǒu",
+        "quick hand",
+        "kuai.com",
+        "kuaishou.com"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q47015540",
+      "sl": 19
+    },
+    {
+      "label": "Likee",
+      "aliases": [
+        "LIKE"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q71207116",
+      "sl": 19
+    },
+    {
+      "label": "Windows Live Spaces",
+      "aliases": [
+        "MSN Spaces"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q876646",
+      "sl": 19
+    },
+    {
+      "label": "BookTok",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q108685091",
+      "sl": 18
+    },
+    {
+      "label": "SlideShare",
+      "aliases": [
+        "slideshare.net"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q1426432",
+      "sl": 18
+    },
+    {
+      "label": "Steemit",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q27576907",
+      "sl": 18
+    },
+    {
+      "label": "Pixelfed",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q60691545",
+      "sl": 18
+    },
+    {
+      "label": "MeWe",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q62639540",
+      "sl": 18
+    },
+    {
+      "label": "Hacker News",
+      "aliases": [
+        "HackerNews",
+        "Startup News",
+        "y combinator news",
+        "ycombinator news",
+        "news.ycombinator.com"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q686797",
+      "sl": 18
+    },
+    {
+      "label": "NAFO",
+      "aliases": [
+        "OFAN"
+      ],
+      "year": 2022,
+      "approx": false,
+      "src": "Q113640505",
+      "sl": 17
+    },
+    {
+      "label": "Ning",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q253889",
+      "sl": 17
+    },
+    {
+      "label": "Geni",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q2621214",
+      "sl": 17
+    },
+    {
+      "label": "Plurk",
+      "aliases": [
+        "plurk.com"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q32111",
+      "sl": 17
+    },
+    {
+      "label": "Mixi",
+      "aliases": [],
+      "year": 1999,
+      "approx": true,
+      "src": "Q1051289",
+      "sl": 16
+    },
+    {
+      "label": "Friendica",
+      "aliases": [
+        "Friendika",
+        "mistpark"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q1464506",
+      "sl": 16
+    },
+    {
+      "label": "Zhihu",
+      "aliases": [
+        "zhihu.com"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q15898172",
+      "sl": 16
+    },
+    {
+      "label": "Giphy",
+      "aliases": [
+        "giphy.com"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q17054335",
+      "sl": 16
+    },
+    {
+      "label": "Gettr",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q107392911",
+      "sl": 15
+    },
+    {
+      "label": "IBM Cloud Video",
+      "aliases": [
+        "IBM Watson Media",
+        "Ustream",
+        "ustream.tv"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q1093541",
+      "sl": 15
+    },
+    {
+      "label": "Minds",
+      "aliases": [
+        "minds.com"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q21006490",
+      "sl": 15
+    },
+    {
+      "label": "Bumble",
+      "aliases": [
+        "Bumble App",
+        "Bumble Dating"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q21233433",
+      "sl": 15
+    },
+    {
+      "label": "ModDB",
+      "aliases": [],
+      "year": 2002,
+      "approx": false,
+      "src": "Q2983178",
+      "sl": 15
+    },
+    {
+      "label": "Qzone",
+      "aliases": [
+        "Q-Zone",
+        "QQzone"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q986608",
+      "sl": 15
+    },
+    {
+      "label": "Ukrayna BT Ordusu",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q111048345",
+      "sl": 14
+    },
+    {
+      "label": "Tagged",
+      "aliases": [
+        "tagged.com"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q1419343",
+      "sl": 14
+    },
+    {
+      "label": "Aparat",
+      "aliases": [
+        "aparat.com"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q16045816",
+      "sl": 14
+    },
+    {
+      "label": "Anobii",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q306936",
+      "sl": 14
+    },
+    {
+      "label": "Ekşi Sözlük",
+      "aliases": [
+        "eksisozluk",
+        "eksisozluk.com",
+        "sourtimes.org",
+        "Sour Dictionary"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q5350642",
+      "sl": 14
+    },
+    {
+      "label": "SixDegrees",
+      "aliases": [
+        "SixDegrees.com"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q7532624",
+      "sl": 14
+    },
+    {
+      "label": "Hyves",
+      "aliases": [
+        "hyves.nl"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q1056882",
+      "sl": 13
+    },
+    {
+      "label": "Meetup",
+      "aliases": [
+        "Meetup.com"
+      ],
+      "year": 2002,
+      "approx": false,
+      "src": "Q1625371",
+      "sl": 13
+    },
+    {
+      "label": "JDN Viadeo",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q181592",
+      "sl": 13
+    },
+    {
+      "label": "Miitomo",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q22662086",
+      "sl": 13
+    },
+    {
+      "label": "OkCupid",
+      "aliases": [
+        "OkC"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q1138914",
+      "sl": 12
+    },
+    {
+      "label": "Brainly",
+      "aliases": [
+        "Eodev.com"
+      ],
+      "year": 2018,
+      "approx": false,
+      "src": "Q16971795",
+      "sl": 12
+    },
+    {
+      "label": "Pleroma",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q60691066",
+      "sl": 12
+    },
+    {
+      "label": "Mixcloud",
+      "aliases": [
+        "mixcloud.com"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q6883832",
+      "sl": 12
+    },
+    {
+      "label": "Dribbble",
+      "aliases": [
+        "dribbble.com"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q7605173",
+      "sl": 12
+    },
+    {
+      "label": "Koo",
+      "aliases": [
+        "Koo App"
+      ],
+      "year": 2020,
+      "approx": false,
+      "src": "Q97621095",
+      "sl": 12
+    },
+    {
+      "label": "imeem",
+      "aliases": [
+        "imeem.com"
+      ],
+      "year": 2003,
+      "approx": false,
+      "src": "Q200001",
+      "sl": 11
+    },
+    {
+      "label": "Yandex.Zen",
+      "aliases": [
+        "Zen",
+        "Dzen"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q29223522",
+      "sl": 11
+    },
+    {
+      "label": "Flixster",
+      "aliases": [
+        "flixster.com"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q2943520",
+      "sl": 11
+    },
+    {
+      "label": "İTunes Ping",
+      "aliases": [
+        "Ping"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q300911",
+      "sl": 11
+    },
+    {
+      "label": "Cloob",
+      "aliases": [
+        "cloob.com"
+      ],
+      "year": 2004,
+      "approx": false,
+      "src": "Q4706566",
+      "sl": 11
+    },
+    {
+      "label": "Firefox Add-ons",
+      "aliases": [
+        "addons.mozilla.org",
+        "AMO",
+        "UMO",
+        "Mozilla Add-ons",
+        "Mozilla Update"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q604841",
+      "sl": 11
+    },
+    {
+      "label": "Amino",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q64221183",
+      "sl": 11
+    },
+    {
+      "label": "OpenFeint",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q1049664",
+      "sl": 10
+    },
+    {
+      "label": "UpScrolled",
+      "aliases": [],
+      "year": 2025,
+      "approx": false,
+      "src": "Q135273478",
+      "sl": 10
+    },
+    {
+      "label": "Wiser.org",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1625220",
+      "sl": 10
+    },
+    {
+      "label": "funk",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q23786473",
+      "sl": 10
+    },
+    {
+      "label": "Ameba",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q2597254",
+      "sl": 10
+    },
+    {
+      "label": "NK.pl",
+      "aliases": [
+        "Nasza-klasa.pl",
+        "pamiec"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2706647",
+      "sl": 10
+    },
+    {
+      "label": "BookTube",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q30672339",
+      "sl": 10
+    },
+    {
+      "label": "AcFun",
+      "aliases": [
+        "acfun.cn"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q3077675",
+      "sl": 10
+    },
+    {
+      "label": "App.net",
+      "aliases": [
+        "ADN",
+        "appdotnet"
+      ],
+      "year": 2012,
+      "approx": false,
+      "src": "Q4026853",
+      "sl": 10
+    },
+    {
+      "label": "Skyrock",
+      "aliases": [
+        "Skyblog",
+        "Skyrock Blog",
+        "Skyrock.com"
+      ],
+      "year": 2002,
+      "approx": false,
+      "src": "Q517136",
+      "sl": 10
+    },
+    {
+      "label": "Douyin",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q65924658",
+      "sl": 10
+    },
+    {
+      "label": "ShareChat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q66769115",
+      "sl": 10
+    },
+    {
+      "label": "Terrorgram",
+      "aliases": [
+        "Terrorgram collective"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q115817776",
+      "sl": 9
+    },
+    {
+      "label": "Zalo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16481045",
+      "sl": 9
+    },
+    {
+      "label": "23snaps",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q16927750",
+      "sl": 9
+    },
+    {
+      "label": "Tsu",
+      "aliases": [
+        "Display",
+        "Tsū"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q18814832",
+      "sl": 9
+    },
+    {
+      "label": "Elgg",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q2662124",
+      "sl": 9
+    },
+    {
+      "label": "StudiVZ",
+      "aliases": [
+        "MeinVZ"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q292220",
+      "sl": 9
+    },
+    {
+      "label": "CodePen",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q30594871",
+      "sl": 9
+    },
+    {
+      "label": "ipernity",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q355078",
+      "sl": 9
+    },
+    {
+      "label": "FetLife",
+      "aliases": [
+        "Fet",
+        "fetlife.com"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q5445894",
+      "sl": 9
+    },
+    {
+      "label": "Storify",
+      "aliases": [
+        "Storify Inc."
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q555906",
+      "sl": 9
+    },
+    {
+      "label": "Be My Eyes",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q56298782",
+      "sl": 9
+    },
+    {
+      "label": "Tellonym",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q65245762",
+      "sl": 9
+    },
+    {
+      "label": "Nexus Mods",
+      "aliases": [
+        "nexusmods.com",
+        "NexusMods"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q7021267",
+      "sl": 9
+    },
+    {
+      "label": "Virtuous Pedophiles",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q7935243",
+      "sl": 9
+    },
+    {
+      "label": "Miiverse",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q9032999",
+      "sl": 9
+    },
+    {
+      "label": "Gitee",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q97173031",
+      "sl": 9
+    },
+    {
+      "label": "Clean Clothes Campaign",
+      "aliases": [
+        "CCC",
+        "Clean Clothes",
+        "Schone Kleren Campagne"
+      ],
+      "year": 1989,
+      "approx": false,
+      "src": "Q114586681",
+      "sl": 8
+    },
+    {
+      "label": "Lemon8",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q117384741",
+      "sl": 8
+    },
+    {
+      "label": "Voat",
+      "aliases": [
+        "Voat Inc.",
+        "voat.co"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q20488799",
+      "sl": 8
+    },
+    {
+      "label": "BuddyPress",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2264497",
+      "sl": 8
+    },
+    {
+      "label": "Raya",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q22908152",
+      "sl": 8
+    },
+    {
+      "label": "Livemocha",
+      "aliases": [
+        "livemochas.com"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q2523680",
+      "sl": 8
+    },
+    {
+      "label": "OpenHistoricalMap",
+      "aliases": [
+        "OHM",
+        "Open Historical Map",
+        "OHM project",
+        "OpenHistoricalMap project"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q25384440",
+      "sl": 8
+    },
+    {
+      "label": "Hello",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q27609125",
+      "sl": 8
+    },
+    {
+      "label": "43 Things",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q2776509",
+      "sl": 8
+    },
+    {
+      "label": "Jodel",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q28088943",
+      "sl": 8
+    },
+    {
+      "label": "Gfycat",
+      "aliases": [
+        "gfycat.com"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q28134994",
+      "sl": 8
+    },
+    {
+      "label": "Pikabu",
+      "aliases": [
+        "Pikabu.ru"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q28667159",
+      "sl": 8
+    },
+    {
+      "label": "Yubo",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q28957086",
+      "sl": 8
+    },
+    {
+      "label": "Marathonbet",
+      "aliases": [
+        "marathonbet.com"
+      ],
+      "year": 1997,
+      "approx": false,
+      "src": "Q4281101",
+      "sl": 8
+    },
+    {
+      "label": "Ravelry",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q544251",
+      "sl": 8
+    },
+    {
+      "label": "Houseparty",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q55639916",
+      "sl": 8
+    },
+    {
+      "label": "Misskey",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q60691273",
+      "sl": 8
+    },
+    {
+      "label": "GREE",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q1007089",
+      "sl": 7
+    },
+    {
+      "label": "Dissernet",
+      "aliases": [
+        "dissernet.org"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q15801523",
+      "sl": 7
+    },
+    {
+      "label": "Yahoo! Meme",
+      "aliases": [
+        "Meme"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q2471404",
+      "sl": 7
+    },
+    {
+      "label": "My World@Mail.Ru",
+      "aliases": [
+        "Moi Mir"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q4299858",
+      "sl": 7
+    },
+    {
+      "label": "Nextdoor",
+      "aliases": [
+        "nextdoor.com"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q7021239",
+      "sl": 7
+    },
+    {
+      "label": "Kaixin001",
+      "aliases": [
+        "kaixin001.com"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q1016982",
+      "sl": 6
+    },
+    {
+      "label": "SpaceHey",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q107123627",
+      "sl": 6
+    },
+    {
+      "label": "Bookstagram",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109017602",
+      "sl": 6
+    },
+    {
+      "label": "Facebook Reels",
+      "aliases": [
+        "Reels on Facebook"
+      ],
+      "year": 2019,
+      "approx": false,
+      "src": "Q115806731",
+      "sl": 6
+    },
+    {
+      "label": "Geograph Britain and Ireland",
+      "aliases": [
+        "Geograph British Isles",
+        "Geograph Ireland",
+        "Geograph-BI"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1503119",
+      "sl": 6
+    },
+    {
+      "label": "Dcard",
+      "aliases": [
+        "D card",
+        "dcard.tw"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q22101169",
+      "sl": 6
+    },
+    {
+      "label": "PatientsLikeMe",
+      "aliases": [
+        "patientslikeme.com"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q3368754",
+      "sl": 6
+    },
+    {
+      "label": "livelib.ru",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q4043098",
+      "sl": 6
+    },
+    {
+      "label": "Facebook Dating",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q55973596",
+      "sl": 6
+    },
+    {
+      "label": "Stan Twitter",
+      "aliases": [
+        "stan culture"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q60765722",
+      "sl": 6
+    },
+    {
+      "label": "plurality",
+      "aliases": [
+        "plural",
+        "pluripsychism",
+        "polypsychic",
+        "polypsychism"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6935011",
+      "sl": 6
+    },
+    {
+      "label": "Komoot",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q75804465",
+      "sl": 6
+    },
+    {
+      "label": "Triller",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q98382038",
+      "sl": 6
+    },
+    {
+      "label": "ASmallWorld",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q1051021",
+      "sl": 5
+    },
+    {
+      "label": "MDK",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q15889126",
+      "sl": 5
+    },
+    {
+      "label": "Yik Yak",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q18216046",
+      "sl": 5
+    },
+    {
+      "label": "Babelio",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q2877812",
+      "sl": 5
+    },
+    {
+      "label": "Me2day",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q310246",
+      "sl": 5
+    },
+    {
+      "label": "Naver TV",
+      "aliases": [
+        "NAVER Now",
+        "Naver TV Cast",
+        "NaverTV",
+        "tv.naver.com"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q64822152",
+      "sl": 5
+    },
+    {
+      "label": "Clash",
+      "aliases": [
+        "Byte"
+      ],
+      "year": 2020,
+      "approx": false,
+      "src": "Q83639187",
+      "sl": 5
+    },
+    {
+      "label": "BookMooch",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q32813",
+      "sl": 5
+    },
+    {
+      "label": "iWiW",
+      "aliases": [
+        "Who is Who",
+        "WiW"
+      ],
+      "year": 2002,
+      "approx": false,
+      "src": "Q56173",
+      "sl": 5
+    }
+  ]
+}

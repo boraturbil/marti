@@ -1,0 +1,508 @@
+{
+ "pool": "makarna",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Spagetti",
+   "aliases": [
+    "Spaghetti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20026",
+   "sl": 94
+  },
+  {
+   "label": "Penne",
+   "aliases": [
+    "Kalem makarna"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1063736",
+   "sl": 40
+  },
+  {
+   "label": "Fusilli",
+   "aliases": [
+    "Burgu makarna",
+    "Burgu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19966",
+   "sl": 38
+  },
+  {
+   "label": "Farfalle",
+   "aliases": [
+    "Kelebek makarna",
+    "Fiyonk makarna"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19952",
+   "sl": 35
+  },
+  {
+   "label": "Fettuccine",
+   "aliases": [
+    "Fetucini"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20032",
+   "sl": 39
+  },
+  {
+   "label": "Tagliatelle",
+   "aliases": [
+    "Talyatelle"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20044",
+   "sl": 40
+  },
+  {
+   "label": "Rigatoni",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20024",
+   "sl": 31
+  },
+  {
+   "label": "Macaroni",
+   "aliases": [
+    "Dirsek makarna",
+    "Makaroni"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20019",
+   "sl": 72
+  },
+  {
+   "label": "Lazanya",
+   "aliases": [
+    "Lasagne",
+    "Lasagna"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20034",
+   "sl": 81
+  },
+  {
+   "label": "Ravioli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20053",
+   "sl": 57
+  },
+  {
+   "label": "Tortellini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20057",
+   "sl": 45
+  },
+  {
+   "label": "Cannelloni",
+   "aliases": [
+    "Kaneloni"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20010",
+   "sl": 37
+  },
+  {
+   "label": "Gnocchi",
+   "aliases": [
+    "Nyoki"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20063",
+   "sl": 53
+  },
+  {
+   "label": "Linguine",
+   "aliases": [
+    "Linguni"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20035",
+   "sl": 33
+  },
+  {
+   "label": "Pappardelle",
+   "aliases": [
+    "Papardelle"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20041",
+   "sl": 23
+  },
+  {
+   "label": "Arpa şehriye",
+   "aliases": [
+    "Orzo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1317552",
+   "sl": 32
+  },
+  {
+   "label": "Tel şehriye",
+   "aliases": [
+    "Vermicelli"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20027",
+   "sl": 40
+  },
+  {
+   "label": "Bucatini",
+   "aliases": [
+    "Bukatini"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20007",
+   "sl": 30
+  },
+  {
+   "label": "Orecchiette",
+   "aliases": [
+    "Orekiyette"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19969",
+   "sl": 27
+  },
+  {
+   "label": "Conchiglie",
+   "aliases": [
+    "Deniz kabuğu makarna",
+    "Midye makarna"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19962",
+   "sl": 20
+  },
+  {
+   "label": "Cavatappi",
+   "aliases": [
+    "Kavatapi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2578366",
+   "sl": 10
+  },
+  {
+   "label": "Ditalini",
+   "aliases": [
+    "Boncuk makarna"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3711859",
+   "sl": 11
+  },
+  {
+   "label": "Gemelli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q397036",
+   "sl": 6
+  },
+  {
+   "label": "Paccheri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20023",
+   "sl": 10
+  },
+  {
+   "label": "Pici",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1317958",
+   "sl": 21
+  },
+  {
+   "label": "Radiatori",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1136833",
+   "sl": 12
+  },
+  {
+   "label": "Rotini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 38
+  },
+  {
+   "label": "Yıldız şehriye",
+   "aliases": [
+    "Stelline"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q114888032",
+   "sl": 6
+  },
+  {
+   "label": "Tagliolini",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20046",
+   "sl": 16
+  },
+  {
+   "label": "Trofie",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1055395",
+   "sl": 18
+  },
+  {
+   "label": "Ziti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3379588",
+   "sl": 19
+  },
+  {
+   "label": "Capellini",
+   "aliases": [
+    "Melek saçı makarna",
+    "Angel hair"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q20029",
+   "sl": 20
+  },
+  {
+   "label": "Agnolotti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20051",
+   "sl": 19
+  },
+  {
+   "label": "Cappelletti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1034869",
+   "sl": 14
+  },
+  {
+   "label": "Garganelli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q869617",
+   "sl": 12
+  },
+  {
+   "label": "Mafaldine",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20039",
+   "sl": 16
+  },
+  {
+   "label": "Mezzaluna",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1754550",
+   "sl": 22
+  },
+  {
+   "label": "Strozzapreti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1136847",
+   "sl": 16
+  },
+  {
+   "label": "Tortelloni",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20061",
+   "sl": 19
+  },
+  {
+   "label": "Casarecce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25047421",
+   "sl": 9
+  },
+  {
+   "label": "Cavatelli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19959",
+   "sl": 17
+  },
+  {
+   "label": "Fregula",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20048",
+   "sl": 16
+  },
+  {
+   "label": "Malloreddus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3282218",
+   "sl": 8
+  },
+  {
+   "label": "Manicotti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q16903587",
+   "sl": 6
+  },
+  {
+   "label": "Mezze maniche",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q139997460",
+   "sl": 2
+  },
+  {
+   "label": "Mostaccioli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q55436584",
+   "sl": 1
+  },
+  {
+   "label": "Rotelle",
+   "aliases": [
+    "Tekerlek makarna"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q869366",
+   "sl": 13
+  },
+  {
+   "label": "Bavette",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4873698",
+   "sl": 4
+  },
+  {
+   "label": "Bigoli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q609505",
+   "sl": 26
+  },
+  {
+   "label": "Erişte",
+   "aliases": [
+    "Kesme makarna"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3668413",
+   "sl": 18
+  },
+  {
+   "label": "Kuskus",
+   "aliases": [
+    "Couscous"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q76605",
+   "sl": 87
+  },
+  {
+   "label": "Noodle",
+   "aliases": [
+    "Erişte noodle"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q192874",
+   "sl": 89
+  },
+  {
+   "label": "Ramen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q234646",
+   "sl": 81
+  },
+  {
+   "label": "Udon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q471861",
+   "sl": 52
+  },
+  {
+   "label": "Soba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q203789",
+   "sl": 79
+  }
+ ]
+}

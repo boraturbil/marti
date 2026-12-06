@@ -1,0 +1,61 @@
+[
+ {
+  "id": "izmir_ilce",
+  "wd": "?i wdt:P31 wd:Q1147395 ; wdt:P131 wd:Q344490 . FILTER NOT EXISTS { ?i wdt:P576 ?e }",
+  "expect": 30
+ },
+ {
+  "id": "antalya_ilce",
+  "wd": "?i wdt:P31 wd:Q1147395 ; wdt:P131 wd:Q40249 . FILTER NOT EXISTS { ?i wdt:P576 ?e }",
+  "expect": 19
+ },
+ {
+  "id": "bursa_ilce",
+  "wd": "?i wdt:P31 wd:Q1147395 ; wdt:P131 wd:Q43690 . FILTER NOT EXISTS { ?i wdt:P576 ?e }",
+  "expect": 17
+ },
+ {
+  "id": "kanada_eyalet",
+  "wd": "{ ?i wdt:P31 wd:Q11828004 } UNION { ?i wdt:P31 wd:Q9357527 }",
+  "expect": 13
+ },
+ {
+  "id": "tr_basbakan",
+  "wd": "?i p:P39 [ ps:P39 wd:Q2430415 ] ; wdt:P31 wd:Q5 ."
+ },
+ {
+  "id": "tr_sairi",
+  "wd": "?i wdt:P106 wd:Q49757 ; wdt:P27 wd:Q43 ; wdt:P31 wd:Q5 .",
+  "minSl": 5,
+  "max": 400,
+  "latin": false,
+  "cats": [
+   "Türk şairler",
+   "Türk şairleri",
+   "Türk kadın şairler",
+   "Divan şairleri",
+   "20. yüzyıl Türk şairleri",
+   "Halk ozanları"
+  ],
+  "depth": 1
+ },
+ {
+  "id": "tr_sarkici",
+  "wd": "?o wdt:P279* wd:Q177220 . ?i wdt:P106 ?o ; wdt:P27 wd:Q43 ; wdt:P31 wd:Q5 .",
+  "minSl": 6,
+  "max": 400
+ },
+ {
+  "id": "tr_oyuncu",
+  "wd": "?i wdt:P106 ?o . VALUES ?o { wd:Q33999 wd:Q10800557 wd:Q10798782 } ?i wdt:P27 wd:Q43 ; wdt:P31 wd:Q5 .",
+  "minSl": 10,
+  "max": 400
+ },
+ {
+  "id": "tr_golu",
+  "wd": "VALUES ?c { wd:Q23397 wd:Q131681 } ?i wdt:P31/wdt:P279* ?c ; wdt:P17 wd:Q43 .",
+  "minSl": 1,
+  "max": 400,
+  "latin": false
+ }
+]

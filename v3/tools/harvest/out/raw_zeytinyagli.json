@@ -1,0 +1,438 @@
+{
+ "pool": "zeytinyagli",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Zeytinyağlı yaprak sarma",
+   "aliases": [
+    "Yaprak sarma",
+    "Sarma",
+    "Yaprak sarması"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Zeytinyağlı biber dolması",
+   "aliases": [
+    "Biber dolması",
+    "Dolma"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q702104",
+   "sl": 26
+  },
+  {
+   "label": "Zeytinyağlı taze fasulye",
+   "aliases": [
+    "Taze fasulye"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2987371",
+   "sl": 47
+  },
+  {
+   "label": "Zeytinyağlı barbunya",
+   "aliases": [
+    "Barbunya pilaki",
+    "Barbunya"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7193747",
+   "sl": 11
+  },
+  {
+   "label": "Zeytinyağlı enginar",
+   "aliases": [
+    "Enginar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q23041430",
+   "sl": 84
+  },
+  {
+   "label": "Zeytinyağlı pırasa",
+   "aliases": [
+    "Pırasa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1807269",
+   "sl": 98
+  },
+  {
+   "label": "Zeytinyağlı kereviz",
+   "aliases": [
+    "Kereviz"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q575174",
+   "sl": 29
+  },
+  {
+   "label": "Zeytinyağlı bamya",
+   "aliases": [
+    "Bamya"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q80531",
+   "sl": 119
+  },
+  {
+   "label": "Zeytinyağlı kabak",
+   "aliases": [
+    "Kabak yemeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7533",
+   "sl": 60
+  },
+  {
+   "label": "İmam bayıldı",
+   "aliases": [
+    "İmambayıldı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q343864",
+   "sl": 36
+  },
+  {
+   "label": "Zeytinyağlı lahana sarması",
+   "aliases": [
+    "Lahana sarması"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6499669",
+   "sl": 48
+  },
+  {
+   "label": "Zeytinyağlı pazı sarması",
+   "aliases": [
+    "Pazı sarması"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q157954",
+   "sl": 61
+  },
+  {
+   "label": "Kabak çiçeği dolması",
+   "aliases": [
+    "Zeytinyağlı kabak çiçeği dolması"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8074976",
+   "sl": 4
+  },
+  {
+   "label": "Zeytinyağlı patlıcan dolması",
+   "aliases": [
+    "Patlıcan dolması"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q10990530",
+   "sl": 14
+  },
+  {
+   "label": "Zeytinyağlı bakla",
+   "aliases": [
+    "Taze bakla",
+    "Bakla"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q131342",
+   "sl": 105
+  },
+  {
+   "label": "Zeytinyağlı börülce",
+   "aliases": [
+    "Taze börülce",
+    "Börülce"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3246973",
+   "sl": 26
+  },
+  {
+   "label": "Deniz börülcesi",
+   "aliases": [
+    "Zeytinyağlı deniz börülcesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q27943",
+   "sl": 43
+  },
+  {
+   "label": "Zeytinyağlı bezelye",
+   "aliases": [
+    "Bezelye"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25237",
+   "sl": 146
+  },
+  {
+   "label": "Zeytinyağlı ıspanak",
+   "aliases": [
+    "Ispanak"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q81464",
+   "sl": 140
+  },
+  {
+   "label": "Zeytinyağlı semizotu",
+   "aliases": [
+    "Semizotu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q158015",
+   "sl": 95
+  },
+  {
+   "label": "Zeytinyağlı yer elması",
+   "aliases": [
+    "Yer elması"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q146190",
+   "sl": 93
+  },
+  {
+   "label": "Zeytinyağlı karnabahar",
+   "aliases": [
+    "Karnabahar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7537",
+   "sl": 112
+  },
+  {
+   "label": "Zeytinyağlı brokoli",
+   "aliases": [
+    "Brokoli"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q47722",
+   "sl": 111
+  },
+  {
+   "label": "Zeytinyağlı brüksel lahanası",
+   "aliases": [
+    "Brüksel lahanası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q150463",
+   "sl": 75
+  },
+  {
+   "label": "Şevketi bostan",
+   "aliases": [
+    "Zeytinyağlı şevketi bostan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1403748",
+   "sl": 25
+  },
+  {
+   "label": "Zeytinyağlı radika",
+   "aliases": [
+    "Radika"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2544599",
+   "sl": 96
+  },
+  {
+   "label": "Zeytinyağlı arapsaçı",
+   "aliases": [
+    "Arapsaçı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43511",
+   "sl": 125
+  },
+  {
+   "label": "Zeytinyağlı cibes",
+   "aliases": [
+    "Cibes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Zeytinyağlı turp otu",
+   "aliases": [
+    "Turp otu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q28017",
+   "sl": 47
+  },
+  {
+   "label": "Zeytinyağlı ebegümeci",
+   "aliases": [
+    "Ebegümeci"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q147325",
+   "sl": 68
+  },
+  {
+   "label": "Zeytinyağlı ısırgan otu",
+   "aliases": [
+    "Isırgan otu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q155909",
+   "sl": 93
+  },
+  {
+   "label": "Zeytinyağlı kuşkonmaz",
+   "aliases": [
+    "Kuşkonmaz"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q28367",
+   "sl": 116
+  },
+  {
+   "label": "Şakşuka",
+   "aliases": [
+    "Zeytinyağlı şakşuka"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q16930441",
+   "sl": 8
+  },
+  {
+   "label": "Zeytinyağlı türlü",
+   "aliases": [
+    "Türlü"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q23034858",
+   "sl": 14
+  },
+  {
+   "label": "Fava",
+   "aliases": [
+    "Zeytinyağlı fava"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19723512",
+   "sl": 5
+  },
+  {
+   "label": "Mücver",
+   "aliases": [
+    "Kabak mücveri"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q15730394",
+   "sl": 6
+  },
+  {
+   "label": "Zeytinyağlı soğan dolması",
+   "aliases": [
+    "Soğan dolması"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Zeytinyağlı domates dolması",
+   "aliases": [
+    "Domates dolması"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6778637",
+   "sl": 16
+  },
+  {
+   "label": "Zeytinyağlı kuru fasulye pilaki",
+   "aliases": [
+    "Fasulye pilaki"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q379813",
+   "sl": 91
+  },
+  {
+   "label": "Zeytinyağlı ayva",
+   "aliases": [
+    "Ayva yemeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43300",
+   "sl": 117
+  },
+  {
+   "label": "Zeytinyağlı mantar",
+   "aliases": [
+    "Mantar sote"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q83093",
+   "sl": 126
+  },
+  {
+   "label": "Zeytinyağlı kabak dolması",
+   "aliases": [
+    "Kabak dolması"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6434737",
+   "sl": 17
+  }
+ ]
+}

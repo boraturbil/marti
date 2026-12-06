@@ -1,0 +1,12 @@
+{
+  "pool": "kahvaltilik",
+  "mode": "a",
+  "expect": null,
+  "target": 60,
+  "source": [
+    "manual"
+  ],
+  "trimmed": 0,
+  "note": "Boş ham havuz; F4 aşamasında C işçisi tarafından manuel doldurulacak.",
+  "rows": []
+}

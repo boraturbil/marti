@@ -1,0 +1,406 @@
+{
+ "pool": "bocek",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Karınca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7386",
+   "sl": 238
+  },
+  {
+   "label": "Sivrisinek",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7367",
+   "sl": 199
+  },
+  {
+   "label": "Arı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7391",
+   "sl": 174
+  },
+  {
+   "label": "Kelebek",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11946202",
+   "sl": 160
+  },
+  {
+   "label": "Kın kanatlı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q22671",
+   "sl": 133
+  },
+  {
+   "label": "Termit",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q546583",
+   "sl": 127
+  },
+  {
+   "label": "Pire",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q388162",
+   "sl": 126
+  },
+  {
+   "label": "Tırtıl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q81825",
+   "sl": 121
+  },
+  {
+   "label": "Güve",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1725788",
+   "sl": 116
+  },
+  {
+   "label": "Bombus arısı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25407",
+   "sl": 110
+  },
+  {
+   "label": "Yusufçuk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q80066",
+   "sl": 109
+  },
+  {
+   "label": "Peygamber devesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131250",
+   "sl": 109
+  },
+  {
+   "label": "İpek böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q134747",
+   "sl": 107
+  },
+  {
+   "label": "Bal arısı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q30034",
+   "sl": 106
+  },
+  {
+   "label": "Cırcır böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q47328",
+   "sl": 106
+  },
+  {
+   "label": "Yaban arısı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9458574",
+   "sl": 103
+  },
+  {
+   "label": "Bit",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6481228",
+   "sl": 102
+  },
+  {
+   "label": "Çekirge",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q83902",
+   "sl": 101
+  },
+  {
+   "label": "At sineği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q228241",
+   "sl": 99
+  },
+  {
+   "label": "Karasinek",
+   "aliases": [
+    "Sinek",
+    "Ev sineği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q166111",
+   "sl": 97
+  },
+  {
+   "label": "Tahtakurusu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q940337",
+   "sl": 88
+  },
+  {
+   "label": "Mayıs sineği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q174273",
+   "sl": 84
+  },
+  {
+   "label": "Patates böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q156954",
+   "sl": 82
+  },
+  {
+   "label": "Yaprak biti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q183350",
+   "sl": 78
+  },
+  {
+   "label": "Çeçe sineği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q205256",
+   "sl": 74
+  },
+  {
+   "label": "Gümüşçün",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q26842",
+   "sl": 71
+  },
+  {
+   "label": "Meyve sineği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q130888",
+   "sl": 68
+  },
+  {
+   "label": "Kız böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q230502",
+   "sl": 67
+  },
+  {
+   "label": "Sopa çekirgesi",
+   "aliases": [
+    "Çubuk böceği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q188029",
+   "sl": 67
+  },
+  {
+   "label": "Teke böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q205295",
+   "sl": 67
+  },
+  {
+   "label": "Eşek arısı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q30258",
+   "sl": 65
+  },
+  {
+   "label": "Uğur böceği",
+   "aliases": [
+    "Uğurböceği",
+    "Uç uç böceği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q159543",
+   "sl": 65
+  },
+  {
+   "label": "Hamam böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1661828",
+   "sl": 64
+  },
+  {
+   "label": "Kral kelebeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q212398",
+   "sl": 64
+  },
+  {
+   "label": "Mayıs böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q28175",
+   "sl": 60
+  },
+  {
+   "label": "Geyik böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q208786",
+   "sl": 56
+  },
+  {
+   "label": "Bok böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q861966",
+   "sl": 51
+  },
+  {
+   "label": "Osuruk böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q652142",
+   "sl": 49
+  },
+  {
+   "label": "Kulağakaçan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2537221",
+   "sl": 48
+  },
+  {
+   "label": "Danaburnu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q476326",
+   "sl": 46
+  },
+  {
+   "label": "Leş böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q303626",
+   "sl": 43
+  },
+  {
+   "label": "Ateş böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q852831",
+   "sl": 38
+  },
+  {
+   "label": "Ağustos böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1947892",
+   "sl": 34
+  },
+  {
+   "label": "Çam kese böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q261025",
+   "sl": 28
+  },
+  {
+   "label": "Karafatma",
+   "aliases": [
+    "Kara fatma"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q241090",
+   "sl": 15
+  },
+  {
+   "label": "Süne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4127064",
+   "sl": 11
+  },
+  {
+   "label": "Gergedan böceği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q641142",
+   "sl": 43
+  },
+  {
+   "label": "Buğday biti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q217350",
+   "sl": 35
+  }
+ ]
+}

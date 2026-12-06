@@ -1,0 +1,656 @@
+{
+ "pool": "ekmek_hamur",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Simit",
+   "aliases": [
+    "Gevrek"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q903997",
+   "sl": 37
+  },
+  {
+   "label": "Poğaça",
+   "aliases": [
+    "Pogaca"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q250170",
+   "sl": 30
+  },
+  {
+   "label": "Pide",
+   "aliases": [
+    "Ramazan pidesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4815005",
+   "sl": 12
+  },
+  {
+   "label": "Börek",
+   "aliases": [
+    "Borek"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8196212",
+   "sl": 55
+  },
+  {
+   "label": "Su böreği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6574446",
+   "sl": 7
+  },
+  {
+   "label": "Sigara böreği",
+   "aliases": [
+    "Kalem böreği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2284646",
+   "sl": 6
+  },
+  {
+   "label": "Kol böreği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6042947",
+   "sl": 6
+  },
+  {
+   "label": "Çiğ börek",
+   "aliases": [
+    "Çibörek"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1455040",
+   "sl": 36
+  },
+  {
+   "label": "Gözleme",
+   "aliases": [
+    "Gozleme"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1031787",
+   "sl": 28
+  },
+  {
+   "label": "Bazlama",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4811596",
+   "sl": 18
+  },
+  {
+   "label": "Lavaş",
+   "aliases": [
+    "Lavash"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q909438",
+   "sl": 62
+  },
+  {
+   "label": "Yufka",
+   "aliases": [
+    "Sac ekmeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1866347",
+   "sl": 38
+  },
+  {
+   "label": "Açma",
+   "aliases": [
+    "Acma"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19841241",
+   "sl": 9
+  },
+  {
+   "label": "Boyoz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17372871",
+   "sl": 14
+  },
+  {
+   "label": "Katmer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3675466",
+   "sl": 23
+  },
+  {
+   "label": "Pişi",
+   "aliases": [
+    "Bişi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q4873584",
+   "sl": 36
+  },
+  {
+   "label": "Çörek",
+   "aliases": [
+    "Corek"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q12849581",
+   "sl": 17
+  },
+  {
+   "label": "Ay çöreği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17156648",
+   "sl": 7
+  },
+  {
+   "label": "Tahinli çörek",
+   "aliases": [
+    "Tahinli pide"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6029320",
+   "sl": 14
+  },
+  {
+   "label": "Paskalya çöreği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q267726",
+   "sl": 17
+  },
+  {
+   "label": "Kete",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2971383",
+   "sl": 20
+  },
+  {
+   "label": "Kömbe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12841103",
+   "sl": 5
+  },
+  {
+   "label": "Lahmacun",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1414887",
+   "sl": 41
+  },
+  {
+   "label": "Mantı",
+   "aliases": [
+    "Manti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q262796",
+   "sl": 46
+  },
+  {
+   "label": "Trabzon ekmeği",
+   "aliases": [
+    "Vakfıkebir ekmeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19752274",
+   "sl": 6
+  },
+  {
+   "label": "Tandır ekmeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2669274",
+   "sl": 21
+  },
+  {
+   "label": "Mısır ekmeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q26211079",
+   "sl": 7
+  },
+  {
+   "label": "Çavdar ekmeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3893120",
+   "sl": 51
+  },
+  {
+   "label": "Tam buğday ekmeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14650718",
+   "sl": 17
+  },
+  {
+   "label": "Ekşi mayalı ekmek",
+   "aliases": [
+    "Sourdough"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3360560",
+   "sl": 20
+  },
+  {
+   "label": "Somun ekmek",
+   "aliases": [
+    "Beyaz ekmek",
+    "Ekmek"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7802",
+   "sl": 257
+  },
+  {
+   "label": "Francala",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q208172",
+   "sl": 65
+  },
+  {
+   "label": "Baget",
+   "aliases": [
+    "Baguette",
+    "Fransız ekmeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6566344",
+   "sl": 27
+  },
+  {
+   "label": "Kruvasan",
+   "aliases": [
+    "Croissant"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q207832",
+   "sl": 75
+  },
+  {
+   "label": "Brioche",
+   "aliases": [
+    "Brioş"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q917574",
+   "sl": 48
+  },
+  {
+   "label": "Focaccia",
+   "aliases": [
+    "Fokaçya"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q832791",
+   "sl": 49
+  },
+  {
+   "label": "Ciabatta",
+   "aliases": [
+    "Çabata"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q246703",
+   "sl": 42
+  },
+  {
+   "label": "Naan",
+   "aliases": [
+    "Nan ekmeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q689950",
+   "sl": 69
+  },
+  {
+   "label": "Tortilla",
+   "aliases": [
+    "Tortiya"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q55642411",
+   "sl": 59
+  },
+  {
+   "label": "Pita",
+   "aliases": [
+    "Pita ekmeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q211340",
+   "sl": 60
+  },
+  {
+   "label": "Bagel",
+   "aliases": [
+    "Beygıl"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q272502",
+   "sl": 53
+  },
+  {
+   "label": "Pretzel",
+   "aliases": [
+    "Brezel"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q160525",
+   "sl": 67
+  },
+  {
+   "label": "Pankek",
+   "aliases": [
+    "Pancake"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q44541",
+   "sl": 67
+  },
+  {
+   "label": "Krep",
+   "aliases": [
+    "Crêpe"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q12200",
+   "sl": 64
+  },
+  {
+   "label": "Waffle",
+   "aliases": [
+    "Vafıl"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q375",
+   "sl": 68
+  },
+  {
+   "label": "Donut",
+   "aliases": [
+    "Doughnut"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q192783",
+   "sl": 86
+  },
+  {
+   "label": "Muffin",
+   "aliases": [
+    "Mafin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q207220",
+   "sl": 53
+  },
+  {
+   "label": "Scone",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q869660",
+   "sl": 39
+  },
+  {
+   "label": "Galeta",
+   "aliases": [
+    "Grissini"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q514467",
+   "sl": 38
+  },
+  {
+   "label": "Peksimet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q836891",
+   "sl": 33
+  },
+  {
+   "label": "Tost ekmeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q27645375",
+   "sl": 11
+  },
+  {
+   "label": "Kepek ekmeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Challah",
+   "aliases": [
+    "Hala ekmeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q790433",
+   "sl": 32
+  },
+  {
+   "label": "Chapati",
+   "aliases": [
+    "Çapati"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q752006",
+   "sl": 63
+  },
+  {
+   "label": "Paratha",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q59707",
+   "sl": 46
+  },
+  {
+   "label": "Injera",
+   "aliases": [
+    "İncera"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q935807",
+   "sl": 51
+  },
+  {
+   "label": "Arepa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q642702",
+   "sl": 40
+  },
+  {
+   "label": "Empanada",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q747457",
+   "sl": 47
+  },
+  {
+   "label": "Samosa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q491517",
+   "sl": 91
+  },
+  {
+   "label": "Haçapuri",
+   "aliases": [
+    "Khachapuri"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q279575",
+   "sl": 54
+  },
+  {
+   "label": "Piroşki",
+   "aliases": [
+    "Pirozhki"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q11838743",
+   "sl": 34
+  },
+  {
+   "label": "Kiş",
+   "aliases": [
+    "Quiche"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q10321288",
+   "sl": 27
+  },
+  {
+   "label": "Tart",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1142483",
+   "sl": 44
+  },
+  {
+   "label": "Milföy",
+   "aliases": [
+    "Milföy böreği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q29221",
+   "sl": 50
+  },
+  {
+   "label": "Talaş böreği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Sarıyer böreği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q109391506",
+   "sl": 2
+  },
+  {
+   "label": "Bükme",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6017633",
+   "sl": 1
+  },
+  {
+   "label": "Gömbe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4817464",
+   "sl": 9
+  },
+  {
+   "label": "Çarşaf böreği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Cızlama",
+   "aliases": [
+    "Akıtma"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6035893",
+   "sl": 1
+  }
+ ]
+}

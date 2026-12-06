@@ -1,0 +1,845 @@
+{
+ "pool": "gazli_icecek",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Coca-Cola",
+   "aliases": [
+    "Coke",
+    "CocaCola"
+   ],
+   "year": 1886,
+   "approx": false,
+   "src": "Q2813",
+   "sl": 156
+  },
+  {
+   "label": "Pepsi",
+   "aliases": [],
+   "year": 1893,
+   "approx": false,
+   "src": "Q47719",
+   "sl": 104
+  },
+  {
+   "label": "kola",
+   "aliases": [
+    "cola"
+   ],
+   "year": 1886,
+   "approx": false,
+   "src": "Q134041",
+   "sl": 86
+  },
+  {
+   "label": "Fanta",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q9935",
+   "sl": 74
+  },
+  {
+   "label": "The Coca-Cola Company",
+   "aliases": [
+    "Coca-Cola firması",
+    "Coca-Cola şirketi",
+    "Coca-Cola Company"
+   ],
+   "year": 1886,
+   "approx": false,
+   "src": "Q3295867",
+   "sl": 73
+  },
+  {
+   "label": "soda",
+   "aliases": [
+    "gazlı su",
+    "maden suyu",
+    "carbonated water"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q264554",
+   "sl": 70
+  },
+  {
+   "label": "PepsiCo",
+   "aliases": [
+    "PepsiCo Inc."
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q334800",
+   "sl": 66
+  },
+  {
+   "label": "Red Bull",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q51482",
+   "sl": 65
+  },
+  {
+   "label": "tonik",
+   "aliases": [
+    "tonic water"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q237315",
+   "sl": 53
+  },
+  {
+   "label": "A&W Restaurants",
+   "aliases": [
+    "A&W Restaurant"
+   ],
+   "year": 1919,
+   "approx": false,
+   "src": "Q277641",
+   "sl": 51
+  },
+  {
+   "label": "Cuba libre",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "Q471753",
+   "sl": 47
+  },
+  {
+   "label": "Schweppes",
+   "aliases": [],
+   "year": 1792,
+   "approx": false,
+   "src": "Q838651",
+   "sl": 44
+  },
+  {
+   "label": "Dr. Pepper",
+   "aliases": [],
+   "year": 1885,
+   "approx": false,
+   "src": "Q623561",
+   "sl": 40
+  },
+  {
+   "label": "Monster Energy",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q544293",
+   "sl": 39
+  },
+  {
+   "label": "OpenCola",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q257260",
+   "sl": 35
+  },
+  {
+   "label": "Asahi Breweries",
+   "aliases": [
+    "Asahi"
+   ],
+   "year": 1889,
+   "approx": false,
+   "src": "Q720479",
+   "sl": 32
+  },
+  {
+   "label": "Zencefil gazozu",
+   "aliases": [
+    "ginger ale"
+   ],
+   "year": 1851,
+   "approx": false,
+   "src": "Q1162763",
+   "sl": 32
+  },
+  {
+   "label": "Kök birası",
+   "aliases": [
+    "root beer"
+   ],
+   "year": 1840,
+   "approx": false,
+   "src": "Q36275",
+   "sl": 32
+  },
+  {
+   "label": "Irn-Bru",
+   "aliases": [],
+   "year": 1901,
+   "approx": false,
+   "src": "Q938806",
+   "sl": 30
+  },
+  {
+   "label": "Club-Mate",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q53",
+   "sl": 27
+  },
+  {
+   "label": "Gatorade",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q304992",
+   "sl": 27
+  },
+  {
+   "label": "RC Cola",
+   "aliases": [],
+   "year": 1905,
+   "approx": false,
+   "src": "Q1342742",
+   "sl": 27
+  },
+  {
+   "label": "Borjomi",
+   "aliases": [
+    "Borcomi"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q890385",
+   "sl": 27
+  },
+  {
+   "label": "Kalimotxo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q179660",
+   "sl": 27
+  },
+  {
+   "label": "Ramune",
+   "aliases": [],
+   "year": 1884,
+   "approx": false,
+   "src": "Q1206045",
+   "sl": 26
+  },
+  {
+   "label": "Ovaltine",
+   "aliases": [
+    "Ovomaltine"
+   ],
+   "year": 1904,
+   "approx": false,
+   "src": "Q685005",
+   "sl": 26
+  },
+  {
+   "label": "Coca-Cola Light",
+   "aliases": [
+    "Diet Coke"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q1815345",
+   "sl": 25
+  },
+  {
+   "label": "Coca-Cola Zero",
+   "aliases": [
+    "Coca-Cola Zero Sugar"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q937783",
+   "sl": 25
+  },
+  {
+   "label": "Inca Kola",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "Q593369",
+   "sl": 25
+  },
+  {
+   "label": "Kofola",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q14955",
+   "sl": 25
+  },
+  {
+   "label": "Drambuie",
+   "aliases": [],
+   "year": 1910,
+   "approx": false,
+   "src": "Q1146721",
+   "sl": 24
+  },
+  {
+   "label": "Almdudler",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "Q180458",
+   "sl": 23
+  },
+  {
+   "label": "Perrier",
+   "aliases": [],
+   "year": 1898,
+   "approx": false,
+   "src": "Q1471021",
+   "sl": 23
+  },
+  {
+   "label": "Mecca-Cola",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1136551",
+   "sl": 22
+  },
+  {
+   "label": "Powerade",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q934273",
+   "sl": 21
+  },
+  {
+   "label": "Cockta",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q2538656",
+   "sl": 21
+  },
+  {
+   "label": "SodaStream",
+   "aliases": [],
+   "year": 1903,
+   "approx": false,
+   "src": "Q683006",
+   "sl": 21
+  },
+  {
+   "label": "Zam Zam Cola",
+   "aliases": [
+    "Zam Zam"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "Q668954",
+   "sl": 20
+  },
+  {
+   "label": "Coca-Cola Hellenic Bottling Company",
+   "aliases": [
+    "Coca-Cola HBC AG",
+    "Coca-Cola HBC"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1104910",
+   "sl": 20
+  },
+  {
+   "label": "Sinalco",
+   "aliases": [],
+   "year": 1902,
+   "approx": false,
+   "src": "Q707412",
+   "sl": 19
+  },
+  {
+   "label": "Baykal",
+   "aliases": [
+    "Baikal"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q1860400",
+   "sl": 19
+  },
+  {
+   "label": "Burn",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q284148",
+   "sl": 18
+  },
+  {
+   "label": "Coca-Cola Life",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q14181208",
+   "sl": 18
+  },
+  {
+   "label": "Vita Cola",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q14948",
+   "sl": 17
+  },
+  {
+   "label": "Afri-Cola",
+   "aliases": [],
+   "year": 1931,
+   "approx": false,
+   "src": "Q383742",
+   "sl": 16
+  },
+  {
+   "label": "Canada Dry",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q584215",
+   "sl": 16
+  },
+  {
+   "label": "Thums Up",
+   "aliases": [],
+   "year": 197,
+   "approx": false,
+   "src": "Q672465",
+   "sl": 15
+  },
+  {
+   "label": "Beyaz Kola",
+   "aliases": [
+    "White Coke"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7994590",
+   "sl": 15
+  },
+  {
+   "label": "Seagram",
+   "aliases": [
+    "Seagram Company Ltd."
+   ],
+   "year": 1857,
+   "approx": false,
+   "src": "Q1969696",
+   "sl": 15
+  },
+  {
+   "label": "Spezi",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q1422578",
+   "sl": 14
+  },
+  {
+   "label": "Pepsi Max",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q3493770",
+   "sl": 14
+  },
+  {
+   "label": "Mezzo Mix",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q2468092",
+   "sl": 14
+  },
+  {
+   "label": "Dr Pepper Snapple Group",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1254149",
+   "sl": 14
+  },
+  {
+   "label": "Coca-Cola Vanilla",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q868130",
+   "sl": 13
+  },
+  {
+   "label": "Coca-Cola formülü",
+   "aliases": [
+    "Coca-Cola formula"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q2661372",
+   "sl": 13
+  },
+  {
+   "label": "Voss",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q3270660",
+   "sl": 13
+  },
+  {
+   "label": "San Pellegrino",
+   "aliases": [],
+   "year": 1899,
+   "approx": false,
+   "src": "Q629009",
+   "sl": 12
+  },
+  {
+   "label": "Meksika Kolası",
+   "aliases": [
+    "Mexican Coke"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6825758",
+   "sl": 12
+  },
+  {
+   "label": "Cola Turka",
+   "aliases": [
+    "Kola turka"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1107571",
+   "sl": 11
+  },
+  {
+   "label": "Pepsi Light",
+   "aliases": [
+    "Diet Pepsi"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q5275050",
+   "sl": 11
+  },
+  {
+   "label": "Guaraná Antarctica",
+   "aliases": [],
+   "year": 1921,
+   "approx": false,
+   "src": "Q2471375",
+   "sl": 11
+  },
+  {
+   "label": "Sarsaparilla",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7424589",
+   "sl": 11
+  },
+  {
+   "label": "Guaraná",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1552812",
+   "sl": 11
+  },
+  {
+   "label": "Clamato",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q2975184",
+   "sl": 10
+  },
+  {
+   "label": "Coca-kolonizasyon",
+   "aliases": [
+    "cocacolonization"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1104955",
+   "sl": 10
+  },
+  {
+   "label": "A&W Root Beer",
+   "aliases": [],
+   "year": 1919,
+   "approx": false,
+   "src": "Q15267446",
+   "sl": 9
+  },
+  {
+   "label": "Lemon & Paeroa",
+   "aliases": [],
+   "year": 1907,
+   "approx": false,
+   "src": "Q1817063",
+   "sl": 9
+  },
+  {
+   "label": "Coca-Cola Citra",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2280767",
+   "sl": 9
+  },
+  {
+   "label": "Frescolita",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1998622",
+   "sl": 9
+  },
+  {
+   "label": "Coca-Cola Freestyle",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5139080",
+   "sl": 9
+  },
+  {
+   "label": "Amrat Cola",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1075980",
+   "sl": 9
+  },
+  {
+   "label": "Coca-Cola Stadyumu",
+   "aliases": [
+    "Şensi Eyalet Stadyumu",
+    "Shaanxi Province Stadium"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "Q3272603",
+   "sl": 9
+  },
+  {
+   "label": "C. C. Lemon",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1022438",
+   "sl": 8
+  },
+  {
+   "label": "Caro",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q1044125",
+   "sl": 8
+  },
+  {
+   "label": "Apple Sidra",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q24699992",
+   "sl": 8
+  },
+  {
+   "label": "Coca-Cola Lemon",
+   "aliases": [
+    "Coca-Cola with Lemon"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2533646",
+   "sl": 8
+  },
+  {
+   "label": "Coca-Cola BlāK",
+   "aliases": [
+    "Coca-Cola Blak"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2285006",
+   "sl": 8
+  },
+  {
+   "label": "Fioravanti",
+   "aliases": [],
+   "year": 1898,
+   "approx": false,
+   "src": "Q1132481",
+   "sl": 8
+  },
+  {
+   "label": "Barq's",
+   "aliases": [],
+   "year": 1842,
+   "approx": false,
+   "src": "Q94567",
+   "sl": 8
+  },
+  {
+   "label": "Four Loko",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q3079990",
+   "sl": 7
+  },
+  {
+   "label": "Coca-Cola Black Cherry Vanilla",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q964470",
+   "sl": 7
+  },
+  {
+   "label": "Coca-Cola C2",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q3269995",
+   "sl": 7
+  },
+  {
+   "label": "Coca-Cola Light Plus",
+   "aliases": [
+    "Diet Coke Plus"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q2981197",
+   "sl": 7
+  },
+  {
+   "label": "Guaraná Jesus",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "Q535555",
+   "sl": 7
+  },
+  {
+   "label": "Rock'n Coke",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2733686",
+   "sl": 7
+  },
+  {
+   "label": "Apollinaris",
+   "aliases": [],
+   "year": 1852,
+   "approx": false,
+   "src": "Q618909",
+   "sl": 7
+  },
+  {
+   "label": "Kinley",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1446660",
+   "sl": 7
+  },
+  {
+   "label": "Moxie",
+   "aliases": [],
+   "year": 1876,
+   "approx": false,
+   "src": "Q2078987",
+   "sl": 7
+  },
+  {
+   "label": "Sierra Mist",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q3306449",
+   "sl": 6
+  },
+  {
+   "label": "Coca-Cola Orange",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q3657182",
+   "sl": 6
+  },
+  {
+   "label": "Kafeinsiz Coca-Cola",
+   "aliases": [
+    "Caffeine-Free Coca-Cola"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q5017165",
+   "sl": 6
+  },
+  {
+   "label": "Coca-Cola Light Sango",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q3657572",
+   "sl": 6
+  },
+  {
+   "label": "Pepsi Blue",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q7166482",
+   "sl": 6
+  },
+  {
+   "label": "Pepsi Globe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17092400",
+   "sl": 6
+  },
+  {
+   "label": "Kola Inglesa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6426956",
+   "sl": 6
+  },
+  {
+   "label": "Coca-Cola Enterprises",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q2981188",
+   "sl": 6
+  }
+ ]
+}

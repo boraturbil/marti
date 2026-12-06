@@ -1,0 +1,1318 @@
+{
+ "pool": "dunya_muzesi",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Louvre Müzesi",
+   "aliases": [
+    "Louvre Museum",
+    "Louvre",
+    "Paris Louvre"
+   ],
+   "year": 1793,
+   "src": "Q19675",
+   "sl": 170,
+   "approx": false
+  },
+  {
+   "label": "Orsay Müzesi",
+   "aliases": [
+    "Musée d'Orsay",
+    "Musee d'Orsay"
+   ],
+   "year": 1986,
+   "src": "Q23402",
+   "sl": 122,
+   "approx": false
+  },
+  {
+   "label": "British Museum",
+   "aliases": [],
+   "year": 1753,
+   "src": "Q6373",
+   "sl": 110,
+   "approx": false
+  },
+  {
+   "label": "Metropoliten Sanat Müzesi",
+   "aliases": [
+    "Metropolitan Museum of Art",
+    "Metropolitan Sanat Müzesi"
+   ],
+   "year": 1870,
+   "src": "Q160236",
+   "sl": 90,
+   "approx": false
+  },
+  {
+   "label": "İsrail Müzesi",
+   "aliases": [
+    "Israel Museum"
+   ],
+   "year": 1965,
+   "src": "Q46815",
+   "sl": 90,
+   "approx": false
+  },
+  {
+   "label": "Ermitaj Müzesi",
+   "aliases": [
+    "Hermitage Museum",
+    "Hermitage Müzesi",
+    "Kışlık Saray"
+   ],
+   "year": 1764,
+   "src": "Q132783",
+   "sl": 86,
+   "approx": false
+  },
+  {
+   "label": "Prado Müzesi",
+   "aliases": [
+    "Museo del Prado"
+   ],
+   "year": 1819,
+   "src": "Q160112",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Topkapı Sarayı",
+   "aliases": [
+    "Topkapı Palace",
+    "Saray-ı Cedide-i Amire",
+    "Saray-ı Hümayun",
+    "Topkapı Müzesi",
+    "Topkapı Sarayı Müzesi"
+   ],
+   "year": 1924,
+   "src": "Q170495",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Uffizi",
+   "aliases": [
+    "Uffizi Gallery"
+   ],
+   "year": 1560,
+   "src": "Q51252",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "National Gallery",
+   "aliases": [
+    "Londra Ulusal Galerisi"
+   ],
+   "year": 1824,
+   "src": "Q180788",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Smithsonian Enstitüsü",
+   "aliases": [
+    "Smithsonian Institution"
+   ],
+   "year": 1846,
+   "src": "Q131626",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Rijksmuseum Amsterdam",
+   "aliases": [
+    "Rijksmuseum"
+   ],
+   "year": 1800,
+   "src": "Q190804",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Madame Tussauds",
+   "aliases": [
+    "Madame Tussaud",
+    "Madamme Tussauds",
+    "Tussaud Müzesi"
+   ],
+   "year": 1835,
+   "src": "Q186309",
+   "sl": 69,
+   "approx": false
+  },
+  {
+   "label": "Guggenheim Bilbao",
+   "aliases": [
+    "Guggenheim Müzesi Bilbao",
+    "Guggenheim Museum Bilbao",
+    "Museo Guggenheim Bilbao",
+    "Guggenheim Müzesi"
+   ],
+   "year": 1997,
+   "src": "Q179199",
+   "sl": 68,
+   "approx": false
+  },
+  {
+   "label": "Modern Sanat Müzesi",
+   "aliases": [
+    "Museum of Modern Art",
+    "Çağdaş Sanat Müzesi",
+    "Modern Sanatlar Müzesi",
+    "MoMa"
+   ],
+   "year": 1929,
+   "src": "Q188740",
+   "sl": 67,
+   "approx": false
+  },
+  {
+   "label": "Vatikan Müzeleri",
+   "aliases": [
+    "Vatican Museums"
+   ],
+   "year": 1506,
+   "src": "Q182955",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "São Paulo Sanat Müzesi",
+   "aliases": [
+    "São Paulo Museum of Art"
+   ],
+   "year": 1947,
+   "src": "Q82941",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "Yad Vaşem",
+   "aliases": [
+    "Yad Vashem"
+   ],
+   "year": 1953,
+   "src": "Q156591",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Rock and Roll Hall of Fame",
+   "aliases": [],
+   "year": 1983,
+   "src": "Q179191",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Kahire Mısır Müzesi",
+   "aliases": [
+    "Egyptian Museum"
+   ],
+   "year": 1902,
+   "src": "Q201219",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Montsoreau Şatosu-Çağdaş Sanat Müzesi",
+   "aliases": [
+    "Montsoreau Şatosu - Çağdaş Sanat Müzesi",
+    "Château de Montsoreau-Museum of Contemporary Art"
+   ],
+   "year": 2015,
+   "src": "Q36698440",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Pergamon Müzesi",
+   "aliases": [
+    "Pergamon Museum",
+    "Berlin Bergama Müzesi",
+    "Berlin'deki Pergamon Müzesi",
+    "Bergama Müzesi"
+   ],
+   "year": 1930,
+   "src": "Q157298",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Tate Modern",
+   "aliases": [],
+   "year": 1992,
+   "src": "Q193375",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Victoria ve Albert Müzesi",
+   "aliases": [
+    "Victoria and Albert Museum"
+   ],
+   "year": 1852,
+   "src": "Q213322",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Van Gogh Müzesi",
+   "aliases": [
+    "Van Gogh Museum"
+   ],
+   "year": 1973,
+   "src": "Q224124",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Tretyakov Devlet Galerisi",
+   "aliases": [
+    "Tretyakov Gallery",
+    "Tretyakov Galerisi"
+   ],
+   "year": 1856,
+   "src": "Q183334",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Solomon R. Guggenheim Müzesi",
+   "aliases": [
+    "Solomon R. Guggenheim Museum"
+   ],
+   "year": 1937,
+   "src": "Q201469",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Ulusal Sanat Galerisi",
+   "aliases": [
+    "National Gallery of Art"
+   ],
+   "year": 1937,
+   "src": "Q214867",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Amerikan Doğa Tarihi Müzesi",
+   "aliases": [
+    "American Museum of Natural History",
+    "AMNH"
+   ],
+   "year": 1869,
+   "src": "Q217717",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Derby Müzesi ve Sanat Galerisi",
+   "aliases": [
+    "Derby Museum and Art Gallery"
+   ],
+   "year": 1879,
+   "src": "Q8012",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Doğa Tarihi Müzesi",
+   "aliases": [
+    "Londra Doğal Tarih Müzesi",
+    "Natural History Museum",
+    "Natural History Museum, London"
+   ],
+   "year": 1881,
+   "src": "Q309388",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Alman Müzesi",
+   "aliases": [
+    "Deutsches Museum"
+   ],
+   "year": 1903,
+   "src": "Q131617",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Maritime, Fluvial and Harbor Museum of Rouen",
+   "aliases": [
+    "Maritime, Fluvial and Harbour Museum of Rouen"
+   ],
+   "year": 1999,
+   "src": "Q104314",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Musée des arts et métiers",
+   "aliases": [
+    "Musée des Arts et Métiers"
+   ],
+   "year": 1794,
+   "src": "Q1538826",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Tokyo Ulusal Müzesi",
+   "aliases": [
+    "Tokyo National Museum"
+   ],
+   "year": 1872,
+   "src": "Q653433",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Viyana Sanat Tarihi Müzesi",
+   "aliases": [
+    "Kunsthistorisches Museum"
+   ],
+   "year": 1891,
+   "src": "Q95569",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Taipei Ulusal Saray Müzesi",
+   "aliases": [
+    "National Palace Museum"
+   ],
+   "year": 1925,
+   "src": "Q540668",
+   "sl": 51,
+   "approx": false
+  },
+  {
+   "label": "Rus Devlet Müzesi",
+   "aliases": [
+    "Russian Museum"
+   ],
+   "year": 1895,
+   "src": "Q211043",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Mauritshuis",
+   "aliases": [],
+   "year": 1822,
+   "src": "Q221092",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Brooklyn Müzesi",
+   "aliases": [
+    "Brooklyn Museum"
+   ],
+   "year": 1895,
+   "src": "Q632682",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Matenadaran",
+   "aliases": [],
+   "year": 1921,
+   "src": "Q1322278",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Ulusal Portre Galerisi",
+   "aliases": [
+    "National Portrait Gallery",
+    "National Portrait Gallery, London"
+   ],
+   "year": 1856,
+   "src": "Q238587",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Azerbaycan Ulusal Güzel Sanatlar Müzesi",
+   "aliases": [
+    "National Art Museum of Azerbaijan"
+   ],
+   "year": 1936,
+   "src": "Q2559128",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Londra Bilim Müzesi",
+   "aliases": [
+    "Science Museum",
+    "Science Museum, London"
+   ],
+   "year": 1857,
+   "src": "Q674773",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Puşkin Müzesi",
+   "aliases": [
+    "Pushkin Museum of Fine Arts",
+    "Pushkin Museum"
+   ],
+   "year": 1912,
+   "src": "Q4872",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Ulusal Doğa Tarihi Müzesi",
+   "aliases": [
+    "National Museum of Natural History"
+   ],
+   "year": 1910,
+   "src": "Q148554",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Alte Pinakothek",
+   "aliases": [],
+   "year": 1836,
+   "src": "Q154568",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Neues Museum",
+   "aliases": [],
+   "year": 1855,
+   "src": "Q157316",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Büyük Mısır Müzesi",
+   "aliases": [
+    "Grand Egyptian Museum"
+   ],
+   "year": 2025,
+   "src": "Q2583681",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Albertina Müzesi",
+   "aliases": [
+    "Albertina"
+   ],
+   "year": 1776,
+   "src": "Q371908",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Borghese Galerisi",
+   "aliases": [
+    "Galleria Borghese"
+   ],
+   "year": 1902,
+   "src": "Q841506",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Capitol Müzesi",
+   "aliases": [
+    "Capitoline Museums"
+   ],
+   "year": 1471,
+   "src": "Q333906",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Kraliçe Sofia Ulusal Sanat Müzesi",
+   "aliases": [
+    "Museo Nacional Centro de Arte Reina Sofía"
+   ],
+   "year": 1992,
+   "src": "Q460889",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Ashmolean Müzesi",
+   "aliases": [
+    "Ashmolean Museum"
+   ],
+   "year": 1683,
+   "src": "Q636400",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Çin Ulusal Müzesi",
+   "aliases": [
+    "National Museum of China"
+   ],
+   "year": 2003,
+   "src": "Q1074318",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Brezilya Ulusal Müzesi",
+   "aliases": [
+    "Museu Nacional",
+    "National Museum of Brazil"
+   ],
+   "year": 1818,
+   "src": "Q1850416",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Boston Güzel Sanatlar Müzesi",
+   "aliases": [
+    "Museum of Fine Arts Boston",
+    "Museum of Fine Arts, Boston"
+   ],
+   "year": 1870,
+   "src": "Q49133",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Altes Museum",
+   "aliases": [],
+   "year": 1822,
+   "src": "Q156722",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Bode Müzesi",
+   "aliases": [
+    "Bode Museum"
+   ],
+   "year": 1904,
+   "src": "Q157825",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Viyana Doğa Tarihi Müzesi",
+   "aliases": [
+    "Natural History Museum, Vienna"
+   ],
+   "year": 1889,
+   "src": "Q688704",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "Tuol Sleng Soykırım Müzesi",
+   "aliases": [
+    "Tuol Sleng torture center",
+    "Tuol Sleng Genocide Museum"
+   ],
+   "year": 1980,
+   "src": "Q850268",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "Berlin Mısır Müzesi",
+   "aliases": [
+    "Egyptian Museum of Berlin"
+   ],
+   "year": 1828,
+   "src": "Q254156",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Accademia",
+   "aliases": [
+    "Gallerie dell'Accademia"
+   ],
+   "year": 1750,
+   "src": "Q338330",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "İzlanda Penis Müzesi",
+   "aliases": [
+    "Icelandic Phallological Museum"
+   ],
+   "year": 1997,
+   "src": "Q177174",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "National Museum in Prague",
+   "aliases": [
+    "National Museum"
+   ],
+   "year": 1818,
+   "src": "Q188112",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Art Institute of Chicago",
+   "aliases": [
+    "Şikago Sanat Enstitüsü"
+   ],
+   "year": 1879,
+   "src": "Q239303",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Ulusal Antropoloji Müzesi",
+   "aliases": [
+    "National Museum of Anthropology"
+   ],
+   "year": 1964,
+   "src": "Q524249",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Ulusal Arkeoloji Müzesi",
+   "aliases": [
+    "National Archaeological Museum of Athens",
+    "National Archaeological Museum, Athens"
+   ],
+   "year": 1829,
+   "src": "Q637187",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Anadolu Medeniyetleri Müzesi",
+   "aliases": [
+    "Museum of Anatolian Civilizations"
+   ],
+   "year": 1921,
+   "src": "Q754322",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Devlet Tarih Müzesi",
+   "aliases": [
+    "State Historical Museum"
+   ],
+   "year": 1872,
+   "src": "Q1140429",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Glyptothek",
+   "aliases": [],
+   "year": 1816,
+   "src": "Q162077",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Resim Galerisi",
+   "aliases": [
+    "Gemäldegalerie, Berlin",
+    "Gemäldegalerie Berlin"
+   ],
+   "year": 1830,
+   "src": "Q165631",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Azerbaycan Ulusal Tarih Müzesi",
+   "aliases": [
+    "National Museum of History of Azerbaijan"
+   ],
+   "year": 1920,
+   "src": "Q2664428",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Bargello",
+   "aliases": [
+    "Bargello National Museum"
+   ],
+   "year": 1865,
+   "src": "Q388448",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "J. Paul Getty Müzesi",
+   "aliases": [
+    "J. Paul Getty Museum"
+   ],
+   "year": 1974,
+   "src": "Q731126",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Musée d'Art moderne de Paris",
+   "aliases": [
+    "Musée d'Art Moderne de Paris",
+    "Musée d'art moderne de Paris"
+   ],
+   "year": 1935,
+   "src": "Q857276",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Vasa Müzesi",
+   "aliases": [
+    "Vasa Museum"
+   ],
+   "year": 1990,
+   "src": "Q901371",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Musée Marmottan Monet",
+   "aliases": [],
+   "year": 1934,
+   "src": "Q1327886",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Prag Ulusal Galerisi",
+   "aliases": [
+    "National Gallery Prague"
+   ],
+   "year": 1796,
+   "src": "Q1419555",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Berlin Yahudi Müzesi",
+   "aliases": [
+    "Jewish Museum Berlin"
+   ],
+   "year": 2001,
+   "src": "Q157003",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Plantin-Moretus Müzesi",
+   "aliases": [
+    "Museum Plantin-Moretus",
+    "Plantin–Moretus Museum"
+   ],
+   "year": 1877,
+   "src": "Q595802",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Napoli Ulusal Arkeoloji Müzesi",
+   "aliases": [
+    "Naples National Archaeological Museum",
+    "National Archaeological Museum, Naples"
+   ],
+   "year": 1777,
+   "src": "Q637248",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Skansen Açıkhava Müzesi",
+   "aliases": [
+    "Skansen"
+   ],
+   "year": 1891,
+   "src": "Q725108",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Nationalmuseum",
+   "aliases": [],
+   "year": 1792,
+   "src": "Q842858",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Stedelijk Müzesi",
+   "aliases": [
+    "Stedelijk Museum Amsterdam"
+   ],
+   "year": 1874,
+   "src": "Q924335",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Alte Nationalgalerie",
+   "aliases": [],
+   "year": 1876,
+   "src": "Q162111",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Anne Frank Evi",
+   "aliases": [
+    "Anne Frank House"
+   ],
+   "year": 1960,
+   "src": "Q165366",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Musée National d'Art Moderne",
+   "aliases": [],
+   "year": 1947,
+   "src": "Q1895953",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Amerika Birleşik Devletleri Holokost Anma Müzesi",
+   "aliases": [
+    "ABD Holokost'u Anma Müzesi",
+    "United States Holocaust Memorial Museum"
+   ],
+   "year": 1993,
+   "src": "Q238990",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Kore Ulusal Müzesi",
+   "aliases": [
+    "National Museum of Korea"
+   ],
+   "year": 1945,
+   "src": "Q494407",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Royal Ontario Müzesi",
+   "aliases": [
+    "Royal Ontario Museum"
+   ],
+   "year": 1912,
+   "src": "Q649250",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Rodin Müzesi",
+   "aliases": [
+    "Musée Rodin"
+   ],
+   "year": 1916,
+   "src": "Q650519",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Picasso Müzesi",
+   "aliases": [
+    "Musée Picasso",
+    "Musée Picasso Paris"
+   ],
+   "year": 1985,
+   "src": "Q743206",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Ulusal Hava ve Uzay Müzesi",
+   "aliases": [
+    "National Air and Space Museum"
+   ],
+   "year": 1946,
+   "src": "Q752669",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Munch Müzesi",
+   "aliases": [
+    "Munch Museum"
+   ],
+   "year": 1963,
+   "src": "Q844926",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Mısır Müzesi",
+   "aliases": [
+    "Museo Egizio"
+   ],
+   "year": 1824,
+   "src": "Q19877",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Gemäldegalerie Alte Meister",
+   "aliases": [],
+   "year": 1560,
+   "src": "Q4890",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Pinacoteca di Brera",
+   "aliases": [],
+   "year": 1776,
+   "src": "Q150066",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Thyssen-Bornemisza Müzesi",
+   "aliases": [
+    "Thyssen-Bornemisza Museum"
+   ],
+   "year": 1992,
+   "src": "Q176251",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Ermenistan Millî Galerisi",
+   "aliases": [
+    "National Gallery of Armenia"
+   ],
+   "year": 1921,
+   "src": "Q2087788",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Akropolis Müzesi",
+   "aliases": [
+    "Acropolis Museum"
+   ],
+   "year": 2009,
+   "src": "Q421084",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Philadelphia Sanat Müzesi",
+   "aliases": [
+    "Philadelphia Museum of Art"
+   ],
+   "year": 1876,
+   "src": "Q510324",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "İstanbul Arkeoloji Müzeleri",
+   "aliases": [
+    "Istanbul Archaeology Museums",
+    "İmparatorluk Müzesi",
+    "İstanbul Arkeoloji Müzesi",
+    "Müze-i Hümayun"
+   ],
+   "year": 1869,
+   "src": "Q636978",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "İmparatorluk Savaş Müzesi",
+   "aliases": [
+    "Imperial War Museum London",
+    "Imperial War Museum"
+   ],
+   "year": 1917,
+   "src": "Q749808",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Güzel Sanatlar Müzesi",
+   "aliases": [
+    "Museum of Fine Arts, Budapest",
+    "Museum of Fine Arts"
+   ],
+   "year": 1906,
+   "src": "Q840886",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Kunstkamera",
+   "aliases": [],
+   "year": 1714,
+   "src": "Q1277585",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Varşova Ulusal Müzesi",
+   "aliases": [
+    "National Museum in Warsaw"
+   ],
+   "year": 1862,
+   "src": "Q153306",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Musée du quai Branly",
+   "aliases": [
+    "Musée du Quai Branly",
+    "Musée du Quai Branly – Jacques Chirac"
+   ],
+   "year": 2006,
+   "src": "Q167863",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Neue Pinakothek",
+   "aliases": [],
+   "year": 1853,
+   "src": "Q170152",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Tate Britain",
+   "aliases": [],
+   "year": 1897,
+   "src": "Q195436",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Nobel Prize Museum",
+   "aliases": [],
+   "year": 2001,
+   "src": "Q1968711",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Louvre Abu Dabi Müzesi",
+   "aliases": [
+    "Louvre Abu Dhabi",
+    "Louvre Abu Dabi"
+   ],
+   "year": 2007,
+   "src": "Q3176133",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Irak Ulusal Müzesi",
+   "aliases": [
+    "National Museum of Iraq",
+    "Iraq Museum"
+   ],
+   "year": 1926,
+   "src": "Q521251",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Lozan Olimpiyatlar Müzesi",
+   "aliases": [
+    "Olympic Museum"
+   ],
+   "year": 1993,
+   "src": "Q598646",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Guimet Müzesi",
+   "aliases": [
+    "Guimet Museum"
+   ],
+   "year": 1889,
+   "src": "Q860994",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Londra Müzesi",
+   "aliases": [
+    "London Museum",
+    "Museum of London"
+   ],
+   "year": 1965,
+   "src": "Q917820",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Şanghay Müzesi",
+   "aliases": [
+    "Shanghai Museum"
+   ],
+   "year": 1952,
+   "src": "Q1051293",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Ulusal Roma Müzesi",
+   "aliases": [
+    "Museo Nazionale Romano"
+   ],
+   "year": 1889,
+   "src": "Q1135392",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "National September 11 Memorial & Museum",
+   "aliases": [],
+   "year": 2011,
+   "src": "Q1136137",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Ukrayna Ulusal Sanat Müzesi",
+   "aliases": [
+    "National Art Museum of Ukraine"
+   ],
+   "year": 1899,
+   "src": "Q1189277",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Musée de l'Air et de l'Espace",
+   "aliases": [
+    "Musée de l'Air",
+    "Musée de l'air et de l'espace"
+   ],
+   "year": 1919,
+   "src": "Q1189955",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Ulusal Denizcilik Müzesi",
+   "aliases": [
+    "National Maritime Museum"
+   ],
+   "year": 1937,
+   "src": "Q1199924",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Ulusal Batı Sanatları Müzesi",
+   "aliases": [
+    "National Museum of Western Art"
+   ],
+   "year": 1959,
+   "src": "Q1362629",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Bardo Ulusal Müzesi",
+   "aliases": [
+    "Bardo National Museum"
+   ],
+   "year": 1885,
+   "src": "Q1429003",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Orangerie Müzesi",
+   "aliases": [
+    "Musée de l'Orangerie"
+   ],
+   "year": 1852,
+   "src": "Q726781",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Ulusal Kadın Sanatları Müzesi",
+   "aliases": [
+    "National Museum of Women in the Arts"
+   ],
+   "year": 1981,
+   "src": "Q861608",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Palais de Tokyo",
+   "aliases": [],
+   "year": 1937,
+   "src": "Q1535247",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "İran Ulusal Müzesi",
+   "aliases": [
+    "National Museum of Iran"
+   ],
+   "year": 1937,
+   "src": "Q1631008",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Danimarka Millî Müzesi",
+   "aliases": [
+    "National Museum of Denmark"
+   ],
+   "year": 1849,
+   "src": "Q648166",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Macar Ulusal Müzesi",
+   "aliases": [
+    "Hungarian National Museum"
+   ],
+   "year": 1802,
+   "src": "Q914141",
+   "sl": 34,
+   "approx": false
+  }
+ ]
+}

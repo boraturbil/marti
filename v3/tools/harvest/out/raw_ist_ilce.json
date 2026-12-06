@@ -1,0 +1,306 @@
+{
+  "pool": "ist_ilce",
+  "mode": "k",
+  "expect": 39,
+  "source": [
+    "wikidata"
+  ],
+  "rows": [
+    {
+      "label": "Bağcılar (ilçe)",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q49101229",
+      "sl": 1
+    },
+    {
+      "label": "Beylikdüzü (ilçe)",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q49101303",
+      "sl": 2
+    },
+    {
+      "label": "Sancaktepe (ilçe)",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q49108520",
+      "sl": 4
+    },
+    {
+      "label": "Üsküdar (ilçe)",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q49110521",
+      "sl": 5
+    },
+    {
+      "label": "Zeytinburnu (ilçe)",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q49371639",
+      "sl": 1
+    },
+    {
+      "label": "Zeytinburnu",
+      "aliases": [],
+      "year": 1957,
+      "approx": false,
+      "src": "Q197095",
+      "sl": 37
+    },
+    {
+      "label": "Beyoğlu",
+      "aliases": [],
+      "year": 1926,
+      "approx": false,
+      "src": "Q217411",
+      "sl": 58
+    },
+    {
+      "label": "Sultangazi",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q268747",
+      "sl": 32
+    },
+    {
+      "label": "Esenyurt",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q268983",
+      "sl": 42
+    },
+    {
+      "label": "Kağıthane",
+      "aliases": [],
+      "year": 1987,
+      "approx": false,
+      "src": "Q284489",
+      "sl": 36
+    },
+    {
+      "label": "Ümraniye",
+      "aliases": [],
+      "year": 1987,
+      "approx": false,
+      "src": "Q334924",
+      "sl": 37
+    },
+    {
+      "label": "Avcılar",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q340148",
+      "sl": 39
+    },
+    {
+      "label": "Esenler",
+      "aliases": [],
+      "year": 1993,
+      "approx": false,
+      "src": "Q378714",
+      "sl": 41
+    },
+    {
+      "label": "Şişli",
+      "aliases": [],
+      "year": 1954,
+      "approx": false,
+      "src": "Q390637",
+      "sl": 42
+    },
+    {
+      "label": "Beşiktaş",
+      "aliases": [],
+      "year": 1930,
+      "approx": false,
+      "src": "Q459495",
+      "sl": 57
+    },
+    {
+      "label": "Kartal",
+      "aliases": [],
+      "year": 1928,
+      "approx": false,
+      "src": "Q639014",
+      "sl": 34
+    },
+    {
+      "label": "Küçükçekmece",
+      "aliases": [],
+      "year": 1987,
+      "approx": false,
+      "src": "Q639240",
+      "sl": 36
+    },
+    {
+      "label": "Sultanbeyli",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q673890",
+      "sl": 44
+    },
+    {
+      "label": "Arnavutköy",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q691764",
+      "sl": 29
+    },
+    {
+      "label": "Fatih",
+      "aliases": [],
+      "year": 1930,
+      "approx": false,
+      "src": "Q732923",
+      "sl": 60
+    },
+    {
+      "label": "Maltepe",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q739547",
+      "sl": 35
+    },
+    {
+      "label": "Bakırköy",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q752528",
+      "sl": 41
+    },
+    {
+      "label": "Ataşehir",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q753882",
+      "sl": 42
+    },
+    {
+      "label": "Bahçelievler",
+      "aliases": [
+        "Bahçelievler Belediyesi"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q788634",
+      "sl": 36
+    },
+    {
+      "label": "Bayrampaşa",
+      "aliases": [
+        "Sağmalcılar"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q791567",
+      "sl": 42
+    },
+    {
+      "label": "Başakşehir",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q791607",
+      "sl": 33
+    },
+    {
+      "label": "Beykoz",
+      "aliases": [],
+      "year": 1928,
+      "approx": false,
+      "src": "Q794351",
+      "sl": 37
+    },
+    {
+      "label": "Büyükçekmece",
+      "aliases": [],
+      "year": 1987,
+      "approx": false,
+      "src": "Q840258",
+      "sl": 41
+    },
+    {
+      "label": "Pendik",
+      "aliases": [],
+      "year": 1987,
+      "approx": false,
+      "src": "Q857056",
+      "sl": 39
+    },
+    {
+      "label": "Sarıyer",
+      "aliases": [],
+      "year": 1930,
+      "approx": false,
+      "src": "Q857107",
+      "sl": 39
+    },
+    {
+      "label": "Güngören",
+      "aliases": [
+        "Güngören İstanbul"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q932166",
+      "sl": 36
+    },
+    {
+      "label": "Kadıköy",
+      "aliases": [
+        "Kalkedon"
+      ],
+      "year": 1930,
+      "approx": false,
+      "src": "Q932886",
+      "sl": 61
+    },
+    {
+      "label": "Tuzla",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q938548",
+      "sl": 38
+    },
+    {
+      "label": "Silivri (ilçe)",
+      "aliases": [],
+      "year": 1928,
+      "approx": false,
+      "src": "Q1967926",
+      "sl": 6
+    },
+    {
+      "label": "Çatalca (ilçe)",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1968049",
+      "sl": 5
+    },
+    {
+      "label": "Adalar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q14814766",
+      "sl": 3
+    }
+  ]
+}

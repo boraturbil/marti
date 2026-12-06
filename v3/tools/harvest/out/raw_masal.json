@@ -1,0 +1,805 @@
+{
+ "pool": "masal",
+ "mode": "a",
+ "expect": null,
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Binbir Gece Masalları",
+   "aliases": [
+    "Bin Bir Gece Masalları",
+    "One Thousand and One Nights"
+   ],
+   "year": null,
+   "src": "Q8258",
+   "sl": 140,
+   "approx": false
+  },
+  {
+   "label": "Küçük Deniz Kızı",
+   "aliases": [
+    "Deniz Kızı",
+    "The Little Mermaid"
+   ],
+   "year": null,
+   "src": "Q11859",
+   "sl": 104,
+   "approx": false
+  },
+  {
+   "label": "Külkedisi",
+   "aliases": [
+    "Sindirella",
+    "Cinderella"
+   ],
+   "year": null,
+   "src": "Q11841",
+   "sl": 96,
+   "approx": false
+  },
+  {
+   "label": "Pamuk Prenses ve Yedi Cüceler",
+   "aliases": [
+    "Pamuk Prenses",
+    "Pamuk Prenses ile Yedi Cüceler",
+    "Snow White"
+   ],
+   "year": null,
+   "src": "Q11831",
+   "sl": 90,
+   "approx": false
+  },
+  {
+   "label": "Uyuyan Güzel",
+   "aliases": [
+    "Sleeping Beauty"
+   ],
+   "year": null,
+   "src": "Q11824",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Pinokyo",
+   "aliases": [
+    "Pinokyo Masalı",
+    "The Adventures of Pinocchio"
+   ],
+   "year": null,
+   "src": "Q8065468",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Kırmızı Başlıklı Kız",
+   "aliases": [
+    "Kırmızı Şapkalı Kız",
+    "Little Red Riding Hood"
+   ],
+   "year": null,
+   "src": "Q11838",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Hansel ve Gretel",
+   "aliases": [
+    "Hansel ile Gretel",
+    "Hansel and Gretel"
+   ],
+   "year": null,
+   "src": "Q11829",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Alaaddin'in Sihirli Lambası",
+   "aliases": [
+    "Alaaddin",
+    "Aladdin",
+    "Aladdin and the Wonderful Lamp"
+   ],
+   "year": null,
+   "src": "Q209515",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Güzel ve Çirkin",
+   "aliases": [
+    "Beauty and the Beast"
+   ],
+   "year": null,
+   "src": "Q495442",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Rapunzel",
+   "aliases": [],
+   "year": null,
+   "src": "Q273585",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Çirkin Ördek Yavrusu",
+   "aliases": [
+    "Çirkin Ördek",
+    "The Ugly Duckling"
+   ],
+   "year": null,
+   "src": "Q11868",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Karlar Kraliçesi",
+   "aliases": [
+    "The Snow Queen"
+   ],
+   "year": null,
+   "src": "Q11880",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Çizmeli Kedi",
+   "aliases": [
+    "Puss in Boots"
+   ],
+   "year": null,
+   "src": "Q11834",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Üç Küçük Domuz",
+   "aliases": [
+    "Üç Domuzcuk",
+    "The Three Little Pigs"
+   ],
+   "year": null,
+   "src": "Q651532",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Denizci Sinbad",
+   "aliases": [
+    "Sinbad",
+    "Sindbad",
+    "Sinbad the Sailor"
+   ],
+   "year": null,
+   "src": "Q122018",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Bremen Mızıkacıları",
+   "aliases": [
+    "Town Musicians of Bremen"
+   ],
+   "year": null,
+   "src": "Q112015",
+   "sl": 50,
+   "approx": false
+  },
+  {
+   "label": "Fareli Köyün Kavalcısı",
+   "aliases": [
+    "Dealing with the Pied Piper of Hameln"
+   ],
+   "year": null,
+   "src": "Q111502",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Kibritçi Kız",
+   "aliases": [
+    "The Little Match Girl"
+   ],
+   "year": null,
+   "src": "Q11876",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Kralın Yeni Giysileri",
+   "aliases": [
+    "Kral Çıplak",
+    "İmparatorun Yeni Giysileri",
+    "The Emperor's New Clothes"
+   ],
+   "year": null,
+   "src": "Q11866",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Mavi Sakal",
+   "aliases": [
+    "Bluebeard"
+   ],
+   "year": null,
+   "src": "Q161138",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Parmak Kız",
+   "aliases": [
+    "Thumbelina"
+   ],
+   "year": null,
+   "src": "Q11870",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Rumpelstiltskin",
+   "aliases": [
+    "Rumplestiltskin"
+   ],
+   "year": null,
+   "src": "Q322188",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Ali Baba ve Kırk Haramiler",
+   "aliases": [
+    "Ali Baba",
+    "Kırk Haramiler",
+    "Ali Baba and the Forty Thieves"
+   ],
+   "year": null,
+   "src": "Q58190302",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Jack ve Fasulye Sırığı",
+   "aliases": [
+    "Jack ve Sihirli Fasulyeler",
+    "Sihirli Fasulye",
+    "Jack and the Beanstalk"
+   ],
+   "year": null,
+   "src": "Q1455839",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Momotaro",
+   "aliases": [
+    "Şeftali Çocuk",
+    "Momotarō"
+   ],
+   "year": null,
+   "src": "Q877820",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Kurbağa Prens",
+   "aliases": [
+    "Kurbağa Kral",
+    "The Frog Prince"
+   ],
+   "year": null,
+   "src": "Q11850",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Prenses ve Bezelye Tanesi",
+   "aliases": [
+    "Prenses ve Bezelye",
+    "Bezelye Prenses",
+    "The Princess and the Pea"
+   ],
+   "year": null,
+   "src": "Q11861",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Kurşun Asker",
+   "aliases": [
+    "Cesur Kurşun Asker",
+    "The Steadfast Tin Soldier"
+   ],
+   "year": null,
+   "src": "Q11872",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Üç Ayı",
+   "aliases": [
+    "Altın Saçlı Kız ve Üç Ayı",
+    "Goldilocks",
+    "Goldilocks and the Three Bears"
+   ],
+   "year": null,
+   "src": "Q128917",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Kurt ile Yedi Keçi Yavrusu",
+   "aliases": [
+    "Kurt ve Yedi Keçi",
+    "Yedi Keçi Yavrusu",
+    "The Wolf and the Seven Young Goats"
+   ],
+   "year": null,
+   "src": "Q11848",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Holle Ana",
+   "aliases": [
+    "Frau Holle",
+    "Mother Hulda"
+   ],
+   "year": null,
+   "src": "Q11853",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Urashima Taro",
+   "aliases": [
+    "Urashima Tarō"
+   ],
+   "year": null,
+   "src": "Q55617997",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Yalancı Çoban",
+   "aliases": [
+    "The Boy Who Cried Wolf"
+   ],
+   "year": null,
+   "src": "Q1190945",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Bülbül",
+   "aliases": [
+    "The Nightingale"
+   ],
+   "year": null,
+   "src": "Q1200454",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Cesur Küçük Terzi",
+   "aliases": [
+    "The Valiant Little Tailor"
+   ],
+   "year": null,
+   "src": "Q326838",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Parmak Çocuk",
+   "aliases": [
+    "Hop-o'-My-Thumb"
+   ],
+   "year": null,
+   "src": "Q1199243",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Kar Beyaz ile Gül Kırmızı",
+   "aliases": [
+    "Snow-White and Rose-Red"
+   ],
+   "year": null,
+   "src": "Q11843",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Yaban Kuğuları",
+   "aliases": [
+    "Yabani Kuğular",
+    "The Wild Swans"
+   ],
+   "year": null,
+   "src": "Q11883",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Elmaslar ve Kurbağalar",
+   "aliases": [
+    "Diamonds and Toads"
+   ],
+   "year": null,
+   "src": "Q2985121",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Çakmak Kutusu",
+   "aliases": [
+    "The Tinderbox"
+   ],
+   "year": null,
+   "src": "Q1167862",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Kardeşçik ile Bacıcık",
+   "aliases": [
+    "Brother and Sister"
+   ],
+   "year": null,
+   "src": "Q513544",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Eşek Derisi",
+   "aliases": [
+    "Donkeyskin"
+   ],
+   "year": null,
+   "src": "Q835505",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Altın Yumurtlayan Tavuk",
+   "aliases": [
+    "Altın Yumurtlayan Kaz",
+    "The Goose That Laid the Golden Eggs"
+   ],
+   "year": null,
+   "src": "Q2718028",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Köknar Ağacı",
+   "aliases": [
+    "The Fir-Tree"
+   ],
+   "year": null,
+   "src": "Q2341648",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Balıkçı ile Küçük Balık",
+   "aliases": [
+    "Altın Balık",
+    "The Tale of the Fisherman and the Fish"
+   ],
+   "year": null,
+   "src": "Q1247776",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Domuz Çobanı",
+   "aliases": [
+    "The Swineherd"
+   ],
+   "year": null,
+   "src": "Q1196800",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Altın Kaz",
+   "aliases": [
+    "The Golden Goose"
+   ],
+   "year": null,
+   "src": "Q652607",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Kaz Çobanı Kız",
+   "aliases": [
+    "The Goose Girl"
+   ],
+   "year": null,
+   "src": "Q542305",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Balıkçı ile Karısı",
+   "aliases": [
+    "Balıkçı ve Karısı",
+    "The Fisherman and His Wife"
+   ],
+   "year": null,
+   "src": "Q316990",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Yedi Karga",
+   "aliases": [
+    "The Seven Ravens"
+   ],
+   "year": null,
+   "src": "Q467932",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Kral Ardıçkuşu Sakallı",
+   "aliases": [
+    "King Thrushbeard"
+   ],
+   "year": null,
+   "src": "Q11856",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Çar Saltan Masalı",
+   "aliases": [
+    "The Tale of Tsar Saltan"
+   ],
+   "year": null,
+   "src": "Q2658571",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Kolobok",
+   "aliases": [],
+   "year": null,
+   "src": "Q2092708",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Kırmızı Pabuçlar",
+   "aliases": [
+    "Kırmızı Ayakkabılar",
+    "The Red Shoes"
+   ],
+   "year": null,
+   "src": "Q2293255",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Tom Thumb",
+   "aliases": [
+    "Başparmak Tom"
+   ],
+   "year": null,
+   "src": "Q16384841",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "On İki Dans Eden Prenses",
+   "aliases": [
+    "The Twelve Dancing Princesses"
+   ],
+   "year": null,
+   "src": "Q124331324",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Altın Kuş",
+   "aliases": [
+    "The Golden Bird"
+   ],
+   "year": null,
+   "src": "Q470012",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Cüceler ve Kunduracı",
+   "aliases": [
+    "Ayakkabıcı ve Cüceler",
+    "The Elves and the Shoemaker"
+   ],
+   "year": null,
+   "src": "Q473398",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Jorinde ve Joringel",
+   "aliases": [
+    "Jorinde and Joringel"
+   ],
+   "year": null,
+   "src": "Q463523",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Güzel Vasilisa",
+   "aliases": [
+    "Vasilisa",
+    "Vasilisa the Beautiful"
+   ],
+   "year": null,
+   "src": "Q2618351",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Altı Kuğu",
+   "aliases": [
+    "The Six Swans"
+   ],
+   "year": null,
+   "src": "Q875786",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Ardıç Ağacı",
+   "aliases": [
+    "The Juniper Tree"
+   ],
+   "year": null,
+   "src": "Q560960",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Henny Penny",
+   "aliases": [],
+   "year": null,
+   "src": "Q66725313",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "Dev Şalgam",
+   "aliases": [
+    "Koca Turp",
+    "The Giant Turnip"
+   ],
+   "year": null,
+   "src": "Q2068935",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "İbibikli Riquet",
+   "aliases": [
+    "Riquet with the Tuft"
+   ],
+   "year": null,
+   "src": "Q2436441",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Demir Hans",
+   "aliases": [
+    "Iron John"
+   ],
+   "year": null,
+   "src": "Q462062",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Akıllı Elsie",
+   "aliases": [
+    "Clever Elsie"
+   ],
+   "year": null,
+   "src": "Q834982",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Şanslı Hans",
+   "aliases": [
+    "Hans in Luck"
+   ],
+   "year": null,
+   "src": "Q11827",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Altın Horoz",
+   "aliases": [
+    "The Tale of the Golden Cockerel"
+   ],
+   "year": null,
+   "src": "Q4421382",
+   "sl": 11,
+   "approx": false
+  },
+  {
+   "label": "Dev Avcısı Jack",
+   "aliases": [
+    "Jack the Giant Killer"
+   ],
+   "year": null,
+   "src": "Q3157362",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Zencefilli Kurabiye Adam",
+   "aliases": [
+    "Zencefil Adam",
+    "The Gingerbread Man"
+   ],
+   "year": null,
+   "src": "Q6616486",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Keloğlan",
+   "aliases": [
+    "Keloğlan Masalları",
+    "Keloglan"
+   ],
+   "year": null,
+   "src": "Q721568",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Küçük Kırmızı Tavuk",
+   "aliases": [
+    "The Little Red Hen"
+   ],
+   "year": null,
+   "src": "Q3211550",
+   "sl": 9,
+   "approx": false
+  },
+  {
+   "label": "Bencil Dev",
+   "aliases": [
+    "The Selfish Giant"
+   ],
+   "year": null,
+   "src": "Q17989811",
+   "sl": 3,
+   "approx": false
+  },
+  {
+   "label": "Ayaz Baba",
+   "aliases": [
+    "Morozko"
+   ],
+   "year": null,
+   "src": "Q19927439",
+   "sl": 1,
+   "approx": false
+  }
+ ]
+}

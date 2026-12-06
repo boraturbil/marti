@@ -1,0 +1,1041 @@
+{
+  "pool": "element",
+  "mode": "k",
+  "expect": 118,
+  "source": [
+    "wikidata"
+  ],
+  "rows": [
+    {
+      "label": "hidrojen",
+      "aliases": [
+        "element 1"
+      ],
+      "year": 1766,
+      "approx": false,
+      "src": "Q556",
+      "sl": 238
+    },
+    {
+      "label": "Helyum",
+      "aliases": [],
+      "year": 1868,
+      "approx": false,
+      "src": "Q560",
+      "sl": 209
+    },
+    {
+      "label": "lityum",
+      "aliases": [],
+      "year": 1817,
+      "approx": false,
+      "src": "Q568",
+      "sl": 196
+    },
+    {
+      "label": "berilyum",
+      "aliases": [],
+      "year": 1798,
+      "approx": false,
+      "src": "Q569",
+      "sl": 183
+    },
+    {
+      "label": "bor",
+      "aliases": [
+        "borasyum",
+        "element 5"
+      ],
+      "year": 1892,
+      "approx": false,
+      "src": "Q618",
+      "sl": 174
+    },
+    {
+      "label": "karbon",
+      "aliases": [
+        "element 6"
+      ],
+      "year": 1789,
+      "approx": false,
+      "src": "Q623",
+      "sl": 220
+    },
+    {
+      "label": "azot",
+      "aliases": [
+        "nitrojen"
+      ],
+      "year": 1772,
+      "approx": false,
+      "src": "Q627",
+      "sl": 207
+    },
+    {
+      "label": "oksijen",
+      "aliases": [
+        "element 8",
+        "oksijen atomu"
+      ],
+      "year": 1774,
+      "approx": false,
+      "src": "Q629",
+      "sl": 236
+    },
+    {
+      "label": "flor",
+      "aliases": [],
+      "year": 1810,
+      "approx": false,
+      "src": "Q650",
+      "sl": 177
+    },
+    {
+      "label": "Neon",
+      "aliases": [],
+      "year": 1898,
+      "approx": false,
+      "src": "Q654",
+      "sl": 182
+    },
+    {
+      "label": "sodyum",
+      "aliases": [],
+      "year": 1807,
+      "approx": false,
+      "src": "Q658",
+      "sl": 188
+    },
+    {
+      "label": "alüminyum",
+      "aliases": [],
+      "year": 1825,
+      "approx": false,
+      "src": "Q663",
+      "sl": 212
+    },
+    {
+      "label": "magnezyum",
+      "aliases": [],
+      "year": 1755,
+      "approx": false,
+      "src": "Q660",
+      "sl": 179
+    },
+    {
+      "label": "silisyum",
+      "aliases": [],
+      "year": 1823,
+      "approx": false,
+      "src": "Q670",
+      "sl": 179
+    },
+    {
+      "label": "fransiyum",
+      "aliases": [],
+      "year": 1939,
+      "approx": false,
+      "src": "Q671",
+      "sl": 157
+    },
+    {
+      "label": "fosfor",
+      "aliases": [],
+      "year": 1669,
+      "approx": false,
+      "src": "Q674",
+      "sl": 177
+    },
+    {
+      "label": "demir",
+      "aliases": [
+        "element 26"
+      ],
+      "year": -5000,
+      "approx": false,
+      "src": "Q677",
+      "sl": 255
+    },
+    {
+      "label": "kükürt",
+      "aliases": [],
+      "year": 1777,
+      "approx": false,
+      "src": "Q682",
+      "sl": 198
+    },
+    {
+      "label": "klor",
+      "aliases": [],
+      "year": 1774,
+      "approx": false,
+      "src": "Q688",
+      "sl": 176
+    },
+    {
+      "label": "Argon",
+      "aliases": [],
+      "year": 1894,
+      "approx": false,
+      "src": "Q696",
+      "sl": 169
+    },
+    {
+      "label": "potasyum",
+      "aliases": [
+        "element 19"
+      ],
+      "year": 1807,
+      "approx": false,
+      "src": "Q703",
+      "sl": 178
+    },
+    {
+      "label": "Kalsiyum",
+      "aliases": [],
+      "year": 1808,
+      "approx": false,
+      "src": "Q706",
+      "sl": 184
+    },
+    {
+      "label": "kurşun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q708",
+      "sl": 194
+    },
+    {
+      "label": "skandiyum",
+      "aliases": [],
+      "year": 1879,
+      "approx": false,
+      "src": "Q713",
+      "sl": 154
+    },
+    {
+      "label": "titanyum",
+      "aliases": [],
+      "year": 1791,
+      "approx": false,
+      "src": "Q716",
+      "sl": 168
+    },
+    {
+      "label": "vanadyum",
+      "aliases": [
+        "element 23"
+      ],
+      "year": 1801,
+      "approx": false,
+      "src": "Q722",
+      "sl": 159
+    },
+    {
+      "label": "krom",
+      "aliases": [],
+      "year": 1797,
+      "approx": false,
+      "src": "Q725",
+      "sl": 165
+    },
+    {
+      "label": "mangan",
+      "aliases": [
+        "Manganez"
+      ],
+      "year": 1774,
+      "approx": false,
+      "src": "Q731",
+      "sl": 162
+    },
+    {
+      "label": "renyum",
+      "aliases": [],
+      "year": 1925,
+      "approx": false,
+      "src": "Q737",
+      "sl": 143
+    },
+    {
+      "label": "Tungsten",
+      "aliases": [],
+      "year": 1783,
+      "approx": false,
+      "src": "Q743",
+      "sl": 151
+    },
+    {
+      "label": "Kobalt",
+      "aliases": [],
+      "year": 1735,
+      "approx": false,
+      "src": "Q740",
+      "sl": 164
+    },
+    {
+      "label": "nikel",
+      "aliases": [],
+      "year": 1751,
+      "approx": false,
+      "src": "Q744",
+      "sl": 162
+    },
+    {
+      "label": "Osmiyum",
+      "aliases": [],
+      "year": 1804,
+      "approx": false,
+      "src": "Q751",
+      "sl": 148
+    },
+    {
+      "label": "bakır",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q753",
+      "sl": 232
+    },
+    {
+      "label": "Çinko",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q758",
+      "sl": 182
+    },
+    {
+      "label": "galyum",
+      "aliases": [],
+      "year": 1875,
+      "approx": false,
+      "src": "Q861",
+      "sl": 159
+    },
+    {
+      "label": "Germanyum",
+      "aliases": [],
+      "year": 1886,
+      "approx": false,
+      "src": "Q867",
+      "sl": 153
+    },
+    {
+      "label": "arsenik",
+      "aliases": [
+        "sıçanotu",
+        "zırnık"
+      ],
+      "year": 1300,
+      "approx": false,
+      "src": "Q871",
+      "sl": 164
+    },
+    {
+      "label": "Brom",
+      "aliases": [],
+      "year": 1825,
+      "approx": false,
+      "src": "Q879",
+      "sl": 157
+    },
+    {
+      "label": "Selenyum",
+      "aliases": [],
+      "year": 1817,
+      "approx": false,
+      "src": "Q876",
+      "sl": 156
+    },
+    {
+      "label": "İridyum",
+      "aliases": [],
+      "year": 1803,
+      "approx": false,
+      "src": "Q877",
+      "sl": 150
+    },
+    {
+      "label": "Platin",
+      "aliases": [],
+      "year": 1557,
+      "approx": false,
+      "src": "Q880",
+      "sl": 163
+    },
+    {
+      "label": "Kripton",
+      "aliases": [],
+      "year": 1898,
+      "approx": false,
+      "src": "Q888",
+      "sl": 160
+    },
+    {
+      "label": "rubidyum",
+      "aliases": [],
+      "year": 1861,
+      "approx": false,
+      "src": "Q895",
+      "sl": 153
+    },
+    {
+      "label": "altın",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q897",
+      "sl": 277
+    },
+    {
+      "label": "cıva",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q925",
+      "sl": 187
+    },
+    {
+      "label": "talyum",
+      "aliases": [],
+      "year": 1861,
+      "approx": false,
+      "src": "Q932",
+      "sl": 143
+    },
+    {
+      "label": "stronsiyum",
+      "aliases": [],
+      "year": 1787,
+      "approx": false,
+      "src": "Q938",
+      "sl": 154
+    },
+    {
+      "label": "Bizmut",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q942",
+      "sl": 152
+    },
+    {
+      "label": "itriyum",
+      "aliases": [
+        "element 39"
+      ],
+      "year": 1787,
+      "approx": false,
+      "src": "Q941",
+      "sl": 147
+    },
+    {
+      "label": "polonyum",
+      "aliases": [],
+      "year": 1898,
+      "approx": false,
+      "src": "Q979",
+      "sl": 150
+    },
+    {
+      "label": "astatin",
+      "aliases": [
+        "element 85"
+      ],
+      "year": 1940,
+      "approx": false,
+      "src": "Q999",
+      "sl": 146
+    },
+    {
+      "label": "zirkonyum",
+      "aliases": [],
+      "year": 1789,
+      "approx": false,
+      "src": "Q1038",
+      "sl": 145
+    },
+    {
+      "label": "niobyum",
+      "aliases": [
+        "Niyobyum"
+      ],
+      "year": 1801,
+      "approx": false,
+      "src": "Q1046",
+      "sl": 150
+    },
+    {
+      "label": "Teknesyum",
+      "aliases": [],
+      "year": 1937,
+      "approx": false,
+      "src": "Q1054",
+      "sl": 146
+    },
+    {
+      "label": "Molibden",
+      "aliases": [],
+      "year": 1778,
+      "approx": false,
+      "src": "Q1053",
+      "sl": 148
+    },
+    {
+      "label": "Rutenyum",
+      "aliases": [],
+      "year": 1844,
+      "approx": false,
+      "src": "Q1086",
+      "sl": 145
+    },
+    {
+      "label": "Rodyum",
+      "aliases": [],
+      "year": 1803,
+      "approx": false,
+      "src": "Q1087",
+      "sl": 145
+    },
+    {
+      "label": "gümüş",
+      "aliases": [
+        "element 47"
+      ],
+      "year": -5000,
+      "approx": false,
+      "src": "Q1090",
+      "sl": 240
+    },
+    {
+      "label": "Kadmiyum",
+      "aliases": [],
+      "year": 1817,
+      "approx": false,
+      "src": "Q1091",
+      "sl": 154
+    },
+    {
+      "label": "Paladyum",
+      "aliases": [],
+      "year": 1803,
+      "approx": false,
+      "src": "Q1089",
+      "sl": 149
+    },
+    {
+      "label": "indiyum",
+      "aliases": [],
+      "year": 1863,
+      "approx": false,
+      "src": "Q1094",
+      "sl": 145
+    },
+    {
+      "label": "uranyum",
+      "aliases": [],
+      "year": 1789,
+      "approx": false,
+      "src": "Q1098",
+      "sl": 177
+    },
+    {
+      "label": "antimon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1099",
+      "sl": 153
+    },
+    {
+      "label": "kalay",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1096",
+      "sl": 193
+    },
+    {
+      "label": "plütonyum",
+      "aliases": [],
+      "year": 1941,
+      "approx": false,
+      "src": "Q1102",
+      "sl": 150
+    },
+    {
+      "label": "iyot",
+      "aliases": [
+        "element 53"
+      ],
+      "year": 1811,
+      "approx": false,
+      "src": "Q1103",
+      "sl": 165
+    },
+    {
+      "label": "Tellür",
+      "aliases": [],
+      "year": 1783,
+      "approx": false,
+      "src": "Q1100",
+      "sl": 147
+    },
+    {
+      "label": "Ksenon",
+      "aliases": [],
+      "year": 1898,
+      "approx": false,
+      "src": "Q1106",
+      "sl": 153
+    },
+    {
+      "label": "neptünyum",
+      "aliases": [],
+      "year": 1940,
+      "approx": false,
+      "src": "Q1105",
+      "sl": 144
+    },
+    {
+      "label": "Sezyum",
+      "aliases": [],
+      "year": 1860,
+      "approx": false,
+      "src": "Q1108",
+      "sl": 153
+    },
+    {
+      "label": "protaktinyum",
+      "aliases": [],
+      "year": 1917,
+      "approx": false,
+      "src": "Q1109",
+      "sl": 137
+    },
+    {
+      "label": "toryum",
+      "aliases": [],
+      "year": 1828,
+      "approx": false,
+      "src": "Q1115",
+      "sl": 145
+    },
+    {
+      "label": "baryum",
+      "aliases": [],
+      "year": 1808,
+      "approx": false,
+      "src": "Q1112",
+      "sl": 158
+    },
+    {
+      "label": "hafniyum",
+      "aliases": [],
+      "year": 1922,
+      "approx": false,
+      "src": "Q1119",
+      "sl": 147
+    },
+    {
+      "label": "tantal",
+      "aliases": [],
+      "year": 1802,
+      "approx": false,
+      "src": "Q1123",
+      "sl": 147
+    },
+    {
+      "label": "aktinyum",
+      "aliases": [],
+      "year": 1899,
+      "approx": false,
+      "src": "Q1121",
+      "sl": 144
+    },
+    {
+      "label": "radyum",
+      "aliases": [],
+      "year": 1898,
+      "approx": false,
+      "src": "Q1128",
+      "sl": 158
+    },
+    {
+      "label": "radon",
+      "aliases": [],
+      "year": 1899,
+      "approx": false,
+      "src": "Q1133",
+      "sl": 156
+    },
+    {
+      "label": "ununennium",
+      "aliases": [
+        "Eka-fransiyum",
+        "Element 119",
+        "UUE",
+        "Ununenniyum"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1139",
+      "sl": 57
+    },
+    {
+      "label": "Unbiniliyum",
+      "aliases": [
+        "Unbinilyum"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1146",
+      "sl": 46
+    },
+    {
+      "label": "rutherfordiyum",
+      "aliases": [
+        "Rutherfordyum"
+      ],
+      "year": 1964,
+      "approx": false,
+      "src": "Q1226",
+      "sl": 141
+    },
+    {
+      "label": "seaborgiyum",
+      "aliases": [],
+      "year": 1974,
+      "approx": false,
+      "src": "Q1234",
+      "sl": 139
+    },
+    {
+      "label": "dubniyum",
+      "aliases": [],
+      "year": 1970,
+      "approx": false,
+      "src": "Q1232",
+      "sl": 138
+    },
+    {
+      "label": "bohriyum",
+      "aliases": [],
+      "year": 1976,
+      "approx": false,
+      "src": "Q1249",
+      "sl": 137
+    },
+    {
+      "label": "hassiyum",
+      "aliases": [],
+      "year": 1984,
+      "approx": false,
+      "src": "Q1252",
+      "sl": 140
+    },
+    {
+      "label": "meitneriyum",
+      "aliases": [],
+      "year": 1982,
+      "approx": false,
+      "src": "Q1258",
+      "sl": 137
+    },
+    {
+      "label": "darmstadtiyum",
+      "aliases": [],
+      "year": 1994,
+      "approx": false,
+      "src": "Q1266",
+      "sl": 135
+    },
+    {
+      "label": "Röntgenyum",
+      "aliases": [],
+      "year": 1994,
+      "approx": false,
+      "src": "Q1272",
+      "sl": 134
+    },
+    {
+      "label": "kopernikyum",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q1278",
+      "sl": 132
+    },
+    {
+      "label": "flerovyum",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q1302",
+      "sl": 128
+    },
+    {
+      "label": "moskovyum",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q1303",
+      "sl": 131
+    },
+    {
+      "label": "nihonyum",
+      "aliases": [
+        "ununtriyum"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q1301",
+      "sl": 132
+    },
+    {
+      "label": "tennesin",
+      "aliases": [
+        "ununseptiyum",
+        "Uus"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q1306",
+      "sl": 126
+    },
+    {
+      "label": "oganesson",
+      "aliases": [
+        "ununoktiyum",
+        "Uuo"
+      ],
+      "year": 2002,
+      "approx": false,
+      "src": "Q1307",
+      "sl": 136
+    },
+    {
+      "label": "livermoryum",
+      "aliases": [
+        "ununhexyum",
+        "Uuh"
+      ],
+      "year": 2000,
+      "approx": false,
+      "src": "Q1304",
+      "sl": 129
+    },
+    {
+      "label": "Praseodim",
+      "aliases": [],
+      "year": 1841,
+      "approx": false,
+      "src": "Q1386",
+      "sl": 136
+    },
+    {
+      "label": "Seryum",
+      "aliases": [],
+      "year": 1804,
+      "approx": false,
+      "src": "Q1385",
+      "sl": 140
+    },
+    {
+      "label": "Neodimyum",
+      "aliases": [],
+      "year": 1885,
+      "approx": false,
+      "src": "Q1388",
+      "sl": 136
+    },
+    {
+      "label": "Evropiyum",
+      "aliases": [],
+      "year": 1901,
+      "approx": false,
+      "src": "Q1396",
+      "sl": 142
+    },
+    {
+      "label": "Unbiseptiyum",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q428692",
+      "sl": 24
+    },
+    {
+      "label": "Lantan",
+      "aliases": [],
+      "year": 1839,
+      "approx": false,
+      "src": "Q1801",
+      "sl": 143
+    },
+    {
+      "label": "Prometyum",
+      "aliases": [],
+      "year": 1945,
+      "approx": false,
+      "src": "Q1809",
+      "sl": 137
+    },
+    {
+      "label": "Samaryum",
+      "aliases": [],
+      "year": 1879,
+      "approx": false,
+      "src": "Q1819",
+      "sl": 139
+    },
+    {
+      "label": "gadolinyum",
+      "aliases": [],
+      "year": 1880,
+      "approx": false,
+      "src": "Q1832",
+      "sl": 137
+    },
+    {
+      "label": "Terbiyum",
+      "aliases": [],
+      "year": 1843,
+      "approx": false,
+      "src": "Q1838",
+      "sl": 135
+    },
+    {
+      "label": "Disprozyum",
+      "aliases": [],
+      "year": 1886,
+      "approx": false,
+      "src": "Q1843",
+      "sl": 136
+    },
+    {
+      "label": "Holmiyum",
+      "aliases": [],
+      "year": 1878,
+      "approx": false,
+      "src": "Q1846",
+      "sl": 133
+    },
+    {
+      "label": "Erbiyum",
+      "aliases": [],
+      "year": 1843,
+      "approx": false,
+      "src": "Q1849",
+      "sl": 134
+    },
+    {
+      "label": "İterbiyum",
+      "aliases": [],
+      "year": 1878,
+      "approx": false,
+      "src": "Q1855",
+      "sl": 133
+    },
+    {
+      "label": "Tulyum",
+      "aliases": [],
+      "year": 1879,
+      "approx": false,
+      "src": "Q1853",
+      "sl": 130
+    },
+    {
+      "label": "lutesyum",
+      "aliases": [],
+      "year": 1906,
+      "approx": false,
+      "src": "Q1857",
+      "sl": 138
+    },
+    {
+      "label": "amerikyum",
+      "aliases": [],
+      "year": 1944,
+      "approx": false,
+      "src": "Q1872",
+      "sl": 137
+    },
+    {
+      "label": "küriyum",
+      "aliases": [],
+      "year": 1944,
+      "approx": false,
+      "src": "Q1876",
+      "sl": 136
+    },
+    {
+      "label": "berkelyum",
+      "aliases": [],
+      "year": 1949,
+      "approx": false,
+      "src": "Q1882",
+      "sl": 135
+    },
+    {
+      "label": "kaliforniyum",
+      "aliases": [],
+      "year": 1950,
+      "approx": false,
+      "src": "Q1888",
+      "sl": 138
+    },
+    {
+      "label": "aynştaynyum",
+      "aliases": [],
+      "year": 1952,
+      "approx": false,
+      "src": "Q1892",
+      "sl": 138
+    },
+    {
+      "label": "mendelevyum",
+      "aliases": [],
+      "year": 1955,
+      "approx": false,
+      "src": "Q1898",
+      "sl": 134
+    },
+    {
+      "label": "fermiyum",
+      "aliases": [],
+      "year": 1952,
+      "approx": false,
+      "src": "Q1896",
+      "sl": 136
+    },
+    {
+      "label": "nobelyum",
+      "aliases": [],
+      "year": 1958,
+      "approx": false,
+      "src": "Q1901",
+      "sl": 136
+    },
+    {
+      "label": "lavrensiyum",
+      "aliases": [],
+      "year": 1961,
+      "approx": false,
+      "src": "Q1905",
+      "sl": 134
+    },
+    {
+      "label": "Unbihexium",
+      "aliases": [
+        "Unbiheksium"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q54377",
+      "sl": 35
+    }
+  ]
+}

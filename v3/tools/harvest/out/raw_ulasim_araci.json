@@ -1,0 +1,581 @@
+{
+ "pool": "ulasim_araci",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Otomobil",
+   "aliases": [
+    "Araba"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1420",
+   "sl": 246
+  },
+  {
+   "label": "Tren",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q870",
+   "sl": 219
+  },
+  {
+   "label": "Bisiklet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11442",
+   "sl": 209
+  },
+  {
+   "label": "Uçak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q197",
+   "sl": 196
+  },
+  {
+   "label": "Gemi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11446",
+   "sl": 185
+  },
+  {
+   "label": "Tank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12876",
+   "sl": 158
+  },
+  {
+   "label": "Otobüs",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5638",
+   "sl": 157
+  },
+  {
+   "label": "Tekne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35872",
+   "sl": 148
+  },
+  {
+   "label": "Helikopter",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34486",
+   "sl": 142
+  },
+  {
+   "label": "Denizaltı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2811",
+   "sl": 142
+  },
+  {
+   "label": "Motosiklet",
+   "aliases": [
+    "Motor",
+    "Motorsiklet"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34493",
+   "sl": 135
+  },
+  {
+   "label": "Traktör",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q39495",
+   "sl": 127
+  },
+  {
+   "label": "Tramvay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3407658",
+   "sl": 126
+  },
+  {
+   "label": "Roket",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41291",
+   "sl": 125
+  },
+  {
+   "label": "Metro",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5503",
+   "sl": 123
+  },
+  {
+   "label": "İnsansız hava aracı",
+   "aliases": [
+    "Drone"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q484000",
+   "sl": 122
+  },
+  {
+   "label": "Kamyon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q43193",
+   "sl": 115
+  },
+  {
+   "label": "Uzay aracı",
+   "aliases": [
+    "Uzay gemisi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q40218",
+   "sl": 115
+  },
+  {
+   "label": "Taksi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q82650",
+   "sl": 113
+  },
+  {
+   "label": "Vapur",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25653",
+   "sl": 99
+  },
+  {
+   "label": "Paraşüt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q482816",
+   "sl": 92
+  },
+  {
+   "label": "Zeplin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q133585",
+   "sl": 89
+  },
+  {
+   "label": "Troleybüs",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5639",
+   "sl": 84
+  },
+  {
+   "label": "Kano",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q171529",
+   "sl": 84
+  },
+  {
+   "label": "Ambulans",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q180481",
+   "sl": 84
+  },
+  {
+   "label": "Kızak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q181388",
+   "sl": 82
+  },
+  {
+   "label": "Yat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q170173",
+   "sl": 78
+  },
+  {
+   "label": "Deniz uçağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q115940",
+   "sl": 77
+  },
+  {
+   "label": "Yelkenli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q170483",
+   "sl": 76
+  },
+  {
+   "label": "Sal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q200433",
+   "sl": 76
+  },
+  {
+   "label": "Hoverkraft",
+   "aliases": [
+    "Hovercraft"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q185757",
+   "sl": 69
+  },
+  {
+   "label": "Monoray",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q187934",
+   "sl": 68
+  },
+  {
+   "label": "Hızlı tren",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q211382",
+   "sl": 66
+  },
+  {
+   "label": "Kağnı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q234668",
+   "sl": 66
+  },
+  {
+   "label": "Çekçek",
+   "aliases": [
+    "Rikşa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q182634",
+   "sl": 62
+  },
+  {
+   "label": "Planör",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q180173",
+   "sl": 60
+  },
+  {
+   "label": "İtfaiye aracı",
+   "aliases": [
+    "İtfaiye"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q208281",
+   "sl": 59
+  },
+  {
+   "label": "Kamyonet",
+   "aliases": [
+    "Pikap"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q215601",
+   "sl": 58
+  },
+  {
+   "label": "Sıcak hava balonu",
+   "aliases": [
+    "Balon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1551574",
+   "sl": 58
+  },
+  {
+   "label": "Limuzin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q188475",
+   "sl": 58
+  },
+  {
+   "label": "Gondol",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q182916",
+   "sl": 57
+  },
+  {
+   "label": "Jet uçağı",
+   "aliases": [
+    "Jet"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q206592",
+   "sl": 57
+  },
+  {
+   "label": "Füniküler",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q142031",
+   "sl": 56
+  },
+  {
+   "label": "Kaykay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q842284",
+   "sl": 55
+  },
+  {
+   "label": "Skuter",
+   "aliases": [
+    "Scooter"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q502057",
+   "sl": 53
+  },
+  {
+   "label": "Yamaç paraşütü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q178380",
+   "sl": 52
+  },
+  {
+   "label": "Banliyö treni",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1412403",
+   "sl": 50
+  },
+  {
+   "label": "Karavan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q216040",
+   "sl": 49
+  },
+  {
+   "label": "Elektrikli bisiklet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q924724",
+   "sl": 48
+  },
+  {
+   "label": "Metrobüs",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2878855",
+   "sl": 48
+  },
+  {
+   "label": "Segway",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q214893",
+   "sl": 45
+  },
+  {
+   "label": "Minibüs",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q946479",
+   "sl": 41
+  },
+  {
+   "label": "Jet ski",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5175316",
+   "sl": 41
+  },
+  {
+   "label": "Maglev",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1061251",
+   "sl": 40
+  },
+  {
+   "label": "ATV",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q210988",
+   "sl": 38
+  },
+  {
+   "label": "Teleferik",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13409250",
+   "sl": 36
+  },
+  {
+   "label": "Tır",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q59569",
+   "sl": 35
+  },
+  {
+   "label": "Paten",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1031639",
+   "sl": 35
+  },
+  {
+   "label": "Telesiyej",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q850767",
+   "sl": 31
+  },
+  {
+   "label": "At arabası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1112950",
+   "sl": 24
+  },
+  {
+   "label": "Fayton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q557992",
+   "sl": 19
+  },
+  {
+   "label": "Dolmuş",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1236014",
+   "sl": 12
+  },
+  {
+   "label": "Deniz otobüsü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11548202",
+   "sl": 12
+  },
+  {
+   "label": "Kar motosikleti",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4808504",
+   "sl": 9
+  },
+  {
+   "label": "Sandal",
+   "aliases": [
+    "Kayık"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1236143",
+   "sl": 7
+  },
+  {
+   "label": "Feribot",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3784092",
+   "sl": 6
+  },
+  {
+   "label": "Uzay mekiği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Jip",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  }
+ ]
+}

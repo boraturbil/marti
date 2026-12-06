@@ -1,0 +1,908 @@
+{
+ "pool": "tr_romani",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "vizyon",
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Benim Adım Kırmızı",
+   "aliases": [
+    "My Name Is Red"
+   ],
+   "year": 1998,
+   "src": "Q470464",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Kar",
+   "aliases": [
+    "Snow"
+   ],
+   "year": 2002,
+   "src": "Q1478870",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Masumiyet Müzesi",
+   "aliases": [
+    "The Museum of Innocence"
+   ],
+   "year": 2008,
+   "src": "Q785974",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Beyaz Kale",
+   "aliases": [
+    "The White Castle"
+   ],
+   "year": 1985,
+   "src": "Q2559737",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Baba ve Piç",
+   "aliases": [
+    "The Bastard of Istanbul"
+   ],
+   "year": 2006,
+   "src": "Q3821400",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Kara Kitap",
+   "aliases": [
+    "The Black Book"
+   ],
+   "year": 1990,
+   "src": "Q463060",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Sessiz Ev",
+   "aliases": [
+    "The Silent House"
+   ],
+   "year": 1983,
+   "src": "Q2507362",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Çalıkuşu",
+   "aliases": [],
+   "year": 1922,
+   "src": "Q2338336",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Kırmızı Saçlı Kadın",
+   "aliases": [
+    "The Red-Haired Woman"
+   ],
+   "year": 2016,
+   "src": "Q25474980",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Aşk-ı Memnu",
+   "aliases": [
+    "Forbidden Love"
+   ],
+   "year": 1900,
+   "src": "Q2876569",
+   "sl": 9,
+   "approx": false
+  },
+  {
+   "label": "Huzur",
+   "aliases": [
+    "A Mind at Peace"
+   ],
+   "year": 1949,
+   "src": "Q4658280",
+   "sl": 9,
+   "approx": false
+  },
+  {
+   "label": "Cevdet Bey ve Oğulları",
+   "aliases": [
+    "Cevdet Bey and His Sons"
+   ],
+   "year": 1982,
+   "src": "Q6089373",
+   "sl": 9,
+   "approx": false
+  },
+  {
+   "label": "Kürk Mantolu Madonna",
+   "aliases": [
+    "Madonna in a Fur Coat"
+   ],
+   "year": 1943,
+   "src": "Q6092439",
+   "sl": 7,
+   "approx": false
+  },
+  {
+   "label": "Yaprak Dökümü",
+   "aliases": [],
+   "year": 1930,
+   "src": "Q751177",
+   "sl": 7,
+   "approx": false
+  },
+  {
+   "label": "Kafamda Bir Tuhaflık",
+   "aliases": [
+    "A Strangeness in My Mind"
+   ],
+   "year": 2014,
+   "src": "Q19611582",
+   "sl": 7,
+   "approx": false
+  },
+  {
+   "label": "İnce Memed",
+   "aliases": [
+    "İnce Mehmet",
+    "İnce Memed tetralogy"
+   ],
+   "year": 1955,
+   "src": "Q6990269",
+   "sl": 6,
+   "approx": false
+  },
+  {
+   "label": "Veba Geceleri",
+   "aliases": [
+    "Nights of Plague"
+   ],
+   "year": 2021,
+   "src": "Q97234903",
+   "sl": 6,
+   "approx": false
+  },
+  {
+   "label": "Saatleri Ayarlama Enstitüsü",
+   "aliases": [
+    "The Time Regulation Institute"
+   ],
+   "year": 1961,
+   "src": "Q6052411",
+   "sl": 5,
+   "approx": false
+  },
+  {
+   "label": "Murtaza",
+   "aliases": [],
+   "year": 1952,
+   "src": "Q16279864",
+   "sl": 5,
+   "approx": false
+  },
+  {
+   "label": "Tutunamayanlar",
+   "aliases": [
+    "The Disconnected"
+   ],
+   "year": 1972,
+   "src": "Q7857065",
+   "sl": 4,
+   "approx": false
+  },
+  {
+   "label": "Yaban",
+   "aliases": [],
+   "year": 1932,
+   "src": "Q8046351",
+   "sl": 4,
+   "approx": false
+  },
+  {
+   "label": "Sinekli Bakkal",
+   "aliases": [
+    "The Clown and His Daughter"
+   ],
+   "year": 1936,
+   "src": "Q6065887",
+   "sl": 4,
+   "approx": false
+  },
+  {
+   "label": "Ağrıdağı Efsanesi",
+   "aliases": [
+    "Ağrı Dağı Efsanesi"
+   ],
+   "year": 1970,
+   "src": "Q6043068",
+   "sl": 4,
+   "approx": false
+  },
+  {
+   "label": "Ateşten Gömlek",
+   "aliases": [
+    "The Daughter of Smyrna"
+   ],
+   "year": 1922,
+   "src": "Q6048136",
+   "sl": 3,
+   "approx": false
+  },
+  {
+   "label": "Dudaktan Kalbe",
+   "aliases": [],
+   "year": 1925,
+   "src": "Q6772672",
+   "sl": 3,
+   "approx": false
+  },
+  {
+   "label": "İçimizdeki Şeytan",
+   "aliases": [
+    "The Devil Within"
+   ],
+   "year": 1940,
+   "src": "Q6012463",
+   "sl": 3,
+   "approx": false
+  },
+  {
+   "label": "Bereketli Topraklar Üzerinde",
+   "aliases": [],
+   "year": 1954,
+   "src": "Q3505089",
+   "sl": 3,
+   "approx": false
+  },
+  {
+   "label": "Bit Palas",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q3795026",
+   "sl": 3,
+   "approx": false
+  },
+  {
+   "label": "Şu Çılgın Türkler",
+   "aliases": [
+    "Those Crazy Turks"
+   ],
+   "year": 2005,
+   "src": "Q6098681",
+   "sl": 3,
+   "approx": false
+  },
+  {
+   "label": "Uzun Hikâye",
+   "aliases": [
+    "A Long Story"
+   ],
+   "year": 2000,
+   "src": "Q6094757",
+   "sl": 3,
+   "approx": false
+  },
+  {
+   "label": "Taaşşuk-ı Talat ve Fitnat",
+   "aliases": [],
+   "year": 1872,
+   "src": "Q6102036",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Felatun Bey ile Rakım Efendi",
+   "aliases": [],
+   "year": 1875,
+   "src": "Q6063510",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Karabibik",
+   "aliases": [],
+   "year": 1890,
+   "src": "Q6088585",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Kiralık Konak",
+   "aliases": [],
+   "year": 1922,
+   "src": "Q6100017",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Sodom ve Gomore",
+   "aliases": [],
+   "year": 1928,
+   "src": "Q6098588",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Ankara",
+   "aliases": [],
+   "year": 1934,
+   "src": "Q6059389",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Vurun Kahpeye",
+   "aliases": [
+    "Strike the Whore"
+   ],
+   "year": 1923,
+   "src": "Q6083588",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Handan",
+   "aliases": [],
+   "year": 1912,
+   "src": "Q6028466",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Yeşil Gece",
+   "aliases": [],
+   "year": 1928,
+   "src": "Q8053360",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Acımak",
+   "aliases": [],
+   "year": 1928,
+   "src": "Q20793137",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Fatih-Harbiye",
+   "aliases": [],
+   "year": 1931,
+   "src": "Q6043023",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Kuyucaklı Yusuf",
+   "aliases": [
+    "Yusuf from Kuyucak"
+   ],
+   "year": 1937,
+   "src": "Q6050081",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Baba Evi",
+   "aliases": [],
+   "year": 1949,
+   "src": "Q61071670",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Hanımın Çiftliği",
+   "aliases": [],
+   "year": 1961,
+   "src": "Q6074218",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Eskici ve Oğulları",
+   "aliases": [],
+   "year": 1962,
+   "src": "Q12809464",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Teneke",
+   "aliases": [],
+   "year": 1955,
+   "src": "Q7699687",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Medarı Maişet Motoru",
+   "aliases": [
+    "Medar-ı Maişet Motoru",
+    "A Group of People"
+   ],
+   "year": 1944,
+   "src": "Q6100499",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Serenad",
+   "aliases": [],
+   "year": 2011,
+   "src": "Q21526955",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Mutluluk",
+   "aliases": [
+    "Bliss"
+   ],
+   "year": 2002,
+   "src": "Q1532788",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "İstanbul Hatırası",
+   "aliases": [],
+   "year": 2010,
+   "src": "Q6075819",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Sis ve Gece",
+   "aliases": [
+    "Fog and Night"
+   ],
+   "year": 1996,
+   "src": "Q6093097",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Fosforlu Cevriye",
+   "aliases": [],
+   "year": 1968,
+   "src": "Q20472748",
+   "sl": 2,
+   "approx": false
+  },
+  {
+   "label": "Mai ve Siyah",
+   "aliases": [
+    "Blue and Black"
+   ],
+   "year": 1897,
+   "src": "Q6104838",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Eylül",
+   "aliases": [
+    "September"
+   ],
+   "year": 1901,
+   "src": "Q6001759",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Araba Sevdası",
+   "aliases": [
+    "The Carriage Affair"
+   ],
+   "year": 1898,
+   "src": "Q6098339",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "İntibah",
+   "aliases": [],
+   "year": 1876,
+   "src": "Q6087450",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Sergüzeşt",
+   "aliases": [
+    "The Adventure"
+   ],
+   "year": 1888,
+   "src": "Q6043989",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Zehra",
+   "aliases": [],
+   "year": 1896,
+   "src": "Q6089965",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Şıpsevdi",
+   "aliases": [],
+   "year": 1911,
+   "src": "Q19613985",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Gulyabani",
+   "aliases": [],
+   "year": 1913,
+   "src": "Q6051304",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Nur Baba",
+   "aliases": [],
+   "year": 1922,
+   "src": "Q6087196",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Dokuzuncu Hariciye Koğuşu",
+   "aliases": [],
+   "year": 1930,
+   "src": "Q6033724",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Yalnızız",
+   "aliases": [],
+   "year": 1951,
+   "src": "Q12812540",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Matmazel Noraliya'nın Koltuğu",
+   "aliases": [],
+   "year": 1949,
+   "src": "Q31189811",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Sahnenin Dışındakiler",
+   "aliases": [],
+   "year": 1973,
+   "src": "Q6046508",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Mahur Beste",
+   "aliases": [],
+   "year": 1975,
+   "src": "Q6082169",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Üç İstanbul",
+   "aliases": [],
+   "year": 1938,
+   "src": "Q6066123",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Ayaşlı ve Kiracıları",
+   "aliases": [
+    "Ayaşlı ile Kiracıları"
+   ],
+   "year": null,
+   "src": "Q19610607",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Küçük Ağa",
+   "aliases": [],
+   "year": 1963,
+   "src": "Q61071148",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Devlet Ana",
+   "aliases": [],
+   "year": 1967,
+   "src": "Q6006616",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Yorgun Savaşçı",
+   "aliases": [],
+   "year": 1965,
+   "src": "Q6076275",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Esir Şehrin İnsanları",
+   "aliases": [],
+   "year": 1956,
+   "src": "Q6062898",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "72. Koğuş",
+   "aliases": [
+    "Ward 72"
+   ],
+   "year": 1954,
+   "src": "Q6005252",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Yılanların Öcü",
+   "aliases": [],
+   "year": 1959,
+   "src": "Q6084029",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Yer Demir Gök Bakır",
+   "aliases": [],
+   "year": 1963,
+   "src": "Q61072259",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Yılanı Öldürseler",
+   "aliases": [],
+   "year": 1976,
+   "src": "Q52365702",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Aganta Burina Burinata",
+   "aliases": [],
+   "year": 1946,
+   "src": "Q6051484",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Aylak Adam",
+   "aliases": [
+    "The Loiterer"
+   ],
+   "year": 1959,
+   "src": "Q6089736",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Anayurt Oteli",
+   "aliases": [
+    "Motherland Hotel"
+   ],
+   "year": 1973,
+   "src": "Q6068479",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Tehlikeli Oyunlar",
+   "aliases": [],
+   "year": 1973,
+   "src": "Q6016376",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Bir Bilim Adamının Romanı",
+   "aliases": [],
+   "year": 1975,
+   "src": "Q6044672",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Fahim Bey ve Biz",
+   "aliases": [],
+   "year": 1941,
+   "src": "Q25476451",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Bir Düğün Gecesi",
+   "aliases": [],
+   "year": 1979,
+   "src": "Q6063384",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Ölmeye Yatmak",
+   "aliases": [],
+   "year": 1973,
+   "src": "Q31191123",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Tante Rosa",
+   "aliases": [],
+   "year": 1968,
+   "src": "Q119167382",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Puslu Kıtalar Atlası",
+   "aliases": [
+    "The Atlas of Misty Continents"
+   ],
+   "year": 1995,
+   "src": "Q6073611",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Amat",
+   "aliases": [],
+   "year": 2005,
+   "src": "Q6060304",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Suskunlar",
+   "aliases": [],
+   "year": 2007,
+   "src": "Q5999273",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Pinhan",
+   "aliases": [],
+   "year": 1997,
+   "src": "Q6048901",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Leyla'nın Evi",
+   "aliases": [
+    "leylaa's house"
+   ],
+   "year": 2006,
+   "src": "Q6092051",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Sevgili Arsız Ölüm",
+   "aliases": [
+    "Dear Shameless Death"
+   ],
+   "year": 1983,
+   "src": "Q134238535",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Gece",
+   "aliases": [],
+   "year": 1985,
+   "src": "Q97387025",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Kinyas ve Kayra",
+   "aliases": [],
+   "year": 2000,
+   "src": "Q6004642",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Kumral Ada Mavi Tuna",
+   "aliases": [],
+   "year": 1997,
+   "src": "Q6048291",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Yedinci Gün",
+   "aliases": [],
+   "year": 2012,
+   "src": "Q20470092",
+   "sl": 1,
+   "approx": false
+  },
+  {
+   "label": "Mürebbiye",
+   "aliases": [],
+   "year": null,
+   "src": "m",
+   "sl": 0,
+   "approx": false
+  },
+  {
+   "label": "Kuyrukluyıldız Altında Bir İzdivaç",
+   "aliases": [],
+   "year": null,
+   "src": "m",
+   "sl": 0,
+   "approx": false
+  },
+  {
+   "label": "Osmancık",
+   "aliases": [],
+   "year": 1983,
+   "src": "m",
+   "sl": 0,
+   "approx": false
+  },
+  {
+   "label": "Yürümek",
+   "aliases": [],
+   "year": 1970,
+   "src": "m",
+   "sl": 0,
+   "approx": false
+  },
+  {
+   "label": "Yeni Hayat",
+   "aliases": [],
+   "year": 1994,
+   "src": "m",
+   "sl": 0,
+   "approx": false
+  },
+  {
+   "label": "Mahrem",
+   "aliases": [],
+   "year": 2000,
+   "src": "m",
+   "sl": 0,
+   "approx": false
+  },
+  {
+   "label": "Kavim",
+   "aliases": [],
+   "year": 2006,
+   "src": "m",
+   "sl": 0,
+   "approx": false
+  }
+ ]
+}

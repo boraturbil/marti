@@ -1,0 +1,2146 @@
+{
+  "pool": "universite",
+  "mode": "k",
+  "expect": 232,
+  "source": [
+    "wikidata"
+  ],
+  "rows": [
+    {
+      "label": "Abant İzzet Baysal Üniversitesi",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q305507",
+      "sl": 7
+    },
+    {
+      "label": "İnönü Üniversitesi",
+      "aliases": [],
+      "year": 1975,
+      "approx": false,
+      "src": "Q343987",
+      "sl": 9
+    },
+    {
+      "label": "İstanbul Bilgi Üniversitesi",
+      "aliases": [
+        "BİLGİ",
+        "Bilgi Üniversitesi"
+      ],
+      "year": 1996,
+      "approx": false,
+      "src": "Q344262",
+      "sl": 14
+    },
+    {
+      "label": "İstanbul Teknik Üniversitesi",
+      "aliases": [
+        "ITU",
+        "İ.T.Ü.",
+        "Teknik Üniversite"
+      ],
+      "year": 1773,
+      "approx": false,
+      "src": "Q344334",
+      "sl": 40
+    },
+    {
+      "label": "İzmir Yüksek Teknoloji Enstitüsü",
+      "aliases": [
+        "İYTE",
+        "IzTech"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q344405",
+      "sl": 10
+    },
+    {
+      "label": "Aydın Adnan Menderes Üniversitesi",
+      "aliases": [
+        "Adnan menderes üniversitesi",
+        "Adü"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q359735",
+      "sl": 6
+    },
+    {
+      "label": "Adıyaman Üniversitesi",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q380454",
+      "sl": 8
+    },
+    {
+      "label": "Akdeniz Üniversitesi",
+      "aliases": [
+        "Antalya Akdeniz Üniversitesi",
+        "Antalya Üniversitesi"
+      ],
+      "year": 1982,
+      "approx": false,
+      "src": "Q169939",
+      "sl": 14
+    },
+    {
+      "label": "Başkent Üniversitesi",
+      "aliases": [],
+      "year": 1994,
+      "approx": false,
+      "src": "Q170171",
+      "sl": 14
+    },
+    {
+      "label": "İstanbul Üniversitesi",
+      "aliases": [
+        "İstanbul Darülfünunu"
+      ],
+      "year": 1453,
+      "approx": true,
+      "src": "Q192964",
+      "sl": 61
+    },
+    {
+      "label": "Çanakkale Onsekiz Mart Üniversitesi",
+      "aliases": [
+        "Çanakkale Üniversitesi",
+        "ÇOMÜ",
+        "Onsekiz Mart Üniversitesi"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q272576",
+      "sl": 6
+    },
+    {
+      "label": "Çankaya Üniversitesi",
+      "aliases": [
+        "Çankaya University"
+      ],
+      "year": 1997,
+      "approx": false,
+      "src": "Q272614",
+      "sl": 27
+    },
+    {
+      "label": "Çukurova Üniversitesi",
+      "aliases": [],
+      "year": 1973,
+      "approx": false,
+      "src": "Q272951",
+      "sl": 11
+    },
+    {
+      "label": "Gebze Teknik Üniversitesi",
+      "aliases": [
+        "GYTE",
+        "GTÜ"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q281155",
+      "sl": 6
+    },
+    {
+      "label": "Dicle Üniversitesi",
+      "aliases": [],
+      "year": 1974,
+      "approx": false,
+      "src": "Q130499",
+      "sl": 9
+    },
+    {
+      "label": "Yeditepe Üniversitesi",
+      "aliases": [
+        "Yeditepe"
+      ],
+      "year": 1996,
+      "approx": false,
+      "src": "Q478948",
+      "sl": 10
+    },
+    {
+      "label": "Ankara Üniversitesi",
+      "aliases": [
+        "A.Ü."
+      ],
+      "year": 1946,
+      "approx": false,
+      "src": "Q1060621",
+      "sl": 40
+    },
+    {
+      "label": "Yıldız Teknik Üniversitesi",
+      "aliases": [
+        "Yıldız Üniversitesi",
+        "ytu"
+      ],
+      "year": 1911,
+      "approx": false,
+      "src": "Q1093258",
+      "sl": 26
+    },
+    {
+      "label": "Fırat Üniversitesi",
+      "aliases": [],
+      "year": 1975,
+      "approx": false,
+      "src": "Q1142874",
+      "sl": 10
+    },
+    {
+      "label": "Pîrî Reis Üniversitesi",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q1186326",
+      "sl": 3
+    },
+    {
+      "label": "Koç Üniversitesi",
+      "aliases": [],
+      "year": 1993,
+      "approx": false,
+      "src": "Q1193155",
+      "sl": 20
+    },
+    {
+      "label": "Dokuz Eylül Üniversitesi",
+      "aliases": [
+        "DEÜ"
+      ],
+      "year": 1982,
+      "approx": false,
+      "src": "Q1235258",
+      "sl": 13
+    },
+    {
+      "label": "Pamukkale Üniversitesi",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q1278023",
+      "sl": 8
+    },
+    {
+      "label": "Ege Üniversitesi",
+      "aliases": [],
+      "year": 1955,
+      "approx": false,
+      "src": "Q1297001",
+      "sl": 11
+    },
+    {
+      "label": "Türk-Alman Üniversitesi",
+      "aliases": [
+        "TAU"
+      ],
+      "year": 2006,
+      "approx": true,
+      "src": "Q1304582",
+      "sl": 5
+    },
+    {
+      "label": "Marmara Üniversitesi",
+      "aliases": [],
+      "year": 1883,
+      "approx": false,
+      "src": "Q1424081",
+      "sl": 36
+    },
+    {
+      "label": "Galatasaray Üniversitesi",
+      "aliases": [
+        "GSU"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q1491731",
+      "sl": 17
+    },
+    {
+      "label": "Gaziantep Üniversitesi",
+      "aliases": [
+        "GAÜN",
+        "Gazü"
+      ],
+      "year": 1973,
+      "approx": false,
+      "src": "Q1496654",
+      "sl": 33
+    },
+    {
+      "label": "Gazi Üniversitesi",
+      "aliases": [
+        "Gazi University"
+      ],
+      "year": 1926,
+      "approx": false,
+      "src": "Q1496662",
+      "sl": 23
+    },
+    {
+      "label": "Süleyman Demirel Üniversitesi",
+      "aliases": [
+        "sdu"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q1509957",
+      "sl": 8
+    },
+    {
+      "label": "Kocaeli Üniversitesi",
+      "aliases": [
+        "KOU"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q1550686",
+      "sl": 9
+    },
+    {
+      "label": "Hacettepe Üniversitesi",
+      "aliases": [
+        "H.Ü.",
+        "T.C. Hacettepe Üniversitesi"
+      ],
+      "year": 1967,
+      "approx": false,
+      "src": "Q1567050",
+      "sl": 21
+    },
+    {
+      "label": "Selçuk Üniversitesi",
+      "aliases": [
+        "Konya Selçuk Üniversitesi"
+      ],
+      "year": 1975,
+      "approx": false,
+      "src": "Q1627814",
+      "sl": 8
+    },
+    {
+      "label": "Maltepe Üniversitesi",
+      "aliases": [],
+      "year": 1997,
+      "approx": false,
+      "src": "Q1697376",
+      "sl": 4
+    },
+    {
+      "label": "Sakarya Üniversitesi",
+      "aliases": [],
+      "year": 1970,
+      "approx": false,
+      "src": "Q1718685",
+      "sl": 9
+    },
+    {
+      "label": "Altınbaş Üniversitesi",
+      "aliases": [
+        "İstanbul Kemerburgaz Üniversitesi"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q2756518",
+      "sl": 8
+    },
+    {
+      "label": "İstanbul Üniversitesi Devlet Konservatuarı",
+      "aliases": [
+        "İstanbul Konservatuvarı",
+        "İÜ Devlet Konservatuarı",
+        "İstanbul Belediye Konservatuvarı"
+      ],
+      "year": 1917,
+      "approx": false,
+      "src": "Q3018624",
+      "sl": 5
+    },
+    {
+      "label": "TOBB Ekonomi ve Teknoloji Üniversitesi",
+      "aliases": [
+        "Tobb etu"
+      ],
+      "year": 2003,
+      "approx": false,
+      "src": "Q3021766",
+      "sl": 12
+    },
+    {
+      "label": "İstanbul Ticaret Üniversitesi",
+      "aliases": [
+        "iticu"
+      ],
+      "year": 2001,
+      "approx": false,
+      "src": "Q3073363",
+      "sl": 6
+    },
+    {
+      "label": "Anadolu Üniversitesi",
+      "aliases": [
+        "Eskişehir Anadolu Üniversitesi"
+      ],
+      "year": 1958,
+      "approx": false,
+      "src": "Q483758",
+      "sl": 24
+    },
+    {
+      "label": "Kastamonu Üniversitesi",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q595840",
+      "sl": 9
+    },
+    {
+      "label": "Kırklareli Üniversitesi",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q603581",
+      "sl": 4
+    },
+    {
+      "label": "Atatürk Üniversitesi",
+      "aliases": [],
+      "year": 1957,
+      "approx": false,
+      "src": "Q753778",
+      "sl": 13
+    },
+    {
+      "label": "Orta Doğu Teknik Üniversitesi",
+      "aliases": [
+        "ODTÜ"
+      ],
+      "year": 1956,
+      "approx": false,
+      "src": "Q756126",
+      "sl": 33
+    },
+    {
+      "label": "Işık Üniversitesi",
+      "aliases": [],
+      "year": 1996,
+      "approx": false,
+      "src": "Q819402",
+      "sl": 7
+    },
+    {
+      "label": "Trakya Üniversitesi",
+      "aliases": [],
+      "year": 1982,
+      "approx": false,
+      "src": "Q845682",
+      "sl": 8
+    },
+    {
+      "label": "İstanbul Beykent Üniversitesi",
+      "aliases": [
+        "Beykent üniversitesi"
+      ],
+      "year": 1997,
+      "approx": false,
+      "src": "Q853151",
+      "sl": 11
+    },
+    {
+      "label": "Bilkent Üniversitesi",
+      "aliases": [
+        "Bilkent",
+        "Bilkent University"
+      ],
+      "year": 1984,
+      "approx": false,
+      "src": "Q861904",
+      "sl": 26
+    },
+    {
+      "label": "Bingöl Üniversitesi",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q863852",
+      "sl": 10
+    },
+    {
+      "label": "Boğaziçi Üniversitesi",
+      "aliases": [
+        "BOUN"
+      ],
+      "year": 1863,
+      "approx": false,
+      "src": "Q896267",
+      "sl": 39
+    },
+    {
+      "label": "Burdur Mehmet Akif Ersoy Üniversitesi",
+      "aliases": [
+        "MAKÜ"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q924465",
+      "sl": 4
+    },
+    {
+      "label": "Mersin Üniversitesi",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q1922090",
+      "sl": 8
+    },
+    {
+      "label": "Mimar Sinan Güzel Sanatlar Üniversitesi",
+      "aliases": [
+        "İstanbul Devlet Konservatuvarı",
+        "M.S.Ü. Devlet Konservatuarı",
+        "Mimar Sinan Üniversitesi",
+        "MSGSÜ",
+        "Msü"
+      ],
+      "year": 1882,
+      "approx": false,
+      "src": "Q1936057",
+      "sl": 19
+    },
+    {
+      "label": "Namık Kemal Üniversitesi",
+      "aliases": [
+        "NKU",
+        "Tekirdağ Üniversitesi"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q1964403",
+      "sl": 6
+    },
+    {
+      "label": "Doğuş Üniversitesi",
+      "aliases": [],
+      "year": 1997,
+      "approx": false,
+      "src": "Q2254240",
+      "sl": 12
+    },
+    {
+      "label": "Kadir Has Üniversitesi",
+      "aliases": [],
+      "year": 1997,
+      "approx": false,
+      "src": "Q3242620",
+      "sl": 9
+    },
+    {
+      "label": "Bursa Uludağ Üniversitesi",
+      "aliases": [
+        "Uludağ Üniversitesi"
+      ],
+      "year": 1975,
+      "approx": false,
+      "src": "Q3247377",
+      "sl": 9
+    },
+    {
+      "label": "Eskişehir Osmangazi Üniversitesi",
+      "aliases": [
+        "Esogu",
+        "OGU",
+        "Osmangazi universitesi",
+        "OsmangaziÜniversitesi"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q3306835",
+      "sl": 7
+    },
+    {
+      "label": "Bahçeşehir Üniversitesi",
+      "aliases": [
+        "BAU"
+      ],
+      "year": 1998,
+      "approx": false,
+      "src": "Q3409570",
+      "sl": 10
+    },
+    {
+      "label": "Yüzüncü Yıl Üniversitesi",
+      "aliases": [
+        "YYU"
+      ],
+      "year": 1982,
+      "approx": false,
+      "src": "Q3671573",
+      "sl": 5
+    },
+    {
+      "label": "Erzincan Binali Yıldırım Üniversitesi",
+      "aliases": [
+        "Binali Yıldırım Üniversitesi",
+        "Erzincan Üniversitesi"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q3674310",
+      "sl": 15
+    },
+    {
+      "label": "Ağrı İbrahim Çeçen Üniversitesi",
+      "aliases": [
+        "Ağrı Dağı Üniversitesi",
+        "Ağrı Eğitim Fakültesi",
+        "Ağrı Üniversitesi",
+        "İbrahim Çeçen Üniversitesi"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q3674354",
+      "sl": 5
+    },
+    {
+      "label": "Kahramanmaraş Sütçü İmam Üniversitesi",
+      "aliases": [
+        "KSÜ",
+        "Sütçü imam üniversitesi"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q3674402",
+      "sl": 4
+    },
+    {
+      "label": "Kafkas Üniversitesi",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q3674409",
+      "sl": 8
+    },
+    {
+      "label": "Aksaray Üniversitesi",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q4701750",
+      "sl": 7
+    },
+    {
+      "label": "Balıkesir Üniversitesi",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q4853224",
+      "sl": 5
+    },
+    {
+      "label": "Fenerbahçe Üniversitesi",
+      "aliases": [
+        "FBÜ"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q5443327",
+      "sl": 5
+    },
+    {
+      "label": "Tokat Gaziosmanpaşa Üniversitesi",
+      "aliases": [
+        "Gaziosmanpaşa üniversitesi",
+        "Goü"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q5529157",
+      "sl": 7
+    },
+    {
+      "label": "Karamanoğlu Mehmetbey Üniversitesi",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q6368296",
+      "sl": 3
+    },
+    {
+      "label": "Kilis 7 Aralık Üniversitesi",
+      "aliases": [
+        "Yedi Aralık University"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q6407000",
+      "sl": 4
+    },
+    {
+      "label": "Dumlupınar Üniversitesi",
+      "aliases": [
+        "Dpü",
+        "Kütahya Dumlupınar Üniversitesi"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q6454207",
+      "sl": 3
+    },
+    {
+      "label": "Kırıkkale Üniversitesi",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q6454746",
+      "sl": 3
+    },
+    {
+      "label": "Munzur Üniversitesi",
+      "aliases": [
+        "Tunceli Üniversitesi"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q6552441",
+      "sl": 7
+    },
+    {
+      "label": "Mardin Artuklu Üniversitesi",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q6586561",
+      "sl": 8
+    },
+    {
+      "label": "Hasan Kalyoncu Üniversitesi",
+      "aliases": [
+        "Gazikent Üniversitesi"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q6669345",
+      "sl": 3
+    },
+    {
+      "label": "Batman Üniversitesi",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q6859802",
+      "sl": 7
+    },
+    {
+      "label": "Muğla Sıtkı Koçman Üniversitesi",
+      "aliases": [
+        "Muğla üniversitesi",
+        "Sıtkı Koçman Üniversitesi",
+        "MSKU"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q6944541",
+      "sl": 4
+    },
+    {
+      "label": "Muş Alparslan Üniversitesi",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q6944545",
+      "sl": 5
+    },
+    {
+      "label": "Recep Tayyip Erdoğan Üniversitesi",
+      "aliases": [
+        "Rize Üniversitesi"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q4276748",
+      "sl": 5
+    },
+    {
+      "label": "Acıbadem Mehmet Ali Aydınlar Üniversitesi",
+      "aliases": [
+        "Acıbadem üniversitesi"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q4678047",
+      "sl": 4
+    },
+    {
+      "label": "Afyon Kocatepe Üniversitesi",
+      "aliases": [
+        "Afyonkarahisar Kocatepe Üniversitesi",
+        "Kocatepe Üniversitesi"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q4690863",
+      "sl": 4
+    },
+    {
+      "label": "Beykent Eğitim Kurumları",
+      "aliases": [
+        "Beykent Koleji",
+        "Beykent Okulları",
+        "Özel Beykent Anaokulu"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q4899874",
+      "sl": 2
+    },
+    {
+      "label": "Bilkent Üniversitesi Hazırlık Okulu",
+      "aliases": [],
+      "year": 1993,
+      "approx": false,
+      "src": "Q4907815",
+      "sl": 1
+    },
+    {
+      "label": "Bursa Teknik Üniversitesi",
+      "aliases": [
+        "BTU"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q5000560",
+      "sl": 5
+    },
+    {
+      "label": "Zonguldak Bülent Ecevit Üniversitesi",
+      "aliases": [
+        "ZKÜ",
+        "Zonguldak Karaelmas Üniversitesi"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q5005278",
+      "sl": 4
+    },
+    {
+      "label": "Manisa Celal Bayar Üniversitesi",
+      "aliases": [
+        "Cbü",
+        "Celal Bayar Üniversitesi",
+        "Muradiye Kampüsü"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q5057509",
+      "sl": 6
+    },
+    {
+      "label": "Gümüşhane Üniversitesi",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q5626894",
+      "sl": 4
+    },
+    {
+      "label": "Hakkâri Üniversitesi",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q5640536",
+      "sl": 5
+    },
+    {
+      "label": "Haliç Üniversitesi",
+      "aliases": [
+        "İstanbul Haliç Üniversitesi"
+      ],
+      "year": 1998,
+      "approx": false,
+      "src": "Q5642495",
+      "sl": 3
+    },
+    {
+      "label": "Harran Üniversitesi",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q5663864",
+      "sl": 6
+    },
+    {
+      "label": "Hacettepe Üniversitesi Ankara Devlet Konservatuvarı",
+      "aliases": [
+        "Ankara Devlet Konservatuvarı"
+      ],
+      "year": 1936,
+      "approx": false,
+      "src": "Q4386612",
+      "sl": 9
+    },
+    {
+      "label": "Erciyes Üniversitesi",
+      "aliases": [
+        "erü"
+      ],
+      "year": 1978,
+      "approx": false,
+      "src": "Q4810943",
+      "sl": 7
+    },
+    {
+      "label": "İzmir Ekonomi Üniversitesi",
+      "aliases": [
+        "İEÜ"
+      ],
+      "year": 2001,
+      "approx": false,
+      "src": "Q4822444",
+      "sl": 5
+    },
+    {
+      "label": "Karadeniz Teknik Üniversitesi",
+      "aliases": [
+        "KTU",
+        "Trabzon Teknik Üniversitesi"
+      ],
+      "year": 1955,
+      "approx": false,
+      "src": "Q4823749",
+      "sl": 12
+    },
+    {
+      "label": "Sivas Cumhuriyet Üniversitesi",
+      "aliases": [
+        "Cumhuriyet üniversitesi",
+        "Sivas Üniversitesi"
+      ],
+      "year": 1974,
+      "approx": false,
+      "src": "Q5194072",
+      "sl": 4
+    },
+    {
+      "label": "Ufuk Üniversitesi",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q5299037",
+      "sl": 6
+    },
+    {
+      "label": "Medresetü'z-Zehra",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6009283",
+      "sl": 2
+    },
+    {
+      "label": "Kapadokya Üniversitesi",
+      "aliases": [
+        "Kapadokya Meslek Yüksekokulu"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q6015903",
+      "sl": 4
+    },
+    {
+      "label": "Çağ Üniversitesi",
+      "aliases": [],
+      "year": 1997,
+      "approx": false,
+      "src": "Q6035202",
+      "sl": 5
+    },
+    {
+      "label": "Alanya Üniversitesi",
+      "aliases": [
+        "HEP",
+        "AHEP",
+        "Alanya HEP Üniversitesi",
+        "HEP Üniversitesi"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q6048745",
+      "sl": 2
+    },
+    {
+      "label": "Yüksek Mühendis Mektebi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6051343",
+      "sl": 1
+    },
+    {
+      "label": "Yüksek İhtisas Üniversitesi",
+      "aliases": [
+        "Ankara Bilge Üniversitesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6053801",
+      "sl": 2
+    },
+    {
+      "label": "Nevşehir Üniversitesi",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q6059990",
+      "sl": 3
+    },
+    {
+      "label": "Üsküdar Üniversitesi",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q6063394",
+      "sl": 7
+    },
+    {
+      "label": "Erzurum Teknik Üniversitesi",
+      "aliases": [
+        "ETU"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q6065828",
+      "sl": 6
+    },
+    {
+      "label": "Fatih Sultan Mehmet Vakıf Üniversitesi",
+      "aliases": [
+        "fsm.edu.tr",
+        "FSMVU"
+      ],
+      "year": 1470,
+      "approx": true,
+      "src": "Q6066818",
+      "sl": 2
+    },
+    {
+      "label": "İstanbul Nişantaşı Üniversitesi",
+      "aliases": [
+        "Nişantaşı Üniversitesi"
+      ],
+      "year": 2012,
+      "approx": false,
+      "src": "Q6069457",
+      "sl": 4
+    },
+    {
+      "label": "TED Üniversitesi",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q6070524",
+      "sl": 4
+    },
+    {
+      "label": "İstanbul Sabahattin Zaim Üniversitesi",
+      "aliases": [
+        "Sabahattin Zaim Üniversitesi"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q6073295",
+      "sl": 6
+    },
+    {
+      "label": "Amasya Üniversitesi",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q6073794",
+      "sl": 4
+    },
+    {
+      "label": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi",
+      "aliases": [
+        "ATÜ"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q6074590",
+      "sl": 10
+    },
+    {
+      "label": "Yeni Yüzyıl Üniversitesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6075350",
+      "sl": 0
+    },
+    {
+      "label": "Selahaddin Eyyubi Üniversitesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6076107",
+      "sl": 2
+    },
+    {
+      "label": "Sanayi-i Nefise Mektebi",
+      "aliases": [],
+      "year": 1882,
+      "approx": false,
+      "src": "Q6076696",
+      "sl": 2
+    },
+    {
+      "label": "İstanbul Gelişim Üniversitesi",
+      "aliases": [
+        "Gelişim Üniversitesi"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q6078998",
+      "sl": 4
+    },
+    {
+      "label": "İstanbul Üniversitesi-Cerrahpaşa",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q6079964",
+      "sl": 4
+    },
+    {
+      "label": "Düzce Üniversitesi",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q6081316",
+      "sl": 7
+    },
+    {
+      "label": "Antalya Bilim Üniversitesi",
+      "aliases": [
+        "Bilim Üniversitesi",
+        "Uluslararası Antalya Üniversitesi"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q6081675",
+      "sl": 3
+    },
+    {
+      "label": "Osmaniye Korkut Ata Üniversitesi",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q6081936",
+      "sl": 3
+    },
+    {
+      "label": "İstanbul Topkapı Üniversitesi",
+      "aliases": [
+        "İstanbul Ayvansaray Üniversitesi"
+      ],
+      "year": 2009,
+      "approx": true,
+      "src": "Q6082132",
+      "sl": 3
+    },
+    {
+      "label": "Bezmiâlem Vakıf Üniversitesi",
+      "aliases": [
+        "Bezmiâlem Üniversitesi"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q6082806",
+      "sl": 3
+    },
+    {
+      "label": "Abdullah Gül Üniversitesi",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q6083428",
+      "sl": 9
+    },
+    {
+      "label": "Yıldırım Beyazıt Üniversitesi",
+      "aliases": [
+        "YBÜ"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q6084324",
+      "sl": 7
+    },
+    {
+      "label": "Yozgat Bozok Üniversitesi",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q6085866",
+      "sl": 6
+    },
+    {
+      "label": "Bayburt Üniversitesi",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q6088135",
+      "sl": 7
+    },
+    {
+      "label": "İstanbul Arel Üniversitesi",
+      "aliases": [
+        "Arel Üniversitesi"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q6088573",
+      "sl": 4
+    },
+    {
+      "label": "İstanbul Aydın Üniversitesi",
+      "aliases": [],
+      "year": 2003,
+      "approx": false,
+      "src": "Q6088582",
+      "sl": 7
+    },
+    {
+      "label": "Demiroğlu Bilim Üniversitesi",
+      "aliases": [
+        "Bilim Üniversitesi",
+        "İstanbul Bilim Üniversitesi"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q6088590",
+      "sl": 3
+    },
+    {
+      "label": "İstanbul Kültür Üniversitesi",
+      "aliases": [
+        "Kültür Üniversitesi"
+      ],
+      "year": 1997,
+      "approx": false,
+      "src": "Q6088633",
+      "sl": 3
+    },
+    {
+      "label": "Ahi Evran Üniversitesi",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q6088997",
+      "sl": 4
+    },
+    {
+      "label": "Necmettin Erbakan Üniversitesi",
+      "aliases": [
+        "neü"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q6089124",
+      "sl": 5
+    },
+    {
+      "label": "Bartın Üniversitesi",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q6089196",
+      "sl": 4
+    },
+    {
+      "label": "Avrasya Üniversitesi",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q6091376",
+      "sl": 4
+    },
+    {
+      "label": "Türk Hava Kurumu Üniversitesi",
+      "aliases": [
+        "THKÜ"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q6092476",
+      "sl": 3
+    },
+    {
+      "label": "İstanbul İktisadi ve Ticari İlimler Akademisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6092499",
+      "sl": 1
+    },
+    {
+      "label": "KTO Karatay Üniversitesi",
+      "aliases": [
+        "Karatay Üniversitesi"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q6095550",
+      "sl": 1
+    },
+    {
+      "label": "Bilecik Şeyh Edebali Üniversitesi",
+      "aliases": [
+        "Bilecik Üniversitesi"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q6096546",
+      "sl": 4
+    },
+    {
+      "label": "Çankırı Karatekin Üniversitesi",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q6098422",
+      "sl": 3
+    },
+    {
+      "label": "Ordu Üniversitesi",
+      "aliases": [
+        "T.C. Ordu Üniversitesi"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q6100422",
+      "sl": 6
+    },
+    {
+      "label": "Okan Üniversitesi",
+      "aliases": [
+        "İstanbul Okan Üniversitesi"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q6100694",
+      "sl": 3
+    },
+    {
+      "label": "Sinop Üniversitesi",
+      "aliases": [
+        "SNÜ"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q6103200",
+      "sl": 3
+    },
+    {
+      "label": "Iğdır Üniversitesi",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q6103376",
+      "sl": 5
+    },
+    {
+      "label": "Hitit Üniversitesi",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q6103572",
+      "sl": 6
+    },
+    {
+      "label": "Artvin Çoruh Üniversitesi",
+      "aliases": [
+        "AÇÜ",
+        "Artvin Üniversitesi"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q6103980",
+      "sl": 4
+    },
+    {
+      "label": "Uşak Üniversitesi",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q7905547",
+      "sl": 4
+    },
+    {
+      "label": "Ardahan Üniversitesi",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q12808547",
+      "sl": 5
+    },
+    {
+      "label": "Giresun Üniversitesi",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q12809694",
+      "sl": 4
+    },
+    {
+      "label": "İstasyon Sanat Akademisi",
+      "aliases": [
+        "İstasyon SanatMerkezi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q12813003",
+      "sl": 2
+    },
+    {
+      "label": "Niğde Ömer Halisdemir Üniversitesi",
+      "aliases": [
+        "Niğde Üniversitesi",
+        "Ömer Halisdemir Üniversitesi"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q7042323",
+      "sl": 3
+    },
+    {
+      "label": "Toros Üniversitesi",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q7826705",
+      "sl": 3
+    },
+    {
+      "label": "Hava Harp Okulu",
+      "aliases": [
+        "Hava Harbiye",
+        "HHO"
+      ],
+      "year": 1951,
+      "approx": false,
+      "src": "Q7855223",
+      "sl": 5
+    },
+    {
+      "label": "Deniz Harp Okulu",
+      "aliases": [
+        "Bahriye",
+        "Bahriye Mektebi",
+        "DHO",
+        "Mekteb-i Bahriye"
+      ],
+      "year": 1773,
+      "approx": false,
+      "src": "Q7855295",
+      "sl": 5
+    },
+    {
+      "label": "Polis Akademisi",
+      "aliases": [
+        "Güvenlik Bilimleri Fakültesi",
+        "pa.edu",
+        "Polis Enstitüsü"
+      ],
+      "year": 1937,
+      "approx": false,
+      "src": "Q7855292",
+      "sl": 5
+    },
+    {
+      "label": "Ondokuz Mayıs Üniversitesi",
+      "aliases": [
+        "Ondokuz Mayıs",
+        "Omü"
+      ],
+      "year": 1975,
+      "approx": false,
+      "src": "Q7092215",
+      "sl": 4
+    },
+    {
+      "label": "Yalova Üniversitesi",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q8047517",
+      "sl": 5
+    },
+    {
+      "label": "Yaşar Üniversitesi",
+      "aliases": [],
+      "year": 2001,
+      "approx": false,
+      "src": "Q8050681",
+      "sl": 4
+    },
+    {
+      "label": "İstanbul Yeni Yüzyıl Üniversitesi",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q8052280",
+      "sl": 5
+    },
+    {
+      "label": "Siirt Üniversitesi",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q7513486",
+      "sl": 4
+    },
+    {
+      "label": "Bitlis Eren Üniversitesi",
+      "aliases": [
+        "Eren Üniversitesi"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q16827443",
+      "sl": 5
+    },
+    {
+      "label": "İzmir Kâtip Çelebi Üniversitesi",
+      "aliases": [
+        "Kâtip Çelebi Üniversitesi"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q16850737",
+      "sl": 5
+    },
+    {
+      "label": "MEF Üniversitesi",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q16951274",
+      "sl": 3
+    },
+    {
+      "label": "Hatay Mustafa Kemal Üniversitesi",
+      "aliases": [
+        "mku",
+        "Mustafa Kemal Üniversitesi"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q10952014",
+      "sl": 6
+    },
+    {
+      "label": "Karabük Üniversitesi",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q11136363",
+      "sl": 7
+    },
+    {
+      "label": "İstanbul Medeniyet Üniversitesi",
+      "aliases": [
+        "İMÜ"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q11158752",
+      "sl": 2
+    },
+    {
+      "label": "Bandırma Onyedi Eylül Üniversitesi",
+      "aliases": [
+        "Bandırma Üniversitesi"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q20757715",
+      "sl": 5
+    },
+    {
+      "label": "Nuh Naci Yazgan Üniversitesi",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q20988491",
+      "sl": 3
+    },
+    {
+      "label": "İstanbul Medipol Üniversitesi",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q30253989",
+      "sl": 11
+    },
+    {
+      "label": "Gedik Üniversitesi",
+      "aliases": [
+        "İstanbul Gedik Üniversitesi"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q30263518",
+      "sl": 1
+    },
+    {
+      "label": "İstanbul 29 Mayıs Üniversitesi",
+      "aliases": [
+        "Yirmidokuz Mayıs Üniversitesi"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q30263524",
+      "sl": 3
+    },
+    {
+      "label": "Sabancı Üniversitesi",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q7395882",
+      "sl": 12
+    },
+    {
+      "label": "Özyeğin Üniversitesi",
+      "aliases": [
+        "Özyeğin"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q8079161",
+      "sl": 6
+    },
+    {
+      "label": "Şırnak Üniversitesi",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q8082628",
+      "sl": 6
+    },
+    {
+      "label": "İskenderun Teknik Üniversitesi",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q21523789",
+      "sl": 3
+    },
+    {
+      "label": "Alanya Alaaddin Keykubat Üniversitesi",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q21523975",
+      "sl": 4
+    },
+    {
+      "label": "İzmir Bakırçay Üniversitesi",
+      "aliases": [
+        "Bakırçay Üniversitesi"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q28054180",
+      "sl": 4
+    },
+    {
+      "label": "Sahil Güvenlik Akademisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q28158677",
+      "sl": 1
+    },
+    {
+      "label": "Antalya Belek Üniversitesi",
+      "aliases": [
+        "Akev Üniversitesi",
+        "Antalya AKEV Üniversitesi"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q28159581",
+      "sl": 2
+    },
+    {
+      "label": "Beykoz Üniversitesi",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q28159696",
+      "sl": 4
+    },
+    {
+      "label": "İstinye Üniversitesi",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q28160625",
+      "sl": 4
+    },
+    {
+      "label": "İzmir Demokrasi Üniversitesi",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q28221720",
+      "sl": 5
+    },
+    {
+      "label": "Ankara Müzik ve Güzel Sanatlar Üniversitesi",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q30312585",
+      "sl": 0
+    },
+    {
+      "label": "OSTİM Teknik Üniversitesi",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q30312588",
+      "sl": 3
+    },
+    {
+      "label": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q30312790",
+      "sl": 0
+    },
+    {
+      "label": "İstanbul Kent Üniversitesi",
+      "aliases": [
+        "Kent Üniversitesi"
+      ],
+      "year": 2016,
+      "approx": false,
+      "src": "Q30312829",
+      "sl": 5
+    },
+    {
+      "label": "Türk-Japon Bilim ve Teknoloji Üniversitesi",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q31211727",
+      "sl": 4
+    },
+    {
+      "label": "Uluslararası Süleyman Üniversitesi",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q124412132",
+      "sl": 0
+    },
+    {
+      "label": "Eğitim Araştırmaları Birliği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25477187",
+      "sl": 1
+    },
+    {
+      "label": "İbn Haldun Üniversitesi",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q25477770",
+      "sl": 7
+    },
+    {
+      "label": "TC İstanbul Rumeli Üniversitesi",
+      "aliases": [
+        "Rumeli Üniversitesi",
+        "İstanbul Rumeli Üniversitesi"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q25477809",
+      "sl": 1
+    },
+    {
+      "label": "Ankara Bilim Üniversitesi",
+      "aliases": [],
+      "year": 2020,
+      "approx": false,
+      "src": "Q97204373",
+      "sl": 3
+    },
+    {
+      "label": "Kocaeli Sağlık ve Teknoloji Üniversitesi",
+      "aliases": [
+        "KOSTÜ"
+      ],
+      "year": 2020,
+      "approx": false,
+      "src": "Q97208050",
+      "sl": 3
+    },
+    {
+      "label": "İstanbul Sağlık ve Teknoloji Üniversitesi",
+      "aliases": [
+        "ISTUN"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q97320401",
+      "sl": 4
+    },
+    {
+      "label": "Anka Teknoloji Üniversitesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610519",
+      "sl": 0
+    },
+    {
+      "label": "Ankara Sosyal Bilimler Üniversitesi",
+      "aliases": [
+        "ASBÜ"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q19610523",
+      "sl": 6
+    },
+    {
+      "label": "Biruni Üniversitesi",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q19610800",
+      "sl": 5
+    },
+    {
+      "label": "Bursa İktisadi ve Ticari İlimler Akademisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610858",
+      "sl": 1
+    },
+    {
+      "label": "Konya Gıda ve Tarım Üniversitesi",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q19611734",
+      "sl": 2
+    },
+    {
+      "label": "Sanko Üniversitesi",
+      "aliases": [],
+      "year": 2013,
+      "approx": false,
+      "src": "Q19612419",
+      "sl": 3
+    },
+    {
+      "label": "Sağlık Bilimleri Üniversitesi",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q19612850",
+      "sl": 8
+    },
+    {
+      "label": "İstanbul Esenyurt Üniversitesi",
+      "aliases": [
+        "Esenyurt Üniversitesi"
+      ],
+      "year": 2013,
+      "approx": false,
+      "src": "Q19613824",
+      "sl": 1
+    },
+    {
+      "label": "İzmir Konak Meslek Yüksekokulu",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q19613831",
+      "sl": 1
+    },
+    {
+      "label": "İstanbul Şişli Meslek Yüksekokulu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613837",
+      "sl": 1
+    },
+    {
+      "label": "İzmir İktisadi ve Ticari İlimler Akademisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613872",
+      "sl": 1
+    },
+    {
+      "label": "Anadolu Üniversitesi Devlet Konservatuvarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q43281113",
+      "sl": 0
+    },
+    {
+      "label": "Lokman Hekim Üniversitesi",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q45841562",
+      "sl": 3
+    },
+    {
+      "label": "İzmir Tınaztepe Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52162244",
+      "sl": 3
+    },
+    {
+      "label": "Semerkand Bilim ve Medeniyet Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52162245",
+      "sl": 0
+    },
+    {
+      "label": "Atlas Üniversitesi",
+      "aliases": [
+        "İstanbul Atlas Üniversitesi"
+      ],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52162250",
+      "sl": 5
+    },
+    {
+      "label": "Afyonkarahisar Sağlık Bilimleri Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52162254",
+      "sl": 3
+    },
+    {
+      "label": "Ankara Medipol Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52162252",
+      "sl": 3
+    },
+    {
+      "label": "Isparta Uygulamalı Bilimler Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52162257",
+      "sl": 2
+    },
+    {
+      "label": "Kahramanmaraş İstiklal Üniversitesi",
+      "aliases": [
+        "İstiklal Üniversitesi"
+      ],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52162263",
+      "sl": 4
+    },
+    {
+      "label": "Eskişehir Teknik Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52162261",
+      "sl": 3
+    },
+    {
+      "label": "Kayseri Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52162273",
+      "sl": 3
+    },
+    {
+      "label": "Trabzon Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52162277",
+      "sl": 4
+    },
+    {
+      "label": "Sivas Bilim ve Teknoloji Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52162282",
+      "sl": 3
+    },
+    {
+      "label": "Tarsus Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52162280",
+      "sl": 8
+    },
+    {
+      "label": "Sakarya Uygulamalı Bilimler Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52236336",
+      "sl": 5
+    },
+    {
+      "label": "Konya Teknik Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52236385",
+      "sl": 5
+    },
+    {
+      "label": "Kütahya Sağlık Bilimleri Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52236454",
+      "sl": 2
+    },
+    {
+      "label": "Malatya Turgut Özal Üniversitesi",
+      "aliases": [
+        "Turgut Özal Üniversitesi"
+      ],
+      "year": 2017,
+      "approx": false,
+      "src": "Q52236553",
+      "sl": 3
+    },
+    {
+      "label": "Ankara Hacı Bayram Veli Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52236613",
+      "sl": 5
+    },
+    {
+      "label": "Samsun Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q52236662",
+      "sl": 4
+    },
+    {
+      "label": "Kıbrıs Sosyal Bilimler Üniversitesi",
+      "aliases": [
+        "KISBU"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q55627945",
+      "sl": 1
+    },
+    {
+      "label": "Millî Savunma Üniversitesi",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q28846425",
+      "sl": 5
+    },
+    {
+      "label": "Ankara Müzik ve Güzel Sanatlar Üniversitesi",
+      "aliases": [],
+      "year": 2017,
+      "approx": false,
+      "src": "Q85967984",
+      "sl": 5
+    },
+    {
+      "label": "Ankara Üniversitesi Güzel Sanatlar Fakültesi Binası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q139419820",
+      "sl": 0
+    },
+    {
+      "label": "Bandırma Redif Kışlası Karargâhı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q139421837",
+      "sl": 0
+    },
+    {
+      "label": "Bucak Hikmet Tolunay Ulaştırma ve Lojistik Meslek Yüksekokulu",
+      "aliases": [
+        "HTMYO"
+      ],
+      "year": 1995,
+      "approx": false,
+      "src": "Q139859186",
+      "sl": 0
+    },
+    {
+      "label": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q56196467",
+      "sl": 0
+    },
+    {
+      "label": "Gaziantep İslam Bilim ve Teknoloji Üniversitesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q60673567",
+      "sl": 3
+    },
+    {
+      "label": "Harran Üniversitesi (Orta Çağ)",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q113946888",
+      "sl": 5
+    }
+  ]
+}

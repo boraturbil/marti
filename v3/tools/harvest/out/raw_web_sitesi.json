@@ -1,0 +1,1258 @@
+{
+ "pool": "web_sitesi",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Facebook",
+   "aliases": [
+    "tr-tr.facebook.com",
+    "facebook.com",
+    "fb.com"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q355",
+   "sl": 264
+  },
+  {
+   "label": "YouTube",
+   "aliases": [
+    "youtube.com"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q866",
+   "sl": 246
+  },
+  {
+   "label": "Netflix",
+   "aliases": [
+    "Net Flix",
+    "Netflix.com",
+    "NFLX"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q907311",
+   "sl": 144
+  },
+  {
+   "label": "ChatGPT",
+   "aliases": [
+    "Chat GPT",
+    "Chat.openai.com",
+    "Chat.openai.com/chat",
+    "Chatbot GPT",
+    "chatgpt.com",
+    "GPTChat",
+    "Generative Pre-trained Transformer"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q115564437",
+   "sl": 143
+  },
+  {
+   "label": "Google Çeviri",
+   "aliases": [
+    "translate.google.com.tr",
+    "translate.google.com",
+    "Google Translate"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q135622",
+   "sl": 124
+  },
+  {
+   "label": "Skype",
+   "aliases": [
+    "Skype Technologies",
+    "SkypeOut",
+    "sPortable",
+    "Microsoft Skype"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q40984",
+   "sl": 112
+  },
+  {
+   "label": "Vikihaber",
+   "aliases": [
+    "wikinews.org",
+    "www.wikinews.org",
+    "Wikinews"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q964",
+   "sl": 110
+  },
+  {
+   "label": "Forbes",
+   "aliases": [],
+   "year": 1917,
+   "approx": false,
+   "src": "Q25161472",
+   "sl": 106
+  },
+  {
+   "label": "Google Haritalar",
+   "aliases": [
+    "google.com/maps",
+    "google.maps",
+    "maps.google.com"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q12013",
+   "sl": 106
+  },
+  {
+   "label": "Guinness Rekorlar Kitabı",
+   "aliases": [
+    "Guiness Dünya Rekorları",
+    "Guiness Rekorlar Kitabı",
+    "GUINNESS",
+    "Guinness Dünya Rekorları",
+    "Guinness Rekorları",
+    "GWR",
+    "Guinness World Records"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q41675",
+   "sl": 105
+  },
+  {
+   "label": "Duolingo",
+   "aliases": [
+    "duolingo.com"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2918660",
+   "sl": 102
+  },
+  {
+   "label": "Time",
+   "aliases": [
+    "Time Dergisi",
+    "Time Magazine"
+   ],
+   "year": 1923,
+   "approx": false,
+   "src": "Q43297",
+   "sl": 100
+  },
+  {
+   "label": "The Washington Post",
+   "aliases": [
+    "Washington Post",
+    "washingtonpost.com",
+    "WaPo",
+    "washpost"
+   ],
+   "year": 1877,
+   "approx": false,
+   "src": "Q166032",
+   "sl": 97
+  },
+  {
+   "label": "PayPal",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q483959",
+   "sl": 94
+  },
+  {
+   "label": "Myspace",
+   "aliases": [
+    "myspace.com"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q40629",
+   "sl": 89
+  },
+  {
+   "label": "Vkontakte",
+   "aliases": [
+    "vk.com"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q116933",
+   "sl": 86
+  },
+  {
+   "label": "The Wall Street Journal",
+   "aliases": [
+    "WSJ",
+    "The Journal",
+    "Wall Street Journal"
+   ],
+   "year": 1889,
+   "approx": false,
+   "src": "Q164746",
+   "sl": 86
+  },
+  {
+   "label": "Nupedia",
+   "aliases": [
+    "nupedia.com",
+    "www.nupedia.com"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q17458",
+   "sl": 86
+  },
+  {
+   "label": "Gutenberg Projesi",
+   "aliases": [
+    "Project Gutenberg"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q22673",
+   "sl": 81
+  },
+  {
+   "label": "GitHub",
+   "aliases": [
+    "github.com"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q364",
+   "sl": 81
+  },
+  {
+   "label": "Microsoft Bing",
+   "aliases": [
+    "www.bing.com",
+    "bing.com",
+    "Live Search",
+    "MSN Search",
+    "Windows Live Search",
+    "Bing"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q182496",
+   "sl": 80
+  },
+  {
+   "label": "Billboard",
+   "aliases": [
+    "Billboard.com",
+    "The Billboard"
+   ],
+   "year": 1894,
+   "approx": false,
+   "src": "Q485240",
+   "sl": 79
+  },
+  {
+   "label": "ABS-CBN Corporation",
+   "aliases": [
+    "ABS-CBN",
+    "Ignacia",
+    "Kapamilya",
+    "ABS-CBN Broadcasting Corporation",
+    "ABS-CBN Broadcasting",
+    "ABS-CBN Corporate",
+    "ABS-CBN Group"
+   ],
+   "year": 1946,
+   "approx": true,
+   "src": "Q287617",
+   "sl": 78
+  },
+  {
+   "label": "St. Augustine",
+   "aliases": [],
+   "year": 1565,
+   "approx": false,
+   "src": "Q487988",
+   "sl": 78
+  },
+  {
+   "label": "The Economist",
+   "aliases": [],
+   "year": 1843,
+   "approx": false,
+   "src": "Q180089",
+   "sl": 77
+  },
+  {
+   "label": "Pinterest",
+   "aliases": [
+    "pinterest.com"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q255381",
+   "sl": 76
+  },
+  {
+   "label": "Blogger",
+   "aliases": [
+    "Blogger.com",
+    "Blogspot",
+    "Blogspot.com",
+    "Buloger",
+    "Bulogır"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q171186",
+   "sl": 74
+  },
+  {
+   "label": "PubMed",
+   "aliases": [
+    "Public Medicine",
+    "PubMed.gov"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q180686",
+   "sl": 72
+  },
+  {
+   "label": "Rolling Stone",
+   "aliases": [
+    "rollingstone.com",
+    "Rolling Stone Magazine",
+    "RS Magazine"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "Q33511",
+   "sl": 72
+  },
+  {
+   "label": "Tumblr",
+   "aliases": [
+    "tumblr.com"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q384060",
+   "sl": 71
+  },
+  {
+   "label": "Alibaba",
+   "aliases": [
+    "ALIBABA GROUP HOLDING",
+    "Alibaba.com",
+    "BABA",
+    "Alibaba Group"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1359568",
+   "sl": 70
+  },
+  {
+   "label": "Los Angeles Times",
+   "aliases": [
+    "LAT",
+    "L.A. Times",
+    "LA Times",
+    "latimes.com",
+    "The LA Times"
+   ],
+   "year": 1881,
+   "approx": false,
+   "src": "Q188515",
+   "sl": 69
+  },
+  {
+   "label": "Vogue",
+   "aliases": [],
+   "year": 1892,
+   "approx": false,
+   "src": "Q154008",
+   "sl": 67
+  },
+  {
+   "label": "TED Konferansları",
+   "aliases": [
+    "TED"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q189021",
+   "sl": 67
+  },
+  {
+   "label": "Coursera",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q499962",
+   "sl": 67
+  },
+  {
+   "label": "WorldCat",
+   "aliases": [
+    "OCLC WorldCat",
+    "Open WorldCat",
+    "worldcat.org",
+    "WorldCatLibraries",
+    "WorldCatLibraries.org"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q846596",
+   "sl": 67
+  },
+  {
+   "label": "RT",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q22868",
+   "sl": 65
+  },
+  {
+   "label": "arXiv",
+   "aliases": [
+    "arXiv.org"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q118398",
+   "sl": 63
+  },
+  {
+   "label": "Facebook Messenger",
+   "aliases": [
+    "Messenger"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q116947",
+   "sl": 61
+  },
+  {
+   "label": "Google Street View",
+   "aliases": [
+    "Street View"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q213602",
+   "sl": 61
+  },
+  {
+   "label": "Google Akademik",
+   "aliases": [
+    "Google Scholar",
+    "scholar.google.com"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q494817",
+   "sl": 61
+  },
+  {
+   "label": "AllMusic",
+   "aliases": [
+    "AMG",
+    "allmusic.com",
+    "All Music Guide"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q31181",
+   "sl": 61
+  },
+  {
+   "label": "Agence France-Presse",
+   "aliases": [
+    "AFP",
+    "Fransız Basın Ajansı"
+   ],
+   "year": 1835,
+   "approx": true,
+   "src": "Q40464",
+   "sl": 61
+  },
+  {
+   "label": "USA Today",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q39681",
+   "sl": 60
+  },
+  {
+   "label": "Signal",
+   "aliases": [
+    "signalapp",
+    "Signal Messenger"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q19718090",
+   "sl": 58
+  },
+  {
+   "label": "Chicago Tribune",
+   "aliases": [
+    "Chi. Trib.",
+    "Chic. Trib.",
+    "Chic. Tribune",
+    "Chicago Daily Tribune",
+    "Chicago Sunday Tribune",
+    "Chicagotribune",
+    "Chicagotribune.com",
+    "The Chicago Tribune"
+   ],
+   "year": 1847,
+   "approx": false,
+   "src": "Q47596",
+   "sl": 58
+  },
+  {
+   "label": "AdSense",
+   "aliases": [
+    "Google adsense",
+    "Google Reklam",
+    "Google Reklamları"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q183480",
+   "sl": 57
+  },
+  {
+   "label": "JTBC",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q213097",
+   "sl": 57
+  },
+  {
+   "label": "Wikitravel",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2017",
+   "sl": 57
+  },
+  {
+   "label": "Vimeo",
+   "aliases": [
+    "vimeo.com"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q156376",
+   "sl": 56
+  },
+  {
+   "label": "The New Yorker",
+   "aliases": [],
+   "year": 1925,
+   "approx": false,
+   "src": "Q217305",
+   "sl": 56
+  },
+  {
+   "label": "Variety",
+   "aliases": [
+    "Variety Magazine"
+   ],
+   "year": 1905,
+   "approx": false,
+   "src": "Q471728",
+   "sl": 55
+  },
+  {
+   "label": "The Hollywood Reporter",
+   "aliases": [
+    "Hollywood Reporter"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q61503",
+   "sl": 55
+  },
+  {
+   "label": "Google Analytics",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q220577",
+   "sl": 53
+  },
+  {
+   "label": "Airbnb",
+   "aliases": [
+    "airbnb.com"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q63327",
+   "sl": 53
+  },
+  {
+   "label": "MedlinePlus",
+   "aliases": [
+    "MedlinePlus Tıp Ansiklopedisi",
+    "medlineplus.gov"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q557919",
+   "sl": 52
+  },
+  {
+   "label": "Hulu",
+   "aliases": [
+    "hulu.com"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1630304",
+   "sl": 51
+  },
+  {
+   "label": "France 24",
+   "aliases": [
+    "France24"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q166180",
+   "sl": 51
+  },
+  {
+   "label": "Vine",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3700238",
+   "sl": 51
+  },
+  {
+   "label": "Fortune",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "Q372989",
+   "sl": 51
+  },
+  {
+   "label": "People Dergisi",
+   "aliases": [
+    "People",
+    "People Magazine",
+    "People Weekly"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q33659",
+   "sl": 51
+  },
+  {
+   "label": "Temu",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q114258161",
+   "sl": 50
+  },
+  {
+   "label": "AliExpress",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29904317",
+   "sl": 50
+  },
+  {
+   "label": "New York Post",
+   "aliases": [
+    "NY Post"
+   ],
+   "year": 1801,
+   "approx": false,
+   "src": "Q211374",
+   "sl": 49
+  },
+  {
+   "label": "Cosmopolitan",
+   "aliases": [],
+   "year": 1886,
+   "approx": false,
+   "src": "Q333644",
+   "sl": 49
+  },
+  {
+   "label": "Internet Broadway Database",
+   "aliases": [
+    "Ibdb"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q31964",
+   "sl": 49
+  },
+  {
+   "label": "iTunes Store",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q9593",
+   "sl": 49
+  },
+  {
+   "label": "Dünya Dijital Kütüphanesi",
+   "aliases": [
+    "World Digital Library"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q475225",
+   "sl": 48
+  },
+  {
+   "label": "Odnoklassniki",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1123836",
+   "sl": 47
+  },
+  {
+   "label": "Reader's Digest",
+   "aliases": [],
+   "year": 1922,
+   "approx": false,
+   "src": "Q371820",
+   "sl": 47
+  },
+  {
+   "label": "HBO Max",
+   "aliases": [
+    "Max"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q65359104",
+   "sl": 47
+  },
+  {
+   "label": "Encyclopædia Iranica",
+   "aliases": [],
+   "year": 1970,
+   "approx": true,
+   "src": "Q1139550",
+   "sl": 46
+  },
+  {
+   "label": "Vevo",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q473873",
+   "sl": 46
+  },
+  {
+   "label": "Anna's Archive",
+   "aliases": [
+    "Annas Archive"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q115288326",
+   "sl": 45
+  },
+  {
+   "label": "archive.today",
+   "aliases": [
+    "archive.fo",
+    "archive.is",
+    "archive.li",
+    "archive.md",
+    "archive.ph",
+    "archive.vn"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q13515725",
+   "sl": 45
+  },
+  {
+   "label": "İNaturalist",
+   "aliases": [
+    "inaturalist.org"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q16958215",
+   "sl": 45
+  },
+  {
+   "label": "Orkut",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q231396",
+   "sl": 44
+  },
+  {
+   "label": "Catalogue of Life",
+   "aliases": [
+    "CoL"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q38840",
+   "sl": 44
+  },
+  {
+   "label": "CouchSurfing",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q4585",
+   "sl": 44
+  },
+  {
+   "label": "Knol",
+   "aliases": [
+    "Google Knol"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q185179",
+   "sl": 43
+  },
+  {
+   "label": "Goodreads",
+   "aliases": [
+    "goodreads.com"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2359213",
+   "sl": 43
+  },
+  {
+   "label": "Omegle",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q324670",
+   "sl": 43
+  },
+  {
+   "label": "YouTube Premium",
+   "aliases": [
+    "YTP"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18643737",
+   "sl": 42
+  },
+  {
+   "label": "Wolfram Alpha",
+   "aliases": [
+    "WolframAlpha"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q207006",
+   "sl": 42
+  },
+  {
+   "label": "Semantic Scholar",
+   "aliases": [
+    "semanticscholar.org"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q22908627",
+   "sl": 42
+  },
+  {
+   "label": "Gezgin Kitap",
+   "aliases": [
+    "Bookcrossing",
+    "Seyyar kitap"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q324286",
+   "sl": 42
+  },
+  {
+   "label": "Dailymotion",
+   "aliases": [
+    "dailymotion.com"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q769222",
+   "sl": 42
+  },
+  {
+   "label": "Ecosia",
+   "aliases": [
+    "Ecosia GmbH",
+    "Ecosia search engine",
+    "ecosia.org"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1282139",
+   "sl": 41
+  },
+  {
+   "label": "MobyGames",
+   "aliases": [
+    "mobygames.com",
+    "Moby Games"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q612975",
+   "sl": 41
+  },
+  {
+   "label": "postcrossing",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q643420",
+   "sl": 41
+  },
+  {
+   "label": "Sina Weibo",
+   "aliases": [
+    "Weibo"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q92526",
+   "sl": 41
+  },
+  {
+   "label": "Google Sınıf",
+   "aliases": [
+    "Google Classroom"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q16927658",
+   "sl": 40
+  },
+  {
+   "label": "Pitchfork Media",
+   "aliases": [
+    "Pitchfork.com",
+    "pitchforkmedia.com",
+    "Pitchfork"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q721140",
+   "sl": 40
+  },
+  {
+   "label": "Bloomberg Businessweek",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "Q833195",
+   "sl": 40
+  },
+  {
+   "label": "TV.com",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q838639",
+   "sl": 40
+  },
+  {
+   "label": "The Atlantic",
+   "aliases": [],
+   "year": 1857,
+   "approx": false,
+   "src": "Q1542536",
+   "sl": 39
+  },
+  {
+   "label": "Deadline.com",
+   "aliases": [
+    "Deadline Hollywood"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q4037100",
+   "sl": 39
+  },
+  {
+   "label": "Google Sites",
+   "aliases": [
+    "JotSpot"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q623456",
+   "sl": 39
+  },
+  {
+   "label": "Harper's Bazaar",
+   "aliases": [],
+   "year": 1867,
+   "approx": false,
+   "src": "Q654606",
+   "sl": 39
+  },
+  {
+   "label": "Marks & Spencer",
+   "aliases": [
+    "Marks and Spencer"
+   ],
+   "year": 1884,
+   "approx": false,
+   "src": "Q714491",
+   "sl": 39
+  },
+  {
+   "label": "The Boston Globe",
+   "aliases": [
+    "Boston Globe",
+    "Boston Sunday Globe"
+   ],
+   "year": 1872,
+   "approx": false,
+   "src": "Q824451",
+   "sl": 39
+  },
+  {
+   "label": "Vanity Fair",
+   "aliases": [],
+   "year": 1913,
+   "approx": false,
+   "src": "Q158283",
+   "sl": 38
+  },
+  {
+   "label": "Sports Illustrated",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q275837",
+   "sl": 38
+  },
+  {
+   "label": "Brave Search",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q107355971",
+   "sl": 37
+  },
+  {
+   "label": "Shazam",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1195495",
+   "sl": 37
+  },
+  {
+   "label": "Hattrick",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q202934",
+   "sl": 37
+  },
+  {
+   "label": "Google Video",
+   "aliases": [
+    "Video google",
+    "Google Videos"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q219885",
+   "sl": 37
+  },
+  {
+   "label": "Library Genesis",
+   "aliases": [
+    "LibGen"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q22017206",
+   "sl": 37
+  },
+  {
+   "label": "Academia.edu",
+   "aliases": [
+    "Academia"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q2777905",
+   "sl": 37
+  },
+  {
+   "label": "GQ",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "Q311249",
+   "sl": 37
+  },
+  {
+   "label": "The Plant List",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q625817",
+   "sl": 37
+  },
+  {
+   "label": "Flags of the World",
+   "aliases": [
+    "FotW"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q844523",
+   "sl": 37
+  },
+  {
+   "label": "Marca",
+   "aliases": [
+    "Diario Marca",
+    "Marca Gazetesi",
+    "Marca.com"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "Q917580",
+   "sl": 37
+  },
+  {
+   "label": "Flightradar24",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1164485",
+   "sl": 36
+  },
+  {
+   "label": "Wattpad",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q7664857",
+   "sl": 36
+  },
+  {
+   "label": "SourceForge",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q165400",
+   "sl": 35
+  },
+  {
+   "label": "Большая российская энциклопедия",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1768199",
+   "sl": 35
+  },
+  {
+   "label": "Tripadvisor",
+   "aliases": [
+    "Tripadvisor LLC"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1770710",
+   "sl": 35
+  },
+  {
+   "label": "Wikiwand",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q18208301",
+   "sl": 35
+  },
+  {
+   "label": "Lichess",
+   "aliases": [
+    "lichess.org"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q19831807",
+   "sl": 35
+  },
+  {
+   "label": "wikiHow",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q306527",
+   "sl": 35
+  },
+  {
+   "label": "Yandex Haritalar",
+   "aliases": [
+    "Yandex Maps"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q4537980",
+   "sl": 35
+  },
+  {
+   "label": "Google Görseller",
+   "aliases": [
+    "images.google.com.tr",
+    "Google Images"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q521550",
+   "sl": 35
+  },
+  {
+   "label": "Tencent QQ",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q857640",
+   "sl": 35
+  }
+ ]
+}

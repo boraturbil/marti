@@ -1,0 +1,677 @@
+[
+ {
+  "id": "abd_baskani_01",
+  "cat": "toplum",
+  "subject": "ABD BAŞKANI",
+  "text": "Bir tane ABD BAŞKANI söyle.",
+  "pool": "abd_baskani",
+  "scene": "abd_baskani",
+  "closed": true,
+  "scope": "Göreve gelmiş 45 ABD başkanı (2026-11)",
+  "expect": 45,
+  "authority": "The White House",
+  "invalid": [
+   {
+    "aliases": [
+     "Benjamin Franklin",
+     "Alexander Hamilton"
+    ],
+    "reason": "Bu kişi ABD kurucularındandır ama başkanlık yapmadı."
+   },
+   {
+    "aliases": [
+     "Hillary Clinton",
+     "Kamala Harris",
+     "Al Gore",
+     "Bernie Sanders",
+     "John McCain",
+     "Mitt Romney"
+    ],
+    "reason": "Bu kişi ABD başkanı olmadı."
+   },
+   {
+    "aliases": [
+     "Henry Kissinger",
+     "Martin Luther King",
+     "Winston Churchill"
+    ],
+    "reason": "Bu kişi ABD başkanı değildir."
+   }
+  ]
+ },
+ {
+  "id": "filozof_01",
+  "cat": "toplum",
+  "subject": "FİLOZOF",
+  "text": "Bir tane FİLOZOF söyle.",
+  "pool": "filozof",
+  "scene": "filozof",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Albert Einstein",
+     "Isaac Newton",
+     "Charles Darwin",
+     "Galileo Galilei"
+    ],
+    "reason": "Bu kişi öncelikle bilim insanı olarak tanınır, filozof olarak değil."
+   },
+   {
+    "aliases": [
+     "Fyodor Dostoyevski",
+     "Lev Tolstoy",
+     "Dante"
+    ],
+    "reason": "Bu kişi edebiyatçıdır, bu listede filozof sayılmaz."
+   }
+  ]
+ },
+ {
+  "id": "ressam_01",
+  "cat": "kultur",
+  "subject": "RESSAM",
+  "text": "Bir tane RESSAM söyle.",
+  "pool": "ressam",
+  "scene": "ressam",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Auguste Rodin",
+     "Mimar Sinan"
+    ],
+    "reason": "Bu kişi heykeltıraş veya mimardır, ressam değildir."
+   },
+   {
+    "aliases": [
+     "Mona Lisa",
+     "Guernica",
+     "Yıldızlı Gece",
+     "Kaplumbağa Terbiyecisi"
+    ],
+    "reason": "Bu bir tablo adıdır, ressam adı değildir."
+   }
+  ]
+ },
+ {
+  "id": "kasif_01",
+  "cat": "toplum",
+  "subject": "KAŞİF",
+  "text": "Bir tane KAŞİF söyle.",
+  "pool": "kasif",
+  "scene": "kasif",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Yuri Gagarin",
+     "Neil Armstrong",
+     "Buzz Aldrin"
+    ],
+    "reason": "Bu kişi astronot veya kozmonottur, bu soruda kaşif sayılmaz."
+   },
+   {
+    "aliases": [
+     "Thomas Edison",
+     "Nikola Tesla",
+     "Graham Bell",
+     "Alexander Fleming"
+    ],
+    "reason": "Bu kişi mucit veya bilim insanıdır, coğrafi kaşif değildir."
+   }
+  ]
+ },
+ {
+  "id": "muharebe_01",
+  "cat": "toplum",
+  "subject": "TARİHİ SAVAŞ veya MUHAREBE",
+  "text": "Bir tane TARİHİ SAVAŞ veya MUHAREBE söyle.",
+  "pool": "muharebe",
+  "scene": "muharebe",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Lozan Antlaşması",
+     "Sevr Antlaşması",
+     "Versay Antlaşması",
+     "Mondros Mütarekesi",
+     "Karlofça Antlaşması"
+    ],
+    "reason": "Bu bir antlaşma veya mütarekedir, savaş değildir."
+   },
+   {
+    "aliases": [
+     "Rusya-Ukrayna Savaşı",
+     "İsrail-Hamas Savaşı",
+     "Soğuk Savaş"
+    ],
+    "reason": "Süren çatışmalar ve Soğuk Savaş bu soruda kabul edilmiyor."
+   },
+   {
+    "aliases": [
+     "Fransız İhtilali",
+     "Sanayi Devrimi",
+     "Rönesans",
+     "Reform"
+    ],
+    "reason": "Bu bir tarihî olay veya dönemdir, savaş ya da muharebe değildir."
+   }
+  ]
+ },
+ {
+  "id": "yunan_tanri_01",
+  "cat": "kultur",
+  "subject": "YUNAN MİTOLOJİSİ TANRISI",
+  "text": "Bir tane YUNAN MİTOLOJİSİ TANRISI söyle.",
+  "pool": "yunan_tanri",
+  "scene": "yunan_tanri",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Jüpiter",
+     "Neptün",
+     "Mars",
+     "Venüs",
+     "Minerva",
+     "Merkür",
+     "Jupiter",
+     "Neptune",
+     "Venus",
+     "Pluto",
+     "Plüton",
+     "Cupid",
+     "Vulcan",
+     "Juno",
+     "Diana"
+    ],
+    "reason": "Bu, Roma mitolojisinden bir addır."
+   },
+   {
+    "aliases": [
+     "Odin",
+     "Thor",
+     "Loki",
+     "Ra",
+     "Anubis",
+     "Osiris",
+     "İsis"
+    ],
+    "reason": "Bu, İskandinav veya Mısır mitolojisinden bir tanrıdır."
+   },
+   {
+    "aliases": [
+     "Aşil",
+     "Odysseus",
+     "Perseus",
+     "Theseus",
+     "Medusa",
+     "Minotor",
+     "Pegasus"
+    ],
+    "reason": "Bu bir kahraman veya yaratıktır, tanrı değildir."
+   }
+  ]
+ },
+ {
+  "id": "nobel_edebiyat_01",
+  "cat": "kultur",
+  "subject": "NOBEL EDEBİYAT ÖDÜLLÜ YAZAR",
+  "text": "Bir tane NOBEL EDEBİYAT ÖDÜLLÜ YAZAR söyle.",
+  "pool": "nobel_edebiyat",
+  "scene": "nobel_edebiyat",
+  "closed": true,
+  "scope": "1901-2026 Nobel Edebiyat Ödülü sahipleri",
+  "expect": 123,
+  "authority": "NobelPrize.org",
+  "invalid": [
+   {
+    "aliases": [
+     "Lev Tolstoy",
+     "Tolstoy",
+     "James Joyce",
+     "Franz Kafka",
+     "Kafka",
+     "Yaşar Kemal",
+     "Jorge Luis Borges",
+     "Virginia Woolf",
+     "Haruki Murakami"
+    ],
+    "reason": "Bu yazar Nobel Edebiyat Ödülü kazanmadı."
+   },
+   {
+    "aliases": [
+     "Aziz Sancar"
+    ],
+    "reason": "Aziz Sancar Nobel Kimya Ödülü sahibidir, edebiyat değil."
+   }
+  ]
+ },
+ {
+  "id": "dunya_yazari_01",
+  "cat": "kultur",
+  "subject": "DÜNYA EDEBİYATI YAZARI",
+  "text": "Bir tane DÜNYA EDEBİYATI YAZARI söyle.",
+  "pool": "dunya_yazari",
+  "scene": "dunya_yazari",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Sherlock Holmes",
+     "Hamlet",
+     "Don Kişot",
+     "Harry Potter",
+     "Raskolnikov"
+    ],
+    "reason": "Bu bir roman veya oyun kahramanıdır, yazar değildir."
+   },
+   {
+    "aliases": [
+     "Sefiller",
+     "Suç ve Ceza",
+     "Savaş ve Barış",
+     "Dönüşüm",
+     "Simyacı"
+    ],
+    "reason": "Bu bir eser adıdır, yazar adı değildir."
+   }
+  ]
+ },
+ {
+  "id": "firavun_01",
+  "cat": "toplum",
+  "subject": "MISIR FİRAVUNU",
+  "text": "Bir tane MISIR FİRAVUNU söyle.",
+  "pool": "firavun",
+  "scene": "firavun",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Nefertiti",
+     "Nefertari",
+     "Tiye",
+     "Ankhesenamun"
+    ],
+    "reason": "Bu bir kraliyet eşidir, bu listede firavun sayılmaz."
+   },
+   {
+    "aliases": [
+     "İmhotep",
+     "Imhotep"
+    ],
+    "reason": "İmhotep bir vezir ve mimardır, firavun değildir."
+   },
+   {
+    "aliases": [
+     "Ra",
+     "Anubis",
+     "Osiris",
+     "Horus",
+     "Amon"
+    ],
+    "reason": "Bu bir Mısır tanrısıdır, firavun değildir."
+   }
+  ]
+ },
+ {
+  "id": "tr_futbolcu_01",
+  "cat": "spor",
+  "subject": "TÜRK FUTBOLCU",
+  "text": "Bir tane TÜRK FUTBOLCU söyle.",
+  "pool": "tr_futbolcu",
+  "scene": "tr_futbolcu",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Alex de Souza",
+     "Gheorghe Hagi",
+     "Hagi",
+     "Fernando Muslera",
+     "Muslera",
+     "Mauro Icardi",
+     "Icardi",
+     "Didier Drogba",
+     "Drogba",
+     "Ricardo Quaresma",
+     "Quaresma",
+     "Victor Osimhen"
+    ],
+    "reason": "Bu oyuncu Türkiye'de oynadı ama Türk futbolcu değildir."
+   },
+   {
+    "aliases": [
+     "Galatasaray",
+     "Fenerbahçe",
+     "Beşiktaş",
+     "Trabzonspor"
+    ],
+    "reason": "Bu bir kulüp adıdır, futbolcu değildir."
+   }
+  ]
+ },
+ {
+  "id": "tr_olimpiyat_01",
+  "cat": "spor",
+  "subject": "OLİMPİYAT MADALYALI TÜRK SPORCU",
+  "text": "Bir tane OLİMPİYAT MADALYALI TÜRK SPORCU söyle.",
+  "pool": "tr_olimpiyat",
+  "scene": "tr_olimpiyat",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Kenan Sofuoğlu",
+     "Sinan Şamil Sam"
+    ],
+    "reason": "Bu sporcu Olimpiyat madalyası kazanmadı."
+   },
+   {
+    "aliases": [
+     "Süreyya Ayhan",
+     "Aslı Çakır Alptekin",
+     "Elvan Abeylegesse"
+    ],
+    "reason": "Bu atletin geçerli bir Olimpiyat madalyası yoktur."
+   }
+  ]
+ },
+ {
+  "id": "futbolcu_01",
+  "cat": "spor",
+  "subject": "DÜNYA FUTBOLCUSU",
+  "text": "Bir tane DÜNYA FUTBOLCUSU söyle.",
+  "pool": "futbolcu",
+  "scene": "futbolcu",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Michael Jordan",
+     "Roger Federer",
+     "Usain Bolt",
+     "Michael Schumacher"
+    ],
+    "reason": "Bu sporcu futbolcu olarak tanınmaz."
+   },
+   {
+    "aliases": [
+     "Real Madrid",
+     "Barcelona",
+     "Manchester United"
+    ],
+    "reason": "Bu bir kulüp adıdır, futbolcu değildir."
+   }
+  ]
+ },
+ {
+  "id": "tenisci_01",
+  "cat": "spor",
+  "subject": "TENİSÇİ",
+  "text": "Bir tane TENİSÇİ söyle.",
+  "pool": "tenisci",
+  "scene": "tenisci",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Ma Long",
+     "Zhang Jike"
+    ],
+    "reason": "Bu sporcu masa tenisçisidir."
+   },
+   {
+    "aliases": [
+     "Wimbledon",
+     "Roland Garros",
+     "US Open"
+    ],
+    "reason": "Bu bir tenis turnuvasıdır, tenisçi değildir."
+   }
+  ]
+ },
+ {
+  "id": "nba_oyuncusu_01",
+  "cat": "spor",
+  "subject": "NBA OYUNCUSU",
+  "text": "Bir tane NBA OYUNCUSU söyle.",
+  "pool": "nba_oyuncusu",
+  "scene": "nba_oyuncusu",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Los Angeles Lakers",
+     "Lakers",
+     "Chicago Bulls",
+     "Golden State Warriors"
+    ],
+    "reason": "Bu bir NBA takımıdır, oyuncu değildir."
+   },
+   {
+    "aliases": [
+     "Lionel Messi",
+     "Tom Brady",
+     "Tiger Woods"
+    ],
+    "reason": "Bu sporcu NBA oyuncusu değildir."
+   }
+  ]
+ },
+ {
+  "id": "ballon_dor_01",
+  "cat": "spor",
+  "subject": "BALLON D'OR KAZANAN FUTBOLCU",
+  "text": "Bir tane BALLON D'OR KAZANAN FUTBOLCU söyle.",
+  "pool": "ballon_dor",
+  "scene": "ballon_dor",
+  "closed": true,
+  "scope": "Erkekler Ballon d'Or kazananları, 1956-2026",
+  "expect": 48,
+  "authority": "France Football",
+  "invalid": [
+   {
+    "aliases": [
+     "Xavi",
+     "Iniesta",
+     "Andres Iniesta",
+     "Thierry Henry",
+     "Henry",
+     "Neymar",
+     "Maradona",
+     "Pele",
+     "Paolo Maldini",
+     "Maldini",
+     "Buffon",
+     "Lewandowski",
+     "Mbappe",
+     "Haaland",
+     "Lamine Yamal",
+     "Raul"
+    ],
+    "reason": "Bu futbolcu erkekler Ballon d'Or ödülünü kazanmadı."
+   },
+   {
+    "aliases": [
+     "Alexia Putellas",
+     "Aitana Bonmati",
+     "Megan Rapinoe",
+     "Ada Hegerberg"
+    ],
+    "reason": "Bu soru erkekler Ballon d'Or ödülünü kapsar; bu oyuncu kadınlar ödülünün sahibidir."
+   }
+  ]
+ },
+ {
+  "id": "f1_takimi_01",
+  "cat": "spor",
+  "subject": "FORMULA 1 TAKIMI",
+  "text": "Bir tane FORMULA 1 TAKIMI söyle.",
+  "pool": "f1_takimi",
+  "scene": "f1_takimi",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": [
+     "Michael Schumacher",
+     "Schumacher",
+     "Lewis Hamilton",
+     "Hamilton",
+     "Max Verstappen",
+     "Verstappen",
+     "Ayrton Senna"
+    ],
+    "reason": "Bu bir pilottur, takım değildir."
+   },
+   {
+    "aliases": [
+     "Pirelli",
+     "Petronas",
+     "Shell",
+     "Marlboro"
+    ],
+    "reason": "Bu bir sponsor veya tedarikçidir, takım değildir."
+   }
+  ]
+ },
+ {
+  "id": "sl_sampiyon_01",
+  "cat": "spor",
+  "subject": "ŞAMPİYONLAR LİGİ ŞAMPİYONU KULÜP",
+  "text": "Bir tane ŞAMPİYONLAR LİGİ ŞAMPİYONU KULÜP söyle.",
+  "pool": "sl_sampiyon",
+  "scene": "sl_sampiyon",
+  "closed": true,
+  "scope": "Şampiyon Kulüpler Kupası / Şampiyonlar Ligi kazanan kulüpler, 1956-2026",
+  "expect": 24,
+  "authority": "UEFA",
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": [
+     "Arsenal",
+     "Atletico Madrid",
+     "Roma",
+     "Valencia",
+     "Bayer Leverkusen",
+     "Tottenham",
+     "Monaco"
+    ],
+    "reason": "Bu kulüp Şampiyonlar Ligi'ni finale çıksa da kazanamadı."
+   },
+   {
+    "aliases": [
+     "Galatasaray",
+     "Fenerbahçe",
+     "Beşiktaş",
+     "Sevilla",
+     "Napoli"
+    ],
+    "reason": "Bu kulüp Şampiyonlar Ligi kupasını hiç kazanmadı."
+   }
+  ]
+ },
+ {
+  "id": "dk_ev_sahibi_01",
+  "cat": "spor",
+  "subject": "DÜNYA KUPASI EV SAHİBİ ÜLKE",
+  "text": "Bir tane DÜNYA KUPASI EV SAHİBİ ÜLKE söyle.",
+  "pool": "dk_ev_sahibi",
+  "scene": "dk_ev_sahibi",
+  "closed": true,
+  "scope": "Erkekler FIFA Dünya Kupası düzenlemiş ülkeler, 1930-2026",
+  "expect": 19,
+  "authority": "FIFA",
+  "invalid": [
+   {
+    "aliases": [
+     "Fas",
+     "Portekiz",
+     "Paraguay",
+     "Suudi Arabistan"
+    ],
+    "reason": "Bu ülkenin ev sahipliği 2030 veya 2034 için planlanıyor, henüz gerçekleşmedi."
+   },
+   {
+    "aliases": [
+     "Türkiye",
+     "Hollanda",
+     "Belçika",
+     "Avustralya",
+     "Çin",
+     "Yunanistan"
+    ],
+    "reason": "Bu ülke erkekler Dünya Kupası'na ev sahipliği yapmadı."
+   }
+  ]
+ },
+ {
+  "id": "stadyum_01",
+  "cat": "spor",
+  "subject": "FUTBOL STADYUMU",
+  "text": "Bir tane FUTBOL STADYUMU söyle.",
+  "pool": "stadyum",
+  "scene": "atletizm_stadyumu",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": [
+     "Sinan Erdem Spor Salonu",
+     "Abdi İpekçi Spor Salonu",
+     "Ülker Sports Arena"
+    ],
+    "reason": "Bu bir spor salonudur, futbol stadyumu değildir."
+   },
+   {
+    "aliases": [
+     "İstanbul Park",
+     "Silverstone",
+     "Monza"
+    ],
+    "reason": "Bu bir yarış pistidir, futbol stadyumu değildir."
+   }
+  ]
+ },
+ {
+  "id": "satranc_sampiyon_01",
+  "cat": "spor",
+  "subject": "DÜNYA SATRANÇ ŞAMPİYONU",
+  "text": "Bir tane DÜNYA SATRANÇ ŞAMPİYONU söyle.",
+  "pool": "satranc_sampiyon",
+  "scene": "satranc_sampiyon",
+  "closed": true,
+  "scope": "Açık kategori dünya şampiyonları (FIDE 1999-2006 dahil), 2026-11",
+  "expect": 22,
+  "authority": "FIDE",
+  "invalid": [
+   {
+    "aliases": [
+     "Judit Polgar",
+     "Viktor Korchnoi",
+     "Korçnoy",
+     "Hikaru Nakamura",
+     "Nakamura",
+     "Fabiano Caruana",
+     "Caruana",
+     "Paul Morphy",
+     "Ian Nepomniachtchi"
+    ],
+    "reason": "Bu oyuncu dünya satranç şampiyonu unvanı almadı."
+   },
+   {
+    "aliases": [
+     "Hou Yifan",
+     "Ju Wenjun",
+     "Susan Polgar"
+    ],
+    "reason": "Bu oyuncu kadınlar dünya şampiyonudur; bu soru açık kategoriyi kapsar."
+   }
+  ]
+ }
+]

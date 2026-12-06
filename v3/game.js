@@ -182,6 +182,7 @@
   var poolIndexCache = Object.create(null);
   var siblingExactCache = Object.create(null);
   var loadingPools = Object.create(null);
+  var questionSeq = 0;
 
   var state = {
     phase: 'menu',
@@ -284,16 +285,66 @@
   // axesOf sonucu soru başına önbellekli: günlük rota kurulurken her soru 8 mod için ayrı ayrı soruluyordu
   // (Oyna'dan sonraki donmanın parçası, 2026-12-05). Havuz ya da pay nesnesi değişirse yeniden hesaplanır.
   var axesMemo = typeof WeakMap === 'function' ? new WeakMap() : null;
+  function getPoolRegistry() {
+    return P.poolRegistry || global.PUSULLA_POOL_REGISTRY || null;
+  }
   function axesFor(q) {
     var pool = typeof q.pool === 'string' ? getRawPool(q.pool) : q.pool;
     var m = axesMemo && axesMemo.get(q);
     if (m && m.pool === pool && m.share === q.share) return m.res;
-    var res = P.engine.axesOf(q, pool);
+    var res;
+    if (!pool && typeof q.pool === 'string') {
+      var reg = getPoolRegistry();
+      var rq = reg && reg.questions && q.id && reg.questions[q.id];
+      if (rq) {
+        res = {
+          time: Boolean(rq.time),
+          pop: Boolean(rq.pop),
+          combo: Boolean(rq.combo),
+          axis: rq.axis || null,
+          modes: Array.isArray(rq.modes) ? rq.modes.slice() : []
+        };
+      }
+    }
+    if (!res) res = P.engine.axesOf(q, pool);
     if (axesMemo) axesMemo.set(q, { pool: pool, share: q.share, res: res });
     return res;
   }
-  // Menüde boşta kalan anlarda soruların eksen/mod bilgisi küçük parçalarla önden hesaplanır:
-  // Oyna'ya basınca günlük rota bunu hazır bulur (yavaş telefonda ~0,5 sn'lik donma kalkar). Her parça en çok ~4 ms.
+  // Menüde boşta kalan anlarda soruların eksen/mod bilgisi hesaplanır ve günün ilk 1-2 sorusunun havuzu önden ısıtılır.
+  function prefetchDailyStart() {
+    if (!P.poolLoader || typeof P.poolLoader.prefetchQuestions !== 'function') return;
+    if (state.phase !== 'menu') return;
+    try {
+      var all = getLoadedQuestions();
+      if (!all.length) return;
+      var byId = Object.create(null);
+      for (var i = 0; i < all.length; i++) if (all[i] && all[i].id) byId[all[i].id] = all[i];
+      var todayKey = getTodayKey();
+      var s = readStore();
+      var rec = s && s.days && s.days[todayKey];
+      var route = (rec && rec.route) || getRoute();
+      var targets = [];
+      if (rec && rec.fmt === 2 && !rec.completed && rec.qids) {
+        var curLeg = (rec.cursor && typeof rec.cursor.leg === 'number') ? rec.cursor.leg : 0;
+        for (var l = curLeg; l < route.length && targets.length < 2; l++) {
+          var m = route[l];
+          var answered = (rec.legs && rec.legs[m] && Array.isArray(rec.legs[m].rows)) ? rec.legs[m].rows.length : 0;
+          var ids = rec.qids[m] || [];
+          for (var qi = answered; qi < ids.length && targets.length < 2; qi++) {
+            if (byId[ids[qi]]) targets.push(byId[ids[qi]]);
+          }
+        }
+      } else if (!rec && !isDevMode() && P.daily && typeof P.daily.getDailyRoute === 'function') {
+        var plan = P.daily.getDailyRoute(todayKey, all);
+        var qids = planDayQids(route, plan, todayKey, null);
+        var firstIds = qids[route[0]] || [];
+        for (var fi = 0; fi < firstIds.length && targets.length < 2; fi++) {
+          if (byId[firstIds[fi]]) targets.push(byId[firstIds[fi]]);
+        }
+      }
+      if (targets.length) P.poolLoader.prefetchQuestions(targets);
+    } catch (e) { /* ön yükleme isteğe bağlı */ }
+  }
   function warmAxes() {
     var list = (P.data && Array.isArray(P.data.questions) && P.data.questions.length && P.data.questions) ||
       (Array.isArray(P.data) && P.data.length && P.data) || (Array.isArray(global.PUSULLA_QUESTIONS) ? global.PUSULLA_QUESTIONS : []);
@@ -307,6 +358,7 @@
         if (q) { try { axesFor(q); } catch (e) { /* sorun olursa oyun anında yeniden dener */ } }
       } while (i < list.length && (dl && typeof dl.timeRemaining === 'function' ? dl.timeRemaining() > 4 : clock() - t0 < 4));
       if (i < list.length) next();
+      else prefetchDailyStart();
     }
     function next() { if (ric) ric.call(global, step, { timeout: 3000 }); else global.setTimeout(step, 40); }
     next();
@@ -315,13 +367,19 @@
     if (!Array.isArray(list)) return list;
     for (var i = 0; i < list.length; i++) {
       var q = list[i];
-      if (!q || q.axis) continue;
+      if (!q) continue;
+      if (!q.poolSize && typeof q.pool === 'string' && P.poolLoader && typeof P.poolLoader.getPoolRowCount === 'function') {
+        var rc = P.poolLoader.getPoolRowCount(q.pool);
+        if (rc > 0) q.poolSize = rc;
+      }
+      if (q.axis && Array.isArray(q.modes)) continue;
       if (P.engine && typeof P.engine.axesOf === 'function') {
         try {
           var axInfo = axesFor(q);
           if (axInfo) {
             // 'N' = hiçbir moda uygun değil (pay kapsamı ve yıl verisi yetersiz): günlük rotaya girmez
             q.axis = axInfo.axis || 'N';
+            q.modes = Array.isArray(axInfo.modes) ? axInfo.modes.slice() : [];
             q.hasTime = Boolean(axInfo.time);
             q.hasPop = Boolean(axInfo.pop);
           }
@@ -357,6 +415,10 @@
   }
 
   function loadPoolScript(poolId, cb) {
+    if (P.poolLoader && typeof P.poolLoader.ensurePool === 'function') {
+      P.poolLoader.ensurePool(poolId, cb);
+      return;
+    }
     if (!poolId || getRawPool(poolId)) {
       if (cb) cb(true);
       return;
@@ -390,12 +452,69 @@
     global.document.head.appendChild(script);
   }
 
+  function ensureQuestionData(q, cb) {
+    if (!q || typeof q.pool !== 'string') {
+      if (cb) cb(true);
+      return;
+    }
+    if (P.poolLoader && typeof P.poolLoader.ensureQuestion === 'function') {
+      P.poolLoader.ensureQuestion(q, cb);
+      return;
+    }
+    loadPoolScript(q.pool, cb);
+  }
+
+  function isQuestionDataReady(q) {
+    if (!q || typeof q.pool !== 'string') return true;
+    if (P.poolLoader && typeof P.poolLoader.isQuestionReady === 'function') {
+      return P.poolLoader.isQuestionReady(q);
+    }
+    return Boolean(getRawPool(q.pool));
+  }
+
+  function withReadyQuestion(q, fn) {
+    if (isQuestionDataReady(q)) {
+      fn();
+      return;
+    }
+    var tok = questionSeq;
+    ensureQuestionData(q, function () {
+      if (tok !== questionSeq || state.question !== q || state.phase !== 'question') return;
+      fn();
+    });
+  }
+
   function preloadNextQuestionPool() {
-    var nextIdx = state.index + 1;
-    if (nextIdx < state.roundQuestions.length) {
-      var nq = state.roundQuestions[nextIdx];
-      if (nq && typeof nq.pool === 'string') {
-        loadPoolScript(nq.pool);
+    var targets = [];
+    for (var offset = 1; offset <= 2; offset++) {
+      var nextIdx = state.index + offset;
+      if (nextIdx < state.roundQuestions.length && state.roundQuestions[nextIdx]) {
+        targets.push(state.roundQuestions[nextIdx]);
+      }
+    }
+    // Günlük rotada mevcut modun sonuna yaklaşıldıysa sonraki modun ilk 1-2 sorusunu da önden yükle
+    if (state.daily && targets.length < 2 && state.dailyKey) {
+      try {
+        var s = readStore();
+        var rec = s && s.days && s.days[state.dailyKey];
+        var route = (rec && rec.route) || getRoute();
+        var nextMode = route[state.routeIndex + 1];
+        var nextIds = (rec && rec.qids && nextMode) ? rec.qids[nextMode] : null;
+        if (Array.isArray(nextIds) && nextIds.length) {
+          var all = getLoadedQuestions();
+          var byId = Object.create(null);
+          for (var i = 0; i < all.length; i++) if (all[i] && all[i].id) byId[all[i].id] = all[i];
+          for (var j = 0; j < nextIds.length && targets.length < 2; j++) {
+            if (byId[nextIds[j]]) targets.push(byId[nextIds[j]]);
+          }
+        }
+      } catch (e) { /* ön yükleme isteğe bağlı */ }
+    }
+    if (P.poolLoader && typeof P.poolLoader.prefetchQuestions === 'function') {
+      P.poolLoader.prefetchQuestions(targets);
+    } else {
+      for (var t = 0; t < targets.length; t++) {
+        if (targets[t] && typeof targets[t].pool === 'string') loadPoolScript(targets[t].pool);
       }
     }
   }
@@ -693,8 +812,7 @@
   function getAxesOf(q) {
     if (P.engine && typeof P.engine.axesOf === 'function') {
       try {
-        var pool = typeof q.pool === 'string' ? getRawPool(q.pool) : q.pool;
-        var res = P.engine.axesOf(q, pool);
+        var res = axesFor(q);
         if (res && typeof res === 'object') return res.axis || null;
         if (typeof res === 'string') return res;
       } catch (e) { /* fallback */ }
@@ -1081,6 +1199,7 @@
 
   // --- Ekran Gecisleri ---
   function showMenu() {
+    questionSeq++;
     stopTimer();
     state.phase = 'menu';
     state.modeId = null;
@@ -1104,6 +1223,7 @@
   }
 
   function showQuestion(deadlineMs) {
+    questionSeq++;
     var total = state.total || getConfig('QUESTIONS_PER_ROUND', 5);
     var q = state.roundQuestions[state.index] || MOCK_QUESTIONS[state.index % MOCK_QUESTIONS.length];
     state.phase = 'question';
@@ -1122,7 +1242,7 @@
     setBodyAttrs();
 
     var items = normalizePoolItems(q);
-    var pSize = q.poolSize || items.length || 0;
+    var pSize = q.poolSize || items.length || (P.poolLoader && typeof q.pool === 'string' ? P.poolLoader.getPoolRowCount(q.pool) : 0) || 0;
 
     // Her soru kendi levhasını gösterir (q.scene); sonraki sorunun levhası önden ısıtılır.
     if (q.scene) safeSetScene('simdi', { year: null, modeId: state.modeId, scene: q.scene });
@@ -1141,9 +1261,7 @@
       stubHint: q.stubHint || ''
     });
 
-    if (typeof q.pool === 'string') {
-      loadPoolScript(q.pool);
-    }
+    ensureQuestionData(q);
     preloadNextQuestionPool();
     if (!state.daily) savePending();
     startTimer();
@@ -1170,6 +1288,9 @@
     state.locked = false;
     setBodyAttrs();
     prefetchScene(state.roundQuestions[state.index]); // ilk sorunun levhası kart açıkken yüklensin
+    if (P.poolLoader && typeof P.poolLoader.prefetchQuestions === 'function') {
+      P.poolLoader.prefetchQuestions(state.roundQuestions.slice(state.index, state.index + 3));
+    }
     var d = { modeId: state.modeId, daily: !!state.daily, total: state.total, ms: ms };
     if (extra) for (var k in extra) if (Object.prototype.hasOwnProperty.call(extra, k)) d[k] = extra[k];
     bus.emit('mode:intro', d);
@@ -1367,21 +1488,34 @@
     try { bus.emit('answer:draft', draft); } catch (e) { draft.raw = ''; }
     var rawT = String(draft.raw || '').trim();
     if (!rawT && state.pendingConfirm) rawT = state.pendingConfirm.raw || '';
-    if (rawT && !state.locked) {
-      var resT = null;
-      try { resT = matchAnswer(state.question, rawT); } catch (e) { resT = null; }
-      var rowT = resT && resT.row;
-      if (rowT && (resT.type === 'valid' || resT.type === 'confirm')) {
-        state.pendingConfirm = null;
-        state.locked = true;
-        finalizeAnswer(rowT, rawT, Boolean(resT.fuzzy || resT.autoFuzzy || resT.type === 'confirm'));
-        return;
+    var qT = state.question;
+    var finishTimeout = function () {
+      if (rawT) {
+        var resT = null;
+        try { resT = matchAnswer(qT, rawT); } catch (e) { resT = null; }
+        var rowT = resT && resT.row;
+        if (rowT && (resT.type === 'valid' || resT.type === 'confirm')) {
+          state.pendingConfirm = null;
+          state.locked = true;
+          finalizeAnswer(rowT, rawT, Boolean(resT.fuzzy || resT.autoFuzzy || resT.type === 'confirm'));
+          return;
+        }
       }
+      state.pendingConfirm = null;
+      state.locked = true;
+      bus.emit('answer:timeout', {});
+      recordZeroResult('(süre doldu)', 'sure');
+    };
+    if (isQuestionDataReady(qT)) {
+      finishTimeout();
+    } else {
+      state.locked = true;
+      var tokT = questionSeq;
+      ensureQuestionData(qT, function () {
+        if (tokT !== questionSeq || state.question !== qT || state.phase !== 'question') return;
+        finishTimeout();
+      });
     }
-    state.pendingConfirm = null;
-    state.locked = true;
-    bus.emit('answer:timeout', {});
-    recordZeroResult('(süre doldu)', 'sure');
   }
 
   // --- Serbest oyun turu sonu (5 soru, tek mod) ---
@@ -1826,6 +1960,7 @@
       state.locked = false;
       setBodyAttrs();
       if (state.question && state.question.scene) safeSetScene('simdi', { year: null, modeId: state.modeId, scene: state.question.scene });
+      preloadNextQuestionPool();
       bus.emit('result:show', pending.lastResult);
     } else {
       var dl = (pending.phase === 'question' && typeof pending.deadline === 'number') ? pending.deadline : 0;
@@ -1989,35 +2124,48 @@
       }
 
       var q = state.question;
-      var res = matchAnswer(q, raw);
+      var evaluate = function () {
+        var res = matchAnswer(q, raw);
 
-      if (res.type === 'invalid') {
-        bus.emit('answer:invalid', { raw: res.siblingHint ? '' : raw, reason: res.reason || 'Geçersiz cevap.' });
-        return;
-      }
+        if (res.type === 'invalid') {
+          bus.emit('answer:invalid', { raw: res.siblingHint ? '' : raw, reason: res.reason || 'Geçersiz cevap.' });
+          return;
+        }
 
-      // Yazim hatasi: yakin eslesme otomatik kabul (autoFuzzy), belirsiz olan "Şunu mu demek istedin?" onayi
-      if (res.type === 'valid' && res.autoFuzzy && res.row) {
+        // Yazim hatasi: yakin eslesme otomatik kabul (autoFuzzy), belirsiz olan "Şunu mu demek istedin?" onayi
+        if (res.type === 'valid' && res.autoFuzzy && res.row) {
+          state.locked = true;
+          finalizeAnswer(res.row, raw, true);
+          return;
+        }
+        if (res.type === 'confirm' || (res.type === 'valid' && res.fuzzy && !res.autoFuzzy)) {
+          var sugLabel = res.label || res.suggestion || (res.row && res.row.label);
+          state.pendingConfirm = { raw: raw, label: sugLabel, row: res.row || null };
+          bus.emit('answer:confirm', { raw: raw, suggestion: sugLabel, label: sugLabel });
+          return;
+        }
+
+        if (res.type === 'valid' && res.row) {
+          state.locked = true;
+          finalizeAnswer(res.row, raw, false);
+          return;
+        }
+
+        state.hasNoneThisQuestion = true;
+        state.lastReportKind = 'none';
+        bus.emit('answer:none', { raw: raw, newerThanAsOf: Boolean(res.newerThanAsOf), canReport: true });
+      };
+      if (isQuestionDataReady(q)) {
+        evaluate();
+      } else {
         state.locked = true;
-        finalizeAnswer(res.row, raw, true);
-        return;
+        var tokS = questionSeq;
+        ensureQuestionData(q, function () {
+          if (tokS !== questionSeq || state.question !== q || state.phase !== 'question') return;
+          state.locked = false;
+          evaluate();
+        });
       }
-      if (res.type === 'confirm' || (res.type === 'valid' && res.fuzzy && !res.autoFuzzy)) {
-        var sugLabel = res.label || res.suggestion || (res.row && res.row.label);
-        state.pendingConfirm = { raw: raw, label: sugLabel, row: res.row || null };
-        bus.emit('answer:confirm', { raw: raw, suggestion: sugLabel, label: sugLabel });
-        return;
-      }
-
-      if (res.type === 'valid' && res.row) {
-        state.locked = true;
-        finalizeAnswer(res.row, raw, false);
-        return;
-      }
-
-      state.hasNoneThisQuestion = true;
-      state.lastReportKind = 'none';
-      bus.emit('answer:none', { raw: raw, newerThanAsOf: Boolean(res.newerThanAsOf), canReport: true });
     },
     // Oyuncu öneri açıkken kutuyu düzenlemeye başladı: öneri sessizce kapanır, yeni yazı normal gönderilir.
     cancelConfirm: function () {
@@ -2058,7 +2206,16 @@
       stopTimer();
       bus.emit('answer:pass', {});
       // Geçen oyuncu da örnek cevapları görsün: süre dolması gibi 0 puanlı sonuç paneli, SONRAKİ ile devam
-      recordZeroResult('(geçildi)', 'pas');
+      var qP = state.question;
+      if (isQuestionDataReady(qP)) {
+        recordZeroResult('(geçildi)', 'pas');
+      } else {
+        var tokP = questionSeq;
+        ensureQuestionData(qP, function () {
+          if (tokP !== questionSeq || state.question !== qP || state.phase !== 'question') return;
+          recordZeroResult('(geçildi)', 'pas');
+        });
+      }
     },
     next: function () {
       if (state.phase !== 'result' || state.locked) return;

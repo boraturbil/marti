@@ -1,0 +1,148 @@
+{
+ "pool": "bursa_ilce",
+ "mode": "k",
+ "expect": 17,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "İznik",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q217125",
+   "sl": 77
+  },
+  {
+   "label": "İnegöl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q343973",
+   "sl": 49
+  },
+  {
+   "label": "Gemlik",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q753752",
+   "sl": 35
+  },
+  {
+   "label": "Mustafakemalpaşa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q719537",
+   "sl": 35
+  },
+  {
+   "label": "Mudanya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q856171",
+   "sl": 34
+  },
+  {
+   "label": "Karacabey",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q130539",
+   "sl": 32
+  },
+  {
+   "label": "Orhangazi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1012836",
+   "sl": 31
+  },
+  {
+   "label": "Yenişehir",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1994764",
+   "sl": 29
+  },
+  {
+   "label": "Kestel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2607431",
+   "sl": 25
+  },
+  {
+   "label": "Orhaneli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1948420",
+   "sl": 25
+  },
+  {
+   "label": "Gürsu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2384475",
+   "sl": 22
+  },
+  {
+   "label": "Nilüfer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2183942",
+   "sl": 22
+  },
+  {
+   "label": "Büyükorhan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2473756",
+   "sl": 21
+  },
+  {
+   "label": "Yıldırım",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2598734",
+   "sl": 21
+  },
+  {
+   "label": "Keles",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2473777",
+   "sl": 20
+  },
+  {
+   "label": "Osmangazi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1023140",
+   "sl": 19
+  },
+  {
+   "label": "Harmancık",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2473998",
+   "sl": 18
+  }
+ ]
+}

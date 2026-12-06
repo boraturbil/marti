@@ -1,0 +1,779 @@
+{
+ "pool": "olcu_birimi",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Gün",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q573",
+   "sl": 254
+  },
+  {
+   "label": "Yıl",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q577",
+   "sl": 250
+  },
+  {
+   "label": "Ay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5151",
+   "sl": 239
+  },
+  {
+   "label": "Hafta",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q23387",
+   "sl": 227
+  },
+  {
+   "label": "Metre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11573",
+   "sl": 187
+  },
+  {
+   "label": "Saat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25235",
+   "sl": 165
+  },
+  {
+   "label": "Saniye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11574",
+   "sl": 180
+  },
+  {
+   "label": "Yüzyıl",
+   "aliases": [
+    "Asır"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q578",
+   "sl": 180
+  },
+  {
+   "label": "Kilogram",
+   "aliases": [
+    "Kilo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q11570",
+   "sl": 167
+  },
+  {
+   "label": "Dakika",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7727",
+   "sl": 161
+  },
+  {
+   "label": "Işık yılı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q531",
+   "sl": 155
+  },
+  {
+   "label": "Litre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11582",
+   "sl": 147
+  },
+  {
+   "label": "Kilometre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q828224",
+   "sl": 134
+  },
+  {
+   "label": "Kilometrekare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q712226",
+   "sl": 134
+  },
+  {
+   "label": "Kelvin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11579",
+   "sl": 131
+  },
+  {
+   "label": "Astronomik birim",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1811",
+   "sl": 122
+  },
+  {
+   "label": "Amper",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25272",
+   "sl": 121
+  },
+  {
+   "label": "Hektar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35852",
+   "sl": 120
+  },
+  {
+   "label": "Volt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25250",
+   "sl": 120
+  },
+  {
+   "label": "Newton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12438",
+   "sl": 118
+  },
+  {
+   "label": "Watt",
+   "aliases": [
+    "Vat"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25236",
+   "sl": 117
+  },
+  {
+   "label": "Santigrat derece",
+   "aliases": [
+    "Santigrat",
+    "Celsius",
+    "Derece Celsius"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25267",
+   "sl": 114
+  },
+  {
+   "label": "Joule",
+   "aliases": [
+    "Jul"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25269",
+   "sl": 113
+  },
+  {
+   "label": "Mil",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q253276",
+   "sl": 111
+  },
+  {
+   "label": "Gram",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41803",
+   "sl": 111
+  },
+  {
+   "label": "Fit",
+   "aliases": [
+    "Foot",
+    "Feet",
+    "Ayak"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3710",
+   "sl": 109
+  },
+  {
+   "label": "Santimetre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q174728",
+   "sl": 107
+  },
+  {
+   "label": "Mol",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q41509",
+   "sl": 107
+  },
+  {
+   "label": "İnç",
+   "aliases": [
+    "Parmak",
+    "Inch"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q218593",
+   "sl": 102
+  },
+  {
+   "label": "Bit",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8805",
+   "sl": 102
+  },
+  {
+   "label": "Metrekare",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25343",
+   "sl": 101
+  },
+  {
+   "label": "Bayt",
+   "aliases": [
+    "Byte"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8799",
+   "sl": 98
+  },
+  {
+   "label": "Hertz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q39369",
+   "sl": 97
+  },
+  {
+   "label": "Fahrenheit",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q42289",
+   "sl": 96
+  },
+  {
+   "label": "Coulomb",
+   "aliases": [
+    "Kulon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q25406",
+   "sl": 96
+  },
+  {
+   "label": "Ton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q191118",
+   "sl": 94
+  },
+  {
+   "label": "Milimetre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q174789",
+   "sl": 93
+  },
+  {
+   "label": "Parsek",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12129",
+   "sl": 92
+  },
+  {
+   "label": "Ohm",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q47083",
+   "sl": 92
+  },
+  {
+   "label": "Kalori",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q130964",
+   "sl": 91
+  },
+  {
+   "label": "Radyan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q33680",
+   "sl": 89
+  },
+  {
+   "label": "Akre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q81292",
+   "sl": 88
+  },
+  {
+   "label": "Pascal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q44395",
+   "sl": 88
+  },
+  {
+   "label": "Nanometre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q178674",
+   "sl": 87
+  },
+  {
+   "label": "Angström",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q81454",
+   "sl": 87
+  },
+  {
+   "label": "Kandela",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q83216",
+   "sl": 87
+  },
+  {
+   "label": "Mikrometre",
+   "aliases": [
+    "Mikron"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q175821",
+   "sl": 85
+  },
+  {
+   "label": "Pound",
+   "aliases": [
+    "Libre"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q100995",
+   "sl": 83
+  },
+  {
+   "label": "Yarda",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q482798",
+   "sl": 81
+  },
+  {
+   "label": "Farad",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131255",
+   "sl": 81
+  },
+  {
+   "label": "Elektronvolt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q83327",
+   "sl": 81
+  },
+  {
+   "label": "Knot",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q128822",
+   "sl": 79
+  },
+  {
+   "label": "Deniz mili",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q93318",
+   "sl": 78
+  },
+  {
+   "label": "Metreküp",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25517",
+   "sl": 78
+  },
+  {
+   "label": "Beygir gücü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q160857",
+   "sl": 77
+  },
+  {
+   "label": "Bar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q103510",
+   "sl": 76
+  },
+  {
+   "label": "Becquerel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q102573",
+   "sl": 76
+  },
+  {
+   "label": "Ons",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q48013",
+   "sl": 75
+  },
+  {
+   "label": "Steradyan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q177612",
+   "sl": 74
+  },
+  {
+   "label": "Desimetre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q200323",
+   "sl": 72
+  },
+  {
+   "label": "Henry",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q163354",
+   "sl": 72
+  },
+  {
+   "label": "Lümen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q484092",
+   "sl": 72
+  },
+  {
+   "label": "Tesla",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q163343",
+   "sl": 71
+  },
+  {
+   "label": "Desibel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5329",
+   "sl": 69
+  },
+  {
+   "label": "Weber",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q170804",
+   "sl": 68
+  },
+  {
+   "label": "Megabayt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q79735",
+   "sl": 68
+  },
+  {
+   "label": "Kilobayt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q79726",
+   "sl": 67
+  },
+  {
+   "label": "Galon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q178413",
+   "sl": 66
+  },
+  {
+   "label": "Atmosfer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q177974",
+   "sl": 66
+  },
+  {
+   "label": "Sievert",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q103246",
+   "sl": 66
+  },
+  {
+   "label": "Karat",
+   "aliases": [
+    "Kırat"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q261247",
+   "sl": 65
+  },
+  {
+   "label": "Siemens",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q169893",
+   "sl": 65
+  },
+  {
+   "label": "Lüks",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q179836",
+   "sl": 65
+  },
+  {
+   "label": "Gigabayt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q79738",
+   "sl": 65
+  },
+  {
+   "label": "Gray",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q190095",
+   "sl": 65
+  },
+  {
+   "label": "Dirhem",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Varil",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q178506",
+   "sl": 58
+  },
+  {
+   "label": "Diyoptri",
+   "aliases": [
+    "Dioptri"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q193933",
+   "sl": 56
+  },
+  {
+   "label": "Terabayt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q79741",
+   "sl": 52
+  },
+  {
+   "label": "Curie",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q229354",
+   "sl": 51
+  },
+  {
+   "label": "Katal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q208634",
+   "sl": 50
+  },
+  {
+   "label": "Dönüm",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q216795",
+   "sl": 43
+  },
+  {
+   "label": "Arşın",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1172583",
+   "sl": 37
+  },
+  {
+   "label": "Fersah",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1755350",
+   "sl": 36
+  },
+  {
+   "label": "Miligram",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3241121",
+   "sl": 28
+  },
+  {
+   "label": "Mililitre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2332346",
+   "sl": 28
+  },
+  {
+   "label": "Kulaç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2784622",
+   "sl": 19
+  },
+  {
+   "label": "Okka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2017266",
+   "sl": 17
+  },
+  {
+   "label": "Kantar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6000808",
+   "sl": 1
+  },
+  {
+   "label": "Karış",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Milisaniye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Ar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q185078",
+   "sl": 61
+  }
+ ]
+}

@@ -1,0 +1,4265 @@
+{
+  "pool": "super_lig",
+  "mode": "k",
+  "expect": 18,
+  "source": [
+    "wikidata"
+  ],
+  "rows": [
+    {
+      "label": "Çorumspor",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q75257",
+      "sl": 4
+    },
+    {
+      "label": "Beşiktaş",
+      "aliases": [
+        "B.Jimnastik",
+        "Beşiktaş Futbol Takımı",
+        "Beşiktaş J.K",
+        "Besiktas Jimnastik Kulubu",
+        "Beşiktaş Kulübü",
+        "BeşiktaşJK",
+        "BJK",
+        "Karakartal"
+      ],
+      "year": 1903,
+      "approx": false,
+      "src": "Q172567",
+      "sl": 86
+    },
+    {
+      "label": "Eyüpspor",
+      "aliases": [],
+      "year": 1919,
+      "approx": false,
+      "src": "Q118919",
+      "sl": 24
+    },
+    {
+      "label": "Manisaspor",
+      "aliases": [],
+      "year": 1965,
+      "approx": false,
+      "src": "Q128148",
+      "sl": 27
+    },
+    {
+      "label": "Kasımpaşa SK",
+      "aliases": [
+        "Kasımpaşa",
+        "Bahriyeliler",
+        "Kasımpaşa S.K.",
+        "Kasımpaşaspor"
+      ],
+      "year": 1921,
+      "approx": false,
+      "src": "Q138230",
+      "sl": 43
+    },
+    {
+      "label": "Zonguldakspor",
+      "aliases": [],
+      "year": 1986,
+      "approx": false,
+      "src": "Q219935",
+      "sl": 10
+    },
+    {
+      "label": "Orduspor",
+      "aliases": [
+        "Mor Menekşeler"
+      ],
+      "year": 1967,
+      "approx": false,
+      "src": "Q178180",
+      "sl": 27
+    },
+    {
+      "label": "Çanakkale Dardanel SK",
+      "aliases": [],
+      "year": 1966,
+      "approx": false,
+      "src": "Q179930",
+      "sl": 10
+    },
+    {
+      "label": "1461 Trabzon",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q189847",
+      "sl": 11
+    },
+    {
+      "label": "Trabzonspor",
+      "aliases": [
+        "Trabzon Spor",
+        "Trabzonspor Futbol Takımı",
+        "Trabzonspor Kulübü"
+      ],
+      "year": 1967,
+      "approx": false,
+      "src": "Q192641",
+      "sl": 62
+    },
+    {
+      "label": "Zeytinburnuspor",
+      "aliases": [
+        "Kara-Şimşekler"
+      ],
+      "year": 1953,
+      "approx": false,
+      "src": "Q197093",
+      "sl": 12
+    },
+    {
+      "label": "Bursaspor",
+      "aliases": [
+        "Bursaspor klubü",
+        "Bursaspor Kulübü",
+        "Yeşil Timsahlar"
+      ],
+      "year": 1963,
+      "approx": false,
+      "src": "Q203573",
+      "sl": 53
+    },
+    {
+      "label": "Kastamonuspor",
+      "aliases": [
+        "Kastamonu 1966"
+      ],
+      "year": 1966,
+      "approx": false,
+      "src": "Q264095",
+      "sl": 6
+    },
+    {
+      "label": "Çankırıspor",
+      "aliases": [
+        "Çankırı Belediyespor",
+        "Genç Yarenler"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q272623",
+      "sl": 4
+    },
+    {
+      "label": "Pazarspor",
+      "aliases": [],
+      "year": 1973,
+      "approx": false,
+      "src": "Q472707",
+      "sl": 5
+    },
+    {
+      "label": "Konya Şekerspor",
+      "aliases": [
+        "Anadolu Selçukspor",
+        "Konya Torku Şekerspor"
+      ],
+      "year": 1955,
+      "approx": false,
+      "src": "Q483741",
+      "sl": 9
+    },
+    {
+      "label": "MKE Ankaragücü",
+      "aliases": [
+        "Ankaragücü",
+        "Ankaragücü Spor Klübü",
+        "Makina-Kimya Endüstrisi Ankaragücü",
+        "MKE Ankara Gücü",
+        "Talat Ilgaz Ankaragücü",
+        "MKE Ankaragücü GSK"
+      ],
+      "year": 1910,
+      "approx": false,
+      "src": "Q492826",
+      "sl": 43
+    },
+    {
+      "label": "Galatasaray",
+      "aliases": [
+        "Galatasaray Profosyonel Takımı",
+        "Galatasaray 1905",
+        "Galatasaray S.K."
+      ],
+      "year": 1905,
+      "approx": false,
+      "src": "Q495299",
+      "sl": 92
+    },
+    {
+      "label": "Kocaelispor",
+      "aliases": [],
+      "year": 1966,
+      "approx": false,
+      "src": "Q513237",
+      "sl": 30
+    },
+    {
+      "label": "Konyaspor",
+      "aliases": [
+        "Atiker Konyaspor",
+        "İttifak Holding Konyaspor",
+        "Torku Konyaspor",
+        "Tümosan Konyaspor"
+      ],
+      "year": 1922,
+      "approx": false,
+      "src": "Q513840",
+      "sl": 48
+    },
+    {
+      "label": "Çaykur Rizespor",
+      "aliases": [
+        "Atmacalar",
+        "Ç.Rizespor",
+        "Çaykur Rize",
+        "Rizespor"
+      ],
+      "year": 1953,
+      "approx": false,
+      "src": "Q272712",
+      "sl": 41
+    },
+    {
+      "label": "Kayseri Erciyesspor",
+      "aliases": [],
+      "year": 1966,
+      "approx": false,
+      "src": "Q291297",
+      "sl": 27
+    },
+    {
+      "label": "Kardemir Karabükspor",
+      "aliases": [
+        "Karabükspor",
+        "Mavi Ateş"
+      ],
+      "year": 1969,
+      "approx": false,
+      "src": "Q301332",
+      "sl": 30
+    },
+    {
+      "label": "Menemen FK",
+      "aliases": [
+        "Menemen Belediyespor",
+        "Menemenspor",
+        "Yeni Menemen Belediyespor"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q302263",
+      "sl": 9
+    },
+    {
+      "label": "Yeni Malatyaspor",
+      "aliases": [],
+      "year": 1986,
+      "approx": false,
+      "src": "Q303121",
+      "sl": 37
+    },
+    {
+      "label": "Ankara Demirspor",
+      "aliases": [],
+      "year": 1932,
+      "approx": false,
+      "src": "Q556437",
+      "sl": 11
+    },
+    {
+      "label": "Ankaraspor",
+      "aliases": [
+        "Ankaraspor Kulübü"
+      ],
+      "year": 1978,
+      "approx": false,
+      "src": "Q556570",
+      "sl": 44
+    },
+    {
+      "label": "İstanbul Güngörenspor",
+      "aliases": [],
+      "year": 1983,
+      "approx": false,
+      "src": "Q585487",
+      "sl": 5
+    },
+    {
+      "label": "Gaziosmanpaşaspor",
+      "aliases": [
+        "Gaziosmanpasa Belediyesi",
+        "Gaziosmanpaşa",
+        "Gaziosmanpaşa Spor"
+      ],
+      "year": 1965,
+      "approx": false,
+      "src": "Q961059",
+      "sl": 4
+    },
+    {
+      "label": "Muğlaspor",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q989553",
+      "sl": 6
+    },
+    {
+      "label": "Ofspor",
+      "aliases": [],
+      "year": 1968,
+      "approx": false,
+      "src": "Q999346",
+      "sl": 6
+    },
+    {
+      "label": "Ünyespor",
+      "aliases": [],
+      "year": 1957,
+      "approx": false,
+      "src": "Q334941",
+      "sl": 5
+    },
+    {
+      "label": "Hacettepe SK",
+      "aliases": [
+        "Ankara Menekşeleri"
+      ],
+      "year": 2001,
+      "approx": false,
+      "src": "Q340133",
+      "sl": 16
+    },
+    {
+      "label": "İnegölspor",
+      "aliases": [],
+      "year": 1954,
+      "approx": false,
+      "src": "Q343957",
+      "sl": 5
+    },
+    {
+      "label": "İskenderun Demir Çelikspor",
+      "aliases": [
+        "İDÇ Genel Müdürlüğüspor",
+        "İskenderun DÇ",
+        "İskenderun Demir Çelik",
+        "Kızıl Körfez",
+        "Körfez İskenderunspor",
+        "Defne Anadolu"
+      ],
+      "year": 1991,
+      "approx": false,
+      "src": "Q344068",
+      "sl": 5
+    },
+    {
+      "label": "İstanbulspor",
+      "aliases": [
+        "Istanbulspor AS"
+      ],
+      "year": 1926,
+      "approx": false,
+      "src": "Q344328",
+      "sl": 29
+    },
+    {
+      "label": "Adana Demirspor",
+      "aliases": [
+        "Adana Demir Spor",
+        "Adana Demirspor Kulübü",
+        "Adanademir",
+        "Adanademir Spor Klubü",
+        "Adanademirspor",
+        "Mavi Şimşekler"
+      ],
+      "year": 1940,
+      "approx": false,
+      "src": "Q352251",
+      "sl": 34
+    },
+    {
+      "label": "Adanaspor",
+      "aliases": [
+        "Adanaspor Kulübü",
+        "Toros Kaplanları"
+      ],
+      "year": 1954,
+      "approx": false,
+      "src": "Q352270",
+      "sl": 26
+    },
+    {
+      "label": "Sivasspor",
+      "aliases": [
+        "Demir Grup Sivasspor",
+        "Yiğidolar"
+      ],
+      "year": 1967,
+      "approx": false,
+      "src": "Q372599",
+      "sl": 48
+    },
+    {
+      "label": "Adıyamanspor",
+      "aliases": [],
+      "year": 1946,
+      "approx": false,
+      "src": "Q380458",
+      "sl": 4
+    },
+    {
+      "label": "Türk Telekom GSK",
+      "aliases": [
+        "Türk Telekom",
+        "Telekom"
+      ],
+      "year": 1954,
+      "approx": false,
+      "src": "Q384005",
+      "sl": 11
+    },
+    {
+      "label": "Şanlıurfaspor",
+      "aliases": [
+        "Urfaspor"
+      ],
+      "year": 1969,
+      "approx": false,
+      "src": "Q388487",
+      "sl": 19
+    },
+    {
+      "label": "Afyonkarahisarspor",
+      "aliases": [
+        "Afyon Şekerspor",
+        "Afyonspor",
+        "Yeni Afyonspor"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q389629",
+      "sl": 5
+    },
+    {
+      "label": "Akhisar Belediyespor",
+      "aliases": [
+        "Akhisarspor",
+        "Akigo"
+      ],
+      "year": 1970,
+      "approx": false,
+      "src": "Q417685",
+      "sl": 35
+    },
+    {
+      "label": "Aksarayspor",
+      "aliases": [
+        "Aksaray Kartalları"
+      ],
+      "year": 1967,
+      "approx": false,
+      "src": "Q421439",
+      "sl": 4
+    },
+    {
+      "label": "Akçaabat Sebatspor",
+      "aliases": [
+        "Akçaabat Sebat Gençlik",
+        "Sebat Gençlik"
+      ],
+      "year": 1923,
+      "approx": false,
+      "src": "Q424646",
+      "sl": 10
+    },
+    {
+      "label": "Samsunspor",
+      "aliases": [
+        "Reeder Samsunspor",
+        "Samsunspor Futbol Kulübü",
+        "Yılport Samsunspor"
+      ],
+      "year": 1965,
+      "approx": false,
+      "src": "Q430107",
+      "sl": 42
+    },
+    {
+      "label": "Altay SK",
+      "aliases": [
+        "Büyük Altay",
+        "Altay"
+      ],
+      "year": 1914,
+      "approx": false,
+      "src": "Q434929",
+      "sl": 30
+    },
+    {
+      "label": "Altınordu FK",
+      "aliases": [
+        "Kırmızı Şeytanlar",
+        "Altinordu",
+        "Altınordu Futbol Kulübü",
+        "Altınordu S.K.",
+        "İzmir Altınordu"
+      ],
+      "year": 1923,
+      "approx": false,
+      "src": "Q447191",
+      "sl": 20
+    },
+    {
+      "label": "Fatih Karagümrük SK",
+      "aliases": [
+        "Fatih Karagümrük",
+        "Karagümrük",
+        "Karagümrükspor"
+      ],
+      "year": 1926,
+      "approx": false,
+      "src": "Q1398111",
+      "sl": 34
+    },
+    {
+      "label": "Feriköy SK",
+      "aliases": [
+        "Feriköy",
+        "Feriköyspor"
+      ],
+      "year": 1927,
+      "approx": false,
+      "src": "Q1406334",
+      "sl": 10
+    },
+    {
+      "label": "Gönyeli SK",
+      "aliases": [
+        "Gondeya",
+        "Gönyeli S.K.",
+        "Gönyeli"
+      ],
+      "year": 1948,
+      "approx": false,
+      "src": "Q1407698",
+      "sl": 7
+    },
+    {
+      "label": "Göztepe SK",
+      "aliases": [
+        "Göztepe",
+        "Göztepe A.Ş",
+        "Göztepe AŞ",
+        "Göztepe GK",
+        "Göztepe S.K."
+      ],
+      "year": 1925,
+      "approx": false,
+      "src": "Q1423118",
+      "sl": 38
+    },
+    {
+      "label": "Ceyhanspor",
+      "aliases": [
+        "Ceyhan Belediyespor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1057881",
+      "sl": 3
+    },
+    {
+      "label": "Hatayspor",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q1110567",
+      "sl": 31
+    },
+    {
+      "label": "Elazığspor",
+      "aliases": [
+        "Çimentaş Elazığspor"
+      ],
+      "year": 1967,
+      "approx": false,
+      "src": "Q1127498",
+      "sl": 32
+    },
+    {
+      "label": "Kartalspor",
+      "aliases": [
+        "Kartal"
+      ],
+      "year": 1949,
+      "approx": false,
+      "src": "Q1170018",
+      "sl": 12
+    },
+    {
+      "label": "Maltepespor",
+      "aliases": [],
+      "year": 1923,
+      "approx": false,
+      "src": "Q1187762",
+      "sl": 5
+    },
+    {
+      "label": "Amed SFK",
+      "aliases": [
+        "Amed",
+        "Amed Sportif Faliyetler",
+        "Amedspor",
+        "Diskispor",
+        "Diyarbakır Büyükşehir Belediyespor"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q1231804",
+      "sl": 20
+    },
+    {
+      "label": "Pendikspor",
+      "aliases": [
+        "Pendikspor Kulübü"
+      ],
+      "year": 1950,
+      "approx": false,
+      "src": "Q1347349",
+      "sl": 18
+    },
+    {
+      "label": "Tepecikspor",
+      "aliases": [
+        "Büyükçekmece Tepecikspor",
+        "Tepecik Belediyespor",
+        "Tepecik"
+      ],
+      "year": 1988,
+      "approx": false,
+      "src": "Q1347927",
+      "sl": 5
+    },
+    {
+      "label": "Başkent Gözgözler Akademi FK",
+      "aliases": [
+        "Şimşekler",
+        "Bugsaş spor",
+        "BUGSAŞSPOR",
+        "Başkent Şafakspor"
+      ],
+      "year": 1984,
+      "approx": false,
+      "src": "Q1351014",
+      "sl": 4
+    },
+    {
+      "label": "Turgutluspor",
+      "aliases": [
+        "Toprakspor",
+        "Yeni Turgutluspor"
+      ],
+      "year": 1984,
+      "approx": false,
+      "src": "Q1351037",
+      "sl": 6
+    },
+    {
+      "label": "Nazilli Belediyespor",
+      "aliases": [
+        "Nazillispor",
+        "Yeni Nazillispor"
+      ],
+      "year": 1984,
+      "approx": false,
+      "src": "Q1351045",
+      "sl": 6
+    },
+    {
+      "label": "Fethiyespor",
+      "aliases": [],
+      "year": 1933,
+      "approx": false,
+      "src": "Q1351072",
+      "sl": 8
+    },
+    {
+      "label": "Tarsus İdman Yurdu",
+      "aliases": [
+        "Çukurova'nın Efendisi"
+      ],
+      "year": 1923,
+      "approx": false,
+      "src": "Q1351085",
+      "sl": 5
+    },
+    {
+      "label": "Erzincanspor",
+      "aliases": [
+        "Erzincan spor"
+      ],
+      "year": 1969,
+      "approx": false,
+      "src": "Q1356248",
+      "sl": 6
+    },
+    {
+      "label": "Yalovaspor",
+      "aliases": [],
+      "year": 1963,
+      "approx": false,
+      "src": "Q1356276",
+      "sl": 5
+    },
+    {
+      "label": "Malatyaspor",
+      "aliases": [
+        "Malatya spor",
+        "Malatya"
+      ],
+      "year": 1966,
+      "approx": false,
+      "src": "Q1368064",
+      "sl": 18
+    },
+    {
+      "label": "Yeşildirek SK",
+      "aliases": [
+        "Yeşildirek",
+        "Yeşildirek Gençlik"
+      ],
+      "year": 1951,
+      "approx": false,
+      "src": "Q1368072",
+      "sl": 6
+    },
+    {
+      "label": "Sakaryaspor",
+      "aliases": [
+        "Sakaryaspor Kulübü",
+        "Tatangalar"
+      ],
+      "year": 1965,
+      "approx": false,
+      "src": "Q1369461",
+      "sl": 23
+    },
+    {
+      "label": "Orhangazispor",
+      "aliases": [
+        "Orhangazi Belediyespor"
+      ],
+      "year": 1982,
+      "approx": false,
+      "src": "Q2030387",
+      "sl": 3
+    },
+    {
+      "label": "Kayserispor",
+      "aliases": [],
+      "year": 1966,
+      "approx": false,
+      "src": "Q608122",
+      "sl": 45
+    },
+    {
+      "label": "Beyoğluspor",
+      "aliases": [
+        "Beyoğlu"
+      ],
+      "year": 1923,
+      "approx": false,
+      "src": "Q608719",
+      "sl": 10
+    },
+    {
+      "label": "Bucaspor",
+      "aliases": [
+        "Fırtına",
+        "Buca Geliştirmespor"
+      ],
+      "year": 1928,
+      "approx": false,
+      "src": "Q630348",
+      "sl": 32
+    },
+    {
+      "label": "Gençlerbirliği SK",
+      "aliases": [
+        "Alkaralar",
+        "Gençler Birliği",
+        "Gençlerbirliği S.K.",
+        "Gençlerbirliği Spor Klübü",
+        "Kırmızı Kara"
+      ],
+      "year": 1923,
+      "approx": false,
+      "src": "Q641373",
+      "sl": 42
+    },
+    {
+      "label": "Denizlispor",
+      "aliases": [
+        "Horozlar",
+        "Denizli idman yurdu",
+        "Denizli",
+        "Denizlispor kulübü"
+      ],
+      "year": 1966,
+      "approx": false,
+      "src": "Q643107",
+      "sl": 37
+    },
+    {
+      "label": "Yıldırım Bosnaspor",
+      "aliases": [
+        "Yıldırım Bosna"
+      ],
+      "year": 1960,
+      "approx": false,
+      "src": "Q662140",
+      "sl": 3
+    },
+    {
+      "label": "Eskişehirspor",
+      "aliases": [
+        "Kırmızı Şimşekler",
+        "Eskişehirspor Kulübü"
+      ],
+      "year": 1965,
+      "approx": false,
+      "src": "Q748445",
+      "sl": 39
+    },
+    {
+      "label": "Aydınspor 1923",
+      "aliases": [
+        "Aydın Belediyespor"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q792916",
+      "sl": 6
+    },
+    {
+      "label": "Ayvalıkgücü Belediyespor",
+      "aliases": [
+        "Ayvalıkgücü"
+      ],
+      "year": 1966,
+      "approx": false,
+      "src": "Q793379",
+      "sl": 4
+    },
+    {
+      "label": "Bakırköyspor",
+      "aliases": [],
+      "year": 1949,
+      "approx": false,
+      "src": "Q804557",
+      "sl": 15
+    },
+    {
+      "label": "Balıkesirspor",
+      "aliases": [
+        "Balıkesirspor Kulübü"
+      ],
+      "year": 1966,
+      "approx": false,
+      "src": "Q805909",
+      "sl": 21
+    },
+    {
+      "label": "Bandırmaspor",
+      "aliases": [
+        "Kronikler"
+      ],
+      "year": 1965,
+      "approx": false,
+      "src": "Q806415",
+      "sl": 15
+    },
+    {
+      "label": "Bayrampaşaspor",
+      "aliases": [
+        "Bayrampaşa"
+      ],
+      "year": 1959,
+      "approx": false,
+      "src": "Q812593",
+      "sl": 5
+    },
+    {
+      "label": "Vanspor FK",
+      "aliases": [
+        "Van Büyükşehir Belediyespor",
+        "Vanspor Futbol Kulübü"
+      ],
+      "year": 1982,
+      "approx": false,
+      "src": "Q815349",
+      "sl": 10
+    },
+    {
+      "label": "İzmir Çoruhlu FK",
+      "aliases": [
+        "Bergama belediye",
+        "Bergamaspor"
+      ],
+      "year": 1970,
+      "approx": false,
+      "src": "Q819322",
+      "sl": 3
+    },
+    {
+      "label": "Gaziantep FK",
+      "aliases": [
+        "Gaziantep Futbol Kulübü"
+      ],
+      "year": 1988,
+      "approx": false,
+      "src": "Q824850",
+      "sl": 40
+    },
+    {
+      "label": "Beylerbeyi SK",
+      "aliases": [
+        "Beylerbeyi",
+        "Beylerbeyi AŞ",
+        "Beylerbeyispor"
+      ],
+      "year": 1911,
+      "approx": false,
+      "src": "Q853182",
+      "sl": 4
+    },
+    {
+      "label": "Beşikdüzüspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q854621",
+      "sl": 2
+    },
+    {
+      "label": "İstanbul Başakşehir FK",
+      "aliases": [
+        "Başakşehir",
+        "İstanbul Başakşehir",
+        "Medipol Başakşehir"
+      ],
+      "year": 2014,
+      "approx": false,
+      "src": "Q857938",
+      "sl": 57
+    },
+    {
+      "label": "Boluspor",
+      "aliases": [],
+      "year": 1965,
+      "approx": false,
+      "src": "Q891679",
+      "sl": 22
+    },
+    {
+      "label": "Bozüyükspor",
+      "aliases": [],
+      "year": 1973,
+      "approx": false,
+      "src": "Q896220",
+      "sl": 4
+    },
+    {
+      "label": "Iğdırspor",
+      "aliases": [],
+      "year": 1952,
+      "approx": false,
+      "src": "Q910450",
+      "sl": 6
+    },
+    {
+      "label": "Tokatspor",
+      "aliases": [],
+      "year": 1969,
+      "approx": false,
+      "src": "Q915883",
+      "sl": 7
+    },
+    {
+      "label": "Körfez SK",
+      "aliases": [],
+      "year": 1995,
+      "approx": false,
+      "src": "Q916904",
+      "sl": 5
+    },
+    {
+      "label": "Mersin İdmanyurdu",
+      "aliases": [
+        "Kırmızı Şeytanlar",
+        "Mersin İdman Yurdu",
+        "Mersin İY",
+        "Mersin Talim Yurdu"
+      ],
+      "year": 1925,
+      "approx": false,
+      "src": "Q929360",
+      "sl": 28
+    },
+    {
+      "label": "Denizli Belediyespor",
+      "aliases": [
+        "Denizli Büyükşehir Belediyespor",
+        "Sarayköy 1926"
+      ],
+      "year": 1981,
+      "approx": false,
+      "src": "Q933897",
+      "sl": 4
+    },
+    {
+      "label": "Düzcespor",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q2856376",
+      "sl": 4
+    },
+    {
+      "label": "Ataşehir Belediyesi SK",
+      "aliases": [
+        "Ataşehir Belediyesi",
+        "Ataşehir Belediyespor"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q2868795",
+      "sl": 6
+    },
+    {
+      "label": "Bartınspor",
+      "aliases": [],
+      "year": 1935,
+      "approx": false,
+      "src": "Q2886183",
+      "sl": 3
+    },
+    {
+      "label": "Küçük Kaymaklı TSK",
+      "aliases": [
+        "Küçük Kaymaklı",
+        "Forest"
+      ],
+      "year": 1951,
+      "approx": false,
+      "src": "Q3240947",
+      "sl": 5
+    },
+    {
+      "label": "Ankara Keçiörengücü SK",
+      "aliases": [
+        "Hacettepe Gençlik Kulübü",
+        "Keçiörengücü"
+      ],
+      "year": 1945,
+      "approx": false,
+      "src": "Q1536956",
+      "sl": 13
+    },
+    {
+      "label": "Giresunspor",
+      "aliases": [
+        "Çotanaklar"
+      ],
+      "year": 1967,
+      "approx": false,
+      "src": "Q1543501",
+      "sl": 27
+    },
+    {
+      "label": "Gölcükspor",
+      "aliases": [
+        "Gölcük",
+        "Gölcükgücü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1559309",
+      "sl": 3
+    },
+    {
+      "label": "TKİ Tavşanlı Linyitspor",
+      "aliases": [
+        "Tavşanlı Linyitspor",
+        "Tavşanlı TKİ Linyitspor"
+      ],
+      "year": 1943,
+      "approx": false,
+      "src": "Q1628465",
+      "sl": 7
+    },
+    {
+      "label": "Alibeyköyspor",
+      "aliases": [
+        "Adalet",
+        "Adaletspor"
+      ],
+      "year": 1927,
+      "approx": false,
+      "src": "Q1636001",
+      "sl": 7
+    },
+    {
+      "label": "Alanyaspor",
+      "aliases": [],
+      "year": 1948,
+      "approx": false,
+      "src": "Q1636019",
+      "sl": 39
+    },
+    {
+      "label": "Mardinspor",
+      "aliases": [],
+      "year": 1969,
+      "approx": false,
+      "src": "Q1640452",
+      "sl": 5
+    },
+    {
+      "label": "Sandıklıspor",
+      "aliases": [],
+      "year": 1986,
+      "approx": false,
+      "src": "Q1666067",
+      "sl": 4
+    },
+    {
+      "label": "Kahramanmaraşspor",
+      "aliases": [],
+      "year": 1969,
+      "approx": false,
+      "src": "Q1668605",
+      "sl": 14
+    },
+    {
+      "label": "İzmirspor",
+      "aliases": [
+        "Şimşekler"
+      ],
+      "year": 1923,
+      "approx": false,
+      "src": "Q1676156",
+      "sl": 10
+    },
+    {
+      "label": "Yimpaş Yozgatspor",
+      "aliases": [
+        "Yeni Yozgatspor",
+        "Yozgatspor",
+        "Yozgatspor 1959"
+      ],
+      "year": 1959,
+      "approx": false,
+      "src": "Q1757369",
+      "sl": 10
+    },
+    {
+      "label": "MKE Kırıkkalespor",
+      "aliases": [
+        "Kırıkkalespor",
+        "MKE Kırkkalespor"
+      ],
+      "year": 1967,
+      "approx": false,
+      "src": "Q1788015",
+      "sl": 12
+    },
+    {
+      "label": "Kırklarelispor",
+      "aliases": [
+        "Kırklar"
+      ],
+      "year": 1968,
+      "approx": false,
+      "src": "Q1797516",
+      "sl": 6
+    },
+    {
+      "label": "Kızılcahamamspor",
+      "aliases": [
+        "Çubukspor Futbol AŞ",
+        "Pursaklarspor",
+        "Çubukspor"
+      ],
+      "year": 1950,
+      "approx": false,
+      "src": "Q1797544",
+      "sl": 5
+    },
+    {
+      "label": "Kırşehirspor",
+      "aliases": [
+        "Yeşil Kırşehirspor"
+      ],
+      "year": 1984,
+      "approx": false,
+      "src": "Q1842638",
+      "sl": 5
+    },
+    {
+      "label": "Beykoz 1908 SK",
+      "aliases": [
+        "Beykoz 1908",
+        "Beykoz",
+        "Beykoz SKD",
+        "Beykozspor 1908"
+      ],
+      "year": 1908,
+      "approx": false,
+      "src": "Q1843435",
+      "sl": 8
+    },
+    {
+      "label": "Diyarbakır Kayapınar Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1848634",
+      "sl": 3
+    },
+    {
+      "label": "Vefa SK",
+      "aliases": [
+        "Vefa",
+        "Vefa Simtel",
+        "Vefaspor"
+      ],
+      "year": 1908,
+      "approx": false,
+      "src": "Q1853596",
+      "sl": 17
+    },
+    {
+      "label": "Arsinspor",
+      "aliases": [],
+      "year": 1973,
+      "approx": false,
+      "src": "Q1914748",
+      "sl": 5
+    },
+    {
+      "label": "Sarıyer SK",
+      "aliases": [
+        "Sarıyer Gençlik Kulübü",
+        "Sarıyer S.K.",
+        "Sarıyer",
+        "Sarıyer sporkulübü",
+        "Sarıyerspor"
+      ],
+      "year": 1940,
+      "approx": false,
+      "src": "Q1933473",
+      "sl": 16
+    },
+    {
+      "label": "Artvin Hopaspor",
+      "aliases": [
+        "Hopaspor"
+      ],
+      "year": 1961,
+      "approx": false,
+      "src": "Q2099899",
+      "sl": 4
+    },
+    {
+      "label": "Ispartaspor",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q2130090",
+      "sl": 6
+    },
+    {
+      "label": "Şanlıurfa Belediyespor",
+      "aliases": [
+        "Şanlıurfa BBSK",
+        "Şanlıurfa Büyükşehir Belediyespor"
+      ],
+      "year": 1994,
+      "approx": false,
+      "src": "Q2290144",
+      "sl": 3
+    },
+    {
+      "label": "Üsküdar Anadolu",
+      "aliases": [
+        "Yeşil İsyan"
+      ],
+      "year": 1908,
+      "approx": false,
+      "src": "Q2315484",
+      "sl": 4
+    },
+    {
+      "label": "Küçükköyspor",
+      "aliases": [],
+      "year": 1968,
+      "approx": false,
+      "src": "Q2392107",
+      "sl": 3
+    },
+    {
+      "label": "Tekirova Belediyespor",
+      "aliases": [
+        "Kemerspor 2003",
+        "Antalya Kemerspor"
+      ],
+      "year": 2003,
+      "approx": false,
+      "src": "Q2401092",
+      "sl": 3
+    },
+    {
+      "label": "Erzurumspor FK",
+      "aliases": [
+        "Erzurumspor Futbol Kulübü"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q2426819",
+      "sl": 29
+    },
+    {
+      "label": "Darıca Gençlerbirliği",
+      "aliases": [],
+      "year": 1934,
+      "approx": false,
+      "src": "Q2493719",
+      "sl": 5
+    },
+    {
+      "label": "Lüleburgazspor",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q2524082",
+      "sl": 3
+    },
+    {
+      "label": "Araklıspor",
+      "aliases": [],
+      "year": 1961,
+      "approx": false,
+      "src": "Q2541078",
+      "sl": 6
+    },
+    {
+      "label": "Karsspor",
+      "aliases": [
+        "Kafkas Kartalları"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q2609191",
+      "sl": 4
+    },
+    {
+      "label": "Cizrespor",
+      "aliases": [],
+      "year": 1972,
+      "approx": false,
+      "src": "Q2631783",
+      "sl": 4
+    },
+    {
+      "label": "Marmaris Belediye GSK",
+      "aliases": [
+        "Marmaris Belediyesi GSK"
+      ],
+      "year": 1931,
+      "approx": false,
+      "src": "Q2705172",
+      "sl": 4
+    },
+    {
+      "label": "Galatasaray A2",
+      "aliases": [
+        "Yavru Aslan",
+        "Galatasaray PAF",
+        "Galatasaray U21"
+      ],
+      "year": 1905,
+      "approx": false,
+      "src": "Q3543762",
+      "sl": 5
+    },
+    {
+      "label": "Türk Telekom Futbol Takımı",
+      "aliases": [
+        "Türk Telekom"
+      ],
+      "year": 1954,
+      "approx": false,
+      "src": "Q3547054",
+      "sl": 2
+    },
+    {
+      "label": "Oyak Renault Spor Kulübü",
+      "aliases": [
+        "OYAK Renault",
+        "Oyak Renaultspor"
+      ],
+      "year": 1974,
+      "approx": false,
+      "src": "Q3780755",
+      "sl": 7
+    },
+    {
+      "label": "Yeni Ereğlispor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4724307",
+      "sl": 2
+    },
+    {
+      "label": "Anadoluhisarı İdman Yurdu",
+      "aliases": [],
+      "year": 1913,
+      "approx": false,
+      "src": "Q4750769",
+      "sl": 2
+    },
+    {
+      "label": "İskenderun Belediyesi Spor Kulübü",
+      "aliases": [
+        "Antakyaspor",
+        "İskenderun Belediye",
+        "İskenderun Belediyespor"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q4770911",
+      "sl": 2
+    },
+    {
+      "label": "Hamitköy ŞHSK",
+      "aliases": [
+        "Hamitköy Şafak-Haydarpaşa"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5645423",
+      "sl": 2
+    },
+    {
+      "label": "Şekerspor A.Ş.",
+      "aliases": [
+        "Turanspor"
+      ],
+      "year": 1947,
+      "approx": false,
+      "src": "Q4285478",
+      "sl": 11
+    },
+    {
+      "label": "Gebzespor",
+      "aliases": [],
+      "year": 1955,
+      "approx": false,
+      "src": "Q4300768",
+      "sl": 6
+    },
+    {
+      "label": "Bulancakspor",
+      "aliases": [],
+      "year": 1926,
+      "approx": false,
+      "src": "Q4987212",
+      "sl": 3
+    },
+    {
+      "label": "Karacabey Belediyespor",
+      "aliases": [
+        "Bursa nilüferspor",
+        "Karacabey Birlikspor"
+      ],
+      "year": 2008,
+      "approx": false,
+      "src": "Q5000554",
+      "sl": 6
+    },
+    {
+      "label": "72 Batmanspor",
+      "aliases": [
+        "Batman Belediyespor"
+      ],
+      "year": 1986,
+      "approx": false,
+      "src": "Q4819550",
+      "sl": 3
+    },
+    {
+      "label": "Gümüşhanespor",
+      "aliases": [
+        "Gümüşhane Doğanspor"
+      ],
+      "year": 1995,
+      "approx": false,
+      "src": "Q4826180",
+      "sl": 5
+    },
+    {
+      "label": "Batman Petrolspor",
+      "aliases": [
+        "BATMAN PETROL"
+      ],
+      "year": 1960,
+      "approx": false,
+      "src": "Q4869413",
+      "sl": 8
+    },
+    {
+      "label": "Beşiktaş U21",
+      "aliases": [
+        "Beşiktaş a2",
+        "Beşiktaş A2 Takımı",
+        "Beşiktaş JK U-21",
+        "Beşiktaş PAF",
+        "Beşiktaş PAF Takımı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4900437",
+      "sl": 1
+    },
+    {
+      "label": "Bostancı Bağcıl SK",
+      "aliases": [
+        "Bostancı Bağcıl",
+        "Bostancı Bağcıl S.K."
+      ],
+      "year": 1986,
+      "approx": false,
+      "src": "Q4947655",
+      "sl": 3
+    },
+    {
+      "label": "Hilal Spor Kulübü",
+      "aliases": [
+        "Hilal",
+        "Hilalspor",
+        "Göztepe Hilal"
+      ],
+      "year": 1912,
+      "approx": false,
+      "src": "Q5760773",
+      "sl": 3
+    },
+    {
+      "label": "Kurtuluş SK",
+      "aliases": [],
+      "year": 1896,
+      "approx": false,
+      "src": "Q6447241",
+      "sl": 3
+    },
+    {
+      "label": "Küçükçekmecespor",
+      "aliases": [
+        "Süleymaniye Sirkeci"
+      ],
+      "year": 1911,
+      "approx": false,
+      "src": "Q6454263",
+      "sl": 3
+    },
+    {
+      "label": "Muhafızgücü SK",
+      "aliases": [
+        "Muhafızgücü",
+        "Muhafızgücü S.K."
+      ],
+      "year": 1920,
+      "approx": false,
+      "src": "Q6932255",
+      "sl": 4
+    },
+    {
+      "label": "Düzkaya SK",
+      "aliases": [
+        "Düzkaya",
+        "Düzkaya Kültür Ocağı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5320466",
+      "sl": 2
+    },
+    {
+      "label": "Edirnespor",
+      "aliases": [
+        "Edirne Spor",
+        "Serhad"
+      ],
+      "year": 1966,
+      "approx": false,
+      "src": "Q5338338",
+      "sl": 7
+    },
+    {
+      "label": "Tekirdağspor",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q5362152",
+      "sl": 5
+    },
+    {
+      "label": "Esentepe Spor Kulübü",
+      "aliases": [
+        "Esentepe",
+        "ESEN",
+        "Esentepe Kurtuluş KSK"
+      ],
+      "year": 1976,
+      "approx": false,
+      "src": "Q5397639",
+      "sl": 2
+    },
+    {
+      "label": "Eskişehir Demirspor",
+      "aliases": [],
+      "year": 1930,
+      "approx": false,
+      "src": "Q5398173",
+      "sl": 4
+    },
+    {
+      "label": "İttihatspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5996292",
+      "sl": 3
+    },
+    {
+      "label": "Sivasspor A2",
+      "aliases": [
+        "Sivasspor U21"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q5998597",
+      "sl": 1
+    },
+    {
+      "label": "Yeni Milasspor",
+      "aliases": [],
+      "year": 1975,
+      "approx": false,
+      "src": "Q6008444",
+      "sl": 2
+    },
+    {
+      "label": "Lapta Türk Birliği SK",
+      "aliases": [
+        "Lapta",
+        "Lapta T.B.",
+        "Lapta Türk Birliği"
+      ],
+      "year": 1956,
+      "approx": false,
+      "src": "Q6488414",
+      "sl": 2
+    },
+    {
+      "label": "Nilüfer Belediyespor",
+      "aliases": [
+        "Nilüfer Belediye"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q7037509",
+      "sl": 4
+    },
+    {
+      "label": "Oyak-Renault GSD",
+      "aliases": [],
+      "year": 1974,
+      "approx": false,
+      "src": "Q7116208",
+      "sl": 1
+    },
+    {
+      "label": "Ozanköy Spor Kulübü",
+      "aliases": [
+        "Ozanköy",
+        "Ozanköy spor klübü"
+      ],
+      "year": 1956,
+      "approx": false,
+      "src": "Q7116460",
+      "sl": 2
+    },
+    {
+      "label": "Tatlısu Halk Odası SK",
+      "aliases": [
+        "Tatlısu Halk Ocağı",
+        "Tatlısu Halk Odası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q7688197",
+      "sl": 1
+    },
+    {
+      "label": "Gaskispor",
+      "aliases": [
+        "GASKİ"
+      ],
+      "year": 1984,
+      "approx": false,
+      "src": "Q5526482",
+      "sl": 3
+    },
+    {
+      "label": "Gaziantepspor A2",
+      "aliases": [
+        "Gaziantepspor"
+      ],
+      "year": 1969,
+      "approx": false,
+      "src": "Q5529133",
+      "sl": 1
+    },
+    {
+      "label": "Merzifonspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6015881",
+      "sl": 2
+    },
+    {
+      "label": "Şırnakspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6019107",
+      "sl": 1
+    },
+    {
+      "label": "Aliağaspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6020113",
+      "sl": 1
+    },
+    {
+      "label": "Eskispor",
+      "aliases": [
+        "ESKİ"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6022712",
+      "sl": 1
+    },
+    {
+      "label": "Mustafakemalpaşaspor",
+      "aliases": [],
+      "year": 1923,
+      "approx": false,
+      "src": "Q6035413",
+      "sl": 3
+    },
+    {
+      "label": "İstanbul Güngörenspor A2",
+      "aliases": [
+        "İstanbul Güngörenspor U21"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6035515",
+      "sl": 0
+    },
+    {
+      "label": "Kilis Belediyespor",
+      "aliases": [
+        "Kilis 1984"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6035794",
+      "sl": 1
+    },
+    {
+      "label": "Sivas Dört Eylül Belediyespor",
+      "aliases": [
+        "Sivas Belediyespor"
+      ],
+      "year": 1934,
+      "approx": false,
+      "src": "Q6036237",
+      "sl": 5
+    },
+    {
+      "label": "Demir Çelik Divriğispor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6037489",
+      "sl": 1
+    },
+    {
+      "label": "Pazarcık Aksuspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6037523",
+      "sl": 1
+    },
+    {
+      "label": "Kayseri Şekerspor",
+      "aliases": [],
+      "year": 1986,
+      "approx": false,
+      "src": "Q6037667",
+      "sl": 3
+    },
+    {
+      "label": "Modaspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6038082",
+      "sl": 1
+    },
+    {
+      "label": "Yeni Salihlispor",
+      "aliases": [],
+      "year": 1980,
+      "approx": false,
+      "src": "Q6041238",
+      "sl": 4
+    },
+    {
+      "label": "Uzunköprüspor",
+      "aliases": [],
+      "year": 1970,
+      "approx": false,
+      "src": "Q6041361",
+      "sl": 3
+    },
+    {
+      "label": "Orhangazi Gençlerbirliği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6043755",
+      "sl": 1
+    },
+    {
+      "label": "Altıntepsi Makelspor",
+      "aliases": [
+        "Bayrampaşa Altıntepsi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6044549",
+      "sl": 1
+    },
+    {
+      "label": "Seyhan Belediyespor",
+      "aliases": [
+        "Adana Seyhan Belediyespor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6045097",
+      "sl": 1
+    },
+    {
+      "label": "Çerkezköy Belediyespor",
+      "aliases": [
+        "Çerkezköyspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6045538",
+      "sl": 1
+    },
+    {
+      "label": "Gençlerbirliği A2",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6047112",
+      "sl": 0
+    },
+    {
+      "label": "Edremit Belediyespor",
+      "aliases": [
+        "Edrolular"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6047156",
+      "sl": 1
+    },
+    {
+      "label": "Keşanspor",
+      "aliases": [
+        "Keşanspor 1959"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6048775",
+      "sl": 1
+    },
+    {
+      "label": "Sürmenespor",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q6049910",
+      "sl": 6
+    },
+    {
+      "label": "Eskişehir Şekerspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6050665",
+      "sl": 1
+    },
+    {
+      "label": "Keçiören Sportif",
+      "aliases": [
+        "Keçiören Sportif AŞ"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6051367",
+      "sl": 1
+    },
+    {
+      "label": "Altay A2",
+      "aliases": [
+        "Altay",
+        "Büyük Altay"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6052432",
+      "sl": 0
+    },
+    {
+      "label": "Torbalıspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6052537",
+      "sl": 2
+    },
+    {
+      "label": "Silivrispor",
+      "aliases": [],
+      "year": 1957,
+      "approx": false,
+      "src": "Q6053055",
+      "sl": 4
+    },
+    {
+      "label": "Karamanspor",
+      "aliases": [],
+      "year": 1966,
+      "approx": false,
+      "src": "Q6053847",
+      "sl": 8
+    },
+    {
+      "label": "Kuşadasıspor",
+      "aliases": [],
+      "year": 1934,
+      "approx": false,
+      "src": "Q6053876",
+      "sl": 4
+    },
+    {
+      "label": "Osmaniyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6054544",
+      "sl": 2
+    },
+    {
+      "label": "Yeni Bornovaspor",
+      "aliases": [
+        "İzmir Atillaspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6054764",
+      "sl": 1
+    },
+    {
+      "label": "Gönenspor",
+      "aliases": [],
+      "year": 1973,
+      "approx": false,
+      "src": "Q6055109",
+      "sl": 2
+    },
+    {
+      "label": "1207 Antalya Kadın Futbol Takımı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6056366",
+      "sl": 3
+    },
+    {
+      "label": "İskenderunspor 1967",
+      "aliases": [
+        "Arsuz Karaağaçspor"
+      ],
+      "year": 1967,
+      "approx": false,
+      "src": "Q6056937",
+      "sl": 3
+    },
+    {
+      "label": "Yeşilova SK",
+      "aliases": [
+        "Yeşilova",
+        "Bornova Yeşilovaspor"
+      ],
+      "year": 1968,
+      "approx": false,
+      "src": "Q6057355",
+      "sl": 3
+    },
+    {
+      "label": "Galata SK",
+      "aliases": [],
+      "year": 1932,
+      "approx": false,
+      "src": "Q6057466",
+      "sl": 3
+    },
+    {
+      "label": "Yeni Burdur Gençlikspor",
+      "aliases": [],
+      "year": 1968,
+      "approx": false,
+      "src": "Q6057876",
+      "sl": 2
+    },
+    {
+      "label": "Beşyüzevlerspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6058255",
+      "sl": 1
+    },
+    {
+      "label": "Sinopspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6060188",
+      "sl": 3
+    },
+    {
+      "label": "Belediye Bingölspor",
+      "aliases": [],
+      "year": 1981,
+      "approx": false,
+      "src": "Q6061016",
+      "sl": 3
+    },
+    {
+      "label": "Ümraniyespor",
+      "aliases": [],
+      "year": 1938,
+      "approx": false,
+      "src": "Q6062228",
+      "sl": 18
+    },
+    {
+      "label": "Antalyaspor A2",
+      "aliases": [
+        "Antalyaspor U21"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6064508",
+      "sl": 1
+    },
+    {
+      "label": "Sapancaspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6065839",
+      "sl": 1
+    },
+    {
+      "label": "Amasyaspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6067294",
+      "sl": 2
+    },
+    {
+      "label": "Fenerbahçe",
+      "aliases": [
+        "Fenerbahçe Futbol"
+      ],
+      "year": 1907,
+      "approx": false,
+      "src": "Q6601875",
+      "sl": 92
+    },
+    {
+      "label": "Kilimli Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6616958",
+      "sl": 3
+    },
+    {
+      "label": "Kahramanmaraş Belediyespor",
+      "aliases": [],
+      "year": 1976,
+      "approx": false,
+      "src": "Q6651354",
+      "sl": 5
+    },
+    {
+      "label": "Bournabat Futbol Kulübü",
+      "aliases": [],
+      "year": 1894,
+      "approx": false,
+      "src": "Q7546731",
+      "sl": 5
+    },
+    {
+      "label": "Trabzonspor A2",
+      "aliases": [
+        "Trabzonspor Kulübü",
+        "Trabzonspor Kulübü PAF",
+        "Trabzonspor PAF",
+        "Trabzonspor PAF Takımı",
+        "Trabzonspor U21"
+      ],
+      "year": 1972,
+      "approx": false,
+      "src": "Q7831114",
+      "sl": 3
+    },
+    {
+      "label": "Türk Ocağı Limasol",
+      "aliases": [
+        "Maunacılar"
+      ],
+      "year": 1953,
+      "approx": false,
+      "src": "Q7862451",
+      "sl": 2
+    },
+    {
+      "label": "Ağrıspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6067469",
+      "sl": 2
+    },
+    {
+      "label": "Afşin Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6070083",
+      "sl": 1
+    },
+    {
+      "label": "Konya İdman Yurdu",
+      "aliases": [],
+      "year": 1923,
+      "approx": false,
+      "src": "Q6073730",
+      "sl": 4
+    },
+    {
+      "label": "Kepez Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6074152",
+      "sl": 1
+    },
+    {
+      "label": "Elbistan Belediyespor",
+      "aliases": [
+        "Elbistanspor"
+      ],
+      "year": 1981,
+      "approx": false,
+      "src": "Q6075739",
+      "sl": 2
+    },
+    {
+      "label": "Bursaspor A2",
+      "aliases": [
+        "Yeşil Timsahlar",
+        "Bursaspor U21"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6075887",
+      "sl": 1
+    },
+    {
+      "label": "Sancaktepe FK",
+      "aliases": [
+        "Genç Sancaktepeliler",
+        "Sancaktepe",
+        "Sancaktepe Futbol Kulübü",
+        "Sancaktepe Belediyespor"
+      ],
+      "year": 1957,
+      "approx": false,
+      "src": "Q6075910",
+      "sl": 6
+    },
+    {
+      "label": "Karacabeyspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6075988",
+      "sl": 1
+    },
+    {
+      "label": "Denizlispor A2",
+      "aliases": [
+        "Horozlar"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6076489",
+      "sl": 0
+    },
+    {
+      "label": "Kayserispor A2",
+      "aliases": [
+        "Kayserispor Kulübü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6079273",
+      "sl": 1
+    },
+    {
+      "label": "Elazığ Belediyespor",
+      "aliases": [],
+      "year": 1989,
+      "approx": false,
+      "src": "Q6081336",
+      "sl": 3
+    },
+    {
+      "label": "Sarayköyspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6081482",
+      "sl": 1
+    },
+    {
+      "label": "Nevşehirspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6082294",
+      "sl": 1
+    },
+    {
+      "label": "Bilecikspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6082498",
+      "sl": 1
+    },
+    {
+      "label": "Polatlıspor",
+      "aliases": [],
+      "year": 1963,
+      "approx": false,
+      "src": "Q6083139",
+      "sl": 1
+    },
+    {
+      "label": "Kemerspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6083289",
+      "sl": 1
+    },
+    {
+      "label": "1930 Bafraspor",
+      "aliases": [],
+      "year": 1999,
+      "approx": false,
+      "src": "Q6084255",
+      "sl": 2
+    },
+    {
+      "label": "Necmiati",
+      "aliases": [
+        "Necmiatispor"
+      ],
+      "year": 1921,
+      "approx": false,
+      "src": "Q6084585",
+      "sl": 1
+    },
+    {
+      "label": "Arhavi Spor Kulübü",
+      "aliases": [
+        "Arhavispor"
+      ],
+      "year": 1955,
+      "approx": false,
+      "src": "Q6085716",
+      "sl": 2
+    },
+    {
+      "label": "Trabzon Kanuni FK",
+      "aliases": [
+        "Haçka"
+      ],
+      "year": 1980,
+      "approx": false,
+      "src": "Q6085825",
+      "sl": 5
+    },
+    {
+      "label": "Dumlupınar Türk Spor Kulübü",
+      "aliases": [
+        "Dumlupınar",
+        "Dumlupınar TSK"
+      ],
+      "year": 1953,
+      "approx": false,
+      "src": "Q6085839",
+      "sl": 2
+    },
+    {
+      "label": "Aydınspor",
+      "aliases": [
+        "Zeybekler"
+      ],
+      "year": 1966,
+      "approx": false,
+      "src": "Q6086608",
+      "sl": 7
+    },
+    {
+      "label": "Göçmenköy İdman Yurdu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6086903",
+      "sl": 1
+    },
+    {
+      "label": "Bigaspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6088263",
+      "sl": 1
+    },
+    {
+      "label": "Çorluspor",
+      "aliases": [
+        "Çorluspor 1947"
+      ],
+      "year": 1947,
+      "approx": false,
+      "src": "Q6090437",
+      "sl": 4
+    },
+    {
+      "label": "Çankaya FK",
+      "aliases": [
+        "Adliyespor",
+        "Ankara Adliyespor",
+        "Çankayaspor"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q6091798",
+      "sl": 3
+    },
+    {
+      "label": "Mudanyaspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6091960",
+      "sl": 1
+    },
+    {
+      "label": "Kozan Belediyespor",
+      "aliases": [
+        "Kozanspor"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q6092202",
+      "sl": 2
+    },
+    {
+      "label": "Erganispor",
+      "aliases": [],
+      "year": 1938,
+      "approx": false,
+      "src": "Q6092768",
+      "sl": 3
+    },
+    {
+      "label": "Galatasaray Altyapı Takımları",
+      "aliases": [
+        "Galatasaray Futbol Akademisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6095044",
+      "sl": 5
+    },
+    {
+      "label": "İdmangücü",
+      "aliases": [
+        "Trabzon İdmangücü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6095629",
+      "sl": 2
+    },
+    {
+      "label": "Çarşambaspor",
+      "aliases": [],
+      "year": 1923,
+      "approx": false,
+      "src": "Q6097139",
+      "sl": 3
+    },
+    {
+      "label": "Bucaspor Futbol Akademisi",
+      "aliases": [
+        "Bucaspor Futbol Akademi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6098770",
+      "sl": 1
+    },
+    {
+      "label": "Çubukspor 1959",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6099117",
+      "sl": 1
+    },
+    {
+      "label": "Emrespor",
+      "aliases": [
+        "Isparta Emrespor"
+      ],
+      "year": 1965,
+      "approx": false,
+      "src": "Q6756657",
+      "sl": 2
+    },
+    {
+      "label": "Yeni Boğazici Doğan SK",
+      "aliases": [
+        "Yeniboğaziçi DSK"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q8052262",
+      "sl": 2
+    },
+    {
+      "label": "Taksim SK",
+      "aliases": [],
+      "year": 1940,
+      "approx": false,
+      "src": "Q9183480",
+      "sl": 7
+    },
+    {
+      "label": "Derincespor",
+      "aliases": [
+        "Derince Belediyespor",
+        "Derinceliler"
+      ],
+      "year": 1994,
+      "approx": false,
+      "src": "Q6787982",
+      "sl": 3
+    },
+    {
+      "label": "İzmir Büyükşehir Belediyesi Spor Kulübü",
+      "aliases": [
+        "İzmir Büyükşehir Belediyespor"
+      ],
+      "year": 1979,
+      "approx": false,
+      "src": "Q8080262",
+      "sl": 3
+    },
+    {
+      "label": "Tirespor",
+      "aliases": [],
+      "year": 1970,
+      "approx": false,
+      "src": "Q8407142",
+      "sl": 4
+    },
+    {
+      "label": "Kırıkhanspor",
+      "aliases": [],
+      "year": 1938,
+      "approx": false,
+      "src": "Q11183744",
+      "sl": 3
+    },
+    {
+      "label": "Kadirli İdman Yurdu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12810160",
+      "sl": 1
+    },
+    {
+      "label": "Kartal Belediyespor",
+      "aliases": [
+        "İstanbul Kartal Belediyespor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q12810280",
+      "sl": 1
+    },
+    {
+      "label": "Keskinspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12810349",
+      "sl": 1
+    },
+    {
+      "label": "Selçuk Efes Spor",
+      "aliases": [
+        "Selçuk Efesspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q12811770",
+      "sl": 1
+    },
+    {
+      "label": "Sidespor",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q16465992",
+      "sl": 2
+    },
+    {
+      "label": "Trabzon Telekomspor",
+      "aliases": [],
+      "year": 1979,
+      "approx": false,
+      "src": "Q16852458",
+      "sl": 2
+    },
+    {
+      "label": "Ülküspor",
+      "aliases": [],
+      "year": 1946,
+      "approx": false,
+      "src": "Q16941152",
+      "sl": 3
+    },
+    {
+      "label": "İskenderunspor",
+      "aliases": [],
+      "year": 1978,
+      "approx": false,
+      "src": "Q16835311",
+      "sl": 5
+    },
+    {
+      "label": "Reyhanlıspor",
+      "aliases": [],
+      "year": 1946,
+      "approx": false,
+      "src": "Q16835319",
+      "sl": 3
+    },
+    {
+      "label": "Dersimspor",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q20145622",
+      "sl": 4
+    },
+    {
+      "label": "Zara Belediyespor",
+      "aliases": [],
+      "year": 1955,
+      "approx": false,
+      "src": "Q20147739",
+      "sl": 2
+    },
+    {
+      "label": "Sultanbeyli Belediyespor",
+      "aliases": [],
+      "year": 1986,
+      "approx": false,
+      "src": "Q20149823",
+      "sl": 2
+    },
+    {
+      "label": "Yomraspor",
+      "aliases": [],
+      "year": 1968,
+      "approx": false,
+      "src": "Q20181203",
+      "sl": 2
+    },
+    {
+      "label": "Erbaaspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20471183",
+      "sl": 3
+    },
+    {
+      "label": "MKE Ankaragücü FK",
+      "aliases": [
+        "Ankaragücü",
+        "Ankaragücü futbol takımı"
+      ],
+      "year": 1910,
+      "approx": false,
+      "src": "Q20472580",
+      "sl": 3
+    },
+    {
+      "label": "Bodrum FK",
+      "aliases": [
+        "Bodrum Belediyesi Bodrumspor",
+        "Bodrumspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q20472948",
+      "sl": 17
+    },
+    {
+      "label": "Gençlerbirliği",
+      "aliases": [
+        "Alkaralar",
+        "Gençlerbirliği futbol takımı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q20473364",
+      "sl": 1
+    },
+    {
+      "label": "Çengelköyspor",
+      "aliases": [
+        "Çengelköy"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q20476747",
+      "sl": 1
+    },
+    {
+      "label": "Beykoz Anadoluspor",
+      "aliases": [
+        "Tuzlaspor"
+      ],
+      "year": 1954,
+      "approx": false,
+      "src": "Q15060070",
+      "sl": 10
+    },
+    {
+      "label": "Bayburt Grup İl Özel İdarespor",
+      "aliases": [
+        "Bayburt Özel İdarespor"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q18018663",
+      "sl": 4
+    },
+    {
+      "label": "Çine Madranspor",
+      "aliases": [],
+      "year": 1926,
+      "approx": false,
+      "src": "Q18071966",
+      "sl": 3
+    },
+    {
+      "label": "Çatalcaspor",
+      "aliases": [],
+      "year": 1942,
+      "approx": false,
+      "src": "Q18080337",
+      "sl": 3
+    },
+    {
+      "label": "Niğde Anadolu FK",
+      "aliases": [],
+      "year": 1990,
+      "approx": false,
+      "src": "Q18085174",
+      "sl": 4
+    },
+    {
+      "label": "Tire 1922 Spor",
+      "aliases": [
+        "Tire 1922",
+        "Bucaspor 1928"
+      ],
+      "year": 1922,
+      "approx": false,
+      "src": "Q18145129",
+      "sl": 5
+    },
+    {
+      "label": "İlkadım Belediyespor",
+      "aliases": [
+        "Samsun Yabancılar Pazarıspor"
+      ],
+      "year": 2010,
+      "approx": false,
+      "src": "Q18165014",
+      "sl": 1
+    },
+    {
+      "label": "68 Yeni Aksarayspor",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q18176342",
+      "sl": 4
+    },
+    {
+      "label": "Yedikule SK",
+      "aliases": [
+        "Yedikule GSK"
+      ],
+      "year": 1944,
+      "approx": false,
+      "src": "Q18325382",
+      "sl": 2
+    },
+    {
+      "label": "Silopi Cudispor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16850072",
+      "sl": 2
+    },
+    {
+      "label": "Sitespor",
+      "aliases": [],
+      "year": 1969,
+      "approx": false,
+      "src": "Q16850169",
+      "sl": 2
+    },
+    {
+      "label": "Manisa FK",
+      "aliases": [
+        "Manisa Büyükşehir Belediyespor"
+      ],
+      "year": 1994,
+      "approx": false,
+      "src": "Q18411460",
+      "sl": 12
+    },
+    {
+      "label": "Etimesgut Belediyespor",
+      "aliases": [
+        "Etimesgutspor"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q18411578",
+      "sl": 4
+    },
+    {
+      "label": "Fırat Üniversitesi SK",
+      "aliases": [],
+      "year": 1989,
+      "approx": false,
+      "src": "Q18411869",
+      "sl": 3
+    },
+    {
+      "label": "Kırıkkale Büyük Anadoluspor",
+      "aliases": [
+        "Kırıkkalespor",
+        "TM Kırıkkalespor",
+        "Türk Metal Kırıkkalespor",
+        "Kırıkkale"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q25476576",
+      "sl": 2
+    },
+    {
+      "label": "Genç Muratspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31188762",
+      "sl": 2
+    },
+    {
+      "label": "Siverek Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31188763",
+      "sl": 2
+    },
+    {
+      "label": "Yenimahalle SK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31188761",
+      "sl": 1
+    },
+    {
+      "label": "Antalya Yolspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31188766",
+      "sl": 1
+    },
+    {
+      "label": "Yeşil Çivril Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31188767",
+      "sl": 1
+    },
+    {
+      "label": "Devlet Hava Meydanları İşletmesi GSK",
+      "aliases": [
+        "DHMİspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q31188770",
+      "sl": 1
+    },
+    {
+      "label": "Yüksekova Cilospor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31188771",
+      "sl": 1
+    },
+    {
+      "label": "Erdemir Ereğlispor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31188768",
+      "sl": 1
+    },
+    {
+      "label": "Tavşancılspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31188776",
+      "sl": 1
+    },
+    {
+      "label": "Topkapı SK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31189608",
+      "sl": 1
+    },
+    {
+      "label": "Artvin İl Özel İdarespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31189638",
+      "sl": 1
+    },
+    {
+      "label": "Tuncelispor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31189639",
+      "sl": 1
+    },
+    {
+      "label": "Burdurgücü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31189640",
+      "sl": 1
+    },
+    {
+      "label": "Altındağ SK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31189713",
+      "sl": 1
+    },
+    {
+      "label": "Taçspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31191419",
+      "sl": 1
+    },
+    {
+      "label": "Büyükdere SK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31191469",
+      "sl": 1
+    },
+    {
+      "label": "Osmaniyespor FK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31191845",
+      "sl": 1
+    },
+    {
+      "label": "Ergene Velimeşe SK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31191849",
+      "sl": 2
+    },
+    {
+      "label": "Karaköprü Belediyespor",
+      "aliases": [],
+      "year": 1986,
+      "approx": false,
+      "src": "Q31191853",
+      "sl": 3
+    },
+    {
+      "label": "Utaş Uşakspor",
+      "aliases": [
+        "Uşakspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q31191896",
+      "sl": 1
+    },
+    {
+      "label": "Akşehirspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31192103",
+      "sl": 1
+    },
+    {
+      "label": "Erokspor",
+      "aliases": [
+        "Esenler Erokspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q31192116",
+      "sl": 7
+    },
+    {
+      "label": "Yeni Altındağ Belediyespor",
+      "aliases": [
+        "Hacettepe 1945"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q31192131",
+      "sl": 1
+    },
+    {
+      "label": "Hakkarigücü SK",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q56640629",
+      "sl": 4
+    },
+    {
+      "label": "Modafenspor",
+      "aliases": [
+        "Modafen"
+      ],
+      "year": 2011,
+      "approx": false,
+      "src": "Q19577299",
+      "sl": 2
+    },
+    {
+      "label": "Akseki Aromaspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610450",
+      "sl": 1
+    },
+    {
+      "label": "Akçakocaspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610456",
+      "sl": 1
+    },
+    {
+      "label": "Babaeskispor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610653",
+      "sl": 1
+    },
+    {
+      "label": "Batman Demirspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610683",
+      "sl": 1
+    },
+    {
+      "label": "Batman Karşıyakaspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610684",
+      "sl": 1
+    },
+    {
+      "label": "Bağlar Vuralspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610698",
+      "sl": 1
+    },
+    {
+      "label": "Besnispor",
+      "aliases": [
+        "Besni Akın"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19610741",
+      "sl": 2
+    },
+    {
+      "label": "Bitlis Özgüzelderespor",
+      "aliases": [
+        "Bitlis 1916 FSK"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19610802",
+      "sl": 1
+    },
+    {
+      "label": "Bitlisspor",
+      "aliases": [
+        "Bitlis Köy Hizmetlerispor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19610803",
+      "sl": 1
+    },
+    {
+      "label": "Bismil Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610801",
+      "sl": 2
+    },
+    {
+      "label": "Davutpaşa SK",
+      "aliases": [
+        "Davutpaşa 1926"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19610964",
+      "sl": 1
+    },
+    {
+      "label": "Dikilitaş SK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19610995",
+      "sl": 1
+    },
+    {
+      "label": "Diyarbakır Yolspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611007",
+      "sl": 2
+    },
+    {
+      "label": "Diyarbakır İl Özel İdaresi Ayspor",
+      "aliases": [
+        "Diyarbakır İÖİ Ayspor",
+        "Öğretmenler Ayspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19611008",
+      "sl": 2
+    },
+    {
+      "label": "Edirne DSİ Spor",
+      "aliases": [
+        "Edirne DSİ"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19611076",
+      "sl": 1
+    },
+    {
+      "label": "Erdekspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611128",
+      "sl": 1
+    },
+    {
+      "label": "Fatsa Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611226",
+      "sl": 2
+    },
+    {
+      "label": "Geliboluspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611319",
+      "sl": 1
+    },
+    {
+      "label": "Görelespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611359",
+      "sl": 1
+    },
+    {
+      "label": "Hakkarispor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611402",
+      "sl": 1
+    },
+    {
+      "label": "Hasköy SK",
+      "aliases": [
+        "Hasköy"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19611458",
+      "sl": 1
+    },
+    {
+      "label": "Kadıköyspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611576",
+      "sl": 1
+    },
+    {
+      "label": "Karadeniz Ereğli Belediyespor",
+      "aliases": [
+        "Karadeniz Ereğli 1980"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19611619",
+      "sl": 1
+    },
+    {
+      "label": "Kayseri Elektrikspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611654",
+      "sl": 1
+    },
+    {
+      "label": "Kemalpaşaspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611678",
+      "sl": 2
+    },
+    {
+      "label": "Kepezspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611681",
+      "sl": 1
+    },
+    {
+      "label": "Kestel Belediyespor",
+      "aliases": [
+        "Bursa Fethiye 1973"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19611684",
+      "sl": 1
+    },
+    {
+      "label": "Kızıltepespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611708",
+      "sl": 1
+    },
+    {
+      "label": "Kurtalanspor",
+      "aliases": [
+        "Kurtalan Belediyespor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19611751",
+      "sl": 1
+    },
+    {
+      "label": "Kütahya Termikspor",
+      "aliases": [
+        "Balkan Termikspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19611796",
+      "sl": 1
+    },
+    {
+      "label": "Malkara Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19611873",
+      "sl": 1
+    },
+    {
+      "label": "Murgul Bakırspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612029",
+      "sl": 1
+    },
+    {
+      "label": "Muşspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612064",
+      "sl": 1
+    },
+    {
+      "label": "Nizipspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612155",
+      "sl": 1
+    },
+    {
+      "label": "Niğdespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612156",
+      "sl": 1
+    },
+    {
+      "label": "Nişantaşıspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612157",
+      "sl": 2
+    },
+    {
+      "label": "Nusaybin Demirspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612175",
+      "sl": 1
+    },
+    {
+      "label": "Ortaçeşmespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612210",
+      "sl": 1
+    },
+    {
+      "label": "Palandökenspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612241",
+      "sl": 2
+    },
+    {
+      "label": "Sarıkamış Esnafspor",
+      "aliases": [
+        "Sarıkamış Belediyespor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19612422",
+      "sl": 1
+    },
+    {
+      "label": "Silifkespor",
+      "aliases": [
+        "Silifke Belediyespor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19612492",
+      "sl": 1
+    },
+    {
+      "label": "Sivas Demirspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612507",
+      "sl": 1
+    },
+    {
+      "label": "Soma Sotesspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612530",
+      "sl": 1
+    },
+    {
+      "label": "Soma Linyitspor",
+      "aliases": [
+        "TKİ Soma Linyitspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19612528",
+      "sl": 2
+    },
+    {
+      "label": "Sönmez Filamentspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612574",
+      "sl": 1
+    },
+    {
+      "label": "Tarım Kredispor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19612654",
+      "sl": 1
+    },
+    {
+      "label": "Tedaş 12 Martspor",
+      "aliases": [
+        "Aras 12 Martspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19612678",
+      "sl": 1
+    },
+    {
+      "label": "Yeni Anamurspor",
+      "aliases": [
+        "Anamur Belediyespor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19613115",
+      "sl": 1
+    },
+    {
+      "label": "Diyarbekirspor",
+      "aliases": [
+        "Yeni Diyarbakırspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19613117",
+      "sl": 5
+    },
+    {
+      "label": "Yeniköyspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613129",
+      "sl": 1
+    },
+    {
+      "label": "Çanspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613317",
+      "sl": 1
+    },
+    {
+      "label": "Çaycumaspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613326",
+      "sl": 1
+    },
+    {
+      "label": "Çaykurspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q19613330",
+      "sl": 1
+    },
+    {
+      "label": "Çorum Belediyespor",
+      "aliases": [
+        "Çorum"
+      ],
+      "year": 1997,
+      "approx": false,
+      "src": "Q19613395",
+      "sl": 15
+    },
+    {
+      "label": "İçel Demirspor",
+      "aliases": [
+        "Mersin Demirspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q19613880",
+      "sl": 1
+    },
+    {
+      "label": "Adana Gençlerbirliği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21523883",
+      "sl": 1
+    },
+    {
+      "label": "Antalya Köy Hizmetlerispor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21524024",
+      "sl": 1
+    },
+    {
+      "label": "AS Akyazıspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21524062",
+      "sl": 1
+    },
+    {
+      "label": "Ayazağaspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21524106",
+      "sl": 1
+    },
+    {
+      "label": "Buldan Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21524521",
+      "sl": 1
+    },
+    {
+      "label": "Denizli Emsan Şirinköy SK",
+      "aliases": [
+        "Varol Tekstil Şirinköyspor",
+        "Şirinköyspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q21524975",
+      "sl": 1
+    },
+    {
+      "label": "Dinar Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21525005",
+      "sl": 1
+    },
+    {
+      "label": "Karamürselspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21526351",
+      "sl": 1
+    },
+    {
+      "label": "Konya Yolspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21526453",
+      "sl": 1
+    },
+    {
+      "label": "Kozlu Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21526461",
+      "sl": 1
+    },
+    {
+      "label": "Malatya İdman Yurdu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21526545",
+      "sl": 1
+    },
+    {
+      "label": "Mamakspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21526551",
+      "sl": 1
+    },
+    {
+      "label": "Manavgat Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21526552",
+      "sl": 1
+    },
+    {
+      "label": "Mecidiyeköyspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21526581",
+      "sl": 1
+    },
+    {
+      "label": "Mezitlispor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21526628",
+      "sl": 1
+    },
+    {
+      "label": "Pütürge Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21526835",
+      "sl": 1
+    },
+    {
+      "label": "Tatvanspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21527094",
+      "sl": 1
+    },
+    {
+      "label": "Tekirdağ Sarayspor",
+      "aliases": [
+        "Sarayspor 1953"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q21527110",
+      "sl": 1
+    },
+    {
+      "label": "Termespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21527122",
+      "sl": 1
+    },
+    {
+      "label": "Belediye Turhalspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21527187",
+      "sl": 1
+    },
+    {
+      "label": "Van İskelespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21527270",
+      "sl": 1
+    },
+    {
+      "label": "Van DSİ SK",
+      "aliases": [
+        "Van DSİ Spor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q21527268",
+      "sl": 1
+    },
+    {
+      "label": "Vezirköprü Belediyespor",
+      "aliases": [
+        "Vezirköprüspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q21527287",
+      "sl": 1
+    },
+    {
+      "label": "Yeni Sincanspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21527333",
+      "sl": 1
+    },
+    {
+      "label": "Yücespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21527373",
+      "sl": 1
+    },
+    {
+      "label": "Çayelispor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21527414",
+      "sl": 1
+    },
+    {
+      "label": "İslahiyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21528390",
+      "sl": 1
+    },
+    {
+      "label": "İznikspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21528420",
+      "sl": 1
+    },
+    {
+      "label": "Şehitkamil Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21528437",
+      "sl": 1
+    },
+    {
+      "label": "Zağnos SK",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q24913567",
+      "sl": 2
+    },
+    {
+      "label": "Fenerspor",
+      "aliases": [],
+      "year": 1966,
+      "approx": false,
+      "src": "Q31187691",
+      "sl": 1
+    },
+    {
+      "label": "Harp Okulu SK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q48801050",
+      "sl": 4
+    },
+    {
+      "label": "FC Genç Kalemler",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q48838176",
+      "sl": 3
+    },
+    {
+      "label": "Erdemirspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85970147",
+      "sl": 1
+    },
+    {
+      "label": "Isparta İl Özel İdare SK",
+      "aliases": [
+        "Isparta 32"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q97947252",
+      "sl": 2
+    },
+    {
+      "label": "52 Orduspor FK",
+      "aliases": [
+        "Güzelorduspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q113349346",
+      "sl": 2
+    },
+    {
+      "label": "Söke 1970 SK",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q113364610",
+      "sl": 1
+    },
+    {
+      "label": "Şile Yıldızspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q59559157",
+      "sl": 2
+    },
+    {
+      "label": "Türk Hava Yolları Futbol Takımı",
+      "aliases": [
+        "Türk Hava Yolları"
+      ],
+      "year": 1979,
+      "approx": false,
+      "src": "Q61073172",
+      "sl": 1
+    },
+    {
+      "label": "Denizcilik İşletmeleri SK",
+      "aliases": [
+        "Sancaktepe Elitspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q61073179",
+      "sl": 1
+    },
+    {
+      "label": "Ak İnşaat Sanayispor",
+      "aliases": [
+        "Kadınhanı Belediyespor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q61073569",
+      "sl": 1
+    },
+    {
+      "label": "Antalya Ormanspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61073574",
+      "sl": 1
+    },
+    {
+      "label": "Alaşehir Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61073575",
+      "sl": 1
+    },
+    {
+      "label": "MKE Çankırıspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61073579",
+      "sl": 1
+    },
+    {
+      "label": "Ankara Emniyetspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61073577",
+      "sl": 1
+    },
+    {
+      "label": "Bursa Kültürspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61073586",
+      "sl": 1
+    },
+    {
+      "label": "Bingölspor",
+      "aliases": [],
+      "year": 1981,
+      "approx": false,
+      "src": "Q61073587",
+      "sl": 2
+    },
+    {
+      "label": "Borspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61073588",
+      "sl": 1
+    },
+    {
+      "label": "Viranşehirspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61073596",
+      "sl": 2
+    },
+    {
+      "label": "Tarımspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61073597",
+      "sl": 1
+    },
+    {
+      "label": "Adıyaman FK",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q61073889",
+      "sl": 2
+    },
+    {
+      "label": "Kırşehir Futbol SK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61073902",
+      "sl": 1
+    },
+    {
+      "label": "Nevşehir Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61073903",
+      "sl": 1
+    },
+    {
+      "label": "Serik Belediyespor",
+      "aliases": [
+        "Serikspor"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q61073910",
+      "sl": 6
+    },
+    {
+      "label": "Dinarsuspor",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q61074140",
+      "sl": 2
+    },
+    {
+      "label": "Samsungücü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61074163",
+      "sl": 1
+    },
+    {
+      "label": "İstanbul Defne SK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q61076691",
+      "sl": 1
+    },
+    {
+      "label": "Kocaeli Bayan FK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q65041694",
+      "sl": 2
+    },
+    {
+      "label": "Çekmeköy Bilgidoğa Sportif",
+      "aliases": [
+        "Şile Bilgidoğa"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q130307334",
+      "sl": 4
+    },
+    {
+      "label": "68 Aksarayspor",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q65219693",
+      "sl": 1
+    },
+    {
+      "label": "Somaspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q65219895",
+      "sl": 2
+    },
+    {
+      "label": "Tunceli Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97214788",
+      "sl": 2
+    },
+    {
+      "label": "Gaziantep ALG SK",
+      "aliases": [
+        "Gaziantep ALG Spor"
+      ],
+      "year": 1998,
+      "approx": false,
+      "src": "Q108061765",
+      "sl": 0
+    },
+    {
+      "label": "Iğdır FK",
+      "aliases": [],
+      "year": 2016,
+      "approx": false,
+      "src": "Q108368442",
+      "sl": 12
+    },
+    {
+      "label": "Fatih Vatanspor",
+      "aliases": [
+        "Sultanbeyligücü"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q30115931",
+      "sl": 4
+    },
+    {
+      "label": "Arnavutköy Belediyespor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q97204408",
+      "sl": 1
+    },
+    {
+      "label": "Yeni Mersin İdmanyurdu",
+      "aliases": [
+        "İçel İdman Yurdu",
+        "MİY"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q97210255",
+      "sl": 2
+    },
+    {
+      "label": "Bulvarspor",
+      "aliases": [
+        "Kemerkent Bulvarspor",
+        "Kartal Bulvar Kartalimenspor"
+      ],
+      "year": 1985,
+      "approx": false,
+      "src": "Q118928501",
+      "sl": 3
+    },
+    {
+      "label": "Kahramanmaraş İstiklalspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118928727",
+      "sl": 1
+    },
+    {
+      "label": "Adana 1954 FK",
+      "aliases": [
+        "Adana 01"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q118928730",
+      "sl": 1
+    },
+    {
+      "label": "Karabük İdman Yurdu",
+      "aliases": [],
+      "year": 2015,
+      "approx": true,
+      "src": "Q118928756",
+      "sl": 2
+    },
+    {
+      "label": "Muş 1984 Muşspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118929956",
+      "sl": 2
+    },
+    {
+      "label": "Taşköprüspor",
+      "aliases": [],
+      "year": 1937,
+      "approx": false,
+      "src": "Q140132659",
+      "sl": 0
+    },
+    {
+      "label": "1922 Akşehirspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q141259581",
+      "sl": 1
+    },
+    {
+      "label": "Serhat Ardahanspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q104842168",
+      "sl": 1
+    },
+    {
+      "label": "Aliağa FK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q117874569",
+      "sl": 1
+    },
+    {
+      "label": "Bornova FK",
+      "aliases": [
+        "Bornova 1877 SY"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q117874598",
+      "sl": 1
+    },
+    {
+      "label": "Gaziantep Asyaspor",
+      "aliases": [],
+      "year": 2021,
+      "approx": false,
+      "src": "Q121913787",
+      "sl": 4
+    },
+    {
+      "label": "Antalyaspor",
+      "aliases": [
+        "Akrepler"
+      ],
+      "year": 1966,
+      "approx": false,
+      "src": "Q43710",
+      "sl": 44
+    },
+    {
+      "label": "Giresun Sanayispor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q136266401",
+      "sl": 3
+    },
+    {
+      "label": "Yüksekova SK",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q136323866",
+      "sl": 3
+    },
+    {
+      "label": "Çınarlı Gençlik Spor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q141014858",
+      "sl": 0
+    },
+    {
+      "label": "Safranbolu Spor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q141014856",
+      "sl": 0
+    },
+    {
+      "label": "Erzurum İdmanocağıspor",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q141014857",
+      "sl": 0
+    }
+  ]
+}

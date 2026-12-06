@@ -1,0 +1,866 @@
+{
+ "pool": "kutu_oyunu",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "vizyon",
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Satranç",
+   "aliases": [
+    "satranç",
+    "chess",
+    "Chess"
+   ],
+   "year": 601,
+   "src": "Q718",
+   "sl": 270,
+   "approx": false
+  },
+  {
+   "label": "Tavla",
+   "aliases": [
+    "tavla",
+    "backgammon",
+    "Backgammon"
+   ],
+   "year": null,
+   "src": "Q11411",
+   "sl": 105,
+   "approx": false
+  },
+  {
+   "label": "Dama",
+   "aliases": [
+    "checkers",
+    "Checkers"
+   ],
+   "year": null,
+   "src": "Q1293",
+   "sl": 98,
+   "approx": false
+  },
+  {
+   "label": "Monopoly",
+   "aliases": [],
+   "year": 1935,
+   "src": "Q17243",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "Scrabble",
+   "aliases": [
+    "dilmece"
+   ],
+   "year": 1938,
+   "src": "Q170436",
+   "sl": 69,
+   "approx": false
+  },
+  {
+   "label": "Mahjong",
+   "aliases": [
+    "mahjong"
+   ],
+   "year": 1900,
+   "src": "Q12263",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Xiangqi",
+   "aliases": [
+    "xiangqi",
+    "xiang qi",
+    "Çin satrancı"
+   ],
+   "year": null,
+   "src": "Q191448",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "XOX",
+   "aliases": [
+    "tic-tac-toe",
+    "Tic-tac-toe"
+   ],
+   "year": null,
+   "src": "Q210339",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Çaturanga",
+   "aliases": [
+    "çaturanga",
+    "chaturanga",
+    "Chaturanga"
+   ],
+   "year": 700,
+   "src": "Q206230",
+   "sl": 54,
+   "approx": false
+  },
+  {
+   "label": "Catan",
+   "aliases": [
+    "The Settlers of Catan"
+   ],
+   "year": 1995,
+   "src": "Q17271",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Cluedo",
+   "aliases": [
+    "Cluedo/Clue"
+   ],
+   "year": 1949,
+   "src": "Q17245",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Dokuz taş",
+   "aliases": [
+    "nine men's morris",
+    "Nine men's morris"
+   ],
+   "year": null,
+   "src": "Q209669",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Amiral battı",
+   "aliases": [
+    "Battleship"
+   ],
+   "year": 1931,
+   "src": "Q953491",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Risk",
+   "aliases": [],
+   "year": 1957,
+   "src": "Q12541",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Ur Kraliyet Oyunu",
+   "aliases": [
+    "Royal Game of Ur",
+    "Aaşa",
+    "Aasha",
+    "Ur Oyunu",
+    "Yirmi Kare Oyunu"
+   ],
+   "year": -2599,
+   "src": "Q937315",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Peçiç",
+   "aliases": [
+    "Pachisi",
+    "Paçisi"
+   ],
+   "year": 400,
+   "src": "Q796171",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Reversi",
+   "aliases": [
+    "Othello"
+   ],
+   "year": 1883,
+   "src": "Q748139",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Ludo",
+   "aliases": [],
+   "year": 1896,
+   "src": "Q1030283",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Çin daması",
+   "aliases": [
+    "Chinese checkers"
+   ],
+   "year": 1892,
+   "src": "Q1045090",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Rummikub",
+   "aliases": [],
+   "year": null,
+   "src": "Q829265",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Hex",
+   "aliases": [],
+   "year": 1942,
+   "src": "Q844874",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Kızma birader",
+   "aliases": [
+    "Mensch ärgere dich nicht",
+    "Mensch ärgere Dich nicht"
+   ],
+   "year": 1914,
+   "src": "Q545129",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Gomoku",
+   "aliases": [],
+   "year": null,
+   "src": "Q908381",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Ticket to Ride",
+   "aliases": [],
+   "year": 2004,
+   "src": "Q228308",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Stratego",
+   "aliases": [
+    "Büyük Taktik"
+   ],
+   "year": 1946,
+   "src": "Q241538",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Connect Four",
+   "aliases": [],
+   "year": 1974,
+   "src": "Q17254",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Halma",
+   "aliases": [],
+   "year": 1883,
+   "src": "Q980091",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Mastermind",
+   "aliases": [],
+   "year": 1970,
+   "src": "Q17286",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Diplomacy",
+   "aliases": [
+    "Diplomasi oyunu"
+   ],
+   "year": 1959,
+   "src": "Q1871",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Trivial Pursuit",
+   "aliases": [],
+   "year": 1981,
+   "src": "Q17250",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Puerto Rico",
+   "aliases": [],
+   "year": 2002,
+   "src": "Q1457040",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Pandemic",
+   "aliases": [],
+   "year": 2008,
+   "src": "Q531592",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Twister",
+   "aliases": [],
+   "year": 1966,
+   "src": "Q611991",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "7 Wonders",
+   "aliases": [],
+   "year": 2010,
+   "src": "Q17276",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Codenames",
+   "aliases": [],
+   "year": 2015,
+   "src": "Q25203543",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Quoridor",
+   "aliases": [
+    "Koridor"
+   ],
+   "year": 1997,
+   "src": "Q959189",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Abalone",
+   "aliases": [],
+   "year": 1987,
+   "src": "Q17247",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Power Grid",
+   "aliases": [],
+   "year": 2004,
+   "src": "Q1474394",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Agricola",
+   "aliases": [],
+   "year": 2007,
+   "src": "Q396644",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Quarto",
+   "aliases": [],
+   "year": 1991,
+   "src": "Q527125",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Blokus",
+   "aliases": [],
+   "year": 2000,
+   "src": "Q540081",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Tantrix",
+   "aliases": [],
+   "year": 1991,
+   "src": "Q1073027",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Splendor",
+   "aliases": [],
+   "year": 2014,
+   "src": "Q20037103",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Arkham Horror (1st Edition)",
+   "aliases": [
+    "Arkham Horror"
+   ],
+   "year": 1987,
+   "src": "Q597760",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Blood Bowl",
+   "aliases": [],
+   "year": 1986,
+   "src": "Q1700560",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "A Game of Thrones",
+   "aliases": [],
+   "year": 2003,
+   "src": "Q1755280",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Axis & Allies",
+   "aliases": [],
+   "year": 1981,
+   "src": "Q792553",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Terraforming Mars",
+   "aliases": [],
+   "year": 2016,
+   "src": "Q36718832",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "The Game of Life",
+   "aliases": [],
+   "year": 1960,
+   "src": "Q1319521",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Pentago",
+   "aliases": [],
+   "year": 2005,
+   "src": "Q1637395",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Twilight Struggle",
+   "aliases": [],
+   "year": 2005,
+   "src": "Q2697993",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Wingspan",
+   "aliases": [],
+   "year": 2019,
+   "src": "Q65784798",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Caylus",
+   "aliases": [],
+   "year": 2005,
+   "src": "Q932940",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Scotland Yard",
+   "aliases": [],
+   "year": 1983,
+   "src": "Q670945",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "El Grande",
+   "aliases": [],
+   "year": 1995,
+   "src": "Q1324206",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "Stone Age",
+   "aliases": [],
+   "year": 2008,
+   "src": "Q1518661",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "Subbuteo",
+   "aliases": [],
+   "year": 1946,
+   "src": "Q1710069",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "Thurn and Taxis",
+   "aliases": [],
+   "year": 2006,
+   "src": "Q1852249",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "Alhambra",
+   "aliases": [],
+   "year": 2003,
+   "src": "Q1934596",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "Guess Who?",
+   "aliases": [],
+   "year": 1979,
+   "src": "Q2610927",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "HeroQuest",
+   "aliases": [],
+   "year": 1989,
+   "src": "Q1464572",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Small World",
+   "aliases": [],
+   "year": 2009,
+   "src": "Q1571026",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Talisman",
+   "aliases": [],
+   "year": 1983,
+   "src": "Q2140139",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Scythe",
+   "aliases": [],
+   "year": 2016,
+   "src": "Q36719002",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Mordheim",
+   "aliases": [],
+   "year": 1999,
+   "src": "Q591813",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Okey",
+   "aliases": [],
+   "year": null,
+   "src": "Q903415",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Kingdom Builder",
+   "aliases": [],
+   "year": 2011,
+   "src": "Q1742108",
+   "sl": 11,
+   "approx": false
+  },
+  {
+   "label": "Zooloretto",
+   "aliases": [],
+   "year": 2007,
+   "src": "Q220282",
+   "sl": 11,
+   "approx": false
+  },
+  {
+   "label": "Dobble",
+   "aliases": [],
+   "year": 2009,
+   "src": "Q3033270",
+   "sl": 11,
+   "approx": false
+  },
+  {
+   "label": "Through the Ages: A Story of Civilization",
+   "aliases": [],
+   "year": 2006,
+   "src": "Q587364",
+   "sl": 11,
+   "approx": false
+  },
+  {
+   "label": "Descent: Journeys in the Dark",
+   "aliases": [],
+   "year": 2005,
+   "src": "Q1200534",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Takenoko",
+   "aliases": [],
+   "year": 2011,
+   "src": "Q15850035",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Terra Mystica",
+   "aliases": [],
+   "year": 2012,
+   "src": "Q17147000",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Tikal",
+   "aliases": [],
+   "year": 1999,
+   "src": "Q1770670",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Space Hulk",
+   "aliases": [],
+   "year": 1989,
+   "src": "Q2004095",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Gloomhaven",
+   "aliases": [],
+   "year": 2017,
+   "src": "Q36816341",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Memoir '44",
+   "aliases": [],
+   "year": 2004,
+   "src": "Q753747",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Camel Up",
+   "aliases": [],
+   "year": 2014,
+   "src": "Q17622491",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Civilization",
+   "aliases": [],
+   "year": 1980,
+   "src": "Q1094512",
+   "sl": 9,
+   "approx": false
+  },
+  {
+   "label": "Tigris and Euphrates",
+   "aliases": [],
+   "year": 1997,
+   "src": "Q1374184",
+   "sl": 9,
+   "approx": false
+  },
+  {
+   "label": "Machi Koro",
+   "aliases": [],
+   "year": 2012,
+   "src": "Q21190028",
+   "sl": 9,
+   "approx": false
+  },
+  {
+   "label": "Acquire",
+   "aliases": [],
+   "year": 1964,
+   "src": "Q342547",
+   "sl": 9,
+   "approx": false
+  },
+  {
+   "label": "Pictionary",
+   "aliases": [],
+   "year": 1985,
+   "src": "Q565449",
+   "sl": 9,
+   "approx": false
+  },
+  {
+   "label": "Taboo",
+   "aliases": [],
+   "year": 1989,
+   "src": "Q735544",
+   "sl": 9,
+   "approx": false
+  },
+  {
+   "label": "King of Tokyo",
+   "aliases": [],
+   "year": 2011,
+   "src": "Q15264238",
+   "sl": 8,
+   "approx": false
+  },
+  {
+   "label": "İstanbul",
+   "aliases": [
+    "Istanbul"
+   ],
+   "year": 2014,
+   "src": "Q18352396",
+   "sl": 8,
+   "approx": false
+  },
+  {
+   "label": "The Castles of Burgundy",
+   "aliases": [],
+   "year": 2011,
+   "src": "Q18393382",
+   "sl": 8,
+   "approx": false
+  },
+  {
+   "label": "Colt Express",
+   "aliases": [],
+   "year": 2014,
+   "src": "Q21554876",
+   "sl": 8,
+   "approx": false
+  },
+  {
+   "label": "Unlock!",
+   "aliases": [],
+   "year": 2017,
+   "src": "Q30753708",
+   "sl": 8,
+   "approx": false
+  },
+  {
+   "label": "Twilight Imperium",
+   "aliases": [],
+   "year": 1997,
+   "src": "Q3542535",
+   "sl": 8,
+   "approx": false
+  },
+  {
+   "label": "Android: Netrunner",
+   "aliases": [],
+   "year": 2012,
+   "src": "Q4759447",
+   "sl": 8,
+   "approx": false
+  },
+  {
+   "label": "Dune: Imperium",
+   "aliases": [],
+   "year": 2020,
+   "src": "Q107083119",
+   "sl": 7,
+   "approx": false
+  },
+  {
+   "label": "Coloretto",
+   "aliases": [],
+   "year": 2003,
+   "src": "Q1111617",
+   "sl": 7,
+   "approx": false
+  },
+  {
+   "label": "The Landlord's Game",
+   "aliases": [],
+   "year": 1904,
+   "src": "Q1550933",
+   "sl": 7,
+   "approx": false
+  },
+  {
+   "label": "Galaxy Trucker",
+   "aliases": [],
+   "year": 2007,
+   "src": "Q179649",
+   "sl": 7,
+   "approx": false
+  },
+  {
+   "label": "Looping Louie",
+   "aliases": [
+    "Loopin' Louie"
+   ],
+   "year": 1992,
+   "src": "Q1869731",
+   "sl": 7,
+   "approx": false
+  },
+  {
+   "label": "Scattergories",
+   "aliases": [],
+   "year": 1988,
+   "src": "Q2269267",
+   "sl": 7,
+   "approx": false
+  },
+  {
+   "label": "Mangala",
+   "aliases": [],
+   "year": null,
+   "src": "Q4817622",
+   "sl": 7,
+   "approx": false
+  },
+  {
+   "label": "The Mind",
+   "aliases": [],
+   "year": 2018,
+   "src": "Q53726996",
+   "sl": 7,
+   "approx": false
+  }
+ ]
+}

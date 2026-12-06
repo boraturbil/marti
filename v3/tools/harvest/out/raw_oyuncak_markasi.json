@@ -1,0 +1,339 @@
+{
+ "pool": "oyuncak_markasi",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Lego",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q170484",
+   "sl": 71
+  },
+  {
+   "label": "Hello Kitty",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q191794",
+   "sl": 61
+  },
+  {
+   "label": "Labubu",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q131324035",
+   "sl": 58
+  },
+  {
+   "label": "Digimon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q193884",
+   "sl": 54
+  },
+  {
+   "label": "Mattel",
+   "aliases": [],
+   "year": 1945,
+   "approx": false,
+   "src": "Q596139",
+   "sl": 48
+  },
+  {
+   "label": "Hasbro",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q501476",
+   "sl": 43
+  },
+  {
+   "label": "Digimon Adventure",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q689114",
+   "sl": 40
+  },
+  {
+   "label": "My Little Pony",
+   "aliases": [
+    "Seri",
+    "MLP"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q1071312",
+   "sl": 33
+  },
+  {
+   "label": "Furby",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q932209",
+   "sl": 31
+  },
+  {
+   "label": "Monster High",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q36120",
+   "sl": 31
+  },
+  {
+   "label": "Sanrio",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q1136885",
+   "sl": 31
+  },
+  {
+   "label": "Hot Wheels",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q585537",
+   "sl": 31
+  },
+  {
+   "label": "He-Man",
+   "aliases": [
+    "Kâinatın Hâkimleri"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q519710",
+   "sl": 27
+  },
+  {
+   "label": "Transformers: Prime",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q676310",
+   "sl": 27
+  },
+  {
+   "label": "My Little Pony: Equestria Girls - Rainbow Rocks",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q15728879",
+   "sl": 26
+  },
+  {
+   "label": "Digimon Adventure 02",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q715731",
+   "sl": 25
+  },
+  {
+   "label": "Digimon Tamers",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q696346",
+   "sl": 25
+  },
+  {
+   "label": "Mr. Potato Head",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q549344",
+   "sl": 24
+  },
+  {
+   "label": "Matchbox",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q1050690",
+   "sl": 23
+  },
+  {
+   "label": "Digimon Frontier",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q311940",
+   "sl": 23
+  },
+  {
+   "label": "Transformers Animated",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1140254",
+   "sl": 21
+  },
+  {
+   "label": "Digimon Fusion",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q275676",
+   "sl": 21
+  },
+  {
+   "label": "Coleco",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "Q954124",
+   "sl": 21
+  },
+  {
+   "label": "Duel Masters",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q912997",
+   "sl": 19
+  },
+  {
+   "label": "Parkers Brothers",
+   "aliases": [
+    "Parker Brothers"
+   ],
+   "year": 1883,
+   "approx": false,
+   "src": "Q1501379",
+   "sl": 19
+  },
+  {
+   "label": "Digimon Data Squad",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q666569",
+   "sl": 18
+  },
+  {
+   "label": "Digimon Adventure tri.",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q18628934",
+   "sl": 18
+  },
+  {
+   "label": "Allspark",
+   "aliases": [
+    "Hasbro Studios"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q3783594",
+   "sl": 17
+  },
+  {
+   "label": "Digimon Evren: Üretici Canavarlar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q24862800",
+   "sl": 16
+  },
+  {
+   "label": "Transformers: Cyberverse",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q42849603",
+   "sl": 16
+  },
+  {
+   "label": "Çilek Kız",
+   "aliases": [
+    "Strawberry Shortcake"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q990035",
+   "sl": 16
+  },
+  {
+   "label": "Bburago",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q812785",
+   "sl": 15
+  },
+  {
+   "label": "Mothercare",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "Q136738",
+   "sl": 14
+  },
+  {
+   "label": "Jumbo S.A.",
+   "aliases": [
+    "Jumbo"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q3562323",
+   "sl": 12
+  },
+  {
+   "label": "Pres döküm oyuncak",
+   "aliases": [
+    "die-cast toy"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q852166",
+   "sl": 12
+  },
+  {
+   "label": "AKOM",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q2819232",
+   "sl": 10
+  },
+  {
+   "label": "Mark Tilden",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2750333",
+   "sl": 9
+  },
+  {
+   "label": "Journey to Fearless",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4808051",
+   "sl": 7
+  },
+  {
+   "label": "Chicco",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q27897515",
+   "sl": 6
+  }
+ ]
+}

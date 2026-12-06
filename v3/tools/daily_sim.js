@@ -240,7 +240,7 @@ function runRealDataReport() {
   var V3 = path.join(__dirname, '..');
   globalThis.PUSULLA_QUESTIONS = [];
   globalThis.PUSULLA_POOLS = {};
-  ['q_demo.js', 'q_demo2.js'].forEach(function (f) {
+  ['q_demo.js', 'q_demo2.js', 'q_new100.js'].forEach(function (f) {
     var fp = path.join(V3, 'data', f);
     if (fs.existsSync(fp)) {
       delete require.cache[require.resolve(fp)];

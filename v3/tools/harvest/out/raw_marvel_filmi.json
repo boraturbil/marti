@@ -1,0 +1,399 @@
+{
+ "pool": "marvel_filmi",
+ "mode": "k",
+ "expect": 38,
+ "yearKind": "vizyon",
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Iron Man",
+   "aliases": [
+    "Demir Adam"
+   ],
+   "year": 2008,
+   "src": "Q192724",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "İnanılmaz Hulk",
+   "aliases": [
+    "The Incredible Hulk"
+   ],
+   "year": 2008,
+   "src": "Q466611",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Iron Man 2",
+   "aliases": [
+    "Demir Adam 2"
+   ],
+   "year": 2010,
+   "src": "Q205028",
+   "sl": 68,
+   "approx": false
+  },
+  {
+   "label": "Thor",
+   "aliases": [],
+   "year": 2011,
+   "src": "Q217020",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "İlk Yenilmez: Kaptan Amerika",
+   "aliases": [
+    "Captain America: The First Avenger",
+    "Kaptan Amerika: İlk Yenilmez"
+   ],
+   "year": 2011,
+   "src": "Q275120",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Yenilmezler",
+   "aliases": [
+    "Avengers",
+    "The Avengers"
+   ],
+   "year": 2012,
+   "src": "Q182218",
+   "sl": 85,
+   "approx": false
+  },
+  {
+   "label": "Iron Man 3",
+   "aliases": [
+    "Demir Adam 3"
+   ],
+   "year": 2013,
+   "src": "Q209538",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Thor: Karanlık Dünya",
+   "aliases": [
+    "Thor: The Dark World"
+   ],
+   "year": 2013,
+   "src": "Q1201853",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Kaptan Amerika: Kış Askeri",
+   "aliases": [
+    "Captain America: The Winter Soldier"
+   ],
+   "year": 2014,
+   "src": "Q1765358",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "Galaksinin Koruyucuları",
+   "aliases": [
+    "Guardians of the Galaxy"
+   ],
+   "year": 2014,
+   "src": "Q5887360",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Yenilmezler: Ultron Çağı",
+   "aliases": [
+    "Avengers: Age of Ultron",
+    "Ultron Çağı"
+   ],
+   "year": 2015,
+   "src": "Q14171368",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Ant-Man",
+   "aliases": [
+    "Karınca Adam"
+   ],
+   "year": 2015,
+   "src": "Q5901134",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "Kaptan Amerika: Kahramanların Savaşı",
+   "aliases": [
+    "Captain America: Civil War",
+    "Civil War"
+   ],
+   "year": 2016,
+   "src": "Q18407657",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "Doktor Strange",
+   "aliases": [
+    "Doctor Strange"
+   ],
+   "year": 2016,
+   "src": "Q18406872",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "Galaksinin Koruyucuları 2",
+   "aliases": [
+    "Guardians of the Galaxy Vol. 2"
+   ],
+   "year": 2017,
+   "src": "Q20001199",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Örümcek-Adam: Eve Dönüş",
+   "aliases": [
+    "Spider-Man: Homecoming"
+   ],
+   "year": 2017,
+   "src": "Q23010088",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Thor: Ragnarok",
+   "aliases": [],
+   "year": 2017,
+   "src": "Q22665878",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Black Panther",
+   "aliases": [
+    "Kara Panter"
+   ],
+   "year": 2018,
+   "src": "Q23780734",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Avengers: Sonsuzluk Savaşı",
+   "aliases": [
+    "Yenilmezler: Sonsuzluk Savaşı",
+    "Avengers: Infinity War",
+    "Infinity War"
+   ],
+   "year": 2018,
+   "src": "Q23780914",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Ant-Man ve Wasp",
+   "aliases": [
+    "Ant-Man and the Wasp"
+   ],
+   "year": 2018,
+   "src": "Q22957393",
+   "sl": 58,
+   "approx": false
+  },
+  {
+   "label": "Captain Marvel",
+   "aliases": [
+    "Kaptan Marvel"
+   ],
+   "year": 2019,
+   "src": "Q23781129",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Avengers: Endgame",
+   "aliases": [
+    "Yenilmezler: Endgame",
+    "Endgame"
+   ],
+   "year": 2019,
+   "src": "Q23781155",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Örümcek-Adam: Evden Uzakta",
+   "aliases": [
+    "Spider-Man: Far From Home"
+   ],
+   "year": 2019,
+   "src": "Q27985819",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "Black Widow",
+   "aliases": [
+    "Kara Dul"
+   ],
+   "year": 2021,
+   "src": "Q23894626",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Shang-Chi ve On Halka Efsanesi",
+   "aliases": [
+    "Shang-Chi"
+   ],
+   "year": 2021,
+   "src": "Q65768589",
+   "sl": 50,
+   "approx": false
+  },
+  {
+   "label": "Eternals",
+   "aliases": [],
+   "year": 2021,
+   "src": "Q23894629",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Örümcek-Adam: Eve Dönüş Yok",
+   "aliases": [
+    "Spider-Man: No Way Home",
+    "No Way Home"
+   ],
+   "year": 2021,
+   "src": "Q68934496",
+   "sl": 65,
+   "approx": false
+  },
+  {
+   "label": "Doktor Strange: Çoklu Evren Çılgınlığında",
+   "aliases": [
+    "Doctor Strange in the Multiverse of Madness",
+    "Doktor Strange 2"
+   ],
+   "year": 2022,
+   "src": "Q64211112",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Thor: Aşk ve Gök Gürültüsü",
+   "aliases": [
+    "Thor: Love and Thunder"
+   ],
+   "year": 2022,
+   "src": "Q65768604",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Black Panther: Yaşasın Wakanda",
+   "aliases": [
+    "Black Panther: Wakanda Forever",
+    "Wakanda Forever"
+   ],
+   "year": 2022,
+   "src": "Q54860489",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Ant-Man ve Wasp: Quantumania",
+   "aliases": [
+    "Ant-Man and the Wasp: Quantumania",
+    "Quantumania"
+   ],
+   "year": 2023,
+   "src": "Q105359456",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Galaksinin Koruyucuları 3",
+   "aliases": [
+    "Guardians of the Galaxy Vol. 3"
+   ],
+   "year": 2023,
+   "src": "Q29226331",
+   "sl": 51,
+   "approx": false
+  },
+  {
+   "label": "The Marvels",
+   "aliases": [
+    "Marvels"
+   ],
+   "year": 2023,
+   "src": "Q89474225",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Deadpool & Wolverine",
+   "aliases": [
+    "Deadpool ve Wolverine",
+    "Deadpool 3"
+   ],
+   "year": 2024,
+   "src": "Q102180106",
+   "sl": 50,
+   "approx": false
+  },
+  {
+   "label": "Kaptan Amerika: Cesur Yeni Dünya",
+   "aliases": [
+    "Captain America: Brave New World"
+   ],
+   "year": 2025,
+   "src": "Q112322116",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Thunderbolts",
+   "aliases": [
+    "Thunderbolts*"
+   ],
+   "year": 2025,
+   "src": "Q112322474",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Fantastik Dörtlü: İlk Adımlar",
+   "aliases": [
+    "The Fantastic Four: First Steps",
+    "Fantastik Dörtlü"
+   ],
+   "year": 2025,
+   "src": "Q105105219",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Örümcek-Adam: Yepyeni Bir Gün",
+   "aliases": [
+    "Spider-Man: Brand New Day"
+   ],
+   "year": 2026,
+   "src": "Q113244935",
+   "sl": 53,
+   "approx": false
+  }
+ ]
+}

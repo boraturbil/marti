@@ -1,0 +1,2491 @@
+{
+ "pool": "dans",
+ "mode": "a",
+ "expect": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Bale",
+   "aliases": [
+    "bale",
+    "ballet",
+    "Ballet",
+    "balerin"
+   ],
+   "year": null,
+   "src": "Q41425",
+   "sl": 119,
+   "approx": false
+  },
+  {
+   "label": "Flamenko",
+   "aliases": [
+    "flamenko",
+    "flamenco",
+    "Flamenco"
+   ],
+   "year": null,
+   "src": "Q9764",
+   "sl": 112,
+   "approx": false
+  },
+  {
+   "label": "Tango",
+   "aliases": [
+    "tango"
+   ],
+   "year": null,
+   "src": "Q338450",
+   "sl": 91,
+   "approx": false
+  },
+  {
+   "label": "Vals",
+   "aliases": [
+    "waltz",
+    "Waltz"
+   ],
+   "year": null,
+   "src": "Q193434",
+   "sl": 82,
+   "approx": false
+  },
+  {
+   "label": "Breakdance",
+   "aliases": [
+    "breakdance",
+    "Breakdancing",
+    "Break dans"
+   ],
+   "year": null,
+   "src": "Q169737",
+   "sl": 73,
+   "approx": false
+  },
+  {
+   "label": "Capoeira",
+   "aliases": [
+    "capoeira",
+    "Capoera",
+    "Kapoeira",
+    "Kapoera",
+    "Kapuera",
+    "Kapueyra"
+   ],
+   "year": null,
+   "src": "Q159452",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Oryantal dans",
+   "aliases": [
+    "oryantal dans",
+    "belly dance",
+    "Belly dance",
+    "göbek dans",
+    "göbek dansı",
+    "oryantal"
+   ],
+   "year": null,
+   "src": "Q182863",
+   "sl": 68,
+   "approx": false
+  },
+  {
+   "label": "Polka",
+   "aliases": [
+    "polka"
+   ],
+   "year": null,
+   "src": "Q153071",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Haka dansı",
+   "aliases": [
+    "haka",
+    "Haka"
+   ],
+   "year": null,
+   "src": "Q3595586",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Bharatanatyam",
+   "aliases": [],
+   "year": null,
+   "src": "Q334156",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Polonez",
+   "aliases": [
+    "polonez",
+    "polonaise",
+    "Polonaise"
+   ],
+   "year": null,
+   "src": "Q203478",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Mazurka",
+   "aliases": [
+    "mazurka"
+   ],
+   "year": null,
+   "src": "Q151942",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Salsa",
+   "aliases": [
+    "salsa"
+   ],
+   "year": null,
+   "src": "Q189825",
+   "sl": 54,
+   "approx": false
+  },
+  {
+   "label": "Minuet",
+   "aliases": [
+    "minuet"
+   ],
+   "year": null,
+   "src": "Q205734",
+   "sl": 50,
+   "approx": false
+  },
+  {
+   "label": "Kankan",
+   "aliases": [
+    "can can",
+    "Can-can",
+    "kankan",
+    "kan kan"
+   ],
+   "year": null,
+   "src": "Q333009",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Pasodoble",
+   "aliases": [
+    "pasodoble"
+   ],
+   "year": null,
+   "src": "Q208341",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Foxtrot",
+   "aliases": [
+    "foxtrot"
+   ],
+   "year": null,
+   "src": "Q245418",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Kathakali",
+   "aliases": [],
+   "year": null,
+   "src": "Q839500",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Ça-Ça-Ça",
+   "aliases": [
+    "cha-cha-cha",
+    "Cha-cha-cha",
+    "Cha Cha Cha",
+    "Ça Ça",
+    "Cha cha"
+   ],
+   "year": null,
+   "src": "Q208370",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Aslan dansı",
+   "aliases": [
+    "lion dance",
+    "Lion dance"
+   ],
+   "year": null,
+   "src": "Q713866",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Csárdás",
+   "aliases": [
+    "csárdás",
+    "Çardaş",
+    "Csardas"
+   ],
+   "year": null,
+   "src": "Q725991",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Tap dansı",
+   "aliases": [
+    "tap dance",
+    "Tap dance"
+   ],
+   "year": null,
+   "src": "Q244475",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Tarantella",
+   "aliases": [
+    "tarantella"
+   ],
+   "year": null,
+   "src": "Q324617",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Twist",
+   "aliases": [
+    "twist"
+   ],
+   "year": null,
+   "src": "Q387916",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Modern dans",
+   "aliases": [
+    "modern dance",
+    "Modern dance"
+   ],
+   "year": null,
+   "src": "Q850130",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "Mambo",
+   "aliases": [
+    "mambo"
+   ],
+   "year": null,
+   "src": "Q333002",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Gavot",
+   "aliases": [
+    "gavotte",
+    "Gavotte",
+    "gavot"
+   ],
+   "year": null,
+   "src": "Q215742",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Kathak",
+   "aliases": [],
+   "year": null,
+   "src": "Q949256",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Jive",
+   "aliases": [
+    "jive"
+   ],
+   "year": null,
+   "src": "Q17237",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Zarabanda",
+   "aliases": [
+    "sarabande",
+    "Sarabande",
+    "zarabanda"
+   ],
+   "year": null,
+   "src": "Q208593",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Odissi",
+   "aliases": [],
+   "year": null,
+   "src": "Q2014687",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Allemande",
+   "aliases": [
+    "allemande"
+   ],
+   "year": null,
+   "src": "Q214305",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Calypso",
+   "aliases": [
+    "calypso",
+    "Calypso music"
+   ],
+   "year": null,
+   "src": "Q752785",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Hopak",
+   "aliases": [
+    "hopak",
+    "gopak"
+   ],
+   "year": null,
+   "src": "Q1139098",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Direk dansı",
+   "aliases": [
+    "pole dance",
+    "Pole dance"
+   ],
+   "year": null,
+   "src": "Q218998",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Kadril",
+   "aliases": [
+    "quadrille",
+    "Quadrille",
+    "kadril"
+   ],
+   "year": null,
+   "src": "Q394084",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Lambada",
+   "aliases": [
+    "lambada"
+   ],
+   "year": null,
+   "src": "Q533946",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Merengue",
+   "aliases": [
+    "merengue",
+    "Merengue music",
+    "Merenge"
+   ],
+   "year": null,
+   "src": "Q282131",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Ejderha dansı",
+   "aliases": [
+    "dragon dance",
+    "Dragon dance"
+   ],
+   "year": null,
+   "src": "Q636304",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Quickstep",
+   "aliases": [
+    "quickstep"
+   ],
+   "year": null,
+   "src": "Q663529",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Buz dansı",
+   "aliases": [
+    "buz dansı",
+    "ice dance",
+    "Ice dance"
+   ],
+   "year": null,
+   "src": "Q926191",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Rumba",
+   "aliases": [
+    "rhumba",
+    "Ballroom rumba"
+   ],
+   "year": null,
+   "src": "Q221438",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Sirtaki",
+   "aliases": [],
+   "year": null,
+   "src": "Q520894",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Lezginka",
+   "aliases": [
+    "lezginka",
+    "Şeyh Şamil",
+    "Lovzır"
+   ],
+   "year": null,
+   "src": "Q1142848",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Kuçipudi",
+   "aliases": [
+    "kuchipudi",
+    "Kuchipudi"
+   ],
+   "year": null,
+   "src": "Q1145471",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Pavane",
+   "aliases": [
+    "pavane"
+   ],
+   "year": null,
+   "src": "Q180853",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Kalinka",
+   "aliases": [],
+   "year": null,
+   "src": "Q382559",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Gigue",
+   "aliases": [
+    "gigue"
+   ],
+   "year": null,
+   "src": "Q567915",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Krakowiak",
+   "aliases": [
+    "krakowiak"
+   ],
+   "year": null,
+   "src": "Q648283",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Kumbiya",
+   "aliases": [
+    "kumbiya",
+    "cumbia",
+    "Cumbia"
+   ],
+   "year": null,
+   "src": "Q723418",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Kutiyattam",
+   "aliases": [
+    "Koodiyattam"
+   ],
+   "year": null,
+   "src": "Q1641463",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Passacaglia",
+   "aliases": [
+    "passacaglia"
+   ],
+   "year": null,
+   "src": "Q752329",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Mohiniyattam",
+   "aliases": [],
+   "year": null,
+   "src": "Q940868",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Chhau dansı",
+   "aliases": [
+    "Chhau dance",
+    "Chhau"
+   ],
+   "year": null,
+   "src": "Q1071518",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Chacona",
+   "aliases": [
+    "chaconne",
+    "Chaconne",
+    "chacona"
+   ],
+   "year": null,
+   "src": "Q841238",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Bourrée",
+   "aliases": [
+    "bourrée"
+   ],
+   "year": null,
+   "src": "Q866816",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Charleston",
+   "aliases": [],
+   "year": null,
+   "src": "Q1066703",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Bolero",
+   "aliases": [
+    "bolero"
+   ],
+   "year": null,
+   "src": "Q489913",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Manipuri dansı",
+   "aliases": [
+    "Manipuri dance"
+   ],
+   "year": null,
+   "src": "Q511116",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Courante",
+   "aliases": [
+    "courante"
+   ],
+   "year": null,
+   "src": "Q664056",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Viyana Valsi",
+   "aliases": [
+    "Viennese waltz"
+   ],
+   "year": null,
+   "src": "Q878948",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Fandango",
+   "aliases": [
+    "fandango"
+   ],
+   "year": null,
+   "src": "Q1130969",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Lindy Hop",
+   "aliases": [
+    "lindy hop"
+   ],
+   "year": null,
+   "src": "Q1134329",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Dabke",
+   "aliases": [
+    "dabke"
+   ],
+   "year": null,
+   "src": "Q1156570",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Çağdaş dans",
+   "aliases": [
+    "contemporary dance",
+    "Contemporary dance"
+   ],
+   "year": null,
+   "src": "Q186035",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Jota",
+   "aliases": [
+    "jota"
+   ],
+   "year": null,
+   "src": "Q252626",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Caz Dansı",
+   "aliases": [
+    "jazz dance",
+    "Jazz dance",
+    "Caz dansı"
+   ],
+   "year": null,
+   "src": "Q936055",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Kolo dansı",
+   "aliases": [
+    "kolo",
+    "Kolo"
+   ],
+   "year": null,
+   "src": "Q1076115",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "İrlanda Dansı",
+   "aliases": [
+    "Irish dance"
+   ],
+   "year": null,
+   "src": "Q1146185",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Swing",
+   "aliases": [
+    "swing"
+   ],
+   "year": null,
+   "src": "Q123704",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Sardana",
+   "aliases": [
+    "sardana"
+   ],
+   "year": null,
+   "src": "Q1413570",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Galliard",
+   "aliases": [
+    "galliard"
+   ],
+   "year": null,
+   "src": "Q288824",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Morna",
+   "aliases": [
+    "morna"
+   ],
+   "year": null,
+   "src": "Q502535",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Hula dansı",
+   "aliases": [
+    "hula",
+    "Hula"
+   ],
+   "year": null,
+   "src": "Q866636",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Butō",
+   "aliases": [
+    "buto",
+    "Butoh"
+   ],
+   "year": null,
+   "src": "Q1018001",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Güneş Dansı",
+   "aliases": [
+    "sun dance",
+    "Sun Dance"
+   ],
+   "year": null,
+   "src": "Q263937",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Jumpstyle",
+   "aliases": [
+    "jumpstyle"
+   ],
+   "year": null,
+   "src": "Q389631",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Pas de deux",
+   "aliases": [
+    "pas de deux"
+   ],
+   "year": null,
+   "src": "Q909781",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Jig",
+   "aliases": [
+    "jig"
+   ],
+   "year": null,
+   "src": "Q1079270",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Cham dance",
+   "aliases": [],
+   "year": null,
+   "src": "Q138567",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Umhlanga",
+   "aliases": [],
+   "year": null,
+   "src": "Q2382828",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Călușari",
+   "aliases": [
+    "Căluşari"
+   ],
+   "year": null,
+   "src": "Q369261",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Habanera",
+   "aliases": [
+    "habanera"
+   ],
+   "year": null,
+   "src": "Q835562",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Milonga",
+   "aliases": [
+    "milonga"
+   ],
+   "year": null,
+   "src": "Q942955",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Dangdut",
+   "aliases": [
+    "dangdut"
+   ],
+   "year": null,
+   "src": "Q1159539",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Farandole",
+   "aliases": [
+    "farandole"
+   ],
+   "year": null,
+   "src": "Q1396228",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Yakshagana",
+   "aliases": [],
+   "year": null,
+   "src": "Q1584013",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Ländler",
+   "aliases": [],
+   "year": null,
+   "src": "Q166705",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Tandava",
+   "aliases": [],
+   "year": null,
+   "src": "Q2093280",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Ganggangsullae",
+   "aliases": [],
+   "year": null,
+   "src": "Q499177",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Hora",
+   "aliases": [
+    "hora",
+    "Horo"
+   ],
+   "year": null,
+   "src": "Q653485",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Oberek",
+   "aliases": [],
+   "year": null,
+   "src": "Q921932",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Bachata",
+   "aliases": [
+    "bachata"
+   ],
+   "year": null,
+   "src": "Q12414569",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Kagura",
+   "aliases": [
+    "kagura"
+   ],
+   "year": null,
+   "src": "Q1348260",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Diablada",
+   "aliases": [],
+   "year": null,
+   "src": "Q17080921",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Melbourne shuffle",
+   "aliases": [],
+   "year": null,
+   "src": "Q203827",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Passepied",
+   "aliases": [
+    "passepied"
+   ],
+   "year": null,
+   "src": "Q902965",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Jitterbug",
+   "aliases": [
+    "jitterbug"
+   ],
+   "year": null,
+   "src": "Q950354",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Candombe",
+   "aliases": [
+    "candombe"
+   ],
+   "year": null,
+   "src": "Q1033073",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Frevo",
+   "aliases": [
+    "frevo"
+   ],
+   "year": null,
+   "src": "Q1455932",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Limbo",
+   "aliases": [],
+   "year": null,
+   "src": "Q1756379",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Morris dansı",
+   "aliases": [
+    "Morris dance"
+   ],
+   "year": null,
+   "src": "Q1900271",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Contra dance",
+   "aliases": [
+    "contra dance"
+   ],
+   "year": null,
+   "src": "Q747339",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Garba",
+   "aliases": [
+    "garba"
+   ],
+   "year": null,
+   "src": "Q882985",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Line dance",
+   "aliases": [
+    "line dance"
+   ],
+   "year": null,
+   "src": "Q912389",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Popping",
+   "aliases": [
+    "popping"
+   ],
+   "year": null,
+   "src": "Q937440",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Volador dansı",
+   "aliases": [
+    "Danza de los Voladores",
+    "Volador oyunu"
+   ],
+   "year": null,
+   "src": "Q1165268",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Chicken Dance",
+   "aliases": [],
+   "year": null,
+   "src": "Q1344584",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Hip hop dance",
+   "aliases": [
+    "Hip-hop dance",
+    "hip hop dance"
+   ],
+   "year": null,
+   "src": "Q2071053",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Klasik bale",
+   "aliases": [
+    "classical ballet",
+    "Classical ballet"
+   ],
+   "year": null,
+   "src": "Q2342373",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Saman",
+   "aliases": [
+    "saman"
+   ],
+   "year": null,
+   "src": "Q2367252",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Tektonik",
+   "aliases": [
+    "tecktonik",
+    "Tecktonik"
+   ],
+   "year": null,
+   "src": "Q754504",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Giddhā",
+   "aliases": [
+    "giddha",
+    "Giddha",
+    "giddhā"
+   ],
+   "year": null,
+   "src": "Q985135",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Vogue",
+   "aliases": [
+    "vogue"
+   ],
+   "year": null,
+   "src": "Q1112128",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Square dance",
+   "aliases": [
+    "square dance"
+   ],
+   "year": null,
+   "src": "Q1156994",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Legong",
+   "aliases": [
+    "legong"
+   ],
+   "year": null,
+   "src": "Q1209720",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Bhangra",
+   "aliases": [
+    "bhangra"
+   ],
+   "year": null,
+   "src": "Q13479601",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Cotillion",
+   "aliases": [
+    "cotillion",
+    "Kotiyon"
+   ],
+   "year": null,
+   "src": "Q2998594",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Küba rumbası",
+   "aliases": [
+    "rumba",
+    "Cuban rumba"
+   ],
+   "year": null,
+   "src": "Q388475",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Koçari",
+   "aliases": [
+    "Kochari"
+   ],
+   "year": null,
+   "src": "Q4236634",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Kalbelia",
+   "aliases": [],
+   "year": null,
+   "src": "Q6351763",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Chamamé",
+   "aliases": [
+    "chamamé"
+   ],
+   "year": null,
+   "src": "Q1060475",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Samba",
+   "aliases": [
+    "samba"
+   ],
+   "year": null,
+   "src": "Q1340043",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Western swing",
+   "aliases": [],
+   "year": null,
+   "src": "Q1730388",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Kozachok",
+   "aliases": [
+    "kozachok"
+   ],
+   "year": null,
+   "src": "Q1734834",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Kecak",
+   "aliases": [
+    "kecak"
+   ],
+   "year": null,
+   "src": "Q1737691",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Soukous",
+   "aliases": [
+    "soukous"
+   ],
+   "year": null,
+   "src": "Q1752683",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Kujawiak",
+   "aliases": [
+    "kujawiak"
+   ],
+   "year": null,
+   "src": "Q2360319",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Maloya",
+   "aliases": [
+    "maloya"
+   ],
+   "year": null,
+   "src": "Q496929",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Mbalax",
+   "aliases": [
+    "mbalax"
+   ],
+   "year": null,
+   "src": "Q556959",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Azeri halk oyunları",
+   "aliases": [
+    "Azeri Halk Oyunları",
+    "Azerbaijani folk dance",
+    "Azerbaijani dances"
+   ],
+   "year": null,
+   "src": "Q724234",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Lakalaka",
+   "aliases": [
+    "lakalaka"
+   ],
+   "year": null,
+   "src": "Q794338",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Branle",
+   "aliases": [
+    "branle"
+   ],
+   "year": null,
+   "src": "Q898742",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Khon",
+   "aliases": [],
+   "year": null,
+   "src": "Q915953",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Cakewalk",
+   "aliases": [
+    "cakewalk",
+    "kekvolk",
+    "keykvolk"
+   ],
+   "year": null,
+   "src": "Q1026113",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Para Para",
+   "aliases": [],
+   "year": null,
+   "src": "Q1331500",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Mudiyett",
+   "aliases": [
+    "Mudiyettu"
+   ],
+   "year": null,
+   "src": "Q1479611",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Hornpipe",
+   "aliases": [
+    "hornpipe"
+   ],
+   "year": null,
+   "src": "Q1547484",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Gatka",
+   "aliases": [],
+   "year": null,
+   "src": "Q2347452",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Rigaudon",
+   "aliases": [
+    "rigaudon"
+   ],
+   "year": null,
+   "src": "Q383845",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Lhamo",
+   "aliases": [
+    "lhamo"
+   ],
+   "year": null,
+   "src": "Q615455",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Locking",
+   "aliases": [],
+   "year": null,
+   "src": "Q661609",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Talchum",
+   "aliases": [
+    "talchum"
+   ],
+   "year": null,
+   "src": "Q905351",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Rueda de Casino",
+   "aliases": [
+    "Casino Rueda",
+    "Salsa Rueda"
+   ],
+   "year": null,
+   "src": "Q1503394",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Mak yong",
+   "aliases": [
+    "mak yong"
+   ],
+   "year": null,
+   "src": "Q1901441",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Verbunkos",
+   "aliases": [
+    "verbunkos"
+   ],
+   "year": null,
+   "src": "Q220535",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Bihu dance",
+   "aliases": [],
+   "year": null,
+   "src": "Q3351768",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Ardah",
+   "aliases": [],
+   "year": null,
+   "src": "Q3447507",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Zaouli",
+   "aliases": [],
+   "year": null,
+   "src": "Q3574796",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Dandiya raas",
+   "aliases": [
+    "Dandiya Raas",
+    "dandiya raas"
+   ],
+   "year": null,
+   "src": "Q3629880",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Cheoyongmu",
+   "aliases": [],
+   "year": null,
+   "src": "Q498220",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Rock and Roll dansı",
+   "aliases": [
+    "acrobatic rock'n'roll",
+    "Rock and Roll"
+   ],
+   "year": null,
+   "src": "Q556496",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Siciliana",
+   "aliases": [
+    "siciliana"
+   ],
+   "year": null,
+   "src": "Q637696",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Adumu",
+   "aliases": [
+    "adumu"
+   ],
+   "year": null,
+   "src": "Q64144927",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Boogie-Woogie",
+   "aliases": [
+    "Boogie-woogie",
+    "boogie-woogie"
+   ],
+   "year": null,
+   "src": "Q892964",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Ceilidh",
+   "aliases": [
+    "céilidh",
+    "Cèilidh"
+   ],
+   "year": null,
+   "src": "Q1150334",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Kuduro",
+   "aliases": [
+    "kuduro"
+   ],
+   "year": null,
+   "src": "Q1191544",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Tinikling",
+   "aliases": [],
+   "year": null,
+   "src": "Q1552228",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Sega",
+   "aliases": [
+    "sega"
+   ],
+   "year": null,
+   "src": "Q1781796",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Drametse Ngacham",
+   "aliases": [],
+   "year": null,
+   "src": "Q2177108",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Lavani",
+   "aliases": [
+    "lavani"
+   ],
+   "year": null,
+   "src": "Q2722134",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Gwoka",
+   "aliases": [
+    "gwo ka",
+    "Gwo ka"
+   ],
+   "year": null,
+   "src": "Q2915789",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Schottische",
+   "aliases": [
+    "schottische"
+   ],
+   "year": null,
+   "src": "Q329385",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Kılıç dansı",
+   "aliases": [
+    "Kılıçkalkan",
+    "sword dance",
+    "Sword dance"
+   ],
+   "year": null,
+   "src": "Q512245",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Krumping",
+   "aliases": [],
+   "year": null,
+   "src": "Q595772",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Chacarera",
+   "aliases": [
+    "chacarera"
+   ],
+   "year": null,
+   "src": "Q597493",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Saltarello",
+   "aliases": [
+    "saltarello"
+   ],
+   "year": null,
+   "src": "Q657047",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Tumba francesa",
+   "aliases": [
+    "tumba francesa"
+   ],
+   "year": null,
+   "src": "Q976802",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Humppa",
+   "aliases": [
+    "humppa"
+   ],
+   "year": null,
+   "src": "Q1051575",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Danzón",
+   "aliases": [
+    "danzón"
+   ],
+   "year": null,
+   "src": "Q1165358",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Montea",
+   "aliases": [
+    "montea",
+    "moutia",
+    "moutya"
+   ],
+   "year": null,
+   "src": "Q11693803",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Theyyam",
+   "aliases": [],
+   "year": null,
+   "src": "Q1639582",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Seguidilla",
+   "aliases": [
+    "seguidilla"
+   ],
+   "year": null,
+   "src": "Q1973457",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Pendet",
+   "aliases": [
+    "Pendet dance",
+    "pendet"
+   ],
+   "year": null,
+   "src": "Q3034630",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Arkan",
+   "aliases": [],
+   "year": null,
+   "src": "Q4791695",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Bhuta Kola",
+   "aliases": [
+    "Buta Kola"
+   ],
+   "year": null,
+   "src": "Q4902233",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Bambuco",
+   "aliases": [
+    "bambuco"
+   ],
+   "year": null,
+   "src": "Q527675",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Galop",
+   "aliases": [
+    "galop"
+   ],
+   "year": null,
+   "src": "Q698092",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Bali dansı",
+   "aliases": [
+    "Balinese dance"
+   ],
+   "year": null,
+   "src": "Q713965",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Corroboree",
+   "aliases": [
+    "corroboree"
+   ],
+   "year": null,
+   "src": "Q1135376",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Awa Dance Festival",
+   "aliases": [],
+   "year": null,
+   "src": "Q1185363",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Joropo",
+   "aliases": [
+    "joropo"
+   ],
+   "year": null,
+   "src": "Q1202208",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Écossaise",
+   "aliases": [
+    "écossaise"
+   ],
+   "year": null,
+   "src": "Q1202801",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Loure",
+   "aliases": [
+    "loure"
+   ],
+   "year": null,
+   "src": "Q1205331",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Furlana",
+   "aliases": [
+    "furlana"
+   ],
+   "year": null,
+   "src": "Q1475008",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Attan",
+   "aliases": [],
+   "year": null,
+   "src": "Q176076",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Kolomeyka",
+   "aliases": [
+    "Kolomyjka",
+    "Kolomyika",
+    "kolomeyka"
+   ],
+   "year": null,
+   "src": "Q2069651",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Tahtib",
+   "aliases": [
+    "tahtib"
+   ],
+   "year": null,
+   "src": "Q254093",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Sattriya",
+   "aliases": [],
+   "year": null,
+   "src": "Q2724537",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Konpa",
+   "aliases": [
+    "konpa",
+    "Compas"
+   ],
+   "year": null,
+   "src": "Q2726026",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Maculelê",
+   "aliases": [],
+   "year": null,
+   "src": "Q476719",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Wheelchair dancesport",
+   "aliases": [],
+   "year": null,
+   "src": "Q493742",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Ghoomar",
+   "aliases": [],
+   "year": null,
+   "src": "Q5556922",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Tropak",
+   "aliases": [
+    "Trepak",
+    "tropak"
+   ],
+   "year": null,
+   "src": "Q6524609",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Menora",
+   "aliases": [],
+   "year": null,
+   "src": "Q6817305",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Nijemo kolo",
+   "aliases": [
+    "nijemo kolo"
+   ],
+   "year": null,
+   "src": "Q7034534",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Cueca",
+   "aliases": [
+    "cueca"
+   ],
+   "year": null,
+   "src": "Q766240",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Balboa",
+   "aliases": [],
+   "year": null,
+   "src": "Q804690",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Sevillanas",
+   "aliases": [
+    "sevillanas"
+   ],
+   "year": null,
+   "src": "Q976634",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Arjantin Tangosu",
+   "aliases": [
+    "Argentine tango",
+    "Arjantin tangosu"
+   ],
+   "year": null,
+   "src": "Q25116",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Horovod",
+   "aliases": [
+    "khorovod",
+    "Khorovod"
+   ],
+   "year": null,
+   "src": "Q1076569",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Contact Improvisation",
+   "aliases": [
+    "Contact improvisation"
+   ],
+   "year": null,
+   "src": "Q1128456",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Chakkirako",
+   "aliases": [],
+   "year": null,
+   "src": "Q11318123",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Reel",
+   "aliases": [
+    "reel"
+   ],
+   "year": null,
+   "src": "Q118120",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Nihon buyō",
+   "aliases": [
+    "nihon-buyō",
+    "Nihon-buyō"
+   ],
+   "year": null,
+   "src": "Q1303389",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Estampida",
+   "aliases": [
+    "estampie",
+    "Estampie",
+    "estampida"
+   ],
+   "year": null,
+   "src": "Q1369726",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Moresca",
+   "aliases": [
+    "moresca"
+   ],
+   "year": null,
+   "src": "Q15362491",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Soleá",
+   "aliases": [
+    "soleá"
+   ],
+   "year": null,
+   "src": "Q1617757",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Haytarma",
+   "aliases": [
+    "kaytarma",
+    "Qaytarma"
+   ],
+   "year": null,
+   "src": "Q18225375",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Acro dance",
+   "aliases": [
+    "acro dance"
+   ],
+   "year": null,
+   "src": "Q2603192",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Köçek",
+   "aliases": [
+    "Čoček"
+   ],
+   "year": null,
+   "src": "Q2748579",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Kasap havası",
+   "aliases": [
+    "hasapiko",
+    "Hasapiko",
+    "Kasap halayı"
+   ],
+   "year": null,
+   "src": "Q303377",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Vasoorimala",
+   "aliases": [],
+   "year": null,
+   "src": "Q31700303",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Tari piring",
+   "aliases": [
+    "Tari Piring",
+    "Piring dance",
+    "tari piring"
+   ],
+   "year": null,
+   "src": "Q3869424",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "African dance",
+   "aliases": [],
+   "year": null,
+   "src": "Q387407",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Maxixe",
+   "aliases": [
+    "maxixe"
+   ],
+   "year": null,
+   "src": "Q430075",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Pungmul",
+   "aliases": [
+    "pungmul"
+   ],
+   "year": null,
+   "src": "Q497674",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Huaconada",
+   "aliases": [],
+   "year": null,
+   "src": "Q604820",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Dance in Ukraine",
+   "aliases": [
+    "Ukrainian dance",
+    "dance in Ukraine"
+   ],
+   "year": null,
+   "src": "Q7878536",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Basse danse",
+   "aliases": [
+    "basse danse"
+   ],
+   "year": null,
+   "src": "Q810479",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Slow fox",
+   "aliases": [
+    "slow fox"
+   ],
+   "year": null,
+   "src": "Q1187745",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Tanztheater",
+   "aliases": [],
+   "year": null,
+   "src": "Q1425858",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Topeng",
+   "aliases": [
+    "Topeng dance",
+    "Topeng dances",
+    "topeng"
+   ],
+   "year": null,
+   "src": "Q1528272",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Muiñeira",
+   "aliases": [
+    "muiñeira"
+   ],
+   "year": null,
+   "src": "Q1550501",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Jarabe Tapatío",
+   "aliases": [
+    "Mexican hat dance"
+   ],
+   "year": null,
+   "src": "Q1565438",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Jhumair dance",
+   "aliases": [
+    "Jhumair"
+   ],
+   "year": null,
+   "src": "Q15839077",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Kalamatianos",
+   "aliases": [
+    "kalamatianos"
+   ],
+   "year": null,
+   "src": "Q1721946",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "West Coast swing",
+   "aliases": [
+    "West Coast Swing"
+   ],
+   "year": null,
+   "src": "Q1738733",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Peacock dance",
+   "aliases": [],
+   "year": null,
+   "src": "Q18207270",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Pizzica",
+   "aliases": [
+    "pizzica"
+   ],
+   "year": null,
+   "src": "Q2036172",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Marinera",
+   "aliases": [
+    "marinera"
+   ],
+   "year": null,
+   "src": "Q222445",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Huayno",
+   "aliases": [
+    "huayno"
+   ],
+   "year": null,
+   "src": "Q2307786",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Zambra",
+   "aliases": [
+    "zambra"
+   ],
+   "year": null,
+   "src": "Q2572946",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Ballet blanc",
+   "aliases": [
+    "ballet blanc"
+   ],
+   "year": null,
+   "src": "Q2881215",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Erotik dans",
+   "aliases": [
+    "erotic dance",
+    "Erotic dance"
+   ],
+   "year": null,
+   "src": "Q3015661",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Lur dansları",
+   "aliases": [
+    "Lurish dances",
+    "Luri dances"
+   ],
+   "year": null,
+   "src": "Q30166378",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Zamba",
+   "aliases": [
+    "zamba"
+   ],
+   "year": null,
+   "src": "Q3106448",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Pachanga",
+   "aliases": [
+    "pachanga"
+   ],
+   "year": null,
+   "src": "Q367751",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Sufi whirling",
+   "aliases": [],
+   "year": null,
+   "src": "Q4120716",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Taskiwin",
+   "aliases": [],
+   "year": null,
+   "src": "Q48756613",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Danza de tijeras",
+   "aliases": [],
+   "year": null,
+   "src": "Q5221455",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Gaudiya Nritya",
+   "aliases": [],
+   "year": null,
+   "src": "Q5527615",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Malagueña",
+   "aliases": [
+    "malagueña",
+    "Malagueñas"
+   ],
+   "year": null,
+   "src": "Q574646",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Kopačka",
+   "aliases": [
+    "kopačka"
+   ],
+   "year": null,
+   "src": "Q6431029",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Pasillo",
+   "aliases": [
+    "pasillo"
+   ],
+   "year": null,
+   "src": "Q7142141",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Veeragase",
+   "aliases": [],
+   "year": null,
+   "src": "Q7918149",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Bergamask",
+   "aliases": [
+    "bergamask"
+   ],
+   "year": null,
+   "src": "Q819325",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Boogaloo",
+   "aliases": [
+    "boogaloo"
+   ],
+   "year": null,
+   "src": "Q892958",
+   "sl": 14,
+   "approx": false
+  }
+ ]
+}

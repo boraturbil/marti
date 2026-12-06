@@ -1,0 +1,828 @@
+{
+  "pool": "sinan_yapisi",
+  "mode": "a",
+  "expect": null,
+  "target": 200,
+  "source": [
+    "wikidata"
+  ],
+  "trimmed": 0,
+  "rows": [
+    {
+      "label": "Süleymaniye Camii",
+      "aliases": [
+        "Süleymaniye Cami",
+        "Süleymaniye Camisi",
+        "Süleymaniye Külliyesi",
+        "Süleymeniye camisi"
+      ],
+      "year": 1550,
+      "approx": false,
+      "src": "Q178643",
+      "sl": 69
+    },
+    {
+      "label": "Selimiye Camii",
+      "aliases": [],
+      "year": 1574,
+      "approx": false,
+      "src": "Q184534",
+      "sl": 67
+    },
+    {
+      "label": "Sokollu Mehmed Paşa Köprüsü",
+      "aliases": [
+        "Drina köprüsü"
+      ],
+      "year": 1577,
+      "approx": false,
+      "src": "Q210055",
+      "sl": 52
+    },
+    {
+      "label": "Şehzade Camii",
+      "aliases": [
+        "Şehzadebaşı Camii"
+      ],
+      "year": 1548,
+      "approx": false,
+      "src": "Q644677",
+      "sl": 43
+    },
+    {
+      "label": "Banyabaşı Camii",
+      "aliases": [
+        "Banya Başı Camii",
+        "Banyabaşı Camisi"
+      ],
+      "year": 1566,
+      "approx": false,
+      "src": "Q790052",
+      "sl": 34
+    },
+    {
+      "label": "Rüstem Paşa Camii",
+      "aliases": [
+        "Rüstem Paşa Camisi"
+      ],
+      "year": 1561,
+      "approx": false,
+      "src": "Q1137511",
+      "sl": 33
+    },
+    {
+      "label": "Sokollu Mehmed Paşa Camii",
+      "aliases": [],
+      "year": 1665,
+      "approx": false,
+      "src": "Q1572472",
+      "sl": 33
+    },
+    {
+      "label": "Gazi Hüsrev Bey Camii",
+      "aliases": [],
+      "year": 1531,
+      "approx": false,
+      "src": "Q1255835",
+      "sl": 32
+    },
+    {
+      "label": "Mihrimah Sultan Camii",
+      "aliases": [],
+      "year": 1562,
+      "approx": false,
+      "src": "Q1581190",
+      "sl": 31
+    },
+    {
+      "label": "Süleymaniye Camii",
+      "aliases": [],
+      "year": 1554,
+      "approx": false,
+      "src": "Q715273",
+      "sl": 28
+    },
+    {
+      "label": "Karagöz Bey Camii",
+      "aliases": [],
+      "year": 1557,
+      "approx": false,
+      "src": "Q1729060",
+      "sl": 25
+    },
+    {
+      "label": "Cuma Han Camii",
+      "aliases": [
+        "Han Camii"
+      ],
+      "year": 1564,
+      "approx": false,
+      "src": "Q2390721",
+      "sl": 25
+    },
+    {
+      "label": "Sinan Paşa Camii",
+      "aliases": [
+        "Sinan Paşa Camisi"
+      ],
+      "year": 1554,
+      "approx": false,
+      "src": "Q1572395",
+      "sl": 23
+    },
+    {
+      "label": "Mihrimah Sultan Camii",
+      "aliases": [
+        "İskele Camii"
+      ],
+      "year": 1548,
+      "approx": false,
+      "src": "Q2537376",
+      "sl": 22
+    },
+    {
+      "label": "Aksungur Camii",
+      "aliases": [
+        "Aksungur Cami"
+      ],
+      "year": 1347,
+      "approx": true,
+      "src": "Q622784",
+      "sl": 22
+    },
+    {
+      "label": "Kılıç Ali Paşa Camii",
+      "aliases": [],
+      "year": 1578,
+      "approx": false,
+      "src": "Q862848",
+      "sl": 21
+    },
+    {
+      "label": "Zal Mahmud Paşa Camii",
+      "aliases": [],
+      "year": 1590,
+      "approx": false,
+      "src": "Q1572457",
+      "sl": 20
+    },
+    {
+      "label": "Haseki Külliyesi",
+      "aliases": [],
+      "year": 1538,
+      "approx": false,
+      "src": "Q19363506",
+      "sl": 19
+    },
+    {
+      "label": "Osman Şah Camii, Tırhala",
+      "aliases": [
+        "Kurşun Camii"
+      ],
+      "year": 1570,
+      "approx": false,
+      "src": "Q15911667",
+      "sl": 18
+    },
+    {
+      "label": "Şemsi Paşa Camii",
+      "aliases": [
+        "Kuşkonmaz Camii"
+      ],
+      "year": 1581,
+      "approx": false,
+      "src": "Q1572431",
+      "sl": 17
+    },
+    {
+      "label": "Eski Valide Camii",
+      "aliases": [
+        "Atik Valide Camii",
+        "Atik Valide Külliyesi",
+        "Eski Valide Cami",
+        "Eski Valide Camisi",
+        "Toptaşı Camii",
+        "Valide-i Atik Camii"
+      ],
+      "year": 1586,
+      "approx": false,
+      "src": "Q2483550",
+      "sl": 16
+    },
+    {
+      "label": "Molla Çelebi Camii",
+      "aliases": [],
+      "year": 1584,
+      "approx": false,
+      "src": "Q2719788",
+      "sl": 16
+    },
+    {
+      "label": "Gazi Ahmet Paşa Camii",
+      "aliases": [],
+      "year": 1572,
+      "approx": false,
+      "src": "Q1572049",
+      "sl": 15
+    },
+    {
+      "label": "Defterdar Camii",
+      "aliases": [],
+      "year": 1542,
+      "approx": false,
+      "src": "Q2058733",
+      "sl": 15
+    },
+    {
+      "label": "Haseki Hamamı",
+      "aliases": [
+        "Ayasofya Hamamı",
+        "Haseki Sultan Hamamı",
+        "Hagia Sophia Hamam"
+      ],
+      "year": 1556,
+      "approx": false,
+      "src": "Q2712287",
+      "sl": 15
+    },
+    {
+      "label": "Kara Camii",
+      "aliases": [
+        "Kara Cami",
+        "Sveti Sadmoçilannitsi Kilisesi",
+        "Sveti Sedmochislenitsi Church",
+        "Sveti Sedmochislenitsi Kilisesi"
+      ],
+      "year": 1528,
+      "approx": true,
+      "src": "Q2989415",
+      "sl": 15
+    },
+    {
+      "label": "Hüsreviye Camii",
+      "aliases": [],
+      "year": 1547,
+      "approx": false,
+      "src": "Q4022689",
+      "sl": 15
+    },
+    {
+      "label": "Hadım Camisi",
+      "aliases": [],
+      "year": 1593,
+      "approx": false,
+      "src": "Q3324861",
+      "sl": 14
+    },
+    {
+      "label": "Hacı Ahmed Dukat Camii",
+      "aliases": [],
+      "year": 1574,
+      "approx": false,
+      "src": "Q3503439",
+      "sl": 13
+    },
+    {
+      "label": "Caferağa Medresesi",
+      "aliases": [
+        "Soğukkuyu Medresesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3301243",
+      "sl": 12
+    },
+    {
+      "label": "Dukaginzâde Mehmet Paşa Camii",
+      "aliases": [],
+      "year": 1566,
+      "approx": false,
+      "src": "Q4702150",
+      "sl": 12
+    },
+    {
+      "label": "Muradiye Camii",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1953480",
+      "sl": 11
+    },
+    {
+      "label": "Haydar Kadı Camii",
+      "aliases": [],
+      "year": 1561,
+      "approx": false,
+      "src": "Q3324863",
+      "sl": 11
+    },
+    {
+      "label": "Mustafa Paşa Köprüsü",
+      "aliases": [],
+      "year": 1529,
+      "approx": false,
+      "src": "Q3555796",
+      "sl": 11
+    },
+    {
+      "label": "Sokollu Mehmed Paşa Camii",
+      "aliases": [],
+      "year": 1569,
+      "approx": false,
+      "src": "Q38174028",
+      "sl": 11
+    },
+    {
+      "label": "Sokollu Mehmet Paşa Camii",
+      "aliases": [],
+      "year": 1577,
+      "approx": false,
+      "src": "Q6071846",
+      "sl": 11
+    },
+    {
+      "label": "Piyale Paşa Camii",
+      "aliases": [
+        "Tersane Camii",
+        "Piyalepaşa Camii"
+      ],
+      "year": 1573,
+      "approx": false,
+      "src": "Q7199786",
+      "sl": 11
+    },
+    {
+      "label": "Rüstem Paşa Kervansarayı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1647825",
+      "sl": 10
+    },
+    {
+      "label": "Pertev Paşa Camii",
+      "aliases": [
+        "Yeni Cuma Camii"
+      ],
+      "year": 1579,
+      "approx": false,
+      "src": "Q18209673",
+      "sl": 10
+    },
+    {
+      "label": "Behram Paşa Camii",
+      "aliases": [
+        "Behram Paşa Cami"
+      ],
+      "year": 1572,
+      "approx": false,
+      "src": "Q3675542",
+      "sl": 10
+    },
+    {
+      "label": "Hadım İbrahim Paşa Camii",
+      "aliases": [],
+      "year": 1551,
+      "approx": false,
+      "src": "Q5637873",
+      "sl": 9
+    },
+    {
+      "label": "Sokullu Mehmet Paşa Camii",
+      "aliases": [
+        "Köprübaşı Camii"
+      ],
+      "year": 1566,
+      "approx": false,
+      "src": "Q6049801",
+      "sl": 9
+    },
+    {
+      "label": "Şeyh Çelebi Camii",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q127788165",
+      "sl": 8
+    },
+    {
+      "label": "Yahya Bey Camii",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q127788305",
+      "sl": 8
+    },
+    {
+      "label": "Kanuni Köprüsü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16851611",
+      "sl": 8
+    },
+    {
+      "label": "Muradiye Camii",
+      "aliases": [],
+      "year": 1585,
+      "approx": false,
+      "src": "Q17011687",
+      "sl": 8
+    },
+    {
+      "label": "Rüstem Paşa Medresesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31193235",
+      "sl": 8
+    },
+    {
+      "label": "İskenderpaşa Camii",
+      "aliases": [
+        "İskender Paşa Camii",
+        "Kanlıca Camii"
+      ],
+      "year": 1559,
+      "approx": false,
+      "src": "Q6104328",
+      "sl": 8
+    },
+    {
+      "label": "Rüstem Paşa Kervansarayı",
+      "aliases": [
+        "Taş Han",
+        "Rüstem Paşa Bedesteni"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6580550",
+      "sl": 7
+    },
+    {
+      "label": "Dökmeciler Hamamı",
+      "aliases": [
+        "Sultan Süleyman Hamamı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q749094",
+      "sl": 7
+    },
+    {
+      "label": "Kefe Ulu Camii",
+      "aliases": [],
+      "year": 1520,
+      "approx": false,
+      "src": "Q12087058",
+      "sl": 6
+    },
+    {
+      "label": "Uzuncaova Kilisesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1742632",
+      "sl": 6
+    },
+    {
+      "label": "Kanuni Sultan Süleyman Köprüsü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q991909",
+      "sl": 6
+    },
+    {
+      "label": "Büyükçekmece Kervansarayı",
+      "aliases": [],
+      "year": 1566,
+      "approx": false,
+      "src": "Q113570440",
+      "sl": 4
+    },
+    {
+      "label": "Adalet Kasrı",
+      "aliases": [
+        "Adalet Kulesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q348113",
+      "sl": 4
+    },
+    {
+      "label": "Ali Paşa Çarşısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q50669047",
+      "sl": 4
+    },
+    {
+      "label": "Sokullu Mehmet Paşa Kervansarayı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q54922796",
+      "sl": 4
+    },
+    {
+      "label": "Çemberlitaş Hamamı",
+      "aliases": [
+        "Dikilitaş Hamamı"
+      ],
+      "year": 1584,
+      "approx": false,
+      "src": "Q8077658",
+      "sl": 4
+    },
+    {
+      "label": "Draman Yunus Camii",
+      "aliases": [
+        "Drağman Camii"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6042026",
+      "sl": 3
+    },
+    {
+      "label": "Mağlova Kemeri",
+      "aliases": [
+        "Muallakemer",
+        "Muallakkemer"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6043703",
+      "sl": 3
+    },
+    {
+      "label": "Rüstem Paşa Kervansarayı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q65044944",
+      "sl": 3
+    },
+    {
+      "label": "Hacı Evhadüddin Camii",
+      "aliases": [],
+      "year": 1585,
+      "approx": false,
+      "src": "Q109391500",
+      "sl": 2
+    },
+    {
+      "label": "Uzun Kemer",
+      "aliases": [],
+      "year": 1554,
+      "approx": false,
+      "src": "Q110207143",
+      "sl": 2
+    },
+    {
+      "label": "Semiz Ali Paşa Camii",
+      "aliases": [],
+      "year": 1575,
+      "approx": false,
+      "src": "Q127788070",
+      "sl": 2
+    },
+    {
+      "label": "Sokullu Mehmet Paşa Hamamı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q128122389",
+      "sl": 2
+    },
+    {
+      "label": "Çavuşbaşı Camii",
+      "aliases": [
+        "Mahmud Ağa Camii",
+        "Mahmut Ağa Camii",
+        "Sütlüce Camii"
+      ],
+      "year": 1538,
+      "approx": false,
+      "src": "Q12812755",
+      "sl": 2
+    },
+    {
+      "label": "Sokullu Mehmed Paşa Köprüsü",
+      "aliases": [
+        "Taşköprü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q128262145",
+      "sl": 2
+    },
+    {
+      "label": "Hüsrev Paşa Türbesi",
+      "aliases": [],
+      "year": 1545,
+      "approx": false,
+      "src": "Q131391016",
+      "sl": 2
+    },
+    {
+      "label": "Kurşunlu Han",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6017935",
+      "sl": 2
+    },
+    {
+      "label": "Hacı Ahmet Paşa Camii",
+      "aliases": [
+        "Kurşunlu Cami"
+      ],
+      "year": 1573,
+      "approx": false,
+      "src": "Q6029740",
+      "sl": 2
+    },
+    {
+      "label": "Siyavuşpaşa Kasrı",
+      "aliases": [
+        "Siyavuş Paşa Köşkü"
+      ],
+      "year": 1571,
+      "approx": false,
+      "src": "Q6029742",
+      "sl": 2
+    },
+    {
+      "label": "Çivizade Mescidi",
+      "aliases": [
+        "Çavuş Camii"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6035727",
+      "sl": 2
+    },
+    {
+      "label": "İvaz Efendi Camii",
+      "aliases": [
+        "Eğrikapı Camii"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6055349",
+      "sl": 2
+    },
+    {
+      "label": "Cenabi Ahmet Paşa Camii",
+      "aliases": [],
+      "year": 1565,
+      "approx": false,
+      "src": "Q96278624",
+      "sl": 2
+    },
+    {
+      "label": "Muradiye Külliyesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q126014667",
+      "sl": 1
+    },
+    {
+      "label": "Rüstem Paşa Camii",
+      "aliases": [],
+      "year": 1551,
+      "approx": false,
+      "src": "Q126015581",
+      "sl": 1
+    },
+    {
+      "label": "II. Selim Türbesi",
+      "aliases": [],
+      "year": 1574,
+      "approx": false,
+      "src": "Q131391103",
+      "sl": 1
+    },
+    {
+      "label": "Siyavuş Paşa Türbesi",
+      "aliases": [],
+      "year": 1584,
+      "approx": false,
+      "src": "Q131391108",
+      "sl": 1
+    },
+    {
+      "label": "Sokullu Mehmet Paşa Camii",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132134034",
+      "sl": 1
+    },
+    {
+      "label": "Sokullu Mehmet Paşa Hamamı Çeşmesi, Havsa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q134701067",
+      "sl": 1
+    },
+    {
+      "label": "Sokullu Mehmet Paşa Dua Kubbesi, Havsa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q140227618",
+      "sl": 1
+    },
+    {
+      "label": "Ayazma Hamamı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20470940",
+      "sl": 1
+    },
+    {
+      "label": "Sokullu Mehmet Paşa Hamamı, Havsa",
+      "aliases": [
+        "Kasım Paşa Hamamı",
+        "Hafsa Hamamı",
+        "Mehmed Paşaoğlu Hamamı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q52789685",
+      "sl": 1
+    },
+    {
+      "label": "Sokollu Mehmed Paşa külliyesi",
+      "aliases": [],
+      "year": 1569,
+      "approx": true,
+      "src": "Q55701133",
+      "sl": 1
+    },
+    {
+      "label": "Sokollu Mehmed Paşa Hamamı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q55831374",
+      "sl": 1
+    },
+    {
+      "label": "Ali Paşa Medresesi",
+      "aliases": [],
+      "year": 1600,
+      "approx": false,
+      "src": "Q87719491",
+      "sl": 1
+    },
+    {
+      "label": "Rüstem Paşa Külliyesi",
+      "aliases": [],
+      "year": 1551,
+      "approx": false,
+      "src": "Q126015438",
+      "sl": 0
+    },
+    {
+      "label": "Ayasofya'nın Uçan Payandaları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q127418597",
+      "sl": 0
+    },
+    {
+      "label": "Sokullu Mehmet Paşa Arastası, Havsa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q134701064",
+      "sl": 0
+    },
+    {
+      "label": "Sokullu Mehmet Paşa Arastası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q139437215",
+      "sl": 0
+    },
+    {
+      "label": "Sokullu Mehmet Paşa Dua Kubbesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q140227760",
+      "sl": 0
+    }
+  ]
+}

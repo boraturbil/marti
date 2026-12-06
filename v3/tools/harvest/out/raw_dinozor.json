@@ -1,0 +1,1036 @@
+{
+ "pool": "dinozor",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kesif",
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Tyrannosaurus",
+   "aliases": [
+    "T. rex",
+    "T-Rex",
+    "Tiranozor",
+    "Tiranozorus",
+    "Tyrannosaurus rex"
+   ],
+   "year": 1905,
+   "approx": false,
+   "src": "Q14332",
+   "sl": 108
+  },
+  {
+   "label": "Archaeopteryx",
+   "aliases": [
+    "Arkeopteriks"
+   ],
+   "year": 1861,
+   "approx": false,
+   "src": "Q100196",
+   "sl": 93
+  },
+  {
+   "label": "Triceratops",
+   "aliases": [
+    "Triseratops"
+   ],
+   "year": 1889,
+   "approx": false,
+   "src": "Q14384",
+   "sl": 81
+  },
+  {
+   "label": "Velociraptor",
+   "aliases": [
+    "Velosiraptor",
+    "Raptor"
+   ],
+   "year": 1924,
+   "approx": false,
+   "src": "Q14403",
+   "sl": 78
+  },
+  {
+   "label": "Stegosaurus",
+   "aliases": [
+    "Stegozor"
+   ],
+   "year": 1877,
+   "approx": false,
+   "src": "Q14388",
+   "sl": 78
+  },
+  {
+   "label": "Spinosaurus",
+   "aliases": [
+    "Spinozor"
+   ],
+   "year": 1915,
+   "approx": false,
+   "src": "Q130966",
+   "sl": 77
+  },
+  {
+   "label": "Diplodocus",
+   "aliases": [
+    "Diplodok"
+   ],
+   "year": 1878,
+   "approx": false,
+   "src": "Q14330",
+   "sl": 76
+  },
+  {
+   "label": "Brachiosaurus",
+   "aliases": [
+    "Brakiyozor",
+    "Brakiozor"
+   ],
+   "year": 1903,
+   "approx": false,
+   "src": "Q14397",
+   "sl": 75
+  },
+  {
+   "label": "Apatosaurus",
+   "aliases": [
+    "Apatozor"
+   ],
+   "year": 1877,
+   "approx": false,
+   "src": "Q14326",
+   "sl": 74
+  },
+  {
+   "label": "Allosaurus",
+   "aliases": [
+    "Allozor"
+   ],
+   "year": 1877,
+   "approx": false,
+   "src": "Q14400",
+   "sl": 69
+  },
+  {
+   "label": "Iguanodon",
+   "aliases": [
+    "İguanodon"
+   ],
+   "year": 1825,
+   "approx": false,
+   "src": "Q130980",
+   "sl": 68
+  },
+  {
+   "label": "Ankylosaurus",
+   "aliases": [
+    "Ankilozor"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "Q40621",
+   "sl": 66
+  },
+  {
+   "label": "Ceratosaurus",
+   "aliases": [],
+   "year": 1884,
+   "approx": false,
+   "src": "Q130902",
+   "sl": 57
+  },
+  {
+   "label": "Parasaurolophus",
+   "aliases": [],
+   "year": 1922,
+   "approx": false,
+   "src": "Q203583",
+   "sl": 54
+  },
+  {
+   "label": "Carnotaurus",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q18510948",
+   "sl": 53
+  },
+  {
+   "label": "Argentinosaurus",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q130859",
+   "sl": 53
+  },
+  {
+   "label": "Compsognathus",
+   "aliases": [],
+   "year": 1859,
+   "approx": false,
+   "src": "Q130880",
+   "sl": 52
+  },
+  {
+   "label": "Albertosaurus",
+   "aliases": [],
+   "year": 1905,
+   "approx": false,
+   "src": "Q40751",
+   "sl": 52
+  },
+  {
+   "label": "Pachycephalosaurus",
+   "aliases": [],
+   "year": 1943,
+   "approx": false,
+   "src": "Q14455",
+   "sl": 50
+  },
+  {
+   "label": "Deinonychus",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q14405",
+   "sl": 50
+  },
+  {
+   "label": "Dilophosaurus",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q271710",
+   "sl": 50
+  },
+  {
+   "label": "Giganotosaurus",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q14438",
+   "sl": 50
+  },
+  {
+   "label": "Eoraptor",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q130988",
+   "sl": 50
+  },
+  {
+   "label": "Edmontosaurus",
+   "aliases": [],
+   "year": 1917,
+   "approx": false,
+   "src": "Q309466",
+   "sl": 50
+  },
+  {
+   "label": "Carcharodontosaurus",
+   "aliases": [],
+   "year": 1931,
+   "approx": false,
+   "src": "Q14431",
+   "sl": 49
+  },
+  {
+   "label": "Acrocanthosaurus",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q131021",
+   "sl": 49
+  },
+  {
+   "label": "Baryonyx",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q131006",
+   "sl": 48
+  },
+  {
+   "label": "Massospondylus",
+   "aliases": [],
+   "year": 1854,
+   "approx": false,
+   "src": "Q191339",
+   "sl": 48
+  },
+  {
+   "label": "Plateosaurus",
+   "aliases": [],
+   "year": 1837,
+   "approx": false,
+   "src": "Q131046",
+   "sl": 47
+  },
+  {
+   "label": "Oviraptor",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q131070",
+   "sl": 47
+  },
+  {
+   "label": "Coelophysis",
+   "aliases": [],
+   "year": 1889,
+   "approx": false,
+   "src": "Q309392",
+   "sl": 47
+  },
+  {
+   "label": "Tarbosaurus",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q2491",
+   "sl": 47
+  },
+  {
+   "label": "Microraptor",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q310537",
+   "sl": 46
+  },
+  {
+   "label": "Styracosaurus",
+   "aliases": [],
+   "year": 1913,
+   "approx": false,
+   "src": "Q14483",
+   "sl": 46
+  },
+  {
+   "label": "Abelisaurus",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q130921",
+   "sl": 46
+  },
+  {
+   "label": "Gallimimus",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q309467",
+   "sl": 45
+  },
+  {
+   "label": "Megalosaurus",
+   "aliases": [],
+   "year": 1824,
+   "approx": false,
+   "src": "Q131056",
+   "sl": 45
+  },
+  {
+   "label": "Herrerasaurus",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q131014",
+   "sl": 45
+  },
+  {
+   "label": "Troodon",
+   "aliases": [],
+   "year": 1856,
+   "approx": false,
+   "src": "Q131043",
+   "sl": 45
+  },
+  {
+   "label": "Euoplocephalus",
+   "aliases": [],
+   "year": 1910,
+   "approx": false,
+   "src": "Q130885",
+   "sl": 45
+  },
+  {
+   "label": "Protoceratops",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q14506",
+   "sl": 44
+  },
+  {
+   "label": "Corythosaurus",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q131078",
+   "sl": 44
+  },
+  {
+   "label": "Kentrosaurus",
+   "aliases": [],
+   "year": 1915,
+   "approx": false,
+   "src": "Q131094",
+   "sl": 44
+  },
+  {
+   "label": "Brontosaurus",
+   "aliases": [
+    "Brontozor"
+   ],
+   "year": 1879,
+   "approx": false,
+   "src": "Q3222766",
+   "sl": 43
+  },
+  {
+   "label": "Mamenchisaurus",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q131038",
+   "sl": 43
+  },
+  {
+   "label": "Psittacosaurus",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q132672",
+   "sl": 43
+  },
+  {
+   "label": "Barosaurus",
+   "aliases": [],
+   "year": 1890,
+   "approx": false,
+   "src": "Q309390",
+   "sl": 43
+  },
+  {
+   "label": "Ornithomimus",
+   "aliases": [],
+   "year": 1890,
+   "approx": false,
+   "src": "Q131067",
+   "sl": 42
+  },
+  {
+   "label": "Camarasaurus",
+   "aliases": [],
+   "year": 1877,
+   "approx": false,
+   "src": "Q14419",
+   "sl": 42
+  },
+  {
+   "label": "Gorgosaurus",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q40752",
+   "sl": 42
+  },
+  {
+   "label": "Maiasaura",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q132414",
+   "sl": 41
+  },
+  {
+   "label": "Lambeosaurus",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q132683",
+   "sl": 41
+  },
+  {
+   "label": "Camptosaurus",
+   "aliases": [],
+   "year": 1885,
+   "approx": false,
+   "src": "Q133203",
+   "sl": 41
+  },
+  {
+   "label": "Supersaurus",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q131177",
+   "sl": 40
+  },
+  {
+   "label": "Torosaurus",
+   "aliases": [],
+   "year": 1891,
+   "approx": false,
+   "src": "Q14491",
+   "sl": 39
+  },
+  {
+   "label": "Daspletosaurus",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q18511071",
+   "sl": 39
+  },
+  {
+   "label": "Torvosaurus",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q131537",
+   "sl": 38
+  },
+  {
+   "label": "Alamosaurus",
+   "aliases": [],
+   "year": 1922,
+   "approx": false,
+   "src": "Q131583",
+   "sl": 38
+  },
+  {
+   "label": "Therizinosaurus",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q131264",
+   "sl": 37
+  },
+  {
+   "label": "Struthiomimus",
+   "aliases": [],
+   "year": 1916,
+   "approx": false,
+   "src": "Q310535",
+   "sl": 37
+  },
+  {
+   "label": "Pachyrhinosaurus",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q131568",
+   "sl": 37
+  },
+  {
+   "label": "Sauroposeidon",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q131693",
+   "sl": 37
+  },
+  {
+   "label": "Ouranosaurus",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q131124",
+   "sl": 36
+  },
+  {
+   "label": "Hypsilophodon",
+   "aliases": [],
+   "year": 1869,
+   "approx": false,
+   "src": "Q18510952",
+   "sl": 36
+  },
+  {
+   "label": "Deinocheirus",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q131142",
+   "sl": 36
+  },
+  {
+   "label": "Cryolophosaurus",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q131166",
+   "sl": 36
+  },
+  {
+   "label": "Saurolophus",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "Q131096",
+   "sl": 36
+  },
+  {
+   "label": "Edmontonia",
+   "aliases": [],
+   "year": 1928,
+   "approx": false,
+   "src": "Q245262",
+   "sl": 36
+  },
+  {
+   "label": "Suchomimus",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q131202",
+   "sl": 35
+  },
+  {
+   "label": "Utahraptor",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q131193",
+   "sl": 35
+  },
+  {
+   "label": "Centrosaurus",
+   "aliases": [],
+   "year": 1904,
+   "approx": false,
+   "src": "Q131589",
+   "sl": 35
+  },
+  {
+   "label": "Dromaeosaurus",
+   "aliases": [],
+   "year": 1922,
+   "approx": false,
+   "src": "Q131082",
+   "sl": 35
+  },
+  {
+   "label": "Heterodontosaurus",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q131188",
+   "sl": 35
+  },
+  {
+   "label": "Lesothosaurus",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q131088",
+   "sl": 35
+  },
+  {
+   "label": "Tuojiangosaurus",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q131098",
+   "sl": 35
+  },
+  {
+   "label": "Scelidosaurus",
+   "aliases": [],
+   "year": 1861,
+   "approx": false,
+   "src": "Q18862",
+   "sl": 34
+  },
+  {
+   "label": "Dilong",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q27439",
+   "sl": 34
+  },
+  {
+   "label": "Shantungosaurus",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q131158",
+   "sl": 34
+  },
+  {
+   "label": "Gigantoraptor",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q310496",
+   "sl": 34
+  },
+  {
+   "label": "Giraffatitan",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q14410",
+   "sl": 34
+  },
+  {
+   "label": "Huayangosaurus",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q131648",
+   "sl": 33
+  },
+  {
+   "label": "Yutyrannus",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q131710",
+   "sl": 33
+  },
+  {
+   "label": "Sinosauropteryx",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q131379",
+   "sl": 33
+  },
+  {
+   "label": "Sinornithosaurus",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q131267",
+   "sl": 33
+  },
+  {
+   "label": "Chasmosaurus",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q131586",
+   "sl": 32
+  },
+  {
+   "label": "Mononykus",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q131421",
+   "sl": 32
+  },
+  {
+   "label": "Majungasaurus",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q18511009",
+   "sl": 32
+  },
+  {
+   "label": "Alioramus",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q131174",
+   "sl": 32
+  },
+  {
+   "label": "Saltasaurus",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q131111",
+   "sl": 31
+  },
+  {
+   "label": "Sauropelta",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q131073",
+   "sl": 31
+  },
+  {
+   "label": "Monolophosaurus",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q131553",
+   "sl": 31
+  },
+  {
+   "label": "Megaraptor",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q131540",
+   "sl": 31
+  },
+  {
+   "label": "Titanosaurus",
+   "aliases": [],
+   "year": 1877,
+   "approx": false,
+   "src": "Q131547",
+   "sl": 31
+  },
+  {
+   "label": "Leaellynasaura",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q131179",
+   "sl": 31
+  },
+  {
+   "label": "Hadrosaurus",
+   "aliases": [],
+   "year": 1858,
+   "approx": false,
+   "src": "Q14511",
+   "sl": 30
+  },
+  {
+   "label": "Dryosaurus",
+   "aliases": [],
+   "year": 1894,
+   "approx": false,
+   "src": "Q131085",
+   "sl": 30
+  },
+  {
+   "label": "Polacanthus",
+   "aliases": [],
+   "year": 1865,
+   "approx": false,
+   "src": "Q134162",
+   "sl": 30
+  },
+  {
+   "label": "Thecodontosaurus",
+   "aliases": [],
+   "year": 1836,
+   "approx": false,
+   "src": "Q131300",
+   "sl": 30
+  },
+  {
+   "label": "Cetiosaurus",
+   "aliases": [],
+   "year": 1871,
+   "approx": false,
+   "src": "Q14427",
+   "sl": 30
+  },
+  {
+   "label": "Nigersaurus",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q131407",
+   "sl": 30
+  },
+  {
+   "label": "Tenontosaurus",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q131103",
+   "sl": 30
+  },
+  {
+   "label": "Stegoceras",
+   "aliases": [],
+   "year": 1902,
+   "approx": false,
+   "src": "Q134191",
+   "sl": 29
+  },
+  {
+   "label": "Sinraptor",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q311284",
+   "sl": 29
+  },
+  {
+   "label": "Pentaceratops",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q131253",
+   "sl": 29
+  },
+  {
+   "label": "Dicraeosaurus",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q131410",
+   "sl": 28
+  },
+  {
+   "label": "Yangchuanosaurus",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q131131",
+   "sl": 28
+  },
+  {
+   "label": "Muttaburrasaurus",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q131170",
+   "sl": 28
+  },
+  {
+   "label": "Concavenator",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q131715",
+   "sl": 28
+  },
+  {
+   "label": "Dreadnoughtus",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17581455",
+   "sl": 27
+  },
+  {
+   "label": "Nodosaurus",
+   "aliases": [],
+   "year": 1889,
+   "approx": false,
+   "src": "Q134209",
+   "sl": 27
+  },
+  {
+   "label": "Citipati",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q131735",
+   "sl": 27
+  },
+  {
+   "label": "Europasaurus",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q131712",
+   "sl": 27
+  },
+  {
+   "label": "Guanlong",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q131121",
+   "sl": 27
+  },
+  {
+   "label": "Beipiaosaurus",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q131225",
+   "sl": 27
+  },
+  {
+   "label": "Einiosaurus",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q131601",
+   "sl": 27
+  },
+  {
+   "label": "Rapetosaurus",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q135300",
+   "sl": 27
+  },
+  {
+   "label": "Paralititan",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q131636",
+   "sl": 27
+  },
+  {
+   "label": "Amargasaurus",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q18510922",
+   "sl": 26
+  },
+  {
+   "label": "Shunosaurus",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q131404",
+   "sl": 25
+  },
+  {
+   "label": "Neovenator",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q132848",
+   "sl": 25
+  },
+  {
+   "label": "Ampelosaurus",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q132588",
+   "sl": 24
+  },
+  {
+   "label": "Eotyrannus",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q131194",
+   "sl": 24
+  },
+  {
+   "label": "Kosmoceratops",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q937710",
+   "sl": 24
+  },
+  {
+   "label": "Patagotitan",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q17103736",
+   "sl": 22
+  }
+ ]
+}

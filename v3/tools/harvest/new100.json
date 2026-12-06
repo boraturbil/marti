@@ -1,0 +1,314 @@
+[
+ {
+  "id": "col",
+  "wd": "?i wdt:P31/wdt:P279* wd:Q8514 .",
+  "minSl": 12,
+  "max": 150
+ },
+ {
+  "id": "yanardag",
+  "wd": "?i wdt:P31/wdt:P279* wd:Q8072 .",
+  "minSl": 25,
+  "max": 200
+ },
+ {
+  "id": "selale",
+  "wd": "?i wdt:P31/wdt:P279* wd:Q34038 .",
+  "minSl": 12,
+  "max": 150
+ },
+ {
+  "id": "gol",
+  "wd": "?i wdt:P31 wd:Q23397 .",
+  "minSl": 30,
+  "max": 300
+ },
+ {
+  "id": "dil",
+  "wd": "?i wdt:P31 wd:Q34770 .",
+  "minSl": 60,
+  "max": 300
+ },
+ {
+  "id": "kopek_irki",
+  "wd": "?i wdt:P31 wd:Q39367 .",
+  "minSl": 10,
+  "max": 300
+ },
+ {
+  "id": "kedi_irki",
+  "wd": "?i wdt:P31 wd:Q43577 .",
+  "minSl": 6,
+  "max": 120
+ },
+ {
+  "id": "abd_eyaleti",
+  "wd": "?i wdt:P31 wd:Q35657 .",
+  "expect": 50,
+  "minSl": 0,
+  "max": 60
+ },
+ {
+  "id": "alman_eyaleti",
+  "wd": "?i wdt:P31 wd:Q1221156 .",
+  "expect": 16,
+  "max": 20
+ },
+ {
+  "id": "italya_bolgesi",
+  "wd": "?i wdt:P31/wdt:P279* wd:Q16110 .",
+  "expect": 20,
+  "max": 25
+ },
+ {
+  "id": "filozof",
+  "wd": "?i wdt:P106 wd:Q4964182 ; wdt:P31 wd:Q5 .",
+  "minSl": 90,
+  "max": 300
+ },
+ {
+  "id": "ressam",
+  "wd": "?i wdt:P106 wd:Q1028181 ; wdt:P31 wd:Q5 .",
+  "minSl": 90,
+  "max": 300
+ },
+ {
+  "id": "fast_food",
+  "cats": [
+   "Fast food restoran zincirleri",
+   "Fast food zincirleri"
+  ],
+  "yearProps": [
+   "P571"
+  ],
+  "yearKind": "kurulus",
+  "minSl": 8,
+  "max": 250,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "moda_markasi",
+  "cats": [
+   "Giyim markaları",
+   "Moda evleri",
+   "Giyim şirketleri"
+  ],
+  "yearProps": [
+   "P571"
+  ],
+  "yearKind": "kurulus",
+  "minSl": 8,
+  "max": 250,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "motosiklet_markasi",
+  "cats": [
+   "Motosiklet üreticileri"
+  ],
+  "yearProps": [
+   "P571"
+  ],
+  "yearKind": "kurulus",
+  "minSl": 8,
+  "max": 250,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "saat_markasi",
+  "cats": [
+   "Saat markaları",
+   "Saat üreticileri"
+  ],
+  "yearProps": [
+   "P571"
+  ],
+  "yearKind": "kurulus",
+  "minSl": 8,
+  "max": 250,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "kozmetik_markasi",
+  "cats": [
+   "Kozmetik markaları",
+   "Kozmetik şirketleri"
+  ],
+  "yearProps": [
+   "P571"
+  ],
+  "yearKind": "kurulus",
+  "minSl": 8,
+  "max": 250,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "oyuncak_markasi",
+  "cats": [
+   "Oyuncak şirketleri",
+   "Oyuncak markaları"
+  ],
+  "yearProps": [
+   "P571"
+  ],
+  "yearKind": "kurulus",
+  "minSl": 8,
+  "max": 250,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "spor_markasi",
+  "cats": [
+   "Spor giyim markaları",
+   "Spor malzemesi üreticileri"
+  ],
+  "yearProps": [
+   "P571"
+  ],
+  "yearKind": "kurulus",
+  "minSl": 8,
+  "max": 250,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "cikolata_markasi",
+  "cats": [
+   "Çikolata markaları",
+   "Şekerleme şirketleri",
+   "Çikolata şirketleri"
+  ],
+  "yearProps": [
+   "P571"
+  ],
+  "yearKind": "kurulus",
+  "minSl": 8,
+  "max": 250,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "tr_banka",
+  "cats": [
+   "Türkiye'deki bankalar"
+  ],
+  "yearProps": [
+   "P571"
+  ],
+  "yearKind": "kurulus",
+  "minSl": 1,
+  "max": 250,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "tr_tv_kanali",
+  "cats": [
+   "Türkiye'deki televizyon kanalları"
+  ],
+  "yearProps": [
+   "P571"
+  ],
+  "yearKind": "kurulus",
+  "minSl": 2,
+  "max": 250,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "tr_gazete",
+  "cats": [
+   "Türkiye'deki gazeteler"
+  ],
+  "yearProps": [
+   "P571"
+  ],
+  "yearKind": "kurulus",
+  "minSl": 2,
+  "max": 250,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "teknoloji_sirketi",
+  "cats": [
+   "Amerika Birleşik Devletleri teknoloji şirketleri",
+   "Teknoloji şirketleri"
+  ],
+  "yearProps": [
+   "P571"
+  ],
+  "yearKind": "kurulus",
+  "minSl": 20,
+  "max": 250,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "marvel_filmi",
+  "cats": [
+   "Marvel Sinematik Evreni filmleri"
+  ],
+  "yearProps": [
+   "P577",
+   "P580"
+  ],
+  "yearKind": "vizyon",
+  "minSl": 10,
+  "max": 300,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "disney_filmi",
+  "cats": [
+   "Walt Disney Animation Studios filmleri"
+  ],
+  "yearProps": [
+   "P577",
+   "P580"
+  ],
+  "yearKind": "vizyon",
+  "minSl": 8,
+  "max": 300,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "oscar_filmi",
+  "cats": [
+   "En İyi Film Akademi Ödülü kazanan filmler",
+   "En İyi Film dalında Akademi Ödülü kazanan filmler"
+  ],
+  "yearProps": [
+   "P577",
+   "P580"
+  ],
+  "yearKind": "vizyon",
+  "minSl": 8,
+  "max": 300,
+  "needYear": true,
+  "depth": 1
+ },
+ {
+  "id": "anime",
+  "cats": [
+   "Anime dizileri"
+  ],
+  "yearProps": [
+   "P577",
+   "P580"
+  ],
+  "yearKind": "vizyon",
+  "minSl": 20,
+  "max": 300,
+  "needYear": true,
+  "depth": 1
+ }
+]

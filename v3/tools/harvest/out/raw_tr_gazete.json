@@ -1,0 +1,258 @@
+{
+ "pool": "tr_gazete",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Hürriyet",
+   "aliases": [
+    "Hürriyet e.yasam",
+    "Hürriyet gazetesi",
+    "Hürriyet Haber Ajansı",
+    "hurriyet.com.tr"
+   ],
+   "year": 1948,
+   "approx": false,
+   "src": "Q327147",
+   "sl": 37
+  },
+  {
+   "label": "Zaman",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q145400",
+   "sl": 36
+  },
+  {
+   "label": "Milliyet",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q568226",
+   "sl": 26
+  },
+  {
+   "label": "Sabah",
+   "aliases": [
+    "Sabah gazetesi"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q574575",
+   "sl": 17
+  },
+  {
+   "label": "Yeni Şafak",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1815813",
+   "sl": 15
+  },
+  {
+   "label": "Sözcü",
+   "aliases": [
+    "Sözcü Gazetesi"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q4121023",
+   "sl": 14
+  },
+  {
+   "label": "Nor Marmara",
+   "aliases": [
+    "Marmara"
+   ],
+   "year": 1940,
+   "approx": false,
+   "src": "Q2607282",
+   "sl": 11
+  },
+  {
+   "label": "Türkiye Gazetesi",
+   "aliases": [
+    "Türkiye"
+   ],
+   "year": 1970,
+   "approx": false,
+   "src": "Q327799",
+   "sl": 11
+  },
+  {
+   "label": "Daily Sabah",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18639164",
+   "sl": 9
+  },
+  {
+   "label": "Hakimiyet-i Milliye",
+   "aliases": [
+    "Hakimiyeti Milliye"
+   ],
+   "year": 1920,
+   "approx": false,
+   "src": "Q6102288",
+   "sl": 9
+  },
+  {
+   "label": "Gazete Habertürk",
+   "aliases": [
+    "Haber Türk",
+    "Habertürk"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q5636741",
+   "sl": 8
+  },
+  {
+   "label": "Billboard Türkiye",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2579123",
+   "sl": 7
+  },
+  {
+   "label": "Star Gazetesi",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q6082816",
+   "sl": 7
+  },
+  {
+   "label": "Vatan",
+   "aliases": [
+    "Gazete Vatan",
+    "Gazetevatan",
+    "Vatan Gazetesi"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q763682",
+   "sl": 7
+  },
+  {
+   "label": "Yeni Akit",
+   "aliases": [
+    "Akit gazetesi",
+    "Akit Haber",
+    "akithaber",
+    "yeniakit"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q6077569",
+   "sl": 6
+  },
+  {
+   "label": "Ağani Muruʒxi",
+   "aliases": [
+    "Agani Murutsxi"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q21523629",
+   "sl": 5
+  },
+  {
+   "label": "Yeniçağ",
+   "aliases": [
+    "Yeniçağ Gazetesi"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q3572167",
+   "sl": 5
+  },
+  {
+   "label": "Takvim Gazetesi",
+   "aliases": [
+    "Takvim"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q6062948",
+   "sl": 5
+  },
+  {
+   "label": "Bugün",
+   "aliases": [
+    "Bugün gazetesi",
+    "Dünden Bugüne Tercüman",
+    "Tercüman"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1002600",
+   "sl": 4
+  },
+  {
+   "label": "Yeni Asır",
+   "aliases": [],
+   "year": 1895,
+   "approx": false,
+   "src": "Q2600054",
+   "sl": 4
+  },
+  {
+   "label": "Tanin",
+   "aliases": [],
+   "year": 1908,
+   "approx": false,
+   "src": "Q2392618",
+   "sl": 3
+  },
+  {
+   "label": "Karar Gazetesi",
+   "aliases": [
+    "Karar Alhilli"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q28607198",
+   "sl": 3
+  },
+  {
+   "label": "Vakit",
+   "aliases": [],
+   "year": 1875,
+   "approx": false,
+   "src": "Q6025161",
+   "sl": 3
+  },
+  {
+   "label": "Kurtuluş Savaşı’nda Türk Basını",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20473596",
+   "sl": 2
+  },
+  {
+   "label": "Turka Stelo",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q27994751",
+   "sl": 2
+  },
+  {
+   "label": "Zafer",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q85976677",
+   "sl": 2
+  }
+ ]
+}

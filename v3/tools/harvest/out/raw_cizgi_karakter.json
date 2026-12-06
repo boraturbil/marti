@@ -1,0 +1,2798 @@
+{
+ "pool": "cizgi_karakter",
+ "mode": "a",
+ "expect": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Miki Fare",
+   "aliases": [
+    "Mickey Mouse",
+    "Mickey"
+   ],
+   "year": null,
+   "src": "Q11934",
+   "sl": 180,
+   "approx": false
+  },
+  {
+   "label": "Batman",
+   "aliases": [],
+   "year": null,
+   "src": "Q2695156",
+   "sl": 115,
+   "approx": false
+  },
+  {
+   "label": "Superman",
+   "aliases": [
+    "Kal el",
+    "Supermen"
+   ],
+   "year": null,
+   "src": "Q79015",
+   "sl": 109,
+   "approx": false
+  },
+  {
+   "label": "Donald Duck",
+   "aliases": [],
+   "year": null,
+   "src": "Q6550",
+   "sl": 107,
+   "approx": false
+  },
+  {
+   "label": "Wonder Woman",
+   "aliases": [],
+   "year": null,
+   "src": "Q338430",
+   "sl": 106,
+   "approx": false
+  },
+  {
+   "label": "Süper Mario",
+   "aliases": [
+    "Mario"
+   ],
+   "year": null,
+   "src": "Q12379",
+   "sl": 96,
+   "approx": false
+  },
+  {
+   "label": "Winnie-the-Pooh",
+   "aliases": [
+    "Winnie the Pooh",
+    "Winny The Pooh"
+   ],
+   "year": null,
+   "src": "Q188574",
+   "sl": 92,
+   "approx": false
+  },
+  {
+   "label": "Homer Simpson",
+   "aliases": [],
+   "year": null,
+   "src": "Q7810",
+   "sl": 89,
+   "approx": false
+  },
+  {
+   "label": "Mini Fare",
+   "aliases": [
+    "Minnie Mouse"
+   ],
+   "year": null,
+   "src": "Q11936",
+   "sl": 81,
+   "approx": false
+  },
+  {
+   "label": "Bugs Bunny",
+   "aliases": [],
+   "year": null,
+   "src": "Q183102",
+   "sl": 69,
+   "approx": false
+  },
+  {
+   "label": "Bart Simpson",
+   "aliases": [
+    "El Barto"
+   ],
+   "year": null,
+   "src": "Q5480",
+   "sl": 69,
+   "approx": false
+  },
+  {
+   "label": "Temel Reis",
+   "aliases": [
+    "Popeye"
+   ],
+   "year": null,
+   "src": "Q199796",
+   "sl": 68,
+   "approx": false
+  },
+  {
+   "label": "Joker",
+   "aliases": [
+    "The Joker",
+    "Jack White",
+    "Komedyen",
+    "Şakacı",
+    "Arthur Fleck",
+    "Bay J",
+    "Jack Napier",
+    "Suçun Soytarı Prensi",
+    "Ucube"
+   ],
+   "year": null,
+   "src": "Q217533",
+   "sl": 68,
+   "approx": false
+  },
+  {
+   "label": "Kirpi Sonic",
+   "aliases": [
+    "kirpi Sonic",
+    "Sonic the Hedgehog"
+   ],
+   "year": null,
+   "src": "Q191626",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Goofy",
+   "aliases": [
+    "Gufi"
+   ],
+   "year": null,
+   "src": "Q111135",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Wolverine",
+   "aliases": [],
+   "year": null,
+   "src": "Q186422",
+   "sl": 62,
+   "approx": false
+  },
+  {
+   "label": "Pippi Uzunçorap",
+   "aliases": [
+    "Pippi Longstocking"
+   ],
+   "year": null,
+   "src": "Q6668",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Pluto",
+   "aliases": [],
+   "year": null,
+   "src": "Q108732",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Marge Simpson",
+   "aliases": [
+    "Marjorie Jacqueline Bouvier",
+    "Marjorie Jacqueline Simpson"
+   ],
+   "year": null,
+   "src": "Q7828",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Daisy Duck",
+   "aliases": [],
+   "year": null,
+   "src": "Q715763",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Kedi Kadın",
+   "aliases": [
+    "Catwoman",
+    "Cat Woman"
+   ],
+   "year": null,
+   "src": "Q158952",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Deadpool",
+   "aliases": [],
+   "year": null,
+   "src": "Q1631090",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Daredevil",
+   "aliases": [
+    "Korkusuz"
+   ],
+   "year": null,
+   "src": "Q327553",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Lisa Simpson",
+   "aliases": [
+    "Lisa Marie Simpson"
+   ],
+   "year": null,
+   "src": "Q5846",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "King Kong",
+   "aliases": [],
+   "year": null,
+   "src": "Q216810",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Daffy Duck",
+   "aliases": [
+    "Arsız Daffy"
+   ],
+   "year": null,
+   "src": "Q319918",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Varyemez Amca",
+   "aliases": [
+    "Scrooge McDuck"
+   ],
+   "year": null,
+   "src": "Q11937",
+   "sl": 55,
+   "approx": false
+  },
+  {
+   "label": "Luigi",
+   "aliases": [],
+   "year": null,
+   "src": "Q210593",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Maggie Simpson",
+   "aliases": [],
+   "year": null,
+   "src": "Q7834",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Conan",
+   "aliases": [
+    "Conan the Barbarian",
+    "Konan"
+   ],
+   "year": null,
+   "src": "Q189169",
+   "sl": 50,
+   "approx": false
+  },
+  {
+   "label": "Betty Boop",
+   "aliases": [],
+   "year": null,
+   "src": "Q583810",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Aquaman",
+   "aliases": [],
+   "year": null,
+   "src": "Q623059",
+   "sl": 48,
+   "approx": false
+  },
+  {
+   "label": "Zorro",
+   "aliases": [],
+   "year": null,
+   "src": "Q226822",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Profesör X",
+   "aliases": [
+    "Professor X"
+   ],
+   "year": null,
+   "src": "Q838076",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Harley Quinn",
+   "aliases": [],
+   "year": null,
+   "src": "Q849477",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "SüngerBob KareŞort",
+   "aliases": [
+    "SpongeBob SquarePants"
+   ],
+   "year": null,
+   "src": "Q935079",
+   "sl": 47,
+   "approx": false
+  },
+  {
+   "label": "Çeburaşka",
+   "aliases": [
+    "Cheburashka"
+   ],
+   "year": null,
+   "src": "Q161731",
+   "sl": 46,
+   "approx": false
+  },
+  {
+   "label": "Green Arrow",
+   "aliases": [
+    "Arrow",
+    "Oliver Jonas Queen",
+    "Oliver Queen"
+   ],
+   "year": null,
+   "src": "Q611993",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Felix the Cat",
+   "aliases": [],
+   "year": null,
+   "src": "Q692603",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Venom",
+   "aliases": [
+    "Eddie Brock"
+   ],
+   "year": null,
+   "src": "Q1621261",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "İki Yüz",
+   "aliases": [
+    "Two-Face",
+    "Harvey Dent"
+   ],
+   "year": null,
+   "src": "Q295599",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Jean Grey",
+   "aliases": [],
+   "year": null,
+   "src": "Q5350072",
+   "sl": 44,
+   "approx": false
+  },
+  {
+   "label": "Patrick Yıldız",
+   "aliases": [
+    "Patrick Star"
+   ],
+   "year": null,
+   "src": "Q1077456",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Lex Luthor",
+   "aliases": [],
+   "year": null,
+   "src": "Q694790",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Batgirl",
+   "aliases": [
+    "Yarasa Kız"
+   ],
+   "year": null,
+   "src": "Q753713",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Snegurochka",
+   "aliases": [],
+   "year": null,
+   "src": "Q917583",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Woody Woodpecker",
+   "aliases": [],
+   "year": null,
+   "src": "Q741321",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Eric Cartman",
+   "aliases": [],
+   "year": null,
+   "src": "Q47352",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Squidward Dokunaç",
+   "aliases": [
+    "Squidward Tentacles",
+    "Squidward"
+   ],
+   "year": null,
+   "src": "Q1064404",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Doktor Doom",
+   "aliases": [
+    "Doctor Doom"
+   ],
+   "year": null,
+   "src": "Q430178",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Robin",
+   "aliases": [],
+   "year": null,
+   "src": "Q59996",
+   "sl": 40,
+   "approx": false
+  },
+  {
+   "label": "Miles \"Tails\" Prower",
+   "aliases": [
+    "Tails"
+   ],
+   "year": null,
+   "src": "Q194135",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Montgomery Burns",
+   "aliases": [
+    "Mr. Burns",
+    "C. Montgomery Burns",
+    "Charles Montgomery Burns"
+   ],
+   "year": null,
+   "src": "Q716636",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Riddler",
+   "aliases": [
+    "Edward Nashton",
+    "Edward Nygma"
+   ],
+   "year": null,
+   "src": "Q836789",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Abraham Simpson",
+   "aliases": [
+    "Grampa Simpson",
+    "Grampa",
+    "Abe Simpson",
+    "Abraham J. Simpson",
+    "Abraham Jay Simpson",
+    "Grandpa Simpson"
+   ],
+   "year": null,
+   "src": "Q842104",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Porky Pig",
+   "aliases": [],
+   "year": null,
+   "src": "Q937186",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Peter Griffin",
+   "aliases": [
+    "Peter Löwenbräu Griffin"
+   ],
+   "year": null,
+   "src": "Q28465",
+   "sl": 39,
+   "approx": false
+  },
+  {
+   "label": "Dr. Ivo \"Eggman\" Robotnik",
+   "aliases": [
+    "Dr. Eggman",
+    "Doctor Eggman",
+    "Dr. Robotnik"
+   ],
+   "year": null,
+   "src": "Q1996763",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Tweety",
+   "aliases": [],
+   "year": null,
+   "src": "Q623553",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Paddington Ayısı",
+   "aliases": [
+    "Paddington Bear"
+   ],
+   "year": null,
+   "src": "Q632908",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Magneto",
+   "aliases": [],
+   "year": null,
+   "src": "Q840291",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Ahsoka Tano",
+   "aliases": [],
+   "year": null,
+   "src": "Q51755",
+   "sl": 38,
+   "approx": false
+  },
+  {
+   "label": "Elsa",
+   "aliases": [],
+   "year": null,
+   "src": "Q15620419",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Zehirli Sarmaşık",
+   "aliases": [
+    "Poison Ivy",
+    "Pamela Lillian Isley"
+   ],
+   "year": null,
+   "src": "Q375671",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Captain Marvel",
+   "aliases": [
+    "Shazam"
+   ],
+   "year": null,
+   "src": "Q534153",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Pete",
+   "aliases": [],
+   "year": null,
+   "src": "Q11947",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Kyle Broflovski",
+   "aliases": [
+    "Broflovski"
+   ],
+   "year": null,
+   "src": "Q47345",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Kenny McCormick",
+   "aliases": [],
+   "year": null,
+   "src": "Q47386",
+   "sl": 37,
+   "approx": false
+  },
+  {
+   "label": "Sandy Cheeks",
+   "aliases": [
+    "Sandy"
+   ],
+   "year": null,
+   "src": "Q1189756",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Ra's Al Ghul",
+   "aliases": [
+    "Ra's al Ghul"
+   ],
+   "year": null,
+   "src": "Q158931",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Aang",
+   "aliases": [],
+   "year": null,
+   "src": "Q1640011",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Gambit",
+   "aliases": [],
+   "year": null,
+   "src": "Q2639150",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Storm",
+   "aliases": [],
+   "year": null,
+   "src": "Q632212",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Lois Lane",
+   "aliases": [],
+   "year": null,
+   "src": "Q845922",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Stan Marsh",
+   "aliases": [],
+   "year": null,
+   "src": "Q47255",
+   "sl": 36,
+   "approx": false
+  },
+  {
+   "label": "Kirpi Shadow",
+   "aliases": [
+    "Shadow the Hedgehog"
+   ],
+   "year": null,
+   "src": "Q1136987",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Bane",
+   "aliases": [],
+   "year": null,
+   "src": "Q158940",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Penguen",
+   "aliases": [
+    "The Penguin",
+    "Penguin",
+    "Oswald Chesterfield Cobblepot",
+    "Oswald Cobblepot",
+    "Oz Cobb"
+   ],
+   "year": null,
+   "src": "Q384193",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "James Gordon",
+   "aliases": [
+    "Jim Gordon",
+    "Commissioner Gordon"
+   ],
+   "year": null,
+   "src": "Q116113",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Mowgli",
+   "aliases": [],
+   "year": null,
+   "src": "Q1381592",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Kingpin",
+   "aliases": [],
+   "year": null,
+   "src": "Q1753322",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Rivyalı Geralt",
+   "aliases": [
+    "Geralt of Rivia"
+   ],
+   "year": null,
+   "src": "Q2492923",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Blade",
+   "aliases": [],
+   "year": null,
+   "src": "Q881024",
+   "sl": 34,
+   "approx": false
+  },
+  {
+   "label": "Ned Flanders",
+   "aliases": [
+    "Nedward Flanders"
+   ],
+   "year": null,
+   "src": "Q1158157",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Philip J. Fry",
+   "aliases": [],
+   "year": null,
+   "src": "Q121806",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Cyborg",
+   "aliases": [],
+   "year": null,
+   "src": "Q2466726",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Beast",
+   "aliases": [],
+   "year": null,
+   "src": "Q302186",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Alev Adam",
+   "aliases": [
+    "Human Torch"
+   ],
+   "year": null,
+   "src": "Q584585",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Moe Szyslak",
+   "aliases": [],
+   "year": null,
+   "src": "Q646166",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Martian Manhunter",
+   "aliases": [],
+   "year": null,
+   "src": "Q675179",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Mystique",
+   "aliases": [],
+   "year": null,
+   "src": "Q737236",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Cyclops",
+   "aliases": [
+    "Scott Summers"
+   ],
+   "year": null,
+   "src": "Q857921",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Scooby-Doo",
+   "aliases": [],
+   "year": null,
+   "src": "Q901323",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Ekidne Knuckles",
+   "aliases": [
+    "Knuckles the Echidna"
+   ],
+   "year": null,
+   "src": "Q904189",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Mary Jane Watson",
+   "aliases": [],
+   "year": null,
+   "src": "Q27810",
+   "sl": 33,
+   "approx": false
+  },
+  {
+   "label": "Bay Yengeç",
+   "aliases": [
+    "Mr. Krabs"
+   ],
+   "year": null,
+   "src": "Q1193472",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Alice",
+   "aliases": [],
+   "year": null,
+   "src": "Q1269082",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Simba",
+   "aliases": [],
+   "year": null,
+   "src": "Q1649583",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Buzz Işıkyılı",
+   "aliases": [
+    "Buzz Lightyear"
+   ],
+   "year": null,
+   "src": "Q1986193",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Woody",
+   "aliases": [
+    "Şerif Woody",
+    "Şerif Woody Pride",
+    "Woody Pride"
+   ],
+   "year": null,
+   "src": "Q2290907",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Scarecrow",
+   "aliases": [],
+   "year": null,
+   "src": "Q295375",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Megatron",
+   "aliases": [],
+   "year": null,
+   "src": "Q828473",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Stewie Griffin",
+   "aliases": [],
+   "year": null,
+   "src": "Q837909",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Ariel",
+   "aliases": [],
+   "year": null,
+   "src": "Q892442",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Quicksilver",
+   "aliases": [],
+   "year": null,
+   "src": "Q929273",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Lizard",
+   "aliases": [],
+   "year": null,
+   "src": "Q19382",
+   "sl": 32,
+   "approx": false
+  },
+  {
+   "label": "Apu Nahasapeemapetilon",
+   "aliases": [],
+   "year": null,
+   "src": "Q1408697",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Alfred Pennyworth",
+   "aliases": [],
+   "year": null,
+   "src": "Q159051",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Nightcrawler",
+   "aliases": [],
+   "year": null,
+   "src": "Q5342183",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Mister Fantastic",
+   "aliases": [],
+   "year": null,
+   "src": "Q865017",
+   "sl": 31,
+   "approx": false
+  },
+  {
+   "label": "Sylvester",
+   "aliases": [
+    "Sylvester the Cat"
+   ],
+   "year": null,
+   "src": "Q10990037",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Hellboy",
+   "aliases": [],
+   "year": null,
+   "src": "Q1150106",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Barry Allen",
+   "aliases": [],
+   "year": null,
+   "src": "Q2258938",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Sabretooth",
+   "aliases": [],
+   "year": null,
+   "src": "Q431862",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Mr. Freeze",
+   "aliases": [],
+   "year": null,
+   "src": "Q557584",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Flash Gordon",
+   "aliases": [],
+   "year": null,
+   "src": "Q92566",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Ayı Yogi",
+   "aliases": [
+    "Yogi Bear"
+   ],
+   "year": null,
+   "src": "Q949916",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Şrek",
+   "aliases": [
+    "Shrek"
+   ],
+   "year": null,
+   "src": "Q52401",
+   "sl": 30,
+   "approx": false
+  },
+  {
+   "label": "Şanslı Tavşan Oswald",
+   "aliases": [
+    "Oswald the Lucky Rabbit"
+   ],
+   "year": null,
+   "src": "Q1419509",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Barney Gumble",
+   "aliases": [],
+   "year": null,
+   "src": "Q1470014",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Milhouse Van Houten",
+   "aliases": [
+    "Milhouse"
+   ],
+   "year": null,
+   "src": "Q1514450",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Wednesday Addams",
+   "aliases": [],
+   "year": null,
+   "src": "Q2575084",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Görünmez Kadın",
+   "aliases": [
+    "Invisible Woman"
+   ],
+   "year": null,
+   "src": "Q510450",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Deadshot",
+   "aliases": [],
+   "year": null,
+   "src": "Q511769",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Scorpion",
+   "aliases": [],
+   "year": null,
+   "src": "Q584674",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Palyaço Krusty",
+   "aliases": [
+    "Krusty the Clown"
+   ],
+   "year": null,
+   "src": "Q727156",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Joe Quimby",
+   "aliases": [
+    "Mayor Quimby"
+   ],
+   "year": null,
+   "src": "Q745472",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Clarabelle Cow",
+   "aliases": [],
+   "year": null,
+   "src": "Q761417",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Warren Worthington III",
+   "aliases": [],
+   "year": null,
+   "src": "Q770064",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Iceman",
+   "aliases": [],
+   "year": null,
+   "src": "Q838088",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Rogue",
+   "aliases": [],
+   "year": null,
+   "src": "Q838097",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Elmer Fudd",
+   "aliases": [],
+   "year": null,
+   "src": "Q844904",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Şimşek McQueen",
+   "aliases": [
+    "Lightning McQueen",
+    "şimşek mekkuin"
+   ],
+   "year": null,
+   "src": "Q864418",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Ben Grimm",
+   "aliases": [
+    "Thing"
+   ],
+   "year": null,
+   "src": "Q910204",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Kara Kedi",
+   "aliases": [
+    "Black Cat"
+   ],
+   "year": null,
+   "src": "Q912640",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Cheshire Cat",
+   "aliases": [],
+   "year": null,
+   "src": "Q934013",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Gwen Stacy",
+   "aliases": [],
+   "year": null,
+   "src": "Q945817",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Colossus",
+   "aliases": [],
+   "year": null,
+   "src": "Q60002",
+   "sl": 29,
+   "approx": false
+  },
+  {
+   "label": "Clancy Wiggum",
+   "aliases": [
+    "Chief Wiggum",
+    "Chief Clancy Wiggum"
+   ],
+   "year": null,
+   "src": "Q1503352",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Zuko",
+   "aliases": [],
+   "year": null,
+   "src": "Q1997841",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Electro",
+   "aliases": [],
+   "year": null,
+   "src": "Q2297886",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Bumblebee",
+   "aliases": [],
+   "year": null,
+   "src": "Q305245",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "He-Man",
+   "aliases": [],
+   "year": null,
+   "src": "Q550404",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Dick Grayson",
+   "aliases": [],
+   "year": null,
+   "src": "Q660051",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Garfield",
+   "aliases": [],
+   "year": null,
+   "src": "Q767120",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Spawn",
+   "aliases": [],
+   "year": null,
+   "src": "Q839858",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Marvin the Martian",
+   "aliases": [],
+   "year": null,
+   "src": "Q949917",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Prenses Yasemin",
+   "aliases": [
+    "Jasmine"
+   ],
+   "year": null,
+   "src": "Q951483",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Butters Stotch",
+   "aliases": [],
+   "year": null,
+   "src": "Q47958",
+   "sl": 28,
+   "approx": false
+  },
+  {
+   "label": "Deathstroke",
+   "aliases": [],
+   "year": null,
+   "src": "Q1181328",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Foghorn Leghorn",
+   "aliases": [],
+   "year": null,
+   "src": "Q1339544",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Figüran Bob",
+   "aliases": [
+    "Sideshow Bob"
+   ],
+   "year": null,
+   "src": "Q1411101",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Ralph Wiggum",
+   "aliases": [],
+   "year": null,
+   "src": "Q1458168",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Seymour Skinner",
+   "aliases": [
+    "Principal Skinner",
+    "Armin Tamzarian",
+    "Müdür Skinner",
+    "W. Seymour Skinner"
+   ],
+   "year": null,
+   "src": "Q1503373",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Maleficent",
+   "aliases": [],
+   "year": null,
+   "src": "Q1660555",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Katara",
+   "aliases": [],
+   "year": null,
+   "src": "Q1758871",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Eeyore",
+   "aliases": [],
+   "year": null,
+   "src": "Q1799013",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Kedi Tom",
+   "aliases": [
+    "Tom Cat"
+   ],
+   "year": null,
+   "src": "Q1839152",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Rhino",
+   "aliases": [],
+   "year": null,
+   "src": "Q572626",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Bender",
+   "aliases": [
+    "Bender Bending Rodriguez",
+    "Bending Unit 22"
+   ],
+   "year": null,
+   "src": "Q750023",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Frieza",
+   "aliases": [],
+   "year": null,
+   "src": "Q757313",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Piglet",
+   "aliases": [],
+   "year": null,
+   "src": "Q836719",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Shaggy Rogers",
+   "aliases": [],
+   "year": null,
+   "src": "Q848673",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Meg Griffin",
+   "aliases": [],
+   "year": null,
+   "src": "Q908772",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Toph Beifong",
+   "aliases": [
+    "Toph Bei Fong"
+   ],
+   "year": null,
+   "src": "Q12879",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Kum Adam",
+   "aliases": [
+    "Sandman"
+   ],
+   "year": null,
+   "src": "Q1049890",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Morbius",
+   "aliases": [],
+   "year": null,
+   "src": "Q1087722",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Turanga Leela",
+   "aliases": [
+    "Leela"
+   ],
+   "year": null,
+   "src": "Q121841",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Santa's Little Helper",
+   "aliases": [
+    "Santas Little Helper",
+    "Suds McDuff"
+   ],
+   "year": null,
+   "src": "Q1425114",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Pembe Panter",
+   "aliases": [
+    "Pink Panther"
+   ],
+   "year": null,
+   "src": "Q15012089",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Barbara Gordon",
+   "aliases": [],
+   "year": null,
+   "src": "Q194705",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "J. Jonah Jameson",
+   "aliases": [],
+   "year": null,
+   "src": "Q1992523",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Belle",
+   "aliases": [],
+   "year": null,
+   "src": "Q2502489",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Kitty Pryde",
+   "aliases": [],
+   "year": null,
+   "src": "Q547306",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Juggernaut",
+   "aliases": [],
+   "year": null,
+   "src": "Q841372",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Tazmanya Canavarı",
+   "aliases": [
+    "Tasmanian Devil",
+    "Taz"
+   ],
+   "year": null,
+   "src": "Q887525",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Brian Griffin",
+   "aliases": [],
+   "year": null,
+   "src": "Q908841",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Gargamel",
+   "aliases": [],
+   "year": null,
+   "src": "Q920224",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Velma Dinkley",
+   "aliases": [],
+   "year": null,
+   "src": "Q929855",
+   "sl": 26,
+   "approx": false
+  },
+  {
+   "label": "Yosemite Sam",
+   "aliases": [],
+   "year": null,
+   "src": "Q1248567",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Waylon Smithers",
+   "aliases": [
+    "Mr. Smithers",
+    "Waylen Smithers"
+   ],
+   "year": null,
+   "src": "Q1504443",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Troy McClure",
+   "aliases": [],
+   "year": null,
+   "src": "Q1504550",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Edna Krabappel",
+   "aliases": [
+    "Bayan Krabappel",
+    "Edna Krabbapel"
+   ],
+   "year": null,
+   "src": "Q1511184",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Jerry",
+   "aliases": [
+    "Jerry Mouse"
+   ],
+   "year": null,
+   "src": "Q1962394",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Scar",
+   "aliases": [],
+   "year": null,
+   "src": "Q1977325",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Azula",
+   "aliases": [],
+   "year": null,
+   "src": "Q1995776",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Sokka",
+   "aliases": [],
+   "year": null,
+   "src": "Q2060477",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Fred Jones",
+   "aliases": [],
+   "year": null,
+   "src": "Q2225316",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Cable",
+   "aliases": [],
+   "year": null,
+   "src": "Q2267017",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Hal Jordan",
+   "aliases": [
+    "Yeşil Fener"
+   ],
+   "year": null,
+   "src": "Q2345627",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Pamuk Prenses",
+   "aliases": [
+    "Snow White"
+   ],
+   "year": null,
+   "src": "Q2739228",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Groundskeeper Willie",
+   "aliases": [
+    "Hademe Willie"
+   ],
+   "year": null,
+   "src": "Q324430",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Cruella de Vil",
+   "aliases": [],
+   "year": null,
+   "src": "Q388605",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Sub-Zero",
+   "aliases": [],
+   "year": null,
+   "src": "Q388796",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Kraven the Hunter",
+   "aliases": [
+    "Avcı Kraven"
+   ],
+   "year": null,
+   "src": "Q654588",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Lois Griffin",
+   "aliases": [],
+   "year": null,
+   "src": "Q853073",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Killer Croc",
+   "aliases": [
+    "Katil Timsah",
+    "Waylon Jones"
+   ],
+   "year": null,
+   "src": "Q974336",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Hans Moleman",
+   "aliases": [],
+   "year": null,
+   "src": "Q1503301",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Nelson Muntz",
+   "aliases": [],
+   "year": null,
+   "src": "Q1511163",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Anna",
+   "aliases": [],
+   "year": null,
+   "src": "Q15614636",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Doktor Zoidberg",
+   "aliases": [
+    "Zoidberg"
+   ],
+   "year": null,
+   "src": "Q1648321",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "New Goblin",
+   "aliases": [
+    "Harry Osborn"
+   ],
+   "year": null,
+   "src": "Q1779361",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Daphne Blake",
+   "aliases": [],
+   "year": null,
+   "src": "Q1923284",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Iroh",
+   "aliases": [],
+   "year": null,
+   "src": "Q2008721",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Shang Tsung",
+   "aliases": [],
+   "year": null,
+   "src": "Q2266031",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Dorothy Gale",
+   "aliases": [],
+   "year": null,
+   "src": "Q2583524",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Rapunzel",
+   "aliases": [],
+   "year": null,
+   "src": "Q4902053",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Clayface",
+   "aliases": [],
+   "year": null,
+   "src": "Q551747",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Beast Boy",
+   "aliases": [],
+   "year": null,
+   "src": "Q575227",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Pepé Le Pew",
+   "aliases": [],
+   "year": null,
+   "src": "Q614094",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Zatanna",
+   "aliases": [],
+   "year": null,
+   "src": "Q860922",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Şapkacı",
+   "aliases": [
+    "The Hatter",
+    "Mad Hatter"
+   ],
+   "year": null,
+   "src": "Q864751",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Chris Griffin",
+   "aliases": [],
+   "year": null,
+   "src": "Q925989",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Prenses Fiona",
+   "aliases": [
+    "Princess Fiona"
+   ],
+   "year": null,
+   "src": "Q52405",
+   "sl": 24,
+   "approx": false
+  },
+  {
+   "label": "Tim Drake",
+   "aliases": [],
+   "year": null,
+   "src": "Q1076696",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Raiden",
+   "aliases": [],
+   "year": null,
+   "src": "Q1245404",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Karlsson-on-the-Roof",
+   "aliases": [],
+   "year": null,
+   "src": "Q1500349",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Lionel Hutz",
+   "aliases": [],
+   "year": null,
+   "src": "Q1504628",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Lola Bunny",
+   "aliases": [],
+   "year": null,
+   "src": "Q1575844",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Beyaz Tavşan",
+   "aliases": [
+    "White Rabbit"
+   ],
+   "year": null,
+   "src": "Q178776",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Liu Kang",
+   "aliases": [],
+   "year": null,
+   "src": "Q2266023",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "John Constantine",
+   "aliases": [],
+   "year": null,
+   "src": "Q2663841",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Leonardo",
+   "aliases": [],
+   "year": null,
+   "src": "Q323934",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Black Adam",
+   "aliases": [],
+   "year": null,
+   "src": "Q391161",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Brainiac",
+   "aliases": [],
+   "year": null,
+   "src": "Q592909",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Merida",
+   "aliases": [],
+   "year": null,
+   "src": "Q6819227",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Havok",
+   "aliases": [],
+   "year": null,
+   "src": "Q849486",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Kent Brockman",
+   "aliases": [],
+   "year": null,
+   "src": "Q969535",
+   "sl": 23,
+   "approx": false
+  },
+  {
+   "label": "Jiminy Cricket",
+   "aliases": [],
+   "year": null,
+   "src": "Q1028714",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Profesör Frink",
+   "aliases": [
+    "Professor Frink"
+   ],
+   "year": null,
+   "src": "Q1458159",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Comic Book Guy",
+   "aliases": [
+    "Jeff Albertson"
+   ],
+   "year": null,
+   "src": "Q1504526",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Julius Hibbert",
+   "aliases": [
+    "Dr. Hibbert",
+    "Dr. Julius Hibbert",
+    "Julius M. Hibbert"
+   ],
+   "year": null,
+   "src": "Q1504586",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Carl Carlson",
+   "aliases": [
+    "Carl",
+    "Carlton Carl Carlson"
+   ],
+   "year": null,
+   "src": "Q1509213",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Mona Simpson",
+   "aliases": [],
+   "year": null,
+   "src": "Q1641818",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Lenny Leonard",
+   "aliases": [],
+   "year": null,
+   "src": "Q1644810",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Johnny Cage",
+   "aliases": [],
+   "year": null,
+   "src": "Q1655444",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Bagheera",
+   "aliases": [],
+   "year": null,
+   "src": "Q1860030",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Apocalypse",
+   "aliases": [],
+   "year": null,
+   "src": "Q2071805",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "General Zod",
+   "aliases": [
+    "Zod"
+   ],
+   "year": null,
+   "src": "Q2260732",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Shredder",
+   "aliases": [],
+   "year": null,
+   "src": "Q252662",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Starfire",
+   "aliases": [],
+   "year": null,
+   "src": "Q427987",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Aurora",
+   "aliases": [],
+   "year": null,
+   "src": "Q519034",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Chris Redfield",
+   "aliases": [],
+   "year": null,
+   "src": "Q587387",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Claire Redfield",
+   "aliases": [],
+   "year": null,
+   "src": "Q615565",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Captain Cold",
+   "aliases": [],
+   "year": null,
+   "src": "Q717106",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Mad Hatter",
+   "aliases": [],
+   "year": null,
+   "src": "Q83629",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Flintheart Glomgold",
+   "aliases": [],
+   "year": null,
+   "src": "Q842511",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "José Carioca",
+   "aliases": [],
+   "year": null,
+   "src": "Q1069773",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Jonah Hex",
+   "aliases": [],
+   "year": null,
+   "src": "Q11082378",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Fat Tony",
+   "aliases": [],
+   "year": null,
+   "src": "Q1504498",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Twilight Sparkle",
+   "aliases": [],
+   "year": null,
+   "src": "Q15141696",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Otto Mann",
+   "aliases": [],
+   "year": null,
+   "src": "Q1634927",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Kano",
+   "aliases": [],
+   "year": null,
+   "src": "Q1654156",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Shao Kahn",
+   "aliases": [],
+   "year": null,
+   "src": "Q1654161",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Emma Frost",
+   "aliases": [],
+   "year": null,
+   "src": "Q1995969",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Jor-El",
+   "aliases": [],
+   "year": null,
+   "src": "Q2068759",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Polaris",
+   "aliases": [],
+   "year": null,
+   "src": "Q2071256",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Jessie",
+   "aliases": [],
+   "year": null,
+   "src": "Q2200623",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Jon Arbuckle",
+   "aliases": [],
+   "year": null,
+   "src": "Q277545",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Rahip Timothy Lovejoy",
+   "aliases": [
+    "Reverend Lovejoy"
+   ],
+   "year": null,
+   "src": "Q524177",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Eşek",
+   "aliases": [
+    "Donkey"
+   ],
+   "year": null,
+   "src": "Q748427",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Psylocke",
+   "aliases": [
+    "Betsy Braddock"
+   ],
+   "year": null,
+   "src": "Q973050",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Jason Todd",
+   "aliases": [],
+   "year": null,
+   "src": "Q1087546",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Aladdin",
+   "aliases": [],
+   "year": null,
+   "src": "Q1358109",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Cletus Spuckler",
+   "aliases": [],
+   "year": null,
+   "src": "Q1511072",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Kitana",
+   "aliases": [],
+   "year": null,
+   "src": "Q1654171",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Nick Riviera",
+   "aliases": [
+    "Dr. Nick",
+    "Dr. Nick Riviera"
+   ],
+   "year": null,
+   "src": "Q1751497",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Buratino",
+   "aliases": [],
+   "year": null,
+   "src": "Q1810078",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Goro",
+   "aliases": [],
+   "year": null,
+   "src": "Q1825726",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Reptile",
+   "aliases": [],
+   "year": null,
+   "src": "Q1825776",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "X-23",
+   "aliases": [],
+   "year": null,
+   "src": "Q1872439",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Raphael",
+   "aliases": [],
+   "year": null,
+   "src": "Q2078291",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Puss in Boots",
+   "aliases": [],
+   "year": null,
+   "src": "Q2283527",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "The Evil Queen",
+   "aliases": [
+    "Evil Queen"
+   ],
+   "year": null,
+   "src": "Q252044",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Cinderella",
+   "aliases": [],
+   "year": null,
+   "src": "Q2559332",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Pearl Yengeç",
+   "aliases": [
+    "Pearl Krabs"
+   ],
+   "year": null,
+   "src": "Q3899979",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Stitch",
+   "aliases": [],
+   "year": null,
+   "src": "Q602854",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Bayan Puff",
+   "aliases": [
+    "Mrs. Puff"
+   ],
+   "year": null,
+   "src": "Q6057965",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Goten",
+   "aliases": [],
+   "year": null,
+   "src": "Q839766",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Lobo",
+   "aliases": [],
+   "year": null,
+   "src": "Q44121",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Jubilee",
+   "aliases": [],
+   "year": null,
+   "src": "Q59665",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Homelander",
+   "aliases": [
+    "Vatansever",
+    "The Homelander",
+    "Fışkırık",
+    "John Gillman"
+   ],
+   "year": null,
+   "src": "Q104880994",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Glenn Quagmire",
+   "aliases": [],
+   "year": null,
+   "src": "Q1067868",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Doomsday",
+   "aliases": [],
+   "year": null,
+   "src": "Q126680",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Casper",
+   "aliases": [
+    "Casper the Friendly Ghost",
+    "Sevimli Hayalet"
+   ],
+   "year": null,
+   "src": "Q1442531",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Man-Bat",
+   "aliases": [],
+   "year": null,
+   "src": "Q1471053",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Norman Osborn",
+   "aliases": [],
+   "year": null,
+   "src": "Q17090877",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "MODOK",
+   "aliases": [],
+   "year": null,
+   "src": "Q208927",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Hugo Strange",
+   "aliases": [],
+   "year": null,
+   "src": "Q2287724",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Bishop",
+   "aliases": [],
+   "year": null,
+   "src": "Q2296652",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Noddy",
+   "aliases": [],
+   "year": null,
+   "src": "Q2316110",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "May Parker",
+   "aliases": [
+    "Aunt May"
+   ],
+   "year": null,
+   "src": "Q2453332",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Raven",
+   "aliases": [],
+   "year": null,
+   "src": "Q245928",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Mulan",
+   "aliases": [],
+   "year": null,
+   "src": "Q246838",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Mister Sinister",
+   "aliases": [],
+   "year": null,
+   "src": "Q302534",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Michelangelo",
+   "aliases": [],
+   "year": null,
+   "src": "Q323920",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Donatello",
+   "aliases": [],
+   "year": null,
+   "src": "Q323925",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Bukalemun",
+   "aliases": [
+    "Chameleon"
+   ],
+   "year": null,
+   "src": "Q521305",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Damian Wayne",
+   "aliases": [],
+   "year": null,
+   "src": "Q660695",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Br'er Rabbit",
+   "aliases": [],
+   "year": null,
+   "src": "Q925172",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Scrappy-Doo",
+   "aliases": [],
+   "year": null,
+   "src": "Q1083020",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Max Goof",
+   "aliases": [],
+   "year": null,
+   "src": "Q1141437",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Lucius Fox",
+   "aliases": [],
+   "year": null,
+   "src": "Q159202",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Sonya Blade",
+   "aliases": [],
+   "year": null,
+   "src": "Q1653903",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Martin Prince",
+   "aliases": [],
+   "year": null,
+   "src": "Q1983092",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Splinter",
+   "aliases": [],
+   "year": null,
+   "src": "Q2082114",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Spider-Man 2099",
+   "aliases": [],
+   "year": null,
+   "src": "Q2092660",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Spider-Woman",
+   "aliases": [],
+   "year": null,
+   "src": "Q20979395",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Moana",
+   "aliases": [],
+   "year": null,
+   "src": "Q21233695",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Korra",
+   "aliases": [
+    "Avatar",
+    "Avatar Korra"
+   ],
+   "year": null,
+   "src": "Q2536755",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Cheetah",
+   "aliases": [],
+   "year": null,
+   "src": "Q2620997",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Kaa",
+   "aliases": [],
+   "year": null,
+   "src": "Q275475",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Morticia Addams",
+   "aliases": [],
+   "year": null,
+   "src": "Q500727",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Mera",
+   "aliases": [],
+   "year": null,
+   "src": "Q547612",
+   "sl": 18,
+   "approx": false
+  },
+  {
+   "label": "Sheldon James Plankton",
+   "aliases": [
+    "Sheldon J. Plankton"
+   ],
+   "year": null,
+   "src": "Q57312855",
+   "sl": 18,
+   "approx": false
+  }
+ ]
+}

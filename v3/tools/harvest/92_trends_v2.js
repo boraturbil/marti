@@ -40,6 +40,71 @@ const TOPIC = {
   video_oyunu: /video game|game/i, bilgisayar_donanimi: /hardware|component|device|computer|memory|processor|unit|peripheral|card|drive|storage|board/i,
   dosya_uzantisi: /format|file|extension|codec|standard/i, para_birimi: /currency/i,
   bm_genel_sekreter: /secretary|diplomat|politician/i,
+  // New 100 pools (Phase 2)
+  market_zinciri: /supermarket|retail|chain|company|store|grocery|discount/i,
+  makarna: /pasta|noodle|food|dish|italian/i,
+  kahve_cesidi: /coffee|drink|beverage|espresso/i,
+  ekmek_hamur: /bread|pastry|food|dish|baked|flatbread|dough/i,
+  dunya_yemegi: /dish|food|cuisine|soup|stew|meal|noodle|rice|meat|dessert/i,
+  kuruyemis: /nut|seed|fruit|food|snack|plant|legume|kernel/i,
+  sos: /sauce|condiment|dip|dressing|spread|paste|food/i,
+  zeytinyagli: /dish|food|cuisine|vegetable|stuffed|stew/i,
+  meze: /dish|food|meze|dip|salad|appetizer|spread|cuisine/i,
+  bakliyat: /legume|bean|lentil|pea|chickpea|pulse|seed|plant|food/i,
+  tr_unesco: /site|city|mosque|ruins|park|palace|monument|heritage|fortress|church|cathedral|town|archaeological/i,
+  cizgi_karakter: /character|cartoon|fictional|protagonist|mascot|comic/i,
+  oyun_karakteri: /character|video game|fictional|protagonist/i,
+  hp_karakter: /character|harry potter|fictional|wizard/i,
+  masal: /fairy tale|folk tale|story|fable|tale|book|character/i,
+  dans: /dance|music|genre|art|style/i,
+  yabanci_sarkici: /singer|musician|rapper|songwriter|artist|band|group|vocalist/i,
+  yonetmen: /director|filmmaker|producer|screenwriter/i,
+  abd_eyaleti: /u\.s\. state|state|united states/i,
+  alman_eyaleti: /state of germany|german state|state|city-state|city/i,
+  italya_bolgesi: /region of italy|italian region|region|island/i,
+  kanada_eyalet: /province of canada|canadian province|province|territory/i,
+  burc: /astrological sign|zodiac|constellation|sign/i,
+  izmir_ilce: /district|municipality|town|city|izmir|turkey/i,
+  antalya_ilce: /district|municipality|town|city|antalya|turkey/i,
+  bursa_ilce: /district|municipality|town|city|bursa|turkey/i,
+  tr_basbakan: /prime minister|politician|statesman|president|turkey/i,
+  col: /desert|arid|region|plain/i,
+  yanardag: /volcano|mountain|peak|caldera|stratovolcano/i,
+  gol: /lake|reservoir|sea|body of water|lagoon/i,
+  selale: /waterfall|falls|cataract/i,
+  dil: /language|dialect|tongue/i,
+  kus: /bird|species|genus|family|animal|raptor|fowl|parrot|duck|owl|eagle/i,
+  kopek_irki: /dog breed|breed|dog|canine|hound|terrier|shepherd/i,
+  kedi_irki: /cat breed|breed|cat|feline/i,
+  balik: /fish|species|genus|family|animal|shark|ray|eel|salmon|tuna|trout/i,
+  bocek: /insect|arthropod|bug|beetle|butterfly|ant|bee|fly|spider|animal|species|order|family/i,
+  cicek: /flower|plant|genus|species|blossom|herb|shrub|tree/i,
+  agac: /tree|plant|genus|species|shrub|conifer|wood/i,
+  olcu_birimi: /unit|measurement|metric|si unit|weight|length|mass|volume|time|temperature|energy|power|pressure|force/i,
+  ulasim_araci: /vehicle|transport|aircraft|ship|train|boat|car|bus|bicycle|motorcycle|craft|rocket|spacecraft/i,
+  ist_semti: /neighborhood|neighbourhood|quarter|district|istanbul|suburb|area|village|square/i,
+  tr_golu: /lake|reservoir|lagoon|turkey/i,
+  tr_sairi: /poet|writer|author|novelist|journalist/i,
+  tr_sarkici: /singer|musician|rapper|songwriter|artist|composer|vocalist/i,
+  tr_oyuncu: /actor|actress|comedian|performer|artist/i,
+  tr_halk_oyunu: /dance|folk dance|turkish|music/i,
+  abd_baskani: /president|politician|statesman|united states/i,
+  nobel_edebiyat: /writer|author|novelist|poet|playwright|laureate|philosopher/i,
+  ballon_dor: /footballer|soccer player|football player|manager|coach/i,
+  dk_ev_sahibi: /country|nation|state|republic|kingdom/i,
+  satranc_sampiyon: /chess|grandmaster|player/i,
+  muharebe: /battle|war|siege|conflict|campaign|expedition/i,
+  filozof: /philosopher|thinker|writer|scholar|theologian|mathematician/i,
+  ressam: /painter|artist|sculptor|architect|printmaker/i,
+  kasif: /explorer|navigator|conquistador|adventurer|seafarer|geographer|traveler/i,
+  yunan_tanri: /deity|god|goddess|mythology|titan|figure|hero/i,
+  dunya_yazari: /writer|author|novelist|poet|playwright|dramatist/i,
+  firavun: /pharaoh|king|ruler|queen|monarch|egypt/i,
+  tr_futbolcu: /footballer|soccer player|football player|manager|coach/i,
+  tr_olimpiyat: /wrestler|weightlifter|boxer|archer|athlete|taekwondo|gymnast|judoka|runner|swimmer|karateka|shooter|sport/i,
+  futbolcu: /footballer|soccer player|football player|manager|coach/i,
+  tenisci: /tennis player|athlete/i,
+  nba_oyuncusu: /basketball player|nba|athlete|coach/i,
 };
 
 function loadGlobal(file) { const sb = {}; sb.window = sb.self = sb.globalThis = sb; vm.runInNewContext(fs.readFileSync(file, 'utf8'), sb); return sb; }
@@ -159,7 +224,7 @@ async function fetchBatch(keywords, geo) {
 
 function loadQuestions() {
   const qs = [];
-  for (const f of ['data/q_demo.js', 'data/q_demo2.js']) qs.push(...loadGlobal(path.join(ROOT, f)).PUSULLA_QUESTIONS);
+  for (const f of ['data/q_demo.js', 'data/q_demo2.js', 'data/q_new100.js']) qs.push(...loadGlobal(path.join(ROOT, f)).PUSULLA_QUESTIONS);
   return qs;
 }
 const EXTRA = { hayvan: ['Kedi', 'Köpek', 'At', 'İnek', 'Tavuk', 'Kaplan', 'Kurt', 'Tavşan'] };
@@ -251,7 +316,7 @@ async function runQuestion(q, pool, scope) {
   const C = [];
   const li = pool.cols.indexOf('label'), si = pool.cols.indexOf('src');
   const srcOf = new Map(pool.rows.map(r => [r[li], r[si]]));
-  const qmids = hint ? await wdMids([...new Set(labels.map(l => srcOf.get(l)).filter(x => /^Qd+$/.test(x || '')))]) : {};
+  const qmids = hint ? await wdMids([...new Set(labels.map(l => srcOf.get(l)).filter(x => /^Q\d+$/.test(x || '')))]) : {};
   for (const label of labels) {
     const c = { label, kw: label, lang: 'tr', geo: 'TR', en: null, note: null };
     if (hint) {

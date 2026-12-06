@@ -1,0 +1,812 @@
+{
+ "pool": "kozmetik_markasi",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Gucci",
+   "aliases": [
+    "Guccio Gucci S.p.A."
+   ],
+   "year": 1921,
+   "approx": false,
+   "src": "Q178516",
+   "sl": 75
+  },
+  {
+   "label": "Louis Vuitton",
+   "aliases": [
+    "Louis Vuitton Malletier"
+   ],
+   "year": 1854,
+   "approx": true,
+   "src": "Q191485",
+   "sl": 71
+  },
+  {
+   "label": "Chanel",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q218115",
+   "sl": 64
+  },
+  {
+   "label": "Procter & Gamble",
+   "aliases": [
+    "P&G",
+    "Procter and Gamble"
+   ],
+   "year": 1837,
+   "approx": false,
+   "src": "Q212405",
+   "sl": 63
+  },
+  {
+   "label": "Versace",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q696376",
+   "sl": 61
+  },
+  {
+   "label": "Lacoste",
+   "aliases": [
+    "Izod Lacoste",
+    "Lakost",
+    "Lacoste S.A."
+   ],
+   "year": 1933,
+   "approx": false,
+   "src": "Q309031",
+   "sl": 60
+  },
+  {
+   "label": "L'Oréal",
+   "aliases": [],
+   "year": 1909,
+   "approx": false,
+   "src": "Q156077",
+   "sl": 59
+  },
+  {
+   "label": "Hermès",
+   "aliases": [
+    "HERMES INTERNATIONAL"
+   ],
+   "year": 1837,
+   "approx": false,
+   "src": "Q843887",
+   "sl": 59
+  },
+  {
+   "label": "Christian Dior SE",
+   "aliases": [
+    "Dior",
+    "Christian Dior S.A.",
+    "Christian Dior"
+   ],
+   "year": 1946,
+   "approx": true,
+   "src": "Q542767",
+   "sl": 56
+  },
+  {
+   "label": "Dolce & Gabbana",
+   "aliases": [
+    "D&G"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q214480",
+   "sl": 53
+  },
+  {
+   "label": "Armani",
+   "aliases": [
+    "Armani Jeans",
+    "Giorgio Armani S.p.A.",
+    "Giorgio Armani"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q635484",
+   "sl": 52
+  },
+  {
+   "label": "Bulgari",
+   "aliases": [
+    "BVLGARI",
+    "Bulgari S.p.A."
+   ],
+   "year": 1884,
+   "approx": false,
+   "src": "Q752515",
+   "sl": 52
+  },
+  {
+   "label": "Hugo Boss",
+   "aliases": [
+    "Aktiengesellschaft",
+    "HUGO BOSS AG"
+   ],
+   "year": 1924,
+   "approx": false,
+   "src": "Q491627",
+   "sl": 48
+  },
+  {
+   "label": "Tiffany & Co.",
+   "aliases": [
+    "Tiffany and Co."
+   ],
+   "year": 1837,
+   "approx": false,
+   "src": "Q1066858",
+   "sl": 47
+  },
+  {
+   "label": "Givenchy",
+   "aliases": [],
+   "year": 1952,
+   "approx": true,
+   "src": "Q759210",
+   "sl": 46
+  },
+  {
+   "label": "Paco Rabanne",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q467754",
+   "sl": 44
+  },
+  {
+   "label": "Yves Saint Laurent",
+   "aliases": [
+    "YSL",
+    "Saint Laurent",
+    "Saint Laurent Paris"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q2282172",
+   "sl": 40
+  },
+  {
+   "label": "Bottega Veneta",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q894874",
+   "sl": 39
+  },
+  {
+   "label": "Céline",
+   "aliases": [
+    "CELINE",
+    "Celine S.A."
+   ],
+   "year": 1945,
+   "approx": true,
+   "src": "Q948531",
+   "sl": 39
+  },
+  {
+   "label": "Tommy Hilfiger",
+   "aliases": [
+    "Tommy Hilfiger Grup",
+    "Tommy Hilfiger Corporation",
+    "Tommy Hilfiger Inc.",
+    "Tommy Hilfiger B.V."
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q634881",
+   "sl": 37
+  },
+  {
+   "label": "Oriflame",
+   "aliases": [
+    "Oriflame Cosmetics"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "Q730893",
+   "sl": 36
+  },
+  {
+   "label": "Amway",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q481800",
+   "sl": 34
+  },
+  {
+   "label": "Lancôme",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "Q1541268",
+   "sl": 33
+  },
+  {
+   "label": "Avon",
+   "aliases": [
+    "Avon kozmetik",
+    "Avon Products Inc."
+   ],
+   "year": 1886,
+   "approx": false,
+   "src": "Q791285",
+   "sl": 33
+  },
+  {
+   "label": "Reckitt Benckiser",
+   "aliases": [
+    "Reckitt"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1190881",
+   "sl": 33
+  },
+  {
+   "label": "Maybelline",
+   "aliases": [],
+   "year": 1915,
+   "approx": false,
+   "src": "Q1351054",
+   "sl": 32
+  },
+  {
+   "label": "Beiersdorf",
+   "aliases": [],
+   "year": 1880,
+   "approx": true,
+   "src": "Q201691",
+   "sl": 32
+  },
+  {
+   "label": "Head&Shoulders",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q555900",
+   "sl": 30
+  },
+  {
+   "label": "The Body Shop",
+   "aliases": [
+    "Body Shop"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q837851",
+   "sl": 30
+  },
+  {
+   "label": "Diesel",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q158285",
+   "sl": 29
+  },
+  {
+   "label": "Moschino",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q659863",
+   "sl": 29
+  },
+  {
+   "label": "Estée Lauder Companies",
+   "aliases": [
+    "Estée Lauder"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q1260606",
+   "sl": 28
+  },
+  {
+   "label": "Shiseido",
+   "aliases": [],
+   "year": 1872,
+   "approx": false,
+   "src": "Q728185",
+   "sl": 27
+  },
+  {
+   "label": "Revlon",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "Q1459595",
+   "sl": 26
+  },
+  {
+   "label": "Garnier",
+   "aliases": [
+    "Laboratoires Garnier"
+   ],
+   "year": 1904,
+   "approx": false,
+   "src": "Q599755",
+   "sl": 26
+  },
+  {
+   "label": "Yves Rocher",
+   "aliases": [],
+   "year": 1959,
+   "approx": true,
+   "src": "Q1477321",
+   "sl": 26
+  },
+  {
+   "label": "güzellik salonu",
+   "aliases": [
+    "beauty salon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1195245",
+   "sl": 25
+  },
+  {
+   "label": "Givaudan",
+   "aliases": [
+    "Givaudan S.A."
+   ],
+   "year": 1895,
+   "approx": false,
+   "src": "Q509544",
+   "sl": 24
+  },
+  {
+   "label": "MAC Cosmetics",
+   "aliases": [
+    "Make-up Art Cosmetics"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q2624442",
+   "sl": 23
+  },
+  {
+   "label": "Kao",
+   "aliases": [
+    "Kao Corporation"
+   ],
+   "year": 1940,
+   "approx": false,
+   "src": "Q902855",
+   "sl": 22
+  },
+  {
+   "label": "Wella",
+   "aliases": [],
+   "year": 1880,
+   "approx": false,
+   "src": "Q702674",
+   "sl": 22
+  },
+  {
+   "label": "Essity",
+   "aliases": [
+    "Essity Aktiebolag"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q30938280",
+   "sl": 22
+  },
+  {
+   "label": "Schwan-Stabilo",
+   "aliases": [],
+   "year": 1855,
+   "approx": false,
+   "src": "Q688941",
+   "sl": 22
+  },
+  {
+   "label": "Coty",
+   "aliases": [],
+   "year": 1904,
+   "approx": false,
+   "src": "Q1104787",
+   "sl": 21
+  },
+  {
+   "label": "Clinique",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q2655764",
+   "sl": 21
+  },
+  {
+   "label": "Kylie Kozmetik",
+   "aliases": [
+    "Kylie Jennner",
+    "Kylie Cosmetics"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q28859450",
+   "sl": 20
+  },
+  {
+   "label": "Max Factor",
+   "aliases": [],
+   "year": 1909,
+   "approx": false,
+   "src": "Q2354647",
+   "sl": 20
+  },
+  {
+   "label": "SCA",
+   "aliases": [
+    "Svenska Cellulosa Aktiebolaget"
+   ],
+   "year": 1929,
+   "approx": false,
+   "src": "Q52601",
+   "sl": 20
+  },
+  {
+   "label": "Lush",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1585448",
+   "sl": 19
+  },
+  {
+   "label": "Weleda",
+   "aliases": [],
+   "year": 1921,
+   "approx": false,
+   "src": "Q687934",
+   "sl": 19
+  },
+  {
+   "label": "Rimmel",
+   "aliases": [],
+   "year": 1834,
+   "approx": false,
+   "src": "Q966846",
+   "sl": 19
+  },
+  {
+   "label": "Dm-drogerie markt",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q266572",
+   "sl": 19
+  },
+  {
+   "label": "ASOS",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q211951",
+   "sl": 18
+  },
+  {
+   "label": "Neutrogena",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q2451589",
+   "sl": 18
+  },
+  {
+   "label": "Boots",
+   "aliases": [],
+   "year": 1849,
+   "approx": false,
+   "src": "Q6123139",
+   "sl": 18
+  },
+  {
+   "label": "Puig",
+   "aliases": [
+    "Antonio Puig SA",
+    "Puig Brands SA"
+   ],
+   "year": 1914,
+   "approx": false,
+   "src": "Q3410623",
+   "sl": 17
+  },
+  {
+   "label": "Umbrella Corporation",
+   "aliases": [
+    "Umbrella",
+    "U.B.C.S.",
+    "UBCS",
+    "Umbrella Corp"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q1066784",
+   "sl": 16
+  },
+  {
+   "label": "Fenty Beauty",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q51135597",
+   "sl": 16
+  },
+  {
+   "label": "Ulta Beauty",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q7880076",
+   "sl": 15
+  },
+  {
+   "label": "Mary Kay",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q470196",
+   "sl": 14
+  },
+  {
+   "label": "Wilkinson Sword",
+   "aliases": [],
+   "year": 1772,
+   "approx": false,
+   "src": "Q653630",
+   "sl": 14
+  },
+  {
+   "label": "Douglas",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q570747",
+   "sl": 13
+  },
+  {
+   "label": "SK-II",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q7390579",
+   "sl": 13
+  },
+  {
+   "label": "Acqua di Parma",
+   "aliases": [],
+   "year": 1916,
+   "approx": false,
+   "src": "Q2056628",
+   "sl": 12
+  },
+  {
+   "label": "Benefit Cosmetics",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q2895769",
+   "sl": 12
+  },
+  {
+   "label": "Kiehl's",
+   "aliases": [],
+   "year": 1851,
+   "approx": false,
+   "src": "Q3196447",
+   "sl": 12
+  },
+  {
+   "label": "Amorepacific",
+   "aliases": [],
+   "year": 1932,
+   "approx": true,
+   "src": "Q490142",
+   "sl": 12
+  },
+  {
+   "label": "CoverGirl",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "Q1629990",
+   "sl": 12
+  },
+  {
+   "label": "Rare Beauty",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q116030556",
+   "sl": 11
+  },
+  {
+   "label": "Innisfree",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q16176002",
+   "sl": 11
+  },
+  {
+   "label": "Jo Malone London",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q20724743",
+   "sl": 11
+  },
+  {
+   "label": "Natura Cosméticos S.A.",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q3131210",
+   "sl": 11
+  },
+  {
+   "label": "Johann Maria Farina gegenüber dem Jülichs-Platz",
+   "aliases": [
+    "Farina 1709"
+   ],
+   "year": 1709,
+   "approx": false,
+   "src": "Q650195",
+   "sl": 11
+  },
+  {
+   "label": "Haus Laboratories",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q77659264",
+   "sl": 11
+  },
+  {
+   "label": "Urban Decay",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q153264",
+   "sl": 10
+  },
+  {
+   "label": "Rochas",
+   "aliases": [],
+   "year": 1925,
+   "approx": false,
+   "src": "Q1578717",
+   "sl": 10
+  },
+  {
+   "label": "johnson baby",
+   "aliases": [
+    "Johnson's Baby"
+   ],
+   "year": 1893,
+   "approx": false,
+   "src": "Q18208332",
+   "sl": 10
+  },
+  {
+   "label": "Lumene",
+   "aliases": [],
+   "year": 1948,
+   "approx": false,
+   "src": "Q4350170",
+   "sl": 10
+  },
+  {
+   "label": "Lakmé Cosmetics",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q6479731",
+   "sl": 10
+  },
+  {
+   "label": "Natura & Co",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q130331887",
+   "sl": 9
+  },
+  {
+   "label": "Sisley",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q3485326",
+   "sl": 9
+  },
+  {
+   "label": "Aesop",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q4688560",
+   "sl": 9
+  },
+  {
+   "label": "Church & Dwight",
+   "aliases": [],
+   "year": 1846,
+   "approx": false,
+   "src": "Q5116536",
+   "sl": 9
+  },
+  {
+   "label": "Schick",
+   "aliases": [],
+   "year": 1926,
+   "approx": false,
+   "src": "Q2911846",
+   "sl": 9
+  },
+  {
+   "label": "Etude House",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q16174973",
+   "sl": 8
+  },
+  {
+   "label": "Bioderma",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q16951811",
+   "sl": 8
+  },
+  {
+   "label": "Kérastase",
+   "aliases": [
+    "Kérastase Paris"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q1999812",
+   "sl": 8
+  },
+  {
+   "label": "NYX Kozmetik",
+   "aliases": [
+    "NYX",
+    "NYX Professional Makeup"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q23671513",
+   "sl": 8
+  },
+  {
+   "label": "Faberlic",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q9257470",
+   "sl": 8
+  }
+ ]
+}

@@ -1,0 +1,1112 @@
+{
+ "pool": "kopek_irki",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Alman çoban köpeği",
+   "aliases": [
+    "Alman Kurdu",
+    "Alsas çoban köpeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38280",
+   "sl": 92
+  },
+  {
+   "label": "Dingo",
+   "aliases": [
+    "Avustralya yaban köpeği",
+    "Canis lupus dingo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38584",
+   "sl": 88
+  },
+  {
+   "label": "Labrador retriever",
+   "aliases": [
+    "Labrador köpeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38726",
+   "sl": 81
+  },
+  {
+   "label": "Beagle",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21102",
+   "sl": 72
+  },
+  {
+   "label": "Chihuahua",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q653",
+   "sl": 71
+  },
+  {
+   "label": "Buldog",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38383",
+   "sl": 69
+  },
+  {
+   "label": "Golden Retriever",
+   "aliases": [
+    "Goldie"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38686",
+   "sl": 69
+  },
+  {
+   "label": "Dakhund",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29099",
+   "sl": 68
+  },
+  {
+   "label": "Rottweiler",
+   "aliases": [
+    "Rott"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39093",
+   "sl": 66
+  },
+  {
+   "label": "Akita",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29164",
+   "sl": 65
+  },
+  {
+   "label": "pug",
+   "aliases": [
+    "pag",
+    "mops",
+    "pug köpeği",
+    "pug köpekleri"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38698",
+   "sl": 62
+  },
+  {
+   "label": "Sibirya kurdu",
+   "aliases": [
+    "Haski",
+    "Husky",
+    "Hasky",
+    "Siberian wolf",
+    "Sibirya haskisi",
+    "Sibiryalı Haski"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39295",
+   "sl": 62
+  },
+  {
+   "label": "Dalmaçya köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17504",
+   "sl": 61
+  },
+  {
+   "label": "Boxer",
+   "aliases": [
+    "Boxer köpeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38496",
+   "sl": 61
+  },
+  {
+   "label": "Kaniş",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38904",
+   "sl": 61
+  },
+  {
+   "label": "Doberman",
+   "aliases": [
+    "Doberman pinscher",
+    "Dobermann",
+    "Dobermann Pinscher"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38358",
+   "sl": 60
+  },
+  {
+   "label": "Danua",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5414",
+   "sl": 60
+  },
+  {
+   "label": "Border collie",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37710",
+   "sl": 58
+  },
+  {
+   "label": "Chow Chow",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29013",
+   "sl": 56
+  },
+  {
+   "label": "Saint Bernard",
+   "aliases": [
+    "Senbernar",
+    "St. Bernhardshund"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38090",
+   "sl": 55
+  },
+  {
+   "label": "Afgan Tazısı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21080",
+   "sl": 54
+  },
+  {
+   "label": "Yorkshire teriyeri",
+   "aliases": [
+    "Yorkshire Terrier"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39330",
+   "sl": 54
+  },
+  {
+   "label": "greyhound",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38571",
+   "sl": 53
+  },
+  {
+   "label": "Tosa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38991",
+   "sl": 53
+  },
+  {
+   "label": "Basenji",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37871",
+   "sl": 52
+  },
+  {
+   "label": "Newfoundland",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38706",
+   "sl": 51
+  },
+  {
+   "label": "Shih tzu",
+   "aliases": [
+    "Şitsu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39357",
+   "sl": 51
+  },
+  {
+   "label": "Bull teriyer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38322",
+   "sl": 50
+  },
+  {
+   "label": "Maltese",
+   "aliases": [
+    "Malta köpeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38751",
+   "sl": 50
+  },
+  {
+   "label": "Samoyed",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q39002",
+   "sl": 50
+  },
+  {
+   "label": "Alaska kurdu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21206",
+   "sl": 49
+  },
+  {
+   "label": "Pekinez",
+   "aliases": [
+    "Pekingese"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38959",
+   "sl": 48
+  },
+  {
+   "label": "Shiba Inu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q39315",
+   "sl": 48
+  },
+  {
+   "label": "Fransız Buldoğu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29149",
+   "sl": 47
+  },
+  {
+   "label": "Tibet mastifi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q39322",
+   "sl": 47
+  },
+  {
+   "label": "Airedale teriyeri",
+   "aliases": [
+    "Airedale terrier",
+    "Airedale teryesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q37617",
+   "sl": 46
+  },
+  {
+   "label": "Shar-Pei",
+   "aliases": [
+    "Şar pey"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38972",
+   "sl": 46
+  },
+  {
+   "label": "Jack Russell teriyer",
+   "aliases": [
+    "Jack Russell",
+    "Parson Russell teriyer"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38287",
+   "sl": 45
+  },
+  {
+   "label": "Batı Highland beyaz teriyeri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q17510",
+   "sl": 44
+  },
+  {
+   "label": "Dogo Argentino",
+   "aliases": [
+    "Dogo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q37909",
+   "sl": 44
+  },
+  {
+   "label": "Alabay",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38570",
+   "sl": 44
+  },
+  {
+   "label": "Kafkas Nagazi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38576",
+   "sl": 44
+  },
+  {
+   "label": "İrlanda kurt köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38668",
+   "sl": 44
+  },
+  {
+   "label": "Landseer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38950",
+   "sl": 44
+  },
+  {
+   "label": "Bloodhound",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21098",
+   "sl": 43
+  },
+  {
+   "label": "Borzoy",
+   "aliases": [
+    "Rus kurt köpeği",
+    "Rus tazısı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q37866",
+   "sl": 43
+  },
+  {
+   "label": "bulmastif",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38080",
+   "sl": 43
+  },
+  {
+   "label": "İngiliz seteri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38309",
+   "sl": 43
+  },
+  {
+   "label": "Cane Corso Italiano",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q21082",
+   "sl": 42
+  },
+  {
+   "label": "Avustralya sığır çobanı köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37595",
+   "sl": 42
+  },
+  {
+   "label": "Gazal tazısı",
+   "aliases": [
+    "Arap tazısı",
+    "Gazel tazısı",
+    "İran tazısı",
+    "Saluki"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39108",
+   "sl": 42
+  },
+  {
+   "label": "Amerikan pit bull teriyeri",
+   "aliases": [
+    "Pitbull",
+    "Bull Terrier",
+    "Pit bull",
+    "Pitbul"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q37612",
+   "sl": 41
+  },
+  {
+   "label": "basset hound",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37716",
+   "sl": 41
+  },
+  {
+   "label": "İrlanda seteri",
+   "aliases": [
+    "İrlanda Setteri"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38761",
+   "sl": 41
+  },
+  {
+   "label": "Bichon frisé",
+   "aliases": [
+    "Bichon frise"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q37600",
+   "sl": 40
+  },
+  {
+   "label": "Amerikan Staffordshire teriyeri",
+   "aliases": [
+    "Amerikan Staffordshire teryesi",
+    "Amstaff"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q37688",
+   "sl": 40
+  },
+  {
+   "label": "İngiliz Cocker Spaniel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38533",
+   "sl": 40
+  },
+  {
+   "label": "Çekoslovak kurt köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38651",
+   "sl": 40
+  },
+  {
+   "label": "Puli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38864",
+   "sl": 40
+  },
+  {
+   "label": "Boston teriyeri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37550",
+   "sl": 39
+  },
+  {
+   "label": "Belçika çoban köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37624",
+   "sl": 39
+  },
+  {
+   "label": "Azawakh",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37859",
+   "sl": 39
+  },
+  {
+   "label": "Amerikan Cocker Spaniel",
+   "aliases": [
+    "American Cocker Spaniel"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38063",
+   "sl": 39
+  },
+  {
+   "label": "Lhasa apso",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38352",
+   "sl": 39
+  },
+  {
+   "label": "İrlanda Teriyeri",
+   "aliases": [
+    "İrlanda teriyesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38644",
+   "sl": 39
+  },
+  {
+   "label": "Pyrenees çoban köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37803",
+   "sl": 38
+  },
+  {
+   "label": "Minyatür Schnauzer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38999",
+   "sl": 38
+  },
+  {
+   "label": "Whippet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q39122",
+   "sl": 38
+  },
+  {
+   "label": "Foksteriyer",
+   "aliases": [
+    "Foksterye"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39220",
+   "sl": 38
+  },
+  {
+   "label": "Puanter",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q769804",
+   "sl": 37
+  },
+  {
+   "label": "Kısa tüylü Alman puanteri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38084",
+   "sl": 37
+  },
+  {
+   "label": "Napoli mastifi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38529",
+   "sl": 37
+  },
+  {
+   "label": "Vizsla",
+   "aliases": [
+    "Macar Vizsla"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38819",
+   "sl": 37
+  },
+  {
+   "label": "Affenpinscher",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7254",
+   "sl": 37
+  },
+  {
+   "label": "Korgi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q858459",
+   "sl": 36
+  },
+  {
+   "label": "Bergamasco çoban köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38238",
+   "sl": 36
+  },
+  {
+   "label": "Gordon Seter",
+   "aliases": [
+    "Gordon Setter"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38301",
+   "sl": 36
+  },
+  {
+   "label": "Bedlington teriyeri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37582",
+   "sl": 35
+  },
+  {
+   "label": "Brie çoban köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37821",
+   "sl": 35
+  },
+  {
+   "label": "Tüysüz Çin köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37892",
+   "sl": 35
+  },
+  {
+   "label": "Bretagne epanyölü",
+   "aliases": [
+    "Epagneul Breton"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38156",
+   "sl": 35
+  },
+  {
+   "label": "Bichon Bolognese",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37566",
+   "sl": 34
+  },
+  {
+   "label": "Telsi tüylü Alman puanteri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37811",
+   "sl": 34
+  },
+  {
+   "label": "Leonberger",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38487",
+   "sl": 34
+  },
+  {
+   "label": "Australian Kelpie",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37520",
+   "sl": 33
+  },
+  {
+   "label": "Anadolu çoban köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37541",
+   "sl": 33
+  },
+  {
+   "label": "Malinois",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38494",
+   "sl": 33
+  },
+  {
+   "label": "Yeni Gine şarkıcı köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38884",
+   "sl": 33
+  },
+  {
+   "label": "Brezilya Mastifi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37808",
+   "sl": 32
+  },
+  {
+   "label": "Aidi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37904",
+   "sl": 32
+  },
+  {
+   "label": "Berger Blanc Suisse",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37934",
+   "sl": 32
+  },
+  {
+   "label": "Japon köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38146",
+   "sl": 32
+  },
+  {
+   "label": "Kuvasz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38467",
+   "sl": 32
+  },
+  {
+   "label": "Şar köpeği",
+   "aliases": [
+    "Şar Dağları köpeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39408",
+   "sl": 32
+  },
+  {
+   "label": "Amerikan tilki tazısı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37514",
+   "sl": 31
+  },
+  {
+   "label": "Amerikan Eskimo köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37699",
+   "sl": 31
+  },
+  {
+   "label": "Portekiz su köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38559",
+   "sl": 31
+  },
+  {
+   "label": "Alman Pinscher",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37793",
+   "sl": 30
+  },
+  {
+   "label": "Amerikan su spanyeli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37856",
+   "sl": 30
+  },
+  {
+   "label": "Karelya ayı köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37950",
+   "sl": 30
+  },
+  {
+   "label": "Brüksel griffonu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38889",
+   "sl": 30
+  },
+  {
+   "label": "Amerikan tüysüz teriyeri",
+   "aliases": [
+    "American hairless terrier"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q37508",
+   "sl": 29
+  },
+  {
+   "label": "İngiliz fokshaundu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37789",
+   "sl": 29
+  },
+  {
+   "label": "Akbaş",
+   "aliases": [
+    "Akbaş Çoban Köpeği",
+    "Akbaş köpeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38175",
+   "sl": 29
+  },
+  {
+   "label": "Alaskan Klee Kai",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38152",
+   "sl": 28
+  },
+  {
+   "label": "Brezilya teriyeri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38621",
+   "sl": 28
+  },
+  {
+   "label": "Broholmer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37737",
+   "sl": 27
+  },
+  {
+   "label": "Flandre çoban köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37896",
+   "sl": 27
+  },
+  {
+   "label": "Yakut Laykası",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38020",
+   "sl": 27
+  },
+  {
+   "label": "İrlanda su spanyölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38162",
+   "sl": 27
+  },
+  {
+   "label": "Kishu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38342",
+   "sl": 27
+  },
+  {
+   "label": "Kangal köpeği",
+   "aliases": [
+    "Kangal",
+    "Sivas Kangal köpeği",
+    "Sivas Kangalı",
+    "Kangal çoban köpeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38508",
+   "sl": 27
+  },
+  {
+   "label": "Keeshond",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38843",
+   "sl": 27
+  },
+  {
+   "label": "Boerboel",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37589",
+   "sl": 26
+  },
+  {
+   "label": "Parson Russell teriyeri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38880",
+   "sl": 26
+  },
+  {
+   "label": "melez köpek",
+   "aliases": [
+    "sokak köpeği"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q38945",
+   "sl": 26
+  },
+  {
+   "label": "Alpine Dachsbracke",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37498",
+   "sl": 25
+  },
+  {
+   "label": "apenzellersennehund",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37697",
+   "sl": 25
+  },
+  {
+   "label": "Collie",
+   "aliases": [
+    "Colley"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1196071",
+   "sl": 24
+  },
+  {
+   "label": "Pudelpointer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38930",
+   "sl": 23
+  },
+  {
+   "label": "Porcelaine",
+   "aliases": [
+    "Porselen"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q39083",
+   "sl": 23
+  },
+  {
+   "label": "Yunan çoban köpeği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q10520346",
+   "sl": 22
+  },
+  {
+   "label": "Africanis",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q516079",
+   "sl": 22
+  },
+  {
+   "label": "Hamilton Tazısı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37978",
+   "sl": 22
+  },
+  {
+   "label": "Ariégeois",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37487",
+   "sl": 21
+  }
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "pool": "selale",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Niagara Şelalesi",
+   "aliases": [
+    "Atnalı Şelalesi",
+    "Niagara şelaleleri",
+    "Niyagara Çağlayanı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34221",
+   "sl": 135
+  },
+  {
+   "label": "Victoria Şelalesi",
+   "aliases": [
+    "Victoria Falls",
+    "Mosi-oa-Tunya",
+    "Victoria Çavlanı",
+    "Victoria Şelaleleri",
+    "Viktorya Şelaleleri",
+    "Viktorya Şelaleri",
+    "Viktorya Şelalesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q43278",
+   "sl": 111
+  },
+  {
+   "label": "Iguazú Şelalesi",
+   "aliases": [
+    "Iguazu",
+    "Iguaçu",
+    "Iguaçu Şelaleleri",
+    "Iguaçu Şelalesi",
+    "İguasu",
+    "Iguazú",
+    "Iguazu Şelaleleri",
+    "Iguazu şelalesi",
+    "Şeytan Gırtlağı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q36332",
+   "sl": 99
+  },
+  {
+   "label": "Angel Şelalesi",
+   "aliases": [
+    "Melek Şelalesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q80299",
+   "sl": 93
+  },
+  {
+   "label": "Rheinfall Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q214924",
+   "sl": 48
+  },
+  {
+   "label": "Dettifoss",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q210280",
+   "sl": 47
+  },
+  {
+   "label": "Jog Çavlanı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q672241",
+   "sl": 41
+  },
+  {
+   "label": "Seljalandsfoss",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q777882",
+   "sl": 41
+  },
+  {
+   "label": "Yosemite Şelaleleri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q491677",
+   "sl": 40
+  },
+  {
+   "label": "Goðafoss",
+   "aliases": [
+    "Gooafoss"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1137629",
+   "sl": 38
+  },
+  {
+   "label": "Kaieteur Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38120",
+   "sl": 38
+  },
+  {
+   "label": "Skógafoss",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1130718",
+   "sl": 37
+  },
+  {
+   "label": "Krimmler şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q639731",
+   "sl": 37
+  },
+  {
+   "label": "Murchison Şelaleleri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q495475",
+   "sl": 36
+  },
+  {
+   "label": "Kegon Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37580",
+   "sl": 35
+  },
+  {
+   "label": "Huangguoshu Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38432",
+   "sl": 34
+  },
+  {
+   "label": "Augrabies Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q39544",
+   "sl": 34
+  },
+  {
+   "label": "Jägala Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37401",
+   "sl": 33
+  },
+  {
+   "label": "Marmore Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38580",
+   "sl": 33
+  },
+  {
+   "label": "Keila Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38852",
+   "sl": 31
+  },
+  {
+   "label": "Ban Gioc-Detian Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q983252",
+   "sl": 30
+  },
+  {
+   "label": "Gocta Şelaleleri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q512389",
+   "sl": 28
+  },
+  {
+   "label": "Valaste Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37426",
+   "sl": 26
+  },
+  {
+   "label": "Nachi Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1365882",
+   "sl": 25
+  },
+  {
+   "label": "Churchill Nehri",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q291233",
+   "sl": 25
+  },
+  {
+   "label": "Öxaráfoss",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q307675",
+   "sl": 25
+  },
+  {
+   "label": "Sutherland Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38408",
+   "sl": 24
+  },
+  {
+   "label": "Düden Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2666468",
+   "sl": 22
+  },
+  {
+   "label": "Låtefossen",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37387",
+   "sl": 20
+  },
+  {
+   "label": "Shiraito Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38411",
+   "sl": 20
+  },
+  {
+   "label": "Uçan su",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2990535",
+   "sl": 19
+  },
+  {
+   "label": "Kivaç Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2994984",
+   "sl": 19
+  },
+  {
+   "label": "Laja Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q391146",
+   "sl": 19
+  },
+  {
+   "label": "High Force",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37389",
+   "sl": 19
+  },
+  {
+   "label": "Huka Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q38477",
+   "sl": 19
+  },
+  {
+   "label": "Smallwood Baraj Gölü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1539726",
+   "sl": 18
+  },
+  {
+   "label": "Powerscourt Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q552906",
+   "sl": 17
+  },
+  {
+   "label": "Browne Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q37305",
+   "sl": 17
+  },
+  {
+   "label": "Triberg Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q650634",
+   "sl": 16
+  },
+  {
+   "label": "Röthbach Şelalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q319104",
+   "sl": 15
+  }
+ ]
+}

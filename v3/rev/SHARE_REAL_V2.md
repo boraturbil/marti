@@ -15,15 +15,15 @@ User decision: no AI-estimated answer shares anywhere. Shares come from Google T
 
 ## Coverage
 
-- Questions: T2 (Trends) 34, A 5, B 1, no share 29.
-- Answers with signal in T2 lists: tr 0, topic(TR) 605, en-TR 0, en-world 0, topic-world 383.
-- No share: sinan_yapisi_01, ist_muze_01, ankara_ilce_01, turk_universitesi_01, antik_kent_tr_01, milli_park_tr_01, avrupa_kulubu_01, nba_takimi_01, f1_pilotu_01, spor_ekipmani_01, bilim_insani_01, insan_organi_01, degerli_tas_01, takimyildiz_01, turk_kebabi_01, peynir_cesidi_01, baharat_01, icecek_01, muzik_turu_01, turk_muzik_grubu_01, klasik_besteci_01, deniz_okyanus_01, dag_01, ada_01, antik_uygarlik_01, savas_antlasma_01, dunya_harikasi_01, dosya_uzantisi_01, bilgisayar_donanimi_01.
+- Questions: T2 (Trends) 79, A 5, B 1, no share 84.
+- Answers with signal in T2 lists: tr 0, topic(TR) 1612, en-TR 0, en-world 0, topic-world 425.
+- No share: sinan_yapisi_01, ist_muze_01, ankara_ilce_01, turk_universitesi_01, antik_kent_tr_01, milli_park_tr_01, avrupa_kulubu_01, nba_takimi_01, f1_pilotu_01, spor_ekipmani_01, bilim_insani_01, insan_organi_01, degerli_tas_01, takimyildiz_01, turk_kebabi_01, peynir_cesidi_01, baharat_01, icecek_01, muzik_turu_01, turk_muzik_grubu_01, klasik_besteci_01, deniz_okyanus_01, dag_01, ada_01, antik_uygarlik_01, savas_antlasma_01, dunya_harikasi_01, dosya_uzantisi_01, bilgisayar_donanimi_01, tr_gazete_01, tr_tv_kanali_01, tr_banka_01, cikolata_markasi_01, spor_markasi_01, uygulama_01, web_sitesi_01, teknoloji_sirketi_01, bilgisayar_markasi_01, yazilim_01, elektronik_markasi_01, fast_food_01, moda_markasi_01, gazli_icecek_01, motosiklet_markasi_01, saat_markasi_01, kozmetik_markasi_01, oyuncak_markasi_01, disney_filmi_01, marvel_filmi_01, oscar_filmi_01, anime_01, yabanci_dizi_01, super_kahraman_01, kutu_oyunu_01, dunya_muzesi_01, eurovision_tr_01, tablo_01, dunya_romani_01, tr_romani_01, tr_havalimani_01, dinozor_01, vitamin_01, tr_oyuncu_01, tr_halk_oyunu_01, abd_baskani_01, filozof_01, ressam_01, kasif_01, muharebe_01, yunan_tanri_01, nobel_edebiyat_01, dunya_yazari_01, firavun_01, tr_futbolcu_01, tr_olimpiyat_01, futbolcu_01, tenisci_01, nba_oyuncusu_01, ballon_dor_01, f1_takimi_01, sl_sampiyon_01, dk_ev_sahibi_01, stadyum_01, satranc_sampiyon_01.
 
 ## Per question
 
 | id | layer | mode | listed / candidates | tr / topic / en-TR / world | top 5 (%) | notes |
 |--|--|--|--|--|--|--|
-| ist_ilce_01 | T2 | tr:topic | 30/30 | 0/28/0/2 | Kadıköy 9.22, Esenyurt 6.83, Beylikdüzü 6.4, Maltepe 6.3, Beşiktaş 5.91 | 2 flagged answers (see Flagged answers) |
+| ist_ilce_01 | T2 | tr:topic | 30/30 | 0/30/0/0 | Kadıköy 8.21, Esenyurt 6.09, Kartal 5.73, Beylikdüzü 5.71, Maltepe 5.65 |  |
 | tr_il_01 | T2 | tr:topic | 30/30 | 0/30/0/0 | İstanbul 20.75, Ankara 15.04, İzmir 9.62, Bursa 6.98, Antalya 5.98 |  |
 | ulke_01 | T2 | mixed:topic | 30/30 | 0/30/0/30 | Türkiye 11.98, Amerika Birleşik Devletleri 10.16, Hindistan 7.12, Japonya 5.9, Birleşik Krallık 5.66 | 1 flagged answers (see Flagged answers) |
 | baskent_01 | T2 | mixed:topic | 30/30 | 0/27/0/33 | Ankara 12.51, Paris 10.81, Londra 10.4, Roma 6.56, Berlin 6.04 | 4 flagged answers (see Flagged answers) |
@@ -33,9 +33,9 @@ User decision: no AI-estimated answer shares anywhere. Shares come from Google T
 | tatli_01 | T2 | tr:topic | 22/25 | 0/23/0/0 | Çikolata 33.08, Çerez 25.76, Dondurma 15.71, Baklava 9.54, Sütlaç 3.89 | no topic entity (unranked): Bupyeon; 2 flagged answers (see Flagged answers) |
 | meyve_01 | T2 | tr:topic | 24/25 | 0/24/0/0 | Limon 17.5, Elma 11.53, Üzüm 9.75, Muz 8.36, Karpuz 6.37 |  |
 | sebze_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Patates 21.17, Domates 11.04, Soğan 9.24, Sarımsak 6.58, Nohut 6.25 |  |
-| hayvan_01 | T2 | tr:topic | 24/25 | 0/24/0/0 | aslan 30.37, ayıgiller 28.77, Örümcek 16.04, fil 15.83, domuz 2.07 | no topic entity (unranked): Güney örümcek maymunu; 1 flagged answers (see Flagged answers) |
+| hayvan_01 | T2 | tr:topic | 24/25 | 0/24/0/0 | Kedi 30.99, Köpek 20.27, Tavuk 18.55, At 12.84, aslan 4.09 |  |
 | meslek_01 | T2 | tr:topic | 18/25 | 0/18/0/0 | öğretmen 45.44, mühendis 22.79, şarkıcı 5.53, Aşçı 4.85, Berber 4.29 | no topic entity (unranked): pratisyen hekimlik, yazar, Elektrikçi, gazeteci, futbolcu, siyasetçi, bilim insanı; 7 flagged answers (see Flagged answers) |
-| spor_dali_01 | T2 | tr:topic | 21/25 | 0/20/0/1 | futbol 29.26, basketbol 14.81, voleybol 13.31, satranç 6.92, Formula 1 6.69 | no topic entity (unranked): sanat, taekwondo, bisiklet sporu; 5 flagged answers (see Flagged answers) |
+| spor_dali_01 | T2 | tr:topic | 22/25 | 0/20/0/2 | futbol 29.07, basketbol 14.7, voleybol 13.21, satranç 6.88, Formula 1 6.65 | no topic entity (unranked): taekwondo, bisiklet sporu; 5 flagged answers (see Flagged answers) |
 | turk_markasi_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Türkiye Cumhuriyeti Ziraat Bankası 11.6, Türk Telekom 10.33, BİM 10.32, Garanti BBVA 9.25, Turkcell 7.6 | 2 flagged answers (see Flagged answers) |
 | tarayici_01 | A | source | 6/6 | 6/0/0/0 | Google Chrome 79.39, Safari 13.21, Opera 2.57, Samsung Internet 2.4, Microsoft Edge 1.49 | kaynak_A StatCounter Global Stats, browser market share Turkey, all platforms (web-traffi (Oct 2026).  |
 | isletim_sistemi_01 | A | source | 5/5 | 5/0/0/0 | Android 61.61, iOS 18.66, Windows 17.62, Linux 1.2, macOS 0.91 | kaynak_A StatCounter Global Stats, OS market share Turkey, all platforms (web-traffic bas (Oct 2026).  |
@@ -45,7 +45,7 @@ User decision: no AI-estimated answer shares anywhere. Shares come from Google T
 | video_oyunu_01 | T2 | mixed:topic | 25/25 | 0/25/0/25 | Minecraft 28.52, Roblox 23.34, League of Legends 7.69, Valorant 7.52, Brawl Stars 6.2 |  |
 | telefon_markasi_01 | A | source | 5/5 | 5/0/0/0 | Apple 53.94, Samsung 21.28, Xiaomi 20, Oppo 2.76, Tecno Mobile 2.02 | kaynak_A StatCounter Global Stats, mobile vendor share Turkey (UA-based) (Oct 2026).  |
 | otomobil_markasi_01 | T2 | mixed:topic | 24/25 | 0/24/0/24 | Toyota 10.98, BMW 10.71, Mercedes 9.35, Honda 8.25, Volkswagen 6.48 |  |
-| havayolu_01 | T2 | mixed:topic | 25/25 | 0/25/0/25 | Türk Hava Yolları 33.87, Pegasus Hava Yolları 21.6, AJet 10.51, Ryanair 4.06, Delta Air Lines 3.93 | 2 flagged answers (see Flagged answers) |
+| havayolu_01 | T2 | mixed:topic | 25/25 | 0/14/0/35 | Türk Hava Yolları 39.54, Pegasus Hava Yolları 25.14, Ryanair 4.12, Delta Air Lines 4.02, American Airlines 3.6 | 12 flagged answers (see Flagged answers) |
 | turk_filmi_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Recep İvedik 18.72, Issız Adam 7.27, Organize İşler 7.11, G.O.R.A. 6.73, Kuru Otlar Üstüne 6.7 |  |
 | film_01 | T2 | mixed:topic | 25/25 | 0/25/0/25 | Yıldızlararası 8.16, Titanik 7.79, Baba 6.25, Avatar 6.19, Oppenheimer 6 |  |
 | turk_dizisi_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Kızılcık Şerbeti 18.52, Arka Sokaklar 10.94, Kurtlar Vadisi 8.13, Yalı Çapkını 7.96, Çukur 7.87 | 1 flagged answers (see Flagged answers) |
@@ -92,21 +92,119 @@ User decision: no AI-estimated answer shares anywhere. Shares come from Google T
 | yapay_zeka_01 | B | source | 5/5 | 5/0/0/0 | ChatGPT 76.29, Gemini 15.91, Claude 3.11, Copilot 2.98, Perplexity 1.71 | kaynak_B StatCounter AI Chatbot Market Share - Turkey (all platforms) (2026 (June)). unmapped source names: Phind |
 | dosya_uzantisi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | bilgisayar_donanimi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| tr_gazete_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| tr_tv_kanali_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| tr_banka_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| market_zinciri_01 | T2 | tr:topic | 15/25 | 0/13/0/2 | BİM 30.88, A101 26.94, Migros 19.6, ŞOK 12.67, CarrefourSA 4.52 | no topic entity (unranked): Pehlivanoğlu, File Market, DiaSA, Hakmar, Onur Market, Kim Market, Çağrı Market, Happy Center; 10 flagged answers (see Flagged answers) |
+| makarna_01 | T2 | tr:topic | 25/25 | 0/24/0/1 | Soba 32.24, Noodle 14.06, Lazanya 9.78, Arpa şehriye 6.93, Spagetti 5.01 | 1 flagged answers (see Flagged answers) |
+| kahve_cesidi_01 | T2 | tr:topic | 25/25 | 0/24/0/1 | Türk kahvesi 20.5, Espresso 18.33, Latte 16.12, Soğuk kahve 10.12, Cappuccino 9.55 | 1 flagged answers (see Flagged answers) |
+| ekmek_hamur_01 | T2 | tr:topic | 24/25 | 0/24/0/0 | Somun ekmek 34.41, Börek 19.86, Pankek 10.84, Mantı 8.48, Waffle 8.18 |  |
+| dunya_yemegi_01 | T2 | tr:topic | 24/25 | 0/24/0/0 | Pizza 46.27, Hamburger 20.18, Suşi 8.28, Lazanya 5.09, Taco 3.11 |  |
+| kuruyemis_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Fındık 15.03, Badem 11.68, Karpuz çekirdeği 10.45, Hurma 8.29, Kestane 8.03 |  |
+| sos_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Tahin sos 26.55, Karamel sosu 15.37, Beşamel sos 11, Pesto 7.5, Mayonez 6.94 |  |
+| zeytinyagli_01 | T2 | tr:topic | 24/25 | 0/24/0/0 | Zeytinyağlı kuru fasulye pilaki 14.3, Zeytinyağlı ıspanak 11.98, Zeytinyağlı karnabahar 10.65, Zeytinyağlı mantar 10.07, Zeytinyağlı enginar 7.38 |  |
+| meze_01 | T2 | tr:topic | 24/25 | 0/24/0/0 | Çiğ köfte 23.97, Atom 15.15, İçli köfte 10.56, Hamsi marin 6.81, Biber dolması 6.54 |  |
+| bakliyat_01 | T2 | tr:topic | 23/25 | 0/23/0/0 | Yeşil mercimek 20.75, Kırmızı mercimek 20.73, Şeker fasulye 16.65, Nohut 12.93, Kuru fasulye 8.13 |  |
+| cikolata_markasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| spor_markasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| uygulama_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| web_sitesi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| teknoloji_sirketi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| bilgisayar_markasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| yazilim_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| elektronik_markasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| fast_food_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| moda_markasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| gazli_icecek_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| motosiklet_markasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| saat_markasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| kozmetik_markasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| oyuncak_markasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| disney_filmi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| marvel_filmi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| oscar_filmi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| anime_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| yabanci_dizi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| super_kahraman_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| kutu_oyunu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| dunya_muzesi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| eurovision_tr_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| tablo_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| dunya_romani_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| tr_romani_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| tr_havalimani_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| tr_unesco_01 | T2 | tr:topic | 22/22 | 0/22/0/0 | Safranbolu 28.45, Efes 13.52, Göreme Millî Parkı ve Kapadokya 11.61, Göbeklitepe 9.94, Nemrut Dağı 5.69 |  |
+| cizgi_karakter_01 | T2 | tr:topic | 24/25 | 0/24/0/0 | Maşa ve Koca Ayı 16.59, Hello Kitty 16.4, Batman 11.87, Superman 7.41, Pikachu 7.4 |  |
+| oyun_karakteri_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Pikachu 30.85, Kirpi Sonic 20.04, Lara Croft 5.77, Kirpi Shadow 5.67, Angry Birds 5.28 |  |
+| hp_karakter_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Lord Voldemort 13.99, Hermione Granger 10.12, Albus Dumbledore 8.65, Severus Snape 8.01, Draco Malfoy 7.8 |  |
+| masal_01 | T2 | tr:topic | 25/25 | 0/24/0/1 | Külkedisi 15.48, Pamuk Prenses ve Yedi Cüceler 15.44, Kırmızı Başlıklı Kız 11.04, Rapunzel 10.37, Binbir Gece Masalları 4.79 | 1 flagged answers (see Flagged answers) |
+| dans_01 | T2 | tr:topic | 10/25 | 0/4/0/6 | Tango 29.15, Bale 18.49, Oryantal dans 10.01, Breakdance 8.67, Flamenko 7.76 | 6 flagged answers (see Flagged answers) |
+| yabanci_sarkici_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Michael Jackson 11.26, Taylor Swift 9.98, Shakira 8.93, Rihanna 8.53, Eminem 8.4 |  |
+| yonetmen_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Jackie Chan 16.99, Sylvester Stallone 12.53, Quentin Tarantino 8.06, Charlie Chaplin 7.47, George Clooney 5.97 |  |
+| abd_eyaleti_01 | T2 | tr:topic | 30/30 | 0/30/0/0 | Kaliforniya 14.1, Teksas 10.56, Florida 9.87, New Jersey 4.96, Alaska 4.13 |  |
+| alman_eyaleti_01 | T2 | tr:topic | 16/16 | 0/16/0/0 | Berlin 55.05, Hamburg 18.85, Bavyera 6.21, Kuzey Ren-Vestfalya 5.16, Baden-Württemberg 2.26 |  |
+| italya_bolgesi_01 | T2 | tr:topic | 20/20 | 0/20/0/0 | Sicilya 25.02, Toskana 16.19, Sardinya 10.97, Puglia 5.76, Lombardiya 4.18 |  |
+| kanada_eyalet_01 | T2 | tr:topic | 13/13 | 0/13/0/0 | Ontario 27.72, Britanya Kolumbiyası 18.63, Alberta 11.2, Québec 8.42, Saskatchewan 4.99 |  |
+| col_01 | T2 | tr:topic | 25/25 | 0/22/0/3 | Antarktika 26.24, Arabistan Çölü 16.41, Karakum Çölü 10.53, Sahra 7.71, Gobi Çölü 3.37 | 3 flagged answers (see Flagged answers) |
+| yanardag_01 | T2 | tr:topic | 25/25 | 0/24/0/1 | Ağrı Dağı 29.04, Santorini 28.74, Etna Yanardağı 8.02, Fuji Dağı 4.81, Olympus Mons 3.43 | 1 flagged answers (see Flagged answers) |
+| gol_01 | T2 | tr:topic | 25/25 | 0/23/0/2 | Van Gölü 28.35, Hazar Denizi 9.45, Como Gölü 7.56, Titikaka Gölü 7.37, Lut Gölü 6.81 | 3 flagged answers (see Flagged answers) |
+| selale_01 | T2 | tr:topic | 25/25 | 0/14/0/11 | Niagara Şelalesi 15.42, Angel Şelalesi 10.85, Iguazú Şelalesi 7.55, Gullfoss 7.44, Goðafoss 7.39 | 11 flagged answers (see Flagged answers) |
+| dil_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Türkçe 61.67, İngilizce 21.85, Arapça 4, Rusça 2.68, Almanca 2.3 |  |
+| kus_01 | T2 | tr:topic | 25/25 | 0/24/0/1 | Tavuk 43.1, Papağan 14.37, Kartal 9.32, Penguen 5.9, Baykuş 5.84 | 2 flagged answers (see Flagged answers) |
+| kopek_irki_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Kaniş 17.63, Pomeranian 11.19, Doberman 8.23, Golden Retriever 7.81, Buldog 7.63 |  |
+| kedi_irki_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | British Shorthair 29.43, Scottish Fold 17.32, Fars kedisi 8.27, Siyam kedisi 6.73, Maine Coon 5.98 |  |
+| balik_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Somon 21.71, Köpek balığı 20.3, Levrek 9.29, Alabalık 6.96, Beta 6.53 |  |
+| bocek_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Karınca 26.6, Bit 17.32, Sivrisinek 12.21, Pire 11.47, Çekirge 5.09 |  |
+| cicek_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Gül 28.35, Manolya 9.44, Orkide 8.4, Lavanta 7.48, Safran 6.35 | 1 flagged answers (see Flagged answers) |
+| agac_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Limon 17.34, Zeytin 13.4, Elma 11.34, Muz 8.27, Badem 6.99 |  |
+| dinozor_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| vitamin_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| olcu_birimi_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Gün 23.49, Gram 21.04, Kilometre 16.68, Ay 7.58, Kilogram 6.9 |  |
+| burc_01 | T2 | tr:topic | 12/12 | 0/12/0/0 | Akrep 9.7, Boğa 9.18, Oğlak 9.18, Kova 9.01, Başak 8.77 |  |
+| ulasim_araci_01 | T2 | tr:topic | 25/25 | 0/23/0/2 | Otomobil 36.75, Otobüs 15.98, Uçak 12.48, Motosiklet 7.87, Tren 4.12 | 2 flagged answers (see Flagged answers) |
+| izmir_ilce_01 | T2 | tr:topic | 30/30 | 0/30/0/0 | Buca 10.19, Çeşme 9.01, Karşıyaka 7.24, Bornova 5.09, Çiğli 4.75 |  |
+| antalya_ilce_01 | T2 | tr:topic | 19/19 | 0/19/0/0 | Alanya 34.56, Manavgat 15.36, Kemer 7.58, Kaş 6.63, Kepez 5.98 |  |
+| bursa_ilce_01 | T2 | tr:topic | 17/17 | 0/17/0/0 | İnegöl 23.51, Nilüfer 13.59, Gemlik 11.76, Osmangazi 10.22, Yıldırım 7.3 |  |
+| ist_semti_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Taksim 21.1, Nişantaşı 12.86, Karaköy 11.63, Eminönü 11.27, Maslak 9.14 |  |
+| tr_golu_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Abant Gölü 15.51, Van Gölü 14.32, Uzungöl 13.11, Salda Gölü 10.03, Tuz Gölü 9.3 |  |
+| tr_basbakan_01 | T2 | tr:topic | 27/27 | 0/26/0/1 | Recep Tayyip Erdoğan 26.12, İsmet İnönü 8.71, Necmettin Erbakan 8.48, Turgut Özal 7.47, Adnan Menderes 7.38 | 2 flagged answers (see Flagged answers) |
+| tr_sairi_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | II. Mehmed 19.72, Mevlânâ 12.43, Yunus Emre 9.41, Mehmet Âkif Ersoy 9.14, Nazım Hikmet 7.5 |  |
+| tr_sarkici_01 | T2 | tr:topic | 25/25 | 0/24/0/1 | İbrahim Tatlıses 10.79, Ferdi Tayfur 10.11, Sezen Aksu 9.73, Ahmet Kaya 9.57, Tarkan 8.57 | 1 flagged answers (see Flagged answers) |
+| tr_oyuncu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| tr_halk_oyunu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| abd_baskani_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| filozof_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| ressam_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| kasif_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| muharebe_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| yunan_tanri_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| nobel_edebiyat_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| dunya_yazari_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| firavun_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| tr_futbolcu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| tr_olimpiyat_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| futbolcu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| tenisci_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| nba_oyuncusu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| ballon_dor_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| f1_takimi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| sl_sampiyon_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| dk_ev_sahibi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| stadyum_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| satranc_sampiyon_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 
 ## Flagged answers (ambiguity detector)
 
 Raw search-term values are never used: every answer is measured as a Trends topic entity of the pool type (pool Wikidata QID -> Knowledge Graph mid, else autocomplete with an English type hint, else Wikidata label search with the hint). Answers that cannot be resolved stay unranked. Logged in `v3/tools/harvest/96_doubts.json`.
 
-- **ist_ilce_01**: Tuzla (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Kartal (tr: no measurable TR signal; worldwide value capped below the weakest TR answer)
 - **ulke_01**: Türkiye (tr: dominance cap, 9.2x the runner-up, capped at 3x)
 - **baskent_01**: Ottawa (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Canberra (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Yeni Delhi (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Ankara (tr: dominance cap, 31.6x the runner-up, capped at 3x)
 - **kahvaltilik_01**: yeşil zeytin (tr: no topic entity of the pool type, unranked (raw term not used)); bal-kaymak (tr: no topic entity of the pool type, unranked (raw term not used)); tereyağı (tr: no topic entity of the pool type, unranked (raw term not used)); tahin-pekmez (tr: entity "Tahini & Molasses [Food]" may be a different sense, check); salatalık (tr: no topic entity of the pool type, unranked (raw term not used))
 - **tatli_01**: Bupyeon (tr: no topic entity of the pool type, unranked (raw term not used)); Tatlı (tr: label equals the category word, its interest is the whole category; unranked)
-- **hayvan_01**: Güney örümcek maymunu (tr: no topic entity of the pool type, unranked (raw term not used))
 - **meslek_01**: pratisyen hekimlik (tr: no topic entity of the pool type, unranked (raw term not used)); yazar (tr: no topic entity of the pool type, unranked (raw term not used)); Elektrikçi (tr: no topic entity of the pool type, unranked (raw term not used)); gazeteci (tr: no topic entity of the pool type, unranked (raw term not used)); futbolcu (tr: no topic entity of the pool type, unranked (raw term not used)); siyasetçi (tr: no topic entity of the pool type, unranked (raw term not used)); bilim insanı (tr: no topic entity of the pool type, unranked (raw term not used))
-- **spor_dali_01**: sanat (tr: no topic entity of the pool type, unranked (raw term not used)); atletizm (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Bilardo (tr: entity "Cue sports [Sports]" may be a different sense, check); taekwondo (tr: no topic entity of the pool type, unranked (raw term not used)); bisiklet sporu (tr: no topic entity of the pool type, unranked (raw term not used))
+- **spor_dali_01**: atletizm (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Bilardo (tr: entity "Cue sports [Sports]" may be a different sense, check); taekwondo (tr: no topic entity of the pool type, unranked (raw term not used)); alpinizm (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); bisiklet sporu (tr: no topic entity of the pool type, unranked (raw term not used))
 - **turk_markasi_01**: ASELSAN (tr: entity "Aselsan [Arms manufacturers company]" may be a different sense, check); TUSAŞ (tr: entity "Turkish Aerospace Industries [Aerospace and defense company]" may be a different sense, check)
-- **havayolu_01**: Türk Hava Yolları (tr: entity "Turkish Airlines [Airline]" may be a different sense, check); Türk Hava Yolları (global: entity "Turkish Airlines [Airline]" may be a different sense, check)
+- **havayolu_01**: Türk Hava Yolları (tr: entity "Turkish Airlines [Airline]" may be a different sense, check); Air France (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); VietJet Air (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); United Airlines (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Norwegian (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); American Airlines (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Qantas (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Air Canada (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Malaysia Airlines (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Austrian Airlines (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Singapore Airlines (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Türk Hava Yolları (global: entity "Turkish Airlines [Airline]" may be a different sense, check)
 - **turk_dizisi_01**: Fatmagül'ün Suçu Ne? (tr: entity "What is Fatmagül's Fault? [Turkish television series]" may be a different sense, check)
 - **sarki_01**: Dağlar Dağlar (tr: entity "Ses Verin Sesime Dağlar [Song by Sabahat Akkiraz]" may be a different sense, check); Gülümse (tr: dominance cap, 28.9x the runner-up, capped at 3x)
 - **super_lig_01**: Galatasaray (tr: no topic entity of the pool type, unranked (raw term not used)); Fenerbahçe (tr: no topic entity of the pool type, unranked (raw term not used))
@@ -116,5 +214,19 @@ Raw search-term values are never used: every answer is measured as a Trends topi
 - **cumhurbaskani_01**: Mustafa Kemal Atatürk (tr: no topic entity of the pool type, unranked (raw term not used)); Recep Tayyip Erdoğan (tr: dominance cap, 11.9x the runner-up, capped at 3x)
 - **icat_01**: taş bıçak (tr: no topic entity of the pool type, unranked (raw term not used)); ateş yakma (tr: no topic entity of the pool type, unranked (raw term not used)); ot yatak (tr: no topic entity of the pool type, unranked (raw term not used)); kemik iğne (tr: no topic entity of the pool type, unranked (raw term not used)); çömlek (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); ekmek (tr: no topic entity of the pool type, unranked (raw term not used)); ip (tr: no topic entity of the pool type, unranked (raw term not used)); kayık (tr: no topic entity of the pool type, unranked (raw term not used)); kil fırın (tr: no topic entity of the pool type, unranked (raw term not used)); obsidyen ayna (tr: no topic entity of the pool type, unranked (raw term not used)); yelkenli (tr: no topic entity of the pool type, unranked (raw term not used)); kamış kalem (tr: no topic entity of the pool type, unranked (raw term not used)); ustura (tr: no topic entity of the pool type, unranked (raw term not used)); sabun (tr: no topic entity of the pool type, unranked (raw term not used)); sandalye (tr: no topic entity of the pool type, unranked (raw term not used)); cam kap (tr: no topic entity of the pool type, unranked (raw term not used)); Saat (tr: dominance cap, 9.1x the runner-up, capped at 3x)
 - **nehir_01**: Amazon (tr: no topic entity of the pool type, unranked (raw term not used)); Ren (tr: no topic entity of the pool type, unranked (raw term not used)); Amazon (global: no topic entity of the pool type, unranked (raw term not used)); Ren (global: no topic entity of the pool type, unranked (raw term not used))
+- **market_zinciri_01**: Pehlivanoğlu (tr: no topic entity of the pool type, unranked (raw term not used)); File Market (tr: no topic entity of the pool type, unranked (raw term not used)); DiaSA (tr: no topic entity of the pool type, unranked (raw term not used)); Seç Market (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Hakmar (tr: no topic entity of the pool type, unranked (raw term not used)); Onur Market (tr: no topic entity of the pool type, unranked (raw term not used)); Kim Market (tr: no topic entity of the pool type, unranked (raw term not used)); Çağrı Market (tr: no topic entity of the pool type, unranked (raw term not used)); Happy Center (tr: no topic entity of the pool type, unranked (raw term not used)); Yunus Market (tr: no measurable TR signal; worldwide value capped below the weakest TR answer)
+- **makarna_01**: Orecchiette (tr: no measurable TR signal; worldwide value capped below the weakest TR answer)
+- **kahve_cesidi_01**: Frappuccino (tr: no measurable TR signal; worldwide value capped below the weakest TR answer)
+- **masal_01**: Parmak Kız (tr: no measurable TR signal; worldwide value capped below the weakest TR answer)
+- **dans_01**: Flamenko (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Vals (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Capoeira (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Polka (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Haka dansı (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Salsa (tr: no measurable TR signal; worldwide value capped below the weakest TR answer)
+- **col_01**: Libya Çölü (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Kevir Çölü (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Patagonya Çölü (tr: no measurable TR signal; worldwide value capped below the weakest TR answer)
+- **yanardag_01**: Popocatépetl Yanardağı (tr: no measurable TR signal; worldwide value capped below the weakest TR answer)
+- **gol_01**: Huron Gölü (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Albert Gölü (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Van Gölü (tr: dominance cap, 4.5x the runner-up, capped at 3x)
+- **selale_01**: Dettifoss (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Seljalandsfoss (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Kaieteur Şelalesi (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Skógafoss (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Murchison Şelaleleri (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Huangguoshu Şelalesi (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Jägala Şelalesi (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Marmore Şelalesi (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Keila Şelalesi (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Ban Gioc-Detian Şelalesi (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Gocta Şelaleleri (tr: no measurable TR signal; worldwide value capped below the weakest TR answer)
+- **kus_01**: Doğan (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Tavuk (tr: dominance cap, 7.7x the runner-up, capped at 3x)
+- **cicek_01**: Gül (tr: dominance cap, 3.5x the runner-up, capped at 3x)
+- **ulasim_araci_01**: Zeplin (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Troleybüs (tr: no measurable TR signal; worldwide value capped below the weakest TR answer)
+- **tr_basbakan_01**: Suat Hayri Ürgüplü (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Recep Tayyip Erdoğan (tr: dominance cap, 12.1x the runner-up, capped at 3x)
+- **tr_sarkici_01**: Serhat Hacıpaşalıoğlu (tr: no measurable TR signal; worldwide value capped below the weakest TR answer)
 
 Mode: APPLIED to data/q_demo*.js and data/share/*

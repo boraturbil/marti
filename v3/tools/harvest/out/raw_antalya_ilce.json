@@ -1,0 +1,164 @@
+{
+ "pool": "antalya_ilce",
+ "mode": "k",
+ "expect": 19,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Alanya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q171810",
+   "sl": 88
+  },
+  {
+   "label": "Kemer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q217047",
+   "sl": 55
+  },
+  {
+   "label": "Manavgat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q81643",
+   "sl": 53
+  },
+  {
+   "label": "Kaş",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1004438",
+   "sl": 43
+  },
+  {
+   "label": "Demre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q188950",
+   "sl": 42
+  },
+  {
+   "label": "Finike",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1012894",
+   "sl": 39
+  },
+  {
+   "label": "Gazipaşa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q844779",
+   "sl": 37
+  },
+  {
+   "label": "Serik",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1012849",
+   "sl": 33
+  },
+  {
+   "label": "Elmalı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1013462",
+   "sl": 30
+  },
+  {
+   "label": "Korkuteli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1004462",
+   "sl": 29
+  },
+  {
+   "label": "Kumluca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1004471",
+   "sl": 29
+  },
+  {
+   "label": "Gündoğmuş",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q327508",
+   "sl": 24
+  },
+  {
+   "label": "Akseki",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q421462",
+   "sl": 23
+  },
+  {
+   "label": "İbradı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q343180",
+   "sl": 23
+  },
+  {
+   "label": "Aksu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q421618",
+   "sl": 21
+  },
+  {
+   "label": "Konyaaltı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1783599",
+   "sl": 19
+  },
+  {
+   "label": "Kepez",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q727065",
+   "sl": 18
+  },
+  {
+   "label": "Muratpaşa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1503514",
+   "sl": 16
+  },
+  {
+   "label": "Döşemealtı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1027553",
+   "sl": 14
+  }
+ ]
+}

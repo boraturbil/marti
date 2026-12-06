@@ -1,0 +1,4298 @@
+{
+  "pool": "meyve",
+  "mode": "a",
+  "expect": null,
+  "target": 150,
+  "source": [
+    "trwiki",
+    "wikidata"
+  ],
+  "trimmed": 0,
+  "rows": [
+    {
+      "label": "Ayçekirdeği",
+      "aliases": [
+        "Ay çekirdeği"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ayçekirdeği",
+      "sl": 0
+    },
+    {
+      "label": "Beyaz sapot",
+      "aliases": [
+        "Casimiroa edulis"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Beyaz sapot",
+      "sl": 0
+    },
+    {
+      "label": "Çalı domatesleri",
+      "aliases": [
+        "Çalı domates",
+        "Çalı domatesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çalı domatesleri",
+      "sl": 0
+    },
+    {
+      "label": "Karadut",
+      "aliases": [
+        "Kara dut"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Karadut",
+      "sl": 0
+    },
+    {
+      "label": "Kavun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kavun",
+      "sl": 0
+    },
+    {
+      "label": "Kayısı",
+      "aliases": [
+        "Gaysı",
+        "Kaysı",
+        "Gayısı",
+        "Kayısı meyvesi",
+        "Zerdali"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kayısı",
+      "sl": 0
+    },
+    {
+      "label": "Koca yemiş",
+      "aliases": [
+        "Arbutus unedo",
+        "Kocayemiş",
+        "Çilek ağacı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Koca yemiş",
+      "sl": 0
+    },
+    {
+      "label": "Longan",
+      "aliases": [
+        "Dimocarpus longan",
+        "Pailin Longan",
+        "Ta-ngen"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Longan",
+      "sl": 0
+    },
+    {
+      "label": "Meyve ağacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meyve ağacı",
+      "sl": 0
+    },
+    {
+      "label": "Tamarillo",
+      "aliases": [
+        "Solanum betaceum"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tamarillo",
+      "sl": 0
+    },
+    {
+      "label": "Üzüm",
+      "aliases": [
+        "Şaraplık üzüm",
+        "Üzümcülük"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Üzüm",
+      "sl": 0
+    },
+    {
+      "label": "Vaccinium myrtillus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Vaccinium myrtillus",
+      "sl": 0
+    },
+    {
+      "label": "Viburnum edule",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Viburnum edule",
+      "sl": 0
+    },
+    {
+      "label": "Salatalık",
+      "aliases": [
+        "Cucumis sativus",
+        "Hıyar"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Salatalık",
+      "sl": 0
+    },
+    {
+      "label": "Bakka",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bakka",
+      "sl": 0
+    },
+    {
+      "label": "Orman meyvesi",
+      "aliases": [
+        "Orman meyveleri",
+        "Kırmızı meyveler",
+        "Yabani meyveler",
+        "yumuşak meyveler"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Orman meyvesi",
+      "sl": 0
+    },
+    {
+      "label": "Ahududu",
+      "aliases": [
+        "Frambuaz"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ahududu",
+      "sl": 0
+    },
+    {
+      "label": "Arctostaphylos uva-ursi",
+      "aliases": [
+        "Ayı üzümü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Arctostaphylos uva-ursi",
+      "sl": 0
+    },
+    {
+      "label": "Berberis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Berberis",
+      "sl": 0
+    },
+    {
+      "label": "Beyaz frenk üzümü",
+      "aliases": [
+        "Ribes silvestre"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Beyaz frenk üzümü",
+      "sl": 0
+    },
+    {
+      "label": "Böğürtlen",
+      "aliases": [
+        "Rubus fruticosus",
+        "Dikendutu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Böğürtlen",
+      "sl": 0
+    },
+    {
+      "label": "Çakal eriği",
+      "aliases": [
+        "Prunus spinosa",
+        "Güvem eriği",
+        "Gövem",
+        "Gövem eriği",
+        "Göğem eriği",
+        "Güvem"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çakal eriği",
+      "sl": 0
+    },
+    {
+      "label": "Empetrum",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Empetrum",
+      "sl": 0
+    },
+    {
+      "label": "Fragaria",
+      "aliases": [
+        "çilek"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fragaria",
+      "sl": 0
+    },
+    {
+      "label": "Fragaria vesca",
+      "aliases": [
+        "Dağ çileği",
+        "Yabani çilek"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fragaria vesca",
+      "sl": 0
+    },
+    {
+      "label": "Kızılcık",
+      "aliases": [
+        "Ergençiçeği",
+        "Kiren"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kızılcık",
+      "sl": 0
+    },
+    {
+      "label": "Muz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Muz",
+      "sl": 0
+    },
+    {
+      "label": "Siyah frenk üzümü",
+      "aliases": [
+        "Ribes nigrum"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Siyah frenk üzümü",
+      "sl": 0
+    },
+    {
+      "label": "Yaban mersini",
+      "aliases": [
+        "Likapa",
+        "Ligarba",
+        "Ayı üzümü",
+        "Çay üzümü",
+        "Vaccinum myrtillus",
+        "Yabanmersini"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yaban mersini",
+      "sl": 0
+    },
+    {
+      "label": "Armut",
+      "aliases": [
+        "Armut ağacı",
+        "Pyrus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Armut",
+      "sl": 0
+    },
+    {
+      "label": "Perry",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Perry",
+      "sl": 0
+    },
+    {
+      "label": "Avokado",
+      "aliases": [
+        "Persea americana",
+        "Avakado",
+        "Amerikan armudu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Avokado",
+      "sl": 0
+    },
+    {
+      "label": "Türkiye'de avokado üretimi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Türkiye'de avokado üretimi",
+      "sl": 0
+    },
+    {
+      "label": "Carnegiea",
+      "aliases": [
+        "Saguora",
+        "Saguaro"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Carnegiea",
+      "sl": 0
+    },
+    {
+      "label": "Cereus repandus",
+      "aliases": [
+        "Peru Elma Kaktüsü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cereus repandus",
+      "sl": 0
+    },
+    {
+      "label": "Cucumis metuliferus",
+      "aliases": [
+        "Kivano",
+        "Afrika boynuzlu kavunu",
+        "Kiwano"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cucumis metuliferus",
+      "sl": 0
+    },
+    {
+      "label": "Ficus platypoda",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ficus platypoda",
+      "sl": 0
+    },
+    {
+      "label": "Hint inciri",
+      "aliases": [
+        "Frenk inciri",
+        "Dikenli incir",
+        "Dikenliincir",
+        "Kaynana dili",
+        "Opuntia ficus-indica"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hint inciri",
+      "sl": 0
+    },
+    {
+      "label": "Hurma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hurma",
+      "sl": 0
+    },
+    {
+      "label": "Hurma ağacı",
+      "aliases": [
+        "Phoenix dactylifera"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hurma ağacı",
+      "sl": 0
+    },
+    {
+      "label": "Hylocereus undatus",
+      "aliases": [
+        "Organic-dragon-fruit"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hylocereus undatus",
+      "sl": 0
+    },
+    {
+      "label": "Kaynanadili",
+      "aliases": [
+        "Eşek inciri",
+        "Opuntia",
+        "Nopalea"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kaynanadili",
+      "sl": 0
+    },
+    {
+      "label": "Marula",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Marula",
+      "sl": 0
+    },
+    {
+      "label": "Pitaya",
+      "aliases": [
+        "Pithaya",
+        "Ejder meyvesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pitaya",
+      "sl": 0
+    },
+    {
+      "label": "Solanum centrale",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Solanum centrale",
+      "sl": 0
+    },
+    {
+      "label": "Solanum incanum",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Solanum incanum",
+      "sl": 0
+    },
+    {
+      "label": "Stenocereus thurberi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Stenocereus thurberi",
+      "sl": 0
+    },
+    {
+      "label": "Yucca baccata",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yucca baccata",
+      "sl": 0
+    },
+    {
+      "label": "Domates",
+      "aliases": [
+        "Solanum lycopersicum",
+        "Lycopersicum esculantum",
+        "Domatez",
+        "Pomidor",
+        "Lycopersicum esculentum",
+        "kızanak",
+        "domat"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Domates",
+      "sl": 0
+    },
+    {
+      "label": "Kurutulmuş domates",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kurutulmuş domates",
+      "sl": 0
+    },
+    {
+      "label": "Lycopersicon esculentum",
+      "aliases": [
+        "Rio grande domatesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lycopersicon esculentum",
+      "sl": 0
+    },
+    {
+      "label": "Greyfurt",
+      "aliases": [
+        "Citrus x paradisi",
+        "Citrus paradisi",
+        "Greyfrut"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Greyfurt",
+      "sl": 0
+    },
+    {
+      "label": "Daklat Nur",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Daklat Nur",
+      "sl": 0
+    },
+    {
+      "label": "Phoenix canariensis",
+      "aliases": [
+        "Kanarya adaları palmiyesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Phoenix canariensis",
+      "sl": 0
+    },
+    {
+      "label": "Cucumis melo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cucumis melo",
+      "sl": 0
+    },
+    {
+      "label": "Kanarya kavun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kanarya kavun",
+      "sl": 0
+    },
+    {
+      "label": "Kavun reçeli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kavun reçeli",
+      "sl": 0
+    },
+    {
+      "label": "Kayısı çekirdeği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kayısı çekirdeği",
+      "sl": 0
+    },
+    {
+      "label": "Kayısı likörü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kayısı likörü",
+      "sl": 0
+    },
+    {
+      "label": "Kayısı reçeli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kayısı reçeli",
+      "sl": 0
+    },
+    {
+      "label": "Kuru kayısı",
+      "aliases": [
+        "Kuru Kaysı",
+        "Kuru Gaysı",
+        "Kuru Gayısı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kuru kayısı",
+      "sl": 0
+    },
+    {
+      "label": "Arek cevizi",
+      "aliases": [
+        "Areca catechu",
+        "Arek palmiyesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Arek cevizi",
+      "sl": 0
+    },
+    {
+      "label": "Bostan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bostan",
+      "sl": 0
+    },
+    {
+      "label": "Ceviz",
+      "aliases": [
+        "koz"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ceviz",
+      "sl": 0
+    },
+    {
+      "label": "Denizanası ağacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Denizanası ağacı",
+      "sl": 0
+    },
+    {
+      "label": "Hindistan cevizi",
+      "aliases": [
+        "Cocos nucifera",
+        "Hindistancevizi",
+        "Hindistan ceviz",
+        "Narcıl"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hindistan cevizi",
+      "sl": 0
+    },
+    {
+      "label": "Kamkat",
+      "aliases": [
+        "Kumkuat",
+        "Fortunella"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kamkat",
+      "sl": 0
+    },
+    {
+      "label": "Kan portakalı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kan portakalı",
+      "sl": 0
+    },
+    {
+      "label": "Klemantin",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Klemantin",
+      "sl": 0
+    },
+    {
+      "label": "Tarihi Cümbez Ağacı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tarihi Cümbez Ağacı",
+      "sl": 0
+    },
+    {
+      "label": "Trabzon hurması",
+      "aliases": [
+        "Diospyros kaki",
+        "Cennet elması",
+        "Trabzonhurması",
+        "Cennet hurması",
+        "Batum hurması"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Trabzon hurması",
+      "sl": 0
+    },
+    {
+      "label": "Şarap festivali",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şarap festivali",
+      "sl": 0
+    },
+    {
+      "label": "Chiquita Brands International",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Chiquita Brands International",
+      "sl": 0
+    },
+    {
+      "label": "Karaköprü narı",
+      "aliases": [
+        "Alibaba"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Karaköprü narı",
+      "sl": 0
+    },
+    {
+      "label": "Nar",
+      "aliases": [
+        "Punica granatum"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nar",
+      "sl": 0
+    },
+    {
+      "label": "Suruç narı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Suruç narı",
+      "sl": 0
+    },
+    {
+      "label": "Şeftali",
+      "aliases": [
+        "Prunus persica",
+        "Şeftali çekirdeği",
+        "şeftali ağacı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şeftali",
+      "sl": 0
+    },
+    {
+      "label": "Bayramiç beyazı",
+      "aliases": [
+        "Beyaz tüysüzü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bayramiç beyazı",
+      "sl": 0
+    },
+    {
+      "label": "Bursa şeftalisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bursa şeftalisi",
+      "sl": 0
+    },
+    {
+      "label": "Babako",
+      "aliases": [
+        "Vasconcellea heilbornii",
+        "Vasconcellea x heilbornii"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Babako",
+      "sl": 0
+    },
+    {
+      "label": "Çerimoya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çerimoya",
+      "sl": 0
+    },
+    {
+      "label": "Ekmek ağacı",
+      "aliases": [
+        "Artocarpus altilis",
+        "Ekmekağacı",
+        "Ekmekağacı meyvesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ekmek ağacı",
+      "sl": 0
+    },
+    {
+      "label": "Kakao çekirdeği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kakao çekirdeği",
+      "sl": 0
+    },
+    {
+      "label": "Liçi",
+      "aliases": [
+        "Lychee",
+        "Litchi",
+        "Litchi chinensis"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Liçi",
+      "sl": 0
+    },
+    {
+      "label": "Yıldız meyvesi",
+      "aliases": [
+        "Karambola"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yıldız meyvesi",
+      "sl": 0
+    },
+    {
+      "label": "Asma yaprağı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Asma yaprağı",
+      "sl": 0
+    },
+    {
+      "label": "Koruk suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Koruk suyu",
+      "sl": 0
+    },
+    {
+      "label": "Suma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Suma",
+      "sl": 0
+    },
+    {
+      "label": "Kiraz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kiraz",
+      "sl": 0
+    },
+    {
+      "label": "Maraska vişnesi",
+      "aliases": [
+        "Marasca vişnesi",
+        "Marasca"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Maraska vişnesi",
+      "sl": 0
+    },
+    {
+      "label": "Vitis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Vitis",
+      "sl": 0
+    },
+    {
+      "label": "Vitis aestivalis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Vitis aestivalis",
+      "sl": 0
+    },
+    {
+      "label": "Ampelografi",
+      "aliases": [
+        "Ampelograf"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ampelografi",
+      "sl": 0
+    },
+    {
+      "label": "Vitis International Variety Catalogue",
+      "aliases": [
+        "VIVC"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Vitis International Variety Catalogue",
+      "sl": 0
+    },
+    {
+      "label": "Bakliyat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bakliyat",
+      "sl": 0
+    },
+    {
+      "label": "Bal kabağı",
+      "aliases": [
+        "Balkabakları",
+        "Cucurbita moschata",
+        "Balkabağı",
+        "Balkabak"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bal kabağı",
+      "sl": 0
+    },
+    {
+      "label": "Cucurbita pepo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cucurbita pepo",
+      "sl": 0
+    },
+    {
+      "label": "Meşe palamudu kabağı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meşe palamudu kabağı",
+      "sl": 0
+    },
+    {
+      "label": "Parlayan salatalık deneyi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Parlayan salatalık deneyi",
+      "sl": 0
+    },
+    {
+      "label": "Salatalık turşusu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Salatalık turşusu",
+      "sl": 0
+    },
+    {
+      "label": "Crème de banane",
+      "aliases": [
+        "Muz likörü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Crème de banane",
+      "sl": 0
+    },
+    {
+      "label": "Arabiata sos",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Arabiata sos",
+      "sl": 0
+    },
+    {
+      "label": "Cincinnati chili",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cincinnati chili",
+      "sl": 0
+    },
+    {
+      "label": "Domates sosu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Domates sosu",
+      "sl": 0
+    },
+    {
+      "label": "Ragù",
+      "aliases": [
+        "Ragu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ragù",
+      "sl": 0
+    },
+    {
+      "label": "Salsa",
+      "aliases": [
+        "Salsa sosu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Salsa (sos)",
+      "sl": 0
+    },
+    {
+      "label": "Domates salçası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Domates salçası",
+      "sl": 0
+    },
+    {
+      "label": "Domates suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Domates suyu",
+      "sl": 0
+    },
+    {
+      "label": "Konserve domates",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Konserve domates",
+      "sl": 0
+    },
+    {
+      "label": "Salça",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Salça",
+      "sl": 0
+    },
+    {
+      "label": "Daiquiri",
+      "aliases": [
+        "Dondurulmuş daiquiri",
+        "Hemingway daiquiri",
+        "Papa doble",
+        "Mulata daiquiri",
+        "Old rose daiquiri",
+        "Muzlu daiquiri",
+        "Frozen daiquiri",
+        "Çilekli daiquiri",
+        "Banana daiquiri",
+        "Strawberry daiquiri"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Daiquiri",
+      "sl": 0
+    },
+    {
+      "label": "Diet Coke Lime",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Diet Coke Lime",
+      "sl": 0
+    },
+    {
+      "label": "Kurutulmuş misket limonu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kurutulmuş misket limonu",
+      "sl": 0
+    },
+    {
+      "label": "Limeade",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Limeade",
+      "sl": 0
+    },
+    {
+      "label": "Misket limonu",
+      "aliases": [
+        "Lime",
+        "Lim"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Misket limonu",
+      "sl": 0
+    },
+    {
+      "label": "Rose's",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rose's",
+      "sl": 0
+    },
+    {
+      "label": "Ajwa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ajwa (hurma)",
+      "sl": 0
+    },
+    {
+      "label": "Khalas",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Khalas (hurma)",
+      "sl": 0
+    },
+    {
+      "label": "Mabroom",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mabroom",
+      "sl": 0
+    },
+    {
+      "label": "Mazafati",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mazafati",
+      "sl": 0
+    },
+    {
+      "label": "Medjool",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Medjool",
+      "sl": 0
+    },
+    {
+      "label": "Piarom",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Piarom",
+      "sl": 0
+    },
+    {
+      "label": "Sukkari",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sukkari",
+      "sl": 0
+    },
+    {
+      "label": "Zahidi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zahidi (hurma)",
+      "sl": 0
+    },
+    {
+      "label": "Sebze bahçesi",
+      "aliases": [
+        "ev bahçesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sebze bahçesi",
+      "sl": 0
+    },
+    {
+      "label": "Amasya elması",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Amasya elması",
+      "sl": 0
+    },
+    {
+      "label": "Batum elması",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Batum elması",
+      "sl": 0
+    },
+    {
+      "label": "Çiçek elması",
+      "aliases": [
+        "Malus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çiçek elması",
+      "sl": 0
+    },
+    {
+      "label": "Elma",
+      "aliases": [
+        "Elmalar",
+        "Malus domestica",
+        "Hüryemez elması",
+        "Demir elması",
+        "Elma kültivarları"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Elma",
+      "sl": 0
+    },
+    {
+      "label": "Fuji",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fuji (elma)",
+      "sl": 0
+    },
+    {
+      "label": "Golden delicious elması",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Golden delicious elması",
+      "sl": 0
+    },
+    {
+      "label": "Hemşin elması",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hemşin elması",
+      "sl": 0
+    },
+    {
+      "label": "Jonathan elması",
+      "aliases": [
+        "Jonathan"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Jonathan elması",
+      "sl": 0
+    },
+    {
+      "label": "Laz elması",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Laz elması",
+      "sl": 0
+    },
+    {
+      "label": "Malus × robusta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Malus × robusta",
+      "sl": 0
+    },
+    {
+      "label": "Malus rockii",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Malus rockii",
+      "sl": 0
+    },
+    {
+      "label": "Malus sieversii",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Malus sieversii",
+      "sl": 0
+    },
+    {
+      "label": "Yomra elması",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yomra elması",
+      "sl": 0
+    },
+    {
+      "label": "Prunus",
+      "aliases": [
+        "Amygdaleae"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Prunus",
+      "sl": 0
+    },
+    {
+      "label": "Beyaz kiraz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Beyaz kiraz",
+      "sl": 0
+    },
+    {
+      "label": "Vişne",
+      "aliases": [
+        "Prunus cerasus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Vişne",
+      "sl": 0
+    },
+    {
+      "label": "Çançuri",
+      "aliases": [
+        "Cancur"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çançuri",
+      "sl": 0
+    },
+    {
+      "label": "Erik",
+      "aliases": [
+        "Prunus domestica"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Erik",
+      "sl": 0
+    },
+    {
+      "label": "Karayemiş",
+      "aliases": [
+        "Prunus laurocerasus",
+        "Laz kirazı",
+        "Taflan",
+        "Laurocerasus officinalis",
+        "Tahnal",
+        "Tanal"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Karayemiş",
+      "sl": 0
+    },
+    {
+      "label": "Kiraz çiçeği",
+      "aliases": [
+        "Sakura"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kiraz çiçeği",
+      "sl": 0
+    },
+    {
+      "label": "Kiraz eriği",
+      "aliases": [
+        "Prunus cerasifera",
+        "Prunus divaricata"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kiraz eriği",
+      "sl": 0
+    },
+    {
+      "label": "Mahlep",
+      "aliases": [
+        "Prunus mahaleb",
+        "Mehlep"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mahlep",
+      "sl": 0
+    },
+    {
+      "label": "Malatya kayısısı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Malatya kayısısı",
+      "sl": 0
+    },
+    {
+      "label": "Prunus mume",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Prunus mume",
+      "sl": 0
+    },
+    {
+      "label": "Mürdüm eriği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mürdüm eriği",
+      "sl": 0
+    },
+    {
+      "label": "Prunus × dasycarpa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Prunus × dasycarpa",
+      "sl": 0
+    },
+    {
+      "label": "Prunus armeniaca",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Prunus armeniaca",
+      "sl": 0
+    },
+    {
+      "label": "Prunus avium",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Prunus avium",
+      "sl": 0
+    },
+    {
+      "label": "Prunus subg. Amygdalus",
+      "aliases": [
+        "Amygdalus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Prunus subg. Amygdalus",
+      "sl": 0
+    },
+    {
+      "label": "Prunus subg. Cerasus",
+      "aliases": [
+        "Kiraz ağacı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Prunus subg. Cerasus",
+      "sl": 0
+    },
+    {
+      "label": "Prunus scoparia",
+      "aliases": [
+        "Amygdalus scoparia"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Prunus scoparia",
+      "sl": 0
+    },
+    {
+      "label": "Prunus serrulata",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Prunus serrulata",
+      "sl": 0
+    },
+    {
+      "label": "Prunus vachuschtii",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Prunus vachuschtii",
+      "sl": 0
+    },
+    {
+      "label": "Yeşil erik",
+      "aliases": [
+        "Can erik",
+        "Can eriği",
+        "Papaz erik",
+        "Papaz eriği"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yeşil erik",
+      "sl": 0
+    },
+    {
+      "label": "Fête des Vignerons",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fête des Vignerons",
+      "sl": 0
+    },
+    {
+      "label": "Asil çürüme",
+      "aliases": [
+        "Botrytize",
+        "Pourriture noble",
+        "Noble rot",
+        "Edelfäule",
+        "Muffa nobile",
+        "Aszúsodás"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Asil çürüme",
+      "sl": 0
+    },
+    {
+      "label": "Bağ",
+      "aliases": [
+        "Bağcılık",
+        "Viticulture",
+        "Üzüm bağı",
+        "Bağcı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bağ (tarım)",
+      "sl": 0
+    },
+    {
+      "label": "Bağcılıkta olgunlaşma",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bağcılıkta olgunlaşma",
+      "sl": 0
+    },
+    {
+      "label": "Büyük Fransız Şarap Hastalığı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Büyük Fransız Şarap Hastalığı",
+      "sl": 0
+    },
+    {
+      "label": "Gverda Bağları",
+      "aliases": [
+        "Güverda Bağları"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gverda Bağları",
+      "sl": 0
+    },
+    {
+      "label": "Hasat",
+      "aliases": [
+        "Bağ bozumu",
+        "Bağbozumu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hasat (şarap)",
+      "sl": 0
+    },
+    {
+      "label": "Lomaşeni Bağları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lomaşeni Bağları",
+      "sl": 0
+    },
+    {
+      "label": "Lucius Junius Moderatus Columella",
+      "aliases": [
+        "Columella"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lucius Junius Moderatus Columella",
+      "sl": 0
+    },
+    {
+      "label": "Millésime",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Millésime",
+      "sl": 0
+    },
+    {
+      "label": "Şarap Üreticisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şarap Üreticisi",
+      "sl": 0
+    },
+    {
+      "label": "Terroir",
+      "aliases": [
+        "Teruar"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Terroir",
+      "sl": 0
+    },
+    {
+      "label": "Brezilya'da muz üretimi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Brezilya'da muz üretimi",
+      "sl": 0
+    },
+    {
+      "label": "Dole Food Company",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dole Food Company",
+      "sl": 0
+    },
+    {
+      "label": "Peşmelba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Peşmelba",
+      "sl": 0
+    },
+    {
+      "label": "Hindistan cevizi ağacından düştüğünü mü sanıyorsun?",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hindistan cevizi ağacından düştüğünü mü sanıyorsun?",
+      "sl": 0
+    },
+    {
+      "label": "Hindistan cevizi yağı",
+      "aliases": [
+        "Hindistancevizi yağı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hindistan cevizi yağı",
+      "sl": 0
+    },
+    {
+      "label": "Kopra",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kopra",
+      "sl": 0
+    },
+    {
+      "label": "Dağ papayası",
+      "aliases": [
+        "Vasconcellea pubescens"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dağ papayası",
+      "sl": 0
+    },
+    {
+      "label": "Cimin Üzümü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cimin Üzümü",
+      "sl": 0
+    },
+    {
+      "label": "Hvançkara",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hvançkara",
+      "sl": 0
+    },
+    {
+      "label": "Monosepaj",
+      "aliases": [
+        "Single varietal",
+        "Mono-cépage"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Monosepaj",
+      "sl": 0
+    },
+    {
+      "label": "Tarsus Beyazı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tarsus Beyazı",
+      "sl": 0
+    },
+    {
+      "label": "Yayla Üzüm Çeşidi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yayla Üzüm Çeşidi ( Vitis vinifera L. )",
+      "sl": 0
+    },
+    {
+      "label": "Üzüm suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Üzüm suyu",
+      "sl": 0
+    },
+    {
+      "label": "Şarap",
+      "aliases": [
+        "mey"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şarap",
+      "sl": 0
+    },
+    {
+      "label": "Şarapçılık",
+      "aliases": [
+        "Vinifikasyon"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şarapçılık",
+      "sl": 0
+    },
+    {
+      "label": "1976 Paris şarap tadımı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:1976 Paris şarap tadımı",
+      "sl": 0
+    },
+    {
+      "label": "Baharatlı şarap",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Baharatlı şarap",
+      "sl": 0
+    },
+    {
+      "label": "Beaujolais",
+      "aliases": [
+        "Beaujolais şarabı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Beaujolais (şarap)",
+      "sl": 0
+    },
+    {
+      "label": "Beyaz şarap",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Beyaz şarap",
+      "sl": 0
+    },
+    {
+      "label": "Beyaz Zinfandel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Beyaz Zinfandel",
+      "sl": 0
+    },
+    {
+      "label": "Chardonnay",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Chardonnay",
+      "sl": 0
+    },
+    {
+      "label": "Cibre",
+      "aliases": [
+        "Posa"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cibre",
+      "sl": 0
+    },
+    {
+      "label": "Dom Pérignon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dom Pérignon (şarap)",
+      "sl": 0
+    },
+    {
+      "label": "Elma şarabı",
+      "aliases": [
+        "Cider"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Elma şarabı",
+      "sl": 0
+    },
+    {
+      "label": "Fortifiye şarap",
+      "aliases": [
+        "Likör şarabı",
+        "Güçlendirilmiş şarap"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fortifiye şarap",
+      "sl": 0
+    },
+    {
+      "label": "Gadaçrili Gora",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gadaçrili Gora",
+      "sl": 0
+    },
+    {
+      "label": "In vino veritas",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:In vino veritas",
+      "sl": 0
+    },
+    {
+      "label": "İbn Farid",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:İbn Farid",
+      "sl": 0
+    },
+    {
+      "label": "İçki yarışması",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:İçki yarışması",
+      "sl": 0
+    },
+    {
+      "label": "Kırmızı şarap",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kırmızı şarap",
+      "sl": 0
+    },
+    {
+      "label": "Komandarya",
+      "aliases": [
+        "Gumandarya"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Komandarya",
+      "sl": 0
+    },
+    {
+      "label": "Köpeköldüren",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Köpeköldüren (şarap)",
+      "sl": 0
+    },
+    {
+      "label": "Madeira şarabı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Madeira şarabı",
+      "sl": 0
+    },
+    {
+      "label": "Porto şarabı",
+      "aliases": [
+        "Port"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Porto şarabı",
+      "sl": 0
+    },
+    {
+      "label": "Roze",
+      "aliases": [
+        "Roze şarap"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Roze",
+      "sl": 0
+    },
+    {
+      "label": "Sangria",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sangria",
+      "sl": 0
+    },
+    {
+      "label": "Sherry",
+      "aliases": [
+        "Şeri"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sherry",
+      "sl": 0
+    },
+    {
+      "label": "Şarap barı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şarap barı",
+      "sl": 0
+    },
+    {
+      "label": "Şarap derecelendirmesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şarap derecelendirmesi",
+      "sl": 0
+    },
+    {
+      "label": "Şarap kokteyli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şarap kokteyli",
+      "sl": 0
+    },
+    {
+      "label": "Uluslararası Bağ ve Şarap Örgütü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Uluslararası Bağ ve Şarap Örgütü",
+      "sl": 0
+    },
+    {
+      "label": "Vermut",
+      "aliases": [
+        "Vermouth"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Vermut",
+      "sl": 0
+    },
+    {
+      "label": "Zimoloji",
+      "aliases": [
+        "Zimürji",
+        "Zimolog",
+        "Zimürjist"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zimoloji",
+      "sl": 0
+    },
+    {
+      "label": "Cevizli sucuk",
+      "aliases": [
+        "Churchkhela",
+        "Kedi bacağı",
+        "Orcik",
+        "Köme",
+        "Çurçhela",
+        "sucuk"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cevizli sucuk",
+      "sl": 0
+    },
+    {
+      "label": "Meyve",
+      "aliases": [
+        "Meyva",
+        "Meyveler",
+        "Meyvelerin özellikleri",
+        "Yemiş"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meyve",
+      "sl": 0
+    },
+    {
+      "label": "Acai üzümü",
+      "aliases": [
+        "Açaí palmiyesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Acai üzümü",
+      "sl": 0
+    },
+    {
+      "label": "Actinidia arguta",
+      "aliases": [
+        "Sibirya kivisi",
+        "Hardy kivi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Actinidia arguta",
+      "sl": 0
+    },
+    {
+      "label": "Adi alıç",
+      "aliases": [
+        "Crataegus monogyna",
+        "Geyik dikeni"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Adi alıç",
+      "sl": 0
+    },
+    {
+      "label": "Amerika ahududu",
+      "aliases": [
+        "Rubus strigosus",
+        "Rubus idaeus strigosus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Amerika ahududu",
+      "sl": 0
+    },
+    {
+      "label": "Ananas",
+      "aliases": [
+        "Ananas ağacı",
+        "Ananas comosus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ananas",
+      "sl": 0
+    },
+    {
+      "label": "Ayva",
+      "aliases": [
+        "Cydonia oblonga",
+        "Cydonia"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ayva",
+      "sl": 0
+    },
+    {
+      "label": "Barbados kirazı",
+      "aliases": [
+        "Malpighia emarginata"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Barbados kirazı",
+      "sl": 0
+    },
+    {
+      "label": "Çin koca yemişi",
+      "aliases": [
+        "Myrica rubra"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Çin koca yemişi",
+      "sl": 0
+    },
+    {
+      "label": "Durian",
+      "aliases": [
+        "Durio zibethinus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Durian",
+      "sl": 0
+    },
+    {
+      "label": "Gonnara",
+      "aliases": [
+        "Ziziphus lotus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gonnara",
+      "sl": 0
+    },
+    {
+      "label": "Guava",
+      "aliases": [
+        "Psidium"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Guava",
+      "sl": 0
+    },
+    {
+      "label": "İğde",
+      "aliases": [
+        "İğde ağacı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:İğde",
+      "sl": 0
+    },
+    {
+      "label": "İspanyol enginarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:İspanyol enginarı",
+      "sl": 0
+    },
+    {
+      "label": "Karpuz çarkıfeleği",
+      "aliases": [
+        "Passiflora vitifolia"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Karpuz çarkıfeleği",
+      "sl": 0
+    },
+    {
+      "label": "Kivi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kivi (bitki)",
+      "sl": 0
+    },
+    {
+      "label": "Klimakterik",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Klimakterik (botanik)",
+      "sl": 0
+    },
+    {
+      "label": "Kuşburnu",
+      "aliases": [
+        "Rosa canina",
+        "Yabani gül",
+        "Yabangülü",
+        "itburnu",
+        "Yaban gülü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kuşburnu",
+      "sl": 0
+    },
+    {
+      "label": "Limon",
+      "aliases": [
+        "Limon ağacı",
+        "Limon suyu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Limon",
+      "sl": 0
+    },
+    {
+      "label": "Malta eriği",
+      "aliases": [
+        "Eriobotrya japonica",
+        "Maltaeriği",
+        "Mespilus japonica",
+        "Photinia japonica",
+        "Yenidünya"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Malta eriği",
+      "sl": 0
+    },
+    {
+      "label": "Mandalina",
+      "aliases": [
+        "Citrus reticulata",
+        "Mandalin"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mandalina",
+      "sl": 0
+    },
+    {
+      "label": "Mangostan",
+      "aliases": [
+        "Mangosteen",
+        "Garcinia mangostana"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mangostan",
+      "sl": 0
+    },
+    {
+      "label": "Muşmula",
+      "aliases": [
+        "Töngel",
+        "Beşbıyık",
+        "Ezgil",
+        "Döngele",
+        "Mespilus germanica"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Muşmula",
+      "sl": 0
+    },
+    {
+      "label": "Nuks",
+      "aliases": [
+        "Nus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nuks",
+      "sl": 0
+    },
+    {
+      "label": "Palamut",
+      "aliases": [
+        "Meşe palamudu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Palamut (yemiş)",
+      "sl": 0
+    },
+    {
+      "label": "Papaya",
+      "aliases": [
+        "Carica papaya",
+        "Kavunağacı",
+        "Kavun ağacı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Papaya",
+      "sl": 0
+    },
+    {
+      "label": "Pomoloji",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pomoloji",
+      "sl": 0
+    },
+    {
+      "label": "Psidium dumetorum",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Psidium dumetorum",
+      "sl": 0
+    },
+    {
+      "label": "Psidium littorale",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Psidium littorale",
+      "sl": 0
+    },
+    {
+      "label": "Synsepalum dulcificum",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Synsepalum dulcificum",
+      "sl": 0
+    },
+    {
+      "label": "Şekerelması",
+      "aliases": [
+        "Annona squamosa"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şekerelması",
+      "sl": 0
+    },
+    {
+      "label": "Ugni molinae",
+      "aliases": [
+        "Şili guavası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ugni molinae",
+      "sl": 0
+    },
+    {
+      "label": "Üvez",
+      "aliases": [
+        "Sorbus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Üvez (bitki)",
+      "sl": 0
+    },
+    {
+      "label": "Vazakulam ananası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Vazakulam ananası",
+      "sl": 0
+    },
+    {
+      "label": "Yalancı iğde",
+      "aliases": [
+        "Hippophae",
+        "Çıçırgan"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yalancı iğde",
+      "sl": 0
+    },
+    {
+      "label": "Bergamot",
+      "aliases": [
+        "Bergamut",
+        "Citrus bergamia"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bergamot",
+      "sl": 0
+    },
+    {
+      "label": "Citrus medica",
+      "aliases": [
+        "Ağaçkavunu",
+        "Ağaç kavunu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Citrus medica",
+      "sl": 0
+    },
+    {
+      "label": "Laraha",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Laraha",
+      "sl": 0
+    },
+    {
+      "label": "Narenciye",
+      "aliases": [
+        "Turunçgiller",
+        "Turunçgil",
+        "Sitrus",
+        "Citrus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Narenciye",
+      "sl": 0
+    },
+    {
+      "label": "Pomelo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pomelo",
+      "sl": 0
+    },
+    {
+      "label": "Poncirus trifoliata",
+      "aliases": [
+        "Üç yaprak"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Poncirus trifoliata",
+      "sl": 0
+    },
+    {
+      "label": "Satsuma",
+      "aliases": [
+        "Rize mandalinası",
+        "Citrus unshiu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Satsuma",
+      "sl": 0
+    },
+    {
+      "label": "Sitrik asit",
+      "aliases": [
+        "Sitrat",
+        "Limon tuzu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sitrik asit",
+      "sl": 0
+    },
+    {
+      "label": "Tangerina",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tangerina",
+      "sl": 0
+    },
+    {
+      "label": "Turunç",
+      "aliases": [
+        "Citrus aurantium",
+        "Acı portakal",
+        "Sevilla portakalı",
+        "narenç"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Turunç",
+      "sl": 0
+    },
+    {
+      "label": "Yafa portakalı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yafa portakalı",
+      "sl": 0
+    },
+    {
+      "label": "Yuzu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yuzu",
+      "sl": 0
+    },
+    {
+      "label": "Mors",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mors (içecek)",
+      "sl": 0
+    },
+    {
+      "label": "Otai",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Otai",
+      "sl": 0
+    },
+    {
+      "label": "Pálinka",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pálinka",
+      "sl": 0
+    },
+    {
+      "label": "Mr. Potato Head",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mr. Potato Head",
+      "sl": 0
+    },
+    {
+      "label": "Pijamalı Muzlar",
+      "aliases": [
+        "Bananas in Pyjamas"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pijamalı Muzlar",
+      "sl": 0
+    },
+    {
+      "label": "Kurutulmuş meyve",
+      "aliases": [
+        "kuruyemiş"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kurutulmuş meyve",
+      "sl": 0
+    },
+    {
+      "label": "Kurutulmuş Trabzon hurması",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kurutulmuş Trabzon hurması",
+      "sl": 0
+    },
+    {
+      "label": "Kuru üzüm",
+      "aliases": [
+        "Üzüm kurusu",
+        "kişmiş"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kuru üzüm",
+      "sl": 0
+    },
+    {
+      "label": "Aşure",
+      "aliases": [
+        "Aşura",
+        "Aşure tatlısı",
+        "Nuh'un pudingi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Aşure",
+      "sl": 0
+    },
+    {
+      "label": "Etimek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Etimek",
+      "sl": 0
+    },
+    {
+      "label": "Komposto",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Komposto",
+      "sl": 0
+    },
+    {
+      "label": "Kompot",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kompot",
+      "sl": 0
+    },
+    {
+      "label": "Meyve salatası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meyve salatası",
+      "sl": 0
+    },
+    {
+      "label": "Meyveli kek",
+      "aliases": [
+        "Fruitcake"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meyveli kek",
+      "sl": 0
+    },
+    {
+      "label": "Murabba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Murabba (tatlı)",
+      "sl": 0
+    },
+    {
+      "label": "Pestil",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pestil",
+      "sl": 0
+    },
+    {
+      "label": "Portakallı ördek",
+      "aliases": [
+        "Duck à l'orange",
+        "Canard à l'orange"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Portakallı ördek",
+      "sl": 0
+    },
+    {
+      "label": "Tutti frutti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tutti frutti",
+      "sl": 0
+    },
+    {
+      "label": "Umeboshi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Umeboshi",
+      "sl": 0
+    },
+    {
+      "label": "Aken",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Aken (botanik)",
+      "sl": 0
+    },
+    {
+      "label": "Buğdaysı meyve",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Buğdaysı meyve",
+      "sl": 0
+    },
+    {
+      "label": "Drupa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Drupa",
+      "sl": 0
+    },
+    {
+      "label": "Infructescence",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Infructescence",
+      "sl": 0
+    },
+    {
+      "label": "Kapsül",
+      "aliases": [
+        "Koruncak"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kapsül (bitki)",
+      "sl": 0
+    },
+    {
+      "label": "Kupula",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kupula",
+      "sl": 0
+    },
+    {
+      "label": "Kuru yemiş",
+      "aliases": [
+        "Tanımlama bilgisi",
+        "Kuruyemiş"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kuru yemiş",
+      "sl": 0
+    },
+    {
+      "label": "Meyve morfolojisi",
+      "aliases": [
+        "meyveler"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meyve morfolojisi",
+      "sl": 0
+    },
+    {
+      "label": "Yalancı meyve",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yalancı meyve",
+      "sl": 0
+    },
+    {
+      "label": "Yumuşak çekirdekliler",
+      "aliases": [
+        "Pome"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yumuşak çekirdekliler",
+      "sl": 0
+    },
+    {
+      "label": "Portakal",
+      "aliases": [
+        "Citrus sinensis"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Portakal",
+      "sl": 0
+    },
+    {
+      "label": "Meyve suyu",
+      "aliases": [
+        "Meyve suları"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meyve suyu",
+      "sl": 0
+    },
+    {
+      "label": "Kenevir suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kenevir suyu",
+      "sl": 0
+    },
+    {
+      "label": "Meyve sıkacağı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meyve sıkacağı",
+      "sl": 0
+    },
+    {
+      "label": "Noni suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Noni suyu",
+      "sl": 0
+    },
+    {
+      "label": "Salatalık suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Salatalık suyu",
+      "sl": 0
+    },
+    {
+      "label": "Sebze suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sebze suyu",
+      "sl": 0
+    },
+    {
+      "label": "Smoothie",
+      "aliases": [
+        "sumuti"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Smoothie",
+      "sl": 0
+    },
+    {
+      "label": "Kalkanlı Anıt Zeytin Ağaçları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kalkanlı Anıt Zeytin Ağaçları",
+      "sl": 0
+    },
+    {
+      "label": "Zeytin",
+      "aliases": [
+        "Olea europaea",
+        "Zeytincilik",
+        "Olea europea"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zeytin",
+      "sl": 0
+    },
+    {
+      "label": "Zeytin sineği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zeytin sineği",
+      "sl": 0
+    },
+    {
+      "label": "Zeytinyağı",
+      "aliases": [
+        "Zeytin yağı",
+        "Zeytinyağ"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zeytinyağı",
+      "sl": 0
+    },
+    {
+      "label": "Annona senegalensis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Annona senegalensis",
+      "sl": 0
+    },
+    {
+      "label": "Baobab",
+      "aliases": [
+        "Adansonia",
+        "Baobab ağacı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Baobab",
+      "sl": 0
+    },
+    {
+      "label": "Büyük baobab",
+      "aliases": [
+        "Adansonia grandidieri"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Büyük baobab",
+      "sl": 0
+    },
+    {
+      "label": "Carissa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Carissa",
+      "sl": 0
+    },
+    {
+      "label": "Coffea",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Coffea",
+      "sl": 0
+    },
+    {
+      "label": "Cordia sinensis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cordia sinensis",
+      "sl": 0
+    },
+    {
+      "label": "Demirhindi",
+      "aliases": [
+        "Tamarindus indica"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Demirhindi",
+      "sl": 0
+    },
+    {
+      "label": "Ficus sycomorus",
+      "aliases": [
+        "Cümbez"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ficus sycomorus",
+      "sl": 0
+    },
+    {
+      "label": "Karpuz",
+      "aliases": [
+        "Citrullus vulgaris",
+        "KARBUZ",
+        "Citrullus lanatus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Karpuz",
+      "sl": 0
+    },
+    {
+      "label": "Kigelia",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kigelia",
+      "sl": 0
+    },
+    {
+      "label": "Lodoicea",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lodoicea",
+      "sl": 0
+    },
+    {
+      "label": "Misvak ağacı",
+      "aliases": [
+        "Salvadora persica"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Misvak ağacı",
+      "sl": 0
+    },
+    {
+      "label": "Natal eriği",
+      "aliases": [
+        "Carissa macrocarpa"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Natal eriği",
+      "sl": 0
+    },
+    {
+      "label": "Solanum aethiopicum",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Solanum aethiopicum",
+      "sl": 0
+    },
+    {
+      "label": "Solanum macrocarpon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Solanum macrocarpon",
+      "sl": 0
+    },
+    {
+      "label": "Su kabağı",
+      "aliases": [
+        "Lagenaria siceraria",
+        "Sukabağı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Su kabağı",
+      "sl": 0
+    },
+    {
+      "label": "Artocarpus heterophyllus",
+      "aliases": [
+        "Jackfruit",
+        "Jak",
+        "Jak meyvesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Artocarpus heterophyllus",
+      "sl": 0
+    },
+    {
+      "label": "Hünnap",
+      "aliases": [
+        "Ünnap",
+        "Hünap",
+        "Çigde",
+        "Ziziphus zizyphus",
+        "Ziziphus jujuba",
+        "İnnap"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hünnap",
+      "sl": 0
+    },
+    {
+      "label": "İncir",
+      "aliases": [
+        "Ficus carica"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:İncir",
+      "sl": 0
+    },
+    {
+      "label": "Mangifera griffithii",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mangifera griffithii",
+      "sl": 0
+    },
+    {
+      "label": "Mango",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mango",
+      "sl": 0
+    },
+    {
+      "label": "Patlıcan",
+      "aliases": [
+        "Solanum melongena"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Patlıcan",
+      "sl": 0
+    },
+    {
+      "label": "Rambutan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rambutan",
+      "sl": 0
+    },
+    {
+      "label": "Rubus fraxinifolius",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rubus fraxinifolius",
+      "sl": 0
+    },
+    {
+      "label": "Rubus rosifolius",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rubus rosifolius",
+      "sl": 0
+    },
+    {
+      "label": "Salacca zalacca",
+      "aliases": [
+        "Salak"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Salacca zalacca",
+      "sl": 0
+    },
+    {
+      "label": "Rubus idaeus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rubus idaeus",
+      "sl": 0
+    },
+    {
+      "label": "Rubus laciniatus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rubus laciniatus",
+      "sl": 0
+    },
+    {
+      "label": "Rubus plicatus",
+      "aliases": [
+        "Rubus spicifolius"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rubus plicatus",
+      "sl": 0
+    },
+    {
+      "label": "Acı biber",
+      "aliases": [
+        "Kırmızı biber",
+        "Çili"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Acı biber",
+      "sl": 0
+    },
+    {
+      "label": "Bayağı papav",
+      "aliases": [
+        "Asimina triloba"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Bayağı papav",
+      "sl": 0
+    },
+    {
+      "label": "Ribes glandulosum",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ribes glandulosum",
+      "sl": 0
+    },
+    {
+      "label": "Rubus loganobaccus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rubus loganobaccus",
+      "sl": 0
+    },
+    {
+      "label": "Rubus ursinus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rubus ursinus",
+      "sl": 0
+    },
+    {
+      "label": "Greyfurt suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Greyfurt suyu",
+      "sl": 0
+    },
+    {
+      "label": "Rani",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Rani (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Botrytis cinerea",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Botrytis cinerea",
+      "sl": 0
+    },
+    {
+      "label": "Sudachi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sudachi",
+      "sl": 0
+    },
+    {
+      "label": "Beta oksidasyonu",
+      "aliases": [
+        "Beta oksidasyon",
+        "Yağ asidi oksidasyonu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Beta oksidasyonu",
+      "sl": 0
+    },
+    {
+      "label": "Krebs döngüsü",
+      "aliases": [
+        "Sitrik asit çevrimi",
+        "Krebs devri",
+        "Krebs çevrimi",
+        "Sitrik asit döngüsü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Krebs döngüsü",
+      "sl": 0
+    },
+    {
+      "label": "Albert Szent-Györgyi",
+      "aliases": [
+        "Albert Szent-Gyoergyi",
+        "Albert Szent-Georgi",
+        "A. Szent-Györgyi",
+        "A. Szent-Gyoergyi",
+        "Albert Szent-Gyorgi",
+        "Albert von Szent-Gyorgyi",
+        "Szent-Györgyi Albert"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Albert Szent-Györgyi",
+      "sl": 0
+    },
+    {
+      "label": "Eau de vie",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Eau de vie",
+      "sl": 0
+    },
+    {
+      "label": "Meyve brendisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meyve brendisi",
+      "sl": 0
+    },
+    {
+      "label": "Slivovitz",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Slivovitz",
+      "sl": 0
+    },
+    {
+      "label": "Alkolsüz elma şarabı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Alkolsüz elma şarabı",
+      "sl": 0
+    },
+    {
+      "label": "Hindistan cevizi suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hindistan cevizi suyu",
+      "sl": 0
+    },
+    {
+      "label": "Hindistan cevizi sütü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hindistan cevizi sütü",
+      "sl": 0
+    },
+    {
+      "label": "Amarula",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Amarula",
+      "sl": 0
+    },
+    {
+      "label": "Aperol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Aperol",
+      "sl": 0
+    },
+    {
+      "label": "Crème de cerise",
+      "aliases": [
+        "Vişne likörü",
+        "Vişne brendisi",
+        "Kirschwasser"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Crème de cerise",
+      "sl": 0
+    },
+    {
+      "label": "Passoã",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Passoã",
+      "sl": 0
+    },
+    {
+      "label": "Safari",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Safari (içki)",
+      "sl": 0
+    },
+    {
+      "label": "Umeshu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Umeshu",
+      "sl": 0
+    },
+    {
+      "label": "Meyve şarabı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Meyve şarabı",
+      "sl": 0
+    },
+    {
+      "label": "Ahududu suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ahududu suyu",
+      "sl": 0
+    },
+    {
+      "label": "Ananas suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ananas suyu",
+      "sl": 0
+    },
+    {
+      "label": "Kızılcık suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kızılcık suyu",
+      "sl": 0
+    },
+    {
+      "label": "Kuru erik suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kuru erik suyu",
+      "sl": 0
+    },
+    {
+      "label": "Limonane",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Limonane",
+      "sl": 0
+    },
+    {
+      "label": "Limonata",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Limonata",
+      "sl": 0
+    },
+    {
+      "label": "Nar suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nar suyu",
+      "sl": 0
+    },
+    {
+      "label": "Vişne suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Vişne suyu",
+      "sl": 0
+    },
+    {
+      "label": "Almdudler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Almdudler",
+      "sl": 0
+    },
+    {
+      "label": "Fanta",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fanta",
+      "sl": 0
+    },
+    {
+      "label": "Fioravanti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fioravanti",
+      "sl": 0
+    },
+    {
+      "label": "Manzanita Sol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Manzanita Sol",
+      "sl": 0
+    },
+    {
+      "label": "Portello",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Portello (marka)",
+      "sl": 0
+    },
+    {
+      "label": "Kuş üzümü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kuş üzümü",
+      "sl": 0
+    },
+    {
+      "label": "Limon likörü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Limon likörü",
+      "sl": 0
+    },
+    {
+      "label": "Limoncello",
+      "aliases": [
+        "Crema di limoncello"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Limoncello",
+      "sl": 0
+    },
+    {
+      "label": "Kissel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kissel",
+      "sl": 0
+    },
+    {
+      "label": "Chiles en nogada",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Chiles en nogada",
+      "sl": 0
+    },
+    {
+      "label": "Mancha manteles",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mancha manteles",
+      "sl": 0
+    },
+    {
+      "label": "Ambrosia",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ambrosia (meyve salatası)",
+      "sl": 0
+    },
+    {
+      "label": "Güllaç",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Güllaç",
+      "sl": 0
+    },
+    {
+      "label": "Hawaii meyveli buz tatlısı",
+      "aliases": [
+        "Hawaii buzlu meyvesi",
+        "Hawaii meyveli buz"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hawaii meyveli buz tatlısı",
+      "sl": 0
+    },
+    {
+      "label": "Italian ice",
+      "aliases": [
+        "İtalyan buzlu meyve",
+        "İtalyan meyveli buz"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Italian ice",
+      "sl": 0
+    },
+    {
+      "label": "Şarlot pastası",
+      "aliases": [
+        "Charlotte pastası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şarlot pastası",
+      "sl": 0
+    },
+    {
+      "label": "Antep fıstığı",
+      "aliases": [
+        "Pistacia vera",
+        "Şam fıstığı",
+        "Şamfıstığı",
+        "Antepfıstığı",
+        "Siirt fıstığı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Antep fıstığı",
+      "sl": 0
+    },
+    {
+      "label": "Ayçiçeği",
+      "aliases": [
+        "Ay çiçeği",
+        "Helianthus annuus",
+        "günebakan"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ayçiçeği",
+      "sl": 0
+    },
+    {
+      "label": "Badem",
+      "aliases": [
+        "Badem ağacı",
+        "Prunus dulcis",
+        "Prunus amygdalus",
+        "Amygdalus communis",
+        "Amygdalus dulcis",
+        "Prunus communis",
+        "Acıbadem",
+        "Payam"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Badem",
+      "sl": 0
+    },
+    {
+      "label": "Brezilya fındığı",
+      "aliases": [
+        "Bertholletia excelsa"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Brezilya fındığı",
+      "sl": 0
+    },
+    {
+      "label": "Carya illinoinensis",
+      "aliases": [
+        "Pikan cevizi",
+        "Pekan cevizi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Carya illinoinensis",
+      "sl": 0
+    },
+    {
+      "label": "Citrullus colocynthis",
+      "aliases": [
+        "Acı dülek",
+        "Ebu Cehil karpuzu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Citrullus colocynthis",
+      "sl": 0
+    },
+    {
+      "label": "Corylus colchica",
+      "aliases": [
+        "Corylus iberica",
+        "Kafkas fındığı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Corylus colchica",
+      "sl": 0
+    },
+    {
+      "label": "Fagopyrum esculentum",
+      "aliases": [
+        "Kara buğday",
+        "Bak bitkisi",
+        "Karabuğday",
+        "Greçka"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fagopyrum esculentum",
+      "sl": 0
+    },
+    {
+      "label": "Fındık",
+      "aliases": [
+        "Corylus avellana",
+        "Corylus"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fındık",
+      "sl": 0
+    },
+    {
+      "label": "Hububat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hububat",
+      "sl": 0
+    },
+    {
+      "label": "Juglans",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Juglans",
+      "sl": 0
+    },
+    {
+      "label": "Kabak çekirdeği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kabak çekirdeği",
+      "sl": 0
+    },
+    {
+      "label": "Kahve çekirdeği",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kahve çekirdeği",
+      "sl": 0
+    },
+    {
+      "label": "Kavurga",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kavurga",
+      "sl": 0
+    },
+    {
+      "label": "Kestane",
+      "aliases": [
+        "Castanea"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kestane",
+      "sl": 0
+    },
+    {
+      "label": "Keten köyneği fıstığı",
+      "aliases": [
+        "Urfa fıstığı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Keten köyneği fıstığı",
+      "sl": 0
+    },
+    {
+      "label": "Kola fındığı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kola fındığı",
+      "sl": 0
+    },
+    {
+      "label": "Leblebi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Leblebi",
+      "sl": 0
+    },
+    {
+      "label": "Mısır çerezi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Mısır çerezi",
+      "sl": 0
+    },
+    {
+      "label": "Orman fındığı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Orman fındığı",
+      "sl": 0
+    },
+    {
+      "label": "Patlamış mısır",
+      "aliases": [
+        "Zea mays everta",
+        "Cin mısır"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Patlamış mısır",
+      "sl": 0
+    },
+    {
+      "label": "Pinus nelsonii",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pinus nelsonii",
+      "sl": 0
+    },
+    {
+      "label": "Sibirya çamı",
+      "aliases": [
+        "Pinus sibirica"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Sibirya çamı",
+      "sl": 0
+    },
+    {
+      "label": "Yer fıstığı",
+      "aliases": [
+        "Yerfıstığı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yer fıstığı",
+      "sl": 0
+    },
+    {
+      "label": "Valensiya portakalı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Valensiya portakalı",
+      "sl": 0
+    },
+    {
+      "label": "Cointreau",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cointreau",
+      "sl": 0
+    },
+    {
+      "label": "Curaçao",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Curaçao (likör)",
+      "sl": 0
+    },
+    {
+      "label": "Grand Marnier",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Grand Marnier",
+      "sl": 0
+    },
+    {
+      "label": "Triple sec",
+      "aliases": [
+        "Portakal likörü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Triple sec",
+      "sl": 0
+    },
+    {
+      "label": "Coca-Cola Light Sango",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Coca-Cola Light Sango",
+      "sl": 0
+    },
+    {
+      "label": "Coca-Cola Orange",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Coca-Cola Orange",
+      "sl": 0
+    },
+    {
+      "label": "Portakalata",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Portakalata",
+      "sl": 0
+    },
+    {
+      "label": "Royal Tru",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Royal Tru",
+      "sl": 0
+    },
+    {
+      "label": "Tanora",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tanora",
+      "sl": 0
+    },
+    {
+      "label": "Yedigün",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Yedigün",
+      "sl": 0
+    },
+    {
+      "label": "Cappy",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cappy",
+      "sl": 0
+    },
+    {
+      "label": "Capri Sun",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Capri Sun",
+      "sl": 0
+    },
+    {
+      "label": "Copella",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Copella",
+      "sl": 0
+    },
+    {
+      "label": "Cypri-Cola",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Cypri-Cola",
+      "sl": 0
+    },
+    {
+      "label": "Dimes",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Dimes",
+      "sl": 0
+    },
+    {
+      "label": "Duke's Mangola",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Duke's Mangola",
+      "sl": 0
+    },
+    {
+      "label": "Five Alive",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Five Alive",
+      "sl": 0
+    },
+    {
+      "label": "Fruitopia",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Fruitopia",
+      "sl": 0
+    },
+    {
+      "label": "Grupo Jumex",
+      "aliases": [
+        "Jumex"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Grupo Jumex",
+      "sl": 0
+    },
+    {
+      "label": "Hawaiian Punch",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hawaiian Punch",
+      "sl": 0
+    },
+    {
+      "label": "Hi-C",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Hi-C",
+      "sl": 0
+    },
+    {
+      "label": "Huiyuan Juice Group",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Huiyuan Juice Group",
+      "sl": 0
+    },
+    {
+      "label": "Koop Süt",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Koop Süt",
+      "sl": 0
+    },
+    {
+      "label": "Maaza",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Maaza",
+      "sl": 0
+    },
+    {
+      "label": "Martinelli's",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Martinelli's",
+      "sl": 0
+    },
+    {
+      "label": "Minute Maid",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Minute Maid",
+      "sl": 0
+    },
+    {
+      "label": "Naked Juice",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Naked Juice",
+      "sl": 0
+    },
+    {
+      "label": "Nantucket Nectars",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nantucket Nectars",
+      "sl": 0
+    },
+    {
+      "label": "Ocean Spray",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Ocean Spray (kooperatif)",
+      "sl": 0
+    },
+    {
+      "label": "Odwalla",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Odwalla",
+      "sl": 0
+    },
+    {
+      "label": "Pfanner",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pfanner",
+      "sl": 0
+    },
+    {
+      "label": "Simply Orange Juice Company",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Simply Orange Juice Company",
+      "sl": 0
+    },
+    {
+      "label": "Snapple",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Snapple",
+      "sl": 0
+    },
+    {
+      "label": "SoBe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:SoBe",
+      "sl": 0
+    },
+    {
+      "label": "Tropicana",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tropicana",
+      "sl": 0
+    },
+    {
+      "label": "Wimm-Bill-Dann Foods",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Wimm-Bill-Dann Foods",
+      "sl": 0
+    },
+    {
+      "label": "Havuç suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Havuç suyu",
+      "sl": 0
+    },
+    {
+      "label": "Şalgam suyu",
+      "aliases": [
+        "şalgam"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Şalgam suyu",
+      "sl": 0
+    },
+    {
+      "label": "Zerdeçal suyu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Zerdeçal suyu",
+      "sl": 0
+    },
+    {
+      "label": "Arbequina",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Arbequina",
+      "sl": 0
+    },
+    {
+      "label": "Artvinuri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Artvinuri",
+      "sl": 0
+    },
+    {
+      "label": "Butko",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Butko (zeytin)",
+      "sl": 0
+    },
+    {
+      "label": "Edincik Su Zeytini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Edincik Su Zeytini",
+      "sl": 0
+    },
+    {
+      "label": "Gemlik zeytini",
+      "aliases": [
+        "Gemlik"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gemlik zeytini",
+      "sl": 0
+    },
+    {
+      "label": "Gorvala",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gorvala",
+      "sl": 0
+    },
+    {
+      "label": "Gürcistan'da zeytin cinsleri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Gürcistan'da zeytin cinsleri",
+      "sl": 0
+    },
+    {
+      "label": "Kalamata zeytini",
+      "aliases": [
+        "Eşek zeytini"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kalamata zeytini",
+      "sl": 0
+    },
+    {
+      "label": "Lomaşenisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lomaşenisi",
+      "sl": 0
+    },
+    {
+      "label": "Lucques",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Lucques",
+      "sl": 0
+    },
+    {
+      "label": "Najvinuri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Najvinuri",
+      "sl": 0
+    },
+    {
+      "label": "Nizip zeytini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Nizip zeytini",
+      "sl": 0
+    },
+    {
+      "label": "Oturi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Oturi",
+      "sl": 0
+    },
+    {
+      "label": "Tasiuri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tasiuri",
+      "sl": 0
+    },
+    {
+      "label": "Tbilisuri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tbilisuri",
+      "sl": 0
+    },
+    {
+      "label": "Tolgomuri",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Tolgomuri",
+      "sl": 0
+    },
+    {
+      "label": "Pasta Puttanesca",
+      "aliases": [
+        "Spaghetti alla puttanesca"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "tr:Pasta Puttanesca",
+      "sl": 0
+    },
+    {
+      "label": "Kastilya sabunu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "tr:Kastilya sabunu",
+      "sl": 0
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+(function(r){ (r.PUSULLA_POOLS = r.PUSULLA_POOLS || {})["italya_bolgesi"] = {
+  id: "italya_bolgesi",
+  asOf: "2026-11",
+  closed: true,
+  expect: 20,
+  yearKind: null,
+  sources: ["wikidata","manual"],
+  license: ["CC0"],
+  cols: ["label","aliases","year","src","sl","f"],
+  rows: [
+    ["Sicilya",["Sicilya Özerk Bölgesi","Sicilia"],null,"Q1460",195,0],
+    ["Sardinya",["Sardinya Özerk Bölgesi","Sardegna"],null,"Q1462",188,0],
+    ["Toskana",["Toskana Özerk Bölgesi","Toscana","Tuscany"],null,"Q1273",165,0],
+    ["Lombardiya",["Lombardiya Özerk Bölgesi","Lombardia","Lombardy"],null,"Q1210",161,0],
+    ["Lazio",["Latium"],null,"Q1282",157,0],
+    ["Piyemonte",["Piyemonte Bölgesi","Piemonte"],null,"Q1216",156,0],
+    ["Puglia",["Puglia Bölgesi","Pulya"],null,"Q1447",155,0],
+    ["Calabria",["Calabria Özerk Bölgesi","Kalabriya"],null,"Q1458",154,0],
+    ["Veneto",["Veneto Özerk Bölgesi"],null,"Q1243",153,0],
+    ["Abruzzo",["Abruzzo Bölgesi"],null,"Q1284",149,0],
+    ["Emilia-Romagna",["Emilia-Romagna Özerk Bölgesi"],null,"Q1263",148,0],
+    ["Campania",["Campania Özerk Bölgesi","Kampanya"],null,"Q1438",146,0],
+    ["Ligurya",["Ligurya Bölgesi","Liguria"],null,"Q1256",144,0],
+    ["Basilicata",["Basilicata Özerk Bölgesi"],null,"Q1452",139,0],
+    ["Aosta Vadisi",["Valle d'Aosta","Aosta"],null,"Q1222",138,0],
+    ["Umbria",["Umbria Özerk Bölgesi","Umbriya"],null,"Q1280",138,0],
+    ["Trentino-Alto Adige",["Trentino","Güney Tirol"],null,"Q1237",134,0],
+    ["Marche",["Marche Özerk Bölgesi","Marke"],null,"Q1279",134,0],
+    ["Friuli-Venezia Giulia",["Friuli-Venezia Guilia Bölgesi","Friuli"],null,"Q1250",133,0],
+    ["Molise",["Molise Özerk Bölgesi"],null,"Q1443",132,0]
+  ]
+}; })(typeof window!=='undefined'?window:globalThis);

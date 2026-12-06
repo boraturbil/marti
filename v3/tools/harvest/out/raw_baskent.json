@@ -1,0 +1,1792 @@
+{
+  "pool": "baskent",
+  "mode": "k",
+  "expect": 207,
+  "source": [
+    "wikidata"
+  ],
+  "rows": [
+    {
+      "label": "Güney Tarava",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131233",
+      "sl": 99
+    },
+    {
+      "label": "Aden",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131694",
+      "sl": 110
+    },
+    {
+      "label": "Ramallah",
+      "aliases": [],
+      "year": 1501,
+      "approx": false,
+      "src": "Q158119",
+      "sl": 130
+    },
+    {
+      "label": "Doğu Kudüs",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q212938",
+      "sl": 82
+    },
+    {
+      "label": "Ngerulmud",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q515229",
+      "sl": 88
+    },
+    {
+      "label": "Taşkent",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q269",
+      "sl": 195
+    },
+    {
+      "label": "Singapur",
+      "aliases": [],
+      "year": 1965,
+      "approx": false,
+      "src": "Q334",
+      "sl": 333
+    },
+    {
+      "label": "Yeni Delhi",
+      "aliases": [],
+      "year": 1911,
+      "approx": false,
+      "src": "Q987",
+      "sl": 222
+    },
+    {
+      "label": "Kudüs",
+      "aliases": [
+        "Yeruşalayim",
+        "Yeruşalim"
+      ],
+      "year": -4000,
+      "approx": false,
+      "src": "Q1218",
+      "sl": 300
+    },
+    {
+      "label": "Buenos Aires",
+      "aliases": [
+        "Buenos Aires şehri",
+        "CABA"
+      ],
+      "year": 1580,
+      "approx": false,
+      "src": "Q1486",
+      "sl": 276
+    },
+    {
+      "label": "La Paz",
+      "aliases": [],
+      "year": 1548,
+      "approx": false,
+      "src": "Q1491",
+      "sl": 158
+    },
+    {
+      "label": "Bağdat",
+      "aliases": [],
+      "year": 762,
+      "approx": false,
+      "src": "Q1530",
+      "sl": 251
+    },
+    {
+      "label": "Caracas",
+      "aliases": [
+        "Karakas"
+      ],
+      "year": 1567,
+      "approx": false,
+      "src": "Q1533",
+      "sl": 216
+    },
+    {
+      "label": "Guatemala",
+      "aliases": [],
+      "year": 1524,
+      "approx": false,
+      "src": "Q1555",
+      "sl": 156
+    },
+    {
+      "label": "Kopenhag",
+      "aliases": [],
+      "year": 1167,
+      "approx": false,
+      "src": "Q1748",
+      "sl": 245
+    },
+    {
+      "label": "Vaduz",
+      "aliases": [],
+      "year": 1150,
+      "approx": false,
+      "src": "Q1844",
+      "sl": 188
+    },
+    {
+      "label": "Phnom Penh",
+      "aliases": [
+        "Punon Pen",
+        "Punom Pen"
+      ],
+      "year": 1372,
+      "approx": false,
+      "src": "Q1850",
+      "sl": 181
+    },
+    {
+      "label": "Erivan",
+      "aliases": [
+        "Revan"
+      ],
+      "year": -781,
+      "approx": false,
+      "src": "Q1953",
+      "sl": 214
+    },
+    {
+      "label": "Nassau",
+      "aliases": [],
+      "year": 1695,
+      "approx": false,
+      "src": "Q2467",
+      "sl": 143
+    },
+    {
+      "label": "Sana'a",
+      "aliases": [
+        "San'a"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q2471",
+      "sl": 173
+    },
+    {
+      "label": "Bogotá",
+      "aliases": [
+        "Bogota",
+        "Bogota belediyesi",
+        "Bogotá belediyesi"
+      ],
+      "year": 1538,
+      "approx": false,
+      "src": "Q2841",
+      "sl": 284
+    },
+    {
+      "label": "Lima",
+      "aliases": [],
+      "year": 1535,
+      "approx": false,
+      "src": "Q2868",
+      "sl": 220
+    },
+    {
+      "label": "Santiago",
+      "aliases": [],
+      "year": 1541,
+      "approx": false,
+      "src": "Q2887",
+      "sl": 276
+    },
+    {
+      "label": "Quito",
+      "aliases": [
+        "Kito"
+      ],
+      "year": 1534,
+      "approx": false,
+      "src": "Q2900",
+      "sl": 181
+    },
+    {
+      "label": "Sucre",
+      "aliases": [],
+      "year": 1538,
+      "approx": false,
+      "src": "Q2907",
+      "sl": 152
+    },
+    {
+      "label": "Asunción",
+      "aliases": [],
+      "year": 1537,
+      "approx": false,
+      "src": "Q2933",
+      "sl": 177
+    },
+    {
+      "label": "Paramaribo",
+      "aliases": [],
+      "year": 1613,
+      "approx": false,
+      "src": "Q3001",
+      "sl": 161
+    },
+    {
+      "label": "San José",
+      "aliases": [],
+      "year": 1737,
+      "approx": false,
+      "src": "Q3070",
+      "sl": 151
+    },
+    {
+      "label": "San Salvador",
+      "aliases": [],
+      "year": 1525,
+      "approx": false,
+      "src": "Q3110",
+      "sl": 151
+    },
+    {
+      "label": "Canberra",
+      "aliases": [
+        "Kanberra"
+      ],
+      "year": 1913,
+      "approx": false,
+      "src": "Q3114",
+      "sl": 213
+    },
+    {
+      "label": "Tegucigalpa",
+      "aliases": [],
+      "year": 1578,
+      "approx": false,
+      "src": "Q3238",
+      "sl": 159
+    },
+    {
+      "label": "Panama",
+      "aliases": [
+        "Panama Şehri"
+      ],
+      "year": 1519,
+      "approx": false,
+      "src": "Q3306",
+      "sl": 160
+    },
+    {
+      "label": "Cezayir",
+      "aliases": [],
+      "year": 944,
+      "approx": false,
+      "src": "Q3561",
+      "sl": 216
+    },
+    {
+      "label": "Tahran",
+      "aliases": [],
+      "year": 1794,
+      "approx": false,
+      "src": "Q3616",
+      "sl": 242
+    },
+    {
+      "label": "Encemine",
+      "aliases": [
+        "N'Camena"
+      ],
+      "year": 1900,
+      "approx": false,
+      "src": "Q3659",
+      "sl": 166
+    },
+    {
+      "label": "Belgrad",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3711",
+      "sl": 230
+    },
+    {
+      "label": "Mename",
+      "aliases": [
+        "Manama"
+      ],
+      "year": 1345,
+      "approx": false,
+      "src": "Q3882",
+      "sl": 169
+    },
+    {
+      "label": "Pretoria",
+      "aliases": [],
+      "year": 1855,
+      "approx": false,
+      "src": "Q3926",
+      "sl": 194
+    },
+    {
+      "label": "Kap Şehri",
+      "aliases": [
+        "Cape Town"
+      ],
+      "year": 1652,
+      "approx": false,
+      "src": "Q5465",
+      "sl": 219
+    },
+    {
+      "label": "Dili",
+      "aliases": [],
+      "year": 1520,
+      "approx": false,
+      "src": "Q9310",
+      "sl": 159
+    },
+    {
+      "label": "Georgetown",
+      "aliases": [],
+      "year": 1781,
+      "approx": false,
+      "src": "Q10717",
+      "sl": 147
+    },
+    {
+      "label": "Majuro",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q12919",
+      "sl": 124
+    },
+    {
+      "label": "Pyongyang",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q18808",
+      "sl": 202
+    },
+    {
+      "label": "Ulan Batur",
+      "aliases": [
+        "Ulanbatur"
+      ],
+      "year": 1639,
+      "approx": false,
+      "src": "Q23430",
+      "sl": 191
+    },
+    {
+      "label": "Wellington",
+      "aliases": [
+        "Te Whanga-nui-a-Tara"
+      ],
+      "year": 1839,
+      "approx": false,
+      "src": "Q23661",
+      "sl": 187
+    },
+    {
+      "label": "Yaren",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31026",
+      "sl": 116
+    },
+    {
+      "label": "Tel Aviv",
+      "aliases": [
+        "Tel-aviv-yafa",
+        "Telaviv"
+      ],
+      "year": 1909,
+      "approx": false,
+      "src": "Q33935",
+      "sl": 192
+    },
+    {
+      "label": "Funafuti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q34126",
+      "sl": 125
+    },
+    {
+      "label": "Port-au-Prince",
+      "aliases": [],
+      "year": 1749,
+      "approx": false,
+      "src": "Q34261",
+      "sl": 158
+    },
+    {
+      "label": "Kingston",
+      "aliases": [],
+      "year": 1692,
+      "approx": false,
+      "src": "Q34692",
+      "sl": 160
+    },
+    {
+      "label": "Santo Domingo",
+      "aliases": [],
+      "year": 1496,
+      "approx": false,
+      "src": "Q34820",
+      "sl": 153
+    },
+    {
+      "label": "Apia",
+      "aliases": [],
+      "year": 1850,
+      "approx": false,
+      "src": "Q36260",
+      "sl": 143
+    },
+    {
+      "label": "Roseau",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q36281",
+      "sl": 126
+    },
+    {
+      "label": "Port Moresby",
+      "aliases": [],
+      "year": 1873,
+      "approx": false,
+      "src": "Q36526",
+      "sl": 154
+    },
+    {
+      "label": "Bloemfontein",
+      "aliases": [
+        "Bloem Fontein"
+      ],
+      "year": 1846,
+      "approx": false,
+      "src": "Q37701",
+      "sl": 144
+    },
+    {
+      "label": "Port Vila",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q37806",
+      "sl": 137
+    },
+    {
+      "label": "Suva",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q38807",
+      "sl": 141
+    },
+    {
+      "label": "Nuku'alofa",
+      "aliases": [],
+      "year": 1795,
+      "approx": false,
+      "src": "Q38834",
+      "sl": 126
+    },
+    {
+      "label": "Port of Spain",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q39178",
+      "sl": 140
+    },
+    {
+      "label": "Honiara",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q40921",
+      "sl": 130
+    },
+    {
+      "label": "Basseterre",
+      "aliases": [],
+      "year": 1627,
+      "approx": false,
+      "src": "Q41295",
+      "sl": 124
+    },
+    {
+      "label": "Kingstown",
+      "aliases": [],
+      "year": 1722,
+      "approx": false,
+      "src": "Q41474",
+      "sl": 119
+    },
+    {
+      "label": "Saint George's",
+      "aliases": [
+        "St. George's"
+      ],
+      "year": 1650,
+      "approx": false,
+      "src": "Q41547",
+      "sl": 130
+    },
+    {
+      "label": "Castries",
+      "aliases": [],
+      "year": 1650,
+      "approx": false,
+      "src": "Q41699",
+      "sl": 133
+    },
+    {
+      "label": "Palikir",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q42751",
+      "sl": 120
+    },
+    {
+      "label": "Gietaga",
+      "aliases": [
+        "Gitega"
+      ],
+      "year": 1912,
+      "approx": false,
+      "src": "Q167551",
+      "sl": 97
+    },
+    {
+      "label": "Putrajaya",
+      "aliases": [],
+      "year": 1995,
+      "approx": false,
+      "src": "Q182378",
+      "sl": 101
+    },
+    {
+      "label": "Ciudad de la Paz",
+      "aliases": [
+        "Oyala"
+      ],
+      "year": 2021,
+      "approx": false,
+      "src": "Q1140136",
+      "sl": 66
+    },
+    {
+      "label": "Managua",
+      "aliases": [
+        "Managua şehri"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q131546626",
+      "sl": 1
+    },
+    {
+      "label": "Dakka",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1354",
+      "sl": 223
+    },
+    {
+      "label": "İslamabad",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q1362",
+      "sl": 196
+    },
+    {
+      "label": "Manila",
+      "aliases": [],
+      "year": 1571,
+      "approx": false,
+      "src": "Q1461",
+      "sl": 209
+    },
+    {
+      "label": "Abu Dabi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1519",
+      "sl": 187
+    },
+    {
+      "label": "Hanoi",
+      "aliases": [],
+      "year": 1010,
+      "approx": false,
+      "src": "Q1858",
+      "sl": 203
+    },
+    {
+      "label": "Bangkok",
+      "aliases": [],
+      "year": 1782,
+      "approx": false,
+      "src": "Q1861",
+      "sl": 263
+    },
+    {
+      "label": "Taipei",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q1867",
+      "sl": 200
+    },
+    {
+      "label": "Kuala Lumpur",
+      "aliases": [],
+      "year": 1857,
+      "approx": false,
+      "src": "Q1865",
+      "sl": 214
+    },
+    {
+      "label": "Cuba",
+      "aliases": [],
+      "year": 1922,
+      "approx": false,
+      "src": "Q1947",
+      "sl": 151
+    },
+    {
+      "label": "Katmandu",
+      "aliases": [],
+      "year": 723,
+      "approx": false,
+      "src": "Q3037",
+      "sl": 199
+    },
+    {
+      "label": "Tunus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3572",
+      "sl": 184
+    },
+    {
+      "label": "Trablus",
+      "aliases": [
+        "Trablusgarp"
+      ],
+      "year": -601,
+      "approx": false,
+      "src": "Q3579",
+      "sl": 189
+    },
+    {
+      "label": "Cibuti",
+      "aliases": [],
+      "year": 1888,
+      "approx": false,
+      "src": "Q3604",
+      "sl": 150
+    },
+    {
+      "label": "Asmara",
+      "aliases": [],
+      "year": 1897,
+      "approx": false,
+      "src": "Q3642",
+      "sl": 167
+    },
+    {
+      "label": "Riyad",
+      "aliases": [],
+      "year": 1746,
+      "approx": false,
+      "src": "Q3692",
+      "sl": 197
+    },
+    {
+      "label": "Bamako",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3703",
+      "sl": 177
+    },
+    {
+      "label": "Banjul",
+      "aliases": [],
+      "year": 1816,
+      "approx": false,
+      "src": "Q3726",
+      "sl": 165
+    },
+    {
+      "label": "Konakri",
+      "aliases": [
+        "Conakry"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3733",
+      "sl": 164
+    },
+    {
+      "label": "Bissau",
+      "aliases": [],
+      "year": 1687,
+      "approx": false,
+      "src": "Q3739",
+      "sl": 170
+    },
+    {
+      "label": "Praia",
+      "aliases": [],
+      "year": 1858,
+      "approx": false,
+      "src": "Q3751",
+      "sl": 158
+    },
+    {
+      "label": "Monrovia",
+      "aliases": [],
+      "year": 1822,
+      "approx": false,
+      "src": "Q3748",
+      "sl": 164
+    },
+    {
+      "label": "Şam",
+      "aliases": [
+        "Şam şehri"
+      ],
+      "year": -2000,
+      "approx": false,
+      "src": "Q3766",
+      "sl": 243
+    },
+    {
+      "label": "Yamoussoukro",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3768",
+      "sl": 156
+    },
+    {
+      "label": "Ouagadougou",
+      "aliases": [
+        "Vagadugu"
+      ],
+      "year": 1050,
+      "approx": false,
+      "src": "Q3777",
+      "sl": 171
+    },
+    {
+      "label": "Lomé",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3792",
+      "sl": 165
+    },
+    {
+      "label": "Porto-Novo",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3799",
+      "sl": 160
+    },
+    {
+      "label": "Amman",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3805",
+      "sl": 194
+    },
+    {
+      "label": "Yaunde",
+      "aliases": [
+        "Yaoundé"
+      ],
+      "year": 1888,
+      "approx": false,
+      "src": "Q3808",
+      "sl": 166
+    },
+    {
+      "label": "Beyrut",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3820",
+      "sl": 213
+    },
+    {
+      "label": "Maskat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3826",
+      "sl": 159
+    },
+    {
+      "label": "Libreville",
+      "aliases": [],
+      "year": 1849,
+      "approx": false,
+      "src": "Q3825",
+      "sl": 162
+    },
+    {
+      "label": "Bangui",
+      "aliases": [],
+      "year": 1889,
+      "approx": false,
+      "src": "Q3832",
+      "sl": 159
+    },
+    {
+      "label": "Kinşasa",
+      "aliases": [],
+      "year": 1881,
+      "approx": false,
+      "src": "Q3838",
+      "sl": 208
+    },
+    {
+      "label": "Brazzaville",
+      "aliases": [],
+      "year": 1880,
+      "approx": false,
+      "src": "Q3844",
+      "sl": 172
+    },
+    {
+      "label": "Doha",
+      "aliases": [],
+      "year": 1850,
+      "approx": false,
+      "src": "Q3861",
+      "sl": 189
+    },
+    {
+      "label": "Dodoma",
+      "aliases": [],
+      "year": 1906,
+      "approx": false,
+      "src": "Q3866",
+      "sl": 159
+    },
+    {
+      "label": "Lilongwe",
+      "aliases": [],
+      "year": 1902,
+      "approx": false,
+      "src": "Q3876",
+      "sl": 156
+    },
+    {
+      "label": "Lusaka",
+      "aliases": [],
+      "year": 1905,
+      "approx": false,
+      "src": "Q3881",
+      "sl": 166
+    },
+    {
+      "label": "Luanda",
+      "aliases": [],
+      "year": 1575,
+      "approx": false,
+      "src": "Q3897",
+      "sl": 187
+    },
+    {
+      "label": "Moroni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3901",
+      "sl": 145
+    },
+    {
+      "label": "Maseru",
+      "aliases": [],
+      "year": 1869,
+      "approx": false,
+      "src": "Q3909",
+      "sl": 154
+    },
+    {
+      "label": "Antananarivo",
+      "aliases": [],
+      "year": 1625,
+      "approx": false,
+      "src": "Q3915",
+      "sl": 164
+    },
+    {
+      "label": "Gaborone",
+      "aliases": [],
+      "year": 1965,
+      "approx": false,
+      "src": "Q3919",
+      "sl": 164
+    },
+    {
+      "label": "Harare",
+      "aliases": [],
+      "year": 1890,
+      "approx": false,
+      "src": "Q3921",
+      "sl": 175
+    },
+    {
+      "label": "Port Louis",
+      "aliases": [],
+      "year": 1735,
+      "approx": false,
+      "src": "Q3929",
+      "sl": 155
+    },
+    {
+      "label": "Kabil",
+      "aliases": [],
+      "year": 1200,
+      "approx": false,
+      "src": "Q5838",
+      "sl": 227
+    },
+    {
+      "label": "Seul",
+      "aliases": [],
+      "year": 1395,
+      "approx": false,
+      "src": "Q8684",
+      "sl": 260
+    },
+    {
+      "label": "Thimphu",
+      "aliases": [],
+      "year": 1955,
+      "approx": false,
+      "src": "Q9270",
+      "sl": 170
+    },
+    {
+      "label": "Bandar Seri Begavan",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q9279",
+      "sl": 164
+    },
+    {
+      "label": "Vientiane",
+      "aliases": [
+        "Viyentiyan"
+      ],
+      "year": 1560,
+      "approx": false,
+      "src": "Q9326",
+      "sl": 175
+    },
+    {
+      "label": "Malé",
+      "aliases": [],
+      "year": 500,
+      "approx": false,
+      "src": "Q9347",
+      "sl": 155
+    },
+    {
+      "label": "Bişkek",
+      "aliases": [],
+      "year": 1825,
+      "approx": false,
+      "src": "Q9361",
+      "sl": 187
+    },
+    {
+      "label": "Duşanbe",
+      "aliases": [],
+      "year": 1700,
+      "approx": false,
+      "src": "Q9365",
+      "sl": 179
+    },
+    {
+      "label": "Aşkabat",
+      "aliases": [],
+      "year": 1881,
+      "approx": false,
+      "src": "Q23438",
+      "sl": 187
+    },
+    {
+      "label": "Kuveyt",
+      "aliases": [
+        "Kuveyt City",
+        "Kuveyt Şehri"
+      ],
+      "year": 1752,
+      "approx": false,
+      "src": "Q35178",
+      "sl": 169
+    },
+    {
+      "label": "Kolombo",
+      "aliases": [
+        "Colombo"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q35381",
+      "sl": 153
+    },
+    {
+      "label": "Naypyidaw",
+      "aliases": [
+        "Nepido"
+      ],
+      "year": 2005,
+      "approx": false,
+      "src": "Q37400",
+      "sl": 158
+    },
+    {
+      "label": "Sri Jayawardenapura-Kotte",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q41963",
+      "sl": 125
+    },
+    {
+      "label": "Cotonou",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q43595",
+      "sl": 113
+    },
+    {
+      "label": "Montevideo",
+      "aliases": [],
+      "year": 1723,
+      "approx": true,
+      "src": "Q1335",
+      "sl": 206
+    },
+    {
+      "label": "Meksiko",
+      "aliases": [],
+      "year": 1521,
+      "approx": false,
+      "src": "Q1489",
+      "sl": 260
+    },
+    {
+      "label": "Berlin",
+      "aliases": [],
+      "year": 1244,
+      "approx": false,
+      "src": "Q64",
+      "sl": 335
+    },
+    {
+      "label": "Kahire",
+      "aliases": [],
+      "year": 969,
+      "approx": false,
+      "src": "Q85",
+      "sl": 262
+    },
+    {
+      "label": "Lobamba",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q101418",
+      "sl": 98
+    },
+    {
+      "label": "Varşova",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q270",
+      "sl": 289
+    },
+    {
+      "label": "Üsküp",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q384",
+      "sl": 197
+    },
+    {
+      "label": "Ljubljana",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q437",
+      "sl": 206
+    },
+    {
+      "label": "Sofya",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q472",
+      "sl": 228
+    },
+    {
+      "label": "Oslo",
+      "aliases": [],
+      "year": 1048,
+      "approx": false,
+      "src": "Q585",
+      "sl": 245
+    },
+    {
+      "label": "Lizbon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q597",
+      "sl": 267
+    },
+    {
+      "label": "Moskova",
+      "aliases": [
+        "Moskof"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q649",
+      "sl": 338
+    },
+    {
+      "label": "Amsterdam",
+      "aliases": [],
+      "year": 1300,
+      "approx": false,
+      "src": "Q727",
+      "sl": 286
+    },
+    {
+      "label": "Pekin",
+      "aliases": [
+        "Hanbalık",
+        "Peiping"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q956",
+      "sl": 306
+    },
+    {
+      "label": "Prag",
+      "aliases": [],
+      "year": 800,
+      "approx": false,
+      "src": "Q1085",
+      "sl": 270
+    },
+    {
+      "label": "Tokyo",
+      "aliases": [],
+      "year": 1868,
+      "approx": false,
+      "src": "Q1490",
+      "sl": 304
+    },
+    {
+      "label": "Atina",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1524",
+      "sl": 289
+    },
+    {
+      "label": "Viyana",
+      "aliases": [],
+      "year": -100,
+      "approx": false,
+      "src": "Q1741",
+      "sl": 295
+    },
+    {
+      "label": "Stockholm",
+      "aliases": [],
+      "year": 1187,
+      "approx": false,
+      "src": "Q1754",
+      "sl": 279
+    },
+    {
+      "label": "Helsinki",
+      "aliases": [],
+      "year": 1550,
+      "approx": false,
+      "src": "Q1757",
+      "sl": 293
+    },
+    {
+      "label": "Dublin",
+      "aliases": [],
+      "year": 841,
+      "approx": false,
+      "src": "Q1761",
+      "sl": 238
+    },
+    {
+      "label": "Reykjavík",
+      "aliases": [
+        "Reykjavik"
+      ],
+      "year": 1786,
+      "approx": false,
+      "src": "Q1764",
+      "sl": 218
+    },
+    {
+      "label": "Tallinn",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1770",
+      "sl": 230
+    },
+    {
+      "label": "Riga",
+      "aliases": [],
+      "year": 1201,
+      "approx": false,
+      "src": "Q1773",
+      "sl": 225
+    },
+    {
+      "label": "Bratislava",
+      "aliases": [],
+      "year": 907,
+      "approx": false,
+      "src": "Q1780",
+      "sl": 226
+    },
+    {
+      "label": "Budapeşte",
+      "aliases": [],
+      "year": 1873,
+      "approx": false,
+      "src": "Q1781",
+      "sl": 260
+    },
+    {
+      "label": "Lüksemburg",
+      "aliases": [
+        "Luxemburg",
+        "Lëtzebuerg",
+        "LU0304",
+        "Lüksemburg Şehri",
+        "Luxembourg"
+      ],
+      "year": 963,
+      "approx": false,
+      "src": "Q1842",
+      "sl": 176
+    },
+    {
+      "label": "Kiev",
+      "aliases": [],
+      "year": 482,
+      "approx": false,
+      "src": "Q1899",
+      "sl": 277
+    },
+    {
+      "label": "Ottawa",
+      "aliases": [
+        "Ottava"
+      ],
+      "year": 1855,
+      "approx": false,
+      "src": "Q1930",
+      "sl": 233
+    },
+    {
+      "label": "Hartum",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1963",
+      "sl": 186
+    },
+    {
+      "label": "Minsk",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2280",
+      "sl": 232
+    },
+    {
+      "label": "Mogadişu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2449",
+      "sl": 172
+    },
+    {
+      "label": "Madrid",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2807",
+      "sl": 306
+    },
+    {
+      "label": "Brasília",
+      "aliases": [
+        "Brazilya"
+      ],
+      "year": 1960,
+      "approx": false,
+      "src": "Q2844",
+      "sl": 226
+    },
+    {
+      "label": "Rabat",
+      "aliases": [],
+      "year": 1146,
+      "approx": false,
+      "src": "Q3551",
+      "sl": 191
+    },
+    {
+      "label": "Addis Ababa",
+      "aliases": [],
+      "year": 1886,
+      "approx": false,
+      "src": "Q3624",
+      "sl": 200
+    },
+    {
+      "label": "Ankara",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3640",
+      "sl": 243
+    },
+    {
+      "label": "Niamey",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3674",
+      "sl": 164
+    },
+    {
+      "label": "Nuakşot",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3688",
+      "sl": 157
+    },
+    {
+      "label": "Dakar",
+      "aliases": [
+        "Senegal'de yerleşim birimi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q3718",
+      "sl": 177
+    },
+    {
+      "label": "Akra",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3761",
+      "sl": 202
+    },
+    {
+      "label": "Freetown",
+      "aliases": [],
+      "year": 1792,
+      "approx": false,
+      "src": "Q3780",
+      "sl": 157
+    },
+    {
+      "label": "Abuja",
+      "aliases": [],
+      "year": 1828,
+      "approx": false,
+      "src": "Q3787",
+      "sl": 201
+    },
+    {
+      "label": "Kigali",
+      "aliases": [],
+      "year": 1907,
+      "approx": false,
+      "src": "Q3859",
+      "sl": 165
+    },
+    {
+      "label": "Nairobi",
+      "aliases": [],
+      "year": 1899,
+      "approx": false,
+      "src": "Q3870",
+      "sl": 239
+    },
+    {
+      "label": "Maputo",
+      "aliases": [],
+      "year": 1781,
+      "approx": false,
+      "src": "Q3889",
+      "sl": 166
+    },
+    {
+      "label": "Kampala",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3894",
+      "sl": 184
+    },
+    {
+      "label": "Mbabane",
+      "aliases": [],
+      "year": 1902,
+      "approx": false,
+      "src": "Q3904",
+      "sl": 144
+    },
+    {
+      "label": "Windhoek",
+      "aliases": [],
+      "year": 1840,
+      "approx": false,
+      "src": "Q3935",
+      "sl": 174
+    },
+    {
+      "label": "São Tomé",
+      "aliases": [],
+      "year": 1485,
+      "approx": false,
+      "src": "Q3932",
+      "sl": 141
+    },
+    {
+      "label": "Victoria",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3940",
+      "sl": 147
+    },
+    {
+      "label": "Bükreş",
+      "aliases": [
+        "Doğunun Paris'i",
+        "Küçük Paris"
+      ],
+      "year": 1459,
+      "approx": false,
+      "src": "Q19660",
+      "sl": 238
+    },
+    {
+      "label": "Tiran",
+      "aliases": [],
+      "year": 1614,
+      "approx": false,
+      "src": "Q19689",
+      "sl": 280
+    },
+    {
+      "label": "Kişinev",
+      "aliases": [
+        "Chișinău",
+        "Chişinău",
+        "Kişineu"
+      ],
+      "year": 1436,
+      "approx": false,
+      "src": "Q21197",
+      "sl": 195
+    },
+    {
+      "label": "Washington",
+      "aliases": [
+        "Washington D.C",
+        "Washington DC",
+        "Vaşington",
+        "Kolumbiya Bölgesi"
+      ],
+      "year": 1790,
+      "approx": false,
+      "src": "Q61",
+      "sl": 299
+    },
+    {
+      "label": "Bern",
+      "aliases": [],
+      "year": 1191,
+      "approx": false,
+      "src": "Q70",
+      "sl": 207
+    },
+    {
+      "label": "Londra",
+      "aliases": [],
+      "year": 47,
+      "approx": false,
+      "src": "Q84",
+      "sl": 357
+    },
+    {
+      "label": "Paris",
+      "aliases": [],
+      "year": -300,
+      "approx": false,
+      "src": "Q90",
+      "sl": 367
+    },
+    {
+      "label": "Vilnius",
+      "aliases": [],
+      "year": 1201,
+      "approx": false,
+      "src": "Q216",
+      "sl": 230
+    },
+    {
+      "label": "Roma",
+      "aliases": [],
+      "year": -752,
+      "approx": false,
+      "src": "Q220",
+      "sl": 344
+    },
+    {
+      "label": "Brüksel Şehri",
+      "aliases": [
+        "Brüksel",
+        "Brussel-stad",
+        "Stad Brussel",
+        "Stadt Brüssel",
+        "Ville de Bruxelles"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q239",
+      "sl": 241
+    },
+    {
+      "label": "Lahey",
+      "aliases": [],
+      "year": 1201,
+      "approx": false,
+      "src": "Q36600",
+      "sl": 183
+    },
+    {
+      "label": "Nusantara",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q110601629",
+      "sl": 90
+    },
+    {
+      "label": "Tiflis",
+      "aliases": [],
+      "year": 455,
+      "approx": false,
+      "src": "Q994",
+      "sl": 229
+    },
+    {
+      "label": "Zagreb",
+      "aliases": [
+        "Garabiya"
+      ],
+      "year": 1094,
+      "approx": false,
+      "src": "Q1435",
+      "sl": 218
+    },
+    {
+      "label": "Astana",
+      "aliases": [
+        "Akmola",
+        "Nur-Sultan"
+      ],
+      "year": 1830,
+      "approx": false,
+      "src": "Q1520",
+      "sl": 218
+    },
+    {
+      "label": "Havana",
+      "aliases": [
+        "Habana",
+        "La habana",
+        "La Habana Province"
+      ],
+      "year": 1515,
+      "approx": false,
+      "src": "Q1563",
+      "sl": 199
+    },
+    {
+      "label": "San Marino",
+      "aliases": [
+        "San Marino Şehri"
+      ],
+      "year": 301,
+      "approx": false,
+      "src": "Q1848",
+      "sl": 143
+    },
+    {
+      "label": "Andorra la Vella",
+      "aliases": [],
+      "year": 900,
+      "approx": false,
+      "src": "Q1863",
+      "sl": 194
+    },
+    {
+      "label": "Belmopán",
+      "aliases": [
+        "Belmopan"
+      ],
+      "year": 1970,
+      "approx": false,
+      "src": "Q3043",
+      "sl": 147
+    },
+    {
+      "label": "Cakarta",
+      "aliases": [],
+      "year": 1527,
+      "approx": false,
+      "src": "Q3630",
+      "sl": 252
+    },
+    {
+      "label": "Lefkoşa",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3856",
+      "sl": 204
+    },
+    {
+      "label": "Bakü",
+      "aliases": [
+        "Rüzgarlar şehri"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q9248",
+      "sl": 249
+    },
+    {
+      "label": "Saraybosna",
+      "aliases": [],
+      "year": 1462,
+      "approx": false,
+      "src": "Q11194",
+      "sl": 218
+    },
+    {
+      "label": "Podgorica",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q23564",
+      "sl": 192
+    },
+    {
+      "label": "Valletta",
+      "aliases": [
+        "Città Umilissima",
+        "Il-Belt Valetta",
+        "La Valleta",
+        "Malta'nın başkenti"
+      ],
+      "year": 1566,
+      "approx": false,
+      "src": "Q23800",
+      "sl": 181
+    },
+    {
+      "label": "Monako",
+      "aliases": [
+        "Monako Prensliği"
+      ],
+      "year": 1297,
+      "approx": false,
+      "src": "Q235",
+      "sl": 322
+    },
+    {
+      "label": "Vatikan",
+      "aliases": [],
+      "year": 1929,
+      "approx": false,
+      "src": "Q237",
+      "sl": 343
+    },
+    {
+      "label": "Bridgetown",
+      "aliases": [],
+      "year": 1628,
+      "approx": false,
+      "src": "Q36168",
+      "sl": 146
+    }
+  ]
+}

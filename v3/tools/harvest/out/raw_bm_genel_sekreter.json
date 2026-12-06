@@ -1,0 +1,90 @@
+{
+  "pool": "bm_genel_sekreter",
+  "mode": "k",
+  "expect": 9,
+  "yearKind": "goreve-baslama",
+  "source": ["manual"],
+  "rows": [
+    {
+      "label": "Trygve Lie",
+      "aliases": ["Lie"],
+      "year": 1946,
+      "approx": false,
+      "src": "m",
+      "sl": 50,
+      "note": "genel bilgi - Vikipedi BM Genel Sekreteri maddesiyle dogrulanacak"
+    },
+    {
+      "label": "Dag Hammarskjöld",
+      "aliases": ["Hammarskjöld"],
+      "year": 1953,
+      "approx": false,
+      "src": "m",
+      "sl": 65,
+      "note": "genel bilgi - Vikipedi BM Genel Sekreteri maddesiyle dogrulanacak"
+    },
+    {
+      "label": "U Thant",
+      "aliases": ["Thant"],
+      "year": 1961,
+      "approx": false,
+      "src": "m",
+      "sl": 60,
+      "note": "genel bilgi - Vikipedi BM Genel Sekreteri maddesiyle dogrulanacak"
+    },
+    {
+      "label": "Kurt Waldheim",
+      "aliases": ["Waldheim"],
+      "year": 1972,
+      "approx": false,
+      "src": "m",
+      "sl": 65,
+      "note": "genel bilgi - Vikipedi BM Genel Sekreteri maddesiyle dogrulanacak"
+    },
+    {
+      "label": "Javier Pérez de Cuéllar",
+      "aliases": ["Pérez de Cuéllar"],
+      "year": 1982,
+      "approx": false,
+      "src": "m",
+      "sl": 55,
+      "note": "genel bilgi - Vikipedi BM Genel Sekreteri maddesiyle dogrulanacak"
+    },
+    {
+      "label": "Butros Butros-Gali",
+      "aliases": ["Butros-Gali", "Boutros Boutros-Ghali", "Boutros-Ghali"],
+      "year": 1992,
+      "approx": false,
+      "src": "m",
+      "sl": 60,
+      "note": "genel bilgi - Vikipedi BM Genel Sekreteri maddesiyle dogrulanacak"
+    },
+    {
+      "label": "Kofi Annan",
+      "aliases": ["Annan"],
+      "year": 1997,
+      "approx": false,
+      "src": "m",
+      "sl": 90,
+      "note": "genel bilgi - Vikipedi BM Genel Sekreteri maddesiyle dogrulanacak"
+    },
+    {
+      "label": "Ban Ki-mun",
+      "aliases": ["Ban Ki-moon"],
+      "year": 2007,
+      "approx": false,
+      "src": "m",
+      "sl": 85,
+      "note": "genel bilgi - Vikipedi BM Genel Sekreteri maddesiyle dogrulanacak"
+    },
+    {
+      "label": "António Guterres",
+      "aliases": ["Guterres"],
+      "year": 2017,
+      "approx": false,
+      "src": "m",
+      "sl": 95,
+      "note": "genel bilgi - Vikipedi BM Genel Sekreteri maddesiyle dogrulanacak"
+    }
+  ]
+}

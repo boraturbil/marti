@@ -1,0 +1,200 @@
+[
+  {
+    "id": "tr_gazete",
+    "wd": "?i wdt:P31 wd:Q11032 ; wdt:P17 wd:Q43 .",
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 2,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "tr_tv_kanali",
+    "wd": "?i wdt:P31 wd:Q1616075 ; wdt:P17 wd:Q43 .",
+    "cats": ["Türkiye'deki televizyon kanalları"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 2,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "tr_banka",
+    "wd": "?i wdt:P31 wd:Q22687 ; wdt:P17 wd:Q43 .",
+    "cats": ["Türkiye'deki bankalar"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 1,
+    "max": 200,
+    "latin": true
+  },
+  {
+    "id": "market_zinciri",
+    "wd": "?i wdt:P31 wd:Q18043413 ; wdt:P17 wd:Q43 .",
+    "cats": ["Türkiye merkezli perakende şirketleri", "Türkiye'deki süpermarketler"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 1,
+    "max": 150,
+    "latin": true
+  },
+  {
+    "id": "fast_food",
+    "wd": "?i wdt:P31 wd:Q18509232 .",
+    "cats": ["Fast food restoran zincirleri", "Fast food zincirleri"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 8,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "motosiklet_markasi",
+    "wd": "?i wdt:P31 wd:Q15081030 .",
+    "cats": ["Motosiklet üreticileri"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 8,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "saat_markasi",
+    "wd": "{ ?i wdt:P452 wd:Q41767 } UNION { ?i wdt:P452 wd:Q29585284 }",
+    "cats": ["Saat markaları", "Saat üreticileri"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 8,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "kozmetik_markasi",
+    "wd": "?i wdt:P452 wd:Q12752882 .",
+    "cats": ["Kozmetik markaları", "Kozmetik şirketleri"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 8,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "oyuncak_markasi",
+    "cats": ["Oyuncak şirketleri", "Oyuncak markaları"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 6,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "cikolata_markasi",
+    "cats": ["Çikolata markaları", "Şekerleme şirketleri", "Çikolata şirketleri"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 6,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "spor_markasi",
+    "cats": ["Spor giyim markaları", "Spor malzemesi üreticileri"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 6,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "moda_markasi",
+    "wd": "{ ?i wdt:P31 wd:Q1941779 } UNION { ?i wdt:P31 wd:Q1618899 } UNION { ?i wdt:P31 wd:Q76213285 }",
+    "cats": ["Giyim markaları", "Moda evleri", "Giyim şirketleri"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 10,
+    "max": 300,
+    "latin": true
+  },
+  {
+    "id": "gazli_icecek",
+    "wd": "?i wdt:P31 wd:Q114392939 .",
+    "cats": ["Alkolsüz içecek markaları", "Kola markaları", "Gazlı içecekler"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 6,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "teknoloji_sirketi",
+    "wd": "?i wdt:P31 wd:Q18388277 .",
+    "cats": ["Amerika Birleşik Devletleri teknoloji şirketleri", "Teknoloji şirketleri"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 20,
+    "max": 300,
+    "latin": true
+  },
+  {
+    "id": "bilgisayar_markasi",
+    "wd": "?i wdt:P31 wd:Q1055701 .",
+    "cats": ["Bilgisayar şirketleri", "Bilgisayar donanımı şirketleri"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 8,
+    "max": 200,
+    "latin": true
+  },
+  {
+    "id": "elektronik_markasi",
+    "wd": "?i wdt:P452 wd:Q73768396 .",
+    "cats": ["Elektronik şirketleri", "Tüketici elektroniği şirketleri"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 12,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "uygulama",
+    "wd": "?i wdt:P31 wd:Q620615 .",
+    "yearProps": ["P571", "P577"],
+    "yearKind": "kurulus",
+    "minSl": 15,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "web_sitesi",
+    "wd": "?i wdt:P31 wd:Q35127 .",
+    "yearProps": ["P571", "P577"],
+    "yearKind": "kurulus",
+    "minSl": 35,
+    "max": 300,
+    "latin": true
+  },
+  {
+    "id": "yazilim",
+    "wd": "?i wdt:P31 wd:Q166142 .",
+    "yearProps": ["P571", "P577"],
+    "yearKind": "kurulus",
+    "minSl": 25,
+    "max": 300,
+    "latin": true
+  }
+]

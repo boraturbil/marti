@@ -1,0 +1,416 @@
+{
+ "pool": "abd_baskani",
+ "mode": "k",
+ "expect": 45,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Barack Obama",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q76",
+   "sl": 343
+  },
+  {
+   "label": "Donald Trump",
+   "aliases": [
+    "Başkan Donald Trump",
+    "Başkan Trump"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q22686",
+   "sl": 338
+  },
+  {
+   "label": "Ronald Reagan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9960",
+   "sl": 306
+  },
+  {
+   "label": "Abraham Lincoln",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q91",
+   "sl": 297
+  },
+  {
+   "label": "George W. Bush",
+   "aliases": [
+    "GWB",
+    "POTUS43",
+    "President Bush",
+    "Bus"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q207",
+   "sl": 282
+  },
+  {
+   "label": "Joe Biden",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6279",
+   "sl": 278
+  },
+  {
+   "label": "George Washington",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q23",
+   "sl": 275
+  },
+  {
+   "label": "John F. Kennedy",
+   "aliases": [
+    "Kennedy",
+    "Başkan Kennedy",
+    "JF Kennedy"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9696",
+   "sl": 252
+  },
+  {
+   "label": "Franklin D. Roosevelt",
+   "aliases": [
+    "Franklin Delano Roosevelt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8007",
+   "sl": 250
+  },
+  {
+   "label": "Bill Clinton",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1124",
+   "sl": 225
+  },
+  {
+   "label": "Thomas Jefferson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11812",
+   "sl": 225
+  },
+  {
+   "label": "Jimmy Carter",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q23685",
+   "sl": 202
+  },
+  {
+   "label": "Harry S. Truman",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11613",
+   "sl": 200
+  },
+  {
+   "label": "George H. W. Bush",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q23505",
+   "sl": 198
+  },
+  {
+   "label": "Theodore Roosevelt",
+   "aliases": [
+    "Teddy Roosevelt"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q33866",
+   "sl": 196
+  },
+  {
+   "label": "Richard Nixon",
+   "aliases": [
+    "Richard Milhous Nixon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9588",
+   "sl": 194
+  },
+  {
+   "label": "Dwight Eisenhower",
+   "aliases": [
+    "Dwight D. Eisenhower"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9916",
+   "sl": 192
+  },
+  {
+   "label": "Woodrow Wilson",
+   "aliases": [
+    "Thomas Woodrow Wilson",
+    "W. Wilson",
+    "Wodrow Wilson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q34296",
+   "sl": 191
+  },
+  {
+   "label": "John Adams",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11806",
+   "sl": 187
+  },
+  {
+   "label": "James Madison",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11813",
+   "sl": 177
+  },
+  {
+   "label": "Lyndon B. Johnson",
+   "aliases": [
+    "Lyndon Baines Johnson"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9640",
+   "sl": 176
+  },
+  {
+   "label": "Gerald Ford",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q9582",
+   "sl": 175
+  },
+  {
+   "label": "John Quincy Adams",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11816",
+   "sl": 167
+  },
+  {
+   "label": "Andrew Jackson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11817",
+   "sl": 166
+  },
+  {
+   "label": "Herbert C. Hoover",
+   "aliases": [
+    "Herbert Clark Hoover",
+    "Herbert Hoover"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q35236",
+   "sl": 164
+  },
+  {
+   "label": "Calvin Coolidge",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q36023",
+   "sl": 162
+  },
+  {
+   "label": "Ulysses S. Grant",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34836",
+   "sl": 161
+  },
+  {
+   "label": "James Monroe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11815",
+   "sl": 159
+  },
+  {
+   "label": "James A. Garfield",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q34597",
+   "sl": 148
+  },
+  {
+   "label": "William Howard Taft",
+   "aliases": [
+    "William H. Taft"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q35648",
+   "sl": 148
+  },
+  {
+   "label": "Martin van Buren",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11820",
+   "sl": 147
+  },
+  {
+   "label": "James K. Polk",
+   "aliases": [
+    "James Knox Polk"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q11891",
+   "sl": 146
+  },
+  {
+   "label": "Grover Cleveland",
+   "aliases": [
+    "Stephen Grover Cleveland"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q35171",
+   "sl": 146
+  },
+  {
+   "label": "Andrew Johnson",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8612",
+   "sl": 145
+  },
+  {
+   "label": "John Tyler",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11881",
+   "sl": 144
+  },
+  {
+   "label": "Zachary Taylor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q11896",
+   "sl": 144
+  },
+  {
+   "label": "James Buchanan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12325",
+   "sl": 144
+  },
+  {
+   "label": "William McKinley",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35041",
+   "sl": 142
+  },
+  {
+   "label": "Warren G. Harding",
+   "aliases": [
+    "Warren Gamaliel Harding"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q35286",
+   "sl": 142
+  },
+  {
+   "label": "William Henry Harrison",
+   "aliases": [
+    "Old Tippecanoe",
+    "W. H. Harrison",
+    "William H. Harrison"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q11869",
+   "sl": 141
+  },
+  {
+   "label": "Millard Fillmore",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12306",
+   "sl": 141
+  },
+  {
+   "label": "Rutherford B. Hayes",
+   "aliases": [
+    "Rutherford Birchard Hayes"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q35686",
+   "sl": 140
+  },
+  {
+   "label": "Franklin Pierce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12312",
+   "sl": 139
+  },
+  {
+   "label": "Benjamin Harrison",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35678",
+   "sl": 137
+  },
+  {
+   "label": "Chester A. Arthur",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q35498",
+   "sl": 133
+  }
+ ],
+ "built": true
+}

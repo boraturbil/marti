@@ -1,0 +1,1294 @@
+{
+ "pool": "tr_tv_kanali",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Disney Junior",
+   "aliases": [
+    "Disney Jr."
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q313621",
+   "sl": 37
+  },
+  {
+   "label": "Star TV",
+   "aliases": [
+    "InterStar",
+    "Star Televizyonu",
+    "Star TV HD",
+    "StarTV",
+    "Star",
+    "Star 1"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q2067812",
+   "sl": 28
+  },
+  {
+   "label": "atv",
+   "aliases": [
+    "Aktüel Televizyonu",
+    "arazi aracı",
+    "ATV Batı",
+    "Atv HD"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q423651",
+   "sl": 28
+  },
+  {
+   "label": "Kanal D",
+   "aliases": [
+    "DHDTV",
+    "Euro d",
+    "Kanal d hd",
+    "Kanal D HDTV",
+    "Kanal Demirören"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1723591",
+   "sl": 26
+  },
+  {
+   "label": "TRT 1",
+   "aliases": [
+    "TRT1"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q967294",
+   "sl": 25
+  },
+  {
+   "label": "Food Network",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1435969",
+   "sl": 24
+  },
+  {
+   "label": "CNN Türk",
+   "aliases": [
+    "CNN Türk HD",
+    "Cnnturk"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2931786",
+   "sl": 23
+  },
+  {
+   "label": "Show TV",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q2006738",
+   "sl": 22
+  },
+  {
+   "label": "NOW",
+   "aliases": [
+    "Fox"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q4710305",
+   "sl": 19
+  },
+  {
+   "label": "TRT World",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q6063045",
+   "sl": 19
+  },
+  {
+   "label": "TV8",
+   "aliases": [
+    "TV 8",
+    "TV8 HD",
+    "TV8 int"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q6528173",
+   "sl": 18
+  },
+  {
+   "label": "NTV",
+   "aliases": [
+    "Nergis Televizyonu",
+    "Nergis TV",
+    "Nergiz TV",
+    "Ntv avrupa",
+    "NTV HD",
+    "NTV Türkiye"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1961596",
+   "sl": 17
+  },
+  {
+   "label": "TRT Haber",
+   "aliases": [
+    "TRT 2 Haber"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q535725",
+   "sl": 17
+  },
+  {
+   "label": "FOX Life",
+   "aliases": [
+    "FoxLife"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q495107",
+   "sl": 17
+  },
+  {
+   "label": "National Geographic Adventure",
+   "aliases": [
+    "Adventure 1",
+    "Adventure One",
+    "AdventureOne",
+    "Nat Geo Adventure",
+    "Nat Geo People",
+    "National Geographic People"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2299634",
+   "sl": 17
+  },
+  {
+   "label": "TRT Kurdi",
+   "aliases": [
+    "TRT 6"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1565802",
+   "sl": 16
+  },
+  {
+   "label": "TRT Çocuk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1337011",
+   "sl": 16
+  },
+  {
+   "label": "Kanal 7",
+   "aliases": [
+    "Kanal 7 Televizyonu",
+    "kanal7"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q11134603",
+   "sl": 14
+  },
+  {
+   "label": "TRT Spor",
+   "aliases": [
+    "TRT 3 HD",
+    "TRT 3 Spor",
+    "TRT 3"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1897352",
+   "sl": 14
+  },
+  {
+   "label": "FOX Crime",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1118859",
+   "sl": 14
+  },
+  {
+   "label": "CNBC-e",
+   "aliases": [
+    "CNBC",
+    "CNBC Türkiye",
+    "Cnbce",
+    "Kanal-e"
+   ],
+   "year": 2000,
+   "approx": true,
+   "src": "Q2745022",
+   "sl": 13
+  },
+  {
+   "label": "TRT Arabi",
+   "aliases": [
+    "TRT Seba",
+    "TRT El Arabia",
+    "TRT el Turkiye",
+    "TRT et Turkiyye",
+    "TRT Ettürkiyye",
+    "TRT Al Arabiya"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1571990",
+   "sl": 11
+  },
+  {
+   "label": "TRT 2",
+   "aliases": [],
+   "year": 1986,
+   "approx": true,
+   "src": "Q19612782",
+   "sl": 11
+  },
+  {
+   "label": "TRT Avaz",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q262070",
+   "sl": 11
+  },
+  {
+   "label": "Diyanet TV",
+   "aliases": [
+    "TRT 5",
+    "TRT 5 Anadolu",
+    "TRT Diyanet"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q4628094",
+   "sl": 10
+  },
+  {
+   "label": "Samanyolu TV",
+   "aliases": [
+    "STV",
+    "Samanyolu Televizyonu"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q747060",
+   "sl": 10
+  },
+  {
+   "label": "Discovery HD",
+   "aliases": [
+    "Discovery Channel HD",
+    "Discovery HD Showcase"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q708849",
+   "sl": 10
+  },
+  {
+   "label": "TRT 4K",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20471189",
+   "sl": 9
+  },
+  {
+   "label": "TRT Belgesel",
+   "aliases": [
+    "TRT Turizm Belgesel"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q2406952",
+   "sl": 9
+  },
+  {
+   "label": "TRT Müzik",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q4628590",
+   "sl": 9
+  },
+  {
+   "label": "Habertürk TV",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q6092925",
+   "sl": 9
+  },
+  {
+   "label": "24Kitchen",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q738088",
+   "sl": 9
+  },
+  {
+   "label": "TGRT",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q4050582",
+   "sl": 8
+  },
+  {
+   "label": "Halk TV",
+   "aliases": [
+    "Halk Haber TV"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q6065965",
+   "sl": 8
+  },
+  {
+   "label": "teve2",
+   "aliases": [
+    "TV2",
+    "TV 2",
+    "TV2 HD"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q7672099",
+   "sl": 8
+  },
+  {
+   "label": "TRT Türk",
+   "aliases": [
+    "TRT INT-TÜRK"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q4628831",
+   "sl": 8
+  },
+  {
+   "label": "Zarok TV",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q21527387",
+   "sl": 7
+  },
+  {
+   "label": "Cine5",
+   "aliases": [
+    "CINE 5"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q3046270",
+   "sl": 7
+  },
+  {
+   "label": "Kral TV",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q380399",
+   "sl": 7
+  },
+  {
+   "label": "A Haber",
+   "aliases": [
+    "A Haber HD",
+    "Aktüel Haber"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q6089384",
+   "sl": 7
+  },
+  {
+   "label": "MTV Türkiye",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1801738",
+   "sl": 6
+  },
+  {
+   "label": "Cartoonito",
+   "aliases": [
+    "Boomerang"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q25480101",
+   "sl": 6
+  },
+  {
+   "label": "TRT 4",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q3512360",
+   "sl": 6
+  },
+  {
+   "label": "Fenerbahçe TV",
+   "aliases": [
+    "FB TV",
+    "FBTV",
+    "Fenerbahçe televizyonu"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q5443333",
+   "sl": 6
+  },
+  {
+   "label": "TGRT Haber",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6084153",
+   "sl": 6
+  },
+  {
+   "label": "TRT Spor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6086174",
+   "sl": 6
+  },
+  {
+   "label": "Haber Global",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q84432980",
+   "sl": 6
+  },
+  {
+   "label": "Kidz/Animez",
+   "aliases": [
+    "Animex",
+    "Animez",
+    "Kidz",
+    "Kidz Tv"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6405077",
+   "sl": 6
+  },
+  {
+   "label": "TLC",
+   "aliases": [
+    "The Learning Channel"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q21468030",
+   "sl": 5
+  },
+  {
+   "label": "Nickelodeon",
+   "aliases": [
+    "Nickelodeon Türkiye"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q4818585",
+   "sl": 5
+  },
+  {
+   "label": "TRT int",
+   "aliases": [
+    "TRT International"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q4921627",
+   "sl": 5
+  },
+  {
+   "label": "MinikaGO",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6080839",
+   "sl": 5
+  },
+  {
+   "label": "TRT Okul",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q6082615",
+   "sl": 5
+  },
+  {
+   "label": "TRT Spor Yıldız",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q70225118",
+   "sl": 5
+  },
+  {
+   "label": "Yumurcak TV",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q8061166",
+   "sl": 5
+  },
+  {
+   "label": "beIN SPORTS Türkiye",
+   "aliases": [
+    "Işık TV",
+    "Lig TV",
+    "BeIN Sports"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q3238417",
+   "sl": 5
+  },
+  {
+   "label": "TRT GAP",
+   "aliases": [
+    "TRT3 GAP"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q13218757",
+   "sl": 4
+  },
+  {
+   "label": "TBMM TV",
+   "aliases": [
+    "Meclis TV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q16875533",
+   "sl": 4
+  },
+  {
+   "label": "A9 TV",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q4649700",
+   "sl": 4
+  },
+  {
+   "label": "NTV Spor",
+   "aliases": [
+    "Nergis Televizyonu Spor",
+    "Nergis TV Spor",
+    "NTVSpor"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q6528815",
+   "sl": 4
+  },
+  {
+   "label": "TRT HD",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q7671521",
+   "sl": 4
+  },
+  {
+   "label": "FOX Sports Türkiye",
+   "aliases": [
+    "FOX Sports"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q8565226",
+   "sl": 4
+  },
+  {
+   "label": "Kanaltürk",
+   "aliases": [
+    "Kanal türk",
+    "Kanaltürk Televizyonu"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q6360533",
+   "sl": 4
+  },
+  {
+   "label": "A News",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q119443182",
+   "sl": 3
+  },
+  {
+   "label": "Dream Türk",
+   "aliases": [
+    "Dream Türk TV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q12809269",
+   "sl": 3
+  },
+  {
+   "label": "TGRT EU",
+   "aliases": [],
+   "year": 2004,
+   "approx": true,
+   "src": "Q1649525",
+   "sl": 3
+  },
+  {
+   "label": "A Spor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20473868",
+   "sl": 3
+  },
+  {
+   "label": "TV8,5",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q31188951",
+   "sl": 3
+  },
+  {
+   "label": "Hayat TV",
+   "aliases": [
+    "Hayatın Sesi Televizyonu",
+    "Hayatın Sesi TV"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q3128837",
+   "sl": 3
+  },
+  {
+   "label": "Gün Radyo ve TV",
+   "aliases": [
+    "Özgür Gün TV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3673775",
+   "sl": 3
+  },
+  {
+   "label": "Nickelodeon HD",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q47015360",
+   "sl": 3
+  },
+  {
+   "label": "Disney XD",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q4817764",
+   "sl": 3
+  },
+  {
+   "label": "e2",
+   "aliases": [
+    "e2 kanalı"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q5322383",
+   "sl": 3
+  },
+  {
+   "label": "Bengütürk TV",
+   "aliases": [
+    "Bengü Türk TV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6058501",
+   "sl": 3
+  },
+  {
+   "label": "MinikaÇOCUK",
+   "aliases": [
+    "minika cocuk",
+    "minika TV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6063735",
+   "sl": 3
+  },
+  {
+   "label": "Yaban TV",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q6067706",
+   "sl": 3
+  },
+  {
+   "label": "Karadeniz TV",
+   "aliases": [
+    "Kültür Televizyonu"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q6074435",
+   "sl": 3
+  },
+  {
+   "label": "TMB TV",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6075817",
+   "sl": 3
+  },
+  {
+   "label": "Spor Smart",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6092306",
+   "sl": 3
+  },
+  {
+   "label": "Beşiktaş TV",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q6095980",
+   "sl": 3
+  },
+  {
+   "label": "Kanal 1",
+   "aliases": [
+    "Kanal 1 Türkiye"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6097902",
+   "sl": 3
+  },
+  {
+   "label": "24",
+   "aliases": [
+    "Kanal 24",
+    "Yirmidört Televizyonu"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q6098008",
+   "sl": 3
+  },
+  {
+   "label": "Ulusal Kanal",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q6098857",
+   "sl": 3
+  },
+  {
+   "label": "HBB",
+   "aliases": [
+    "Has Bilgi Birikim"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q6100469",
+   "sl": 3
+  },
+  {
+   "label": "KRT TV",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q61077381",
+   "sl": 3
+  },
+  {
+   "label": "Dünya TV",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6766835",
+   "sl": 3
+  },
+  {
+   "label": "Samanyolu Haber",
+   "aliases": [
+    "Samanyolu Haber Televizyonu",
+    "Samanyolu haber tv",
+    "STV Haber"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q7408763",
+   "sl": 3
+  },
+  {
+   "label": "Skytürk",
+   "aliases": [
+    "Sky Turk",
+    "Skyturk360"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q7537545",
+   "sl": 3
+  },
+  {
+   "label": "TV100",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q85975294",
+   "sl": 3
+  },
+  {
+   "label": "TRT EBA TV",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q88290839",
+   "sl": 3
+  },
+  {
+   "label": "BeIN Series Türkiye",
+   "aliases": [
+    "BeIN Series 4K",
+    "BeIN Series Comedy",
+    "BeIN Series Drama",
+    "BeIN Series Entertainment",
+    "BeIN Series Sci-Fi",
+    "BeIN Series Vice",
+    "DiziMax",
+    "Dizimax Comedy",
+    "Dizimax Drama",
+    "Dizimax Entertainment",
+    "Dizimax hd",
+    "Dizimax Vice",
+    "BeIN Series"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q5285080",
+   "sl": 3
+  },
+  {
+   "label": "Dream TV",
+   "aliases": [
+    "D Dream",
+    "Dream Televizyonu",
+    "Dreamx TV"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q5306457",
+   "sl": 3
+  },
+  {
+   "label": "Bursaspor TV",
+   "aliases": [
+    "Bursaspor Televizyonu"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q6092759",
+   "sl": 3
+  },
+  {
+   "label": "İMC TV",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q17071137",
+   "sl": 3
+  },
+  {
+   "label": "Tele1",
+   "aliases": [
+    "Kültür Türk"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q61072177",
+   "sl": 3
+  },
+  {
+   "label": "VAV TV",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q110434917",
+   "sl": 2
+  },
+  {
+   "label": "Kontv",
+   "aliases": [
+    "Kontv Televizyon Yayıncılığı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q117087907",
+   "sl": 2
+  },
+  {
+   "label": "Tarih TV",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q118957324",
+   "sl": 2
+  },
+  {
+   "label": "Tivibu Spor",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q20471164",
+   "sl": 2
+  },
+  {
+   "label": "NTV Spor Smart HD",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q20473901",
+   "sl": 2
+  },
+  {
+   "label": "Akit TV",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q25474977",
+   "sl": 2
+  },
+  {
+   "label": "Zaza Televizyonu",
+   "aliases": [
+    "Zaza TV"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q25663837",
+   "sl": 2
+  },
+  {
+   "label": "Kanal 32",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6062767",
+   "sl": 2
+  },
+  {
+   "label": "JOJO",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6063184",
+   "sl": 2
+  },
+  {
+   "label": "Showmax",
+   "aliases": [
+    "Show Max"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6063939",
+   "sl": 2
+  },
+  {
+   "label": "Çay TV",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q6067944",
+   "sl": 2
+  },
+  {
+   "label": "Tatlıses TV",
+   "aliases": [
+    "Tatlıses Televizyonu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6072470",
+   "sl": 2
+  },
+  {
+   "label": "Kanal V",
+   "aliases": [
+    "Kanal Vip",
+    "Vip TV",
+    "VTV"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q6073381",
+   "sl": 2
+  },
+  {
+   "label": "TGRT Belgesel",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q6073785",
+   "sl": 2
+  },
+  {
+   "label": "Kanal B",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6073825",
+   "sl": 2
+  },
+  {
+   "label": "TVNET",
+   "aliases": [
+    "Televizyon Net",
+    "TVNET HD"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6083848",
+   "sl": 2
+  },
+  {
+   "label": "Ülke TV",
+   "aliases": [
+    "Ülke Televizyonu",
+    "Ülke TV HD"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6083885",
+   "sl": 2
+  },
+  {
+   "label": "Olay TV",
+   "aliases": [
+    "Olay Televizyonu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6085571",
+   "sl": 2
+  },
+  {
+   "label": "Bloomberg HT",
+   "aliases": [
+    "Bloomberg",
+    "Bloomberg Habertürk",
+    "BloombergHT"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q6087645",
+   "sl": 2
+  },
+  {
+   "label": "Maxi TV",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6087673",
+   "sl": 2
+  },
+  {
+   "label": "Supersport TV",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6092560",
+   "sl": 2
+  },
+  {
+   "label": "Cem TV",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6095105",
+   "sl": 2
+  },
+  {
+   "label": "Beyaz TV",
+   "aliases": [
+    "Beyaz Televizyonu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6095247",
+   "sl": 2
+  },
+  {
+   "label": "Meltem TV",
+   "aliases": [
+    "Meltem Televizyonu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6096587",
+   "sl": 2
+  },
+  {
+   "label": "Flash TV",
+   "aliases": [
+    "Flash Televizyonu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6098022",
+   "sl": 2
+  },
+  {
+   "label": "Teleon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6102536",
+   "sl": 2
+  },
+  {
+   "label": "TRT Anadolu",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q61071293",
+   "sl": 2
+  },
+  {
+   "label": "Artı TV",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q84987855",
+   "sl": 2
+  },
+  {
+   "label": "Barış TV",
+   "aliases": [
+    "Barıştürk Televizyonu",
+    "Barıştürk TV"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6062878",
+   "sl": 2
+  },
+  {
+   "label": "Serhat TV",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6061908",
+   "sl": 2
+  },
+  {
+   "label": "TNT",
+   "aliases": [
+    "TNT Türkiye"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q61071247",
+   "sl": 2
+  },
+  {
+   "label": "Bugün TV",
+   "aliases": [
+    "Bugün Televizyonu"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6073686",
+   "sl": 2
+  },
+  {
+   "label": "TV10",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q61071859",
+   "sl": 2
+  },
+  {
+   "label": "Nat Geo Wild",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q61073745",
+   "sl": 2
+  },
+  {
+   "label": "Kanal 23",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q85971782",
+   "sl": 2
+  },
+  {
+   "label": "Kral Pop TV",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q119167859",
+   "sl": 2
+  },
+  {
+   "label": "Kanal Avrupa",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q727972",
+   "sl": 2
+  },
+  {
+   "label": "TD1",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1764495",
+   "sl": 2
+  }
+ ]
+}

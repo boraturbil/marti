@@ -1,0 +1,2153 @@
+{
+  "pool": "para_birimi",
+  "mode": "k",
+  "expect": 251,
+  "source": [
+    "wikidata"
+  ],
+  "rows": [
+    {
+      "label": "Tripolitanya lirası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q68291",
+      "sl": 8
+    },
+    {
+      "label": "Zambiya kwachası",
+      "aliases": [
+        "Zambiya kvaçası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q73408",
+      "sl": 53
+    },
+    {
+      "label": "Hindistan rupisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q80524",
+      "sl": 95
+    },
+    {
+      "label": "grivna",
+      "aliases": [
+        "Ukrayna grivnası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q81893",
+      "sl": 92
+    },
+    {
+      "label": "Karabağ dramı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q94418",
+      "sl": 36
+    },
+    {
+      "label": "Kuzey Kore wonu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q106720",
+      "sl": 69
+    },
+    {
+      "label": "İsveç kronu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q122922",
+      "sl": 82
+    },
+    {
+      "label": "Złoty",
+      "aliases": [
+        "Zloty",
+        "Polonya zlotisi"
+      ],
+      "year": 1496,
+      "approx": true,
+      "src": "Q123213",
+      "sl": 83
+    },
+    {
+      "label": "Arnavut leki",
+      "aliases": [
+        "Arnavutluk leki"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q125999",
+      "sl": 79
+    },
+    {
+      "label": "Hiperpiron",
+      "aliases": [
+        "İperpiron"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q127441",
+      "sl": 32
+    },
+    {
+      "label": "Ermeni dramı",
+      "aliases": [
+        "Dram",
+        "Ermenistan Dramı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q130498",
+      "sl": 83
+    },
+    {
+      "label": "Çek korunası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131016",
+      "sl": 71
+    },
+    {
+      "label": "Yeni İsrail Şekeli",
+      "aliases": [
+        "Agorot",
+        "İsrail Şekeli",
+        "İsrail Yeni Şekeli",
+        "Şekel"
+      ],
+      "year": 1985,
+      "approx": false,
+      "src": "Q131309",
+      "sl": 83
+    },
+    {
+      "label": "İzlanda kronası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131473",
+      "sl": 73
+    },
+    {
+      "label": "Rumen leyi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q131645",
+      "sl": 74
+    },
+    {
+      "label": "Norveç kronu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132643",
+      "sl": 78
+    },
+    {
+      "label": "Groschen",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q159505",
+      "sl": 42
+    },
+    {
+      "label": "Thaler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q162528",
+      "sl": 54
+    },
+    {
+      "label": "Ringgit",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q163712",
+      "sl": 64
+    },
+    {
+      "label": "Pfennig",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q165717",
+      "sl": 34
+    },
+    {
+      "label": "Eritre nakfası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q171503",
+      "sl": 51
+    },
+    {
+      "label": "Sırp dinarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q172524",
+      "sl": 71
+    },
+    {
+      "label": "Bulgar levi",
+      "aliases": [
+        "Bulgar levası",
+        "lev",
+        "leva"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q172540",
+      "sl": 72
+    },
+    {
+      "label": "Türk lirası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q172872",
+      "sl": 92
+    },
+    {
+      "label": "Brezilya reali",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q173117",
+      "sl": 74
+    },
+    {
+      "label": "Tenge",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q173751",
+      "sl": 77
+    },
+    {
+      "label": "Makedon denarı",
+      "aliases": [
+        "Denar",
+        "Makedon dinarı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q177875",
+      "sl": 69
+    },
+    {
+      "label": "Baht",
+      "aliases": [
+        "Tayland'ın Para birimi",
+        "Tayland bahtı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q177882",
+      "sl": 77
+    },
+    {
+      "label": "Bosna-Hersek değiştirilebilir markı",
+      "aliases": [
+        "Konvertibıl mark"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q179620",
+      "sl": 61
+    },
+    {
+      "label": "Moldova leyi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q181129",
+      "sl": 62
+    },
+    {
+      "label": "Güney Afrika randı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q181907",
+      "sl": 74
+    },
+    {
+      "label": "Vatikan lirası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q183354",
+      "sl": 35
+    },
+    {
+      "label": "Tögrög",
+      "aliases": [
+        "Tugrik",
+        "Tugrug"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q183435",
+      "sl": 65
+    },
+    {
+      "label": "Cedi",
+      "aliases": [],
+      "year": 1965,
+      "approx": false,
+      "src": "Q183530",
+      "sl": 61
+    },
+    {
+      "label": "Botsvana pulası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q186794",
+      "sl": 60
+    },
+    {
+      "label": "Denarius",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q187776",
+      "sl": 52
+    },
+    {
+      "label": "Pakistan rupisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q188289",
+      "sl": 73
+    },
+    {
+      "label": "Sultani",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q188416",
+      "sl": 24
+    },
+    {
+      "label": "İran riyali",
+      "aliases": [
+        "İran para birimi",
+        "İran parası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q188608",
+      "sl": 75
+    },
+    {
+      "label": "Libya dinarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q190699",
+      "sl": 53
+    },
+    {
+      "label": "Singapur doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q190951",
+      "sl": 73
+    },
+    {
+      "label": "Faroe kronu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q191068",
+      "sl": 57
+    },
+    {
+      "label": "CFA frangı",
+      "aliases": [
+        "CFA frankı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q191511",
+      "sl": 62
+    },
+    {
+      "label": "dinar",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q191830",
+      "sl": 70
+    },
+    {
+      "label": "Đồng",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q192090",
+      "sl": 61
+    },
+    {
+      "label": "Irak dinarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q193094",
+      "sl": 63
+    },
+    {
+      "label": "Kuveyt dinarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q193098",
+      "sl": 64
+    },
+    {
+      "label": "São Tomé ve Príncipe dobrası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q193712",
+      "sl": 50
+    },
+    {
+      "label": "Bahama doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q194339",
+      "sl": 54
+    },
+    {
+      "label": "Barbados doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q194351",
+      "sl": 53
+    },
+    {
+      "label": "Taka",
+      "aliases": [
+        "Bangladeş takası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q194453",
+      "sl": 71
+    },
+    {
+      "label": "Mısır lirası",
+      "aliases": [
+        "Mısır paundu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q199462",
+      "sl": 67
+    },
+    {
+      "label": "Afgani",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q199471",
+      "sl": 76
+    },
+    {
+      "label": "Arjantin pesosu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q199578",
+      "sl": 70
+    },
+    {
+      "label": "Cezayir dinarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q199674",
+      "sl": 64
+    },
+    {
+      "label": "Suudi Arabistan riyali",
+      "aliases": [
+        "Suudi riyali"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q199857",
+      "sl": 70
+    },
+    {
+      "label": "Somoni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q199886",
+      "sl": 66
+    },
+    {
+      "label": "Şili pesosu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q200050",
+      "sl": 109
+    },
+    {
+      "label": "Laos kipi",
+      "aliases": [
+        "Kip"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q200055",
+      "sl": 63
+    },
+    {
+      "label": "Fas dirhemi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q200192",
+      "sl": 63
+    },
+    {
+      "label": "Birleşik Arap Emirlikleri dirhemi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q200294",
+      "sl": 65
+    },
+    {
+      "label": "Kwanza",
+      "aliases": [
+        "Angola kwanzası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q200337",
+      "sl": 70
+    },
+    {
+      "label": "Boliviano",
+      "aliases": [
+        "Bolivya bolivianosu",
+        "Bolivya bolivyanosu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q200737",
+      "sl": 51
+    },
+    {
+      "label": "Metical",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q200753",
+      "sl": 53
+    },
+    {
+      "label": "Papua Yeni Gine kinası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q200759",
+      "sl": 54
+    },
+    {
+      "label": "Transdinyester rublesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q200979",
+      "sl": 52
+    },
+    {
+      "label": "Sextans",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q548953",
+      "sl": 12
+    },
+    {
+      "label": "Goldmark",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q560355",
+      "sl": 32
+    },
+    {
+      "label": "dirhem",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q572664",
+      "sl": 64
+    },
+    {
+      "label": "Kuzey Yemen riyali",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q618653",
+      "sl": 11
+    },
+    {
+      "label": "Argenteus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q645246",
+      "sl": 23
+    },
+    {
+      "label": "Ermeni rublesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q659043",
+      "sl": 25
+    },
+    {
+      "label": "grayback",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q686163",
+      "sl": 18
+    },
+    {
+      "label": "Japon askerî yeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q715852",
+      "sl": 14
+    },
+    {
+      "label": "Çevrilebilir Küba pesosu",
+      "aliases": [
+        "Küba değiştirilebilir pesosu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q731350",
+      "sl": 38
+    },
+    {
+      "label": "Somaliland şilini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q737384",
+      "sl": 42
+    },
+    {
+      "label": "Karadağ perperi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q786009",
+      "sl": 21
+    },
+    {
+      "label": "Bes (sikke)",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q829397",
+      "sl": 12
+    },
+    {
+      "label": "Orta Afrika CFA frangı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q847739",
+      "sl": 48
+    },
+    {
+      "label": "Batı Afrika CFA frangı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q861690",
+      "sl": 50
+    },
+    {
+      "label": "Seborga luiginosu",
+      "aliases": [
+        "Luigino"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q899238",
+      "sl": 7
+    },
+    {
+      "label": "Rai taşları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q917019",
+      "sl": 33
+    },
+    {
+      "label": "Gine (madeni para)",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q918094",
+      "sl": 37
+    },
+    {
+      "label": "Peso Moneda Nacional",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q961408",
+      "sl": 8
+    },
+    {
+      "label": "Monako frangı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1047040",
+      "sl": 27
+    },
+    {
+      "label": "San Marino lirası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1063029",
+      "sl": 30
+    },
+    {
+      "label": "Tetradrahmi",
+      "aliases": [],
+      "year": -600,
+      "approx": false,
+      "src": "Q1083662",
+      "sl": 32
+    },
+    {
+      "label": "Kanada doları",
+      "aliases": [
+        "CAD"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1104069",
+      "sl": 83
+    },
+    {
+      "label": "Hyderabadi rupee",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1139143",
+      "sl": 12
+    },
+    {
+      "label": "SUCRE",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1148329",
+      "sl": 16
+    },
+    {
+      "label": "Spesmilo",
+      "aliases": [],
+      "year": 1907,
+      "approx": false,
+      "src": "Q1193446",
+      "sl": 21
+    },
+    {
+      "label": "Quadrans",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1249076",
+      "sl": 24
+    },
+    {
+      "label": "Quinarius",
+      "aliases": [],
+      "year": -210,
+      "approx": false,
+      "src": "Q1249084",
+      "sl": 24
+    },
+    {
+      "label": "Semis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1249093",
+      "sl": 23
+    },
+    {
+      "label": "Arnavut frangı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4060587",
+      "sl": 12
+    },
+    {
+      "label": "baliş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4077050",
+      "sl": 2
+    },
+    {
+      "label": "Tin (para birimi)",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4457807",
+      "sl": 3
+    },
+    {
+      "label": "Küba pesosu",
+      "aliases": [
+        "Küba Pezosu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q201505",
+      "sl": 56
+    },
+    {
+      "label": "Ngultrum",
+      "aliases": [],
+      "year": 1974,
+      "approx": false,
+      "src": "Q201799",
+      "sl": 74
+    },
+    {
+      "label": "Bahreyn dinarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q201871",
+      "sl": 55
+    },
+    {
+      "label": "Kyat",
+      "aliases": [
+        "Myanmar kyatı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q201875",
+      "sl": 57
+    },
+    {
+      "label": "Lübnan lirası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q201880",
+      "sl": 54
+    },
+    {
+      "label": "Surinam doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q202036",
+      "sl": 56
+    },
+    {
+      "label": "Güney Kore wonu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q202040",
+      "sl": 78
+    },
+    {
+      "label": "Namibya doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q202462",
+      "sl": 53
+    },
+    {
+      "label": "Kenya şilini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q202882",
+      "sl": 57
+    },
+    {
+      "label": "Dalasi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q202885",
+      "sl": 53
+    },
+    {
+      "label": "Nepal rupisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q202895",
+      "sl": 68
+    },
+    {
+      "label": "Nijerya nairası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q203567",
+      "sl": 60
+    },
+    {
+      "label": "Ürdün dinarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q203722",
+      "sl": 61
+    },
+    {
+      "label": "gourde",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q203955",
+      "sl": 53
+    },
+    {
+      "label": "Nuevo Sol",
+      "aliases": [
+        "Peru Nueva Solü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q204656",
+      "sl": 55
+    },
+    {
+      "label": "Riel",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q204737",
+      "sl": 54
+    },
+    {
+      "label": "Birr",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q206243",
+      "sl": 60
+    },
+    {
+      "label": "Brunei doları",
+      "aliases": [
+        "Bruney doları"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q206319",
+      "sl": 59
+    },
+    {
+      "label": "Katar riyali",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q206386",
+      "sl": 56
+    },
+    {
+      "label": "Rufiyaa",
+      "aliases": [
+        "Maldiv rufiyaası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q206600",
+      "sl": 55
+    },
+    {
+      "label": "Ugiya",
+      "aliases": [
+        "Moritanya ouguiyası",
+        "Moritanya ugiyası",
+        "Ougiya",
+        "Ouguiya"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q207024",
+      "sl": 55
+    },
+    {
+      "label": "Kordoba",
+      "aliases": [
+        "Nikaragua Kordobası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q207312",
+      "sl": 51
+    },
+    {
+      "label": "Guatemala quetzalı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q207396",
+      "sl": 52
+    },
+    {
+      "label": "Paraguay guaranísi",
+      "aliases": [
+        "Paraguay guaranisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q207514",
+      "sl": 53
+    },
+    {
+      "label": "Vatu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q207523",
+      "sl": 50
+    },
+    {
+      "label": "Loti",
+      "aliases": [
+        "Lesoto lotisi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q208039",
+      "sl": 53
+    },
+    {
+      "label": "Yeni Tayvan doları",
+      "aliases": [
+        "Tayvan doları"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q208526",
+      "sl": 59
+    },
+    {
+      "label": "Uruguay pesosu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q209272",
+      "sl": 50
+    },
+    {
+      "label": "Jamaika doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q209792",
+      "sl": 51
+    },
+    {
+      "label": "Panama balboası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q210472",
+      "sl": 52
+    },
+    {
+      "label": "Bermuda doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q210478",
+      "sl": 49
+    },
+    {
+      "label": "Malavi kwachası",
+      "aliases": [
+        "Malavi kvaçası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q211694",
+      "sl": 53
+    },
+    {
+      "label": "Mauritius rupisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q212967",
+      "sl": 52
+    },
+    {
+      "label": "Guyana doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q213005",
+      "sl": 50
+    },
+    {
+      "label": "Gine frangı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q213311",
+      "sl": 52
+    },
+    {
+      "label": "CFP frangı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q214393",
+      "sl": 50
+    },
+    {
+      "label": "Solidus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q231455",
+      "sl": 49
+    },
+    {
+      "label": "Aruba florini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q232270",
+      "sl": 49
+    },
+    {
+      "label": "Burundi frangı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q238007",
+      "sl": 53
+    },
+    {
+      "label": "Güney Vietnam đồngu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q240292",
+      "sl": 14
+    },
+    {
+      "label": "Suriye lirası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q240468",
+      "sl": 57
+    },
+    {
+      "label": "Yemen riyali",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q240512",
+      "sl": 55
+    },
+    {
+      "label": "Pataka",
+      "aliases": [
+        "Makao patakası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q241214",
+      "sl": 46
+    },
+    {
+      "label": "Trinidad ve Tobago doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q242890",
+      "sl": 48
+    },
+    {
+      "label": "Kosta Rika colónu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q242915",
+      "sl": 49
+    },
+    {
+      "label": "Dominik pesosu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q242922",
+      "sl": 46
+    },
+    {
+      "label": "Liberya doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q242988",
+      "sl": 54
+    },
+    {
+      "label": "Güney Sudan sterlini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q244366",
+      "sl": 52
+    },
+    {
+      "label": "Kolombiya pesosu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q244819",
+      "sl": 56
+    },
+    {
+      "label": "Ekvator Ginesi pesetası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q255726",
+      "sl": 12
+    },
+    {
+      "label": "Guernsey sterlini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q255792",
+      "sl": 41
+    },
+    {
+      "label": "Avustralya doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q259502",
+      "sl": 92
+    },
+    {
+      "label": "Rentenmark",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q260447",
+      "sl": 28
+    },
+    {
+      "label": "Komor frangı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q267264",
+      "sl": 47
+    },
+    {
+      "label": "Sudan sterlini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q271206",
+      "sl": 50
+    },
+    {
+      "label": "Umman riyali",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q272290",
+      "sl": 52
+    },
+    {
+      "label": "Écu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q273724",
+      "sl": 30
+    },
+    {
+      "label": "Belize doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q275112",
+      "sl": 51
+    },
+    {
+      "label": "Avusturya-Macaristan kronu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q303713",
+      "sl": 32
+    },
+    {
+      "label": "Cayman Adaları doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q319885",
+      "sl": 43
+    },
+    {
+      "label": "Falkland Adaları poundu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q330044",
+      "sl": 41
+    },
+    {
+      "label": "Yugoslav dinarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q373429",
+      "sl": 43
+    },
+    {
+      "label": "Saint Helena sterlini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q374453",
+      "sl": 37
+    },
+    {
+      "label": "As",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q376895",
+      "sl": 41
+    },
+    {
+      "label": "Aes grave",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q381816",
+      "sl": 15
+    },
+    {
+      "label": "Obolos",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q384102",
+      "sl": 40
+    },
+    {
+      "label": "akçe",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q424754",
+      "sl": 49
+    },
+    {
+      "label": "Aureus",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q476078",
+      "sl": 42
+    },
+    {
+      "label": "Azerbaycan manatı",
+      "aliases": [
+        "Azerbaycan Yeni Manatı",
+        "Manat",
+        "Yeni Manat"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q483725",
+      "sl": 111
+    },
+    {
+      "label": "Türkmenistan manatı",
+      "aliases": [
+        "Manat"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q486637",
+      "sl": 60
+    },
+    {
+      "label": "Özbekistan somu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q487888",
+      "sl": 62
+    },
+    {
+      "label": "Hollanda Antilleri guldeni",
+      "aliases": [],
+      "year": 1952,
+      "approx": false,
+      "src": "Q522701",
+      "sl": 39
+    },
+    {
+      "label": "Sealand Doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4817670",
+      "sl": 11
+    },
+    {
+      "label": "Basilikon",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4867434",
+      "sl": 11
+    },
+    {
+      "label": "Osmanlı lirası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q5042194",
+      "sl": 20
+    },
+    {
+      "label": "Usmani",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6008409",
+      "sl": 1
+    },
+    {
+      "label": "adli altın",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6012746",
+      "sl": 2
+    },
+    {
+      "label": "cedid zincirli",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6031840",
+      "sl": 1
+    },
+    {
+      "label": "mangır",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6075947",
+      "sl": 6
+    },
+    {
+      "label": "Yarmak",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q8049372",
+      "sl": 5
+    },
+    {
+      "label": "Ryō",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3057942",
+      "sl": 14
+    },
+    {
+      "label": "Türkiye Cumhuriyeti madeni paraları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3253195",
+      "sl": 3
+    },
+    {
+      "label": "Peso Moneda Corriente",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3900747",
+      "sl": 4
+    },
+    {
+      "label": "Peso Ley 18.188",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3900745",
+      "sl": 10
+    },
+    {
+      "label": "Filistin poundu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3973271",
+      "sl": 21
+    },
+    {
+      "label": "Harezm tengesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q3983454",
+      "sl": 5
+    },
+    {
+      "label": "tenge",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31292964",
+      "sl": 1
+    },
+    {
+      "label": "Çeçen naharı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1367145",
+      "sl": 19
+    },
+    {
+      "label": "Yeşil Burun Adaları reali",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1373252",
+      "sl": 6
+    },
+    {
+      "label": "Kopeyka",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1415602",
+      "sl": 36
+    },
+    {
+      "label": "Tremissis",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1449918",
+      "sl": 22
+    },
+    {
+      "label": "Yeni Zelanda doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1472704",
+      "sl": 76
+    },
+    {
+      "label": "İran Tümeni",
+      "aliases": [
+        "Toman",
+        "İran Tümen'i",
+        "İran Tümən'i",
+        "Tuman"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1550199",
+      "sl": 24
+    },
+    {
+      "label": "Yatırım olarak gümüş",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q1584286",
+      "sl": 14
+    },
+    {
+      "label": "Abhaz apsarı",
+      "aliases": [
+        "Abhazya apsarı",
+        "apsar"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q1983857",
+      "sl": 35
+    },
+    {
+      "label": "Rigsdaler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2296536",
+      "sl": 10
+    },
+    {
+      "label": "Avusturya kronu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2329625",
+      "sl": 14
+    },
+    {
+      "label": "Riksdaler",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2338813",
+      "sl": 17
+    },
+    {
+      "label": "Portekiz Hindistanı esküdosu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2348127",
+      "sl": 10
+    },
+    {
+      "label": "Newfoundland doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q2411666",
+      "sl": 17
+    },
+    {
+      "label": "beşlik",
+      "aliases": [
+        "beşli"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q11955798",
+      "sl": 2
+    },
+    {
+      "label": "Yeni Türk Lirası",
+      "aliases": [
+        "İkinci Türk Lirası",
+        "YTL"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q14961002",
+      "sl": 13
+    },
+    {
+      "label": "talent",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16518989",
+      "sl": 2
+    },
+    {
+      "label": "Belarus rublesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21531507",
+      "sl": 78
+    },
+    {
+      "label": "Irak ve Şam İslam Devleti Dinarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q21660642",
+      "sl": 8
+    },
+    {
+      "label": "Cibuti frangı",
+      "aliases": [
+        "Cibuti Frankı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4594",
+      "sl": 52
+    },
+    {
+      "label": "Seyşeller rupisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4595",
+      "sl": 53
+    },
+    {
+      "label": "Fiji doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4592",
+      "sl": 52
+    },
+    {
+      "label": "Uganda şilini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4598",
+      "sl": 56
+    },
+    {
+      "label": "Sri Lanka rupisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4596",
+      "sl": 60
+    },
+    {
+      "label": "Solomon Adaları doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4597",
+      "sl": 45
+    },
+    {
+      "label": "Tunus dinarı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4602",
+      "sl": 50
+    },
+    {
+      "label": "Somali şilini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4603",
+      "sl": 48
+    },
+    {
+      "label": "Gürcü larisi",
+      "aliases": [
+        "Gürcistan larisi",
+        "lari"
+      ],
+      "year": 1995,
+      "approx": false,
+      "src": "Q4608",
+      "sl": 75
+    },
+    {
+      "label": "Pa'anga",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4613",
+      "sl": 50
+    },
+    {
+      "label": "Honduras lempirası",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4719",
+      "sl": 53
+    },
+    {
+      "label": "Meksika pesosu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4730",
+      "sl": 69
+    },
+    {
+      "label": "Kongo frangı",
+      "aliases": [
+        "Kongo frankı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4734",
+      "sl": 50
+    },
+    {
+      "label": "Ruanda frangı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4741",
+      "sl": 52
+    },
+    {
+      "label": "Lilangeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4823",
+      "sl": 55
+    },
+    {
+      "label": "Euro",
+      "aliases": [
+        "Avro"
+      ],
+      "year": 1999,
+      "approx": false,
+      "src": "Q4916",
+      "sl": 242
+    },
+    {
+      "label": "Amerikan doları",
+      "aliases": [
+        "ABD doları",
+        "USD"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4917",
+      "sl": 189
+    },
+    {
+      "label": "Japon yeni",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q8146",
+      "sl": 148
+    },
+    {
+      "label": "Ruble",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q15788",
+      "sl": 78
+    },
+    {
+      "label": "Alman markı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q16068",
+      "sl": 72
+    },
+    {
+      "label": "Filipinler pesosu",
+      "aliases": [
+        "pesosu"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q17193",
+      "sl": 63
+    },
+    {
+      "label": "İngiliz sterlini",
+      "aliases": [
+        "GBP",
+        "Sterlin"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q25224",
+      "sl": 121
+    },
+    {
+      "label": "İsviçre frangı",
+      "aliases": [
+        "İsviçre frankı"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q25344",
+      "sl": 98
+    },
+    {
+      "label": "Danimarka kronu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q25417",
+      "sl": 82
+    },
+    {
+      "label": "Doğu Karayip doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q26365",
+      "sl": 67
+    },
+    {
+      "label": "Man Adası sterlini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q27614",
+      "sl": 48
+    },
+    {
+      "label": "Hong Kong doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q31015",
+      "sl": 67
+    },
+    {
+      "label": "Kırgızistan somu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q35881",
+      "sl": 63
+    },
+    {
+      "label": "Renminbi",
+      "aliases": [
+        "Yuan",
+        "Renminbi Yuan"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q39099",
+      "sl": 117
+    },
+    {
+      "label": "Rus rublesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q41044",
+      "sl": 109
+    },
+    {
+      "label": "Cebelitarık sterlini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q41429",
+      "sl": 54
+    },
+    {
+      "label": "Endonezya rupiahı",
+      "aliases": [
+        "Rupiah"
+      ],
+      "year": 1952,
+      "approx": false,
+      "src": "Q41588",
+      "sl": 79
+    },
+    {
+      "label": "Macar forinti",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q47190",
+      "sl": 82
+    },
+    {
+      "label": "Zimbabve altını",
+      "aliases": [
+        "ZiG"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q125352135",
+      "sl": 24
+    },
+    {
+      "label": "altılık",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q134609698",
+      "sl": 0
+    },
+    {
+      "label": "Cihadiye",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q135334825",
+      "sl": 0
+    },
+    {
+      "label": "darülhilafe altını",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q135334858",
+      "sl": 0
+    },
+    {
+      "label": "fındık altını",
+      "aliases": [
+        "fındıkıyye"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q135334904",
+      "sl": 0
+    },
+    {
+      "label": "Cedid İslambol",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q135454622",
+      "sl": 0
+    },
+    {
+      "label": "kese",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q135516443",
+      "sl": 0
+    },
+    {
+      "label": "zolota",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q135516987",
+      "sl": 0
+    },
+    {
+      "label": "esedi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q136147588",
+      "sl": 0
+    },
+    {
+      "label": "çeyrek",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q136192734",
+      "sl": 0
+    },
+    {
+      "label": "padişahi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q136198549",
+      "sl": 0
+    },
+    {
+      "label": "Tuvalu doları",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4406",
+      "sl": 36
+    },
+    {
+      "label": "Sierra Leone leonesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4587",
+      "sl": 51
+    },
+    {
+      "label": "Ariary",
+      "aliases": [
+        "Madagaskar ariarysi",
+        "Malgaş ariarysi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q4584",
+      "sl": 52
+    },
+    {
+      "label": "Yeşil Burun Adaları eskudosu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4591",
+      "sl": 51
+    },
+    {
+      "label": "Tanzanya şilini",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q4589",
+      "sl": 54
+    }
+  ]
+}

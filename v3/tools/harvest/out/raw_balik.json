@@ -1,0 +1,700 @@
+{
+ "pool": "balik",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Köpek balığı",
+   "aliases": [
+    "Köpekbalığı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7372",
+   "sl": 177
+  },
+  {
+   "label": "Japon balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q123141",
+   "sl": 110
+  },
+  {
+   "label": "Büyük beyaz köpek balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q129026",
+   "sl": 107
+  },
+  {
+   "label": "Sazan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q81110",
+   "sl": 102
+  },
+  {
+   "label": "Denizatı",
+   "aliases": [
+    "Deniz atı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q74363",
+   "sl": 102
+  },
+  {
+   "label": "Yılan balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q128685",
+   "sl": 97
+  },
+  {
+   "label": "Balina köpek balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q80378",
+   "sl": 95
+  },
+  {
+   "label": "Vatoz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6495741",
+   "sl": 88
+  },
+  {
+   "label": "Kılıç balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q164327",
+   "sl": 83
+  },
+  {
+   "label": "Uçan balık",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q183686",
+   "sl": 81
+  },
+  {
+   "label": "Lepistes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q178202",
+   "sl": 80
+  },
+  {
+   "label": "Tatlı su levreği",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q166812",
+   "sl": 78
+  },
+  {
+   "label": "Alabalık",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2258881",
+   "sl": 77
+  },
+  {
+   "label": "Pirana",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q185215",
+   "sl": 77
+  },
+  {
+   "label": "Uskumru",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q30153",
+   "sl": 76
+  },
+  {
+   "label": "Elektrikli yılan balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q201235",
+   "sl": 74
+  },
+  {
+   "label": "Kefal",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q234014",
+   "sl": 73
+  },
+  {
+   "label": "Güneş balığı",
+   "aliases": [
+    "Pervane balığı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q192285",
+   "sl": 69
+  },
+  {
+   "label": "Çekiç başlı köpek balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q208490",
+   "sl": 68
+  },
+  {
+   "label": "Somon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2796766",
+   "sl": 67
+  },
+  {
+   "label": "Kaya balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4468",
+   "sl": 67
+  },
+  {
+   "label": "Levrek",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q217129",
+   "sl": 66
+  },
+  {
+   "label": "Beta",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q549",
+   "sl": 65
+  },
+  {
+   "label": "Mezgit",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q202406",
+   "sl": 64
+  },
+  {
+   "label": "Hamsi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q188387",
+   "sl": 63
+  },
+  {
+   "label": "Kızılkanat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q200594",
+   "sl": 62
+  },
+  {
+   "label": "Orkinos",
+   "aliases": [
+    "Ton balığı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q2346039",
+   "sl": 61
+  },
+  {
+   "label": "Fener balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q205015",
+   "sl": 58
+  },
+  {
+   "label": "Zargana",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q643373",
+   "sl": 58
+  },
+  {
+   "label": "Sudak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q146641",
+   "sl": 58
+  },
+  {
+   "label": "Kalkan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q217329",
+   "sl": 57
+  },
+  {
+   "label": "Turna balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q191674",
+   "sl": 54
+  },
+  {
+   "label": "Berlam",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q273083",
+   "sl": 54
+  },
+  {
+   "label": "Dülger balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7045",
+   "sl": 53
+  },
+  {
+   "label": "Çipura",
+   "aliases": [
+    "Çupra"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q237046",
+   "sl": 52
+  },
+  {
+   "label": "Aslan balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q475711",
+   "sl": 52
+  },
+  {
+   "label": "Zebra balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q169444",
+   "sl": 52
+  },
+  {
+   "label": "Neon tetra",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q131431",
+   "sl": 52
+  },
+  {
+   "label": "Mersin balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q174020",
+   "sl": 47
+  },
+  {
+   "label": "Lüfer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q461432",
+   "sl": 46
+  },
+  {
+   "label": "Sardalya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5141254",
+   "sl": 45
+  },
+  {
+   "label": "Morina",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q248924",
+   "sl": 45
+  },
+  {
+   "label": "Palamut",
+   "aliases": [
+    "Torik"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q910363",
+   "sl": 42
+  },
+  {
+   "label": "Barbunya",
+   "aliases": [
+    "Barbun"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q7171",
+   "sl": 42
+  },
+  {
+   "label": "Tekir",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7119",
+   "sl": 42
+  },
+  {
+   "label": "Tirsi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q217759",
+   "sl": 42
+  },
+  {
+   "label": "Manta vatozu",
+   "aliases": [
+    "Manta"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q321976",
+   "sl": 42
+  },
+  {
+   "label": "Melek balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q827441",
+   "sl": 41
+  },
+  {
+   "label": "Sinarit",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q143503",
+   "sl": 39
+  },
+  {
+   "label": "Kupes",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q950498",
+   "sl": 39
+  },
+  {
+   "label": "Kolyoz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q815837",
+   "sl": 38
+  },
+  {
+   "label": "Orfoz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q192167",
+   "sl": 38
+  },
+  {
+   "label": "Coelacanth",
+   "aliases": [
+    "Sölakant"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q133019",
+   "sl": 38
+  },
+  {
+   "label": "Müren",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q13222818",
+   "sl": 37
+  },
+  {
+   "label": "Trakonya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q649808",
+   "sl": 35
+  },
+  {
+   "label": "İstavrit",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q982933",
+   "sl": 34
+  },
+  {
+   "label": "Melanur",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1771633",
+   "sl": 33
+  },
+  {
+   "label": "Tilapia",
+   "aliases": [
+    "Tilapya"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1770703",
+   "sl": 33
+  },
+  {
+   "label": "Mercan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q946838",
+   "sl": 32
+  },
+  {
+   "label": "Karagöz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q232284",
+   "sl": 31
+  },
+  {
+   "label": "İskorpit",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q900949",
+   "sl": 31
+  },
+  {
+   "label": "Gümüş balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q133469",
+   "sl": 27
+  },
+  {
+   "label": "İzmarit",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1008840",
+   "sl": 27
+  },
+  {
+   "label": "Arapaima",
+   "aliases": [
+    "Piraruku"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q9948893",
+   "sl": 26
+  },
+  {
+   "label": "Minekop",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q136399",
+   "sl": 25
+  },
+  {
+   "label": "Eşkina",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1383737",
+   "sl": 25
+  },
+  {
+   "label": "Balon balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q913943",
+   "sl": 24
+  },
+  {
+   "label": "Kırlangıç balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q607603",
+   "sl": 23
+  },
+  {
+   "label": "İnci kefali",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q612453",
+   "sl": 22
+  },
+  {
+   "label": "Dil balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4246303",
+   "sl": 15
+  },
+  {
+   "label": "Sarpa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19851142",
+   "sl": 3
+  },
+  {
+   "label": "Yayın balığı",
+   "aliases": [
+    "Yayın"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q124024592",
+   "sl": 1
+  },
+  {
+   "label": "Lahos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q550195",
+   "sl": 29
+  },
+  {
+   "label": "Trança",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2333733",
+   "sl": 16
+  },
+  {
+   "label": "Mırmır",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2016506",
+   "sl": 30
+  },
+  {
+   "label": "Palyaço balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q472616",
+   "sl": 46
+  },
+  {
+   "label": "Ringa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2396858",
+   "sl": 68
+  },
+  {
+   "label": "Akya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2229274",
+   "sl": 27
+  },
+  {
+   "label": "İsparoz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1265801",
+   "sl": 28
+  },
+  {
+   "label": "Sargoz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1989807",
+   "sl": 33
+  },
+  {
+   "label": "Napolyon balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q179377",
+   "sl": 33
+  },
+  {
+   "label": "Gelincik balığı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1007334",
+   "sl": 19
+  },
+  {
+   "label": "Tatlı su kefali",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q26821893",
+   "sl": 61
+  }
+ ]
+}

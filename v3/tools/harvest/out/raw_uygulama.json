@@ -1,0 +1,1129 @@
+{
+ "pool": "uygulama",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Netflix",
+   "aliases": [
+    "Net Flix",
+    "Netflix.com",
+    "NFLX"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q907311",
+   "sl": 144
+  },
+  {
+   "label": "WhatsApp",
+   "aliases": [
+    "WhatsApp Messenger",
+    "WA Messenger",
+    "Wa.me",
+    "WhatsApp by Facebook",
+    "Whatsapp.com"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1049511",
+   "sl": 136
+  },
+  {
+   "label": "Telegram",
+   "aliases": [
+    "Telegram Messenger",
+    "Telegram Portable",
+    "t.me"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q15616276",
+   "sl": 120
+  },
+  {
+   "label": "Skype",
+   "aliases": [
+    "Skype Technologies",
+    "SkypeOut",
+    "sPortable",
+    "Microsoft Skype"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q40984",
+   "sl": 112
+  },
+  {
+   "label": "Spotify",
+   "aliases": [
+    "spotify.com"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q689141",
+   "sl": 105
+  },
+  {
+   "label": "Vikitür",
+   "aliases": [
+    "species.wikimedia.org",
+    "specieswiki",
+    "www.species.wikimedia.org",
+    "Wikispecies"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q13679",
+   "sl": 104
+  },
+  {
+   "label": "Snapchat",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q333618",
+   "sl": 82
+  },
+  {
+   "label": "Pokémon GO",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20966579",
+   "sl": 75
+  },
+  {
+   "label": "Microsoft PowerPoint",
+   "aliases": [
+    "PowerPoint",
+    "MS PowerPoint",
+    "PPT",
+    "Microsoft Office PowerPoint"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q11266",
+   "sl": 75
+  },
+  {
+   "label": "Flickr",
+   "aliases": [
+    "flickr.com"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q103204",
+   "sl": 74
+  },
+  {
+   "label": "WeChat",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q283233",
+   "sl": 65
+  },
+  {
+   "label": "App Store",
+   "aliases": [
+    "Apple App Store"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q368215",
+   "sl": 63
+  },
+  {
+   "label": "Facebook Messenger",
+   "aliases": [
+    "Messenger"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q116947",
+   "sl": 61
+  },
+  {
+   "label": "Signal",
+   "aliases": [
+    "signalapp",
+    "Signal Messenger"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q19718090",
+   "sl": 58
+  },
+  {
+   "label": "Microsoft Outlook",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q80911",
+   "sl": 55
+  },
+  {
+   "label": "ICQ",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q58166",
+   "sl": 53
+  },
+  {
+   "label": "Brave",
+   "aliases": [
+    "Brave Tarayıcı",
+    "Brave Browser",
+    "Brave Web Browser"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q22906900",
+   "sl": 52
+  },
+  {
+   "label": "Avast Antivirus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1574",
+   "sl": 49
+  },
+  {
+   "label": "iTunes Store",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q9593",
+   "sl": 49
+  },
+  {
+   "label": "Tinder",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q15078152",
+   "sl": 48
+  },
+  {
+   "label": "Google Takvim",
+   "aliases": [
+    "Google Calendar"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q223563",
+   "sl": 47
+  },
+  {
+   "label": "HBO Max",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q65359104",
+   "sl": 47
+  },
+  {
+   "label": "Microsoft OneDrive",
+   "aliases": [
+    "Microsoft SkyDrive",
+    "SkyDrive",
+    "Windows Live SkyDrive",
+    "OneDrive"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q864889",
+   "sl": 46
+  },
+  {
+   "label": "İNaturalist",
+   "aliases": [
+    "inaturalist.org"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q16958215",
+   "sl": 45
+  },
+  {
+   "label": "WinRAR",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q242747",
+   "sl": 45
+  },
+  {
+   "label": "Google Pay",
+   "aliases": [
+    "GPay"
+   ],
+   "year": 2015,
+   "approx": true,
+   "src": "Q19834616",
+   "sl": 43
+  },
+  {
+   "label": "Crunchyroll",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1142035",
+   "sl": 40
+  },
+  {
+   "label": "Line",
+   "aliases": [
+    "LINE Messenger"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q602471",
+   "sl": 39
+  },
+  {
+   "label": "Gboard",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q15893711",
+   "sl": 38
+  },
+  {
+   "label": "Shazam",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1195495",
+   "sl": 37
+  },
+  {
+   "label": "Alipay",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q493556",
+   "sl": 37
+  },
+  {
+   "label": "Waze",
+   "aliases": [
+    "FreeMap Israel",
+    "Waze Mobile Ltd."
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q942327",
+   "sl": 37
+  },
+  {
+   "label": "Slack",
+   "aliases": [
+    "slack.com"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q17130715",
+   "sl": 36
+  },
+  {
+   "label": "Clubhouse",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q104101703",
+   "sl": 35
+  },
+  {
+   "label": "Yandex Haritalar",
+   "aliases": [
+    "Yandex Maps"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q4537980",
+   "sl": 35
+  },
+  {
+   "label": "FaceTime",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q648357",
+   "sl": 35
+  },
+  {
+   "label": "Tencent QQ",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q857640",
+   "sl": 35
+  },
+  {
+   "label": "Taobao",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q2117484",
+   "sl": 34
+  },
+  {
+   "label": "Allo",
+   "aliases": [
+    "Google Allo"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24090743",
+   "sl": 34
+  },
+  {
+   "label": "Google Duo",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24090749",
+   "sl": 34
+  },
+  {
+   "label": "Bilibili",
+   "aliases": [
+    "bilibili.com"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q3077586",
+   "sl": 34
+  },
+  {
+   "label": "Android Auto",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17318432",
+   "sl": 33
+  },
+  {
+   "label": "Musical.ly",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q24037520",
+   "sl": 33
+  },
+  {
+   "label": "Youku",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q151135",
+   "sl": 32
+  },
+  {
+   "label": "IBooks",
+   "aliases": [
+    "Apple Books"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q284115",
+   "sl": 31
+  },
+  {
+   "label": "I2P",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q565283",
+   "sl": 31
+  },
+  {
+   "label": "Foursquare City Guide",
+   "aliases": [
+    "Foursquare app",
+    "Foursquare Şehir Rehberi",
+    "Foursquare uygulaması"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q62024514",
+   "sl": 31
+  },
+  {
+   "label": "Uber Eats",
+   "aliases": [
+    "UberEats"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q21462723",
+   "sl": 30
+  },
+  {
+   "label": "Samsung Pay",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q22328294",
+   "sl": 30
+  },
+  {
+   "label": "BeReal",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q111947460",
+   "sl": 29
+  },
+  {
+   "label": "Medium",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q16186120",
+   "sl": 29
+  },
+  {
+   "label": "Google Lens",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q30309023",
+   "sl": 29
+  },
+  {
+   "label": "Agoda",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q395182",
+   "sl": 29
+  },
+  {
+   "label": "Android için Firefox",
+   "aliases": [
+    "Fenix",
+    "Firefox for Android"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q550315",
+   "sl": 29
+  },
+  {
+   "label": "Apple Wallet",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q603337",
+   "sl": 29
+  },
+  {
+   "label": "Strava",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q13884156",
+   "sl": 28
+  },
+  {
+   "label": "Meduza",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18340732",
+   "sl": 28
+  },
+  {
+   "label": "Periscope",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q19687076",
+   "sl": 28
+  },
+  {
+   "label": "Evernote",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q430526",
+   "sl": 28
+  },
+  {
+   "label": "Cydia",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q502129",
+   "sl": 28
+  },
+  {
+   "label": "Niconico",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q697233",
+   "sl": 28
+  },
+  {
+   "label": "Mesajlar",
+   "aliases": [
+    "Google Messages"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q85785022",
+   "sl": 28
+  },
+  {
+   "label": "Malwarebytes",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1783235",
+   "sl": 27
+  },
+  {
+   "label": "Wolt",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q30024526",
+   "sl": 27
+  },
+  {
+   "label": "FaceApp",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q30325604",
+   "sl": 27
+  },
+  {
+   "label": "Adblock Plus",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q352742",
+   "sl": 27
+  },
+  {
+   "label": "Waterfox",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q10834367",
+   "sl": 26
+  },
+  {
+   "label": "Popcorn Time",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15958643",
+   "sl": 26
+  },
+  {
+   "label": "Rutube",
+   "aliases": [
+    "rutube.ru"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q372827",
+   "sl": 26
+  },
+  {
+   "label": "Norton AntiVirus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q741128",
+   "sl": 26
+  },
+  {
+   "label": "Google Play Oyunlar",
+   "aliases": [
+    "Google Play Games"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q19864315",
+   "sl": 25
+  },
+  {
+   "label": "Nextcloud",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q25874683",
+   "sl": 25
+  },
+  {
+   "label": "ownCloud",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q290284",
+   "sl": 25
+  },
+  {
+   "label": "PeerTube",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q50938515",
+   "sl": 25
+  },
+  {
+   "label": "Bigo Live",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q69767121",
+   "sl": 25
+  },
+  {
+   "label": "Speedtest",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q7575658",
+   "sl": 25
+  },
+  {
+   "label": "Obsidian",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q103994532",
+   "sl": 24
+  },
+  {
+   "label": "Google Wallet",
+   "aliases": [],
+   "year": 2018,
+   "approx": true,
+   "src": "Q111988573",
+   "sl": 24
+  },
+  {
+   "label": "BBC iPlayer",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q2557489",
+   "sl": 24
+  },
+  {
+   "label": "Pinduoduo",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q47015652",
+   "sl": 24
+  },
+  {
+   "label": "CapCut",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q117172093",
+   "sl": 23
+  },
+  {
+   "label": "DaVinci Resolve",
+   "aliases": [
+    "Resolve",
+    "Blackmagic DaVinci Resolve"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q17628502",
+   "sl": 23
+  },
+  {
+   "label": "Apple Mail",
+   "aliases": [
+    "Mail"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q212211",
+   "sl": 22
+  },
+  {
+   "label": "VSCO",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q29364760",
+   "sl": 22
+  },
+  {
+   "label": "Firefox Focus",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q31020870",
+   "sl": 22
+  },
+  {
+   "label": "Google Play hizmetleri",
+   "aliases": [
+    "Google Play Services"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q16920332",
+   "sl": 21
+  },
+  {
+   "label": "Shopee",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q54863641",
+   "sl": 21
+  },
+  {
+   "label": "Organic Maps",
+   "aliases": [
+    "OMaps"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q107078602",
+   "sl": 20
+  },
+  {
+   "label": "Max",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q135195814",
+   "sl": 20
+  },
+  {
+   "label": "Tencent Video",
+   "aliases": [
+    "WeTV"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q28136991",
+   "sl": 20
+  },
+  {
+   "label": "CoMaps",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q134374059",
+   "sl": 19
+  },
+  {
+   "label": "Threema",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q13512316",
+   "sl": 19
+  },
+  {
+   "label": "Free Download Manager",
+   "aliases": [
+    "FDM",
+    "fdmPortable",
+    "FreeDownloadManager"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1453399",
+   "sl": 19
+  },
+  {
+   "label": "Office Sway",
+   "aliases": [
+    "Sway"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18199129",
+   "sl": 19
+  },
+  {
+   "label": "Apple Haberler",
+   "aliases": [
+    "Apple News"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q22096321",
+   "sl": 19
+  },
+  {
+   "label": "OsmAnd",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3087512",
+   "sl": 19
+  },
+  {
+   "label": "Kwai",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q47015540",
+   "sl": 19
+  },
+  {
+   "label": "Proton VPN",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q55157581",
+   "sl": 19
+  },
+  {
+   "label": "CoinMarketCap",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q56251056",
+   "sl": 19
+  },
+  {
+   "label": "Expedia",
+   "aliases": [
+    "expedia.com"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1418432",
+   "sl": 18
+  },
+  {
+   "label": "TrueCaller",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q15918054",
+   "sl": 18
+  },
+  {
+   "label": "Yandex.Taxi",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q16723302",
+   "sl": 18
+  },
+  {
+   "label": "Apple Fotoğraflar",
+   "aliases": [
+    "Photos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q19788937",
+   "sl": 18
+  },
+  {
+   "label": "Apple Hesap makinesi",
+   "aliases": [
+    "Calculator"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q2595736",
+   "sl": 18
+  },
+  {
+   "label": "Preply",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q33120312",
+   "sl": 18
+  },
+  {
+   "label": "Wish.com",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q47796826",
+   "sl": 18
+  },
+  {
+   "label": "YouTube Vanced",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q108697535",
+   "sl": 17
+  },
+  {
+   "label": "Maps.me",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q17280647",
+   "sl": 17
+  },
+  {
+   "label": "Termux",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q60572759",
+   "sl": 17
+  },
+  {
+   "label": "Apple Podcasts",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q70058728",
+   "sl": 17
+  },
+  {
+   "label": "4shared",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q973569",
+   "sl": 17
+  },
+  {
+   "label": "SkyShowtime",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q111385238",
+   "sl": 16
+  },
+  {
+   "label": "Orbot",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q16927751",
+   "sl": 16
+  },
+  {
+   "label": "Gojek",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q20426955",
+   "sl": 16
+  },
+  {
+   "label": "IGTV",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q55391939",
+   "sl": 16
+  },
+  {
+   "label": "IFTTT",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q5970871",
+   "sl": 16
+  },
+  {
+   "label": "Crypto.com",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q105659003",
+   "sl": 15
+  },
+  {
+   "label": "Gettr",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q107392911",
+   "sl": 15
+  },
+  {
+   "label": "Blued",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q18591947",
+   "sl": 15
+  },
+  {
+   "label": "Google Camera",
+   "aliases": [
+    "Pixel Camera"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q18643704",
+   "sl": 15
+  },
+  {
+   "label": "Apple Health",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q19863865",
+   "sl": 15
+  },
+  {
+   "label": "Google Jamboard",
+   "aliases": [
+    "Jamboard"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q27630596",
+   "sl": 15
+  },
+  {
+   "label": "İPhone'umu Bul",
+   "aliases": [
+    "Find My iPhone"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q3919575",
+   "sl": 15
+  },
+  {
+   "label": "NewPipe",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q42851406",
+   "sl": 15
+  },
+  {
+   "label": "Vikipedi mobil uygulamaları",
+   "aliases": [
+    "Wikipedia"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q4390943",
+   "sl": 15
+  }
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "pool": "f1_takimi",
+ "mode": "a",
+ "expect": null,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Ferrari",
+   "aliases": [
+    "Scuderia Ferrari"
+   ],
+   "year": 1929,
+   "approx": false,
+   "src": "Q169898",
+   "sl": 69
+  },
+  {
+   "label": "McLaren",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q172030",
+   "sl": 65
+  },
+  {
+   "label": "Mercedes",
+   "aliases": [
+    "Mercedes AMG",
+    "Mercedes GP",
+    "Mercedes-Benz in Formula One"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q65954812",
+   "sl": 22
+  },
+  {
+   "label": "Red Bull Racing",
+   "aliases": [
+    "Red Bull"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q173663",
+   "sl": 65
+  },
+  {
+   "label": "Williams",
+   "aliases": [
+    "AT&T Williams-Cosworth F1 Team",
+    "Williams Racing"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "Q171337",
+   "sl": 58
+  },
+  {
+   "label": "Aston Martin",
+   "aliases": [
+    "Aston Martin in Formula One"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q25412511",
+   "sl": 19
+  },
+  {
+   "label": "Alpine",
+   "aliases": [
+    "Alpine F1 takımı",
+    "Alpine F1 Team"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q98930155",
+   "sl": 46
+  },
+  {
+   "label": "Haas",
+   "aliases": [
+    "Haas F1 Takımı",
+    "Haas F1 Team"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q16300222",
+   "sl": 51
+  },
+  {
+   "label": "Racing Bulls",
+   "aliases": [
+    "Toro Rosso",
+    "AlphaTauri",
+    "Alpha Tauri",
+    "Visa Cash App RB"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q124350606",
+   "sl": 38
+  },
+  {
+   "label": "Audi",
+   "aliases": [
+    "Audi in Formula One"
+   ],
+   "year": 2026,
+   "approx": false,
+   "src": "Q113640151",
+   "sl": 20
+  },
+  {
+   "label": "Cadillac",
+   "aliases": [
+    "Cadillac Formula 1 Takımı",
+    "Cadillac in Formula One"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q131323401",
+   "sl": 18
+  },
+  {
+   "label": "Sauber",
+   "aliases": [
+    "Kick Sauber",
+    "Stake",
+    "Sauber F1 Takımı",
+    "Sauber Motorsport"
+   ],
+   "year": 1970,
+   "approx": false,
+   "src": "Q171335",
+   "sl": 55
+  },
+  {
+   "label": "Renault",
+   "aliases": [
+    "Renault in Formula One"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "Q65954940",
+   "sl": 20
+  },
+  {
+   "label": "Lotus",
+   "aliases": [
+    "Team Lotus"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "Q173996",
+   "sl": 42
+  },
+  {
+   "label": "Brabham",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q173103",
+   "sl": 36
+  },
+  {
+   "label": "Tyrrell",
+   "aliases": [
+    "Tyrrell Racing"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q171992",
+   "sl": 37
+  },
+  {
+   "label": "BRM",
+   "aliases": [
+    "British Racing Motors"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q173012",
+   "sl": 28
+  },
+  {
+   "label": "Cooper",
+   "aliases": [
+    "Cooper Car Company"
+   ],
+   "year": 1947,
+   "approx": false,
+   "src": "Q173003",
+   "sl": 32
+  },
+  {
+   "label": "Vanwall",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q173093",
+   "sl": 27
+  },
+  {
+   "label": "Benetton",
+   "aliases": [
+    "Benetton Formula"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q171329",
+   "sl": 45
+  },
+  {
+   "label": "Jordan",
+   "aliases": [
+    "Eddie Jordan Racing",
+    "Jordan Grand Prix"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q171367",
+   "sl": 42
+  },
+  {
+   "label": "Brawn GP",
+   "aliases": [
+    "Brawn"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q17596",
+   "sl": 48
+  },
+  {
+   "label": "Toyota",
+   "aliases": [
+    "Panasonic Toyota Racing"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q61979",
+   "sl": 40
+  },
+  {
+   "label": "Honda",
+   "aliases": [
+    "Honda in Formula One"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q65961126",
+   "sl": 19
+  },
+  {
+   "label": "BAR",
+   "aliases": [
+    "British American Racing"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q171320",
+   "sl": 43
+  },
+  {
+   "label": "Jaguar",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q55593194",
+   "sl": 2
+  },
+  {
+   "label": "Stewart",
+   "aliases": [
+    "Stewart GP",
+    "Stewart Grand Prix"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q173066",
+   "sl": 30
+  },
+  {
+   "label": "Minardi",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q142381",
+   "sl": 40
+  },
+  {
+   "label": "Arrows",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q174176",
+   "sl": 39
+  },
+  {
+   "label": "Ligier",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q35931",
+   "sl": 29
+  },
+  {
+   "label": "March",
+   "aliases": [
+    "March Engineering"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q173177",
+   "sl": 25
+  },
+  {
+   "label": "Prost",
+   "aliases": [
+    "Prost Grand Prix"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q173110",
+   "sl": 36
+  },
+  {
+   "label": "Force India",
+   "aliases": [
+    "Sahara Force India"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q138933",
+   "sl": 59
+  },
+  {
+   "label": "Racing Point",
+   "aliases": [
+    "Racing Point F1 Team"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q56245286",
+   "sl": 34
+  },
+  {
+   "label": "Toleman",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q172987",
+   "sl": 29
+  },
+  {
+   "label": "Super Aguri",
+   "aliases": [
+    "Super Aguri F1"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q171326",
+   "sl": 38
+  },
+  {
+   "label": "Spyker",
+   "aliases": [
+    "Spyker F1"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q172765",
+   "sl": 32
+  },
+  {
+   "label": "BMW Sauber",
+   "aliases": [
+    "BMW"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q154118",
+   "sl": 29
+  },
+  {
+   "label": "Marussia",
+   "aliases": [
+    "Virgin Racing",
+    "Manor",
+    "Manor Racing",
+    "Marussia F1"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q173179",
+   "sl": 36
+  },
+  {
+   "label": "Caterham",
+   "aliases": [
+    "Caterham F1 Team",
+    "Caterham F1"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q174008",
+   "sl": 41
+  },
+  {
+   "label": "HRT",
+   "aliases": [
+    "Hispania",
+    "HRT Formula 1 Takımı",
+    "HRT Formula One Team"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q171420",
+   "sl": 37
+  },
+  {
+   "label": "Matra",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q35982",
+   "sl": 35
+  },
+  {
+   "label": "Alfa Romeo",
+   "aliases": [
+    "Alfa Romeo in Formula One"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q65960697",
+   "sl": 23
+  },
+  {
+   "label": "Maserati",
+   "aliases": [
+    "Motor sporlarında Maserati",
+    "Maserati in motorsport"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q63928981",
+   "sl": 5
+  },
+  {
+   "label": "Porsche",
+   "aliases": [
+    "Porsche in Formula One"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q10351721",
+   "sl": 6
+  },
+  {
+   "label": "Larrousse",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q172958",
+   "sl": 26
+  },
+  {
+   "label": "Wolf",
+   "aliases": [
+    "Walter Wolf Racing"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q172997",
+   "sl": 27
+  },
+  {
+   "label": "Surtees",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q1418677",
+   "sl": 6
+  },
+  {
+   "label": "Hesketh",
+   "aliases": [
+    "Hesketh Racing"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q171596",
+   "sl": 21
+  },
+  {
+   "label": "Shadow",
+   "aliases": [
+    "Shadow Racing Cars"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q173879",
+   "sl": 21
+  }
+ ],
+ "built": true
+}

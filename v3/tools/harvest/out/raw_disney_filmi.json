@@ -1,0 +1,660 @@
+{
+ "pool": "disney_filmi",
+ "mode": "k",
+ "expect": 65,
+ "yearKind": "vizyon",
+ "source": [
+  "wikidata",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Pamuk Prenses ve Yedi Cüceler",
+   "aliases": [
+    "Pamuk Prenses",
+    "Snow White"
+   ],
+   "year": 1937,
+   "src": "Q134430",
+   "sl": 113,
+   "approx": false
+  },
+  {
+   "label": "Pinokyo",
+   "aliases": [
+    "Pinocchio"
+   ],
+   "year": 1940,
+   "src": "Q4341553",
+   "sl": 93,
+   "approx": false
+  },
+  {
+   "label": "Fantasia",
+   "aliases": [
+    "Fantazya"
+   ],
+   "year": 1940,
+   "src": "Q943192",
+   "sl": 80,
+   "approx": false
+  },
+  {
+   "label": "Dumbo",
+   "aliases": [],
+   "year": 1941,
+   "src": "Q40895",
+   "sl": 103,
+   "approx": false
+  },
+  {
+   "label": "Bambi",
+   "aliases": [],
+   "year": 1942,
+   "src": "Q43051",
+   "sl": 106,
+   "approx": false
+  },
+  {
+   "label": "Saludos Amigos",
+   "aliases": [],
+   "year": 1942,
+   "src": "Q842306",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Üç Kafadarlar",
+   "aliases": [
+    "3 Kafadarlar",
+    "The Three Caballeros"
+   ],
+   "year": 1944,
+   "src": "Q736731",
+   "sl": 68,
+   "approx": false
+  },
+  {
+   "label": "Make Mine Music",
+   "aliases": [],
+   "year": 1946,
+   "src": "Q754736",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Eğlenceli ve Özgür",
+   "aliases": [
+    "Fun and Fancy Free"
+   ],
+   "year": 1947,
+   "src": "Q853718",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Melodi Zamanı",
+   "aliases": [
+    "Melody Time"
+   ],
+   "year": 1948,
+   "src": "Q869741",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Ichabod ve Bay Kurbağa'nın Maceraları",
+   "aliases": [
+    "The Adventures of Ichabod and Mr. Toad"
+   ],
+   "year": 1949,
+   "src": "Q863963",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Külkedisi",
+   "aliases": [
+    "Sindirella",
+    "Cinderella"
+   ],
+   "year": 1950,
+   "src": "Q191753",
+   "sl": 96,
+   "approx": false
+  },
+  {
+   "label": "Alice Harikalar Diyarında",
+   "aliases": [
+    "Alis Harikalar Diyarında",
+    "Alice in Wonderland"
+   ],
+   "year": 1951,
+   "src": "Q189875",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Peter Pan",
+   "aliases": [],
+   "year": 1953,
+   "src": "Q270470",
+   "sl": 70,
+   "approx": false
+  },
+  {
+   "label": "Leydi ile Sokak Köpeği",
+   "aliases": [
+    "Leydi ve Sokak Köpeği",
+    "Lady and the Tramp"
+   ],
+   "year": 1955,
+   "src": "Q172284",
+   "sl": 97,
+   "approx": false
+  },
+  {
+   "label": "Uyuyan Güzel",
+   "aliases": [
+    "Sleeping Beauty"
+   ],
+   "year": 1959,
+   "src": "Q215617",
+   "sl": 85,
+   "approx": false
+  },
+  {
+   "label": "101 Dalmaçyalı",
+   "aliases": [
+    "101 Dalmaçyalılar",
+    "One Hundred and One Dalmatians"
+   ],
+   "year": 1961,
+   "src": "Q165512",
+   "sl": 89,
+   "approx": false
+  },
+  {
+   "label": "Taştaki Kılıç",
+   "aliases": [
+    "The Sword in the Stone"
+   ],
+   "year": 1963,
+   "src": "Q204662",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Orman Çocuğu",
+   "aliases": [
+    "Orman Kitabı",
+    "The Jungle Book"
+   ],
+   "year": 1967,
+   "src": "Q199839",
+   "sl": 87,
+   "approx": false
+  },
+  {
+   "label": "Aristokediler",
+   "aliases": [
+    "The Aristocats"
+   ],
+   "year": 1970,
+   "src": "Q184701",
+   "sl": 76,
+   "approx": false
+  },
+  {
+   "label": "Robin Hood",
+   "aliases": [],
+   "year": 1973,
+   "src": "Q19090",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Winnie the Pooh'un Maceraları",
+   "aliases": [
+    "Ayı Winnie'nin Maceraları",
+    "The Many Adventures of Winnie the Pooh"
+   ],
+   "year": 1977,
+   "src": "Q498434",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Kurtarıcılar",
+   "aliases": [
+    "Kurtarma Ekibi",
+    "The Rescuers"
+   ],
+   "year": 1977,
+   "src": "Q39722",
+   "sl": 94,
+   "approx": false
+  },
+  {
+   "label": "Tilki ile Avcı Köpeği",
+   "aliases": [
+    "Tilki ve Avcı Köpeği",
+    "The Fox and the Hound"
+   ],
+   "year": 1981,
+   "src": "Q40302",
+   "sl": 127,
+   "approx": false
+  },
+  {
+   "label": "Kara Kazan",
+   "aliases": [
+    "The Black Cauldron"
+   ],
+   "year": 1985,
+   "src": "Q329316",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Muhteşem Fare Dedektif",
+   "aliases": [
+    "Büyük Fare Dedektif",
+    "The Great Mouse Detective"
+   ],
+   "year": 1986,
+   "src": "Q334132",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Oliver ve Arkadaşları",
+   "aliases": [
+    "Oliver & Company"
+   ],
+   "year": 1988,
+   "src": "Q216929",
+   "sl": 96,
+   "approx": false
+  },
+  {
+   "label": "Küçük Deniz Kızı",
+   "aliases": [
+    "Deniz Kızı Ariel",
+    "The Little Mermaid"
+   ],
+   "year": 1989,
+   "src": "Q190135",
+   "sl": 110,
+   "approx": false
+  },
+  {
+   "label": "Kurtarıcılar Avustralya'da",
+   "aliases": [
+    "Kurtarma Ekibi Avustralya'da",
+    "The Rescuers Down Under"
+   ],
+   "year": 1990,
+   "src": "Q202371",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Güzel ve Çirkin",
+   "aliases": [
+    "Beauty and the Beast"
+   ],
+   "year": 1991,
+   "src": "Q179673",
+   "sl": 90,
+   "approx": false
+  },
+  {
+   "label": "Alaaddin",
+   "aliases": [
+    "Aladdin",
+    "Aladin"
+   ],
+   "year": 1992,
+   "src": "Q215518",
+   "sl": 95,
+   "approx": false
+  },
+  {
+   "label": "Aslan Kral",
+   "aliases": [
+    "The Lion King",
+    "Lion King"
+   ],
+   "year": 1994,
+   "src": "Q36479",
+   "sl": 114,
+   "approx": false
+  },
+  {
+   "label": "Pocahontas",
+   "aliases": [
+    "Pokahontas"
+   ],
+   "year": 1995,
+   "src": "Q218894",
+   "sl": 69,
+   "approx": false
+  },
+  {
+   "label": "Notre Dame'ın Kamburu",
+   "aliases": [
+    "The Hunchback of Notre Dame"
+   ],
+   "year": 1996,
+   "src": "Q213787",
+   "sl": 69,
+   "approx": false
+  },
+  {
+   "label": "Herkül",
+   "aliases": [
+    "Hercules"
+   ],
+   "year": 1997,
+   "src": "Q271189",
+   "sl": 74,
+   "approx": false
+  },
+  {
+   "label": "Mulan",
+   "aliases": [],
+   "year": 1998,
+   "src": "Q537407",
+   "sl": 79,
+   "approx": false
+  },
+  {
+   "label": "Tarzan",
+   "aliases": [],
+   "year": 1999,
+   "src": "Q208696",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Fantasia 2000",
+   "aliases": [],
+   "year": 1999,
+   "src": "Q30937",
+   "sl": 56,
+   "approx": false
+  },
+  {
+   "label": "Dinozor",
+   "aliases": [
+    "Dinosaur"
+   ],
+   "year": 2000,
+   "src": "Q476329",
+   "sl": 51,
+   "approx": false
+  },
+  {
+   "label": "Şaşkın İmparator",
+   "aliases": [
+    "The Emperor's New Groove"
+   ],
+   "year": 2000,
+   "src": "Q223163",
+   "sl": 63,
+   "approx": false
+  },
+  {
+   "label": "Atlantis: Kayıp İmparatorluk",
+   "aliases": [
+    "Atlantis",
+    "Atlantis: The Lost Empire"
+   ],
+   "year": 2001,
+   "src": "Q318975",
+   "sl": 64,
+   "approx": false
+  },
+  {
+   "label": "Lilo ve Stiç",
+   "aliases": [
+    "Lilo & Stitch",
+    "Lilo ve Stitch"
+   ],
+   "year": 2002,
+   "src": "Q36092",
+   "sl": 67,
+   "approx": false
+  },
+  {
+   "label": "Define Gezegeni",
+   "aliases": [
+    "Treasure Planet"
+   ],
+   "year": 2002,
+   "src": "Q392530",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Ayı Kardeş",
+   "aliases": [
+    "Brother Bear"
+   ],
+   "year": 2003,
+   "src": "Q215365",
+   "sl": 71,
+   "approx": false
+  },
+  {
+   "label": "Kahraman İnekler",
+   "aliases": [
+    "Home on the Range"
+   ],
+   "year": 2004,
+   "src": "Q936194",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Cesur Civciv",
+   "aliases": [
+    "Chicken Little"
+   ],
+   "year": 2005,
+   "src": "Q270940",
+   "sl": 61,
+   "approx": false
+  },
+  {
+   "label": "Robinson Ailesi",
+   "aliases": [
+    "Meet the Robinsons"
+   ],
+   "year": 2007,
+   "src": "Q221679",
+   "sl": 60,
+   "approx": false
+  },
+  {
+   "label": "Bolt",
+   "aliases": [],
+   "year": 2008,
+   "src": "Q212792",
+   "sl": 66,
+   "approx": false
+  },
+  {
+   "label": "Prenses ve Kurbağa",
+   "aliases": [
+    "The Princess and the Frog"
+   ],
+   "year": 2009,
+   "src": "Q171300",
+   "sl": 78,
+   "approx": false
+  },
+  {
+   "label": "Karmakarışık",
+   "aliases": [
+    "Rapunzel",
+    "Tangled"
+   ],
+   "year": 2010,
+   "src": "Q188439",
+   "sl": 83,
+   "approx": false
+  },
+  {
+   "label": "Winnie the Pooh",
+   "aliases": [
+    "Ayı Winnie"
+   ],
+   "year": 2011,
+   "src": "Q922193",
+   "sl": 53,
+   "approx": false
+  },
+  {
+   "label": "Oyunbozan Ralph",
+   "aliases": [
+    "Wreck-It Ralph"
+   ],
+   "year": 2012,
+   "src": "Q28891",
+   "sl": 68,
+   "approx": false
+  },
+  {
+   "label": "Karlar Ülkesi",
+   "aliases": [
+    "Frozen"
+   ],
+   "year": 2013,
+   "src": "Q246283",
+   "sl": 101,
+   "approx": false
+  },
+  {
+   "label": "6 Süper Kahraman",
+   "aliases": [
+    "Big Hero 6"
+   ],
+   "year": 2014,
+   "src": "Q13091172",
+   "sl": 75,
+   "approx": false
+  },
+  {
+   "label": "Zootropolis: Hayvanlar Şehri",
+   "aliases": [
+    "Zootropolis",
+    "Zootopia"
+   ],
+   "year": 2016,
+   "src": "Q15270647",
+   "sl": 89,
+   "approx": false
+  },
+  {
+   "label": "Moana",
+   "aliases": [],
+   "year": 2016,
+   "src": "Q18647981",
+   "sl": 86,
+   "approx": false
+  },
+  {
+   "label": "Ralph ve İnternet",
+   "aliases": [
+    "Ralph Breaks the Internet"
+   ],
+   "year": 2018,
+   "src": "Q25167044",
+   "sl": 52,
+   "approx": false
+  },
+  {
+   "label": "Karlar Ülkesi 2",
+   "aliases": [
+    "Frozen 2",
+    "Frozen II"
+   ],
+   "year": 2019,
+   "src": "Q24733929",
+   "sl": 72,
+   "approx": false
+  },
+  {
+   "label": "Raya ve Son Ejderha",
+   "aliases": [
+    "Raya and the Last Dragon"
+   ],
+   "year": 2021,
+   "src": "Q66738105",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Enkanto: Sihirli Dünya",
+   "aliases": [
+    "Enkanto",
+    "Encanto"
+   ],
+   "year": 2021,
+   "src": "Q103372692",
+   "sl": 93,
+   "approx": false
+  },
+  {
+   "label": "Tuhaf Dünya",
+   "aliases": [
+    "Strange World"
+   ],
+   "year": 2022,
+   "src": "Q107473453",
+   "sl": 41,
+   "approx": false
+  },
+  {
+   "label": "Dilek",
+   "aliases": [
+    "Wish"
+   ],
+   "year": 2023,
+   "src": "Q113883193",
+   "sl": 49,
+   "approx": false
+  },
+  {
+   "label": "Moana 2",
+   "aliases": [],
+   "year": 2024,
+   "src": "Q124457266",
+   "sl": 45,
+   "approx": false
+  },
+  {
+   "label": "Zootropolis 2",
+   "aliases": [
+    "Zootopia 2"
+   ],
+   "year": 2025,
+   "src": "Q116764712",
+   "sl": 59,
+   "approx": false
+  },
+  {
+   "label": "Hexe: Sihir Krallığı",
+   "aliases": [
+    "Hexed",
+    "Hexe"
+   ],
+   "year": 2026,
+   "src": "Q136027913",
+   "sl": 25,
+   "approx": false
+  }
+ ]
+}

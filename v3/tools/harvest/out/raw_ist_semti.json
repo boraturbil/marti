@@ -1,0 +1,886 @@
+{
+ "pool": "ist_semti",
+ "mode": "a",
+ "expect": null,
+ "yearKind": null,
+ "source": [
+  "wikidata",
+  "trwiki"
+ ],
+ "rows": [
+  {
+   "label": "Taksim",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q736072",
+   "sl": 50
+  },
+  {
+   "label": "Sultanahmet",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q387548",
+   "sl": 48
+  },
+  {
+   "label": "Galata",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q501817",
+   "sl": 40
+  },
+  {
+   "label": "Eminönü",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1767191",
+   "sl": 36
+  },
+  {
+   "label": "Levent",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q48898",
+   "sl": 26
+  },
+  {
+   "label": "Fener",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q985842",
+   "sl": 25
+  },
+  {
+   "label": "Balat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q48796",
+   "sl": 24
+  },
+  {
+   "label": "Yeşilköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1010949",
+   "sl": 24
+  },
+  {
+   "label": "Karaköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2706262",
+   "sl": 23
+  },
+  {
+   "label": "Aksaray",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q123751",
+   "sl": 22
+  },
+  {
+   "label": "Bebek",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q813531",
+   "sl": 21
+  },
+  {
+   "label": "Maslak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1050148",
+   "sl": 21
+  },
+  {
+   "label": "Nişantaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q251601",
+   "sl": 20
+  },
+  {
+   "label": "Arnavutköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1095321",
+   "sl": 20
+  },
+  {
+   "label": "Polonezköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q225632",
+   "sl": 19
+  },
+  {
+   "label": "Kumkapı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2152551",
+   "sl": 18
+  },
+  {
+   "label": "Kasımpaşa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1775820",
+   "sl": 17
+  },
+  {
+   "label": "Fenerbahçe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q726288",
+   "sl": 16
+  },
+  {
+   "label": "Beylerbeyi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q853184",
+   "sl": 15
+  },
+  {
+   "label": "Tarabya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2143550",
+   "sl": 14
+  },
+  {
+   "label": "Hasköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3302981",
+   "sl": 14
+  },
+  {
+   "label": "Kuzguncuk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2555555",
+   "sl": 14
+  },
+  {
+   "label": "Çengelköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2921300",
+   "sl": 14
+  },
+  {
+   "label": "Mecidiyeköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3132368",
+   "sl": 13
+  },
+  {
+   "label": "Sirkeci",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q935953",
+   "sl": 13
+  },
+  {
+   "label": "İstinye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3298451",
+   "sl": 12
+  },
+  {
+   "label": "Tophane",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2443264",
+   "sl": 12
+  },
+  {
+   "label": "Kabataş",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1775810",
+   "sl": 12
+  },
+  {
+   "label": "Yedikule",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5991829",
+   "sl": 12
+  },
+  {
+   "label": "Yenikapı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4824801",
+   "sl": 12
+  },
+  {
+   "label": "Yeniköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3395754",
+   "sl": 12
+  },
+  {
+   "label": "Moda",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2700998",
+   "sl": 12
+  },
+  {
+   "label": "Kanlıca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6645927",
+   "sl": 12
+  },
+  {
+   "label": "Riva",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1701765",
+   "sl": 12
+  },
+  {
+   "label": "Etiler",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q951063",
+   "sl": 11
+  },
+  {
+   "label": "Harbiye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1592273",
+   "sl": 11
+  },
+  {
+   "label": "Samatya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3946429",
+   "sl": 11
+  },
+  {
+   "label": "Anadolu Kavağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q483717",
+   "sl": 11
+  },
+  {
+   "label": "Haydarpaşa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2634867",
+   "sl": 11
+  },
+  {
+   "label": "Kurtuluş",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3299454",
+   "sl": 10
+  },
+  {
+   "label": "Cihangir",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3300867",
+   "sl": 10
+  },
+  {
+   "label": "Laleli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q4253400",
+   "sl": 10
+  },
+  {
+   "label": "Karagümrük",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6102963",
+   "sl": 10
+  },
+  {
+   "label": "Topkapı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6080282",
+   "sl": 10
+  },
+  {
+   "label": "Zeyrek",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8069961",
+   "sl": 10
+  },
+  {
+   "label": "Ataköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6087586",
+   "sl": 10
+  },
+  {
+   "label": "Yenibosna",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12812591",
+   "sl": 10
+  },
+  {
+   "label": "Büyükdere",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6093119",
+   "sl": 10
+  },
+  {
+   "label": "Göztepe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1559987",
+   "sl": 10
+  },
+  {
+   "label": "Kandilli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q12810206",
+   "sl": 10
+  },
+  {
+   "label": "Paşabahçe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6065963",
+   "sl": 10
+  },
+  {
+   "label": "Tarlabaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3515743",
+   "sl": 9
+  },
+  {
+   "label": "Kilyos",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q389921",
+   "sl": 9
+  },
+  {
+   "label": "Kozyatağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6059115",
+   "sl": 9
+  },
+  {
+   "label": "Acıbadem",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q2823844",
+   "sl": 9
+  },
+  {
+   "label": "Teşvikiye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5274738",
+   "sl": 8
+  },
+  {
+   "label": "Çarşamba",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8077543",
+   "sl": 8
+  },
+  {
+   "label": "Yeşilyurt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q8053388",
+   "sl": 8
+  },
+  {
+   "label": "Rumeli Kavağı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6580562",
+   "sl": 8
+  },
+  {
+   "label": "Caddebostan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6058785",
+   "sl": 8
+  },
+  {
+   "label": "Bostancı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q3564169",
+   "sl": 8
+  },
+  {
+   "label": "Anadolu Hisarı",
+   "aliases": [
+    "Anadoluhisarı"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q6087412",
+   "sl": 8
+  },
+  {
+   "label": "Emirgan",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6097190",
+   "sl": 7
+  },
+  {
+   "label": "Sütlüce",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7666785",
+   "sl": 7
+  },
+  {
+   "label": "Vefa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q331206",
+   "sl": 7
+  },
+  {
+   "label": "Florya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5461956",
+   "sl": 7
+  },
+  {
+   "label": "Salacak",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q7403368",
+   "sl": 7
+  },
+  {
+   "label": "Maçka",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q16896803",
+   "sl": 6
+  },
+  {
+   "label": "Edirnekapı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q140042770",
+   "sl": 6
+  },
+  {
+   "label": "Gürpınar",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6688967",
+   "sl": 6
+  },
+  {
+   "label": "Kumburgaz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6604391",
+   "sl": 6
+  },
+  {
+   "label": "Kemerburgaz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6079382",
+   "sl": 6
+  },
+  {
+   "label": "Göktürk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q19336504",
+   "sl": 6
+  },
+  {
+   "label": "Erenköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6090788",
+   "sl": 6
+  },
+  {
+   "label": "Altunizade",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6101487",
+   "sl": 6
+  },
+  {
+   "label": "Harem",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5656849",
+   "sl": 6
+  },
+  {
+   "label": "Gayrettepe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6078425",
+   "sl": 5
+  },
+  {
+   "label": "Osmanbey",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q29319032",
+   "sl": 5
+  },
+  {
+   "label": "Beyazıt",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q61071388",
+   "sl": 5
+  },
+  {
+   "label": "Çemberlitaş",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6071505",
+   "sl": 5
+  },
+  {
+   "label": "Cerrahpaşa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6002804",
+   "sl": 5
+  },
+  {
+   "label": "Suadiye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6047095",
+   "sl": 5
+  },
+  {
+   "label": "Fikirtepe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6100531",
+   "sl": 5
+  },
+  {
+   "label": "Rumelihisarı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6073442",
+   "sl": 4
+  },
+  {
+   "label": "Ulus",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6079063",
+   "sl": 4
+  },
+  {
+   "label": "Esentepe",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6083561",
+   "sl": 4
+  },
+  {
+   "label": "Cağaloğlu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q5055608",
+   "sl": 4
+  },
+  {
+   "label": "Süleymaniye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6078414",
+   "sl": 4
+  },
+  {
+   "label": "Fındıkzade",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6076011",
+   "sl": 4
+  },
+  {
+   "label": "Merter",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q1922128",
+   "sl": 4
+  },
+  {
+   "label": "Alibeyköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6090062",
+   "sl": 4
+  },
+  {
+   "label": "Küçükyalı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6454259",
+   "sl": 4
+  },
+  {
+   "label": "Güneşli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6078956",
+   "sl": 3
+  },
+  {
+   "label": "Dudullu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6066119",
+   "sl": 2
+  },
+  {
+   "label": "Soğanlık",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6075300",
+   "sl": 1
+  },
+  {
+   "label": "Ortaköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Fındıklı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Çapa",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "İkitelli",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Halkalı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q140032587",
+   "sl": 14
+  },
+  {
+   "label": "Sefaköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6086772",
+   "sl": 5
+  },
+  {
+   "label": "Mahmutbey",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Kıraç",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Zekeriyaköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Çamlıca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Bağlarbaşı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Kavacık",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  },
+  {
+   "label": "Yakacık",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "Q6091221",
+   "sl": 1
+  },
+  {
+   "label": "Kurtköy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 0
+  }
+ ]
+}

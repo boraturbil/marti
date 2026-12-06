@@ -1,0 +1,1377 @@
+{
+  "pool": "ist_muze",
+  "mode": "a",
+  "expect": null,
+  "target": 100,
+  "source": [
+    "wikidata"
+  ],
+  "trimmed": 0,
+  "rows": [
+    {
+      "label": "Ayasofya",
+      "aliases": [
+        "Aya Sofya",
+        "Ayasofya Bazilikası",
+        "Ayasofya Camii",
+        "Ayasofya Katedrali",
+        "Ayasofya Kilisesi",
+        "Ayasofya Müzesi",
+        "Ayasofya-i Kebir Camii",
+        "Azize Sofya Kilisesi",
+        "Büyük Ayasofya Camii",
+        "Kalın Minareler",
+        "Kutsal Bilgelik Kilisesi"
+      ],
+      "year": 532,
+      "approx": true,
+      "src": "Q12506",
+      "sl": 152
+    },
+    {
+      "label": "Topkapı Sarayı",
+      "aliases": [
+        "Saray-ı Cedide-i Amire",
+        "Saray-ı Hümayun",
+        "Topkapı Müzesi",
+        "Topkapı Sarayı Müzesi"
+      ],
+      "year": 1460,
+      "approx": false,
+      "src": "Q170495",
+      "sl": 79
+    },
+    {
+      "label": "Galata Kulesi",
+      "aliases": [],
+      "year": 1349,
+      "approx": false,
+      "src": "Q91274",
+      "sl": 58
+    },
+    {
+      "label": "Kariye Camii",
+      "aliases": [
+        "Hora Kilisesi",
+        "Hora Manastırı",
+        "Kariye Kilisesi",
+        "Kariye Müzesi",
+        "Khora Kilisesi"
+      ],
+      "year": 1001,
+      "approx": false,
+      "src": "Q849489",
+      "sl": 45
+    },
+    {
+      "label": "Rumeli Hisarı",
+      "aliases": [
+        "Boğazkesen Hisarı",
+        "Kulle-i Cedide",
+        "Yenice Hisar"
+      ],
+      "year": 1451,
+      "approx": false,
+      "src": "Q90801",
+      "sl": 35
+    },
+    {
+      "label": "Anadolu Hisarı",
+      "aliases": [
+        "Yenihisar",
+        "Akçahisar",
+        "Yenicehisar",
+        "Anadolu Hisarı Kalesi",
+        "Gözlücehisar",
+        "Güzelce Hisar"
+      ],
+      "year": 1393,
+      "approx": false,
+      "src": "Q81650",
+      "sl": 33
+    },
+    {
+      "label": "Fethiye Camii",
+      "aliases": [
+        "Fethiye Müzesi",
+        "Fethiye Cami",
+        "Fethiye Camisi",
+        "Pammakaristos Kilisesi",
+        "Pammakaristos Manastırı"
+      ],
+      "year": 1100,
+      "approx": false,
+      "src": "Q1420984",
+      "sl": 31
+    },
+    {
+      "label": "Türk ve İslam Eserleri Müzesi",
+      "aliases": [
+        "tiem"
+      ],
+      "year": 1914,
+      "approx": false,
+      "src": "Q525939",
+      "sl": 29
+    },
+    {
+      "label": "Masumiyet Müzesi",
+      "aliases": [],
+      "year": 2012,
+      "approx": false,
+      "src": "Q15961492",
+      "sl": 27
+    },
+    {
+      "label": "500. Yıl Vakfı Türk Musevileri Müzesi",
+      "aliases": [
+        "Türk Musevi Müzesi",
+        "Türk Musevileri Müzesi",
+        "Türk Yahudi Müzesi",
+        "Türk Yahudileri Müzesi"
+      ],
+      "year": 2001,
+      "approx": false,
+      "src": "Q1059699",
+      "sl": 17
+    },
+    {
+      "label": "İstanbul Deniz Müzesi",
+      "aliases": [
+        "Deniz Müzesi"
+      ],
+      "year": 1897,
+      "approx": false,
+      "src": "Q11787082",
+      "sl": 17
+    },
+    {
+      "label": "Büyük Saray Mozaikleri Müzesi",
+      "aliases": [
+        "İstanbul Mozaik Müzesi"
+      ],
+      "year": 1953,
+      "approx": false,
+      "src": "Q2719230",
+      "sl": 15
+    },
+    {
+      "label": "Aşiyan Müzesi",
+      "aliases": [],
+      "year": 1945,
+      "approx": false,
+      "src": "Q4833521",
+      "sl": 14
+    },
+    {
+      "label": "Galatasaray Müzesi",
+      "aliases": [],
+      "year": 1868,
+      "approx": false,
+      "src": "Q3329724",
+      "sl": 13
+    },
+    {
+      "label": "Müze Gazhane",
+      "aliases": [
+        "Kadiköy Gazhanesi",
+        "Kurbağalıdere Gazhanesi"
+      ],
+      "year": 1800,
+      "approx": true,
+      "src": "Q107475211",
+      "sl": 12
+    },
+    {
+      "label": "Maslak Kasrı",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6783457",
+      "sl": 12
+    },
+    {
+      "label": "Atatürk Müzesi",
+      "aliases": [
+        "İnkılap Müzesi"
+      ],
+      "year": 1942,
+      "approx": false,
+      "src": "Q3701681",
+      "sl": 11
+    },
+    {
+      "label": "İstanbul Demiryolu Müzesi",
+      "aliases": [],
+      "year": 2005,
+      "approx": false,
+      "src": "Q15228897",
+      "sl": 10
+    },
+    {
+      "label": "Ahmet Hamdi Tanpınar Edebiyat Müze Kütüphanesi",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q15961666",
+      "sl": 10
+    },
+    {
+      "label": "İstanbul Uluslararası UFO Müzesi",
+      "aliases": [],
+      "year": 2002,
+      "approx": false,
+      "src": "Q3867650",
+      "sl": 9
+    },
+    {
+      "label": "Adam Mickiewicz Müzesi",
+      "aliases": [],
+      "year": 1955,
+      "approx": false,
+      "src": "Q4679495",
+      "sl": 9
+    },
+    {
+      "label": "Sadberk Hanım Müzesi",
+      "aliases": [
+        "Azaryan yalısı",
+        "Sahilhane 56"
+      ],
+      "year": 1980,
+      "approx": false,
+      "src": "Q3300324",
+      "sl": 8
+    },
+    {
+      "label": "Rezan Has Müzesi",
+      "aliases": [
+        "İstanbul Tekel Müzesi",
+        "Rezzan Has Müzesi"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q7319839",
+      "sl": 8
+    },
+    {
+      "label": "Eski Şark Eserleri Müzesi",
+      "aliases": [],
+      "year": 1935,
+      "approx": false,
+      "src": "Q99397898",
+      "sl": 8
+    },
+    {
+      "label": "PTT İstanbul Müzesi",
+      "aliases": [],
+      "year": 2000,
+      "approx": false,
+      "src": "Q15228896",
+      "sl": 7
+    },
+    {
+      "label": "İstanbul İslam, Bilim ve Teknoloji Müzesi",
+      "aliases": [
+        "Has Ahırlar Binası",
+        "İstabl-ı Amire Binası"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q16850295",
+      "sl": 7
+    },
+    {
+      "label": "Adalar Müzesi",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q20474042",
+      "sl": 6
+    },
+    {
+      "label": "İsmet İnönü Evi Müzesi",
+      "aliases": [
+        "Mavromatis Köşkü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q30623170",
+      "sl": 6
+    },
+    {
+      "label": "Doğançay Müzesi",
+      "aliases": [],
+      "year": 2004,
+      "approx": false,
+      "src": "Q5303887",
+      "sl": 6
+    },
+    {
+      "label": "Orhan Kemal Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q20949672",
+      "sl": 5
+    },
+    {
+      "label": "Arter",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q25338955",
+      "sl": 5
+    },
+    {
+      "label": "Türkiye İş Bankası Müzesi",
+      "aliases": [],
+      "year": 2007,
+      "approx": false,
+      "src": "Q6053818",
+      "sl": 5
+    },
+    {
+      "label": "Sait Faik Abasıyanık Müzesi",
+      "aliases": [
+        "Spanudis Evi"
+      ],
+      "year": 1959,
+      "approx": false,
+      "src": "Q6069887",
+      "sl": 5
+    },
+    {
+      "label": "Panorama 1453 Tarih Müzesi",
+      "aliases": [],
+      "year": 2009,
+      "approx": false,
+      "src": "Q6090202",
+      "sl": 5
+    },
+    {
+      "label": "Beyazıt Hamam Kültürü Müzesi",
+      "aliases": [
+        "Beyazıt Hamamı",
+        "II. Bayezid Hamamı"
+      ],
+      "year": 2015,
+      "approx": false,
+      "src": "Q68217803",
+      "sl": 5
+    },
+    {
+      "label": "Dünya Kostümleri Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q107360128",
+      "sl": 4
+    },
+    {
+      "label": "Piyer Loti Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q30682582",
+      "sl": 4
+    },
+    {
+      "label": "Türkiye Gazeteciler Cemiyeti Basın Müzesi",
+      "aliases": [],
+      "year": 1988,
+      "approx": false,
+      "src": "Q6087315",
+      "sl": 4
+    },
+    {
+      "label": "Galata Mevlevihanesi",
+      "aliases": [
+        "Divan Edebiyatı Müzesi",
+        "Galip Dede Tekkesi",
+        "Kulekapısı Mevlevihanesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6090478",
+      "sl": 4
+    },
+    {
+      "label": "Ara Güler Müzesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q96756361",
+      "sl": 4
+    },
+    {
+      "label": "Balat Oyuncak Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118946299",
+      "sl": 3
+    },
+    {
+      "label": "Hilmi Nakipoğlu Fotoğraf Makineleri Müzesi",
+      "aliases": [
+        "Kamera Müzesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q132681961",
+      "sl": 3
+    },
+    {
+      "label": "Sağlık Müzesi",
+      "aliases": [
+        "Salih Paşa Konağı",
+        "Sıhhiye Müzesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6090051",
+      "sl": 3
+    },
+    {
+      "label": "Aydınlatma ve Isıtma Araçları Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6940880",
+      "sl": 3
+    },
+    {
+      "label": "Hafıza 15 Temmuz",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q112231038",
+      "sl": 2
+    },
+    {
+      "label": "Çatalca Mübadele Müzesi",
+      "aliases": [],
+      "year": 2010,
+      "approx": false,
+      "src": "Q112584921",
+      "sl": 2
+    },
+    {
+      "label": "Cendere Sanat Müzesi",
+      "aliases": [
+        "Cendere Pompa İstasyonu",
+        "Cendere Sanat"
+      ],
+      "year": 1902,
+      "approx": true,
+      "src": "Q115611246",
+      "sl": 2
+    },
+    {
+      "label": "Türkiye İş Bankası Resim Heykel Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123249842",
+      "sl": 2
+    },
+    {
+      "label": "İstanbul Robot Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123652871",
+      "sl": 2
+    },
+    {
+      "label": "Yahya Kemal Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q123784333",
+      "sl": 2
+    },
+    {
+      "label": "Beykoz Cam ve Billur Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q124363121",
+      "sl": 2
+    },
+    {
+      "label": "Kemal Sunal Müzesi",
+      "aliases": [],
+      "year": 2024,
+      "approx": false,
+      "src": "Q127689004",
+      "sl": 2
+    },
+    {
+      "label": "Beşiktaş Kedi Müzesi",
+      "aliases": [],
+      "year": 2023,
+      "approx": false,
+      "src": "Q130443078",
+      "sl": 2
+    },
+    {
+      "label": "Kâzım Karabekir Paşa Müzesi",
+      "aliases": [
+        "Zürafalı Köşk"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q6022598",
+      "sl": 2
+    },
+    {
+      "label": "Yıldız Porselen Fabrikası",
+      "aliases": [
+        "Yıldız Seramik Fabrikası"
+      ],
+      "year": 1895,
+      "approx": false,
+      "src": "Q6082521",
+      "sl": 2
+    },
+    {
+      "label": "Fenerbahçe Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6102514",
+      "sl": 2
+    },
+    {
+      "label": "İstanbul Üniversitesi Rıdvan Çelikel Arkeoloji Müzesi",
+      "aliases": [],
+      "year": 2019,
+      "approx": false,
+      "src": "Q68219486",
+      "sl": 2
+    },
+    {
+      "label": "Kartal Belediyesi Masal Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85971952",
+      "sl": 2
+    },
+    {
+      "label": "Yıldız Şehir Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q111633241",
+      "sl": 1
+    },
+    {
+      "label": "İstanbul Saray Koleksiyonları Müzesi",
+      "aliases": [
+        "Saray Koleksiyonları Müzesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q112585751",
+      "sl": 1
+    },
+    {
+      "label": "Eyüpsultan Türbe Hamamı Müzesi",
+      "aliases": [],
+      "year": 2022,
+      "approx": false,
+      "src": "Q117012206",
+      "sl": 1
+    },
+    {
+      "label": "Santralistanbul Enerji Müzesi",
+      "aliases": [
+        "Santralistanbul"
+      ],
+      "year": 2007,
+      "approx": false,
+      "src": "Q117012211",
+      "sl": 1
+    },
+    {
+      "label": "İstanbul Su Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q118929563",
+      "sl": 1
+    },
+    {
+      "label": "Artistanbul Feshane",
+      "aliases": [
+        "Feshane"
+      ],
+      "year": 2023,
+      "approx": false,
+      "src": "Q119911884",
+      "sl": 1
+    },
+    {
+      "label": "Cumhuriyet Müzesi",
+      "aliases": [
+        "İBB Cumhuriyet Müzesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q126509641",
+      "sl": 1
+    },
+    {
+      "label": "Ataköy Baruthanesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132181382",
+      "sl": 1
+    },
+    {
+      "label": "Lengerhane",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681764",
+      "sl": 1
+    },
+    {
+      "label": "Tapu ve Kadastro Binası",
+      "aliases": [
+        "Defter Eminliği",
+        "Defterhane-i Hakani Emaneti",
+        "Defterhane-i Hakani Nezareti"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q132681790",
+      "sl": 1
+    },
+    {
+      "label": "Zeytinburnu Mozaik Müzesi",
+      "aliases": [
+        "Zeytinburnu Mozaikleri",
+        "Zeytinburnu Roma Lahdi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q132681871",
+      "sl": 1
+    },
+    {
+      "label": "Hilye-i Şerif ve Tesbih Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681925",
+      "sl": 1
+    },
+    {
+      "label": "Barış Manço Müzesi",
+      "aliases": [
+        "Dowson Köşkü",
+        "Whittall köşkü"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q132681948",
+      "sl": 1
+    },
+    {
+      "label": "Mehmet Arsay Klasik Otomobil Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681963",
+      "sl": 1
+    },
+    {
+      "label": "Milli Saraylar İstanbul Resim Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681992",
+      "sl": 1
+    },
+    {
+      "label": "Galata Mevlevihanesi Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q133093317",
+      "sl": 1
+    },
+    {
+      "label": "Türk İnşaat ve Sanat Eserleri Müzesi",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q133825177",
+      "sl": 1
+    },
+    {
+      "label": "Yeşilköy Sanat Evi ve Kent Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q139970175",
+      "sl": 1
+    },
+    {
+      "label": "Halı Müzesi",
+      "aliases": [],
+      "year": 1979,
+      "approx": false,
+      "src": "Q20082476",
+      "sl": 1
+    },
+    {
+      "label": "Florence Nightingale Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q28599952",
+      "sl": 1
+    },
+    {
+      "label": "Istanbul Modern Museum Cinema",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q36174895",
+      "sl": 1
+    },
+    {
+      "label": "Selimiye Askeri Ortaokulu Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6007270",
+      "sl": 1
+    },
+    {
+      "label": "Karikatür ve Mizah Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6024672",
+      "sl": 1
+    },
+    {
+      "label": "Mecma-ı Âsâr-ı Atika Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6082567",
+      "sl": 1
+    },
+    {
+      "label": "Beşiktaş Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q6098898",
+      "sl": 1
+    },
+    {
+      "label": "Türk Eczacılık Tarihi İhtisas Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q77780889",
+      "sl": 1
+    },
+    {
+      "label": "Mehmet Akif Ersoy Şiir Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q85972958",
+      "sl": 1
+    },
+    {
+      "label": "İstanbul Havalimanı Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109521096",
+      "sl": 0
+    },
+    {
+      "label": "Sanayi Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q109521388",
+      "sl": 0
+    },
+    {
+      "label": "Bedri Rahmi Eyüboğlu Müze Evi",
+      "aliases": [
+        "Müze"
+      ],
+      "year": 2009,
+      "approx": false,
+      "src": "Q125453639",
+      "sl": 0
+    },
+    {
+      "label": "Fethiye Müzesi, Balat",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132134394",
+      "sl": 0
+    },
+    {
+      "label": "Haldun Taner Müze Evi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132560365",
+      "sl": 0
+    },
+    {
+      "label": "Terkos Su Pompa İstasyonu",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681759",
+      "sl": 0
+    },
+    {
+      "label": "27 Mayıs Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681761",
+      "sl": 0
+    },
+    {
+      "label": "İslam Medeniyetleri Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681826",
+      "sl": 0
+    },
+    {
+      "label": "Filateli ve Pul Galerisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681835",
+      "sl": 0
+    },
+    {
+      "label": "Beylikdüzü Nostalji Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681839",
+      "sl": 0
+    },
+    {
+      "label": "Hanım Sultanlar Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681865",
+      "sl": 0
+    },
+    {
+      "label": "Kağıthane Açık Hava Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681875",
+      "sl": 0
+    },
+    {
+      "label": "Polonezköy Açık Hava Ahşap Heykel Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681884",
+      "sl": 0
+    },
+    {
+      "label": "İstanbul Sinema Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681888",
+      "sl": 0
+    },
+    {
+      "label": "İstanbul Kent Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681892",
+      "sl": 0
+    },
+    {
+      "label": "Kont Szchenyi İtfaiye Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681894",
+      "sl": 0
+    },
+    {
+      "label": "Akaretler Mustafa Kemal Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681901",
+      "sl": 0
+    },
+    {
+      "label": "Borusan Contemporary",
+      "aliases": [
+        "Perili Köşk"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q132681905",
+      "sl": 0
+    },
+    {
+      "label": "My Museum Otomobil Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681947",
+      "sl": 0
+    },
+    {
+      "label": "Beşiktaş Jimnastik Kulübü Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681949",
+      "sl": 0
+    },
+    {
+      "label": "Hisart Canlı Tarih ve Diorama Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681951",
+      "sl": 0
+    },
+    {
+      "label": "Tanzimat Müzesi",
+      "aliases": [],
+      "year": 1952,
+      "approx": false,
+      "src": "Q132681952",
+      "sl": 0
+    },
+    {
+      "label": "Yapı Kredi Bankası Vedat Nedim Tör Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681955",
+      "sl": 0
+    },
+    {
+      "label": "Cumhuriyet Eğitim Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681956",
+      "sl": 0
+    },
+    {
+      "label": "İstanbul Fotoğraf Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681958",
+      "sl": 0
+    },
+    {
+      "label": "Bakırköy Ruh Sağlığı ve Sinir Hastalıkları Müzesi",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q132681962",
+      "sl": 0
+    },
+    {
+      "label": "Cerrahpaşa Tıp Fakültesi Binası 2, Tıp Tarihi Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681964",
+      "sl": 0
+    },
+    {
+      "label": "Ural Ataman Klasik Otomobil Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681981",
+      "sl": 0
+    },
+    {
+      "label": "Darüşşafaka Müzesi",
+      "aliases": [
+        "Darüşşafaka Cemiyeti Müzesi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q132681982",
+      "sl": 0
+    },
+    {
+      "label": "Deniz ve Su Ürünleri Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681983",
+      "sl": 0
+    },
+    {
+      "label": "Elgiz Çağdaş Sanat Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681984",
+      "sl": 0
+    },
+    {
+      "label": "Jale Kuşhan Balmumu Heykel Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681986",
+      "sl": 0
+    },
+    {
+      "label": "Rumeli Hisarı Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681987",
+      "sl": 0
+    },
+    {
+      "label": "Eczacıbaşı Sanal Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681988",
+      "sl": 0
+    },
+    {
+      "label": "Yıldız Sarayı Cihannüma Köşkü",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681990",
+      "sl": 0
+    },
+    {
+      "label": "Imoga İstanbul Grafik Sanatlar Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681993",
+      "sl": 0
+    },
+    {
+      "label": "Hüseyin Rahmi Gürpınar Müze Evi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681996",
+      "sl": 0
+    },
+    {
+      "label": "Doğa ve Bilim Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132681997",
+      "sl": 0
+    },
+    {
+      "label": "Hamamizade İsmail Dede Efendi Evi",
+      "aliases": [
+        "Dede Efendi Evi"
+      ],
+      "year": null,
+      "approx": false,
+      "src": "Q132682146",
+      "sl": 0
+    },
+    {
+      "label": "Florya Model Uçak Müzesi",
+      "aliases": [],
+      "year": 2014,
+      "approx": false,
+      "src": "Q132888280",
+      "sl": 0
+    },
+    {
+      "label": "Şehir Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132888623",
+      "sl": 0
+    },
+    {
+      "label": "İstanbul Üniversitesi Beyazıt Kulesi Anıt Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949064",
+      "sl": 0
+    },
+    {
+      "label": "Haluk Perk Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949083",
+      "sl": 0
+    },
+    {
+      "label": "Tekfur Sarayı Çini Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949102",
+      "sl": 0
+    },
+    {
+      "label": "Demokrasi ve Özgürlükler Adası Müze Kompleksi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949127",
+      "sl": 0
+    },
+    {
+      "label": "Turhan Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949178",
+      "sl": 0
+    },
+    {
+      "label": "Pera Palas Atatürk Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949304",
+      "sl": 0
+    },
+    {
+      "label": "Galatasaray Stadyum Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949324",
+      "sl": 0
+    },
+    {
+      "label": "Intercity Otomobil Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949363",
+      "sl": 0
+    },
+    {
+      "label": "Okçular Tekkesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949398",
+      "sl": 0
+    },
+    {
+      "label": "İSKİ Su Medeniyetleri Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949412",
+      "sl": 0
+    },
+    {
+      "label": "Marmara Üniversitesi Cumhuriyet Müzesi ve Sanat Galerisi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949430",
+      "sl": 0
+    },
+    {
+      "label": "Osmanlı Bankası Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949448",
+      "sl": 0
+    },
+    {
+      "label": "Türker İnanoğlu Vakfı Sinema Tiyatro Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949478",
+      "sl": 0
+    },
+    {
+      "label": "Hilye-i Şerif ve Tespih Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949494",
+      "sl": 0
+    },
+    {
+      "label": "Ekslibris Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949509",
+      "sl": 0
+    },
+    {
+      "label": "Çikolata Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949525",
+      "sl": 0
+    },
+    {
+      "label": "Diş Sağlığı Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949541",
+      "sl": 0
+    },
+    {
+      "label": "Zeyrek Çinili Hamam Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949560",
+      "sl": 0
+    },
+    {
+      "label": "İmzalı ve Birinci Baskı Kitaplar Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949575",
+      "sl": 0
+    },
+    {
+      "label": "Başalan İstanbul Kamera Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949591",
+      "sl": 0
+    },
+    {
+      "label": "Beta Yeni Han 1554 Kahve Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949605",
+      "sl": 0
+    },
+    {
+      "label": "Bağcılar Çanakkale Zafer Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949619",
+      "sl": 0
+    },
+    {
+      "label": "Vakıfbank B'iz Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132949633",
+      "sl": 0
+    },
+    {
+      "label": "Çamlıdere Belediyesi Müze Kompleksi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q132950133",
+      "sl": 0
+    },
+    {
+      "label": "Kont Szechenyi İtfaiye Müzesi",
+      "aliases": [
+        "Beşiktaş İtfaiye Müzesi",
+        "İBB İtfaiye Müzesi"
+      ],
+      "year": 1932,
+      "approx": false,
+      "src": "Q67389525",
+      "sl": 0
+    },
+    {
+      "label": "İstanbul Lale Müzesi",
+      "aliases": [],
+      "year": 2015,
+      "approx": false,
+      "src": "Q67428411",
+      "sl": 0
+    },
+    {
+      "label": "İstanbul Gümrük Müşavirleri Derneği Müzesi",
+      "aliases": [],
+      "year": 2018,
+      "approx": false,
+      "src": "Q68216596",
+      "sl": 0
+    },
+    {
+      "label": "İstanbul Üniversitesi Cerrahpaşa Jeoloji Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q77781633",
+      "sl": 0
+    },
+    {
+      "label": "Arnavutköy Yerel Tarih Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q77783305",
+      "sl": 0
+    },
+    {
+      "label": "Ayşe ve Ercüment Kalmık Müzesi",
+      "aliases": [],
+      "year": null,
+      "approx": false,
+      "src": "Q77783710",
+      "sl": 0
+    }
+  ]
+}

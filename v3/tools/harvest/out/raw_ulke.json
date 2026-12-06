@@ -1,0 +1,1773 @@
+{
+  "pool": "ulke",
+  "mode": "k",
+  "expect": 195,
+  "source": [
+    "wikidata"
+  ],
+  "rows": [
+    {
+      "label": "Filistin",
+      "aliases": [
+        "Filistin Devleti"
+      ],
+      "year": 1988,
+      "approx": false,
+      "src": "Q219060",
+      "sl": 226
+    },
+    {
+      "label": "Danimarka",
+      "aliases": [
+        "Danimarka Krallığı"
+      ],
+      "year": 965,
+      "approx": false,
+      "src": "Q756617",
+      "sl": 56
+    },
+    {
+      "label": "Güney Afrika",
+      "aliases": [
+        "Güney Afrika Cumhuriyeti"
+      ],
+      "year": 1910,
+      "approx": false,
+      "src": "Q258",
+      "sl": 368
+    },
+    {
+      "label": "Cezayir",
+      "aliases": [],
+      "year": 1962,
+      "approx": false,
+      "src": "Q262",
+      "sl": 374
+    },
+    {
+      "label": "Özbekistan",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q265",
+      "sl": 310
+    },
+    {
+      "label": "Şili",
+      "aliases": [
+        "CHI",
+        "Republica de Chile",
+        "Şili Cumhuriyeti"
+      ],
+      "year": 1810,
+      "approx": false,
+      "src": "Q298",
+      "sl": 384
+    },
+    {
+      "label": "Singapur",
+      "aliases": [],
+      "year": 1965,
+      "approx": false,
+      "src": "Q334",
+      "sl": 333
+    },
+    {
+      "label": "Lihtenştayn",
+      "aliases": [
+        "Lihtenştayn Prensliği"
+      ],
+      "year": 1806,
+      "approx": false,
+      "src": "Q347",
+      "sl": 316
+    },
+    {
+      "label": "Bahreyn",
+      "aliases": [
+        "Bahreyn Krallığı"
+      ],
+      "year": 1971,
+      "approx": false,
+      "src": "Q398",
+      "sl": 307
+    },
+    {
+      "label": "Ermenistan",
+      "aliases": [
+        "Ermenistan Cumhuriyeti"
+      ],
+      "year": 1991,
+      "approx": false,
+      "src": "Q399",
+      "sl": 356
+    },
+    {
+      "label": "Sırbistan",
+      "aliases": [],
+      "year": 2006,
+      "approx": false,
+      "src": "Q403",
+      "sl": 352
+    },
+    {
+      "label": "Avustralya",
+      "aliases": [],
+      "year": 1901,
+      "approx": false,
+      "src": "Q408",
+      "sl": 400
+    },
+    {
+      "label": "Arjantin",
+      "aliases": [
+        "Arjantin Cumhuriyeti"
+      ],
+      "year": 1816,
+      "approx": false,
+      "src": "Q414",
+      "sl": 372
+    },
+    {
+      "label": "Peru",
+      "aliases": [
+        "Peru Cumhuriyeti"
+      ],
+      "year": 1821,
+      "approx": false,
+      "src": "Q419",
+      "sl": 333
+    },
+    {
+      "label": "Kuzey Kore",
+      "aliases": [],
+      "year": 1948,
+      "approx": false,
+      "src": "Q423",
+      "sl": 313
+    },
+    {
+      "label": "Kamboçya",
+      "aliases": [],
+      "year": 1953,
+      "approx": false,
+      "src": "Q424",
+      "sl": 332
+    },
+    {
+      "label": "Doğu Timor",
+      "aliases": [],
+      "year": 1975,
+      "approx": false,
+      "src": "Q574",
+      "sl": 292
+    },
+    {
+      "label": "Çad",
+      "aliases": [
+        "Çad Cumhuriyeti"
+      ],
+      "year": 1960,
+      "approx": false,
+      "src": "Q657",
+      "sl": 319
+    },
+    {
+      "label": "Yeni Zelanda",
+      "aliases": [],
+      "year": 1907,
+      "approx": false,
+      "src": "Q664",
+      "sl": 352
+    },
+    {
+      "label": "Hindistan",
+      "aliases": [
+        "Bharat Ganarajya",
+        "Bharata",
+        "Bharatvarsh",
+        "Hindistan Cumhuriyeti"
+      ],
+      "year": 1947,
+      "approx": false,
+      "src": "Q668",
+      "sl": 404
+    },
+    {
+      "label": "Tuvalu",
+      "aliases": [],
+      "year": 1978,
+      "approx": false,
+      "src": "Q672",
+      "sl": 255
+    },
+    {
+      "label": "Tonga",
+      "aliases": [],
+      "year": 1970,
+      "approx": false,
+      "src": "Q678",
+      "sl": 263
+    },
+    {
+      "label": "Samoa",
+      "aliases": [],
+      "year": 1962,
+      "approx": false,
+      "src": "Q683",
+      "sl": 263
+    },
+    {
+      "label": "Vanuatu",
+      "aliases": [],
+      "year": 1980,
+      "approx": false,
+      "src": "Q686",
+      "sl": 266
+    },
+    {
+      "label": "Solomon Adaları",
+      "aliases": [],
+      "year": 1978,
+      "approx": false,
+      "src": "Q685",
+      "sl": 245
+    },
+    {
+      "label": "Papua Yeni Gine",
+      "aliases": [],
+      "year": 1975,
+      "approx": false,
+      "src": "Q691",
+      "sl": 289
+    },
+    {
+      "label": "Palau",
+      "aliases": [],
+      "year": 1994,
+      "approx": false,
+      "src": "Q695",
+      "sl": 259
+    },
+    {
+      "label": "Nauru",
+      "aliases": [],
+      "year": 1968,
+      "approx": false,
+      "src": "Q697",
+      "sl": 266
+    },
+    {
+      "label": "Mikronezya",
+      "aliases": [
+        "Mikronezya Federal Devletleri"
+      ],
+      "year": 1986,
+      "approx": false,
+      "src": "Q702",
+      "sl": 225
+    },
+    {
+      "label": "Kiribati",
+      "aliases": [],
+      "year": 1979,
+      "approx": false,
+      "src": "Q710",
+      "sl": 251
+    },
+    {
+      "label": "Moğolistan",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q711",
+      "sl": 323
+    },
+    {
+      "label": "Marshall Adaları",
+      "aliases": [
+        "Marşal Adaları"
+      ],
+      "year": 1986,
+      "approx": false,
+      "src": "Q709",
+      "sl": 238
+    },
+    {
+      "label": "Fiji",
+      "aliases": [],
+      "year": 1970,
+      "approx": false,
+      "src": "Q712",
+      "sl": 282
+    },
+    {
+      "label": "Venezuela",
+      "aliases": [
+        "Bolivarcı Venezuela Cumhuriyeti"
+      ],
+      "year": 1811,
+      "approx": true,
+      "src": "Q717",
+      "sl": 347
+    },
+    {
+      "label": "Surinam",
+      "aliases": [],
+      "year": 1975,
+      "approx": false,
+      "src": "Q730",
+      "sl": 288
+    },
+    {
+      "label": "Guyana",
+      "aliases": [],
+      "year": 1966,
+      "approx": false,
+      "src": "Q734",
+      "sl": 287
+    },
+    {
+      "label": "Paraguay",
+      "aliases": [],
+      "year": 1811,
+      "approx": false,
+      "src": "Q733",
+      "sl": 312
+    },
+    {
+      "label": "Kolombiya",
+      "aliases": [],
+      "year": 1810,
+      "approx": false,
+      "src": "Q739",
+      "sl": 367
+    },
+    {
+      "label": "Ekvador",
+      "aliases": [
+        "Ekvador Cumhuriyeti"
+      ],
+      "year": 1840,
+      "approx": false,
+      "src": "Q736",
+      "sl": 317
+    },
+    {
+      "label": "Bolivya",
+      "aliases": [],
+      "year": 1825,
+      "approx": false,
+      "src": "Q750",
+      "sl": 314
+    },
+    {
+      "label": "Trinidad ve Tobago",
+      "aliases": [],
+      "year": 1976,
+      "approx": false,
+      "src": "Q754",
+      "sl": 251
+    },
+    {
+      "label": "Saint Vincent ve Grenadinler",
+      "aliases": [],
+      "year": 1979,
+      "approx": false,
+      "src": "Q757",
+      "sl": 238
+    },
+    {
+      "label": "Saint Kitts ve Nevis",
+      "aliases": [],
+      "year": 1967,
+      "approx": false,
+      "src": "Q763",
+      "sl": 239
+    },
+    {
+      "label": "Saint Lucia",
+      "aliases": [],
+      "year": 1967,
+      "approx": true,
+      "src": "Q760",
+      "sl": 236
+    },
+    {
+      "label": "Jamaika",
+      "aliases": [],
+      "year": 1962,
+      "approx": false,
+      "src": "Q766",
+      "sl": 283
+    },
+    {
+      "label": "Grenada",
+      "aliases": [],
+      "year": 1974,
+      "approx": false,
+      "src": "Q769",
+      "sl": 253
+    },
+    {
+      "label": "Guatemala",
+      "aliases": [],
+      "year": 1821,
+      "approx": false,
+      "src": "Q774",
+      "sl": 283
+    },
+    {
+      "label": "Bahamalar",
+      "aliases": [
+        "Bahama Adaları",
+        "Bahama Milletler Topluluğu"
+      ],
+      "year": 1973,
+      "approx": false,
+      "src": "Q778",
+      "sl": 281
+    },
+    {
+      "label": "Honduras",
+      "aliases": [
+        "Honduras Cumhuriyeti"
+      ],
+      "year": 1821,
+      "approx": false,
+      "src": "Q783",
+      "sl": 301
+    },
+    {
+      "label": "Antigua ve Barbuda",
+      "aliases": [],
+      "year": 1981,
+      "approx": false,
+      "src": "Q781",
+      "sl": 266
+    },
+    {
+      "label": "Dominik Cumhuriyeti",
+      "aliases": [
+        "República Dominicana"
+      ],
+      "year": 1844,
+      "approx": false,
+      "src": "Q786",
+      "sl": 282
+    },
+    {
+      "label": "Dominika",
+      "aliases": [],
+      "year": 1978,
+      "approx": false,
+      "src": "Q784",
+      "sl": 268
+    },
+    {
+      "label": "Haiti",
+      "aliases": [],
+      "year": 1804,
+      "approx": false,
+      "src": "Q790",
+      "sl": 294
+    },
+    {
+      "label": "İran",
+      "aliases": [],
+      "year": 1979,
+      "approx": false,
+      "src": "Q794",
+      "sl": 377
+    },
+    {
+      "label": "El Salvador",
+      "aliases": [],
+      "year": 1841,
+      "approx": false,
+      "src": "Q792",
+      "sl": 289
+    },
+    {
+      "label": "Irak",
+      "aliases": [],
+      "year": 1932,
+      "approx": false,
+      "src": "Q796",
+      "sl": 350
+    },
+    {
+      "label": "Kosta Rika",
+      "aliases": [],
+      "year": 1821,
+      "approx": false,
+      "src": "Q800",
+      "sl": 302
+    },
+    {
+      "label": "İsrail",
+      "aliases": [
+        "İbrani devleti",
+        "ISR",
+        "İsrail Devleti",
+        "Siyonist devlet"
+      ],
+      "year": 1948,
+      "approx": false,
+      "src": "Q801",
+      "sl": 380
+    },
+    {
+      "label": "Panama",
+      "aliases": [
+        "Panama Cumhuriyeti"
+      ],
+      "year": 1903,
+      "approx": false,
+      "src": "Q804",
+      "sl": 304
+    },
+    {
+      "label": "Yemen",
+      "aliases": [
+        "Yemen Cum.",
+        "Yemen Cumhuriyeti"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q805",
+      "sl": 318
+    },
+    {
+      "label": "Ürdün",
+      "aliases": [],
+      "year": 1946,
+      "approx": false,
+      "src": "Q810",
+      "sl": 314
+    },
+    {
+      "label": "Nikaragua",
+      "aliases": [
+        "Nikaragua Cumhuriyeti"
+      ],
+      "year": 1821,
+      "approx": false,
+      "src": "Q811",
+      "sl": 284
+    },
+    {
+      "label": "Kırgızistan",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q813",
+      "sl": 321
+    },
+    {
+      "label": "Laos",
+      "aliases": [],
+      "year": 1949,
+      "approx": false,
+      "src": "Q819",
+      "sl": 317
+    },
+    {
+      "label": "Kuveyt",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q817",
+      "sl": 306
+    },
+    {
+      "label": "Lübnan",
+      "aliases": [
+        "Lübnan Cumhuriyeti"
+      ],
+      "year": 1943,
+      "approx": false,
+      "src": "Q822",
+      "sl": 330
+    },
+    {
+      "label": "Maldivler",
+      "aliases": [],
+      "year": 1965,
+      "approx": true,
+      "src": "Q826",
+      "sl": 291
+    },
+    {
+      "label": "Malezya",
+      "aliases": [
+        "Malezya Federasyonu"
+      ],
+      "year": 1963,
+      "approx": false,
+      "src": "Q833",
+      "sl": 342
+    },
+    {
+      "label": "Myanmar",
+      "aliases": [],
+      "year": 1948,
+      "approx": false,
+      "src": "Q836",
+      "sl": 318
+    },
+    {
+      "label": "Nepal",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q837",
+      "sl": 325
+    },
+    {
+      "label": "Umman",
+      "aliases": [],
+      "year": 1970,
+      "approx": false,
+      "src": "Q842",
+      "sl": 298
+    },
+    {
+      "label": "Pakistan",
+      "aliases": [],
+      "year": 1947,
+      "approx": false,
+      "src": "Q843",
+      "sl": 357
+    },
+    {
+      "label": "Katar",
+      "aliases": [],
+      "year": 1870,
+      "approx": false,
+      "src": "Q846",
+      "sl": 291
+    },
+    {
+      "label": "Suudi Arabistan",
+      "aliases": [
+        "Suudi Arabistan Krallığı",
+        "Suudistan",
+        "Arabistan"
+      ],
+      "year": 1727,
+      "approx": false,
+      "src": "Q851",
+      "sl": 351
+    },
+    {
+      "label": "Sri Lanka",
+      "aliases": [],
+      "year": 1972,
+      "approx": false,
+      "src": "Q854",
+      "sl": 311
+    },
+    {
+      "label": "Suriye",
+      "aliases": [
+        "Suriye Arap Cumhuriyeti"
+      ],
+      "year": 1920,
+      "approx": false,
+      "src": "Q858",
+      "sl": 338
+    },
+    {
+      "label": "Tacikistan",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q863",
+      "sl": 308
+    },
+    {
+      "label": "Tayvan",
+      "aliases": [
+        "Çin Cumhuriyeti"
+      ],
+      "year": 1912,
+      "approx": false,
+      "src": "Q865",
+      "sl": 316
+    },
+    {
+      "label": "Tayland",
+      "aliases": [],
+      "year": 1238,
+      "approx": true,
+      "src": "Q869",
+      "sl": 356
+    },
+    {
+      "label": "Türkmenistan",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q874",
+      "sl": 299
+    },
+    {
+      "label": "Birleşik Arap Emirlikleri",
+      "aliases": [
+        "BAE"
+      ],
+      "year": 1971,
+      "approx": false,
+      "src": "Q878",
+      "sl": 320
+    },
+    {
+      "label": "Vietnam",
+      "aliases": [
+        "Vietnam Sosyalist Cumhuriyeti"
+      ],
+      "year": 1976,
+      "approx": false,
+      "src": "Q881",
+      "sl": 370
+    },
+    {
+      "label": "Güney Kore",
+      "aliases": [
+        "G. Kore",
+        "Kore Cumhuriyeti"
+      ],
+      "year": 1948,
+      "approx": false,
+      "src": "Q884",
+      "sl": 356
+    },
+    {
+      "label": "Afganistan",
+      "aliases": [],
+      "year": 1709,
+      "approx": true,
+      "src": "Q889",
+      "sl": 364
+    },
+    {
+      "label": "Bangladeş",
+      "aliases": [],
+      "year": 1971,
+      "approx": false,
+      "src": "Q902",
+      "sl": 349
+    },
+    {
+      "label": "Mali",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q912",
+      "sl": 312
+    },
+    {
+      "label": "Angola",
+      "aliases": [],
+      "year": 1992,
+      "approx": false,
+      "src": "Q916",
+      "sl": 324
+    },
+    {
+      "label": "Butan",
+      "aliases": [
+        "Bhutan"
+      ],
+      "year": 1949,
+      "approx": false,
+      "src": "Q917",
+      "sl": 306
+    },
+    {
+      "label": "Brunei",
+      "aliases": [],
+      "year": 1368,
+      "approx": true,
+      "src": "Q921",
+      "sl": 298
+    },
+    {
+      "label": "Tanzanya",
+      "aliases": [],
+      "year": 1964,
+      "approx": false,
+      "src": "Q924",
+      "sl": 321
+    },
+    {
+      "label": "Filipinler",
+      "aliases": [],
+      "year": 1946,
+      "approx": false,
+      "src": "Q928",
+      "sl": 335
+    },
+    {
+      "label": "Orta Afrika Cumhuriyeti",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q929",
+      "sl": 302
+    },
+    {
+      "label": "Togo",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q945",
+      "sl": 302
+    },
+    {
+      "label": "Tunus",
+      "aliases": [],
+      "year": 1956,
+      "approx": false,
+      "src": "Q948",
+      "sl": 329
+    },
+    {
+      "label": "Zimbabve",
+      "aliases": [
+        "Zimbabi"
+      ],
+      "year": 1980,
+      "approx": false,
+      "src": "Q954",
+      "sl": 320
+    },
+    {
+      "label": "Zambiya",
+      "aliases": [],
+      "year": 1964,
+      "approx": false,
+      "src": "Q953",
+      "sl": 309
+    },
+    {
+      "label": "Güney Sudan",
+      "aliases": [],
+      "year": 2011,
+      "approx": false,
+      "src": "Q958",
+      "sl": 283
+    },
+    {
+      "label": "Benin",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q962",
+      "sl": 308
+    },
+    {
+      "label": "Botsvana",
+      "aliases": [],
+      "year": 1966,
+      "approx": false,
+      "src": "Q963",
+      "sl": 315
+    },
+    {
+      "label": "Burundi",
+      "aliases": [],
+      "year": 1962,
+      "approx": false,
+      "src": "Q967",
+      "sl": 304
+    },
+    {
+      "label": "Burkina Faso",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q965",
+      "sl": 309
+    },
+    {
+      "label": "Komorlar",
+      "aliases": [],
+      "year": 1975,
+      "approx": false,
+      "src": "Q970",
+      "sl": 284
+    },
+    {
+      "label": "Kongo",
+      "aliases": [
+        "Kongo Cumhuriyeti"
+      ],
+      "year": 1960,
+      "approx": false,
+      "src": "Q971",
+      "sl": 300
+    },
+    {
+      "label": "Kongo Demokratik Cumhuriyeti",
+      "aliases": [
+        "KDC",
+        "Kongo DC"
+      ],
+      "year": 1960,
+      "approx": false,
+      "src": "Q974",
+      "sl": 335
+    },
+    {
+      "label": "Cibuti",
+      "aliases": [],
+      "year": 1977,
+      "approx": false,
+      "src": "Q977",
+      "sl": 300
+    },
+    {
+      "label": "Ekvator Ginesi",
+      "aliases": [
+        "Ekvatoral Gine"
+      ],
+      "year": 1968,
+      "approx": false,
+      "src": "Q983",
+      "sl": 285
+    },
+    {
+      "label": "Eritre",
+      "aliases": [],
+      "year": 1993,
+      "approx": false,
+      "src": "Q986",
+      "sl": 309
+    },
+    {
+      "label": "Gabon",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q1000",
+      "sl": 296
+    },
+    {
+      "label": "Gine",
+      "aliases": [],
+      "year": 1958,
+      "approx": false,
+      "src": "Q1006",
+      "sl": 301
+    },
+    {
+      "label": "Gine-Bissau",
+      "aliases": [],
+      "year": 1974,
+      "approx": false,
+      "src": "Q1007",
+      "sl": 300
+    },
+    {
+      "label": "Gambiya",
+      "aliases": [],
+      "year": 1965,
+      "approx": false,
+      "src": "Q1005",
+      "sl": 301
+    },
+    {
+      "label": "Cabo Verde",
+      "aliases": [
+        "Yeşil Burun Adaları"
+      ],
+      "year": 1975,
+      "approx": false,
+      "src": "Q1011",
+      "sl": 292
+    },
+    {
+      "label": "Fildişi Sahili",
+      "aliases": [
+        "Kotdivuar"
+      ],
+      "year": 1960,
+      "approx": false,
+      "src": "Q1008",
+      "sl": 314
+    },
+    {
+      "label": "Kamerun",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q1009",
+      "sl": 314
+    },
+    {
+      "label": "Liberya",
+      "aliases": [],
+      "year": 1822,
+      "approx": false,
+      "src": "Q1014",
+      "sl": 292
+    },
+    {
+      "label": "Lesotho",
+      "aliases": [
+        "Lesotho Krallığı"
+      ],
+      "year": 1966,
+      "approx": false,
+      "src": "Q1013",
+      "sl": 282
+    },
+    {
+      "label": "Madagaskar",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q1019",
+      "sl": 321
+    },
+    {
+      "label": "Libya",
+      "aliases": [],
+      "year": 1951,
+      "approx": false,
+      "src": "Q1016",
+      "sl": 334
+    },
+    {
+      "label": "Malavi",
+      "aliases": [],
+      "year": 1964,
+      "approx": false,
+      "src": "Q1020",
+      "sl": 298
+    },
+    {
+      "label": "Mauritius",
+      "aliases": [],
+      "year": 1968,
+      "approx": false,
+      "src": "Q1027",
+      "sl": 285
+    },
+    {
+      "label": "Moritanya",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q1025",
+      "sl": 306
+    },
+    {
+      "label": "Namibya",
+      "aliases": [],
+      "year": 1990,
+      "approx": false,
+      "src": "Q1030",
+      "sl": 317
+    },
+    {
+      "label": "Fas",
+      "aliases": [
+        "Fas Krallığı"
+      ],
+      "year": 789,
+      "approx": false,
+      "src": "Q1028",
+      "sl": 335
+    },
+    {
+      "label": "Mozambik",
+      "aliases": [],
+      "year": 1975,
+      "approx": false,
+      "src": "Q1029",
+      "sl": 303
+    },
+    {
+      "label": "Nijer",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q1032",
+      "sl": 302
+    },
+    {
+      "label": "Nijerya",
+      "aliases": [],
+      "year": 1963,
+      "approx": false,
+      "src": "Q1033",
+      "sl": 349
+    },
+    {
+      "label": "São Tomé ve Príncipe",
+      "aliases": [],
+      "year": 1975,
+      "approx": false,
+      "src": "Q1039",
+      "sl": 274
+    },
+    {
+      "label": "Uganda",
+      "aliases": [],
+      "year": 1962,
+      "approx": false,
+      "src": "Q1036",
+      "sl": 312
+    },
+    {
+      "label": "Ruanda",
+      "aliases": [],
+      "year": 1962,
+      "approx": false,
+      "src": "Q1037",
+      "sl": 303
+    },
+    {
+      "label": "Seyşeller",
+      "aliases": [
+        "Seyşeller Cumhuriyeti"
+      ],
+      "year": 1976,
+      "approx": false,
+      "src": "Q1042",
+      "sl": 278
+    },
+    {
+      "label": "Senegal",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q1041",
+      "sl": 309
+    },
+    {
+      "label": "Sierra Leone",
+      "aliases": [],
+      "year": 1971,
+      "approx": false,
+      "src": "Q1044",
+      "sl": 294
+    },
+    {
+      "label": "Somali",
+      "aliases": [],
+      "year": 1960,
+      "approx": false,
+      "src": "Q1045",
+      "sl": 326
+    },
+    {
+      "label": "Esvatini",
+      "aliases": [
+        "Svaziland"
+      ],
+      "year": 1968,
+      "approx": false,
+      "src": "Q1050",
+      "sl": 287
+    },
+    {
+      "label": "Sudan",
+      "aliases": [],
+      "year": 1956,
+      "approx": false,
+      "src": "Q1049",
+      "sl": 335
+    },
+    {
+      "label": "Hollanda Krallığı",
+      "aliases": [
+        "Hollanda"
+      ],
+      "year": 1815,
+      "approx": false,
+      "src": "Q29999",
+      "sl": 108
+    },
+    {
+      "label": "Kanada",
+      "aliases": [],
+      "year": 1867,
+      "approx": false,
+      "src": "Q16",
+      "sl": 398
+    },
+    {
+      "label": "Japonya",
+      "aliases": [
+        "Doğan Güneşin Ülkesi",
+        "Japonya Devleti"
+      ],
+      "year": 1947,
+      "approx": false,
+      "src": "Q17",
+      "sl": 419
+    },
+    {
+      "label": "Norveç",
+      "aliases": [
+        "Norveç Krallığı"
+      ],
+      "year": 900,
+      "approx": true,
+      "src": "Q20",
+      "sl": 394
+    },
+    {
+      "label": "İrlanda",
+      "aliases": [
+        "İrlanda Cumhuriyeti"
+      ],
+      "year": 1937,
+      "approx": false,
+      "src": "Q27",
+      "sl": 343
+    },
+    {
+      "label": "Amerika Birleşik Devletleri",
+      "aliases": [
+        "A.B.D.",
+        "B.D.",
+        "Birleşik Devletler",
+        "ABD"
+      ],
+      "year": 1784,
+      "approx": false,
+      "src": "Q30",
+      "sl": 427
+    },
+    {
+      "label": "Belçika",
+      "aliases": [
+        "Belçika Krallığı"
+      ],
+      "year": 1830,
+      "approx": false,
+      "src": "Q31",
+      "sl": 385
+    },
+    {
+      "label": "Macaristan",
+      "aliases": [],
+      "year": 1000,
+      "approx": false,
+      "src": "Q28",
+      "sl": 359
+    },
+    {
+      "label": "İspanya",
+      "aliases": [
+        "İspanya Krallığı"
+      ],
+      "year": 1516,
+      "approx": true,
+      "src": "Q29",
+      "sl": 397
+    },
+    {
+      "label": "İsveç",
+      "aliases": [
+        "İsveç Krallığı",
+        "Konungariket Sverige",
+        "Sverige"
+      ],
+      "year": 900,
+      "approx": false,
+      "src": "Q34",
+      "sl": 370
+    },
+    {
+      "label": "Lüksemburg",
+      "aliases": [
+        "Lüksemburg Büyük Dükalığı"
+      ],
+      "year": 1815,
+      "approx": false,
+      "src": "Q32",
+      "sl": 335
+    },
+    {
+      "label": "Finlandiya",
+      "aliases": [
+        "Finlandiya Cumhuriyeti"
+      ],
+      "year": 1917,
+      "approx": false,
+      "src": "Q33",
+      "sl": 403
+    },
+    {
+      "label": "İtalya",
+      "aliases": [
+        "İtalya Cumhuriyeti",
+        "İtalyan Cumhuriyeti"
+      ],
+      "year": 1946,
+      "approx": false,
+      "src": "Q38",
+      "sl": 409
+    },
+    {
+      "label": "İsviçre",
+      "aliases": [
+        "İsviçre Konfederasyonu"
+      ],
+      "year": 1848,
+      "approx": false,
+      "src": "Q39",
+      "sl": 387
+    },
+    {
+      "label": "Polonya",
+      "aliases": [
+        "Polonya Cumhuriyeti"
+      ],
+      "year": 1918,
+      "approx": false,
+      "src": "Q36",
+      "sl": 391
+    },
+    {
+      "label": "Litvanya",
+      "aliases": [
+        "Litvanya Cumhuriyeti"
+      ],
+      "year": 1990,
+      "approx": false,
+      "src": "Q37",
+      "sl": 352
+    },
+    {
+      "label": "Türkiye",
+      "aliases": [
+        "Türkiye Cumhuriyeti"
+      ],
+      "year": 1923,
+      "approx": false,
+      "src": "Q43",
+      "sl": 430
+    },
+    {
+      "label": "Avusturya",
+      "aliases": [
+        "Avusturya Cumhuriyeti"
+      ],
+      "year": 1918,
+      "approx": false,
+      "src": "Q40",
+      "sl": 372
+    },
+    {
+      "label": "Yunanistan",
+      "aliases": [
+        "Yunanistan Cumhuriyeti",
+        "Helen Cumhuriyeti"
+      ],
+      "year": 1821,
+      "approx": false,
+      "src": "Q41",
+      "sl": 378
+    },
+    {
+      "label": "Portekiz",
+      "aliases": [
+        "Portekiz Cumhuriyeti"
+      ],
+      "year": 1128,
+      "approx": true,
+      "src": "Q45",
+      "sl": 372
+    },
+    {
+      "label": "Mısır",
+      "aliases": [],
+      "year": 1922,
+      "approx": false,
+      "src": "Q79",
+      "sl": 392
+    },
+    {
+      "label": "Uruguay",
+      "aliases": [
+        "Uruguay Doğu Cumhuriyeti"
+      ],
+      "year": 1825,
+      "approx": false,
+      "src": "Q77",
+      "sl": 325
+    },
+    {
+      "label": "Meksika",
+      "aliases": [
+        "Birleşik Meksika Devletleri",
+        "Meksika Birleşik Devletleri"
+      ],
+      "year": 1810,
+      "approx": false,
+      "src": "Q96",
+      "sl": 402
+    },
+    {
+      "label": "Kenya",
+      "aliases": [],
+      "year": 1963,
+      "approx": false,
+      "src": "Q114",
+      "sl": 338
+    },
+    {
+      "label": "Etiyopya",
+      "aliases": [],
+      "year": 1995,
+      "approx": false,
+      "src": "Q115",
+      "sl": 348
+    },
+    {
+      "label": "Gana",
+      "aliases": [
+        "Gana Cumhuriyeti"
+      ],
+      "year": 1957,
+      "approx": false,
+      "src": "Q117",
+      "sl": 326
+    },
+    {
+      "label": "Fransa",
+      "aliases": [
+        "Fransa Cumhuriyeti",
+        "Fransız Cumhuriyeti"
+      ],
+      "year": 1792,
+      "approx": false,
+      "src": "Q142",
+      "sl": 428
+    },
+    {
+      "label": "Birleşik Krallık",
+      "aliases": [],
+      "year": 1921,
+      "approx": false,
+      "src": "Q145",
+      "sl": 396
+    },
+    {
+      "label": "Çin Halk Cumhuriyeti",
+      "aliases": [
+        "Çin"
+      ],
+      "year": 1949,
+      "approx": false,
+      "src": "Q148",
+      "sl": 401
+    },
+    {
+      "label": "Brezilya",
+      "aliases": [
+        "Brezilya Federatif Cumhuriyeti"
+      ],
+      "year": 1822,
+      "approx": false,
+      "src": "Q155",
+      "sl": 387
+    },
+    {
+      "label": "Rusya",
+      "aliases": [
+        "Rusya Federasyonu"
+      ],
+      "year": 1263,
+      "approx": false,
+      "src": "Q159",
+      "sl": 421
+    },
+    {
+      "label": "Almanya",
+      "aliases": [
+        "Almanya Federal Cumhuriyeti"
+      ],
+      "year": 1949,
+      "approx": false,
+      "src": "Q183",
+      "sl": 405
+    },
+    {
+      "label": "Belarus",
+      "aliases": [
+        "Beyaz Rusya"
+      ],
+      "year": 1991,
+      "approx": false,
+      "src": "Q184",
+      "sl": 360
+    },
+    {
+      "label": "Estonya",
+      "aliases": [
+        "Estonya Cumhuriyeti"
+      ],
+      "year": 1918,
+      "approx": false,
+      "src": "Q191",
+      "sl": 354
+    },
+    {
+      "label": "İzlanda",
+      "aliases": [],
+      "year": 1944,
+      "approx": false,
+      "src": "Q189",
+      "sl": 356
+    },
+    {
+      "label": "Letonya",
+      "aliases": [],
+      "year": 1918,
+      "approx": false,
+      "src": "Q211",
+      "sl": 336
+    },
+    {
+      "label": "Slovakya",
+      "aliases": [],
+      "year": 1993,
+      "approx": false,
+      "src": "Q214",
+      "sl": 341
+    },
+    {
+      "label": "Slovenya",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q215",
+      "sl": 332
+    },
+    {
+      "label": "Ukrayna",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q212",
+      "sl": 390
+    },
+    {
+      "label": "Çekya",
+      "aliases": [
+        "Çek Cumhuriyeti"
+      ],
+      "year": 1993,
+      "approx": false,
+      "src": "Q213",
+      "sl": 355
+    },
+    {
+      "label": "Romanya",
+      "aliases": [],
+      "year": 1330,
+      "approx": false,
+      "src": "Q218",
+      "sl": 349
+    },
+    {
+      "label": "Bulgaristan",
+      "aliases": [
+        "Bulgaristan Cumhuriyeti"
+      ],
+      "year": 1878,
+      "approx": false,
+      "src": "Q219",
+      "sl": 361
+    },
+    {
+      "label": "Moldova",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q217",
+      "sl": 331
+    },
+    {
+      "label": "Arnavutluk",
+      "aliases": [
+        "Arnavutluk Cumhuriyeti"
+      ],
+      "year": 1912,
+      "approx": false,
+      "src": "Q222",
+      "sl": 387
+    },
+    {
+      "label": "Kuzey Makedonya",
+      "aliases": [
+        "Kuzey Makedonya Cumhuriyeti",
+        "Makedonya Cumhuriyeti",
+        "Makedonya"
+      ],
+      "year": 1991,
+      "approx": false,
+      "src": "Q221",
+      "sl": 327
+    },
+    {
+      "label": "Azerbaycan",
+      "aliases": [
+        "aze",
+        "Azerbaycan Cumhuriyeti"
+      ],
+      "year": 1991,
+      "approx": false,
+      "src": "Q227",
+      "sl": 364
+    },
+    {
+      "label": "Hırvatistan",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q224",
+      "sl": 356
+    },
+    {
+      "label": "Bosna Hersek",
+      "aliases": [
+        "Bosna"
+      ],
+      "year": 1992,
+      "approx": false,
+      "src": "Q225",
+      "sl": 342
+    },
+    {
+      "label": "Gürcistan",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q230",
+      "sl": 351
+    },
+    {
+      "label": "Andorra",
+      "aliases": [],
+      "year": 1278,
+      "approx": true,
+      "src": "Q228",
+      "sl": 333
+    },
+    {
+      "label": "Kıbrıs",
+      "aliases": [
+        "Güney Kıbrıs",
+        "Kıbrıs Cumhuriyeti",
+        "Kıbrıs Rum Kesimi"
+      ],
+      "year": 1960,
+      "approx": false,
+      "src": "Q229",
+      "sl": 327
+    },
+    {
+      "label": "Monako",
+      "aliases": [
+        "Monako Prensliği"
+      ],
+      "year": 1297,
+      "approx": false,
+      "src": "Q235",
+      "sl": 322
+    },
+    {
+      "label": "Kazakistan",
+      "aliases": [],
+      "year": 1991,
+      "approx": false,
+      "src": "Q232",
+      "sl": 350
+    },
+    {
+      "label": "Malta",
+      "aliases": [],
+      "year": 1964,
+      "approx": false,
+      "src": "Q233",
+      "sl": 327
+    },
+    {
+      "label": "San Marino",
+      "aliases": [],
+      "year": 301,
+      "approx": false,
+      "src": "Q238",
+      "sl": 314
+    },
+    {
+      "label": "Karadağ",
+      "aliases": [
+        "Çernogorya"
+      ],
+      "year": 2006,
+      "approx": false,
+      "src": "Q236",
+      "sl": 323
+    },
+    {
+      "label": "Vatikan",
+      "aliases": [],
+      "year": 1929,
+      "approx": false,
+      "src": "Q237",
+      "sl": 343
+    },
+    {
+      "label": "Belize",
+      "aliases": [],
+      "year": 1981,
+      "approx": false,
+      "src": "Q242",
+      "sl": 282
+    },
+    {
+      "label": "Küba",
+      "aliases": [],
+      "year": 1898,
+      "approx": false,
+      "src": "Q241",
+      "sl": 312
+    },
+    {
+      "label": "Barbados",
+      "aliases": [],
+      "year": 1623,
+      "approx": false,
+      "src": "Q244",
+      "sl": 277
+    },
+    {
+      "label": "Endonezya",
+      "aliases": [],
+      "year": 1945,
+      "approx": false,
+      "src": "Q252",
+      "sl": 366
+    }
+  ],
+  "excluded": [
+    {
+      "label": "Kosova",
+      "aliases": [],
+      "year": 2008,
+      "approx": false,
+      "src": "Q1246",
+      "sl": 285
+    }
+  ]
+}

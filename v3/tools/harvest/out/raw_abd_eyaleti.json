@@ -1,0 +1,541 @@
+{
+ "pool": "abd_eyaleti",
+ "mode": "k",
+ "expect": 50,
+ "yearKind": null,
+ "source": [
+  "wikidata"
+ ],
+ "rows": [
+  {
+   "label": "Kaliforniya",
+   "aliases": [
+    "Kaliforniya eyaleti",
+    "State of California"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q99",
+   "sl": 289
+  },
+  {
+   "label": "Hawaii",
+   "aliases": [
+    "Hawaii eyaleti",
+    "State of Hawaii"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q782",
+   "sl": 268
+  },
+  {
+   "label": "Alaska",
+   "aliases": [
+    "Alaska eyaleti",
+    "State of Alaska"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q797",
+   "sl": 265
+  },
+  {
+   "label": "Florida",
+   "aliases": [
+    "Florida eyaleti",
+    "State of Florida"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q812",
+   "sl": 261
+  },
+  {
+   "label": "Teksas",
+   "aliases": [
+    "State of Texas",
+    "Teksas eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1439",
+   "sl": 260
+  },
+  {
+   "label": "New York",
+   "aliases": [
+    "New York eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1384",
+   "sl": 248
+  },
+  {
+   "label": "Alabama",
+   "aliases": [
+    "Alabama eyaleti",
+    "State of Alabama"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q173",
+   "sl": 243
+  },
+  {
+   "label": "Illinois",
+   "aliases": [
+    "Illinois eyaleti",
+    "State of Illinois"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1204",
+   "sl": 238
+  },
+  {
+   "label": "Ohio",
+   "aliases": [
+    "Ohio eyaleti",
+    "State of Ohio"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1397",
+   "sl": 235
+  },
+  {
+   "label": "Pensilvanya",
+   "aliases": [
+    "Pensilvanya eyaleti",
+    "State of Pennsylvania"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1400",
+   "sl": 235
+  },
+  {
+   "label": "Virginia",
+   "aliases": [
+    "State of Virginia",
+    "Virginia eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1370",
+   "sl": 234
+  },
+  {
+   "label": "Georgia",
+   "aliases": [
+    "Georgia eyaleti",
+    "State of Georgia"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1428",
+   "sl": 233
+  },
+  {
+   "label": "Nevada",
+   "aliases": [
+    "Nevada eyaleti",
+    "State of Nevada"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1227",
+   "sl": 231
+  },
+  {
+   "label": "New Jersey",
+   "aliases": [
+    "New Jersey eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1408",
+   "sl": 231
+  },
+  {
+   "label": "Colorado",
+   "aliases": [
+    "Colorado eyaleti",
+    "State of Colorado"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1261",
+   "sl": 230
+  },
+  {
+   "label": "Maryland",
+   "aliases": [
+    "Maryland eyaleti",
+    "State of Maryland"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1391",
+   "sl": 230
+  },
+  {
+   "label": "Massachusetts",
+   "aliases": [
+    "Massachusetts eyaleti",
+    "State of Massachusetts"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q771",
+   "sl": 230
+  },
+  {
+   "label": "Utah",
+   "aliases": [
+    "State of Utah",
+    "Utah eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q829",
+   "sl": 227
+  },
+  {
+   "label": "Michigan",
+   "aliases": [
+    "Michigan eyaleti",
+    "State of Michigan"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1166",
+   "sl": 226
+  },
+  {
+   "label": "Indiana",
+   "aliases": [
+    "Indiana eyaleti",
+    "State of Indiana"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1415",
+   "sl": 226
+  },
+  {
+   "label": "Tennessee",
+   "aliases": [
+    "State of Tennessee",
+    "Tennessee eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1509",
+   "sl": 226
+  },
+  {
+   "label": "Oregon",
+   "aliases": [
+    "Oregon eyaleti",
+    "State of Oregon"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q824",
+   "sl": 226
+  },
+  {
+   "label": "Wisconsin",
+   "aliases": [
+    "State of Wisconsin",
+    "Wisconsin eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1537",
+   "sl": 225
+  },
+  {
+   "label": "Kansas",
+   "aliases": [
+    "Kansas eyaleti",
+    "State of Kansas"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1558",
+   "sl": 225
+  },
+  {
+   "label": "Iowa",
+   "aliases": [
+    "Iowa eyaleti",
+    "State of Iowa"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1546",
+   "sl": 224
+  },
+  {
+   "label": "Louisiana",
+   "aliases": [
+    "Louisiana eyaleti",
+    "State of Louisiana"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1588",
+   "sl": 224
+  },
+  {
+   "label": "Washington",
+   "aliases": [
+    "Vaşington",
+    "State of Washington",
+    "Washington eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1223",
+   "sl": 223
+  },
+  {
+   "label": "New Mexico",
+   "aliases": [
+    "New Mexico eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1522",
+   "sl": 223
+  },
+  {
+   "label": "Minnesota",
+   "aliases": [
+    "Minnesota eyaleti",
+    "State of Minnesota"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1527",
+   "sl": 223
+  },
+  {
+   "label": "Missouri",
+   "aliases": [
+    "Missouri eyaleti",
+    "State of Missouri"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1581",
+   "sl": 223
+  },
+  {
+   "label": "Kentucky",
+   "aliases": [
+    "Kentucky eyaleti",
+    "State of Kentucky"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1603",
+   "sl": 223
+  },
+  {
+   "label": "Arkansas",
+   "aliases": [
+    "Arkansas eyaleti",
+    "State of Arkansas"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1612",
+   "sl": 223
+  },
+  {
+   "label": "Connecticut",
+   "aliases": [
+    "Connecticut eyaleti",
+    "State of Connecticut"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q779",
+   "sl": 223
+  },
+  {
+   "label": "Idaho",
+   "aliases": [
+    "Idaho eyaleti",
+    "State of Idaho"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1221",
+   "sl": 222
+  },
+  {
+   "label": "Delaware",
+   "aliases": [
+    "Delaware eyaleti",
+    "State of Delaware"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1393",
+   "sl": 222
+  },
+  {
+   "label": "Oklahoma",
+   "aliases": [
+    "Oklahoma eyaleti",
+    "State of Oklahoma"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1649",
+   "sl": 222
+  },
+  {
+   "label": "Nebraska",
+   "aliases": [
+    "Nebraska eyaleti",
+    "State of Nebraska"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1553",
+   "sl": 221
+  },
+  {
+   "label": "Mississippi",
+   "aliases": [
+    "Mississippi eyaleti",
+    "State of Mississippi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1494",
+   "sl": 220
+  },
+  {
+   "label": "Vermont",
+   "aliases": [
+    "State of Vermont",
+    "Vermont eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q16551",
+   "sl": 220
+  },
+  {
+   "label": "Montana",
+   "aliases": [
+    "Montana eyaleti",
+    "State of Montana"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1212",
+   "sl": 217
+  },
+  {
+   "label": "Wyoming",
+   "aliases": [
+    "State of Wyoming",
+    "Wyoming eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1214",
+   "sl": 217
+  },
+  {
+   "label": "Güney Karolina",
+   "aliases": [
+    "Güney Karolina eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1456",
+   "sl": 217
+  },
+  {
+   "label": "Kuzey Karolina",
+   "aliases": [
+    "Kuzey Karolina eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1454",
+   "sl": 216
+  },
+  {
+   "label": "Maine",
+   "aliases": [
+    "Maine eyaleti",
+    "State of Maine"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q724",
+   "sl": 216
+  },
+  {
+   "label": "New Hampshire",
+   "aliases": [
+    "New Hampshire eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q759",
+   "sl": 216
+  },
+  {
+   "label": "Batı Virginia",
+   "aliases": [
+    "Batı Virginia eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1371",
+   "sl": 215
+  },
+  {
+   "label": "Rhode Island",
+   "aliases": [
+    "Rhode Island eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1387",
+   "sl": 214
+  },
+  {
+   "label": "Güney Dakota",
+   "aliases": [
+    "Güney Dakota eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1211",
+   "sl": 213
+  },
+  {
+   "label": "Kuzey Dakota",
+   "aliases": [
+    "Kuzey Dakota eyaleti"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "Q1207",
+   "sl": 211
+  }
+ ]
+}

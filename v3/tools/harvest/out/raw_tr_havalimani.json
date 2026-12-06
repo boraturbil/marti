@@ -1,0 +1,615 @@
+{
+ "pool": "tr_havalimani",
+ "mode": "k",
+ "expect": 53,
+ "yearKind": "kurulus",
+ "source": [
+  "wikidata",
+  "trwiki",
+  "manual"
+ ],
+ "rows": [
+  {
+   "label": "Ankara Esenboğa Havalimanı",
+   "aliases": [
+    "Ankara Esenboğa",
+    "Esenboğa",
+    "Ankara"
+   ],
+   "year": 1955,
+   "src": "Q430490",
+   "sl": 42,
+   "approx": false
+  },
+  {
+   "label": "Gazipaşa-Alanya Havalimanı",
+   "aliases": [
+    "Gazipaşa-Alanya",
+    "Gazipaşa",
+    "Alanya"
+   ],
+   "year": 2010,
+   "src": "Q1431354",
+   "sl": 21,
+   "approx": false
+  },
+  {
+   "label": "Antalya Havalimanı",
+   "aliases": [
+    "Antalya"
+   ],
+   "year": 1960,
+   "src": "Q827480",
+   "sl": 43,
+   "approx": false
+  },
+  {
+   "label": "Balıkesir Koca Seyit Havalimanı",
+   "aliases": [
+    "Balıkesir Koca Seyit",
+    "Koca Seyit",
+    "Edremit"
+   ],
+   "year": 1997,
+   "src": "Q1431233",
+   "sl": 11,
+   "approx": false
+  },
+  {
+   "label": "Bursa Yenişehir Havalimanı",
+   "aliases": [
+    "Bursa Yenişehir",
+    "Yenişehir"
+   ],
+   "year": 2000,
+   "src": "Q250026",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Denizli Çardak Havalimanı",
+   "aliases": [
+    "Denizli Çardak",
+    "Çardak",
+    "Denizli"
+   ],
+   "year": 1991,
+   "src": "Q1431199",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Diyarbakır Havalimanı",
+   "aliases": [
+    "Diyarbakır"
+   ],
+   "year": 1952,
+   "src": "Q525377",
+   "sl": 20,
+   "approx": false
+  },
+  {
+   "label": "Elazığ Havalimanı",
+   "aliases": [
+    "Elazığ"
+   ],
+   "year": 1940,
+   "src": "Q1431244",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Erzurum Havalimanı",
+   "aliases": [
+    "Erzurum"
+   ],
+   "year": 1966,
+   "src": "Q1431265",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Eskişehir Hasan Polatkan Havalimanı",
+   "aliases": [
+    "Eskişehir Hasan Polatkan",
+    "Hasan Polatkan",
+    "Eskişehir",
+    "Anadolu Havalimanı"
+   ],
+   "year": 1989,
+   "src": "Q1431269",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Gaziantep Havalimanı",
+   "aliases": [
+    "Gaziantep",
+    "Oğuzeli",
+    "Antep"
+   ],
+   "year": 1976,
+   "src": "Q1431357",
+   "sl": 22,
+   "approx": false
+  },
+  {
+   "label": "Hatay Havalimanı",
+   "aliases": [
+    "Hatay"
+   ],
+   "year": 2007,
+   "src": "Q1430806",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Iğdır Şehit Bülent Aydın Havalimanı",
+   "aliases": [
+    "Iğdır Şehit Bülent Aydın",
+    "Iğdır",
+    "Şehit Bülent Aydın"
+   ],
+   "year": 2012,
+   "src": "Q12810075",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Isparta Süleyman Demirel Havalimanı",
+   "aliases": [
+    "Isparta Süleyman Demirel",
+    "Süleyman Demirel",
+    "Isparta"
+   ],
+   "year": 1997,
+   "src": "Q1264524",
+   "sl": 11,
+   "approx": false
+  },
+  {
+   "label": "İstanbul Havalimanı",
+   "aliases": [
+    "İstanbul",
+    "İGA",
+    "Yeni İstanbul Havalimanı"
+   ],
+   "year": 2018,
+   "src": "Q3661908",
+   "sl": 57,
+   "approx": false
+  },
+  {
+   "label": "Sabiha Gökçen Havalimanı",
+   "aliases": [
+    "Sabiha Gökçen",
+    "İstanbul Sabiha Gökçen"
+   ],
+   "year": 2001,
+   "src": "Q723622",
+   "sl": 51,
+   "approx": false
+  },
+  {
+   "label": "İzmir Adnan Menderes Havalimanı",
+   "aliases": [
+    "İzmir Adnan Menderes",
+    "Adnan Menderes",
+    "İzmir"
+   ],
+   "year": 1987,
+   "src": "Q504382",
+   "sl": 35,
+   "approx": false
+  },
+  {
+   "label": "Kars Harakani Havalimanı",
+   "aliases": [
+    "Kars Harakani",
+    "Kars",
+    "Harakani"
+   ],
+   "year": 1988,
+   "src": "Q1315027",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "Kayseri Havalimanı",
+   "aliases": [
+    "Kayseri",
+    "Erkilet",
+    "Kayseri Erkilet"
+   ],
+   "year": 1998,
+   "src": "Q1431698",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Kocaeli Cengiz Topel Havalimanı",
+   "aliases": [
+    "Kocaeli Cengiz Topel",
+    "Cengiz Topel",
+    "Kocaeli"
+   ],
+   "year": 1976,
+   "src": "Q1961428",
+   "sl": 8,
+   "approx": false
+  },
+  {
+   "label": "Konya Havalimanı",
+   "aliases": [
+    "Konya"
+   ],
+   "year": 2000,
+   "src": "Q1431754",
+   "sl": 19,
+   "approx": false
+  },
+  {
+   "label": "Zafer Havalimanı",
+   "aliases": [
+    "Zafer",
+    "Kütahya Zafer",
+    "Kütahya"
+   ],
+   "year": 2012,
+   "src": "Q3916615",
+   "sl": 11,
+   "approx": false
+  },
+  {
+   "label": "Malatya Havalimanı",
+   "aliases": [
+    "Malatya",
+    "Malatya Erhaç",
+    "Erhaç"
+   ],
+   "year": 1941,
+   "src": "Q1432008",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Çukurova Havalimanı",
+   "aliases": [
+    "Çukurova",
+    "Mersin",
+    "Çukurova Uluslararası"
+   ],
+   "year": 2024,
+   "src": "Q8077814",
+   "sl": 11,
+   "approx": false
+  },
+  {
+   "label": "Dalaman Havalimanı",
+   "aliases": [
+    "Dalaman",
+    "Muğla Dalaman"
+   ],
+   "year": 1981,
+   "src": "Q1431180",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Milas-Bodrum Havalimanı",
+   "aliases": [
+    "Milas-Bodrum",
+    "Bodrum",
+    "Milas"
+   ],
+   "year": 1997,
+   "src": "Q766860",
+   "sl": 27,
+   "approx": false
+  },
+  {
+   "label": "Nevşehir Kapadokya Havalimanı",
+   "aliases": [
+    "Nevşehir Kapadokya",
+    "Kapadokya",
+    "Nevşehir"
+   ],
+   "year": 1998,
+   "src": "Q1432167",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Ordu-Giresun Havalimanı",
+   "aliases": [
+    "Ordu-Giresun",
+    "Ordu",
+    "Giresun"
+   ],
+   "year": 2015,
+   "src": "Q15264265",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "Rize-Artvin Havalimanı",
+   "aliases": [
+    "Rize-Artvin",
+    "Rize",
+    "Artvin"
+   ],
+   "year": 2022,
+   "src": "Q25477794",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Samsun Çarşamba Havalimanı",
+   "aliases": [
+    "Samsun Çarşamba",
+    "Çarşamba",
+    "Samsun"
+   ],
+   "year": 1998,
+   "src": "Q1432694",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Sinop Havalimanı",
+   "aliases": [
+    "Sinop"
+   ],
+   "year": 1993,
+   "src": "Q1432849",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Sivas Nuri Demirağ Havalimanı",
+   "aliases": [
+    "Sivas Nuri Demirağ",
+    "Nuri Demirağ",
+    "Sivas"
+   ],
+   "year": 1957,
+   "src": "Q1432867",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Şanlıurfa GAP Havalimanı",
+   "aliases": [
+    "Şanlıurfa GAP",
+    "GAP",
+    "Şanlıurfa",
+    "Urfa"
+   ],
+   "year": 2007,
+   "src": "Q1433329",
+   "sl": 11,
+   "approx": false
+  },
+  {
+   "label": "Tekirdağ Çorlu Havalimanı",
+   "aliases": [
+    "Tekirdağ Çorlu",
+    "Çorlu",
+    "Tekirdağ",
+    "Çorlu Atatürk"
+   ],
+   "year": 1998,
+   "src": "Q1433025",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "Trabzon Havalimanı",
+   "aliases": [
+    "Trabzon"
+   ],
+   "year": 1957,
+   "src": "Q1169859",
+   "sl": 25,
+   "approx": false
+  },
+  {
+   "label": "Van Ferit Melen Havalimanı",
+   "aliases": [
+    "Van Ferit Melen",
+    "Ferit Melen",
+    "Van"
+   ],
+   "year": 1943,
+   "src": "Q1431293",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Zonguldak Çaycuma Havalimanı",
+   "aliases": [
+    "Zonguldak Çaycuma",
+    "Zonguldak",
+    "Çaycuma"
+   ],
+   "year": 2007,
+   "src": "Q582306",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "Adıyaman Havalimanı",
+   "aliases": [
+    "Adıyaman"
+   ],
+   "year": 1998,
+   "src": "Q1430726",
+   "sl": 17,
+   "approx": false
+  },
+  {
+   "label": "Ağrı Ahmed-i Hani Havalimanı",
+   "aliases": [
+    "Ağrı Ahmed-i Hani",
+    "Ağrı",
+    "Ahmed-i Hani"
+   ],
+   "year": 1997,
+   "src": "Q1307034",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Amasya Merzifon Havalimanı",
+   "aliases": [
+    "Amasya Merzifon",
+    "Merzifon",
+    "Amasya"
+   ],
+   "year": 2008,
+   "src": "Q1164142",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Batman Havalimanı",
+   "aliases": [
+    "Batman"
+   ],
+   "year": 1998,
+   "src": "Q1163824",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Bingöl Havalimanı",
+   "aliases": [
+    "Bingöl"
+   ],
+   "year": 2013,
+   "src": "Q15199335",
+   "sl": 16,
+   "approx": false
+  },
+  {
+   "label": "Çanakkale Havalimanı",
+   "aliases": [
+    "Çanakkale"
+   ],
+   "year": 1995,
+   "src": "Q1433288",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "Erzincan Yıldırım Akbulut Havalimanı",
+   "aliases": [
+    "Erzincan Yıldırım Akbulut",
+    "Erzincan",
+    "Yıldırım Akbulut"
+   ],
+   "year": 1988,
+   "src": "Q1431262",
+   "sl": 15,
+   "approx": false
+  },
+  {
+   "label": "Hakkâri Yüksekova Selahaddin Eyyubi Havalimanı",
+   "aliases": [
+    "Hakkâri Yüksekova Selahaddin Eyyubi",
+    "Yüksekova",
+    "Hakkari",
+    "Selahaddin Eyyubi"
+   ],
+   "year": 2015,
+   "src": "Q15222582",
+   "sl": 9,
+   "approx": false
+  },
+  {
+   "label": "Kahramanmaraş Havalimanı",
+   "aliases": [
+    "Kahramanmaraş",
+    "Maraş"
+   ],
+   "year": 1996,
+   "src": "Q1431619",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Kastamonu Havalimanı",
+   "aliases": [
+    "Kastamonu"
+   ],
+   "year": 1990,
+   "src": "Q1431667",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Mardin Havalimanı",
+   "aliases": [
+    "Mardin",
+    "Mardin Aziz Sancar",
+    "Aziz Sancar"
+   ],
+   "year": 1999,
+   "src": "Q1030285",
+   "sl": 13,
+   "approx": false
+  },
+  {
+   "label": "Muş Havalimanı",
+   "aliases": [
+    "Muş"
+   ],
+   "year": 1992,
+   "src": "Q1432103",
+   "sl": 14,
+   "approx": false
+  },
+  {
+   "label": "Siirt Havalimanı",
+   "aliases": [
+    "Siirt"
+   ],
+   "year": 1998,
+   "src": "Q1164314",
+   "sl": 10,
+   "approx": false
+  },
+  {
+   "label": "Şırnak Şerafettin Elçi Havalimanı",
+   "aliases": [
+    "Şırnak Şerafettin Elçi",
+    "Şırnak",
+    "Şerafettin Elçi"
+   ],
+   "year": 2013,
+   "src": "Q14303983",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Tokat Havalimanı",
+   "aliases": [
+    "Tokat"
+   ],
+   "year": 1995,
+   "src": "Q1164133",
+   "sl": 12,
+   "approx": false
+  },
+  {
+   "label": "Uşak Havalimanı",
+   "aliases": [
+    "Uşak"
+   ],
+   "year": 1998,
+   "src": "Q1433143",
+   "sl": 12,
+   "approx": false
+  }
+ ]
+}

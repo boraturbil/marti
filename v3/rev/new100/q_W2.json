@@ -1,0 +1,755 @@
+[
+ {
+  "id": "disney_filmi_01",
+  "cat": "kultur",
+  "subject": "DISNEY ANİMASYON FİLMİ",
+  "text": "Bir tane DISNEY ANİMASYON FİLMİ söyle.",
+  "pool": "disney_filmi",
+  "scene": "disney_filmi",
+  "closed": true,
+  "scope": "Walt Disney Animation Studios uzun metraj filmleri (Pamuk Prenses 1937 - Hexe 2026)",
+  "expect": 65,
+  "authority": "Walt Disney Animation Studios film listesi",
+  "yearKind": "vizyon",
+  "invalid": [
+   {
+    "aliases": [
+     "Oyuncak Hikayesi",
+     "Kayıp Balık Nemo",
+     "Arabalar",
+     "Yukarı Bak",
+     "Ratatouille",
+     "Coco",
+     "Ters Yüz"
+    ],
+    "reason": "Bu bir Pixar filmidir, Walt Disney Animation Studios yapımı değildir."
+   },
+   {
+    "aliases": [
+     "Şrek",
+     "Buz Devri",
+     "Madagaskar",
+     "Kung Fu Panda",
+     "Anastasia"
+    ],
+    "reason": "Bu animasyonu başka bir stüdyo yaptı."
+   },
+   {
+    "aliases": [
+     "Mary Poppins",
+     "Karayip Korsanları",
+     "Aslan Kral 2",
+     "Anastasya"
+    ],
+    "reason": "Bu film Disney Animation Studios uzun metraj listesinde yer almaz."
+   }
+  ]
+ },
+ {
+  "id": "marvel_filmi_01",
+  "cat": "kultur",
+  "subject": "MARVEL SİNEMATİK EVREN FİLMİ",
+  "text": "Bir tane MARVEL SİNEMATİK EVREN FİLMİ söyle.",
+  "pool": "marvel_filmi",
+  "scene": "marvel_filmi",
+  "closed": true,
+  "scope": "Marvel Studios MCU sinema filmleri (30 Kasım 2026 itibarıyla vizyona girenler)",
+  "expect": 38,
+  "authority": "Marvel Studios",
+  "yearKind": "vizyon",
+  "invalid": [
+   {
+    "aliases": [
+     "Venom",
+     "Morbius",
+     "Madame Web",
+     "Avcı Kraven",
+     "Logan",
+     "X-Men",
+     "Deadpool 2",
+     "The Amazing Spider-Man"
+    ],
+    "reason": "Bu bir Marvel karakteri filmi ama Marvel Sinematik Evreni filmi değildir."
+   },
+   {
+    "aliases": [
+     "Batman",
+     "Wonder Woman",
+     "Justice League",
+     "Joker",
+     "Aquaman"
+    ],
+    "reason": "Bu bir DC filmidir."
+   },
+   {
+    "aliases": [
+     "Loki",
+     "WandaVision",
+     "Avengers: Doomsday",
+     "Avengers: Secret Wars"
+    ],
+    "reason": "Bu bir dizidir ya da henüz vizyona girmemiştir."
+   }
+  ]
+ },
+ {
+  "id": "oscar_filmi_01",
+  "cat": "kultur",
+  "subject": "EN İYİ FİLM OSCAR'LI FİLM",
+  "text": "Bir tane EN İYİ FİLM OSCAR'LI FİLM söyle.",
+  "pool": "oscar_filmi",
+  "scene": "oscar_filmi",
+  "closed": true,
+  "scope": "En İyi Film Oscar'ını kazanan filmler (1. - 98. törenler; 1. törende yalnız Kanatlar)",
+  "expect": 98,
+  "authority": "Academy of Motion Picture Arts and Sciences",
+  "yearKind": "vizyon",
+  "invalid": [
+   {
+    "aliases": [
+     "Esaretin Bedeli",
+     "Ucuz Roman",
+     "Er Ryan'ı Kurtarmak",
+     "Yurttaş Kane",
+     "La La Land",
+     "Inception",
+     "Yıldızlararası"
+    ],
+    "reason": "Bu film En İyi Film Oscar'ını kazanamadı."
+   },
+   {
+    "aliases": [
+     "Kış Uykusu",
+     "Ayla",
+     "Bir Zamanlar Anadolu'da"
+    ],
+    "reason": "Bu film En İyi Film Oscar'ı almadı."
+   }
+  ]
+ },
+ {
+  "id": "anime_01",
+  "cat": "kultur",
+  "subject": "ANİME",
+  "text": "Bir tane ANİME söyle.",
+  "pool": "anime",
+  "scene": "anime",
+  "closed": false,
+  "yearKind": "vizyon",
+  "invalid": [
+   {
+    "aliases": [
+     "Avatar: Son Hava Bükücü",
+     "Ben 10",
+     "Winx",
+     "Miraculous",
+     "Arcane"
+    ],
+    "reason": "Japon yapımı olmayan bir çizgi diziye anime sayımı yapılmıyor."
+   },
+   {
+    "aliases": [
+     "Hayao Miyazaki",
+     "Studio Ghibli"
+    ],
+    "reason": "Bu bir anime değil, yönetmen veya stüdyo adıdır."
+   }
+  ]
+ },
+ {
+  "id": "yabanci_dizi_01",
+  "cat": "kultur",
+  "subject": "YABANCI DİZİ",
+  "text": "Bir tane YABANCI DİZİ söyle.",
+  "pool": "yabanci_dizi",
+  "scene": "yabanci_dizi",
+  "closed": false,
+  "yearKind": "vizyon",
+  "invalid": [
+   {
+    "aliases": [
+     "Muhteşem Yüzyıl",
+     "Kurtlar Vadisi",
+     "Ezel",
+     "Aşk-ı Memnu",
+     "Leyla ile Mecnun",
+     "Avrupa Yakası",
+     "Behzat Ç.",
+     "Diriliş Ertuğrul"
+    ],
+    "reason": "Bu bir Türk dizisidir."
+   },
+   {
+    "aliases": [
+     "Titanik",
+     "Inception",
+     "Esaretin Bedeli",
+     "Yüzüklerin Efendisi"
+    ],
+    "reason": "Bu bir sinema filmidir, dizi değildir."
+   }
+  ]
+ },
+ {
+  "id": "super_kahraman_01",
+  "cat": "kultur",
+  "subject": "SÜPER KAHRAMAN",
+  "text": "Bir tane SÜPER KAHRAMAN söyle.",
+  "pool": "super_kahraman",
+  "scene": "super_kahraman",
+  "closed": false,
+  "note": "Yıl = karakterin ilk görünümü.",
+  "yearKind": "vizyon",
+  "invalid": [
+   {
+    "aliases": [
+     "Thanos",
+     "Loki",
+     "Lex Luthor",
+     "Magneto",
+     "Yeşil Cin",
+     "Venom",
+     "Darth Vader"
+    ],
+    "reason": "Bu karakter kahraman değil, bir kötü karakterdir."
+   },
+   {
+    "aliases": [
+     "Marvel",
+     "DC",
+     "Avengers",
+     "Justice League",
+     "Yenilmezler",
+     "X-Men"
+    ],
+    "reason": "Bu tek bir kahraman değil, ekip veya yayınevi adıdır."
+   }
+  ]
+ },
+ {
+  "id": "kutu_oyunu_01",
+  "cat": "kultur",
+  "subject": "KUTU OYUNU",
+  "text": "Bir tane KUTU OYUNU söyle.",
+  "pool": "kutu_oyunu",
+  "scene": "kutu_oyunu",
+  "closed": false,
+  "yearKind": "vizyon",
+  "invalid": [
+   {
+    "aliases": [
+     "Uno",
+     "Pişti",
+     "Batak",
+     "Poker",
+     "Briç",
+     "King"
+    ],
+    "reason": "Bu bir kağıt oyunudur, kutu oyunu sayılmıyor."
+   },
+   {
+    "aliases": [
+     "Minecraft",
+     "FIFA",
+     "GTA",
+     "Among Us"
+    ],
+    "reason": "Bu bir video oyunudur."
+   },
+   {
+    "aliases": [
+     "Saklambaç",
+     "Körebe",
+     "İstop",
+     "Yakan Top"
+    ],
+    "reason": "Bu bir çocuk oyunudur, kutu oyunu değildir."
+   }
+  ]
+ },
+ {
+  "id": "dunya_muzesi_01",
+  "cat": "kultur",
+  "subject": "DÜNYA MÜZESİ",
+  "text": "Bir tane DÜNYA MÜZESİ söyle.",
+  "pool": "dunya_muzesi",
+  "scene": "dunya_muzesi",
+  "closed": false,
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": [
+     "Kolezyum",
+     "Eyfel Kulesi",
+     "Stonehenge",
+     "Tac Mahal",
+     "Piramitler",
+     "Efes"
+    ],
+    "reason": "Bu bir anıt ya da ören yeridir, müze değildir."
+   },
+   {
+    "aliases": [
+     "Mona Lisa",
+     "Guernica",
+     "Davut Heykeli"
+    ],
+    "reason": "Bu bir eserdir, müze değildir."
+   }
+  ]
+ },
+ {
+  "id": "eurovision_tr_01",
+  "cat": "turkiye",
+  "subject": "TÜRKİYE'NİN EUROVISION ŞARKISI",
+  "text": "Bir tane TÜRKİYE'NİN EUROVISION ŞARKISI söyle.",
+  "pool": "eurovision_tr",
+  "scene": "eurovision_tr",
+  "closed": true,
+  "scope": "Türkiye'nin Eurovision'da yarışan şarkıları (1975-2012)",
+  "expect": 34,
+  "authority": "Eurovision.tv / EBU katılım listesi",
+  "yearKind": "vizyon",
+  "invalid": [
+   {
+    "aliases": [
+     "Sertab Erener",
+     "Ajda Pekkan",
+     "Semiha Yankı",
+     "Athena",
+     "maNga",
+     "Hadise",
+     "Can Bonomo"
+    ],
+    "reason": "Bu bir sanatçı adıdır; şarkının adını söylemelisin."
+   },
+   {
+    "aliases": [
+     "Seviyorum"
+    ],
+    "reason": "Bu şarkı 1979'da seçildi ama Türkiye yarışmadan çekildi."
+   },
+   {
+    "aliases": [
+     "Waterloo",
+     "Euphoria",
+     "Hard Rock Hallelujah",
+     "Satellite"
+    ],
+    "reason": "Bu Türkiye'nin şarkısı değildir."
+   }
+  ]
+ },
+ {
+  "id": "tablo_01",
+  "cat": "kultur",
+  "subject": "ÜNLÜ TABLO",
+  "text": "Bir tane ÜNLÜ TABLO söyle.",
+  "pool": "tablo",
+  "scene": "tablo",
+  "closed": false,
+  "note": "Yıl = eserin yapıldığı yıl (yaklaşık olabilir).",
+  "yearKind": "vizyon",
+  "invalid": [
+   {
+    "aliases": [
+     "Davut Heykeli",
+     "Düşünen Adam",
+     "Venus de Milo",
+     "Pieta"
+    ],
+    "reason": "Bu bir heykeldir, tablo değildir."
+   },
+   {
+    "aliases": [
+     "Leonardo da Vinci",
+     "Van Gogh",
+     "Picasso",
+     "Osman Hamdi Bey",
+     "Monet"
+    ],
+    "reason": "Bu bir ressam adıdır; tablonun adını söylemelisin."
+   }
+  ]
+ },
+ {
+  "id": "dunya_romani_01",
+  "cat": "kultur",
+  "subject": "DÜNYA KLASİĞİ ROMAN",
+  "text": "Bir tane DÜNYA KLASİĞİ ROMAN söyle.",
+  "pool": "dunya_romani",
+  "scene": "dunya_romani",
+  "closed": false,
+  "scope": "1990 ve öncesi yayımlanmış dünya klasiği romanlar",
+  "yearKind": "vizyon",
+  "invalid": [
+   {
+    "aliases": [
+     "Harry Potter",
+     "Da Vinci Şifresi",
+     "Alacakaranlık",
+     "Açlık Oyunları",
+     "Uçurtma Avcısı",
+     "Taht Oyunları"
+    ],
+    "reason": "Bu modern bir çok satan; henüz dünya klasiği sayılmıyor."
+   },
+   {
+    "aliases": [
+     "Kürk Mantolu Madonna",
+     "İnce Memed",
+     "Çalıkuşu",
+     "Tutunamayanlar"
+    ],
+    "reason": "Bu bir Türk romanıdır."
+   },
+   {
+    "aliases": [
+     "Hamlet",
+     "Romeo ve Juliet",
+     "İlyada",
+     "Odisseia",
+     "İlahi Komedya"
+    ],
+    "reason": "Bu bir oyun ya da destandır, roman değildir."
+   }
+  ]
+ },
+ {
+  "id": "tr_romani_01",
+  "cat": "turkiye",
+  "subject": "TÜRK ROMANI",
+  "text": "Bir tane TÜRK ROMANI söyle.",
+  "pool": "tr_romani",
+  "scene": "tr_romani",
+  "closed": false,
+  "yearKind": "vizyon",
+  "invalid": [
+   {
+    "aliases": [
+     "Orhan Pamuk",
+     "Yaşar Kemal",
+     "Sabahattin Ali",
+     "Reşat Nuri Güntekin",
+     "Elif Şafak"
+    ],
+    "reason": "Bu bir yazar adıdır; romanın adını söylemelisin."
+   },
+   {
+    "aliases": [
+     "Suç ve Ceza",
+     "Sefiller",
+     "Simyacı",
+     "Şeker Portakalı"
+    ],
+    "reason": "Bu bir Türk romanı değildir."
+   },
+   {
+    "aliases": [
+     "Safahat",
+     "Vatan Yahut Silistre",
+     "Nutuk"
+    ],
+    "reason": "Bu bir roman değildir (şiir, tiyatro ya da söylev)."
+   }
+  ]
+ },
+ {
+  "id": "tr_havalimani_01",
+  "cat": "turkiye",
+  "subject": "TÜRKİYE HAVALİMANI",
+  "text": "Bir tane TÜRKİYE HAVALİMANI söyle.",
+  "pool": "tr_havalimani",
+  "scene": "tr_havalimani",
+  "closed": true,
+  "scope": "Tarifeli sivil uçuşa açık havalimanları (30 Kasım 2026)",
+  "expect": 53,
+  "authority": "DHMİ",
+  "yearKind": "kurulus",
+  "invalid": [
+   {
+    "aliases": [
+     "Atatürk Havalimanı",
+     "Adana Şakirpaşa",
+     "Şakirpaşa"
+    ],
+    "reason": "Bu havalimanı tarifeli yolcu uçuşlarına kapatıldı."
+   },
+   {
+    "aliases": [
+     "İncirlik",
+     "Etimesgut",
+     "Güvercinlik",
+     "Mürted",
+     "Bandırma"
+    ],
+    "reason": "Bu bir askerî hava üssü ya da tarifeli sivil uçuşu olmayan meydandır."
+   },
+   {
+    "aliases": [
+     "Ercan Havalimanı",
+     "Heathrow",
+     "Frankfurt Havalimanı"
+    ],
+    "reason": "Bu havalimanı Türkiye sınırları içinde değildir."
+   }
+  ]
+ },
+ {
+  "id": "tr_unesco_01",
+  "cat": "turkiye",
+  "subject": "TÜRKİYE'DEKİ UNESCO DÜNYA MİRASI",
+  "text": "Bir tane TÜRKİYE'DEKİ UNESCO DÜNYA MİRASI söyle.",
+  "pool": "tr_unesco",
+  "scene": "tr_unesco",
+  "closed": true,
+  "scope": "UNESCO Dünya Mirası Listesi'ndeki Türkiye alanları (geçici liste hariç)",
+  "expect": 22,
+  "authority": "UNESCO World Heritage Centre",
+  "invalid": [
+   {
+    "aliases": [
+     "Sümela Manastırı",
+     "Mardin",
+     "Hasankeyf",
+     "Anıtkabir",
+     "Zeugma",
+     "Perge",
+     "Aspendos",
+     "Kaunos"
+    ],
+    "reason": "Bu yer Dünya Mirası asıl listesinde değil (geçici listede olabilir ya da hiç yok)."
+   },
+   {
+    "aliases": [
+     "Mevlevi Sema Töreni",
+     "Karagöz",
+     "Kırkpınar",
+     "Türk Kahvesi"
+    ],
+    "reason": "Bu somut olmayan kültürel miras listesindedir, bir alan değildir."
+   }
+  ]
+ },
+ {
+  "id": "cizgi_karakter_01",
+  "cat": "kultur",
+  "subject": "ÇİZGİ FİLM KARAKTERİ",
+  "text": "Bir tane ÇİZGİ FİLM KARAKTERİ söyle.",
+  "pool": "cizgi_karakter",
+  "scene": "cizgi_karakter",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Rafadan Tayfa",
+     "Looney Tunes",
+     "Simpsonlar",
+     "Şirinler",
+     "South Park"
+    ],
+    "reason": "Bu bir dizi ya da yapım adıdır; tek bir karakter söylemelisin."
+   },
+   {
+    "aliases": [
+     "Walt Disney",
+     "Matt Groening"
+    ],
+    "reason": "Bu gerçek bir kişidir, çizgi karakter değildir."
+   }
+  ]
+ },
+ {
+  "id": "oyun_karakteri_01",
+  "cat": "kultur",
+  "subject": "VİDEO OYUNU KARAKTERİ",
+  "text": "Bir tane VİDEO OYUNU KARAKTERİ söyle.",
+  "pool": "oyun_karakteri",
+  "scene": "oyun_karakteri",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Minecraft",
+     "GTA",
+     "FIFA",
+     "The Legend of Zelda",
+     "Tomb Raider",
+     "God of War",
+     "Mortal Kombat"
+    ],
+    "reason": "Bu bir oyun adıdır; karakter söylemelisin."
+   },
+   {
+    "aliases": [
+     "Batman",
+     "Miki Fare",
+     "Shrek",
+     "Darth Vader"
+    ],
+    "reason": "Bu karakter video oyununda doğmadı."
+   }
+  ]
+ },
+ {
+  "id": "hp_karakter_01",
+  "cat": "kultur",
+  "subject": "HARRY POTTER KARAKTERİ",
+  "text": "Bir tane HARRY POTTER KARAKTERİ söyle.",
+  "pool": "hp_karakter",
+  "scene": "hp_karakter",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Gandalf",
+     "Frodo",
+     "Merlin",
+     "Percy Jackson",
+     "Aslan"
+    ],
+    "reason": "Bu karakter başka bir fantastik evrene aittir."
+   },
+   {
+    "aliases": [
+     "Daniel Radcliffe",
+     "Emma Watson",
+     "Rupert Grint",
+     "J. K. Rowling"
+    ],
+    "reason": "Bu gerçek bir kişidir (oyuncu ya da yazar)."
+   },
+   {
+    "aliases": [
+     "Hogwarts",
+     "Gryffindor",
+     "Slytherin",
+     "Quidditch",
+     "Dementor"
+    ],
+    "reason": "Bu bir karakter değil; yer, bina, oyun ya da yaratık türüdür."
+   }
+  ]
+ },
+ {
+  "id": "masal_01",
+  "cat": "kultur",
+  "subject": "MASAL",
+  "text": "Bir tane MASAL söyle.",
+  "pool": "masal",
+  "scene": "masal",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Andersen",
+     "Grimm Kardeşler",
+     "La Fontaine",
+     "Perrault"
+    ],
+    "reason": "Bu bir yazar ya da derleyicidir; masalın adını söylemelisin."
+   },
+   {
+    "aliases": [
+     "Küçük Prens",
+     "Heidi",
+     "Harry Potter",
+     "Alice Harikalar Diyarında",
+     "Peter Pan"
+    ],
+    "reason": "Bu bir romandır, masal olarak sayılmıyor."
+   }
+  ]
+ },
+ {
+  "id": "dans_01",
+  "cat": "kultur",
+  "subject": "DANS TÜRÜ",
+  "text": "Bir tane DANS TÜRÜ söyle.",
+  "pool": "dans",
+  "scene": "dans",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Rock",
+     "Pop",
+     "Caz",
+     "Arabesk",
+     "Türkü"
+    ],
+    "reason": "Bu bir müzik türüdür, dans değildir."
+   },
+   {
+    "aliases": [
+     "Pilates",
+     "Yoga",
+     "Jimnastik",
+     "Aerobik"
+    ],
+    "reason": "Bu bir egzersiz ya da spor dalıdır."
+   }
+  ]
+ },
+ {
+  "id": "yabanci_sarkici_01",
+  "cat": "kultur",
+  "subject": "YABANCI ŞARKICI veya GRUP",
+  "text": "Bir tane YABANCI ŞARKICI veya GRUP söyle.",
+  "pool": "yabanci_sarkici",
+  "scene": "yabanci_sarkici",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Tarkan",
+     "Sezen Aksu",
+     "Barış Manço",
+     "Ajda Pekkan",
+     "Duman",
+     "maNga",
+     "Mor ve Ötesi",
+     "Hande Yener"
+    ],
+    "reason": "Bu yerli bir şarkıcı ya da gruptur."
+   },
+   {
+    "aliases": [
+     "Mozart",
+     "Beethoven",
+     "Chopin"
+    ],
+    "reason": "Bu bir bestecidir, şarkıcı ya da grup değildir."
+   }
+  ]
+ },
+ {
+  "id": "yonetmen_01",
+  "cat": "kultur",
+  "subject": "FİLM YÖNETMENİ",
+  "text": "Bir tane FİLM YÖNETMENİ söyle.",
+  "pool": "yonetmen",
+  "scene": "yonetmen",
+  "closed": false,
+  "invalid": [
+   {
+    "aliases": [
+     "Leonardo DiCaprio",
+     "Brad Pitt",
+     "Tom Hanks",
+     "Johnny Depp",
+     "Kemal Sunal",
+     "Şener Şen"
+    ],
+    "reason": "Bu kişi yönetmen olarak değil oyuncu olarak tanınır."
+   },
+   {
+    "aliases": [
+     "Hans Zimmer",
+     "John Williams"
+    ],
+    "reason": "Bu bir film müziği bestecisidir."
+   }
+  ]
+ }
+]
