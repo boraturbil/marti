@@ -1277,12 +1277,12 @@
   }
   function modeIntroOn() {
     return Boolean(global.document && P.paper && P.ui && P.ui.parts && P.ui.parts.question) &&
-      !hasQueryFlag('mock') && !hasQueryFlag('nointro') && getConfig('MODE_INTRO_MS', 3500) > 0;
+      !hasQueryFlag('mock') && !hasQueryFlag('nointro') && getConfig('MODE_INTRO_MS', 2000) > 0;
   }
   function introThenQuestion(extra) {
     if (!modeIntroOn()) { showQuestion(); return; }
     clearModeIntro();
-    var ms = getConfig('MODE_INTRO_MS', 3500), tok = modeIntro.token;
+    var ms = getConfig('MODE_INTRO_MS', 2000), tok = modeIntro.token;
     state.phase = 'intro';
     state.question = null;
     state.locked = false;
