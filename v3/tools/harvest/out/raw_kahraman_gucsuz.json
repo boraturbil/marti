@@ -1,0 +1,547 @@
+{
+ "pool": "kahraman_gucsuz",
+ "mode": "a",
+ "yearKind": "ilk-gorunus",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Batman",
+   "aliases": [],
+   "year": 1939,
+   "approx": false,
+   "src": "Q2695156",
+   "sl": 399
+  },
+  {
+   "label": "Iron Man",
+   "aliases": [
+    "Demir Adam"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q180704",
+   "sl": 398
+  },
+  {
+   "label": "Robin",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q59996",
+   "sl": 397
+  },
+  {
+   "label": "Black Widow",
+   "aliases": [
+    "Kara Dul"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q369197",
+   "sl": 396
+  },
+  {
+   "label": "Hawkeye",
+   "aliases": [
+    "Şahin Gözü"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q19095",
+   "sl": 395
+  },
+  {
+   "label": "Green Arrow",
+   "aliases": [
+    "Yeşil Ok"
+   ],
+   "year": 1941,
+   "approx": false,
+   "src": "Q611993",
+   "sl": 394
+  },
+  {
+   "label": "The Punisher",
+   "aliases": [
+    "Punisher",
+    "İnfazcı"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q729150",
+   "sl": 392
+  },
+  {
+   "label": "Batgirl",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "Q753713",
+   "sl": 391
+  },
+  {
+   "label": "Nightwing",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "m",
+   "sl": 390
+  },
+  {
+   "label": "Batwoman",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "m",
+   "sl": 389
+  },
+  {
+   "label": "Catwoman",
+   "aliases": [
+    "Kedi Kadın"
+   ],
+   "year": 1940,
+   "approx": false,
+   "src": "Q158952",
+   "sl": 388
+  },
+  {
+   "label": "Ant-Man",
+   "aliases": [
+    "Karınca Adam"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q81787",
+   "sl": 387
+  },
+  {
+   "label": "Falcon",
+   "aliases": [
+    "Şahin"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q672591",
+   "sl": 386
+  },
+  {
+   "label": "War Machine",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q616337",
+   "sl": 385
+  },
+  {
+   "label": "Zorro",
+   "aliases": [],
+   "year": 1919,
+   "approx": false,
+   "src": "Q226822",
+   "sl": 384
+  },
+  {
+   "label": "Kick-Ass",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q6404178",
+   "sl": 383
+  },
+  {
+   "label": "Hit-Girl",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q3785909",
+   "sl": 382
+  },
+  {
+   "label": "Rorschach",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q2346769",
+   "sl": 381
+  },
+  {
+   "label": "Nite Owl",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q106520524",
+   "sl": 380
+  },
+  {
+   "label": "Ozymandias",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q2519747",
+   "sl": 379
+  },
+  {
+   "label": "Star-Lord",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q3496918",
+   "sl": 378
+  },
+  {
+   "label": "Nick Fury",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q975100",
+   "sl": 377
+  },
+  {
+   "label": "Huntress",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "m",
+   "sl": 376
+  },
+  {
+   "label": "Red Hood",
+   "aliases": [
+    "Jason Todd"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "m",
+   "sl": 375
+  },
+  {
+   "label": "Question",
+   "aliases": [
+    "The Question"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "Moon Knight",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q1037532",
+   "sl": 373
+  },
+  {
+   "label": "Daredevil",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q327553",
+   "sl": 372
+  },
+  {
+   "label": "Robin Hood",
+   "aliases": [],
+   "year": 1377,
+   "approx": true,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "V",
+   "aliases": [
+    "V for Vendetta"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q103411",
+   "sl": 370
+  },
+  {
+   "label": "Red Kit",
+   "aliases": [
+    "Lucky Luke"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q137475",
+   "sl": 369
+  },
+  {
+   "label": "Zagor",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "Q64362936",
+   "sl": 368
+  },
+  {
+   "label": "Kaptan Swing",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q137314",
+   "sl": 367
+  },
+  {
+   "label": "Teksas",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q137467",
+   "sl": 366
+  },
+  {
+   "label": "Tommiks",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Karaoğlan",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q2409176",
+   "sl": 364
+  },
+  {
+   "label": "Tarkan",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "m",
+   "sl": 363
+  },
+  {
+   "label": "Malkoçoğlu",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q74797989",
+   "sl": 362
+  },
+  {
+   "label": "Kara Murat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "Maskeli Süvari",
+   "aliases": [
+    "Lone Ranger"
+   ],
+   "year": 1933,
+   "approx": false,
+   "src": "Q1588097",
+   "sl": 360
+  },
+  {
+   "label": "Fantom",
+   "aliases": [
+    "Kızılmaske",
+    "The Phantom"
+   ],
+   "year": 1936,
+   "approx": false,
+   "src": "Q947755",
+   "sl": 359
+  },
+  {
+   "label": "Green Hornet",
+   "aliases": [
+    "Yeşil Yaban Arısı"
+   ],
+   "year": 1936,
+   "approx": false,
+   "src": "m",
+   "sl": 358
+  },
+  {
+   "label": "Judge Dredd",
+   "aliases": [
+    "Yargıç Dredd"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "Q1065786",
+   "sl": 357
+  },
+  {
+   "label": "Rocketeer",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "m",
+   "sl": 356
+  },
+  {
+   "label": "Mister Terrific",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "m",
+   "sl": 355
+  },
+  {
+   "label": "Blue Beetle",
+   "aliases": [
+    "Mavi Böcek"
+   ],
+   "year": 1939,
+   "approx": false,
+   "src": "Q885626",
+   "sl": 354
+  },
+  {
+   "label": "Black Canary",
+   "aliases": [],
+   "year": 1947,
+   "approx": false,
+   "src": "Q599124",
+   "sl": 353
+  },
+  {
+   "label": "Kate Bishop",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "Yelena Belova",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Shuri",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "Alfred",
+   "aliases": [
+    "Alfred Pennyworth"
+   ],
+   "year": 1943,
+   "approx": false,
+   "src": "m",
+   "sl": 348
+  },
+  {
+   "label": "Tenten",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "m",
+   "sl": 346
+  },
+  {
+   "label": "James Bond",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q844",
+   "sl": 345
+  },
+  {
+   "label": "Indiana Jones",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q148659",
+   "sl": 344
+  },
+  {
+   "label": "Tarzan",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "Q5965446",
+   "sl": 343
+  },
+  {
+   "label": "Lara Croft",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q223684",
+   "sl": 341
+  },
+  {
+   "label": "Conan",
+   "aliases": [
+    "Barbar Conan"
+   ],
+   "year": 1932,
+   "approx": false,
+   "src": "Q189169",
+   "sl": 339
+  },
+  {
+   "label": "Darkman",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1166264",
+   "sl": 338
+  },
+  {
+   "label": "Elektra",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q913359",
+   "sl": 337
+  },
+  {
+   "label": "Shang-Chi",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q2262357",
+   "sl": 336
+  },
+  {
+   "label": "Iron Heart",
+   "aliases": [
+    "Riri Williams"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 335
+  },
+  {
+   "label": "Wasp",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q648125",
+   "sl": 334
+  },
+  {
+   "label": "Happy Hogan",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "m",
+   "sl": 333
+  }
+ ]
+}

@@ -8,7 +8,7 @@
   license: [],
   cols: ["label","aliases","year","src","sl","f"],
   rows: [
-    ["Louis Vuitton",[],1854,"Q191485",399,8],
+    ["Louis Vuitton",["LV"],1854,"Q191485",399,0],
     ["Chanel",[],1910,"Q218115",398,0],
     ["Hermès",[],1837,"Q843887",397,0],
     ["Gucci",[],1921,"Q178516",396,0],

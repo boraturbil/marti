@@ -1,0 +1,844 @@
+{
+ "pool": "anime_karakteri",
+ "mode": "a",
+ "yearKind": "ilk-gorunus",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Naruto",
+   "aliases": [
+    "Naruto Uzumaki"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q26971382",
+   "sl": 399
+  },
+  {
+   "label": "Sasuke",
+   "aliases": [
+    "Sasuke Uchiha"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1740",
+   "sl": 398
+  },
+  {
+   "label": "Sakura",
+   "aliases": [
+    "Sakura Haruno"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q869966",
+   "sl": 397
+  },
+  {
+   "label": "Kakashi",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Itachi",
+   "aliases": [
+    "Itachi Uchiha"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1043344",
+   "sl": 395
+  },
+  {
+   "label": "Goku",
+   "aliases": [
+    "Son Goku"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q2142",
+   "sl": 394
+  },
+  {
+   "label": "Vegeta",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q180916",
+   "sl": 393
+  },
+  {
+   "label": "Gohan",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q752269",
+   "sl": 392
+  },
+  {
+   "label": "Piccolo",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q151659",
+   "sl": 391
+  },
+  {
+   "label": "Frieza",
+   "aliases": [
+    "Freeza"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q757313",
+   "sl": 390
+  },
+  {
+   "label": "Luffy",
+   "aliases": [
+    "Monkey D. Luffy"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q477948",
+   "sl": 389
+  },
+  {
+   "label": "Zoro",
+   "aliases": [
+    "Roronoa Zoro"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q858432",
+   "sl": 388
+  },
+  {
+   "label": "Nami",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q877964",
+   "sl": 387
+  },
+  {
+   "label": "Sanji",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1061765",
+   "sl": 386
+  },
+  {
+   "label": "Light Yagami",
+   "aliases": [
+    "Kira"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q104243430",
+   "sl": 385
+  },
+  {
+   "label": "L",
+   "aliases": [
+    "L Lawliet"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q52863",
+   "sl": 384
+  },
+  {
+   "label": "Ryuk",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2328583",
+   "sl": 383
+  },
+  {
+   "label": "Eren Yeager",
+   "aliases": [
+    "Eren"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q18206694",
+   "sl": 382
+  },
+  {
+   "label": "Mikasa",
+   "aliases": [
+    "Mikasa Ackerman"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q30311579",
+   "sl": 381
+  },
+  {
+   "label": "Levi",
+   "aliases": [
+    "Levi Ackerman"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q30311583",
+   "sl": 380
+  },
+  {
+   "label": "Armin",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q4793505",
+   "sl": 379
+  },
+  {
+   "label": "Tanjiro",
+   "aliases": [
+    "Tanjiro Kamado"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q85805158",
+   "sl": 378
+  },
+  {
+   "label": "Nezuko",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 377
+  },
+  {
+   "label": "Zenitsu",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 376
+  },
+  {
+   "label": "Gojo",
+   "aliases": [
+    "Satoru Gojo"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q105037411",
+   "sl": 375
+  },
+  {
+   "label": "Itadori",
+   "aliases": [
+    "Yuji Itadori"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q105037387",
+   "sl": 374
+  },
+  {
+   "label": "Sukuna",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q105037685",
+   "sl": 373
+  },
+  {
+   "label": "Megumi",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "Ichigo",
+   "aliases": [
+    "Ichigo Kurosaki"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q17193222",
+   "sl": 371
+  },
+  {
+   "label": "Rukia",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "Edward Elric",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q987751",
+   "sl": 369
+  },
+  {
+   "label": "Saitama",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q62397809",
+   "sl": 368
+  },
+  {
+   "label": "Genos",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 367
+  },
+  {
+   "label": "Gon",
+   "aliases": [
+    "Gon Freecss"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q723105",
+   "sl": 366
+  },
+  {
+   "label": "Killua",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Hisoka",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q2280812",
+   "sl": 364
+  },
+  {
+   "label": "Pikachu",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q11331388",
+   "sl": 363
+  },
+  {
+   "label": "Ash",
+   "aliases": [
+    "Ash Ketchum",
+    "Satoshi"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2613892",
+   "sl": 362
+  },
+  {
+   "label": "Ay Savaşçısı",
+   "aliases": [
+    "Sailor Moon",
+    "Usagi"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q1643098",
+   "sl": 361
+  },
+  {
+   "label": "Heidi",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q715718",
+   "sl": 360
+  },
+  {
+   "label": "Şeker Kız Candy",
+   "aliases": [
+    "Candy"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q699643",
+   "sl": 359
+  },
+  {
+   "label": "Astro Boy",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q673036",
+   "sl": 358
+  },
+  {
+   "label": "Doraemon",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q235311",
+   "sl": 357
+  },
+  {
+   "label": "Conan Edogawa",
+   "aliases": [
+    "Dedektif Conan",
+    "Conan"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q3853685",
+   "sl": 356
+  },
+  {
+   "label": "Tsubasa",
+   "aliases": [
+    "Kaptan Tsubasa"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q647486",
+   "sl": 355
+  },
+  {
+   "label": "Totoro",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q39571",
+   "sl": 354
+  },
+  {
+   "label": "Chihiro",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "m",
+   "sl": 353
+  },
+  {
+   "label": "Howl",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "Ponyo",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q236728",
+   "sl": 351
+  },
+  {
+   "label": "Spike Spiegel",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q2570349",
+   "sl": 350
+  },
+  {
+   "label": "Kenshin",
+   "aliases": [
+    "Himura Kenshin"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "m",
+   "sl": 349
+  },
+  {
+   "label": "Lelouch",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "m",
+   "sl": 348
+  },
+  {
+   "label": "Denji",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q111981867",
+   "sl": 347
+  },
+  {
+   "label": "Makima",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q112130774",
+   "sl": 346
+  },
+  {
+   "label": "Power",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q38274400",
+   "sl": 345
+  },
+  {
+   "label": "Izuku Midoriya",
+   "aliases": [
+    "Deku"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q65037327",
+   "sl": 344
+  },
+  {
+   "label": "Bakugo",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "m",
+   "sl": 343
+  },
+  {
+   "label": "All Might",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q63109256",
+   "sl": 342
+  },
+  {
+   "label": "Shinji",
+   "aliases": [
+    "Shinji Ikari"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1143582",
+   "sl": 341
+  },
+  {
+   "label": "Rei Ayanami",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1140524",
+   "sl": 340
+  },
+  {
+   "label": "Asuka",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q11557679",
+   "sl": 339
+  },
+  {
+   "label": "Guts",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q2305538",
+   "sl": 338
+  },
+  {
+   "label": "Griffith",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q2324009",
+   "sl": 337
+  },
+  {
+   "label": "Motoko Kusanagi",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q6918065",
+   "sl": 336
+  },
+  {
+   "label": "Kaneda",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "m",
+   "sl": 335
+  },
+  {
+   "label": "Hello Kitty",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q191794",
+   "sl": 334
+  },
+  {
+   "label": "Shinchan",
+   "aliases": [
+    "Shin Chan"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "m",
+   "sl": 333
+  },
+  {
+   "label": "Anya",
+   "aliases": [
+    "Anya Forger"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q107404660",
+   "sl": 332
+  },
+  {
+   "label": "Kirito",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 331
+  },
+  {
+   "label": "Asuna",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 330
+  },
+  {
+   "label": "Natsu",
+   "aliases": [
+    "Natsu Dragneel"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2569922",
+   "sl": 329
+  },
+  {
+   "label": "Inuyasha",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q182056",
+   "sl": 328
+  },
+  {
+   "label": "Yugi",
+   "aliases": [
+    "Yugi Muto"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q662389",
+   "sl": 327
+  },
+  {
+   "label": "Hinata Shoyo",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q106126397",
+   "sl": 326
+  },
+  {
+   "label": "Hanamichi Sakuragi",
+   "aliases": [
+    "Sakuragi"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1075517",
+   "sl": 325
+  },
+  {
+   "label": "Jotaro",
+   "aliases": [
+    "Jotaro Kujo"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1058700",
+   "sl": 324
+  },
+  {
+   "label": "Dio",
+   "aliases": [
+    "Dio Brando"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q17660190",
+   "sl": 323
+  },
+  {
+   "label": "Dazai",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 322
+  },
+  {
+   "label": "Kaneki",
+   "aliases": [
+    "Ken Kaneki"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q25451953",
+   "sl": 321
+  },
+  {
+   "label": "Arale",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "m",
+   "sl": 320
+  },
+  {
+   "label": "Lupin III",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q25210849",
+   "sl": 319
+  },
+  {
+   "label": "Mazinger Z",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "m",
+   "sl": 318
+  },
+  {
+   "label": "Voltran",
+   "aliases": [
+    "Voltron"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "m",
+   "sl": 317
+  },
+  {
+   "label": "Arı Maya",
+   "aliases": [
+    "Maya"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q1564651",
+   "sl": 316
+  },
+  {
+   "label": "Frieren",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q98642652",
+   "sl": 315
+  },
+  {
+   "label": "Sung Jin-woo",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 314
+  },
+  {
+   "label": "Thorfinn",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "m",
+   "sl": 313
+  },
+  {
+   "label": "Boruto",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 312
+  },
+  {
+   "label": "Baki",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q1197213",
+   "sl": 311
+  },
+  {
+   "label": "Yusuke Urameshi",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q4388204",
+   "sl": 310
+  },
+  {
+   "label": "Violet Evergarden",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q22101190",
+   "sl": 309
+  },
+  {
+   "label": "Nobara",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q121027163",
+   "sl": 308
+  },
+  {
+   "label": "Pochita",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "m",
+   "sl": 307
+  },
+  {
+   "label": "Marin Kitagawa",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q112136813",
+   "sl": 306
+  },
+  {
+   "label": "Gundam",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q1141551",
+   "sl": 305
+  }
+ ]
+}

@@ -1,0 +1,745 @@
+{
+ "pool": "kurgusal_uzayli",
+ "mode": "a",
+ "yearKind": "ilk-gorunus",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "E.T.",
+   "aliases": [
+    "ET"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q11621",
+   "sl": 399
+  },
+  {
+   "label": "Alien",
+   "aliases": [
+    "Xenomorph",
+    "Yaratık"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q103569",
+   "sl": 398
+  },
+  {
+   "label": "Predator",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q200804",
+   "sl": 397
+  },
+  {
+   "label": "Süpermen",
+   "aliases": [
+    "Superman"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "Q79015",
+   "sl": 396
+  },
+  {
+   "label": "Yoda",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q51730",
+   "sl": 395
+  },
+  {
+   "label": "Grogu",
+   "aliases": [
+    "Baby Yoda"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q77001957",
+   "sl": 394
+  },
+  {
+   "label": "Chewbacca",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q51803",
+   "sl": 393
+  },
+  {
+   "label": "Jabba the Hutt",
+   "aliases": [
+    "Jabba"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q51794",
+   "sl": 392
+  },
+  {
+   "label": "Darth Maul",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q51766",
+   "sl": 391
+  },
+  {
+   "label": "Ewok",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q1409501",
+   "sl": 390
+  },
+  {
+   "label": "Ahsoka Tano",
+   "aliases": [
+    "Ahsoka"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q51755",
+   "sl": 389
+  },
+  {
+   "label": "Jar Jar Binks",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q51793",
+   "sl": 388
+  },
+  {
+   "label": "Mr. Spock",
+   "aliases": [
+    "Spock",
+    "Spak"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q16341",
+   "sl": 387
+  },
+  {
+   "label": "Worf",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q826155",
+   "sl": 386
+  },
+  {
+   "label": "Klingon",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "m",
+   "sl": 385
+  },
+  {
+   "label": "Alf",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q264221",
+   "sl": 384
+  },
+  {
+   "label": "Thanos",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q2276627",
+   "sl": 383
+  },
+  {
+   "label": "Thor",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q717588",
+   "sl": 382
+  },
+  {
+   "label": "Loki",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q1147326",
+   "sl": 381
+  },
+  {
+   "label": "Groot",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q3116935",
+   "sl": 380
+  },
+  {
+   "label": "Gamora",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q2721152",
+   "sl": 379
+  },
+  {
+   "label": "Drax",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Venom",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "m",
+   "sl": 377
+  },
+  {
+   "label": "Silver Surfer",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q95153",
+   "sl": 376
+  },
+  {
+   "label": "Galactus",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "m",
+   "sl": 375
+  },
+  {
+   "label": "Martian Manhunter",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q675179",
+   "sl": 373
+  },
+  {
+   "label": "Supergirl",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q8981293",
+   "sl": 372
+  },
+  {
+   "label": "General Zod",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "Darkseid",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "Starfire",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q427987",
+   "sl": 369
+  },
+  {
+   "label": "Doktor",
+   "aliases": [
+    "Doctor Who"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q34316",
+   "sl": 368
+  },
+  {
+   "label": "Dalek",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q853715",
+   "sl": 367
+  },
+  {
+   "label": "Stiç",
+   "aliases": [
+    "Stitch"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q6548398",
+   "sl": 366
+  },
+  {
+   "label": "Marvin",
+   "aliases": [
+    "Marslı Marvin",
+    "Marvin the Martian"
+   ],
+   "year": 1948,
+   "approx": false,
+   "src": "Q949917",
+   "sl": 365
+  },
+  {
+   "label": "Roger",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q59624283",
+   "sl": 364
+  },
+  {
+   "label": "Kang ve Kodos",
+   "aliases": [
+    "Kang"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1751486",
+   "sl": 363
+  },
+  {
+   "label": "Goku",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q2142",
+   "sl": 362
+  },
+  {
+   "label": "Vegeta",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q180916",
+   "sl": 361
+  },
+  {
+   "label": "Piccolo",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q151659",
+   "sl": 360
+  },
+  {
+   "label": "Frieza",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q757313",
+   "sl": 359
+  },
+  {
+   "label": "Neytiri",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q3875745",
+   "sl": 358
+  },
+  {
+   "label": "Na'vi",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1750329",
+   "sl": 356
+  },
+  {
+   "label": "G'Kar",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q3306847",
+   "sl": 355
+  },
+  {
+   "label": "Paul",
+   "aliases": [
+    "Uzaylı Paul"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1164753",
+   "sl": 354
+  },
+  {
+   "label": "Ben 10 Dört Kol",
+   "aliases": [
+    "Four Arms"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q5793415",
+   "sl": 353
+  },
+  {
+   "label": "Megamind",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q81205",
+   "sl": 352
+  },
+  {
+   "label": "Boov Oh",
+   "aliases": [
+    "Oh"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Mars Saldırıyor Marslıları",
+   "aliases": [
+    "Marslılar"
+   ],
+   "year": 1898,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "Optimus Prime",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q151583",
+   "sl": 349
+  },
+  {
+   "label": "Zoidberg",
+   "aliases": [
+    "Dr. Zoidberg"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1648321",
+   "sl": 347
+  },
+  {
+   "label": "Kirby",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q613241",
+   "sl": 346
+  },
+  {
+   "label": "Clefairy",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "m",
+   "sl": 345
+  },
+  {
+   "label": "Among Us Impostor",
+   "aliases": [
+    "Impostor"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q55215615",
+   "sl": 344
+  },
+  {
+   "label": "Komutan Logar",
+   "aliases": [
+    "Logar"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "m",
+   "sl": 342
+  },
+  {
+   "label": "Pleakley",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q7203759",
+   "sl": 340
+  },
+  {
+   "label": "Jumba",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "m",
+   "sl": 339
+  },
+  {
+   "label": "Invader Zim",
+   "aliases": [
+    "Zim"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q607346",
+   "sl": 338
+  },
+  {
+   "label": "Mork",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q10589146",
+   "sl": 337
+  },
+  {
+   "label": "Mathesar",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "m",
+   "sl": 336
+  },
+  {
+   "label": "Toy Story Üç Gözlü Uzaylılar",
+   "aliases": [
+    "Üç Gözlü Uzaylı",
+    "Little Green Men"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q4277671",
+   "sl": 334
+  },
+  {
+   "label": "Body Snatchers",
+   "aliases": [
+    "Ceset Hırsızları"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "m",
+   "sl": 333
+  },
+  {
+   "label": "Blob",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q224964",
+   "sl": 332
+  },
+  {
+   "label": "The Thing",
+   "aliases": [
+    "Şey"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "m",
+   "sl": 331
+  },
+  {
+   "label": "Tripod",
+   "aliases": [],
+   "year": 1898,
+   "approx": false,
+   "src": "Q2103398",
+   "sl": 330
+  },
+  {
+   "label": "Heptapod",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 329
+  },
+  {
+   "label": "Demogorgon",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q43245462",
+   "sl": 328
+  },
+  {
+   "label": "Prawn",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q18719117",
+   "sl": 327
+  },
+  {
+   "label": "Liara",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q16572370",
+   "sl": 326
+  },
+  {
+   "label": "Garrus",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q5524087",
+   "sl": 325
+  },
+  {
+   "label": "Tali",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q13584579",
+   "sl": 324
+  },
+  {
+   "label": "Covenant Elite",
+   "aliases": [
+    "Arbiter"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2739920",
+   "sl": 323
+  },
+  {
+   "label": "Combine",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "m",
+   "sl": 322
+  },
+  {
+   "label": "Protoss",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 321
+  },
+  {
+   "label": "Zerg",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 320
+  },
+  {
+   "label": "Bumblebee",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q305245",
+   "sl": 318
+  },
+  {
+   "label": "Nebula",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "m",
+   "sl": 317
+  },
+  {
+   "label": "Ego",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q2642342",
+   "sl": 316
+  },
+  {
+   "label": "Ronan",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "m",
+   "sl": 315
+  },
+  {
+   "label": "Captain Marvel",
+   "aliases": [
+    "Mar-Vell"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "Q2937657",
+   "sl": 314
+  },
+  {
+   "label": "Mantis",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "m",
+   "sl": 313
+  },
+  {
+   "label": "Rocket Raccoon",
+   "aliases": [
+    "Rocket"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q638476",
+   "sl": 312
+  },
+  {
+   "label": "Admiral Ackbar",
+   "aliases": [
+    "Ackbar"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q52306",
+   "sl": 309
+  },
+  {
+   "label": "Greedo",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q2738049",
+   "sl": 308
+  },
+  {
+   "label": "Coneheads",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q5159479",
+   "sl": 306
+  },
+  {
+   "label": "3. Türden Yakınlaşmalar Uzaylıları",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "m",
+   "sl": 305
+  }
+ ]
+}

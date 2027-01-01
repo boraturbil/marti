@@ -1,0 +1,538 @@
+{
+ "pool": "soldan_trafik",
+ "mode": "a",
+ "yearKind": "bm-uyelik",
+ "source": "curated+wikidata",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Japonya",
+   "aliases": [
+    "Doğan Güneşin Ülkesi",
+    "Japonya Devleti",
+    "Japan"
+   ],
+   "year": 1956,
+   "approx": false,
+   "src": "Q17",
+   "sl": 419
+  },
+  {
+   "label": "Hindistan",
+   "aliases": [
+    "Bharat Ganarajya",
+    "Bharata",
+    "Bharatvarsh",
+    "Hindistan Cumhuriyeti",
+    "India"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q668",
+   "sl": 404
+  },
+  {
+   "label": "Avustralya",
+   "aliases": [
+    "Australia"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q408",
+   "sl": 400
+  },
+  {
+   "label": "Birleşik Krallık",
+   "aliases": [
+    "İngiltere",
+    "United Kingdom",
+    "Büyük Britanya",
+    "Britanya",
+    "England"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q145",
+   "sl": 396
+  },
+  {
+   "label": "Güney Afrika",
+   "aliases": [
+    "Güney Afrika Cumhuriyeti",
+    "South Africa"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q258",
+   "sl": 368
+  },
+  {
+   "label": "Endonezya",
+   "aliases": [
+    "Indonesia"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q252",
+   "sl": 366
+  },
+  {
+   "label": "Pakistan",
+   "aliases": [],
+   "year": 1947,
+   "approx": false,
+   "src": "Q843",
+   "sl": 357
+  },
+  {
+   "label": "Tayland",
+   "aliases": [
+    "Thailand"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q869",
+   "sl": 356
+  },
+  {
+   "label": "Yeni Zelanda",
+   "aliases": [
+    "New Zealand"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q664",
+   "sl": 352
+  },
+  {
+   "label": "Bangladeş",
+   "aliases": [
+    "Bangladesh"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q902",
+   "sl": 349
+  },
+  {
+   "label": "İrlanda",
+   "aliases": [
+    "İrlanda Cumhuriyeti",
+    "Ireland"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q27",
+   "sl": 343
+  },
+  {
+   "label": "Malezya",
+   "aliases": [
+    "Malezya Federasyonu",
+    "Malaysia"
+   ],
+   "year": 1957,
+   "approx": false,
+   "src": "Q833",
+   "sl": 342
+  },
+  {
+   "label": "Kenya",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q114",
+   "sl": 338
+  },
+  {
+   "label": "Singapur",
+   "aliases": [
+    "Singapore"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q334",
+   "sl": 333
+  },
+  {
+   "label": "Kıbrıs Cumhuriyeti",
+   "aliases": [
+    "Güney Kıbrıs",
+    "Kıbrıs Rum Kesimi",
+    "Cyprus",
+    "Kıbrıs"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q229",
+   "sl": 327
+  },
+  {
+   "label": "Malta",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q233",
+   "sl": 327
+  },
+  {
+   "label": "Nepal",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q837",
+   "sl": 325
+  },
+  {
+   "label": "Tanzanya",
+   "aliases": [
+    "Tanzania"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q924",
+   "sl": 321
+  },
+  {
+   "label": "Zimbabve",
+   "aliases": [
+    "Zimbabi",
+    "Zimbabwe"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q954",
+   "sl": 320
+  },
+  {
+   "label": "Namibya",
+   "aliases": [
+    "Namibia"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1030",
+   "sl": 317
+  },
+  {
+   "label": "Botsvana",
+   "aliases": [
+    "Botswana"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q963",
+   "sl": 315
+  },
+  {
+   "label": "Uganda",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q1036",
+   "sl": 312
+  },
+  {
+   "label": "Sri Lanka",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q854",
+   "sl": 311
+  },
+  {
+   "label": "Zambiya",
+   "aliases": [
+    "Zambia"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q953",
+   "sl": 309
+  },
+  {
+   "label": "Butan",
+   "aliases": [
+    "Bhutan"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q917",
+   "sl": 306
+  },
+  {
+   "label": "Mozambik",
+   "aliases": [
+    "Mozambique"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q1029",
+   "sl": 303
+  },
+  {
+   "label": "Brunei",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q921",
+   "sl": 298
+  },
+  {
+   "label": "Malavi",
+   "aliases": [
+    "Malawi"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q1020",
+   "sl": 298
+  },
+  {
+   "label": "Doğu Timor",
+   "aliases": [
+    "Timor-Leste",
+    "East Timor"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q574",
+   "sl": 292
+  },
+  {
+   "label": "Maldivler",
+   "aliases": [
+    "Maldives"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q826",
+   "sl": 291
+  },
+  {
+   "label": "Papua Yeni Gine",
+   "aliases": [
+    "Papua New Guinea"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q691",
+   "sl": 289
+  },
+  {
+   "label": "Surinam",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q730",
+   "sl": 288
+  },
+  {
+   "label": "Esvatini",
+   "aliases": [
+    "Svaziland",
+    "Swaziland",
+    "Eswatini"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q1050",
+   "sl": 287
+  },
+  {
+   "label": "Guyana",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q734",
+   "sl": 287
+  },
+  {
+   "label": "Mauritius",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q1027",
+   "sl": 285
+  },
+  {
+   "label": "Jamaika",
+   "aliases": [
+    "Jamaica"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q766",
+   "sl": 283
+  },
+  {
+   "label": "Fiji",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q712",
+   "sl": 282
+  },
+  {
+   "label": "Lesotho",
+   "aliases": [
+    "Lesotho Krallığı"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q1013",
+   "sl": 282
+  },
+  {
+   "label": "Bahamalar",
+   "aliases": [
+    "Bahama Adaları",
+    "Bahama Milletler Topluluğu",
+    "Bahamas"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q778",
+   "sl": 281
+  },
+  {
+   "label": "Seyşeller",
+   "aliases": [
+    "Seyşeller Cumhuriyeti",
+    "Seychelles"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q1042",
+   "sl": 278
+  },
+  {
+   "label": "Barbados",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q244",
+   "sl": 277
+  },
+  {
+   "label": "Dominika",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q784",
+   "sl": 268
+  },
+  {
+   "label": "Antigua ve Barbuda",
+   "aliases": [
+    "Antigua",
+    "Antigua and Barbuda"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q781",
+   "sl": 266
+  },
+  {
+   "label": "Nauru",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q697",
+   "sl": 266
+  },
+  {
+   "label": "Samoa",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q683",
+   "sl": 263
+  },
+  {
+   "label": "Tonga",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q678",
+   "sl": 263
+  },
+  {
+   "label": "Tuvalu",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q672",
+   "sl": 255
+  },
+  {
+   "label": "Grenada",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q769",
+   "sl": 253
+  },
+  {
+   "label": "Kiribati",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q710",
+   "sl": 251
+  },
+  {
+   "label": "Trinidad ve Tobago",
+   "aliases": [
+    "Trinidad",
+    "Trinidad and Tobago"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q754",
+   "sl": 251
+  },
+  {
+   "label": "Solomon Adaları",
+   "aliases": [
+    "Solomon Islands"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q685",
+   "sl": 245
+  },
+  {
+   "label": "Saint Kitts ve Nevis",
+   "aliases": [
+    "St. Kitts ve Nevis",
+    "St Kitts and Nevis"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q763",
+   "sl": 239
+  },
+  {
+   "label": "Saint Vincent ve Grenadinler",
+   "aliases": [
+    "St. Vincent ve Grenadinler",
+    "Saint Vincent"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q757",
+   "sl": 238
+  },
+  {
+   "label": "Saint Lucia",
+   "aliases": [
+    "St. Lucia"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q760",
+   "sl": 236
+  }
+ ]
+}

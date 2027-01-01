@@ -946,12 +946,12 @@
         var ali = aliIdx >= 0 ? r[aliIdx] : r[1];
         var flg = fIdx >= 0 ? (r[fIdx] || 0) : 0;
         if (lbl) addKey(lbl);
-        if (!(flg & 8) && Array.isArray(ali)) {
+        if (Array.isArray(ali)) {
           for (var a = 0; a < ali.length; a++) addKey(ali[a]);
         }
       } else if (typeof r === 'object') {
         if (r.label) addKey(r.label);
-        if (!(r.f & 8) && Array.isArray(r.aliases)) {
+        if (Array.isArray(r.aliases)) {
           for (var a2 = 0; a2 < r.aliases.length; a2++) addKey(r.aliases[a2]);
         }
       }

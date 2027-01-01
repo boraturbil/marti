@@ -36,7 +36,7 @@ for (const file of fs.readdirSync(poolDir).filter((f) => f.endsWith('.js')).sort
   const tokenCount = new Map();
   rows.forEach((r, i) => {
     r.keys = [nf(r.label)];
-    if (!(r.f & 8)) r.aliases.forEach((a) => r.keys.push(nf(a)));
+    r.aliases.forEach((a) => r.keys.push(nf(a)));
     new Set(r.keys[0].split(' ')).forEach((t) => tokenCount.set(t, (tokenCount.get(t) || 0) + 1));
     r.keys.forEach((k, ki) => {
       if (!k) return;

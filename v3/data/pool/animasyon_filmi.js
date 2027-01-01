@@ -32,7 +32,7 @@
     ["Sevimli Canavarlar",["Monsters Inc"],2001,"Q187726",88,0],
     ["Ters Yüz",["Inside Out"],2015,"Q6144664",86,0],
     ["Moana",[],2016,"Q18647981",86,0],
-    ["Yukarı Bak",[],2009,"Q174811",85,8],
+    ["Yukarı Bak",["Up"],2009,"Q174811",85,0],
     ["Uyuyan Güzel",[],1959,"Q215617",85,0],
     ["İnanılmaz Aile",["The Incredibles"],2004,"Q213326",84,0],
     ["Karmakarışık",["Rapunzel","Tangled"],2010,"Q188439",83,0],

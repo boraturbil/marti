@@ -12,7 +12,7 @@
     ["Fortnite",[],2017,"Q349375",74,0],
     ["Half-Life",[],1998,"Q279744",72,0],
     ["Team Fortress 2",[],2007,"Q382108",72,0],
-    ["Counter-Strike",[],2000,"Q163628",65,8],
+    ["Counter-Strike",["CS"],2000,"Q163628",65,0],
     ["Half-Life 2",[],2004,"Q193581",62,0],
     ["Counter-Strike: Global Offensive",["CSGO"],2012,"Q842146",60,8],
     ["Call of Duty 4: Modern Warfare",["Modern Warfare"],2007,"Q76255",60,0],

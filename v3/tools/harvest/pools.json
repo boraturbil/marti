@@ -1320,6 +1320,342 @@
       "mode": "a",
       "worker": "M",
       "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 187,
+      "id": "ada_ulkesi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "bm-uyelik"
+    },
+    {
+      "no": 188,
+      "id": "denizsiz_ulke",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "bm-uyelik"
+    },
+    {
+      "no": 189,
+      "id": "krallik",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "bm-uyelik"
+    },
+    {
+      "no": 190,
+      "id": "soldan_trafik",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "bm-uyelik"
+    },
+    {
+      "no": 191,
+      "id": "akdeniz_ulkesi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "bm-uyelik"
+    },
+    {
+      "no": 192,
+      "id": "guney_ulkesi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "bm-uyelik"
+    },
+    {
+      "no": 193,
+      "id": "ab_ulkesi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ab-uyelik"
+    },
+    {
+      "no": 194,
+      "id": "amerika_ulkesi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "bagimsizlik"
+    },
+    {
+      "no": 195,
+      "id": "ayakkabi_markasi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 196,
+      "id": "disney_kotu",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 197,
+      "id": "netflix_dizisi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 198,
+      "id": "astronot",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "dogum"
+    },
+    {
+      "no": 199,
+      "id": "atletizm_bransi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "olimpiyat-ilk"
+    },
+    {
+      "no": 200,
+      "id": "olimpik_spor",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "olimpiyat-ilk"
+    },
+    {
+      "no": 201,
+      "id": "dovus_filmi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 202,
+      "id": "ask_sarkisi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 203,
+      "id": "kulaklik_markasi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 204,
+      "id": "tarihi_kadin",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "dogum"
+    },
+    {
+      "no": 205,
+      "id": "cocuk_kanali",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 206,
+      "id": "online_oyun",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 207,
+      "id": "dunya_havalimani",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "acilis"
+    },
+    {
+      "no": 208,
+      "id": "nobel_odullu",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "nobel"
+    },
+    {
+      "no": 209,
+      "id": "tom_filmi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 210,
+      "id": "amerikan_markasi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 211,
+      "id": "avrupa_markasi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 212,
+      "id": "nintendo_oyunu",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 213,
+      "id": "kadin_oyun_karakteri",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 214,
+      "id": "disney_prensesi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 215,
+      "id": "anime_karakteri",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 216,
+      "id": "kurgusal_ikili",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 217,
+      "id": "kurgusal_aile",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 218,
+      "id": "cizgi_hayvan",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 219,
+      "id": "kurgusal_robot",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 220,
+      "id": "kurgusal_uzayli",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 221,
+      "id": "buyucu_vampir",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 222,
+      "id": "kahraman_ekibi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 223,
+      "id": "uyarlama_oyun",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 224,
+      "id": "noel_filmi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 225,
+      "id": "kurgusal_yer",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 226,
+      "id": "ev_aleti",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "icat-yaklasik"
+    },
+    {
+      "no": 227,
+      "id": "tibbi_icat",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "icat-yaklasik"
+    },
+    {
+      "no": 228,
+      "id": "olcum_aleti",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "icat-yaklasik"
+    },
+    {
+      "no": 229,
+      "id": "baglanti_teknolojisi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "icat-yaklasik"
+    },
+    {
+      "no": 230,
+      "id": "muzik_cihazi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "icat-yaklasik"
+    },
+    {
+      "no": 231,
+      "id": "hava_araci",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-ucus"
+    },
+    {
+      "no": 232,
+      "id": "ofis_malzemesi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "icat-yaklasik"
+    },
+    {
+      "no": 233,
+      "id": "akilli_cihaz",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 234,
+      "id": "kahraman_gucsuz",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
     }
   ]
 }

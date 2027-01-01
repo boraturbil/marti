@@ -1,0 +1,567 @@
+{
+ "pool": "olcum_aleti",
+ "mode": "a",
+ "yearKind": "icat-yaklasik",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Barometre",
+   "aliases": [],
+   "year": 1643,
+   "approx": true,
+   "src": "m",
+   "sl": 398
+  },
+  {
+   "label": "Mikroskop",
+   "aliases": [],
+   "year": 1590,
+   "approx": true,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Termometre",
+   "aliases": [
+    "Ateş Ölçer",
+    "Isı Ölçer"
+   ],
+   "year": 1714,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Saat",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Teleskop",
+   "aliases": [],
+   "year": 1608,
+   "approx": true,
+   "src": "Q4213",
+   "sl": 395
+  },
+  {
+   "label": "Sismograf",
+   "aliases": [
+    "Sismometre"
+   ],
+   "year": 1875,
+   "approx": false,
+   "src": "m",
+   "sl": 394
+  },
+  {
+   "label": "Voltmetre",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 393
+  },
+  {
+   "label": "Ampermetre",
+   "aliases": [],
+   "year": 1884,
+   "approx": false,
+   "src": "m",
+   "sl": 392
+  },
+  {
+   "label": "Multimetre",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "m",
+   "sl": 391
+  },
+  {
+   "label": "Kronometre",
+   "aliases": [],
+   "year": 1761,
+   "approx": false,
+   "src": "m",
+   "sl": 390
+  },
+  {
+   "label": "Sarkaçlı Saat",
+   "aliases": [],
+   "year": 1656,
+   "approx": true,
+   "src": "m",
+   "sl": 389
+  },
+  {
+   "label": "Kol Saati",
+   "aliases": [],
+   "year": 1868,
+   "approx": false,
+   "src": "m",
+   "sl": 388
+  },
+  {
+   "label": "Kuvars Saat",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "m",
+   "sl": 387
+  },
+  {
+   "label": "Atom Saati",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "m",
+   "sl": 386
+  },
+  {
+   "label": "Takometre",
+   "aliases": [],
+   "year": 1817,
+   "approx": false,
+   "src": "m",
+   "sl": 385
+  },
+  {
+   "label": "Hız Göstergesi",
+   "aliases": [
+    "Hızölçer"
+   ],
+   "year": 1888,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Kilometre Sayacı",
+   "aliases": [
+    "Odometre"
+   ],
+   "year": -27,
+   "approx": true,
+   "src": "m",
+   "sl": 383
+  },
+  {
+   "label": "Hidrometre",
+   "aliases": [
+    "Areometre"
+   ],
+   "year": 400,
+   "approx": true,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "Higrometre",
+   "aliases": [
+    "Nemölçer"
+   ],
+   "year": 1783,
+   "approx": false,
+   "src": "m",
+   "sl": 381
+  },
+  {
+   "label": "Anemometre",
+   "aliases": [
+    "Rüzgârölçer"
+   ],
+   "year": 1450,
+   "approx": true,
+   "src": "m",
+   "sl": 380
+  },
+  {
+   "label": "Manometre",
+   "aliases": [],
+   "year": 1661,
+   "approx": true,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Stetoskop",
+   "aliases": [],
+   "year": 1816,
+   "approx": false,
+   "src": "m",
+   "sl": 377
+  },
+  {
+   "label": "Tansiyon Aleti",
+   "aliases": [
+    "Sfigmomanometre"
+   ],
+   "year": 1881,
+   "approx": false,
+   "src": "m",
+   "sl": 376
+  },
+  {
+   "label": "Osiloskop",
+   "aliases": [],
+   "year": 1897,
+   "approx": false,
+   "src": "m",
+   "sl": 375
+  },
+  {
+   "label": "Geiger Sayacı",
+   "aliases": [],
+   "year": 1908,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "Spektroskop",
+   "aliases": [
+    "Spektrometre"
+   ],
+   "year": 1814,
+   "approx": false,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "pH Metre",
+   "aliases": [],
+   "year": 1934,
+   "approx": false,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "Kumpas",
+   "aliases": [],
+   "year": 1631,
+   "approx": true,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "Mikrometre",
+   "aliases": [],
+   "year": 1638,
+   "approx": true,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "Cetvel",
+   "aliases": [],
+   "year": -2650,
+   "approx": true,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "Mezura",
+   "aliases": [
+    "Şerit Metre",
+    "Metre"
+   ],
+   "year": 1829,
+   "approx": false,
+   "src": "m",
+   "sl": 368
+  },
+  {
+   "label": "Terazi",
+   "aliases": [
+    "Tartı"
+   ],
+   "year": -2000,
+   "approx": true,
+   "src": "m",
+   "sl": 367
+  },
+  {
+   "label": "Yaylı Terazi",
+   "aliases": [
+    "Dinamometre"
+   ],
+   "year": 1770,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Kantar",
+   "aliases": [],
+   "year": -200,
+   "approx": true,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Dijital Tartı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "Pusula",
+   "aliases": [],
+   "year": -200,
+   "approx": true,
+   "src": "m",
+   "sl": 363
+  },
+  {
+   "label": "Sekstant",
+   "aliases": [],
+   "year": 1731,
+   "approx": false,
+   "src": "m",
+   "sl": 362
+  },
+  {
+   "label": "Usturlap",
+   "aliases": [],
+   "year": -150,
+   "approx": true,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "Güneş Saati",
+   "aliases": [],
+   "year": -1500,
+   "approx": true,
+   "src": "m",
+   "sl": 360
+  },
+  {
+   "label": "Kum Saati",
+   "aliases": [],
+   "year": 1338,
+   "approx": true,
+   "src": "m",
+   "sl": 359
+  },
+  {
+   "label": "Su Saati",
+   "aliases": [],
+   "year": -1400,
+   "approx": true,
+   "src": "m",
+   "sl": 358
+  },
+  {
+   "label": "Galvanometre",
+   "aliases": [],
+   "year": 1820,
+   "approx": false,
+   "src": "m",
+   "sl": 357
+  },
+  {
+   "label": "Su Terazisi",
+   "aliases": [],
+   "year": 1661,
+   "approx": true,
+   "src": "m",
+   "sl": 355
+  },
+  {
+   "label": "Lazer Metre",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "m",
+   "sl": 354
+  },
+  {
+   "label": "Radar",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "m",
+   "sl": 353
+  },
+  {
+   "label": "Sonar",
+   "aliases": [],
+   "year": 1915,
+   "approx": false,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "GPS",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q3095270",
+   "sl": 351
+  },
+  {
+   "label": "Kalorimetre",
+   "aliases": [],
+   "year": 1782,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "Desibelmetre",
+   "aliases": [
+    "Ses Ölçer"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 348
+  },
+  {
+   "label": "Şeker Ölçüm Cihazı",
+   "aliases": [
+    "Glukometre"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "m",
+   "sl": 347
+  },
+  {
+   "label": "Nabız Ölçer",
+   "aliases": [
+    "Pulse Oksimetre"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "m",
+   "sl": 346
+  },
+  {
+   "label": "EKG Cihazı",
+   "aliases": [
+    "EKG"
+   ],
+   "year": 1901,
+   "approx": false,
+   "src": "m",
+   "sl": 345
+  },
+  {
+   "label": "Periskop",
+   "aliases": [],
+   "year": 1854,
+   "approx": false,
+   "src": "m",
+   "sl": 344
+  },
+  {
+   "label": "Jiroskop",
+   "aliases": [],
+   "year": 1852,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Radyometre",
+   "aliases": [],
+   "year": 1873,
+   "approx": false,
+   "src": "m",
+   "sl": 339
+  },
+  {
+   "label": "Taksimetre",
+   "aliases": [],
+   "year": 1891,
+   "approx": false,
+   "src": "m",
+   "sl": 338
+  },
+  {
+   "label": "Parkmetre",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "m",
+   "sl": 337
+  },
+  {
+   "label": "Radar Tabancası",
+   "aliases": [
+    "Hız Radarı"
+   ],
+   "year": 1949,
+   "approx": false,
+   "src": "m",
+   "sl": 336
+  },
+  {
+   "label": "Alkolmetre",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "m",
+   "sl": 335
+  },
+  {
+   "label": "Metronom",
+   "aliases": [],
+   "year": 1815,
+   "approx": false,
+   "src": "m",
+   "sl": 334
+  },
+  {
+   "label": "Elektrik Sayacı",
+   "aliases": [],
+   "year": 1888,
+   "approx": false,
+   "src": "m",
+   "sl": 333
+  },
+  {
+   "label": "İletki",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 332
+  },
+  {
+   "label": "Teodolit",
+   "aliases": [],
+   "year": 1571,
+   "approx": true,
+   "src": "m",
+   "sl": 331
+  },
+  {
+   "label": "Yağmur Ölçer",
+   "aliases": [
+    "Plüviyometre"
+   ],
+   "year": 1441,
+   "approx": true,
+   "src": "m",
+   "sl": 330
+  },
+  {
+   "label": "Endoskop",
+   "aliases": [],
+   "year": 1853,
+   "approx": false,
+   "src": "m",
+   "sl": 329
+  }
+ ]
+}

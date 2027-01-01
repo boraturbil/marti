@@ -295,7 +295,7 @@ function mergePool(poolId, raw, contract, manual) {
   const aliasReviews = [];
   for (const row of afterDrop) {
     const approvedSet = approvedByRow.get(row) || null;
-    const { accepted, suspicious } = filterAliases(row.label, row.aliases, otherLabelsSet, { approvedSet });
+    const { accepted, suspicious } = filterAliases(row.label, row.aliases, otherLabelsSet, { approvedSet, onay: !!(raw && raw.onay) });
     row.aliases = accepted;
     if (suspicious.length > 0) {
       row.f |= 8;

@@ -1,0 +1,860 @@
+{
+ "pool": "cizgi_hayvan",
+ "mode": "a",
+ "yearKind": "ilk-gorunus",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Mickey Mouse",
+   "aliases": [
+    "Miki Fare",
+    "Miki"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "Q11934",
+   "sl": 399
+  },
+  {
+   "label": "Minnie Mouse",
+   "aliases": [],
+   "year": 1928,
+   "approx": false,
+   "src": "Q11936",
+   "sl": 398
+  },
+  {
+   "label": "Jerry",
+   "aliases": [
+    "Fare Jerry"
+   ],
+   "year": 1940,
+   "approx": false,
+   "src": "Q4028",
+   "sl": 397
+  },
+  {
+   "label": "Speedy Gonzales",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q912984",
+   "sl": 396
+  },
+  {
+   "label": "Remy",
+   "aliases": [
+    "Ratatouille"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q170035",
+   "sl": 395
+  },
+  {
+   "label": "Stuart Little",
+   "aliases": [],
+   "year": 1945,
+   "approx": false,
+   "src": "Q5241443",
+   "sl": 394
+  },
+  {
+   "label": "Ustam Splinter",
+   "aliases": [
+    "Splinter"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q2082114",
+   "sl": 393
+  },
+  {
+   "label": "Brain",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q4955722",
+   "sl": 392
+  },
+  {
+   "label": "Geronimo Stilton",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q554514",
+   "sl": 391
+  },
+  {
+   "label": "Topo Gigio",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q2032573",
+   "sl": 390
+  },
+  {
+   "label": "Gus Gus",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "m",
+   "sl": 389
+  },
+  {
+   "label": "Mighty Mouse",
+   "aliases": [],
+   "year": 1942,
+   "approx": false,
+   "src": "Q49677",
+   "sl": 388
+  },
+  {
+   "label": "Despereaux",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "m",
+   "sl": 387
+  },
+  {
+   "label": "Tom",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q1839152",
+   "sl": 386
+  },
+  {
+   "label": "Garfield",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q72533",
+   "sl": 385
+  },
+  {
+   "label": "Sylvester",
+   "aliases": [
+    "Silvester"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Pembe Panter",
+   "aliases": [
+    "Pink Panter",
+    "Pink Panther"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q1131556",
+   "sl": 383
+  },
+  {
+   "label": "Felix",
+   "aliases": [],
+   "year": 1919,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "Azman",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "m",
+   "sl": 381
+  },
+  {
+   "label": "Hello Kitty",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q191794",
+   "sl": 380
+  },
+  {
+   "label": "Simba",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1649583",
+   "sl": 379
+  },
+  {
+   "label": "Bugs Bunny",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q183102",
+   "sl": 378
+  },
+  {
+   "label": "Lola Bunny",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1575844",
+   "sl": 377
+  },
+  {
+   "label": "Peter Rabbit",
+   "aliases": [
+    "Tavşan Peter"
+   ],
+   "year": 1902,
+   "approx": false,
+   "src": "Q1261586",
+   "sl": 376
+  },
+  {
+   "label": "Judy Hopps",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q23042987",
+   "sl": 375
+  },
+  {
+   "label": "Miffy",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "Roger Rabbit",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q2265878",
+   "sl": 373
+  },
+  {
+   "label": "Beyaz Tavşan",
+   "aliases": [],
+   "year": 1865,
+   "approx": false,
+   "src": "Q178776",
+   "sl": 372
+  },
+  {
+   "label": "Winnie the Pooh",
+   "aliases": [
+    "Ayı Winnie",
+    "Vini"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q3766392",
+   "sl": 371
+  },
+  {
+   "label": "Ayı Yogi",
+   "aliases": [
+    "Yogi"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q949916",
+   "sl": 370
+  },
+  {
+   "label": "Bo-bo",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "Ayı Paddington",
+   "aliases": [
+    "Paddington"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "m",
+   "sl": 368
+  },
+  {
+   "label": "Baloo",
+   "aliases": [],
+   "year": 1894,
+   "approx": false,
+   "src": "Q2245378",
+   "sl": 367
+  },
+  {
+   "label": "Koca Ayı",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Maşa'nın Ayısı",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Po",
+   "aliases": [
+    "Kung Fu Panda"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q4596628",
+   "sl": 364
+  },
+  {
+   "label": "Ted",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q641760",
+   "sl": 363
+  },
+  {
+   "label": "Nick Wilde",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24136041",
+   "sl": 362
+  },
+  {
+   "label": "Robin Hood (Tilki)",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q3437147",
+   "sl": 361
+  },
+  {
+   "label": "Swiper",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q17429612",
+   "sl": 360
+  },
+  {
+   "label": "Scooby-Doo",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q205683",
+   "sl": 359
+  },
+  {
+   "label": "Snoopy",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q7115636",
+   "sl": 358
+  },
+  {
+   "label": "Goofy",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "Q111135",
+   "sl": 357
+  },
+  {
+   "label": "Pluto",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q339",
+   "sl": 356
+  },
+  {
+   "label": "Droopy",
+   "aliases": [],
+   "year": 1943,
+   "approx": false,
+   "src": "Q1260264",
+   "sl": 355
+  },
+  {
+   "label": "Gromit",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q53848177",
+   "sl": 353
+  },
+  {
+   "label": "Rintintin",
+   "aliases": [
+    "Rantanplan"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Milu",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "Düldül",
+   "aliases": [
+    "Jolly Jumper"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "m",
+   "sl": 349
+  },
+  {
+   "label": "Donald Duck",
+   "aliases": [
+    "Donald"
+   ],
+   "year": 1934,
+   "approx": false,
+   "src": "Q6550",
+   "sl": 348
+  },
+  {
+   "label": "Daffy Duck",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "Q319918",
+   "sl": 347
+  },
+  {
+   "label": "Varyemez Amca",
+   "aliases": [
+    "Scrooge McDuck"
+   ],
+   "year": 1947,
+   "approx": false,
+   "src": "Q11937",
+   "sl": 346
+  },
+  {
+   "label": "Tweety",
+   "aliases": [],
+   "year": 1942,
+   "approx": false,
+   "src": "Q623553",
+   "sl": 345
+  },
+  {
+   "label": "Road Runner",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q2904286",
+   "sl": 344
+  },
+  {
+   "label": "Coyote",
+   "aliases": [
+    "Wile E. Coyote"
+   ],
+   "year": 1949,
+   "approx": false,
+   "src": "Q598503",
+   "sl": 343
+  },
+  {
+   "label": "Woody Woodpecker",
+   "aliases": [
+    "Ağaçkakan Woody"
+   ],
+   "year": 1940,
+   "approx": false,
+   "src": "Q741321",
+   "sl": 342
+  },
+  {
+   "label": "Kral Şakir",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Necati",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 339
+  },
+  {
+   "label": "Pumbaa",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q2469812",
+   "sl": 336
+  },
+  {
+   "label": "Timon",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q2691406",
+   "sl": 335
+  },
+  {
+   "label": "Porky Pig",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "Q937186",
+   "sl": 334
+  },
+  {
+   "label": "Piglet",
+   "aliases": [],
+   "year": 1926,
+   "approx": false,
+   "src": "Q836719",
+   "sl": 333
+  },
+  {
+   "label": "Eeyore",
+   "aliases": [],
+   "year": 1926,
+   "approx": false,
+   "src": "m",
+   "sl": 332
+  },
+  {
+   "label": "Tigger",
+   "aliases": [],
+   "year": 1928,
+   "approx": false,
+   "src": "Q4446039",
+   "sl": 331
+  },
+  {
+   "label": "Peppa Pig",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q938985",
+   "sl": 330
+  },
+  {
+   "label": "Bambi",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q742753",
+   "sl": 329
+  },
+  {
+   "label": "Dumbo",
+   "aliases": [],
+   "year": 1941,
+   "approx": false,
+   "src": "m",
+   "sl": 328
+  },
+  {
+   "label": "Nemo",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q132863",
+   "sl": 327
+  },
+  {
+   "label": "Dory",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q20823008",
+   "sl": 326
+  },
+  {
+   "label": "Sid",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q3483071",
+   "sl": 325
+  },
+  {
+   "label": "Manny",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q3844472",
+   "sl": 324
+  },
+  {
+   "label": "Scrat",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1088515",
+   "sl": 323
+  },
+  {
+   "label": "Alex",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q3306076",
+   "sl": 322
+  },
+  {
+   "label": "Marty",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q3292582",
+   "sl": 321
+  },
+  {
+   "label": "Melman",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q63199377",
+   "sl": 320
+  },
+  {
+   "label": "Gloria",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2365889",
+   "sl": 319
+  },
+  {
+   "label": "Kral Julien",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q19268529",
+   "sl": 318
+  },
+  {
+   "label": "Eşek",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q748427",
+   "sl": 317
+  },
+  {
+   "label": "Çizmeli Kedi",
+   "aliases": [],
+   "year": 1697,
+   "approx": false,
+   "src": "m",
+   "sl": 316
+  },
+  {
+   "label": "Cırcır Böceği Jiminy",
+   "aliases": [
+    "Jiminy Cricket"
+   ],
+   "year": 1940,
+   "approx": false,
+   "src": "Q1028714",
+   "sl": 315
+  },
+  {
+   "label": "Bullwinkle",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q3646886",
+   "sl": 314
+  },
+  {
+   "label": "Arı Maya",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "Q109832680",
+   "sl": 313
+  },
+  {
+   "label": "Clifford",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "m",
+   "sl": 312
+  },
+  {
+   "label": "Bluey",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q39071378",
+   "sl": 311
+  },
+  {
+   "label": "Bingo",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q113647637",
+   "sl": 310
+  },
+  {
+   "label": "Rafiki",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q326075",
+   "sl": 309
+  },
+  {
+   "label": "Pikachu",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q11331388",
+   "sl": 308
+  },
+  {
+   "label": "Kirpi Sonic",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "m",
+   "sl": 307
+  },
+  {
+   "label": "Arthur",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "m",
+   "sl": 306
+  },
+  {
+   "label": "BoJack Horseman",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17733404",
+   "sl": 305
+  },
+  {
+   "label": "Perry",
+   "aliases": [
+    "Ornitorenk Perry"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q7169803",
+   "sl": 304
+  },
+  {
+   "label": "Courage",
+   "aliases": [
+    "Korkak Köpek Courage"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1093424",
+   "sl": 303
+  },
+  {
+   "label": "Brian Griffin",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q908841",
+   "sl": 302
+  },
+  {
+   "label": "Gary",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1494799",
+   "sl": 300
+  },
+  {
+   "label": "Uyuşuk",
+   "aliases": [
+    "Flash"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q15711398",
+   "sl": 299
+  },
+  {
+   "label": "Sincap Alvin",
+   "aliases": [
+    "Alvin"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "m",
+   "sl": 298
+  },
+  {
+   "label": "Chip",
+   "aliases": [],
+   "year": 1943,
+   "approx": false,
+   "src": "m",
+   "sl": 297
+  },
+  {
+   "label": "Dale",
+   "aliases": [],
+   "year": 1943,
+   "approx": false,
+   "src": "m",
+   "sl": 296
+  },
+  {
+   "label": "Chase",
+   "aliases": [
+    "Paw Patrol"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q15106029",
+   "sl": 294
+  },
+  {
+   "label": "Kötü Kedi Şerafettin",
+   "aliases": [
+    "Şerafettin"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "m",
+   "sl": 293
+  }
+ ]
+}

@@ -431,8 +431,8 @@
         if (baseKey && baseKey !== lblKey) { headPending.push([baseKey, i]); queueHeads(baseKey, i); }
       }
 
-      // f & 8 = alias incelemede (oyunda kullanılmaz)
-      if (!(r.f & 8)) {
+      // f & 8 = satırın bir takma adı elendi; kalanlar temizdir ve kullanılır (şüpheliyi 50_merge atar, check.js denetler)
+      {
         for (var a = 0; a < r.aliases.length; a++) {
           var aKey = normFold(r.aliases[a]);
           if (!aKey) continue;
@@ -472,7 +472,7 @@
       var fr = rows[fw];
       if (!fr || !fr.label) continue;
       var fkeys = [fr._normLabel];
-      if (!(fr.f & 8)) for (var fa = 0; fa < fr.aliases.length; fa++) fkeys.push(normFold(fr.aliases[fa]));
+      for (var fa = 0; fa < fr.aliases.length; fa++) fkeys.push(normFold(fr.aliases[fa]));
       for (var fk = 0; fk < fkeys.length; fk++) {
         var fparts = (fkeys[fk] || '').split(' ');
         if (fparts.length < 2 || fparts[0].length < 3 || !/[a-z]{3,}/.test(fparts[0])) continue;

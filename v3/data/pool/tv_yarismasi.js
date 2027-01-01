@@ -25,7 +25,7 @@
     ["Rising Star Türkiye",["Rising Star"],2014,"m",5,3],
     ["The Voice",[],2010,"m",5,3],
     ["Yetenek Sizsiniz Türkiye",["Yetenek Sizsiniz"],2009,"Q6095898",4,0],
-    ["Kim Milyoner Olmak İster?",["Milyoner"],2000,"Q16958801",3,8],
+    ["Kim Milyoner Olmak İster?",["Milyoner","Kim 500 Milyar İster","Kim 500 Bin İster"],2000,"Q16958801",3,0],
     ["MasterChef Türkiye",["Masterchef"],2011,"tr:MasterChef Türkiye",3,0],
     ["Çarkıfelek",["Çarkı Felek","Wheel of Fortune"],1975,"m",3,2],
     ["Kelime Oyunu",[],2009,"tr:Kelime Oyunu",3,0],

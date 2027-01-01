@@ -1,0 +1,604 @@
+{
+ "pool": "kurgusal_ikili",
+ "mode": "a",
+ "yearKind": "ilk-gorunus",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Tom ve Jerry",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q131144",
+   "sl": 399
+  },
+  {
+   "label": "Sherlock Holmes ve Watson",
+   "aliases": [
+    "Sherlock ve Watson"
+   ],
+   "year": 1887,
+   "approx": false,
+   "src": "m",
+   "sl": 398
+  },
+  {
+   "label": "Batman ve Robin",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "m",
+   "sl": 397
+  },
+  {
+   "label": "Asteriks ve Oburiks",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Laurel ve Hardy",
+   "aliases": [
+    "Lorel ve Hardi",
+    "Lorel Hardi"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "Q33497",
+   "sl": 395
+  },
+  {
+   "label": "Romeo ve Juliet",
+   "aliases": [
+    "Romeo ile Juliet"
+   ],
+   "year": 1597,
+   "approx": false,
+   "src": "Q83186",
+   "sl": 394
+  },
+  {
+   "label": "Don Kişot ve Sanço Panza",
+   "aliases": [
+    "Don Kişot"
+   ],
+   "year": 1605,
+   "approx": false,
+   "src": "Q480",
+   "sl": 393
+  },
+  {
+   "label": "Hacivat ve Karagöz",
+   "aliases": [
+    "Karagöz ve Hacivat"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 392
+  },
+  {
+   "label": "Edi ile Büdü",
+   "aliases": [
+    "Bert ve Ernie"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "m",
+   "sl": 391
+  },
+  {
+   "label": "Timon ve Pumbaa",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "m",
+   "sl": 390
+  },
+  {
+   "label": "Mario ve Luigi",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "m",
+   "sl": 389
+  },
+  {
+   "label": "Şeker Kız Candy ve Anthony",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "m",
+   "sl": 388
+  },
+  {
+   "label": "Rick ve Morty",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q15659308",
+   "sl": 387
+  },
+  {
+   "label": "Bonnie ve Clyde",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q181776",
+   "sl": 386
+  },
+  {
+   "label": "Thelma ve Louise",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q658041",
+   "sl": 385
+  },
+  {
+   "label": "Shrek ve Eşek",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Woody ve Buzz",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "m",
+   "sl": 383
+  },
+  {
+   "label": "Sünger Bob ve Patrick",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "Scooby ve Shaggy",
+   "aliases": [
+    "Shaggy ve Scooby"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "m",
+   "sl": 381
+  },
+  {
+   "label": "Frodo ve Sam",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "m",
+   "sl": 380
+  },
+  {
+   "label": "Harry ve Ron",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "m",
+   "sl": 379
+  },
+  {
+   "label": "R2-D2 ve C-3PO",
+   "aliases": [
+    "C3PO ve R2D2"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Han Solo ve Chewbacca",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "m",
+   "sl": 377
+  },
+  {
+   "label": "Mickey ve Minnie",
+   "aliases": [],
+   "year": 1928,
+   "approx": false,
+   "src": "m",
+   "sl": 376
+  },
+  {
+   "label": "Jekyll ve Hyde",
+   "aliases": [
+    "Dr. Jekyll ve Mr. Hyde"
+   ],
+   "year": 1886,
+   "approx": false,
+   "src": "Q3784954",
+   "sl": 375
+  },
+  {
+   "label": "Hansel ve Gretel",
+   "aliases": [],
+   "year": 1812,
+   "approx": false,
+   "src": "Q11829",
+   "sl": 374
+  },
+  {
+   "label": "Lilo ve Stiç",
+   "aliases": [
+    "Lilo ve Stitch"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q36092",
+   "sl": 373
+  },
+  {
+   "label": "Mulder ve Scully",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "Holmes ve Moriarty",
+   "aliases": [],
+   "year": 1893,
+   "approx": false,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "Chip ve Dale",
+   "aliases": [],
+   "year": 1943,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "Nemo ve Dory",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "Elsa ve Anna",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "m",
+   "sl": 368
+  },
+  {
+   "label": "Elsa ve Olaf",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "m",
+   "sl": 367
+  },
+  {
+   "label": "Tenten ve Milu",
+   "aliases": [
+    "Tenten ve Kaptan Haddock"
+   ],
+   "year": 1929,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Red Kit ve Düldül",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Leyla ile Mecnun",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "Ferhat ile Şirin",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 363
+  },
+  {
+   "label": "Kerem ile Aslı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 362
+  },
+  {
+   "label": "Yusuf ile Züleyha",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "Bihter ve Behlül",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 359
+  },
+  {
+   "label": "Polat ve Memati",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "m",
+   "sl": 358
+  },
+  {
+   "label": "Ezel ve Eyşan",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 357
+  },
+  {
+   "label": "Pinky ve Brain",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "m",
+   "sl": 356
+  },
+  {
+   "label": "Beavis ve Butt-Head",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q511726",
+   "sl": 355
+  },
+  {
+   "label": "Phineas ve Ferb",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q217679",
+   "sl": 354
+  },
+  {
+   "label": "Batman ve Joker",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "m",
+   "sl": 353
+  },
+  {
+   "label": "Joker ve Harley Quinn",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "Walter ve Jesse",
+   "aliases": [
+    "Walter White ve Jesse Pinkman"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Jon Snow ve Daenerys",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "Jack ve Rose",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "m",
+   "sl": 349
+  },
+  {
+   "label": "Edward ve Bella",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "m",
+   "sl": 348
+  },
+  {
+   "label": "Peter Pan ve Tinker Bell",
+   "aliases": [],
+   "year": 1904,
+   "approx": false,
+   "src": "m",
+   "sl": 347
+  },
+  {
+   "label": "Güzel ve Çirkin",
+   "aliases": [],
+   "year": 1740,
+   "approx": false,
+   "src": "m",
+   "sl": 346
+  },
+  {
+   "label": "Pamuk Prenses ve Prens",
+   "aliases": [],
+   "year": 1812,
+   "approx": false,
+   "src": "m",
+   "sl": 345
+  },
+  {
+   "label": "Vini ve Piglet",
+   "aliases": [
+    "Winnie ve Piglet"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "m",
+   "sl": 344
+  },
+  {
+   "label": "Jay ve Sessiz Bob",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "m",
+   "sl": 343
+  },
+  {
+   "label": "Wallace ve Gromit",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "m",
+   "sl": 342
+  },
+  {
+   "label": "Joel ve Ellie",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Ash ve Pikachu",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "m",
+   "sl": 340
+  },
+  {
+   "label": "Naruto ve Sasuke",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "m",
+   "sl": 339
+  },
+  {
+   "label": "Gargamel ve Azman",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "m",
+   "sl": 338
+  },
+  {
+   "label": "Starsky ve Hutch",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q196226",
+   "sl": 336
+  },
+  {
+   "label": "Riggs ve Murtaugh",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "m",
+   "sl": 335
+  },
+  {
+   "label": "Deadpool ve Wolverine",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "m",
+   "sl": 334
+  },
+  {
+   "label": "Sid ve Manny",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "m",
+   "sl": 331
+  },
+  {
+   "label": "Garfield ve Odie",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "m",
+   "sl": 330
+  },
+  {
+   "label": "Calvin ve Hobbes",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q211035",
+   "sl": 329
+  },
+  {
+   "label": "Zagor ve Çiko",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "m",
+   "sl": 327
+  },
+  {
+   "label": "Gru ve Minyonlar",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 325
+  },
+  {
+   "label": "Judy ve Nick",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 324
+  },
+  {
+   "label": "Ralph ve Vanellope",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 323
+  }
+ ]
+}

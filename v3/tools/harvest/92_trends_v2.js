@@ -221,9 +221,13 @@ async function fetchBatch(keywords, geo) {
   }, +process.env.TRENDS_PAUSE || 3200);
 }
 
+// oyuna henüz girmemiş, ölçüm bekleyen konular (rev/new200/bekleyen)
+const BEKLEYEN = path.join(ROOT, 'rev/new200/bekleyen') + path.sep;
+const poolFile = id => { const a = path.join(ROOT, 'data/pool', id + '.js'); return fs.existsSync(a) ? a : BEKLEYEN + 'pool/' + id + '.js'; };
 function loadQuestions() {
   const qs = [];
   for (const f of ['data/q_demo.js', 'data/q_demo2.js', 'data/q_new100.js']) qs.push(...loadGlobal(path.join(ROOT, f)).PUSULLA_QUESTIONS);
+  if (fs.existsSync(BEKLEYEN + 'q_bekleyen.js')) qs.push(...loadGlobal(BEKLEYEN + 'q_bekleyen.js').PUSULLA_QUESTIONS);
   return qs;
 }
 const BILINIR = JSON.parse(fs.readFileSync(path.join(__dirname, 'bilinirlik.json'), 'utf8')); // elle bilinirlik sirasi olan havuzlar: once onlar
@@ -289,6 +293,12 @@ const GHINT = {
   turk_universitesi: /university|college|institute|school/i, milli_park_tr: /park|nature|mountain|lake|reserve|forest|valley|canyon|site|peninsula/i,
   turk_kebabi: /dish|food|kebab|cuisine|meat/i,
 };
+const HAYVAN_H = /animal|species|mammal|bird|fish|insect|reptile|amphibian|breed|organism|genus|family|order|whale|snake|primate|cat|dog/i, SPOR_H = /sport|game|activity/i, MEYVE_H = /fruit|berry|nut|plant|food/i, ULKE_H = /country|nation|state|kingdom|republic|island/i;
+['surungen', 'kedigil', 'kopekgil', 'balina_penguen', 'primat', 'siyah_beyaz_hayvan', 'col_hayvani'].forEach(p => { GHINT[p] = HAYVAN_H; });
+['kis_sporu', 'topla_spor', 'raket_sporu', 'su_sporu'].forEach(p => { GHINT[p] = SPOR_H; });
+['tropik_meyve', 'cekirdekli_meyve'].forEach(p => { GHINT[p] = MEYVE_H; });
+['ada_ulkesi', 'denizsiz_ulke', 'krallik', 'soldan_trafik', 'akdeniz_ulkesi', 'guney_ulkesi', 'ab_ulkesi', 'amerika_ulkesi'].forEach(p => { GHINT[p] = ULKE_H; });
+GHINT.uflemeli_calgi = /instrument/i;
 function scopeOf(q) {
   const s = SCOPE[q.id];
   if (GEO_OVERRIDE[q.id]) return GEO_OVERRIDE[q.id];
@@ -411,7 +421,7 @@ async function main() {
   const qs = loadQuestions().filter(q => !SKIP.has(q.id) && (!ONLY || ONLY.has(q.id)));
   let blocked = null;
   for (const q of qs) {
-    const pool = loadGlobal(path.join(ROOT, 'data/pool', q.pool + '.js')).PUSULLA_POOLS[q.pool];
+    const pool = loadGlobal(poolFile(q.pool)).PUSULLA_POOLS[q.pool];
     const sp = scopesOf(q);
     try {
       const runs = {};

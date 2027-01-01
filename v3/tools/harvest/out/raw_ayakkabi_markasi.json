@@ -1,0 +1,765 @@
+{
+ "pool": "ayakkabi_markasi",
+ "mode": "a",
+ "yearKind": "kurulus",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Nike",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q483915",
+   "sl": 399
+  },
+  {
+   "label": "Adidas",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q3895",
+   "sl": 398
+  },
+  {
+   "label": "Puma",
+   "aliases": [],
+   "year": 1948,
+   "approx": false,
+   "src": "Q157064",
+   "sl": 397
+  },
+  {
+   "label": "Converse",
+   "aliases": [],
+   "year": 1908,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Vans",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q1135366",
+   "sl": 395
+  },
+  {
+   "label": "New Balance",
+   "aliases": [
+    "NB"
+   ],
+   "year": 1906,
+   "approx": false,
+   "src": "Q742988",
+   "sl": 394
+  },
+  {
+   "label": "Skechers",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q2945643",
+   "sl": 393
+  },
+  {
+   "label": "Reebok",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q466183",
+   "sl": 392
+  },
+  {
+   "label": "Under Armour",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q2031485",
+   "sl": 391
+  },
+  {
+   "label": "Asics",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q327247",
+   "sl": 390
+  },
+  {
+   "label": "Fila",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "Q482539",
+   "sl": 389
+  },
+  {
+   "label": "Kappa",
+   "aliases": [],
+   "year": 1916,
+   "approx": false,
+   "src": "m",
+   "sl": 388
+  },
+  {
+   "label": "Lotto",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q850307",
+   "sl": 387
+  },
+  {
+   "label": "Hummel",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q532310",
+   "sl": 386
+  },
+  {
+   "label": "Kinetix",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 385
+  },
+  {
+   "label": "Lumberjack",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Timberland",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q1539185",
+   "sl": 383
+  },
+  {
+   "label": "Dr. Martens",
+   "aliases": [],
+   "year": 1947,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "Crocs",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q926699",
+   "sl": 381
+  },
+  {
+   "label": "UGG",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q1138480",
+   "sl": 380
+  },
+  {
+   "label": "Birkenstock",
+   "aliases": [],
+   "year": 1774,
+   "approx": false,
+   "src": "Q648458",
+   "sl": 379
+  },
+  {
+   "label": "Geox",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q588001",
+   "sl": 378
+  },
+  {
+   "label": "Clarks",
+   "aliases": [],
+   "year": 1825,
+   "approx": false,
+   "src": "Q1095857",
+   "sl": 377
+  },
+  {
+   "label": "Camper",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q1030922",
+   "sl": 376
+  },
+  {
+   "label": "Ecco",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q1682902",
+   "sl": 375
+  },
+  {
+   "label": "Hotiç",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "Kemal Tanca",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "Derimod",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q17373410",
+   "sl": 372
+  },
+  {
+   "label": "Greyder",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "Polaris",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "Flo",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "İnci",
+   "aliases": [
+    "İnci Deri"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 368
+  },
+  {
+   "label": "Beymen",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q20472219",
+   "sl": 367
+  },
+  {
+   "label": "Louboutin",
+   "aliases": [
+    "Christian Louboutin"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q452136",
+   "sl": 366
+  },
+  {
+   "label": "Jimmy Choo",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q5213855",
+   "sl": 365
+  },
+  {
+   "label": "Manolo Blahnik",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "Gucci",
+   "aliases": [],
+   "year": 1921,
+   "approx": false,
+   "src": "Q178516",
+   "sl": 363
+  },
+  {
+   "label": "Prada",
+   "aliases": [],
+   "year": 1913,
+   "approx": false,
+   "src": "Q193136",
+   "sl": 362
+  },
+  {
+   "label": "Salomon",
+   "aliases": [],
+   "year": 1947,
+   "approx": false,
+   "src": "Q2120822",
+   "sl": 361
+  },
+  {
+   "label": "The North Face",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q152784",
+   "sl": 360
+  },
+  {
+   "label": "Columbia",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "Q1112588",
+   "sl": 359
+  },
+  {
+   "label": "Merrell",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q1921997",
+   "sl": 358
+  },
+  {
+   "label": "Hoka",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q16908664",
+   "sl": 357
+  },
+  {
+   "label": "On",
+   "aliases": [
+    "On Running"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q116431350",
+   "sl": 356
+  },
+  {
+   "label": "Saucony",
+   "aliases": [],
+   "year": 1898,
+   "approx": false,
+   "src": "Q1687798",
+   "sl": 355
+  },
+  {
+   "label": "Brooks",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q670764",
+   "sl": 354
+  },
+  {
+   "label": "Mizuno",
+   "aliases": [],
+   "year": 1906,
+   "approx": false,
+   "src": "Q1156731",
+   "sl": 353
+  },
+  {
+   "label": "Umbro",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "Diadora",
+   "aliases": [],
+   "year": 1948,
+   "approx": false,
+   "src": "Q1208130",
+   "sl": 351
+  },
+  {
+   "label": "Le Coq Sportif",
+   "aliases": [],
+   "year": 1882,
+   "approx": false,
+   "src": "Q1066156",
+   "sl": 350
+  },
+  {
+   "label": "Jordan",
+   "aliases": [
+    "Air Jordan"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q420953",
+   "sl": 349
+  },
+  {
+   "label": "Onitsuka Tiger",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q7093962",
+   "sl": 348
+  },
+  {
+   "label": "Superga",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "Q3073822",
+   "sl": 347
+  },
+  {
+   "label": "Toms",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "m",
+   "sl": 346
+  },
+  {
+   "label": "Steve Madden",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q25352034",
+   "sl": 345
+  },
+  {
+   "label": "Aldo",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q2832297",
+   "sl": 344
+  },
+  {
+   "label": "Nine West",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q7038456",
+   "sl": 343
+  },
+  {
+   "label": "Caterpillar",
+   "aliases": [],
+   "year": 1925,
+   "approx": false,
+   "src": "Q459965",
+   "sl": 342
+  },
+  {
+   "label": "Slazenger",
+   "aliases": [],
+   "year": 1881,
+   "approx": false,
+   "src": "Q2855977",
+   "sl": 341
+  },
+  {
+   "label": "DC Shoes",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1130577",
+   "sl": 340
+  },
+  {
+   "label": "Etnies",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q651470",
+   "sl": 339
+  },
+  {
+   "label": "Allbirds",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "m",
+   "sl": 338
+  },
+  {
+   "label": "Yeezy",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q22101752",
+   "sl": 337
+  },
+  {
+   "label": "Lescon",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "m",
+   "sl": 334
+  },
+  {
+   "label": "Dockers",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q538792",
+   "sl": 333
+  },
+  {
+   "label": "Bata",
+   "aliases": [],
+   "year": 1894,
+   "approx": false,
+   "src": "Q688082",
+   "sl": 332
+  },
+  {
+   "label": "Deichmann",
+   "aliases": [],
+   "year": 1913,
+   "approx": false,
+   "src": "Q664543",
+   "sl": 331
+  },
+  {
+   "label": "Keds",
+   "aliases": [],
+   "year": 1916,
+   "approx": false,
+   "src": "Q2630615",
+   "sl": 330
+  },
+  {
+   "label": "K-Swiss",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q1422386",
+   "sl": 329
+  },
+  {
+   "label": "Salvatore Ferragamo",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "Q3946053",
+   "sl": 328
+  },
+  {
+   "label": "Havaianas",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q3128675",
+   "sl": 327
+  },
+  {
+   "label": "Hush Puppies",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q1828588",
+   "sl": 325
+  },
+  {
+   "label": "Wolverine",
+   "aliases": [],
+   "year": 1883,
+   "approx": false,
+   "src": "m",
+   "sl": 324
+  },
+  {
+   "label": "Veja",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q3555267",
+   "sl": 323
+  },
+  {
+   "label": "Golden Goose",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q28224724",
+   "sl": 322
+  },
+  {
+   "label": "Balenciaga",
+   "aliases": [],
+   "year": 1917,
+   "approx": false,
+   "src": "m",
+   "sl": 321
+  },
+  {
+   "label": "Tod's",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "Q1342350",
+   "sl": 320
+  },
+  {
+   "label": "Bally",
+   "aliases": [],
+   "year": 1851,
+   "approx": false,
+   "src": "Q688195",
+   "sl": 319
+  },
+  {
+   "label": "Red Wing",
+   "aliases": [],
+   "year": 1905,
+   "approx": false,
+   "src": "Q934096",
+   "sl": 318
+  },
+  {
+   "label": "Pierre Cardin",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q22921009",
+   "sl": 316
+  },
+  {
+   "label": "Lacoste",
+   "aliases": [],
+   "year": 1933,
+   "approx": false,
+   "src": "Q309031",
+   "sl": 315
+  },
+  {
+   "label": "Tommy Hilfiger",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q634881",
+   "sl": 314
+  },
+  {
+   "label": "US Polo",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "m",
+   "sl": 313
+  },
+  {
+   "label": "Hammer Jack",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 312
+  },
+  {
+   "label": "Gezer",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 310
+  },
+  {
+   "label": "Twigy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 309
+  },
+  {
+   "label": "Dr. Scholl",
+   "aliases": [
+    "Scholl"
+   ],
+   "year": 1906,
+   "approx": false,
+   "src": "Q17019662",
+   "sl": 307
+  },
+  {
+   "label": "Anta",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "m",
+   "sl": 305
+  },
+  {
+   "label": "Li-Ning",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1272525",
+   "sl": 304
+  },
+  {
+   "label": "And1",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "m",
+   "sl": 302
+  },
+  {
+   "label": "Ellesse",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q2263500",
+   "sl": 301
+  },
+  {
+   "label": "Champion",
+   "aliases": [],
+   "year": 1919,
+   "approx": false,
+   "src": "Q2948688",
+   "sl": 300
+  },
+  {
+   "label": "Karrimor",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q3544544",
+   "sl": 299
+  }
+ ]
+}

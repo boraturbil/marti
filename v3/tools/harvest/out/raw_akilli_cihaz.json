@@ -1,0 +1,770 @@
+{
+ "pool": "akilli_cihaz",
+ "mode": "a",
+ "yearKind": "piyasa-cikisi",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "iPhone",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q621427",
+   "sl": 399
+  },
+  {
+   "label": "Akıllı Telefon",
+   "aliases": [
+    "IBM Simon",
+    "Telefon",
+    "Cep Telefonu"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "m",
+   "sl": 399
+  },
+  {
+   "label": "iPad",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 398
+  },
+  {
+   "label": "iPod",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q9479",
+   "sl": 397
+  },
+  {
+   "label": "Apple Watch",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18010946",
+   "sl": 396
+  },
+  {
+   "label": "Tablet",
+   "aliases": [
+    "Tablet Bilgisayar"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Dizüstü Bilgisayar",
+   "aliases": [
+    "Laptop",
+    "Notebook"
+   ],
+   "year": 1982,
+   "approx": true,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Akıllı Saat",
+   "aliases": [
+    "Smartwatch"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Kulaklık",
+   "aliases": [],
+   "year": 1910,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Sanal Gerçeklik Gözlüğü",
+   "aliases": [
+    "VR Gözlük",
+    "VR"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Bilgisayar",
+   "aliases": [
+    "Masaüstü Bilgisayar",
+    "PC"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "AirPods",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q26936286",
+   "sl": 395
+  },
+  {
+   "label": "AirTag",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q96371582",
+   "sl": 394
+  },
+  {
+   "label": "Vision Pro",
+   "aliases": [
+    "Apple Vision Pro"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q117715451",
+   "sl": 393
+  },
+  {
+   "label": "Amazon Echo",
+   "aliases": [
+    "Alexa"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18511815",
+   "sl": 392
+  },
+  {
+   "label": "Kindle",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q30029905",
+   "sl": 391
+  },
+  {
+   "label": "Google Glass",
+   "aliases": [
+    "Google Gözlük",
+    "Akıllı Gözlük"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q575092",
+   "sl": 390
+  },
+  {
+   "label": "Google Home",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24262968",
+   "sl": 389
+  },
+  {
+   "label": "Google Nest",
+   "aliases": [
+    "Nest Termostat"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q2119882",
+   "sl": 388
+  },
+  {
+   "label": "Chromecast",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "m",
+   "sl": 387
+  },
+  {
+   "label": "Fitbit",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 386
+  },
+  {
+   "label": "Mi Band",
+   "aliases": [
+    "Xiaomi Mi Band",
+    "Akıllı Bileklik"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18395715",
+   "sl": 385
+  },
+  {
+   "label": "Huawei Watch",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q21029144",
+   "sl": 384
+  },
+  {
+   "label": "Galaxy Watch",
+   "aliases": [
+    "Samsung Galaxy Watch"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "m",
+   "sl": 383
+  },
+  {
+   "label": "Galaxy Gear",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "Galaxy Fold",
+   "aliases": [
+    "Galaxy Z Fold"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "m",
+   "sl": 381
+  },
+  {
+   "label": "Galaxy Buds",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "m",
+   "sl": 380
+  },
+  {
+   "label": "Oculus Rift",
+   "aliases": [
+    "Oculus"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 379
+  },
+  {
+   "label": "Meta Quest",
+   "aliases": [
+    "Oculus Quest"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "HTC Vive",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q19414112",
+   "sl": 377
+  },
+  {
+   "label": "PlayStation VR",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q16011703",
+   "sl": 376
+  },
+  {
+   "label": "Apple TV",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q270285",
+   "sl": 375
+  },
+  {
+   "label": "Roomba",
+   "aliases": [
+    "Robot Süpürge"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q74050",
+   "sl": 374
+  },
+  {
+   "label": "GoPro",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "DJI Phantom",
+   "aliases": [
+    "Drone"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q19363582",
+   "sl": 372
+  },
+  {
+   "label": "Segway",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "Tesla",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "HomePod",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q30137500",
+   "sl": 369
+  },
+  {
+   "label": "Ring",
+   "aliases": [
+    "Akıllı Kapı Zili"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q5297222",
+   "sl": 368
+  },
+  {
+   "label": "Philips Hue",
+   "aliases": [
+    "Akıllı Ampul"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 367
+  },
+  {
+   "label": "BlackBerry",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q171819",
+   "sl": 366
+  },
+  {
+   "label": "Palm Pilot",
+   "aliases": [
+    "PDA"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Nintendo Switch",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q19610114",
+   "sl": 364
+  },
+  {
+   "label": "Steam Deck",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q107542665",
+   "sl": 363
+  },
+  {
+   "label": "Raspberry Pi",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q245",
+   "sl": 362
+  },
+  {
+   "label": "Microsoft Surface",
+   "aliases": [
+    "Surface"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q471806",
+   "sl": 361
+  },
+  {
+   "label": "Ray-Ban Meta",
+   "aliases": [
+    "Ray-Ban Stories"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "m",
+   "sl": 360
+  },
+  {
+   "label": "Oura Ring",
+   "aliases": [
+    "Akıllı Yüzük"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "m",
+   "sl": 359
+  },
+  {
+   "label": "Galaxy Ring",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q124681243",
+   "sl": 358
+  },
+  {
+   "label": "Pebble",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q66051959",
+   "sl": 357
+  },
+  {
+   "label": "Garmin",
+   "aliases": [
+    "Garmin Forerunner"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "m",
+   "sl": 356
+  },
+  {
+   "label": "Wii",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q8079",
+   "sl": 355
+  },
+  {
+   "label": "Kinect",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q474334",
+   "sl": 354
+  },
+  {
+   "label": "Samsung Galaxy S",
+   "aliases": [
+    "Galaxy S"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q264059",
+   "sl": 353
+  },
+  {
+   "label": "HTC Dream",
+   "aliases": [
+    "İlk Android Telefon"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "Google Pixel",
+   "aliases": [
+    "Pixel"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q27096258",
+   "sl": 351
+  },
+  {
+   "label": "Powerbank",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "Akıllı TV",
+   "aliases": [
+    "Smart TV",
+    "Akıllı Televizyon",
+    "Televizyon"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "m",
+   "sl": 349
+  },
+  {
+   "label": "Selfie Çubuğu",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "m",
+   "sl": 348
+  },
+  {
+   "label": "Hoverboard",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "m",
+   "sl": 347
+  },
+  {
+   "label": "Elektrikli Scooter",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "m",
+   "sl": 346
+  },
+  {
+   "label": "Tile",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "m",
+   "sl": 345
+  },
+  {
+   "label": "Airfryer",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 344
+  },
+  {
+   "label": "E-Sigara",
+   "aliases": [
+    "Elektronik Sigara"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "m",
+   "sl": 343
+  },
+  {
+   "label": "Rabbit R1",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "m",
+   "sl": 342
+  },
+  {
+   "label": "Humane AI Pin",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Walkman",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q622493",
+   "sl": 340
+  },
+  {
+   "label": "Tamagotchi",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q207786",
+   "sl": 339
+  },
+  {
+   "label": "PlayStation Portal",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q118645698",
+   "sl": 338
+  },
+  {
+   "label": "Amazon Fire TV",
+   "aliases": [
+    "Fire Stick"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "m",
+   "sl": 337
+  },
+  {
+   "label": "Xiaomi Mi Box",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 336
+  },
+  {
+   "label": "Dyson Airwrap",
+   "aliases": [
+    "Airwrap"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "m",
+   "sl": 335
+  },
+  {
+   "label": "Sony Aibo",
+   "aliases": [
+    "Aibo"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "m",
+   "sl": 334
+  },
+  {
+   "label": "Furby",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q932209",
+   "sl": 333
+  },
+  {
+   "label": "Microsoft HoloLens",
+   "aliases": [
+    "HoloLens"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 331
+  },
+  {
+   "label": "Starlink",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q19867977",
+   "sl": 330
+  },
+  {
+   "label": "Whoop",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "m",
+   "sl": 329
+  },
+  {
+   "label": "Beats Solo",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 328
+  },
+  {
+   "label": "Kobo",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q389251",
+   "sl": 327
+  },
+  {
+   "label": "Togg",
+   "aliases": [
+    "Togg T10X"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "m",
+   "sl": 326
+  },
+  {
+   "label": "Flip Telefon",
+   "aliases": [
+    "Galaxy Z Flip"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "m",
+   "sl": 325
+  },
+  {
+   "label": "GPS Navigasyon",
+   "aliases": [
+    "TomTom"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "m",
+   "sl": 323
+  },
+  {
+   "label": "iMac",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 322
+  },
+  {
+   "label": "MacBook",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q486053",
+   "sl": 321
+  },
+  {
+   "label": "Chromebook",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "m",
+   "sl": 320
+  }
+ ]
+}

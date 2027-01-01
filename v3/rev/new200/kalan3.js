@@ -1,0 +1,3 @@
+const fs=require('fs'),W=__dirname+'/work_N/';const J=f=>JSON.parse(fs.readFileSync(W+f,'utf8'));const D=J('dogrulama.json'),E=J('ek_dogru.json'),V=J('vikipedi_sonuc.json');
+const ps=process.argv[2]?process.argv[2].split(','):[...new Set(D.map(x=>x.pool))];
+for(const p of ps){const a=D.filter(x=>x.pool===p&&!x.ok&&!E[p+'|'+x.label]);const o=a.map(x=>{const v=V.find(z=>z.pool===p&&z.label===x.label);if(v&&!v.no)return null;return x.label+'@'+x.y+(v&&v.t?' {'+v.t.replace(/^(tr|en):/,'').slice(0,46)+'}':'')}).filter(Boolean);console.log('## '+p+' '+o.length+'/'+D.filter(x=>x.pool===p).length+(process.argv[3]?'':' '+o.join('; ')))}

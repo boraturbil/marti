@@ -21,7 +21,7 @@
     ["Cadılar Bayramı",["Halloween"],1978,"Q221103",60,0],
     ["Nosferatu (1922)",["Nosferatu"],1922,"Q151895",60,0],
     ["Kuşlar",["The Birds"],1963,"Q110043",60,0],
-    ["O",[],2017,"Q25136484",59,8],
+    ["O",["It"],2017,"Q25136484",59,0],
     ["Ölümcül Deney",["Resident Evil"],2002,"Q153484",57,0],
     ["Korku Seansı",["The Conjuring","Conjuring"],2013,"Q5540479",56,0],
     ["Kapan",["Get Out"],2017,"Q25136235",56,0],

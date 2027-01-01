@@ -1,0 +1,360 @@
+{
+ "pool": "amerika_ulkesi",
+ "mode": "a",
+ "yearKind": "bagimsizlik",
+ "source": "curated+wikidata",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Amerika Birleşik Devletleri",
+   "aliases": [
+    "A.B.D.",
+    "B.D.",
+    "Birleşik Devletler",
+    "ABD",
+    "USA",
+    "United States"
+   ],
+   "year": 1776,
+   "approx": false,
+   "src": "Q30",
+   "sl": 427
+  },
+  {
+   "label": "Meksika",
+   "aliases": [
+    "Birleşik Meksika Devletleri",
+    "Meksika Birleşik Devletleri",
+    "Mexico"
+   ],
+   "year": 1810,
+   "approx": false,
+   "src": "Q96",
+   "sl": 402
+  },
+  {
+   "label": "Kanada",
+   "aliases": [
+    "Canada"
+   ],
+   "year": 1867,
+   "approx": false,
+   "src": "Q16",
+   "sl": 398
+  },
+  {
+   "label": "Brezilya",
+   "aliases": [
+    "Brezilya Federatif Cumhuriyeti",
+    "Brazil"
+   ],
+   "year": 1822,
+   "approx": false,
+   "src": "Q155",
+   "sl": 387
+  },
+  {
+   "label": "Şili",
+   "aliases": [
+    "CHI",
+    "Republica de Chile",
+    "Şili Cumhuriyeti",
+    "Chile"
+   ],
+   "year": 1818,
+   "approx": false,
+   "src": "Q298",
+   "sl": 384
+  },
+  {
+   "label": "Arjantin",
+   "aliases": [
+    "Arjantin Cumhuriyeti",
+    "Argentina"
+   ],
+   "year": 1816,
+   "approx": false,
+   "src": "Q414",
+   "sl": 372
+  },
+  {
+   "label": "Kolombiya",
+   "aliases": [
+    "Colombia"
+   ],
+   "year": 1810,
+   "approx": false,
+   "src": "Q739",
+   "sl": 367
+  },
+  {
+   "label": "Venezuela",
+   "aliases": [
+    "Bolivarcı Venezuela Cumhuriyeti"
+   ],
+   "year": 1811,
+   "approx": false,
+   "src": "Q717",
+   "sl": 347
+  },
+  {
+   "label": "Peru",
+   "aliases": [
+    "Peru Cumhuriyeti"
+   ],
+   "year": 1821,
+   "approx": false,
+   "src": "Q419",
+   "sl": 333
+  },
+  {
+   "label": "Uruguay",
+   "aliases": [
+    "Uruguay Doğu Cumhuriyeti"
+   ],
+   "year": 1825,
+   "approx": false,
+   "src": "Q77",
+   "sl": 325
+  },
+  {
+   "label": "Ekvador",
+   "aliases": [
+    "Ekvador Cumhuriyeti",
+    "Ecuador"
+   ],
+   "year": 1822,
+   "approx": false,
+   "src": "Q736",
+   "sl": 317
+  },
+  {
+   "label": "Bolivya",
+   "aliases": [
+    "Bolivia"
+   ],
+   "year": 1825,
+   "approx": false,
+   "src": "Q750",
+   "sl": 314
+  },
+  {
+   "label": "Paraguay",
+   "aliases": [],
+   "year": 1811,
+   "approx": false,
+   "src": "Q733",
+   "sl": 312
+  },
+  {
+   "label": "Küba",
+   "aliases": [
+    "Cuba"
+   ],
+   "year": 1902,
+   "approx": false,
+   "src": "Q241",
+   "sl": 312
+  },
+  {
+   "label": "Panama",
+   "aliases": [
+    "Panama Cumhuriyeti"
+   ],
+   "year": 1903,
+   "approx": false,
+   "src": "Q804",
+   "sl": 304
+  },
+  {
+   "label": "Kosta Rika",
+   "aliases": [
+    "Costa Rica"
+   ],
+   "year": 1821,
+   "approx": false,
+   "src": "Q800",
+   "sl": 302
+  },
+  {
+   "label": "Honduras",
+   "aliases": [
+    "Honduras Cumhuriyeti"
+   ],
+   "year": 1821,
+   "approx": false,
+   "src": "Q783",
+   "sl": 301
+  },
+  {
+   "label": "Haiti",
+   "aliases": [],
+   "year": 1804,
+   "approx": false,
+   "src": "Q790",
+   "sl": 294
+  },
+  {
+   "label": "El Salvador",
+   "aliases": [],
+   "year": 1821,
+   "approx": false,
+   "src": "Q792",
+   "sl": 289
+  },
+  {
+   "label": "Surinam",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q730",
+   "sl": 288
+  },
+  {
+   "label": "Guyana",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q734",
+   "sl": 287
+  },
+  {
+   "label": "Nikaragua",
+   "aliases": [
+    "Nikaragua Cumhuriyeti",
+    "Nicaragua"
+   ],
+   "year": 1821,
+   "approx": false,
+   "src": "Q811",
+   "sl": 284
+  },
+  {
+   "label": "Jamaika",
+   "aliases": [
+    "Jamaica"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q766",
+   "sl": 283
+  },
+  {
+   "label": "Guatemala",
+   "aliases": [],
+   "year": 1821,
+   "approx": false,
+   "src": "Q774",
+   "sl": 283
+  },
+  {
+   "label": "Dominik Cumhuriyeti",
+   "aliases": [
+    "República Dominicana",
+    "Dominican Republic"
+   ],
+   "year": 1844,
+   "approx": false,
+   "src": "Q786",
+   "sl": 282
+  },
+  {
+   "label": "Belize",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q242",
+   "sl": 282
+  },
+  {
+   "label": "Bahamalar",
+   "aliases": [
+    "Bahama Adaları",
+    "Bahama Milletler Topluluğu",
+    "Bahamas"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q778",
+   "sl": 281
+  },
+  {
+   "label": "Barbados",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q244",
+   "sl": 277
+  },
+  {
+   "label": "Dominika",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q784",
+   "sl": 268
+  },
+  {
+   "label": "Antigua ve Barbuda",
+   "aliases": [
+    "Antigua",
+    "Antigua and Barbuda"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q781",
+   "sl": 266
+  },
+  {
+   "label": "Grenada",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q769",
+   "sl": 253
+  },
+  {
+   "label": "Trinidad ve Tobago",
+   "aliases": [
+    "Trinidad",
+    "Trinidad and Tobago"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q754",
+   "sl": 251
+  },
+  {
+   "label": "Saint Kitts ve Nevis",
+   "aliases": [
+    "St. Kitts ve Nevis",
+    "St Kitts and Nevis"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q763",
+   "sl": 239
+  },
+  {
+   "label": "Saint Vincent ve Grenadinler",
+   "aliases": [
+    "St. Vincent ve Grenadinler",
+    "Saint Vincent"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q757",
+   "sl": 238
+  },
+  {
+   "label": "Saint Lucia",
+   "aliases": [
+    "St. Lucia"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q760",
+   "sl": 236
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+const {querySparql,val}=require('../../tools/harvest/lib/sparql');const fs=require('fs'),W=__dirname+'/work_N/';const D=JSON.parse(fs.readFileSync(W+'dogrulama.json','utf8')),F=W+'ek_dogru.json',E=JSON.parse(fs.readFileSync(F,'utf8'));
+const M=fs.readFileSync(__dirname+'/eser_harita.txt','utf8').split('\n')[1].split(';').map(s=>{const i=s.indexOf('>');const [l,y]=s.slice(0,i).split('@');return{l,y:y?+y:null,w:s.slice(i+1)}});
+(async()=>{const ad=[...new Set(M.map(m=>m.w))],R={};for(let i=0;i<ad.length;i+=45){const V=ad.slice(i,i+45).flatMap(n=>['tr','en','mul'].map(l=>JSON.stringify(n)+'@'+l)).join(' ');
+ try{for(const r of await querySparql(`SELECT ?l ?y WHERE { VALUES ?l { ${V} } ?i rdfs:label|skos:altLabel ?l ; wikibase:sitelinks ?s . FILTER(?s>2) ?i wdt:P577|wdt:P580|wdt:P571|wdt:P1191 ?t . BIND(YEAR(?t) AS ?y) }`)){(R[val(r,'l')]=R[val(r,'l')]||new Set()).add(+val(r,'y'))}}catch(e){console.log('HATA',e.message.slice(0,80))}}
+ let n=0;const no=[];for(const x of D){if(x.ok)continue;const k=x.pool+'|'+x.label;if(E[k])continue;const m=M.find(m=>m.l===x.label&&m.y===x.y)||M.find(m=>m.l===x.label&&!m.y);if(!m)continue;const s=R[m.w];if(s&&[...s].some(y=>Math.abs(y-x.y)<=1)){E[k]='m';n++}else no.push(k+'@'+x.y+' '+m.w+' '+(s?[...s].sort().slice(0,6):'-'))}
+ fs.writeFileSync(F,JSON.stringify(E));console.log('eklendi',n,'tutmayan',no.length,no.join('; '))})()

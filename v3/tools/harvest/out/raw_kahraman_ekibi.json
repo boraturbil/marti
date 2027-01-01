@@ -1,0 +1,656 @@
+{
+ "pool": "kahraman_ekibi",
+ "mode": "a",
+ "yearKind": "ilk-gorunus",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Yenilmezler",
+   "aliases": [
+    "Avengers"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q322646",
+   "sl": 399
+  },
+  {
+   "label": "Justice League",
+   "aliases": [
+    "Adalet Birliği"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q735744",
+   "sl": 398
+  },
+  {
+   "label": "X-Men",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q128452",
+   "sl": 397
+  },
+  {
+   "label": "Fantastik Dörtlü",
+   "aliases": [
+    "Fantastic Four"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q152098",
+   "sl": 396
+  },
+  {
+   "label": "Ninja Kaplumbağalar",
+   "aliases": [
+    "Teenage Mutant Ninja Turtles"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q1381762",
+   "sl": 395
+  },
+  {
+   "label": "Power Rangers",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q333156",
+   "sl": 394
+  },
+  {
+   "label": "Galaksinin Koruyucuları",
+   "aliases": [
+    "Guardians of the Galaxy"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q6653327",
+   "sl": 393
+  },
+  {
+   "label": "İnanılmaz Aile",
+   "aliases": [
+    "The Incredibles"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q213326",
+   "sl": 392
+  },
+  {
+   "label": "Powerpuff Girls",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1236206",
+   "sl": 391
+  },
+  {
+   "label": "Suicide Squad",
+   "aliases": [
+    "İntihar Timi"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "m",
+   "sl": 390
+  },
+  {
+   "label": "Teen Titans",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q927354",
+   "sl": 389
+  },
+  {
+   "label": "Watchmen",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q128444",
+   "sl": 388
+  },
+  {
+   "label": "The Boys",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2352966",
+   "sl": 387
+  },
+  {
+   "label": "The Seven",
+   "aliases": [
+    "Yediler"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "m",
+   "sl": 386
+  },
+  {
+   "label": "Umbrella Academy",
+   "aliases": [
+    "The Umbrella Academy"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q45072",
+   "sl": 385
+  },
+  {
+   "label": "Hayalet Avcıları",
+   "aliases": [
+    "Ghostbusters"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q108745",
+   "sl": 384
+  },
+  {
+   "label": "A Takımı",
+   "aliases": [
+    "The A-Team"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q464123",
+   "sl": 383
+  },
+  {
+   "label": "Charlie'nin Melekleri",
+   "aliases": [
+    "Charlie's Angels"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q617274",
+   "sl": 382
+  },
+  {
+   "label": "Kurtarma Ekibi Paw Patrol",
+   "aliases": [
+    "Paw Patrol"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q15106029",
+   "sl": 381
+  },
+  {
+   "label": "6 Süper Kahraman",
+   "aliases": [
+    "Big Hero 6"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q2902250",
+   "sl": 380
+  },
+  {
+   "label": "Ay Savaşçıları",
+   "aliases": [
+    "Sailor Senshi",
+    "Sailor Moon"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q1643098",
+   "sl": 379
+  },
+  {
+   "label": "Voltran",
+   "aliases": [
+    "Voltron"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Thunderbirds",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q288085",
+   "sl": 377
+  },
+  {
+   "label": "ThunderCats",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q699655",
+   "sl": 376
+  },
+  {
+   "label": "Eternals",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q1618814",
+   "sl": 375
+  },
+  {
+   "label": "Inhumans",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q1858350",
+   "sl": 374
+  },
+  {
+   "label": "Defenders",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q609250",
+   "sl": 373
+  },
+  {
+   "label": "Justice Society",
+   "aliases": [
+    "JSA"
+   ],
+   "year": 1940,
+   "approx": false,
+   "src": "Q1536659",
+   "sl": 371
+  },
+  {
+   "label": "Lejyon",
+   "aliases": [
+    "Legion of Super-Heroes"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "G.I. Joe",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q5531983",
+   "sl": 369
+  },
+  {
+   "label": "Jedi Konseyi",
+   "aliases": [
+    "Jedi"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "Q51724",
+   "sl": 368
+  },
+  {
+   "label": "Transformers",
+   "aliases": [
+    "Autobotlar",
+    "Autobots"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q602883",
+   "sl": 367
+  },
+  {
+   "label": "Kaptan Planet ve Gezegenciler",
+   "aliases": [
+    "Gezegenciler",
+    "Captain Planet"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q2937645",
+   "sl": 366
+  },
+  {
+   "label": "Winx Club",
+   "aliases": [
+    "Winx"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q77522",
+   "sl": 365
+  },
+  {
+   "label": "W.I.T.C.H.",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q501456",
+   "sl": 364
+  },
+  {
+   "label": "Totally Spies",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q218524",
+   "sl": 363
+  },
+  {
+   "label": "Yüzük Kardeşliği",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q208002",
+   "sl": 362
+  },
+  {
+   "label": "Üç Silahşorler",
+   "aliases": [],
+   "year": 1844,
+   "approx": false,
+   "src": "Q140527",
+   "sl": 361
+  },
+  {
+   "label": "Robin Hood ve Neşeli Adamları",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 360
+  },
+  {
+   "label": "Yuvarlak Masa Şövalyeleri",
+   "aliases": [],
+   "year": 1155,
+   "approx": false,
+   "src": "m",
+   "sl": 359
+  },
+  {
+   "label": "Argonotlar",
+   "aliases": [],
+   "year": -700,
+   "approx": true,
+   "src": "m",
+   "sl": 358
+  },
+  {
+   "label": "Dumbledore'un Ordusu",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q190125",
+   "sl": 357
+  },
+  {
+   "label": "Zümrüdüanka Yoldaşlığı",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q178453",
+   "sl": 356
+  },
+  {
+   "label": "S.H.I.E.L.D.",
+   "aliases": [
+    "SHIELD"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q911971",
+   "sl": 355
+  },
+  {
+   "label": "Scooby-Doo Ekibi",
+   "aliases": [
+    "Mystery Inc."
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q107364947",
+   "sl": 354
+  },
+  {
+   "label": "Expendables",
+   "aliases": [
+    "Cehennem Melekleri"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q206374",
+   "sl": 353
+  },
+  {
+   "label": "Kingsman",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "Ocean's Eleven Ekibi",
+   "aliases": [
+    "Ocean'ın On Biri"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Muhteşem Yedili",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "Overwatch",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18515944",
+   "sl": 349
+  },
+  {
+   "label": "S.T.A.R.S.",
+   "aliases": [
+    "STARS"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "m",
+   "sl": 348
+  },
+  {
+   "label": "Alpha Flight",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q281762",
+   "sl": 347
+  },
+  {
+   "label": "Doom Patrol",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "m",
+   "sl": 346
+  },
+  {
+   "label": "Kurtarıcı Hayvanlar",
+   "aliases": [
+    "Wonder Pets"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "m",
+   "sl": 345
+  },
+  {
+   "label": "Yaban Yıldızları",
+   "aliases": [
+    "Starfleet",
+    "Enterprise Mürettebatı"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "m",
+   "sl": 344
+  },
+  {
+   "label": "Hasır Şapka Korsanları",
+   "aliases": [
+    "Straw Hat Pirates",
+    "Hasır Şapkalar"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q593778",
+   "sl": 343
+  },
+  {
+   "label": "Team 7",
+   "aliases": [
+    "7. Takım"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q3981824",
+   "sl": 342
+  },
+  {
+   "label": "Survey Corps",
+   "aliases": [
+    "Keşif Birliği"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Akatsuki",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "m",
+   "sl": 340
+  },
+  {
+   "label": "La Casa de Papel Ekibi",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "m",
+   "sl": 338
+  },
+  {
+   "label": "Thunderbolts",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2527918",
+   "sl": 336
+  },
+  {
+   "label": "Young Justice",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 335
+  },
+  {
+   "label": "Birds of Prey",
+   "aliases": [
+    "Yırtıcı Kuşlar"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q2635755",
+   "sl": 334
+  },
+  {
+   "label": "Invaders",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "m",
+   "sl": 333
+  },
+  {
+   "label": "New Mutants",
+   "aliases": [
+    "Yeni Mutantlar"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q1047918",
+   "sl": 332
+  },
+  {
+   "label": "X-Force",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "m",
+   "sl": 331
+  },
+  {
+   "label": "Code Lyoko",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q637190",
+   "sl": 330
+  },
+  {
+   "label": "Bizim Çete",
+   "aliases": [
+    "Little Rascals"
+   ],
+   "year": 1922,
+   "approx": false,
+   "src": "m",
+   "sl": 329
+  },
+  {
+   "label": "Goonies",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q3521086",
+   "sl": 328
+  },
+  {
+   "label": "KPop Demon Hunters",
+   "aliases": [
+    "Huntrix"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q130268157",
+   "sl": 327
+  },
+  {
+   "label": "PJ Masks",
+   "aliases": [
+    "Pijamaskeliler"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q21539942",
+   "sl": 326
+  }
+ ]
+}

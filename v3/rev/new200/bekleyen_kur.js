@@ -1,0 +1,7 @@
+// Arama oranı bekleyen konular: cekirdek_pay.txt -> rev/new200/bekleyen/{q_bekleyen.js,pool/<id>.js}. Oyun bunları YÜKLEMEZ; yalnız 92_trends_v2 ölçer.
+const fs=require('fs'),B=__dirname+'/bekleyen/';fs.mkdirSync(B+'pool',{recursive:true});const nz=s=>s.toLocaleLowerCase('tr').trim();
+const T=fs.readFileSync(__dirname+'/cekirdek_pay.txt','utf8').split('\n');const qs=[];
+for(let i=0;i<T.length;i++){if(!T[i].startsWith('# '))continue;const [id,sub]=T[i].slice(2).split('|');const gor=new Set(),rows=[];T[i+1].split(';').forEach((x,n)=>{const a=x.split('|').map(s=>s.trim()).filter(Boolean);if(!a.length||gor.has(nz(a[0])))return console.log('yinelenen',id,a[0]);const al=a.slice(1).filter(z=>!gor.has(nz(z)));a.forEach(z=>gor.add(nz(z)));rows.push([a[0],al,null,'m',400-n*3,0])});
+ fs.writeFileSync(B+'pool/'+id+'.js','(function(r){ (r.PUSULLA_POOLS = r.PUSULLA_POOLS || {})["'+id+'"] = '+JSON.stringify({id,closed:false,yearKind:null,cols:['label','aliases','year','src','sl','f'],rows}).replace(/\],\[/g,'],\n[')+"; })(typeof window !== 'undefined' ? window : globalThis);\n");qs.push({id:id+'_01',subject:sub,text:'Bir tane '+sub+' söyle.',pool:id,closed:false})}
+fs.writeFileSync(B+'q_bekleyen.js','(function(r){ r.PUSULLA_QUESTIONS = (r.PUSULLA_QUESTIONS||[]).concat('+JSON.stringify(qs,null,0).replace(/\},\{/g,'},\n{')+"); })(typeof window !== 'undefined' ? window : globalThis);\n");
+console.log(qs.length,'konu',qs.map(q=>q.id).join(' '));

@@ -1,0 +1,1554 @@
+{
+ "pool": "nintendo_oyunu",
+ "mode": "a",
+ "yearKind": "piyasa-cikisi",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "The Legend of Zelda",
+   "aliases": [
+    "Zelda"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q12393",
+   "sl": 399
+  },
+  {
+   "label": "Ocarina of Time",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q213911",
+   "sl": 398
+  },
+  {
+   "label": "Breath of the Wild",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q17185964",
+   "sl": 397
+  },
+  {
+   "label": "Tears of the Kingdom",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q64577191",
+   "sl": 396
+  },
+  {
+   "label": "Majora's Mask",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q732943",
+   "sl": 395
+  },
+  {
+   "label": "Super Mario Bros.",
+   "aliases": [
+    "Super Mario",
+    "Mario"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q11168",
+   "sl": 395
+  },
+  {
+   "label": "A Link to the Past",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q370055",
+   "sl": 394
+  },
+  {
+   "label": "The Wind Waker",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q852563",
+   "sl": 393
+  },
+  {
+   "label": "Twilight Princess",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q735613",
+   "sl": 392
+  },
+  {
+   "label": "Mario Bros.",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q610968",
+   "sl": 392
+  },
+  {
+   "label": "Pokémon Red",
+   "aliases": [
+    "Pokémon Red ve Blue",
+    "Pokemon"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q239937",
+   "sl": 391
+  },
+  {
+   "label": "Pokémon Gold",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q837346",
+   "sl": 390
+  },
+  {
+   "label": "Pokémon Ruby",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q26903145",
+   "sl": 389
+  },
+  {
+   "label": "Super Mario Bros. 2",
+   "aliases": [
+    "Super Mario 2"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q854479",
+   "sl": 389
+  },
+  {
+   "label": "Pokémon Diamond",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q49041618",
+   "sl": 388
+  },
+  {
+   "label": "Pokémon Black",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q16683542",
+   "sl": 387
+  },
+  {
+   "label": "Pokémon X",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q50276547",
+   "sl": 386
+  },
+  {
+   "label": "Super Mario Bros.: The Lost Levels",
+   "aliases": [
+    "The Lost Levels"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q631331",
+   "sl": 386
+  },
+  {
+   "label": "Pokémon Sun",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q26898075",
+   "sl": 385
+  },
+  {
+   "label": "Pokémon Sword",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q61951031",
+   "sl": 384
+  },
+  {
+   "label": "Pokémon Scarlet",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q111031670",
+   "sl": 383
+  },
+  {
+   "label": "Super Mario Bros. 3",
+   "aliases": [
+    "Super Mario 3"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q639619",
+   "sl": 383
+  },
+  {
+   "label": "Pokémon Go",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20966579",
+   "sl": 382
+  },
+  {
+   "label": "Pokémon Legends: Arceus",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q105688771",
+   "sl": 381
+  },
+  {
+   "label": "Pokémon Yellow",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1988120",
+   "sl": 380
+  },
+  {
+   "label": "Super Mario Land",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q647249",
+   "sl": 380
+  },
+  {
+   "label": "Pokémon Snap",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1705294",
+   "sl": 379
+  },
+  {
+   "label": "Pokémon Stadium",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q2034425",
+   "sl": 378
+  },
+  {
+   "label": "Pokémon Emerald",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q2045645",
+   "sl": 377
+  },
+  {
+   "label": "Super Mario Land 2",
+   "aliases": [
+    "Super Mario Land 2: 6 Golden Coins"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q596392",
+   "sl": 377
+  },
+  {
+   "label": "Detective Pikachu",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q63531134",
+   "sl": 376
+  },
+  {
+   "label": "Donkey Kong",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q12384",
+   "sl": 375
+  },
+  {
+   "label": "Donkey Kong Jr.",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q2264301",
+   "sl": 374
+  },
+  {
+   "label": "Super Mario World",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q853143",
+   "sl": 374
+  },
+  {
+   "label": "Donkey Kong Country",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q518987",
+   "sl": 373
+  },
+  {
+   "label": "Donkey Kong 64",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q774773",
+   "sl": 372
+  },
+  {
+   "label": "Donkey Kong Bananza",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q133804475",
+   "sl": 371
+  },
+  {
+   "label": "Super Mario World 2: Yoshi's Island",
+   "aliases": [
+    "Yoshi's Island"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1045765",
+   "sl": 371
+  },
+  {
+   "label": "Kirby's Dream Land",
+   "aliases": [
+    "Kirby"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1154044",
+   "sl": 370
+  },
+  {
+   "label": "Kirby's Adventure",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1154059",
+   "sl": 369
+  },
+  {
+   "label": "Kirby and the Forgotten Land",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q108670544",
+   "sl": 368
+  },
+  {
+   "label": "Super Mario 64",
+   "aliases": [
+    "Mario 64"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q216995",
+   "sl": 368
+  },
+  {
+   "label": "Metroid",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q2530723",
+   "sl": 367
+  },
+  {
+   "label": "Super Metroid",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1194825",
+   "sl": 366
+  },
+  {
+   "label": "Metroid Prime",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1765733",
+   "sl": 365
+  },
+  {
+   "label": "Super Mario 64 DS",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1142888",
+   "sl": 365
+  },
+  {
+   "label": "Metroid Dread",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q17006956",
+   "sl": 364
+  },
+  {
+   "label": "Star Fox",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1326889",
+   "sl": 363
+  },
+  {
+   "label": "Star Fox 64",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1141963",
+   "sl": 362
+  },
+  {
+   "label": "Super Mario Sunshine",
+   "aliases": [
+    "Mario Sunshine"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q639955",
+   "sl": 362
+  },
+  {
+   "label": "F-Zero",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1198491",
+   "sl": 361
+  },
+  {
+   "label": "EarthBound",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q2529000",
+   "sl": 360
+  },
+  {
+   "label": "Fire Emblem",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "m",
+   "sl": 359
+  },
+  {
+   "label": "New Super Mario Bros.",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q301555",
+   "sl": 359
+  },
+  {
+   "label": "Fire Emblem: Three Houses",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q54960673",
+   "sl": 358
+  },
+  {
+   "label": "Fire Emblem Awakening",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q3072790",
+   "sl": 357
+  },
+  {
+   "label": "Animal Crossing",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q5345827",
+   "sl": 356
+  },
+  {
+   "label": "New Super Mario Bros. Wii",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q170410",
+   "sl": 356
+  },
+  {
+   "label": "Animal Crossing: New Horizons",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q64566657",
+   "sl": 355
+  },
+  {
+   "label": "Animal Crossing: New Leaf",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q44462",
+   "sl": 354
+  },
+  {
+   "label": "Wii Sports",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q71936",
+   "sl": 353
+  },
+  {
+   "label": "New Super Mario Bros. 2",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q558621",
+   "sl": 353
+  },
+  {
+   "label": "Wii Fit",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q840121",
+   "sl": 352
+  },
+  {
+   "label": "Wii Play",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q877492",
+   "sl": 351
+  },
+  {
+   "label": "Splatoon",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17490239",
+   "sl": 350
+  },
+  {
+   "label": "New Super Mario Bros. U",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q1506526",
+   "sl": 350
+  },
+  {
+   "label": "Splatoon 2",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28129061",
+   "sl": 349
+  },
+  {
+   "label": "Splatoon 3",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q105552720",
+   "sl": 348
+  },
+  {
+   "label": "Arms",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28312454",
+   "sl": 347
+  },
+  {
+   "label": "Super Mario Galaxy",
+   "aliases": [
+    "Mario Galaxy"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q170489",
+   "sl": 347
+  },
+  {
+   "label": "Ring Fit Adventure",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q69557147",
+   "sl": 346
+  },
+  {
+   "label": "Nintendogs",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q864389",
+   "sl": 345
+  },
+  {
+   "label": "Brain Age",
+   "aliases": [
+    "Brain Training"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "m",
+   "sl": 344
+  },
+  {
+   "label": "Super Mario Galaxy 2",
+   "aliases": [
+    "Mario Galaxy 2"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q854487",
+   "sl": 344
+  },
+  {
+   "label": "Duck Hunt",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q764069",
+   "sl": 343
+  },
+  {
+   "label": "Ice Climber",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q1066657",
+   "sl": 342
+  },
+  {
+   "label": "Excitebike",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q146124",
+   "sl": 341
+  },
+  {
+   "label": "Super Mario 3D Land",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1050298",
+   "sl": 341
+  },
+  {
+   "label": "Balloon Fight",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q1201014",
+   "sl": 340
+  },
+  {
+   "label": "Punch-Out!!",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q2705496",
+   "sl": 339
+  },
+  {
+   "label": "Kid Icarus",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q1142493",
+   "sl": 338
+  },
+  {
+   "label": "Super Mario 3D World",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q13426947",
+   "sl": 338
+  },
+  {
+   "label": "Pilotwings",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1305295",
+   "sl": 337
+  },
+  {
+   "label": "Pikmin",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1198484",
+   "sl": 336
+  },
+  {
+   "label": "Pikmin 2",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1196801",
+   "sl": 335
+  },
+  {
+   "label": "Super Mario Odyssey",
+   "aliases": [
+    "Mario Odyssey"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28234671",
+   "sl": 335
+  },
+  {
+   "label": "Pikmin 3",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q2662707",
+   "sl": 334
+  },
+  {
+   "label": "Pikmin 4",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q113956704",
+   "sl": 333
+  },
+  {
+   "label": "Advance Wars",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q953229",
+   "sl": 332
+  },
+  {
+   "label": "Super Mario Bros. Wonder",
+   "aliases": [
+    "Mario Wonder"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q119819453",
+   "sl": 332
+  },
+  {
+   "label": "Golden Sun",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1545555",
+   "sl": 331
+  },
+  {
+   "label": "WarioWare",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "m",
+   "sl": 330
+  },
+  {
+   "label": "Wario Land",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1634866",
+   "sl": 329
+  },
+  {
+   "label": "Super Mario Maker",
+   "aliases": [
+    "Mario Maker"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17164955",
+   "sl": 329
+  },
+  {
+   "label": "Rhythm Heaven",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q3108764",
+   "sl": 328
+  },
+  {
+   "label": "Xenoblade Chronicles",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1287714",
+   "sl": 327
+  },
+  {
+   "label": "Xenoblade Chronicles 2",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28312052",
+   "sl": 326
+  },
+  {
+   "label": "Super Mario Maker 2",
+   "aliases": [
+    "Mario Maker 2"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q61831178",
+   "sl": 326
+  },
+  {
+   "label": "Tomodachi Life",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q16269165",
+   "sl": 325
+  },
+  {
+   "label": "Miitopia",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q28407595",
+   "sl": 324
+  },
+  {
+   "label": "Super Smash Bros.",
+   "aliases": [
+    "Smash Bros",
+    "Smash"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q870981",
+   "sl": 323
+  },
+  {
+   "label": "Super Mario Run",
+   "aliases": [
+    "Mario Run"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q26831232",
+   "sl": 323
+  },
+  {
+   "label": "Super Smash Bros. Melee",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1052131",
+   "sl": 322
+  },
+  {
+   "label": "Super Smash Bros. Brawl",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q843131",
+   "sl": 321
+  },
+  {
+   "label": "Super Smash Bros. Ultimate",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q54093632",
+   "sl": 320
+  },
+  {
+   "label": "Super Mario Kart",
+   "aliases": [
+    "Mario Kart"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1061560",
+   "sl": 320
+  },
+  {
+   "label": "Yoshi's Story",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2337280",
+   "sl": 319
+  },
+  {
+   "label": "Yoshi's Woolly World",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q11955503",
+   "sl": 318
+  },
+  {
+   "label": "Yoshi's Crafted World",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q30612356",
+   "sl": 317
+  },
+  {
+   "label": "Mario Kart 64",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1046604",
+   "sl": 317
+  },
+  {
+   "label": "Tetris (Game Boy)",
+   "aliases": [
+    "Tetris"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q3519191",
+   "sl": 316
+  },
+  {
+   "label": "Nintendo Switch Sports",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q110875040",
+   "sl": 315
+  },
+  {
+   "label": "1-2-Switch",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28308644",
+   "sl": 314
+  },
+  {
+   "label": "Mario Kart: Super Circuit",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2068675",
+   "sl": 314
+  },
+  {
+   "label": "Astral Chain",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q61727129",
+   "sl": 313
+  },
+  {
+   "label": "Wave Race 64",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q3142278",
+   "sl": 312
+  },
+  {
+   "label": "1080 Snowboarding",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q168615",
+   "sl": 311
+  },
+  {
+   "label": "Mario Kart: Double Dash!!",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q5721431",
+   "sl": 311
+  },
+  {
+   "label": "Professor Layton and the Curious Village",
+   "aliases": [
+    "Professor Layton"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1195476",
+   "sl": 310
+  },
+  {
+   "label": "Link's Awakening",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1060323",
+   "sl": 309
+  },
+  {
+   "label": "Skyward Sword",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "m",
+   "sl": 308
+  },
+  {
+   "label": "Mario Kart DS",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q858564",
+   "sl": 308
+  },
+  {
+   "label": "Hyrule Warriors",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15361287",
+   "sl": 307
+  },
+  {
+   "label": "Echoes of Wisdom",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q126722717",
+   "sl": 306
+  },
+  {
+   "label": "Mario Kart Wii",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q838707",
+   "sl": 305
+  },
+  {
+   "label": "Mario Kart 7",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1117024",
+   "sl": 302
+  },
+  {
+   "label": "Mario Kart 8",
+   "aliases": [
+    "Mario Kart 8 Deluxe"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q13427106",
+   "sl": 299
+  },
+  {
+   "label": "Mario Kart Tour",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q47530747",
+   "sl": 296
+  },
+  {
+   "label": "Mario Kart Live: Home Circuit",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q98844808",
+   "sl": 293
+  },
+  {
+   "label": "Mario Kart World",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q131767872",
+   "sl": 290
+  },
+  {
+   "label": "Mario Party",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q6507722",
+   "sl": 287
+  },
+  {
+   "label": "Mario Party 2",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1205676",
+   "sl": 284
+  },
+  {
+   "label": "Mario Party 3",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q743187",
+   "sl": 281
+  },
+  {
+   "label": "Mario Party 4",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1205293",
+   "sl": 278
+  },
+  {
+   "label": "Mario Party 5",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1206280",
+   "sl": 275
+  },
+  {
+   "label": "Mario Party 6",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1211015",
+   "sl": 272
+  },
+  {
+   "label": "Mario Party 7",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1205277",
+   "sl": 269
+  },
+  {
+   "label": "Mario Party 8",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q769042",
+   "sl": 266
+  },
+  {
+   "label": "Mario Party 9",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q608920",
+   "sl": 263
+  },
+  {
+   "label": "Mario Party 10",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17157196",
+   "sl": 260
+  },
+  {
+   "label": "Mario Party DS",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q509177",
+   "sl": 257
+  },
+  {
+   "label": "Super Mario Party",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q54936079",
+   "sl": 254
+  },
+  {
+   "label": "Mario Party Superstars",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q107250201",
+   "sl": 251
+  },
+  {
+   "label": "Super Mario Party Jamboree",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q126723011",
+   "sl": 248
+  },
+  {
+   "label": "Super Mario RPG",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1063119",
+   "sl": 245
+  },
+  {
+   "label": "Paper Mario",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q149998",
+   "sl": 242
+  },
+  {
+   "label": "Paper Mario: The Thousand-Year Door",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1075255",
+   "sl": 239
+  },
+  {
+   "label": "Super Paper Mario",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q522508",
+   "sl": 236
+  },
+  {
+   "label": "Paper Mario: Sticker Star",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q764736",
+   "sl": 233
+  },
+  {
+   "label": "Paper Mario: Color Splash",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q23001119",
+   "sl": 230
+  },
+  {
+   "label": "Paper Mario: The Origami King",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q94397518",
+   "sl": 227
+  },
+  {
+   "label": "Mario & Luigi: Superstar Saga",
+   "aliases": [
+    "Mario ve Luigi"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1797550",
+   "sl": 224
+  },
+  {
+   "label": "Mario & Luigi: Partners in Time",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1797666",
+   "sl": 221
+  },
+  {
+   "label": "Mario & Luigi: Bowser's Inside Story",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q2079919",
+   "sl": 218
+  },
+  {
+   "label": "Mario & Luigi: Dream Team",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q4779680",
+   "sl": 215
+  },
+  {
+   "label": "Mario & Luigi: Paper Jam",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20128243",
+   "sl": 212
+  },
+  {
+   "label": "Mario & Luigi: Brothership",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q126722673",
+   "sl": 209
+  },
+  {
+   "label": "Luigi's Mansion",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q984029",
+   "sl": 206
+  },
+  {
+   "label": "Luigi's Mansion 2",
+   "aliases": [
+    "Luigi's Mansion: Dark Moon"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q2298261",
+   "sl": 203
+  },
+  {
+   "label": "Luigi's Mansion 3",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q56641109",
+   "sl": 200
+  },
+  {
+   "label": "Mario Tennis",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q2397985",
+   "sl": 197
+  },
+  {
+   "label": "Mario Tennis Aces",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q47208788",
+   "sl": 194
+  },
+  {
+   "label": "Mario Power Tennis",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1156917",
+   "sl": 191
+  },
+  {
+   "label": "Mario Golf",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1758447",
+   "sl": 188
+  },
+  {
+   "label": "Mario Golf: Super Rush",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q105552962",
+   "sl": 185
+  },
+  {
+   "label": "Mario Strikers",
+   "aliases": [
+    "Super Mario Strikers"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1476209",
+   "sl": 182
+  },
+  {
+   "label": "Mario Strikers Charged",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1060037",
+   "sl": 179
+  },
+  {
+   "label": "Mario Strikers: Battle League",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q110876089",
+   "sl": 176
+  },
+  {
+   "label": "Mario & Sonic at the Olympic Games",
+   "aliases": [
+    "Mario ve Sonic"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1141627",
+   "sl": 173
+  },
+  {
+   "label": "Dr. Mario",
+   "aliases": [
+    "Doktor Mario"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1198580",
+   "sl": 170
+  },
+  {
+   "label": "Mario Paint",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1809250",
+   "sl": 167
+  },
+  {
+   "label": "Mario's Picross",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1621156",
+   "sl": 164
+  },
+  {
+   "label": "Mario Pinball Land",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1091226",
+   "sl": 161
+  },
+  {
+   "label": "Mario Superstar Baseball",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2409390",
+   "sl": 158
+  },
+  {
+   "label": "Mario Hoops 3-on-3",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2318304",
+   "sl": 155
+  },
+  {
+   "label": "Mario vs. Donkey Kong",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1574163",
+   "sl": 152
+  },
+  {
+   "label": "Mario + Rabbids Kingdom Battle",
+   "aliases": [
+    "Mario Rabbids"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q30246427",
+   "sl": 149
+  },
+  {
+   "label": "Mario + Rabbids Sparks of Hope",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q107208619",
+   "sl": 146
+  },
+  {
+   "label": "Super Princess Peach",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1996527",
+   "sl": 143
+  },
+  {
+   "label": "Princess Peach: Showtime!",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q119833226",
+   "sl": 140
+  },
+  {
+   "label": "Mario Is Missing!",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q2517563",
+   "sl": 137
+  },
+  {
+   "label": "Hotel Mario",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1368183",
+   "sl": 134
+  },
+  {
+   "label": "Mario Clash",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q2215664",
+   "sl": 131
+  },
+  {
+   "label": "Mario's Tennis",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q2698314",
+   "sl": 128
+  },
+  {
+   "label": "Captain Toad: Treasure Tracker",
+   "aliases": [
+    "Captain Toad"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17157041",
+   "sl": 125
+  }
+ ]
+}

@@ -1,0 +1,744 @@
+{
+ "pool": "noel_filmi",
+ "mode": "a",
+ "yearKind": "vizyon",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Evde Tek Başına",
+   "aliases": [
+    "Home Alone"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q105031",
+   "sl": 399
+  },
+  {
+   "label": "Evde Tek Başına 2",
+   "aliases": [
+    "Home Alone 2"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q221202",
+   "sl": 398
+  },
+  {
+   "label": "Grinch",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q134605558",
+   "sl": 397
+  },
+  {
+   "label": "The Grinch",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q15632949",
+   "sl": 396
+  },
+  {
+   "label": "Kutup Ekspresi",
+   "aliases": [
+    "The Polar Express"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q862197",
+   "sl": 395
+  },
+  {
+   "label": "Aşk Her Yerde",
+   "aliases": [
+    "Love Actually"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q190588",
+   "sl": 394
+  },
+  {
+   "label": "Zor Ölüm",
+   "aliases": [
+    "Die Hard"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q105598",
+   "sl": 393
+  },
+  {
+   "label": "Şahane Hayat",
+   "aliases": [
+    "It's a Wonderful Life"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q204191",
+   "sl": 392
+  },
+  {
+   "label": "Elf",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q949879",
+   "sl": 391
+  },
+  {
+   "label": "Noel Gecesi Kâbusu",
+   "aliases": [
+    "The Nightmare Before Christmas"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q322328",
+   "sl": 390
+  },
+  {
+   "label": "Bir Noel Şarkısı",
+   "aliases": [
+    "Yeni Yıl Şarkısı",
+    "A Christmas Carol",
+    "Noel Şarkısı"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q86791",
+   "sl": 389
+  },
+  {
+   "label": "Klaus",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q67208596",
+   "sl": 388
+  },
+  {
+   "label": "Makas Eller",
+   "aliases": [
+    "Edward Scissorhands"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q217182",
+   "sl": 387
+  },
+  {
+   "label": "Gremlinler",
+   "aliases": [
+    "Gremlins"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q241958",
+   "sl": 386
+  },
+  {
+   "label": "Kötü Noel Baba",
+   "aliases": [
+    "Bad Santa"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q527380",
+   "sl": 385
+  },
+  {
+   "label": "Noel Günlükleri",
+   "aliases": [
+    "The Christmas Chronicles"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q56615750",
+   "sl": 384
+  },
+  {
+   "label": "Yılbaşı Gecesi",
+   "aliases": [
+    "New Year's Eve"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1052260",
+   "sl": 383
+  },
+  {
+   "label": "The Holiday",
+   "aliases": [
+    "Tatil"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q478748",
+   "sl": 382
+  },
+  {
+   "label": "Harry ve Sally Tanışınca",
+   "aliases": [
+    "Harry ile Sally Tanışınca",
+    "When Harry Met Sally"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q471169",
+   "sl": 381
+  },
+  {
+   "label": "Neşeli Yıllar",
+   "aliases": [
+    "Last Christmas"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q60370884",
+   "sl": 380
+  },
+  {
+   "label": "Krampus",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q19627473",
+   "sl": 379
+  },
+  {
+   "label": "Violent Night",
+   "aliases": [
+    "Vahşi Gece"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q111170246",
+   "sl": 378
+  },
+  {
+   "label": "Batman Dönüyor",
+   "aliases": [
+    "Batman Returns"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q189054",
+   "sl": 377
+  },
+  {
+   "label": "Noel Baba",
+   "aliases": [
+    "The Santa Clause"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q497850",
+   "sl": 376
+  },
+  {
+   "label": "Jingle All the Way",
+   "aliases": [
+    "Sözünü Tut Baba"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1064530",
+   "sl": 375
+  },
+  {
+   "label": "White Christmas",
+   "aliases": [
+    "Beyaz Noel"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "Q1570133",
+   "sl": 374
+  },
+  {
+   "label": "34. Sokakta Mucize",
+   "aliases": [
+    "Miracle on 34th Street"
+   ],
+   "year": 1947,
+   "approx": false,
+   "src": "Q1467214",
+   "sl": 373
+  },
+  {
+   "label": "Holiday Inn",
+   "aliases": [],
+   "year": 1942,
+   "approx": false,
+   "src": "Q1431567",
+   "sl": 372
+  },
+  {
+   "label": "A Christmas Story",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q556933",
+   "sl": 371
+  },
+  {
+   "label": "Gözleri Tamamen Kapalı",
+   "aliases": [
+    "Eyes Wide Shut"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q209481",
+   "sl": 370
+  },
+  {
+   "label": "Serendipity",
+   "aliases": [
+    "Tesadüf"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q971468",
+   "sl": 369
+  },
+  {
+   "label": "Carol",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q15963780",
+   "sl": 368
+  },
+  {
+   "label": "Arthur Christmas",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q711918",
+   "sl": 367
+  },
+  {
+   "label": "Rise of the Guardians",
+   "aliases": [
+    "Efsane Beşli"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q136625",
+   "sl": 366
+  },
+  {
+   "label": "Red One",
+   "aliases": [
+    "Kod Adı Kırmızı"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q114876737",
+   "sl": 365
+  },
+  {
+   "label": "Falling for Christmas",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q111165344",
+   "sl": 364
+  },
+  {
+   "label": "The Princess Switch",
+   "aliases": [
+    "Prenses Değişimi"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q55762016",
+   "sl": 363
+  },
+  {
+   "label": "A Christmas Prince",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q43401863",
+   "sl": 362
+  },
+  {
+   "label": "Four Christmases",
+   "aliases": [
+    "Dört Noel"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q315592",
+   "sl": 361
+  },
+  {
+   "label": "Christmas with the Kranks",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q957894",
+   "sl": 360
+  },
+  {
+   "label": "Fred Claus",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1212854",
+   "sl": 359
+  },
+  {
+   "label": "Deck the Halls",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q883773",
+   "sl": 358
+  },
+  {
+   "label": "Scrooged",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q535395",
+   "sl": 357
+  },
+  {
+   "label": "National Lampoon's Christmas Vacation",
+   "aliases": [
+    "Christmas Vacation"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1421476",
+   "sl": 356
+  },
+  {
+   "label": "Black Christmas",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q783069",
+   "sl": 355
+  },
+  {
+   "label": "Joyeux Noel",
+   "aliases": [
+    "Mutlu Noeller"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q72090",
+   "sl": 354
+  },
+  {
+   "label": "The Family Stone",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1064838",
+   "sl": 353
+  },
+  {
+   "label": "While You Were Sleeping",
+   "aliases": [
+    "Sen Uyurken"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q492093",
+   "sl": 352
+  },
+  {
+   "label": "Happiest Season",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q60852007",
+   "sl": 351
+  },
+  {
+   "label": "Trading Places",
+   "aliases": [
+    "Takas"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q504151",
+   "sl": 350
+  },
+  {
+   "label": "Lethal Weapon",
+   "aliases": [
+    "Cehennem Silahı"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q462447",
+   "sl": 349
+  },
+  {
+   "label": "The Muppet Christmas Carol",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q714721",
+   "sl": 348
+  },
+  {
+   "label": "Jack Frost",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1286551",
+   "sl": 347
+  },
+  {
+   "label": "Fındıkkıran ve Dört Diyar",
+   "aliases": [
+    "The Nutcracker and the Four Realms"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q24290097",
+   "sl": 346
+  },
+  {
+   "label": "Anna and the Apocalypse",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q36491853",
+   "sl": 345
+  },
+  {
+   "label": "Office Christmas Party",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q23755403",
+   "sl": 344
+  },
+  {
+   "label": "The Night Before",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18155444",
+   "sl": 343
+  },
+  {
+   "label": "Just Friends",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1292187",
+   "sl": 342
+  },
+  {
+   "label": "About a Boy",
+   "aliases": [
+    "Bir Erkek Hakkında"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1129227",
+   "sl": 341
+  },
+  {
+   "label": "Hawkeye",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q65980843",
+   "sl": 340
+  },
+  {
+   "label": "Spirited",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q107463341",
+   "sl": 339
+  },
+  {
+   "label": "Candy Cane Lane",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q116846281",
+   "sl": 338
+  },
+  {
+   "label": "Karlar Ülkesi: Olaf'ın Macerası",
+   "aliases": [
+    "Olaf's Frozen Adventure"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q30318729",
+   "sl": 335
+  },
+  {
+   "label": "Shrek the Halls",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q388517",
+   "sl": 334
+  },
+  {
+   "label": "The Snowman",
+   "aliases": [
+    "Kardan Adam"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q1196717",
+   "sl": 333
+  },
+  {
+   "label": "Rudolph the Red-Nosed Reindeer",
+   "aliases": [
+    "Rudolph"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q726898",
+   "sl": 332
+  },
+  {
+   "label": "How the Grinch Stole Christmas",
+   "aliases": [
+    "Grinch (1966)"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q251801",
+   "sl": 331
+  },
+  {
+   "label": "A Charlie Brown Christmas",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q1393337",
+   "sl": 330
+  },
+  {
+   "label": "Terrifier 3",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q119821866",
+   "sl": 327
+  },
+  {
+   "label": "Carry-On",
+   "aliases": [
+    "El Bagajı"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q115917655",
+   "sl": 326
+  },
+  {
+   "label": "Better Watch Out",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q28768860",
+   "sl": 325
+  },
+  {
+   "label": "That Christmas",
+   "aliases": [
+    "O Noel"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q112726939",
+   "sl": 324
+  },
+  {
+   "label": "Noelle",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q39765162",
+   "sl": 323
+  },
+  {
+   "label": "Get Santa",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q16838897",
+   "sl": 322
+  },
+  {
+   "label": "Santa Claus: The Movie",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q913839",
+   "sl": 321
+  },
+  {
+   "label": "Deadly Games",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "m",
+   "sl": 320
+  },
+  {
+   "label": "Hot Frosty",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q125948108",
+   "sl": 319
+  },
+  {
+   "label": "The Holdovers",
+   "aliases": [
+    "Sınıfta Kalanlar"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q112114745",
+   "sl": 318
+  },
+  {
+   "label": "In Bruges",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q244931",
+   "sl": 317
+  },
+  {
+   "label": "Kiss Kiss Bang Bang",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1423695",
+   "sl": 316
+  },
+  {
+   "label": "Iron Man 3",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q209538",
+   "sl": 315
+  }
+ ]
+}

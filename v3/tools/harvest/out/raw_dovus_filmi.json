@@ -1,0 +1,791 @@
+{
+ "pool": "dovus_filmi",
+ "mode": "a",
+ "yearKind": "ilk-yayin",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Ejderin Dönüşü",
+   "aliases": [
+    "Enter the Dragon"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q331617",
+   "sl": 399
+  },
+  {
+   "label": "Karate Kid",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q327685",
+   "sl": 398
+  },
+  {
+   "label": "Kung Fu Panda",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q4596628",
+   "sl": 397
+  },
+  {
+   "label": "Ip Man",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q573743",
+   "sl": 396
+  },
+  {
+   "label": "Ip Man 2",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1193433",
+   "sl": 395
+  },
+  {
+   "label": "Ip Man 3",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q19757672",
+   "sl": 394
+  },
+  {
+   "label": "Kaplan ve Ejderha",
+   "aliases": [
+    "Crouching Tiger Hidden Dragon"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q273978",
+   "sl": 393
+  },
+  {
+   "label": "Kill Bill",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "m",
+   "sl": 392
+  },
+  {
+   "label": "Kill Bill 2",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "m",
+   "sl": 391
+  },
+  {
+   "label": "Matrix",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q83495",
+   "sl": 390
+  },
+  {
+   "label": "Kan Sporu",
+   "aliases": [
+    "Bloodsport"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q724960",
+   "sl": 389
+  },
+  {
+   "label": "Kickboxer",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q544098",
+   "sl": 388
+  },
+  {
+   "label": "Öfkenin Yumruğu",
+   "aliases": [
+    "Fist of Fury"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q253565",
+   "sl": 387
+  },
+  {
+   "label": "Büyük Patron",
+   "aliases": [
+    "The Big Boss"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q470374",
+   "sl": 386
+  },
+  {
+   "label": "Ölüm Oyunu",
+   "aliases": [
+    "Game of Death"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q854576",
+   "sl": 385
+  },
+  {
+   "label": "Sarhoş Usta",
+   "aliases": [
+    "Drunken Master"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q838514",
+   "sl": 384
+  },
+  {
+   "label": "Sarhoş Usta 2",
+   "aliases": [
+    "Drunken Master II"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1261372",
+   "sl": 383
+  },
+  {
+   "label": "Polis Hikâyesi",
+   "aliases": [
+    "Police Story"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q594033",
+   "sl": 382
+  },
+  {
+   "label": "Bitirim İkili",
+   "aliases": [
+    "Rush Hour"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q255342",
+   "sl": 381
+  },
+  {
+   "label": "Bitirim İkili 2",
+   "aliases": [
+    "Rush Hour 2"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q830208",
+   "sl": 380
+  },
+  {
+   "label": "Ong-Bak",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "m",
+   "sl": 379
+  },
+  {
+   "label": "Tom Yum Goong",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Baskın",
+   "aliases": [
+    "The Raid"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1573662",
+   "sl": 377
+  },
+  {
+   "label": "The Raid 2",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q13385946",
+   "sl": 376
+  },
+  {
+   "label": "Hero",
+   "aliases": [
+    "Kahraman"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q260379",
+   "sl": 375
+  },
+  {
+   "label": "Parlayan Hançerler",
+   "aliases": [
+    "House of Flying Daggers"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q369388",
+   "sl": 374
+  },
+  {
+   "label": "Kung Fu Sokağı",
+   "aliases": [
+    "Kung Fu Hustle"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q470759",
+   "sl": 373
+  },
+  {
+   "label": "Shaolin Soccer",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q536299",
+   "sl": 372
+  },
+  {
+   "label": "Korkusuz",
+   "aliases": [
+    "Fearless"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q633571",
+   "sl": 371
+  },
+  {
+   "label": "Warrior",
+   "aliases": [
+    "Savaşçı"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1415964",
+   "sl": 370
+  },
+  {
+   "label": "Rocky",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q188652",
+   "sl": 369
+  },
+  {
+   "label": "Cobra Kai",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q48326845",
+   "sl": 368
+  },
+  {
+   "label": "Ninja Kaplumbağalar",
+   "aliases": [
+    "Teenage Mutant Ninja Turtles"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q58439",
+   "sl": 367
+  },
+  {
+   "label": "Mortal Kombat",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q819196",
+   "sl": 366
+  },
+  {
+   "label": "Mortal Kombat (2021)",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q63862159",
+   "sl": 365
+  },
+  {
+   "label": "Street Fighter",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1138659",
+   "sl": 364
+  },
+  {
+   "label": "Kung Fu",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q1247186",
+   "sl": 363
+  },
+  {
+   "label": "Yasak Krallık",
+   "aliases": [
+    "The Forbidden Kingdom"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q176568",
+   "sl": 362
+  },
+  {
+   "label": "Karate Kid (2010)",
+   "aliases": [
+    "Karateci Çocuk"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "Cehennemden Çıkış",
+   "aliases": [
+    "Undisputed"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1269212",
+   "sl": 360
+  },
+  {
+   "label": "Undisputed 2",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1078365",
+   "sl": 359
+  },
+  {
+   "label": "Romeo Ölmeli",
+   "aliases": [
+    "Romeo Must Die"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q748080",
+   "sl": 358
+  },
+  {
+   "label": "Ejderin Öpücüğü",
+   "aliases": [
+    "Kiss of the Dragon"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q471913",
+   "sl": 357
+  },
+  {
+   "label": "Tek",
+   "aliases": [
+    "The One"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q785098",
+   "sl": 356
+  },
+  {
+   "label": "Son Samuray",
+   "aliases": [
+    "The Last Samurai"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q207130",
+   "sl": 355
+  },
+  {
+   "label": "Yedi Samuray",
+   "aliases": [
+    "Seven Samurai"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "Q189540",
+   "sl": 354
+  },
+  {
+   "label": "John Wick",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15732802",
+   "sl": 353
+  },
+  {
+   "label": "Shang-Chi",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q65768589",
+   "sl": 352
+  },
+  {
+   "label": "Mulan",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q537407",
+   "sl": 351
+  },
+  {
+   "label": "Ninja Assassin",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q671631",
+   "sl": 350
+  },
+  {
+   "label": "Çelik Yumruklar",
+   "aliases": [
+    "The Man with the Iron Fists"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q261759",
+   "sl": 349
+  },
+  {
+   "label": "Büyük Usta",
+   "aliases": [
+    "The Grandmaster"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q1155695",
+   "sl": 348
+  },
+  {
+   "label": "Shaolin Tapınağı",
+   "aliases": [
+    "Shaolin Temple"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q2651448",
+   "sl": 347
+  },
+  {
+   "label": "36. Oda",
+   "aliases": [
+    "The 36th Chamber of Shaolin"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q572563",
+   "sl": 346
+  },
+  {
+   "label": "Çin'de Bir Zamanlar",
+   "aliases": [
+    "Once Upon a Time in China"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q947446",
+   "sl": 345
+  },
+  {
+   "label": "Yumruk Efsanesi",
+   "aliases": [
+    "Fist of Legend"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1001759",
+   "sl": 344
+  },
+  {
+   "label": "Tai Chi Master",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q471919",
+   "sl": 343
+  },
+  {
+   "label": "Baki",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Naruto",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q25929253",
+   "sl": 340
+  },
+  {
+   "label": "Into the Badlands",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q19798711",
+   "sl": 339
+  },
+  {
+   "label": "Warrior (dizi)",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "m",
+   "sl": 338
+  },
+  {
+   "label": "Walker Texas Ranger",
+   "aliases": [
+    "Walker"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q426432",
+   "sl": 337
+  },
+  {
+   "label": "Power Rangers",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q333156",
+   "sl": 336
+  },
+  {
+   "label": "Demir Yumruk",
+   "aliases": [
+    "Iron Fist"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q21148896",
+   "sl": 335
+  },
+  {
+   "label": "Daredevil",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q16977365",
+   "sl": 334
+  },
+  {
+   "label": "Şogun",
+   "aliases": [
+    "Shogun"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q56276181",
+   "sl": 333
+  },
+  {
+   "label": "Best of the Best",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1467897",
+   "sl": 331
+  },
+  {
+   "label": "Aslan Yürek",
+   "aliases": [
+    "Lionheart"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q581960",
+   "sl": 330
+  },
+  {
+   "label": "Çifte Darbe",
+   "aliases": [
+    "Double Impact"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q847545",
+   "sl": 329
+  },
+  {
+   "label": "Tek Kollu Kahraman",
+   "aliases": [
+    "One-Armed Swordsman"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "Q1082898",
+   "sl": 328
+  },
+  {
+   "label": "Ninja III",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "m",
+   "sl": 327
+  },
+  {
+   "label": "American Ninja",
+   "aliases": [
+    "Amerikan Ninja"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q464294",
+   "sl": 326
+  },
+  {
+   "label": "3 Ninja",
+   "aliases": [
+    "3 Ninjas"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q2363062",
+   "sl": 325
+  },
+  {
+   "label": "Kung Pow",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "m",
+   "sl": 323
+  },
+  {
+   "label": "Chocolate",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q466354",
+   "sl": 322
+  },
+  {
+   "label": "Kung Fu Jungle",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q16071048",
+   "sl": 321
+  },
+  {
+   "label": "SPL",
+   "aliases": [
+    "Kill Zone"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q656966",
+   "sl": 320
+  },
+  {
+   "label": "Flash Point",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q544642",
+   "sl": 319
+  },
+  {
+   "label": "Boyka",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 318
+  },
+  {
+   "label": "Triple Threat",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q39069735",
+   "sl": 317
+  },
+  {
+   "label": "Karate Kid: Efsaneler",
+   "aliases": [
+    "Karate Kid Legends"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q124246470",
+   "sl": 316
+  },
+  {
+   "label": "Ballerina",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q84713105",
+   "sl": 315
+  },
+  {
+   "label": "Kung Fu Yoga",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q19961444",
+   "sl": 314
+  },
+  {
+   "label": "The Foreigner",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q22252048",
+   "sl": 313
+  },
+  {
+   "label": "Creed",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18822138",
+   "sl": 312
+  },
+  {
+   "label": "Never Back Down",
+   "aliases": [
+    "Asla Pes Etme"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q165268",
+   "sl": 311
+  },
+  {
+   "label": "Dünyayı Kurtaran Adam",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q1271948",
+   "sl": 310
+  }
+ ]
+}

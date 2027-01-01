@@ -65,7 +65,7 @@
     ["Kara delik",["Kara delikler"],1916,"Q589",344,0],
     ["Evrenin genişlemesi",["Hubble yasası"],1929,"m",343,2],
     ["Büyük patlama",["Big Bang"],1927,"Q323",342,0],
-    ["Kozmik mikrodalga arka plan ışıması",["Kozmik ışıma"],1965,"m",341,10],
+    ["Kozmik mikrodalga arka plan ışıması",["Kozmik arka plan ışıması","Kozmik ışıma"],1965,"m",341,2],
     ["Karanlık madde",[],1933,"Q79925",340,0],
     ["Karanlık enerji",[],1998,"Q18343",339,0],
     ["Ötegezegen",["Ötegezegenler","Güneş dışı gezegen"],1992,"Q44559",338,0],

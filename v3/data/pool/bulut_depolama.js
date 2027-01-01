@@ -20,7 +20,7 @@
     ["RapidShare",["Rapid Share"],2002,"Q208194",390,0],
     ["lifebox",["Turkcell Depo","Akıllı Depo"],2014,"m",389,2],
     ["Hotfile",[],null,"m",388,2],
-    ["4shared",[],2005,"Q973569",387,8],
+    ["4shared",["4 shared"],2005,"Q973569",387,0],
     ["pCloud",[],2013,"Q25484955",385,0],
     ["Google Fotoğraflar",["Google Photos"],2015,"Q20007086",384,0],
     ["Amazon S3",["AWS S3","Amazon Web Services","AWS"],2006,"Q2593067",382,0],

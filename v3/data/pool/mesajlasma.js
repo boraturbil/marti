@@ -8,7 +8,7 @@
   license: [],
   cols: ["label","aliases","year","src","sl","f"],
   rows: [
-    ["WhatsApp",["vatsap"],2009,"Q1049511",137,8],
+    ["WhatsApp",["vatsap","wp"],2009,"Q1049511",137,0],
     ["Telegram",[],2013,"Q15616276",122,0],
     ["Skype",[],2003,"Q40984",112,0],
     ["Snapchat",[],2011,"Q333618",83,0],

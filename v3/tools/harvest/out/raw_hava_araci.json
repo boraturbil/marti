@@ -1,0 +1,898 @@
+{
+ "pool": "hava_araci",
+ "mode": "a",
+ "yearKind": "ilk-ucus",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Uçak",
+   "aliases": [
+    "Wright Flyer"
+   ],
+   "year": 1903,
+   "approx": false,
+   "src": "m",
+   "sl": 399
+  },
+  {
+   "label": "Helikopter",
+   "aliases": [],
+   "year": 1939,
+   "approx": false,
+   "src": "m",
+   "sl": 398
+  },
+  {
+   "label": "Sıcak Hava Balonu",
+   "aliases": [
+    "Balon"
+   ],
+   "year": 1783,
+   "approx": false,
+   "src": "m",
+   "sl": 397
+  },
+  {
+   "label": "Zeplin",
+   "aliases": [
+    "LZ 1"
+   ],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "İnsansız Hava Aracı",
+   "aliases": [
+    "İHA",
+    "SİHA"
+   ],
+   "year": 1917,
+   "approx": true,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Planör",
+   "aliases": [],
+   "year": 1853,
+   "approx": false,
+   "src": "m",
+   "sl": 395
+  },
+  {
+   "label": "Paraşüt",
+   "aliases": [],
+   "year": 1797,
+   "approx": false,
+   "src": "m",
+   "sl": 394
+  },
+  {
+   "label": "Yamaç Paraşütü",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "m",
+   "sl": 393
+  },
+  {
+   "label": "Delta Kanat",
+   "aliases": [
+    "Yelken Kanat"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "m",
+   "sl": 392
+  },
+  {
+   "label": "Jet Uçağı",
+   "aliases": [
+    "Jet",
+    "Heinkel He 178"
+   ],
+   "year": 1939,
+   "approx": false,
+   "src": "Q161540",
+   "sl": 391
+  },
+  {
+   "label": "Roket",
+   "aliases": [],
+   "year": 1926,
+   "approx": false,
+   "src": "m",
+   "sl": 390
+  },
+  {
+   "label": "Uzay Mekiği",
+   "aliases": [
+    "Space Shuttle",
+    "Columbia"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "m",
+   "sl": 389
+  },
+  {
+   "label": "Concorde",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "m",
+   "sl": 388
+  },
+  {
+   "label": "Boeing 747",
+   "aliases": [
+    "Jumbo Jet"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q179",
+   "sl": 387
+  },
+  {
+   "label": "Boeing 737",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q6387",
+   "sl": 386
+  },
+  {
+   "label": "Boeing 777",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q6425",
+   "sl": 385
+  },
+  {
+   "label": "Boeing 787",
+   "aliases": [
+    "Dreamliner"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Boeing 707",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "Q6394",
+   "sl": 383
+  },
+  {
+   "label": "Airbus A320",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q6475",
+   "sl": 382
+  },
+  {
+   "label": "Airbus A380",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "m",
+   "sl": 381
+  },
+  {
+   "label": "Airbus A350",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "m",
+   "sl": 380
+  },
+  {
+   "label": "Airbus A300",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "m",
+   "sl": 379
+  },
+  {
+   "label": "Airbus A330",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "F-16",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "m",
+   "sl": 377
+  },
+  {
+   "label": "F-35",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "m",
+   "sl": 376
+  },
+  {
+   "label": "F-22",
+   "aliases": [
+    "Raptor"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q5423599",
+   "sl": 375
+  },
+  {
+   "label": "F-15",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "F-14",
+   "aliases": [
+    "Tomcat"
+   ],
+   "year": 1970,
+   "approx": false,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "F-4",
+   "aliases": [
+    "Phantom",
+    "F-4 Phantom"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q151432",
+   "sl": 372
+  },
+  {
+   "label": "F-5",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "F/A-18",
+   "aliases": [
+    "Hornet"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "SR-71",
+   "aliases": [
+    "Blackbird"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "B-2",
+   "aliases": [
+    "Hayalet Uçak"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "m",
+   "sl": 368
+  },
+  {
+   "label": "B-52",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "m",
+   "sl": 367
+  },
+  {
+   "label": "F-117",
+   "aliases": [
+    "Nighthawk"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "U-2",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q189064",
+   "sl": 365
+  },
+  {
+   "label": "Bayraktar TB2",
+   "aliases": [
+    "TB2"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17501733",
+   "sl": 364
+  },
+  {
+   "label": "Akıncı",
+   "aliases": [
+    "Bayraktar Akıncı"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "m",
+   "sl": 363
+  },
+  {
+   "label": "Kızılelma",
+   "aliases": [
+    "Bayraktar Kızılelma"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "m",
+   "sl": 362
+  },
+  {
+   "label": "KAAN",
+   "aliases": [
+    "TF-X"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "Anka",
+   "aliases": [
+    "TAI Anka"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 360
+  },
+  {
+   "label": "Hürkuş",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "m",
+   "sl": 359
+  },
+  {
+   "label": "Hürjet",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "m",
+   "sl": 358
+  },
+  {
+   "label": "Atak",
+   "aliases": [
+    "T129 Atak",
+    "T129"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 357
+  },
+  {
+   "label": "Gökbey",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "m",
+   "sl": 356
+  },
+  {
+   "label": "Aksungur",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "m",
+   "sl": 355
+  },
+  {
+   "label": "Anka-3",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "m",
+   "sl": 354
+  },
+  {
+   "label": "Nu D.38",
+   "aliases": [
+    "Nuri Demirağ Nu D.38"
+   ],
+   "year": 1944,
+   "approx": false,
+   "src": "m",
+   "sl": 353
+  },
+  {
+   "label": "MiG-29",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "MiG-21",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Su-27",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "Su-35",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "m",
+   "sl": 349
+  },
+  {
+   "label": "Su-57",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 348
+  },
+  {
+   "label": "Mirage 2000",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "m",
+   "sl": 347
+  },
+  {
+   "label": "Rafale",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "m",
+   "sl": 346
+  },
+  {
+   "label": "Eurofighter",
+   "aliases": [
+    "Eurofighter Typhoon",
+    "Typhoon"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "m",
+   "sl": 345
+  },
+  {
+   "label": "Gripen",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "m",
+   "sl": 344
+  },
+  {
+   "label": "Harrier",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "m",
+   "sl": 343
+  },
+  {
+   "label": "Spitfire",
+   "aliases": [],
+   "year": 1936,
+   "approx": false,
+   "src": "m",
+   "sl": 342
+  },
+  {
+   "label": "Messerschmitt Bf 109",
+   "aliases": [
+    "Bf 109"
+   ],
+   "year": 1935,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Me 262",
+   "aliases": [
+    "Messerschmitt Me 262"
+   ],
+   "year": 1942,
+   "approx": false,
+   "src": "m",
+   "sl": 340
+  },
+  {
+   "label": "Stuka",
+   "aliases": [
+    "Ju 87"
+   ],
+   "year": 1935,
+   "approx": false,
+   "src": "m",
+   "sl": 339
+  },
+  {
+   "label": "B-17",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "m",
+   "sl": 338
+  },
+  {
+   "label": "B-29",
+   "aliases": [
+    "Enola Gay"
+   ],
+   "year": 1942,
+   "approx": false,
+   "src": "m",
+   "sl": 337
+  },
+  {
+   "label": "P-51 Mustang",
+   "aliases": [
+    "Mustang"
+   ],
+   "year": 1940,
+   "approx": false,
+   "src": "m",
+   "sl": 336
+  },
+  {
+   "label": "Zero",
+   "aliases": [
+    "Mitsubishi Zero"
+   ],
+   "year": 1939,
+   "approx": false,
+   "src": "Q40156",
+   "sl": 335
+  },
+  {
+   "label": "Spirit of St. Louis",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "Q939784",
+   "sl": 334
+  },
+  {
+   "label": "Apache",
+   "aliases": [
+    "AH-64"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q11284507",
+   "sl": 333
+  },
+  {
+   "label": "Black Hawk",
+   "aliases": [
+    "Sikorsky"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q4920872",
+   "sl": 332
+  },
+  {
+   "label": "Chinook",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "Q209613",
+   "sl": 331
+  },
+  {
+   "label": "Cobra",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "m",
+   "sl": 330
+  },
+  {
+   "label": "Cessna 172",
+   "aliases": [
+    "Cessna"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q244479",
+   "sl": 329
+  },
+  {
+   "label": "DC-3",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "Q190211",
+   "sl": 328
+  },
+  {
+   "label": "Antonov An-225",
+   "aliases": [
+    "Mriya",
+    "An-225"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q178351",
+   "sl": 327
+  },
+  {
+   "label": "Antonov An-124",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "m",
+   "sl": 326
+  },
+  {
+   "label": "C-130",
+   "aliases": [
+    "Hercules"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "m",
+   "sl": 325
+  },
+  {
+   "label": "Airbus A400M",
+   "aliases": [
+    "A400M"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 324
+  },
+  {
+   "label": "Tupolev Tu-144",
+   "aliases": [
+    "Tu-144"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "m",
+   "sl": 323
+  },
+  {
+   "label": "Hindenburg",
+   "aliases": [],
+   "year": 1936,
+   "approx": false,
+   "src": "m",
+   "sl": 322
+  },
+  {
+   "label": "Drone",
+   "aliases": [
+    "Kuadkopter",
+    "Dron"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 321
+  },
+  {
+   "label": "Predator",
+   "aliases": [
+    "MQ-1"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q198024",
+   "sl": 320
+  },
+  {
+   "label": "Reaper",
+   "aliases": [
+    "MQ-9"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "m",
+   "sl": 319
+  },
+  {
+   "label": "Osprey",
+   "aliases": [
+    "V-22"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q83585697",
+   "sl": 318
+  },
+  {
+   "label": "Solar Impulse",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 317
+  },
+  {
+   "label": "Jetpack",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "m",
+   "sl": 315
+  },
+  {
+   "label": "Ingenuity",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q48814715",
+   "sl": 314
+  },
+  {
+   "label": "Uçurtma",
+   "aliases": [],
+   "year": -500,
+   "approx": true,
+   "src": "m",
+   "sl": 313
+  },
+  {
+   "label": "Füze",
+   "aliases": [
+    "V2",
+    "V-2"
+   ],
+   "year": 1942,
+   "approx": false,
+   "src": "m",
+   "sl": 312
+  },
+  {
+   "label": "Sputnik",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "Q170413",
+   "sl": 311
+  },
+  {
+   "label": "Apollo 11",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "m",
+   "sl": 310
+  },
+  {
+   "label": "Starship",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "m",
+   "sl": 309
+  },
+  {
+   "label": "Falcon 9",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 308
+  },
+  {
+   "label": "Otojiro",
+   "aliases": [
+    "Autogyro"
+   ],
+   "year": 1923,
+   "approx": false,
+   "src": "Q208708",
+   "sl": 306
+  },
+  {
+   "label": "Deniz Uçağı",
+   "aliases": [],
+   "year": 1910,
+   "approx": false,
+   "src": "m",
+   "sl": 305
+  },
+  {
+   "label": "Spruce Goose",
+   "aliases": [],
+   "year": 1947,
+   "approx": false,
+   "src": "m",
+   "sl": 304
+  },
+  {
+   "label": "Embraer 190",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q2549320",
+   "sl": 303
+  },
+  {
+   "label": "MD-80",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "m",
+   "sl": 302
+  },
+  {
+   "label": "Blériot XI",
+   "aliases": [],
+   "year": 1909,
+   "approx": false,
+   "src": "Q887098",
+   "sl": 300
+  },
+  {
+   "label": "Fokker Dr.I",
+   "aliases": [
+    "Kızıl Baron'un Uçağı"
+   ],
+   "year": 1917,
+   "approx": false,
+   "src": "m",
+   "sl": 299
+  }
+ ]
+}

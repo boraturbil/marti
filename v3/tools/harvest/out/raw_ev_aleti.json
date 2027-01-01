@@ -1,0 +1,446 @@
+{
+ "pool": "ev_aleti",
+ "mode": "a",
+ "yearKind": "icat-yaklasik",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Elektrikli Süpürge",
+   "aliases": [],
+   "year": 1901,
+   "approx": false,
+   "src": "m",
+   "sl": 399
+  },
+  {
+   "label": "Buzdolabı",
+   "aliases": [],
+   "year": 1913,
+   "approx": false,
+   "src": "m",
+   "sl": 398
+  },
+  {
+   "label": "Çamaşır Makinesi",
+   "aliases": [],
+   "year": 1908,
+   "approx": false,
+   "src": "m",
+   "sl": 397
+  },
+  {
+   "label": "Bulaşık Makinesi",
+   "aliases": [],
+   "year": 1886,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Çay Makinesi",
+   "aliases": [
+    "Elektrikli Çaydanlık"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Mikrodalga Fırın",
+   "aliases": [
+    "Mikrodalga"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "m",
+   "sl": 395
+  },
+  {
+   "label": "Televizyon",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "m",
+   "sl": 394
+  },
+  {
+   "label": "Radyo",
+   "aliases": [],
+   "year": 1895,
+   "approx": false,
+   "src": "m",
+   "sl": 393
+  },
+  {
+   "label": "Ütü",
+   "aliases": [
+    "Elektrikli Ütü"
+   ],
+   "year": 1882,
+   "approx": false,
+   "src": "m",
+   "sl": 392
+  },
+  {
+   "label": "Saç Kurutma Makinesi",
+   "aliases": [
+    "Fön Makinesi"
+   ],
+   "year": 1888,
+   "approx": false,
+   "src": "m",
+   "sl": 391
+  },
+  {
+   "label": "Ekmek Kızartma Makinesi",
+   "aliases": [
+    "Tost Makinesi"
+   ],
+   "year": 1893,
+   "approx": false,
+   "src": "m",
+   "sl": 390
+  },
+  {
+   "label": "Klima",
+   "aliases": [],
+   "year": 1902,
+   "approx": false,
+   "src": "m",
+   "sl": 389
+  },
+  {
+   "label": "Vantilatör",
+   "aliases": [],
+   "year": 1882,
+   "approx": false,
+   "src": "m",
+   "sl": 388
+  },
+  {
+   "label": "Ampul",
+   "aliases": [],
+   "year": 1879,
+   "approx": false,
+   "src": "m",
+   "sl": 387
+  },
+  {
+   "label": "Kahve Makinesi",
+   "aliases": [
+    "Filtre Kahve Makinesi"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "m",
+   "sl": 386
+  },
+  {
+   "label": "Espresso Makinesi",
+   "aliases": [],
+   "year": 1901,
+   "approx": false,
+   "src": "m",
+   "sl": 385
+  },
+  {
+   "label": "Kettle",
+   "aliases": [
+    "Su Isıtıcısı"
+   ],
+   "year": 1922,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Blender",
+   "aliases": [],
+   "year": 1922,
+   "approx": false,
+   "src": "m",
+   "sl": 383
+  },
+  {
+   "label": "Mikser",
+   "aliases": [],
+   "year": 1908,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "Mutfak Robotu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 381
+  },
+  {
+   "label": "Elektrikli Tıraş Makinesi",
+   "aliases": [
+    "Tıraş Makinesi"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "m",
+   "sl": 380
+  },
+  {
+   "label": "Dikiş Makinesi",
+   "aliases": [],
+   "year": 1846,
+   "approx": false,
+   "src": "m",
+   "sl": 379
+  },
+  {
+   "label": "Robot Süpürge",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Airfryer",
+   "aliases": [
+    "Hava Fritözü"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 377
+  },
+  {
+   "label": "Elektrikli Diş Fırçası",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "m",
+   "sl": 376
+  },
+  {
+   "label": "Kurutma Makinesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 375
+  },
+  {
+   "label": "Bilgisayar",
+   "aliases": [],
+   "year": 1945,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "Modem",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "Yazıcı",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "Oyun Konsolu",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "Telefon",
+   "aliases": [],
+   "year": 1876,
+   "approx": false,
+   "src": "Q11035",
+   "sl": 370
+  },
+  {
+   "label": "Cep Telefonu",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "Fırın",
+   "aliases": [
+    "Elektrikli Fırın"
+   ],
+   "year": 1892,
+   "approx": false,
+   "src": "m",
+   "sl": 368
+  },
+  {
+   "label": "İndüksiyonlu Ocak",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "m",
+   "sl": 367
+  },
+  {
+   "label": "Derin Dondurucu",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Davlumbaz",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Hava Temizleyici",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "Kumanda",
+   "aliases": [
+    "Uzaktan Kumanda"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "m",
+   "sl": 363
+  },
+  {
+   "label": "DVD Oynatıcı",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "m",
+   "sl": 362
+  },
+  {
+   "label": "Video Kaset Oynatıcı",
+   "aliases": [
+    "VCR",
+    "Video"
+   ],
+   "year": 1956,
+   "approx": false,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "Lazer Yazıcı",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "m",
+   "sl": 359
+  },
+  {
+   "label": "Matkap",
+   "aliases": [],
+   "year": 1889,
+   "approx": false,
+   "src": "m",
+   "sl": 357
+  },
+  {
+   "label": "Waffle Makinesi",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "m",
+   "sl": 356
+  },
+  {
+   "label": "Ekmek Yapma Makinesi",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "m",
+   "sl": 355
+  },
+  {
+   "label": "Pilav Pişirici",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "m",
+   "sl": 354
+  },
+  {
+   "label": "Saç Düzleştirici",
+   "aliases": [],
+   "year": 1909,
+   "approx": false,
+   "src": "m",
+   "sl": 353
+  },
+  {
+   "label": "Epilatör",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q1347168",
+   "sl": 352
+  },
+  {
+   "label": "Duman Dedektörü",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "LED Ampul",
+   "aliases": [
+    "LED"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "Floresan Lamba",
+   "aliases": [
+    "Floresan"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "m",
+   "sl": 349
+  },
+  {
+   "label": "Akıllı Hoparlör",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "m",
+   "sl": 345
+  }
+ ]
+}

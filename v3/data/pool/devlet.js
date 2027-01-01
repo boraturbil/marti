@@ -339,7 +339,7 @@
     ["Artuklular",["Artuklu"],1102,"Q1133431",33,0],
     ["Saltuklular",[],1071,"Q2031186",20,0],
     ["Hitit İmparatorluğu",["Hititler","Hitit"],-1650,"Q4496560",20,1],
-    ["Batı Trakya Türk Cumhuriyeti",[],1913,"Q1852814",20,8],
+    ["Batı Trakya Türk Cumhuriyeti",["Batı Trakya Bağımsız Hükûmeti"],1913,"Q1852814",20,0],
     ["Mengücekliler",[],1072,"Q1920525",15,0],
     ["Büyük Hun İmparatorluğu",["Hun İmparatorluğu","Büyük Hun","Asya Hun"],-220,"tr:Şyung-nu",3,1],
     ["Avrupa Hun İmparatorluğu",["Avrupa Hun"],370,"tr:Hun İmparatorluğu",3,1],

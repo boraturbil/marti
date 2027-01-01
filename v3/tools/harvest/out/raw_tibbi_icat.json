@@ -1,0 +1,713 @@
+{
+ "pool": "tibbi_icat",
+ "mode": "a",
+ "yearKind": "icat-yaklasik",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Aspirin",
+   "aliases": [],
+   "year": 1899,
+   "approx": false,
+   "src": "Q10420388",
+   "sl": 399
+  },
+  {
+   "label": "Penisilin",
+   "aliases": [],
+   "year": 1928,
+   "approx": false,
+   "src": "Q12190",
+   "sl": 398
+  },
+  {
+   "label": "Çiçek Aşısı",
+   "aliases": [
+    "Aşı"
+   ],
+   "year": 1796,
+   "approx": false,
+   "src": "Q134808",
+   "sl": 397
+  },
+  {
+   "label": "Kuduz Aşısı",
+   "aliases": [],
+   "year": 1885,
+   "approx": false,
+   "src": "Q4007169",
+   "sl": 396
+  },
+  {
+   "label": "Serum",
+   "aliases": [
+    "Serum Torbası"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Röntgen",
+   "aliases": [
+    "X Işını Cihazı"
+   ],
+   "year": 1895,
+   "approx": false,
+   "src": "Q34777",
+   "sl": 395
+  },
+  {
+   "label": "MR",
+   "aliases": [
+    "MR Cihazı",
+    "Manyetik Rezonans"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "m",
+   "sl": 394
+  },
+  {
+   "label": "Tomografi",
+   "aliases": [
+    "Bilgisayarlı Tomografi"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "m",
+   "sl": 393
+  },
+  {
+   "label": "Ultrason",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 392
+  },
+  {
+   "label": "Stetoskop",
+   "aliases": [],
+   "year": 1816,
+   "approx": false,
+   "src": "m",
+   "sl": 391
+  },
+  {
+   "label": "Termometre",
+   "aliases": [],
+   "year": 1714,
+   "approx": false,
+   "src": "m",
+   "sl": 390
+  },
+  {
+   "label": "İnsülin",
+   "aliases": [],
+   "year": 1921,
+   "approx": false,
+   "src": "Q50265665",
+   "sl": 389
+  },
+  {
+   "label": "Anestezi",
+   "aliases": [
+    "Eter Anestezisi"
+   ],
+   "year": 1846,
+   "approx": false,
+   "src": "m",
+   "sl": 388
+  },
+  {
+   "label": "Kloroform",
+   "aliases": [],
+   "year": 1847,
+   "approx": false,
+   "src": "m",
+   "sl": 387
+  },
+  {
+   "label": "EKG",
+   "aliases": [
+    "Elektrokardiyografi"
+   ],
+   "year": 1901,
+   "approx": false,
+   "src": "m",
+   "sl": 386
+  },
+  {
+   "label": "EEG",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "m",
+   "sl": 385
+  },
+  {
+   "label": "Kalp Pili",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Defibrilatör",
+   "aliases": [],
+   "year": 1947,
+   "approx": false,
+   "src": "m",
+   "sl": 383
+  },
+  {
+   "label": "Yapay Kalp",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "Kalp Nakli",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "m",
+   "sl": 381
+  },
+  {
+   "label": "Böbrek Nakli",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "m",
+   "sl": 380
+  },
+  {
+   "label": "Diyaliz Makinesi",
+   "aliases": [
+    "Diyaliz"
+   ],
+   "year": 1943,
+   "approx": false,
+   "src": "m",
+   "sl": 379
+  },
+  {
+   "label": "Çocuk Felci Aşısı",
+   "aliases": [
+    "Polio Aşısı"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Verem Aşısı",
+   "aliases": [
+    "BCG Aşısı",
+    "BCG"
+   ],
+   "year": 1921,
+   "approx": false,
+   "src": "m",
+   "sl": 377
+  },
+  {
+   "label": "Kızamık Aşısı",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "m",
+   "sl": 376
+  },
+  {
+   "label": "HPV Aşısı",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "m",
+   "sl": 375
+  },
+  {
+   "label": "COVID-19 Aşısı",
+   "aliases": [
+    "Korona Aşısı",
+    "BioNTech Aşısı"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "Grip Aşısı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "Tetanos Aşısı",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "Hepatit B Aşısı",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "Doğum Kontrol Hapı",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "Viagra",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "Prozac",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "m",
+   "sl": 368
+  },
+  {
+   "label": "Parasetamol",
+   "aliases": [
+    "Parol",
+    "Tylenol"
+   ],
+   "year": 1877,
+   "approx": false,
+   "src": "m",
+   "sl": 367
+  },
+  {
+   "label": "İbuprofen",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Ozempic",
+   "aliases": [
+    "Semaglutid"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Botoks",
+   "aliases": [
+    "Botox"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "Kontakt Lens",
+   "aliases": [],
+   "year": 1887,
+   "approx": false,
+   "src": "m",
+   "sl": 363
+  },
+  {
+   "label": "Gözlük",
+   "aliases": [],
+   "year": 1286,
+   "approx": true,
+   "src": "m",
+   "sl": 362
+  },
+  {
+   "label": "Lazer Göz Ameliyatı",
+   "aliases": [
+    "LASIK"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "Tüp Bebek",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "m",
+   "sl": 360
+  },
+  {
+   "label": "Yara Bandı",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "m",
+   "sl": 359
+  },
+  {
+   "label": "Enjektör",
+   "aliases": [
+    "Şırınga"
+   ],
+   "year": 1853,
+   "approx": false,
+   "src": "m",
+   "sl": 358
+  },
+  {
+   "label": "Tansiyon Aleti",
+   "aliases": [],
+   "year": 1881,
+   "approx": false,
+   "src": "m",
+   "sl": 357
+  },
+  {
+   "label": "Endoskop",
+   "aliases": [],
+   "year": 1853,
+   "approx": false,
+   "src": "m",
+   "sl": 356
+  },
+  {
+   "label": "Mikroskop",
+   "aliases": [],
+   "year": 1590,
+   "approx": true,
+   "src": "m",
+   "sl": 355
+  },
+  {
+   "label": "Morfin",
+   "aliases": [],
+   "year": 1804,
+   "approx": false,
+   "src": "m",
+   "sl": 354
+  },
+  {
+   "label": "Kinin",
+   "aliases": [],
+   "year": 1820,
+   "approx": false,
+   "src": "m",
+   "sl": 353
+  },
+  {
+   "label": "Streptomisin",
+   "aliases": [],
+   "year": 1943,
+   "approx": false,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "Kemoterapi",
+   "aliases": [],
+   "year": 1942,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Radyoterapi",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "İşitme Cihazı",
+   "aliases": [],
+   "year": 1898,
+   "approx": false,
+   "src": "m",
+   "sl": 349
+  },
+  {
+   "label": "Koklear İmplant",
+   "aliases": [
+    "Biyonik Kulak"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "m",
+   "sl": 348
+  },
+  {
+   "label": "Solunum Cihazı",
+   "aliases": [
+    "Çelik Ciğer"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "m",
+   "sl": 347
+  },
+  {
+   "label": "Ambulans",
+   "aliases": [],
+   "year": 1792,
+   "approx": false,
+   "src": "m",
+   "sl": 346
+  },
+  {
+   "label": "Diş Dolgusu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 345
+  },
+  {
+   "label": "Diş İmplantı",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "m",
+   "sl": 344
+  },
+  {
+   "label": "Robotik Cerrahi",
+   "aliases": [
+    "Da Vinci Robotu"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "m",
+   "sl": 343
+  },
+  {
+   "label": "PCR Testi",
+   "aliases": [
+    "PCR"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "m",
+   "sl": 342
+  },
+  {
+   "label": "Gebelik Testi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Laparoskopi",
+   "aliases": [],
+   "year": 1910,
+   "approx": false,
+   "src": "m",
+   "sl": 340
+  },
+  {
+   "label": "Antiseptik",
+   "aliases": [],
+   "year": 1867,
+   "approx": false,
+   "src": "m",
+   "sl": 339
+  },
+  {
+   "label": "Antibiyotik",
+   "aliases": [],
+   "year": 1928,
+   "approx": false,
+   "src": "m",
+   "sl": 338
+  },
+  {
+   "label": "Statin",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "m",
+   "sl": 337
+  },
+  {
+   "label": "Valium",
+   "aliases": [
+    "Diazepam"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "m",
+   "sl": 336
+  },
+  {
+   "label": "Ritalin",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "m",
+   "sl": 335
+  },
+  {
+   "label": "Kortizon",
+   "aliases": [],
+   "year": 1948,
+   "approx": false,
+   "src": "m",
+   "sl": 334
+  },
+  {
+   "label": "Heparin",
+   "aliases": [],
+   "year": 1916,
+   "approx": false,
+   "src": "m",
+   "sl": 333
+  },
+  {
+   "label": "Warfarin",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "m",
+   "sl": 332
+  },
+  {
+   "label": "Metformin",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "m",
+   "sl": 331
+  },
+  {
+   "label": "Protez Kalça",
+   "aliases": [
+    "Kalça Protezi"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "m",
+   "sl": 330
+  },
+  {
+   "label": "Anjiyo",
+   "aliases": [
+    "Anjiyografi"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "m",
+   "sl": 329
+  },
+  {
+   "label": "Anjiyoplasti",
+   "aliases": [
+    "Balon Anjiyo"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "m",
+   "sl": 328
+  },
+  {
+   "label": "Kan Bankası",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "m",
+   "sl": 327
+  },
+  {
+   "label": "Kan Nakli",
+   "aliases": [],
+   "year": 1818,
+   "approx": false,
+   "src": "m",
+   "sl": 326
+  },
+  {
+   "label": "Alçı",
+   "aliases": [],
+   "year": 1852,
+   "approx": false,
+   "src": "m",
+   "sl": 325
+  },
+  {
+   "label": "Maske",
+   "aliases": [
+    "Cerrahi Maske"
+   ],
+   "year": 1897,
+   "approx": false,
+   "src": "m",
+   "sl": 323
+  },
+  {
+   "label": "Novalgin",
+   "aliases": [
+    "Metamizol"
+   ],
+   "year": 1922,
+   "approx": false,
+   "src": "m",
+   "sl": 322
+  },
+  {
+   "label": "Tekerlekli Sandalye",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 321
+  },
+  {
+   "label": "Diş Macunu",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 320
+  },
+  {
+   "label": "CRISPR",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q412563",
+   "sl": 319
+  }
+ ]
+}
