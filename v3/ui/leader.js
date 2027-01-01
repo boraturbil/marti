@@ -27,8 +27,7 @@
       .then(function (r) { return r.json().then(function (j) { if (!r.ok) { var e = new Error(j.hata || r.status); e.status = r.status; throw e; } return j; }); })
       .then(function (j) { global.clearTimeout(t); return j; }, function (e) { global.clearTimeout(t); throw e; });
   }
-  function keyOf(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
-  function today() { return keyOf(new Date()); }
+  function today() { return P.daily.getTodayKey(); } // Türkiye günü
   function cred(m) { return { id: m.id, anahtar: m.anahtar }; }
   function num(n) { return Number(n || 0).toLocaleString('tr-TR'); }
 
@@ -36,7 +35,7 @@
   function pending(m) {
     var days = {}, out = [];
     try { days = P.store.read().days || {}; } catch (e) { return out; }
-    [keyOf(new Date(Date.now() - DAY)), today()].forEach(function (k) {
+    [P.daily.getTodayKey(new Date(P.daily.nowMs() - DAY)), today()].forEach(function (k) {
       var rec = days[k];
       if (!rec || !rec.completed || rec.fmt !== 2 || (m.giden || []).indexOf(k) >= 0) return;
       var s = {}, full = true;

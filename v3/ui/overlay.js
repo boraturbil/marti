@@ -77,7 +77,7 @@
       h('div', { class: 'ov-cols' }, [
         h('div', null, [
           h('div', { class: 'over', text: 'Oyna' }),
-          h('p', { text: 'Pusulanın 8 yönünden saat yönünde 3’er soru, toplam 24. Günün oyunu herkes için aynıdır ve serini belirler; çıkarsan kaldığın yerden devam edersin. Bir yöne tıklarsan o modda 5 soruluk serbest tur oynarsın.' }),
+          h('p', { text: 'Pusulanın 8 yönünden saat yönünde 3’er soru, toplam 24. Günün oyunu herkes için aynıdır ve serini belirler; çıkarsan kaldığın yerden devam edersin. Yeni sorular her gece Türkiye saatiyle 00:00’da gelir. Bir yöne dokunursan o modun açıklamasını görürsün.' }),
           h('div', { class: 'over', text: 'Süre ve cevap' }),
           h('p', { text: 'Her soruda 30 saniye. 10 saniye sonra GEÇ açılır. Yazım hatasında “Şunu mu demek istedin?” diye sorulur. Havuzda bulunmayan bir cevabı BİLDİR ile işaretleyebilirsin.' })
         ]),
@@ -86,7 +86,7 @@
           h('div', { class: 'ov-tiers' }, tiers.map(function (t) {
             return h('div', null, [h('i', { style: 'background:var(--tier-' + t.id + ')' }), h('span', { text: t.label }), h('b', { text: String(t.points) })]);
           })),
-          h('p', { class: 'ov-small', text: 'Serbest tur 5 soru, en çok 500 puan; günün oyunu en çok 2400 puan (8 mod x 3 soru). Her modda soru puanı katmana göre sabittir: 100, 70, 50, 30, 10. Yüzdeler tahmin değildir; gerçek arama ve ilgi verilerinden hesaplanır.' })
+          h('p', { class: 'ov-small', text: 'Günün oyunu en çok 2400 puan (8 mod x 3 soru). Her modda soru puanı katmana göre sabittir: 100, 70, 50, 30, 10. Yüzdeler tahmin değildir; gerçek arama ve ilgi verilerinden hesaplanır.' })
         ])
       ]),
       h('div', { class: 'over', text: 'Klavye' }),

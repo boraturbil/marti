@@ -22,7 +22,7 @@ NASIL OYNANIR
 • Her gün 8 mod, mod başına 3 soru: toplam 24 soru
 • Her soruda 30 saniye
 • Hedefe yakınlığına göre 100 puana kadar kazan: Tam İsabet, Çok Yakın, Yakın, Uzak, Zayıf
-• Günün oyunu herkes için aynı; yeni oyun gece 00:00'da gelir
+• Günün oyunu herkes için aynı; yeni oyun her gece Türkiye saatiyle 00:00'da gelir
 • Yarıda bırakırsan kaldığın yerden devam et
 
 NELER VAR
@@ -30,7 +30,6 @@ NELER VAR
 • Kesme kağıt tarzında çizilmiş onlarca sahne ve pusulalı gezgin kedi
 • Günlük seri, en iyi gün ve istatistikler
 • Cevapları göstermeyen, paylaşmaya hazır sonuç görseli
-• Tek bir modu istediğin kadar oynayabileceğin serbest tur
 
 İNTERNETSİZ ÇALIŞIR
 Hesap yok, reklam yok, uygulama içi satın alma yok. İlerlemen yalnız telefonunda saklanır.

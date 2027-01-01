@@ -149,7 +149,6 @@
     var table = rowsTable(rows, 'Tur özeti');
     if (rows.length) box.appendChild(table);
     var acts = [btn('btn-primary', 'MENÜ', '↵', function () { U.act('toMenu'); })];
-    if (!cur.daily && id && id !== 'rota') acts.push(btn('btn-ghost', 'TEKRAR OYNA', null, function () { U.act('selectMode', id); }));
     box.appendChild(h('div', { class: 'acts' }, acts));
     startIntro(eraTitle() || modeLabel(id), d.score || 0, d.max || 500);
   }
@@ -244,7 +243,7 @@
     // yeni güne geri sayım: sorular her gece 00:00'da yenilenir
     var CD = ui.parts.countdown;
     if (CD) box.appendChild(h('div', { class: 'ds-next' }, [
-      h('div', { class: 'ds-next-txt' }, [h('b', { text: 'Yeni oyun' }), h('span', { text: 'Sorular her gece 00:00’da yenilenir.' })]),
+      h('div', { class: 'ds-next-txt' }, [h('b', { text: 'Yeni oyun' }), h('span', { text: 'Sorular her gece Türkiye saatiyle 00:00’da yenilenir.' })]),
       CD.tiles()
     ]));
     var story = ui.parts.story;
@@ -311,7 +310,7 @@
         box.appendChild(legend);
       }
     }
-    if (!modes.length && !tc) box.appendChild(h('p', { class: 'sub', text: 'Mod ortalamaları ve katman dağılımı, birkaç tur oynadıktan sonra burada görünür.' }));
+    if (!modes.length && !tc) box.appendChild(h('p', { class: 'sub', text: 'Mod ortalamaları ve katman dağılımı, oynadıkça burada görünür.' }));
     var reps = (s.reports !== undefined && s.reports !== null) ? s.reports : null;
     box.appendChild(h('div', { class: 'acts' }, [
       btn('btn-primary', 'MENÜ', '↵', function () { U.act('toMenu'); }),
