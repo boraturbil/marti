@@ -1,0 +1,1071 @@
+{
+ "pool": "cizgi_dizi",
+ "mode": "a",
+ "yearKind": "ilk-yayin",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Tom ve Jerry",
+   "aliases": [
+    "Tom and Jerry"
+   ],
+   "year": 1940,
+   "approx": false,
+   "src": "Q131144",
+   "sl": 399
+  },
+  {
+   "label": "Şirinler",
+   "aliases": [
+    "The Smurfs"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q1216045",
+   "sl": 398
+  },
+  {
+   "label": "Sünger Bob",
+   "aliases": [
+    "SpongeBob",
+    "Sünger Bob Kare Pantolon",
+    "SpongeBob SquarePants"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q83279",
+   "sl": 397
+  },
+  {
+   "label": "Pepee",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q3986653",
+   "sl": 396
+  },
+  {
+   "label": "Niloya",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 395
+  },
+  {
+   "label": "Rafadan Tayfa",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q19612308",
+   "sl": 394
+  },
+  {
+   "label": "Keloğlan",
+   "aliases": [
+    "Keloğlan Masalları"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q721568",
+   "sl": 393
+  },
+  {
+   "label": "Caillou",
+   "aliases": [
+    "Kayu"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q857007",
+   "sl": 392
+  },
+  {
+   "label": "Scooby-Doo",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q205683",
+   "sl": 391
+  },
+  {
+   "label": "Ben 10",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q5594233",
+   "sl": 390
+  },
+  {
+   "label": "Simpsonlar",
+   "aliases": [
+    "The Simpsons",
+    "Simpsons"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q886",
+   "sl": 389
+  },
+  {
+   "label": "South Park",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q16538",
+   "sl": 388
+  },
+  {
+   "label": "Family Guy",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q5930",
+   "sl": 387
+  },
+  {
+   "label": "Rick and Morty",
+   "aliases": [
+    "Rick ve Morty"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q15659308",
+   "sl": 386
+  },
+  {
+   "label": "Taş Devri",
+   "aliases": [
+    "The Flintstones",
+    "Çakmaktaşlar"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q201358",
+   "sl": 385
+  },
+  {
+   "label": "Jetgiller",
+   "aliases": [
+    "The Jetsons",
+    "Jetsons"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q457409",
+   "sl": 384
+  },
+  {
+   "label": "Tazmanya Canavarı",
+   "aliases": [
+    "Taz-Mania"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q1463792",
+   "sl": 383
+  },
+  {
+   "label": "Bugs Bunny Show",
+   "aliases": [
+    "The Bugs Bunny Show",
+    "Looney Tunes"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q3986139",
+   "sl": 382
+  },
+  {
+   "label": "Red Kit",
+   "aliases": [
+    "Lucky Luke"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q1571053",
+   "sl": 381
+  },
+  {
+   "label": "Garfield ve Arkadaşları",
+   "aliases": [
+    "Garfield",
+    "Garfield and Friends"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q576501",
+   "sl": 380
+  },
+  {
+   "label": "Casper",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1048166",
+   "sl": 379
+  },
+  {
+   "label": "Ninja Kaplumbağalar",
+   "aliases": [
+    "Teenage Mutant Ninja Turtles"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q249056",
+   "sl": 378
+  },
+  {
+   "label": "He-Man",
+   "aliases": [
+    "He-Man ve Evrenin Hakimleri",
+    "He-Man and the Masters of the Universe"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q519710",
+   "sl": 377
+  },
+  {
+   "label": "She-Ra",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q126856",
+   "sl": 376
+  },
+  {
+   "label": "Transformers",
+   "aliases": [
+    "The Transformers"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q602883",
+   "sl": 375
+  },
+  {
+   "label": "Thundercats",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q699655",
+   "sl": 374
+  },
+  {
+   "label": "Voltran",
+   "aliases": [
+    "Voltron"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q60768356",
+   "sl": 373
+  },
+  {
+   "label": "Heidi",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q715718",
+   "sl": 372
+  },
+  {
+   "label": "Şeker Kız Candy",
+   "aliases": [
+    "Candy Candy"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q699643",
+   "sl": 371
+  },
+  {
+   "label": "Pokémon",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q239937",
+   "sl": 370
+  },
+  {
+   "label": "Dragon Ball",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q239506",
+   "sl": 369
+  },
+  {
+   "label": "Kaptan Tsubasa",
+   "aliases": [
+    "Captain Tsubasa"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q954612",
+   "sl": 368
+  },
+  {
+   "label": "Ay Savaşçısı",
+   "aliases": [
+    "Sailor Moon"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1643098",
+   "sl": 367
+  },
+  {
+   "label": "Arı Maya",
+   "aliases": [
+    "Maya the Bee"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q1564651",
+   "sl": 366
+  },
+  {
+   "label": "Kedi Köpek",
+   "aliases": [
+    "CatDog"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q150529",
+   "sl": 365
+  },
+  {
+   "label": "Johnny Bravo",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q216991",
+   "sl": 364
+  },
+  {
+   "label": "Dexter'ın Laboratuvarı",
+   "aliases": [
+    "Dexter's Laboratory"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q904733",
+   "sl": 363
+  },
+  {
+   "label": "Powerpuff Girls",
+   "aliases": [
+    "The Powerpuff Girls",
+    "Süper Kızlar"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1236206",
+   "sl": 362
+  },
+  {
+   "label": "Korkak Köpek Cesur",
+   "aliases": [
+    "Courage the Cowardly Dog",
+    "Cesur Korkak Köpek"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q641486",
+   "sl": 361
+  },
+  {
+   "label": "Ed Edd n Eddy",
+   "aliases": [
+    "Ed Edd ve Eddy"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q719856",
+   "sl": 360
+  },
+  {
+   "label": "Samuray Jack",
+   "aliases": [
+    "Samurai Jack"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q694101",
+   "sl": 359
+  },
+  {
+   "label": "Kız Gücü",
+   "aliases": [
+    "Kim Possible"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q203707",
+   "sl": 358
+  },
+  {
+   "label": "Phineas ve Ferb",
+   "aliases": [
+    "Phineas and Ferb"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q217679",
+   "sl": 357
+  },
+  {
+   "label": "Gumball",
+   "aliases": [
+    "Gumball'ın Muhteşem Dünyası",
+    "The Amazing World of Gumball"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q906186",
+   "sl": 356
+  },
+  {
+   "label": "Adventure Time",
+   "aliases": [
+    "Macera Zamanı"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q53093",
+   "sl": 355
+  },
+  {
+   "label": "Regular Show",
+   "aliases": [
+    "Sürekli Dizi"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q82617",
+   "sl": 354
+  },
+  {
+   "label": "Avatar: Son Hava Bükücü",
+   "aliases": [
+    "Avatar: The Last Airbender",
+    "Avatar"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2601847",
+   "sl": 353
+  },
+  {
+   "label": "Winx Club",
+   "aliases": [
+    "Winx"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q77522",
+   "sl": 352
+  },
+  {
+   "label": "Totally Spies",
+   "aliases": [
+    "Çılgın Ajanlar"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q218524",
+   "sl": 351
+  },
+  {
+   "label": "Martin Mystery",
+   "aliases": [
+    "Martin Mystere"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2082722",
+   "sl": 350
+  },
+  {
+   "label": "Peppa Pig",
+   "aliases": [
+    "Peppa",
+    "Domuz Peppa"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q938985",
+   "sl": 349
+  },
+  {
+   "label": "Paw Patrol",
+   "aliases": [
+    "Köpek Devriyesi"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q15106029",
+   "sl": 348
+  },
+  {
+   "label": "Maşa ile Koca Ayı",
+   "aliases": [
+    "Masha and the Bear",
+    "Maşa ve Koca Ayı"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q2667119",
+   "sl": 347
+  },
+  {
+   "label": "Kaşif Dora",
+   "aliases": [
+    "Dora the Explorer",
+    "Dora"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q331031",
+   "sl": 346
+  },
+  {
+   "label": "Mucize: Uğur Böceği ile Kara Kedi",
+   "aliases": [
+    "Miraculous",
+    "Mucize Uğur Böceği"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q6470744",
+   "sl": 345
+  },
+  {
+   "label": "Bluey",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q39071378",
+   "sl": 344
+  },
+  {
+   "label": "Gravity Falls",
+   "aliases": [
+    "Esrarengiz Kasaba"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q550555",
+   "sl": 343
+  },
+  {
+   "label": "Futurama",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q73622",
+   "sl": 342
+  },
+  {
+   "label": "American Dad!",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q210311",
+   "sl": 341
+  },
+  {
+   "label": "BoJack Horseman",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17733404",
+   "sl": 340
+  },
+  {
+   "label": "Arcane",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q85518571",
+   "sl": 339
+  },
+  {
+   "label": "Temel Reis",
+   "aliases": [
+    "Popeye",
+    "Popeye the Sailor"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q3596105",
+   "sl": 338
+  },
+  {
+   "label": "Pembe Panter",
+   "aliases": [
+    "The Pink Panther Show",
+    "The Pink Panther"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q140680",
+   "sl": 337
+  },
+  {
+   "label": "Ayı Yogi",
+   "aliases": [
+    "The Yogi Bear Show"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q3818118",
+   "sl": 336
+  },
+  {
+   "label": "Müfettiş Gadget",
+   "aliases": [
+    "Inspector Gadget"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q664840",
+   "sl": 334
+  },
+  {
+   "label": "Duck Tales",
+   "aliases": [
+    "DuckTales",
+    "Varyemez Amca"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q214107",
+   "sl": 333
+  },
+  {
+   "label": "Darkwing Duck",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q2381494",
+   "sl": 332
+  },
+  {
+   "label": "Chip ve Dale",
+   "aliases": [
+    "Chip 'n Dale: Rescue Rangers"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1932678",
+   "sl": 331
+  },
+  {
+   "label": "Batman",
+   "aliases": [
+    "Batman: The Animated Series"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q673517",
+   "sl": 330
+  },
+  {
+   "label": "Örümcek Adam",
+   "aliases": [
+    "Spider-Man"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q569934",
+   "sl": 329
+  },
+  {
+   "label": "X-Men",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q3108064",
+   "sl": 328
+  },
+  {
+   "label": "Tenten'in Maceraları",
+   "aliases": [
+    "The Adventures of Tintin",
+    "Tenten"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q1031002",
+   "sl": 327
+  },
+  {
+   "label": "Kral Şakir",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24238429",
+   "sl": 325
+  },
+  {
+   "label": "Aslan",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q140",
+   "sl": 324
+  },
+  {
+   "label": "Elif ve Arkadaşları",
+   "aliases": [
+    "Elif'in Düşleri"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 323
+  },
+  {
+   "label": "Maysa ve Bulut",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q31190868",
+   "sl": 321
+  },
+  {
+   "label": "Cille",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q5120016",
+   "sl": 320
+  },
+  {
+   "label": "İbi",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q61071883",
+   "sl": 319
+  },
+  {
+   "label": "Ege ile Gaga",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 318
+  },
+  {
+   "label": "Nane ile Limon",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q118955814",
+   "sl": 317
+  },
+  {
+   "label": "Emiray",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 314
+  },
+  {
+   "label": "Akıllı Tavşan Momo",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 313
+  },
+  {
+   "label": "Doru",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 312
+  },
+  {
+   "label": "Limon ile Zeytin",
+   "aliases": [
+    "Limon ve Zeytin"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 311
+  },
+  {
+   "label": "Doctor McStuffins",
+   "aliases": [
+    "Doc McStuffins",
+    "Dr. McStuffins"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q114632",
+   "sl": 310
+  },
+  {
+   "label": "Mickey Fare Kulüp Evi",
+   "aliases": [
+    "Mickey Mouse Clubhouse"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q494748",
+   "sl": 309
+  },
+  {
+   "label": "Küçük Pony",
+   "aliases": [
+    "My Little Pony: Friendship Is Magic",
+    "My Little Pony"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q5415",
+   "sl": 308
+  },
+  {
+   "label": "Pingu",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q685225",
+   "sl": 307
+  },
+  {
+   "label": "Barbapapa",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q755021",
+   "sl": 306
+  },
+  {
+   "label": "Afacanlar",
+   "aliases": [
+    "Recess"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q344081",
+   "sl": 305
+  },
+  {
+   "label": "Hey Arnold!",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q832054",
+   "sl": 304
+  },
+  {
+   "label": "Rugrats",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q304290",
+   "sl": 303
+  },
+  {
+   "label": "Beavis and Butt-Head",
+   "aliases": [
+    "Beavis ve Butt-Head"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q511726",
+   "sl": 302
+  },
+  {
+   "label": "Kung Fu Panda",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q129193",
+   "sl": 301
+  },
+  {
+   "label": "Madagaskar Penguenleri",
+   "aliases": [
+    "The Penguins of Madagascar"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q323335",
+   "sl": 300
+  },
+  {
+   "label": "Teen Titans",
+   "aliases": [
+    "Genç Titanlar"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q638600",
+   "sl": 299
+  },
+  {
+   "label": "Teen Titans Go!",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3809524",
+   "sl": 298
+  },
+  {
+   "label": "Danny Phantom",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q83978",
+   "sl": 296
+  },
+  {
+   "label": "The Fairly OddParents",
+   "aliases": [
+    "Sihirli Aile",
+    "Çok Yaşa Sihirli Peri"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q39037",
+   "sl": 295
+  },
+  {
+   "label": "Jimmy Neutron",
+   "aliases": [
+    "Dahi Çocuk Jimmy"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q838588",
+   "sl": 294
+  },
+  {
+   "label": "Strawberry Shortcake",
+   "aliases": [
+    "Çilek Kız"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q625671",
+   "sl": 293
+  },
+  {
+   "label": "Bob the Builder",
+   "aliases": [
+    "İnşaat Ustası Bob",
+    "Bob Usta"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q888360",
+   "sl": 292
+  },
+  {
+   "label": "Thomas ve Arkadaşları",
+   "aliases": [
+    "Thomas & Friends"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q501663",
+   "sl": 291
+  },
+  {
+   "label": "Postacı Pat",
+   "aliases": [
+    "Postman Pat"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q1143800",
+   "sl": 290
+  },
+  {
+   "label": "Star Wars: Klon Savaşları",
+   "aliases": [
+    "Star Wars: The Clone Wars"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q382289",
+   "sl": 287
+  },
+  {
+   "label": "Monster High",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q36120",
+   "sl": 285
+  },
+  {
+   "label": "PJ Masks",
+   "aliases": [
+    "Pijamaskeliler"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q21539942",
+   "sl": 284
+  },
+  {
+   "label": "Robocar Poli",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q492339",
+   "sl": 283
+  },
+  {
+   "label": "Oggy ve Hamamböcekleri",
+   "aliases": [
+    "Oggy and the Cockroaches"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q216843",
+   "sl": 282
+  },
+  {
+   "label": "Calimero",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q128969",
+   "sl": 281
+  },
+  {
+   "label": "Bir Varmış Bir Yokmuş",
+   "aliases": [
+    "Once Upon a Time... Man",
+    "Bir Zamanlar İnsan"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q767850",
+   "sl": 279
+  },
+  {
+   "label": "Bir Zamanlar Yaşam",
+   "aliases": [
+    "Once Upon a Time... Life"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q913207",
+   "sl": 278
+  }
+ ]
+}

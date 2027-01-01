@@ -15,9 +15,9 @@ User decision: no AI-estimated answer shares anywhere. Shares come from Google T
 
 ## Coverage
 
-- Questions: T2 (Trends) 76, A 5, B 1, no share 97.
-- Answers with signal in T2 lists: tr 0, topic(TR) 1512, en-TR 0, en-world 0, topic-world 415.
-- No share: sinan_yapisi_01, ist_muze_01, ankara_ilce_01, turk_universitesi_01, antik_kent_tr_01, milli_park_tr_01, avrupa_kulubu_01, nba_takimi_01, f1_pilotu_01, spor_ekipmani_01, bilim_insani_01, insan_organi_01, degerli_tas_01, turk_kebabi_01, peynir_cesidi_01, baharat_01, icecek_01, muzik_turu_01, turk_muzik_grubu_01, klasik_besteci_01, deniz_okyanus_01, dag_01, ada_01, antik_uygarlik_01, savas_antlasma_01, dunya_harikasi_01, dosya_uzantisi_01, bilgisayar_donanimi_01, tr_gazete_01, tr_tv_kanali_01, tr_banka_01, cikolata_markasi_01, spor_markasi_01, uygulama_01, web_sitesi_01, teknoloji_sirketi_01, bilgisayar_markasi_01, yazilim_01, elektronik_markasi_01, fast_food_01, moda_markasi_01, gazli_icecek_01, motosiklet_markasi_01, saat_markasi_01, kozmetik_markasi_01, oyuncak_markasi_01, disney_filmi_01, marvel_filmi_01, oscar_filmi_01, anime_01, yabanci_dizi_01, super_kahraman_01, kutu_oyunu_01, dunya_muzesi_01, eurovision_tr_01, tablo_01, dunya_romani_01, tr_romani_01, tr_havalimani_01, dinozor_01, vitamin_01, tr_oyuncu_01, tr_halk_oyunu_01, filozof_01, ressam_01, kasif_01, muharebe_01, yunan_tanri_01, dunya_yazari_01, tr_futbolcu_01, tr_olimpiyat_01, futbolcu_01, tenisci_01, nba_oyuncusu_01, ballon_dor_01, f1_takimi_01, sl_sampiyon_01, stadyum_01, alisveris_sitesi_01, mesajlasma_01, yemek_uygulamasi_01, kahve_zinciri_01, otel_zinciri_01, polisiye_dizi_01, komedi_dizisi_01, animasyon_filmi_01, korku_filmi_01, biyografi_filmi_01, tv_yarismasi_01, cocuk_kitabi_01, oto_modeli_01, yabanci_grup_01, nisanci_oyunu_01, strateji_oyunu_01, spor_oyunu_01, spor_turnuvasi_01, devlet_01.
+- Questions: T2 (Trends) 76, A 5, B 1, no share 123.
+- Answers with signal in T2 lists: tr 0, topic(TR) 1517, en-TR 0, en-world 0, topic-world 415.
+- No share: sinan_yapisi_01, ist_muze_01, ankara_ilce_01, turk_universitesi_01, antik_kent_tr_01, milli_park_tr_01, avrupa_kulubu_01, nba_takimi_01, f1_pilotu_01, spor_ekipmani_01, bilim_insani_01, insan_organi_01, degerli_tas_01, turk_kebabi_01, peynir_cesidi_01, baharat_01, icecek_01, muzik_turu_01, turk_muzik_grubu_01, klasik_besteci_01, deniz_okyanus_01, dag_01, ada_01, antik_uygarlik_01, savas_antlasma_01, dunya_harikasi_01, dosya_uzantisi_01, bilgisayar_donanimi_01, tr_gazete_01, tr_tv_kanali_01, tr_banka_01, cikolata_markasi_01, spor_markasi_01, uygulama_01, web_sitesi_01, teknoloji_sirketi_01, bilgisayar_markasi_01, yazilim_01, elektronik_markasi_01, fast_food_01, moda_markasi_01, gazli_icecek_01, motosiklet_markasi_01, saat_markasi_01, kozmetik_markasi_01, oyuncak_markasi_01, disney_filmi_01, marvel_filmi_01, oscar_filmi_01, anime_01, yabanci_dizi_01, super_kahraman_01, kutu_oyunu_01, dunya_muzesi_01, eurovision_tr_01, tablo_01, dunya_romani_01, tr_romani_01, tr_havalimani_01, dinozor_01, vitamin_01, tr_oyuncu_01, tr_halk_oyunu_01, filozof_01, ressam_01, kasif_01, muharebe_01, yunan_tanri_01, dunya_yazari_01, tr_futbolcu_01, tr_olimpiyat_01, futbolcu_01, tenisci_01, nba_oyuncusu_01, ballon_dor_01, f1_takimi_01, sl_sampiyon_01, stadyum_01, alisveris_sitesi_01, mesajlasma_01, yemek_uygulamasi_01, kahve_zinciri_01, otel_zinciri_01, polisiye_dizi_01, komedi_dizisi_01, animasyon_filmi_01, korku_filmi_01, biyografi_filmi_01, tv_yarismasi_01, cocuk_kitabi_01, oto_modeli_01, yabanci_grup_01, nisanci_oyunu_01, strateji_oyunu_01, spor_oyunu_01, spor_turnuvasi_01, devlet_01, bilim_kurgu_filmi_01, ask_filmi_01, muzikal_film_01, soygun_filmi_01, hapishane_filmi_01, film_serisi_01, cizgi_dizi_01, rpg_oyunu_01, dovus_oyunu_01, insa_oyunu_01, mario_oyunu_01, dondurma_markasi_01, pizza_zinciri_01, parfum_markasi_01, giyim_magazasi_01, operator_01, canta_markasi_01, asci_01, dovuscu_01, komedyen_01, manken_01, yabanci_oyuncu_01, bilimsel_kesif_01, tarihi_olay_01, kale_sur_01, bulut_depolama_01.
 
 ## Per question
 
@@ -32,8 +32,8 @@ User decision: no AI-estimated answer shares anywhere. Shares come from Google T
 | kahvaltilik_01 | T2 | tr:topic | 17/25 | 0/17/0/0 | çay 28.67, yumurta 17.78, ekmek 17.15, bal 8.68, zeytin 7.76 | no topic entity (unranked): yeşil zeytin, bal-kaymak, tereyağı, salatalık; 9 flagged answers (see Flagged answers) |
 | tatli_01 | T2 | tr:topic | 20/25 | 0/20/0/0 | Çikolata 44.86, Dondurma 21.31, Baklava 12.94, Sütlaç 5.28, Tiramisu 5.28 | no topic entity (unranked): Bupyeon; 4 flagged answers (see Flagged answers) |
 | meyve_01 | T2 | tr:topic | 30/32 | 0/30/0/0 | Limon 15.05, Elma 9.81, Üzüm 8.43, Muz 7.28, Karpuz 5.45 | 2 flagged answers (see Flagged answers) |
-| sebze_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Patates 21.17, Domates 11.04, Soğan 9.24, Sarımsak 6.58, Nohut 6.25 |  |
-| hayvan_01 | T2 | tr:topic | 24/25 | 0/24/0/0 | Kedi 30.99, Köpek 20.27, Tavuk 18.55, At 12.84, aslan 4.09 |  |
+| sebze_01 | T2 | tr:topic | 25/32 | 0/25/0/0 | Patates 19.75, Domates 10.49, Soğan 8.65, Sarımsak 6.18, Fasulye 6.02 | no topic entity (unranked): Mantar; 6 flagged answers (see Flagged answers) |
+| hayvan_01 | T2 | tr:topic | 29/32 | 0/29/0/0 | Kedi 20.99, Köpek 13.74, Balık 13.5, Tavuk 12.66, Kuş 8.34 | no topic entity (unranked): At; 3 flagged answers (see Flagged answers) |
 | meslek_01 | T2 | tr:topic | 15/25 | 0/15/0/0 | öğretmen 46.65, mühendis 23.4, şarkıcı 5.67, Aşçı 4.98, Berber 4.41 | no topic entity (unranked): pratisyen hekimlik, yazar, Elektrikçi, gazeteci, futbolcu, siyasetçi, bilim insanı; 10 flagged answers (see Flagged answers) |
 | spor_dali_01 | T2 | tr:topic | 22/25 | 0/20/0/2 | futbol 29.07, basketbol 14.7, voleybol 13.21, satranç 6.88, Formula 1 6.65 | no topic entity (unranked): taekwondo, bisiklet sporu; 5 flagged answers (see Flagged answers) |
 | turk_markasi_01 | T2 | tr:topic | 24/25 | 0/24/0/0 | Türkiye Cumhuriyeti Ziraat Bankası 11.65, Türk Telekom 10.37, BİM 10.35, Garanti BBVA 9.28, Turkcell 7.63 | 3 flagged answers (see Flagged answers) |
@@ -202,6 +202,32 @@ User decision: no AI-estimated answer shares anywhere. Shares come from Google T
 | spor_oyunu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | spor_turnuvasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | devlet_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| bilim_kurgu_filmi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| ask_filmi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| muzikal_film_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| soygun_filmi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| hapishane_filmi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| film_serisi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| cizgi_dizi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| rpg_oyunu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| dovus_oyunu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| insa_oyunu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| mario_oyunu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| dondurma_markasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| pizza_zinciri_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| parfum_markasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| giyim_magazasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| operator_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| canta_markasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| asci_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| dovuscu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| komedyen_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| manken_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| yabanci_oyuncu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| bilimsel_kesif_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| tarihi_olay_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| kale_sur_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| bulut_depolama_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 
 ## Flagged answers (ambiguity detector)
 
@@ -216,6 +242,8 @@ Raw search-term values are never used: every answer is measured as a Trends topi
 - **col_01**: Antarktika (share_drop.json: topic is not this answer, unranked); Libya Çölü (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Kevir Çölü (tr: no measurable TR signal; worldwide value capped below the weakest TR answer); Patagonya Çölü (tr: no measurable TR signal; worldwide value capped below the weakest TR answer)
 - **tatli_01**: Tatlı (share_drop.json: topic is not this answer, unranked); Çerez (share_drop.json: topic is not this answer, unranked); Kompot (share_drop.json: topic is not this answer, unranked); Bupyeon (tr: no topic entity of the pool type, unranked (raw term not used))
 - **meyve_01**: Vişne (share_drop.json: topic is not this answer, unranked); Hurma (share_drop.json: topic is not this answer, unranked)
+- **sebze_01**: Biber (share_drop.json: topic is not this answer, unranked); Patlıcan (share_drop.json: topic is not this answer, unranked); Kabak (share_drop.json: topic is not this answer, unranked); Roka (share_drop.json: topic is not this answer, unranked); Yeşil fasulye (share_drop.json: topic is not this answer, unranked); Mantar (tr: no topic entity of the pool type, unranked (raw term not used))
+- **hayvan_01**: Kelebek (share_drop.json: topic is not this answer, unranked); Deve (share_drop.json: topic is not this answer, unranked); At (tr: no topic entity of the pool type, unranked (raw term not used))
 - **turk_markasi_01**: Paşabahçe (share_drop.json: topic is not this answer, unranked); ASELSAN (tr: entity "Aselsan [Arms manufacturers company]" may be a different sense, check); TUSAŞ (tr: entity "Turkish Aerospace Industries [Aerospace and defense company]" may be a different sense, check)
 - **bakliyat_01**: Şeker fasulye (share_drop.json: topic is not this answer, unranked); Yeşil mercimek (share_drop.json: topic is not this answer, unranked); Meksika fasulyesi (share_drop.json: topic is not this answer, unranked)
 - **meslek_01**: oyuncu (share_drop.json: topic is not this answer, unranked); pilot (share_drop.json: topic is not this answer, unranked); itfaiye (share_drop.json: topic is not this answer, unranked); pratisyen hekimlik (tr: no topic entity of the pool type, unranked (raw term not used)); yazar (tr: no topic entity of the pool type, unranked (raw term not used)); Elektrikçi (tr: no topic entity of the pool type, unranked (raw term not used)); gazeteci (tr: no topic entity of the pool type, unranked (raw term not used)); futbolcu (tr: no topic entity of the pool type, unranked (raw term not used)); siyasetçi (tr: no topic entity of the pool type, unranked (raw term not used)); bilim insanı (tr: no topic entity of the pool type, unranked (raw term not used))

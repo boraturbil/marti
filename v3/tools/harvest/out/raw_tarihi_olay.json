@@ -1,0 +1,1203 @@
+{
+ "pool": "tarihi_olay",
+ "mode": "a",
+ "yearKind": "olay",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "İstanbul'un Fethi",
+   "aliases": [
+    "Konstantinopolis'in Fethi",
+    "İstanbul'un alınması"
+   ],
+   "year": 1453,
+   "approx": false,
+   "src": "Q160077",
+   "sl": 399
+  },
+  {
+   "label": "Cumhuriyetin İlanı",
+   "aliases": [
+    "Türkiye Cumhuriyeti'nin kuruluşu",
+    "Cumhuriyet'in kuruluşu",
+    "Cumhuriyet'in ilanı"
+   ],
+   "year": 1923,
+   "approx": false,
+   "src": "Q31187690",
+   "sl": 398
+  },
+  {
+   "label": "TBMM'nin Açılışı",
+   "aliases": [
+    "Meclisin açılışı",
+    "TBMM'nin kuruluşu"
+   ],
+   "year": 1920,
+   "approx": false,
+   "src": "m",
+   "sl": 397
+  },
+  {
+   "label": "Atatürk'ün Samsun'a Çıkışı",
+   "aliases": [
+    "Samsun'a çıkış",
+    "19 Mayıs"
+   ],
+   "year": 1919,
+   "approx": false,
+   "src": "Q2578",
+   "sl": 396
+  },
+  {
+   "label": "Atatürk'ün Ölümü",
+   "aliases": [
+    "Atatürk'ün vefatı"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "m",
+   "sl": 395
+  },
+  {
+   "label": "Harf Devrimi",
+   "aliases": [
+    "Harf inkılabı",
+    "Alfabe değişikliği"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "Q6670686",
+   "sl": 394
+  },
+  {
+   "label": "Saltanatın Kaldırılması",
+   "aliases": [],
+   "year": 1922,
+   "approx": false,
+   "src": "Q3809270",
+   "sl": 393
+  },
+  {
+   "label": "Halifeliğin Kaldırılması",
+   "aliases": [
+    "Hilafetin kaldırılması"
+   ],
+   "year": 1924,
+   "approx": false,
+   "src": "Q2821698",
+   "sl": 392
+  },
+  {
+   "label": "Şapka Devrimi",
+   "aliases": [
+    "Şapka Kanunu"
+   ],
+   "year": 1925,
+   "approx": false,
+   "src": "Q1261500",
+   "sl": 391
+  },
+  {
+   "label": "Soyadı Kanunu",
+   "aliases": [],
+   "year": 1934,
+   "approx": false,
+   "src": "Q1144837",
+   "sl": 390
+  },
+  {
+   "label": "Kadınlara Seçme ve Seçilme Hakkı",
+   "aliases": [
+    "Kadınlara oy hakkı"
+   ],
+   "year": 1934,
+   "approx": false,
+   "src": "Q205204",
+   "sl": 389
+  },
+  {
+   "label": "Erzurum Kongresi",
+   "aliases": [],
+   "year": 1919,
+   "approx": false,
+   "src": "Q2916636",
+   "sl": 388
+  },
+  {
+   "label": "Sivas Kongresi",
+   "aliases": [],
+   "year": 1919,
+   "approx": false,
+   "src": "Q2573094",
+   "sl": 387
+  },
+  {
+   "label": "Amasya Genelgesi",
+   "aliases": [],
+   "year": 1919,
+   "approx": false,
+   "src": "Q2916517",
+   "sl": 386
+  },
+  {
+   "label": "Lozan Antlaşması",
+   "aliases": [
+    "Lozan"
+   ],
+   "year": 1923,
+   "approx": false,
+   "src": "Q193258",
+   "sl": 385
+  },
+  {
+   "label": "Tanzimat Fermanı",
+   "aliases": [
+    "Tanzimat'ın ilanı",
+    "Gülhane Hatt-ı Hümayunu"
+   ],
+   "year": 1839,
+   "approx": false,
+   "src": "Q1332014",
+   "sl": 384
+  },
+  {
+   "label": "Islahat Fermanı",
+   "aliases": [],
+   "year": 1856,
+   "approx": false,
+   "src": "Q1199195",
+   "sl": 383
+  },
+  {
+   "label": "Birinci Meşrutiyet",
+   "aliases": [
+    "I. Meşrutiyet",
+    "1. Meşrutiyet"
+   ],
+   "year": 1876,
+   "approx": false,
+   "src": "Q3545916",
+   "sl": 382
+  },
+  {
+   "label": "İkinci Meşrutiyet",
+   "aliases": [
+    "II. Meşrutiyet",
+    "2. Meşrutiyet"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "Q233486",
+   "sl": 381
+  },
+  {
+   "label": "31 Mart Olayı",
+   "aliases": [
+    "31 Mart Vakası"
+   ],
+   "year": 1909,
+   "approx": false,
+   "src": "Q2073490",
+   "sl": 380
+  },
+  {
+   "label": "Babıali Baskını",
+   "aliases": [],
+   "year": 1913,
+   "approx": false,
+   "src": "Q4559693",
+   "sl": 379
+  },
+  {
+   "label": "Vaka-i Hayriye",
+   "aliases": [
+    "Yeniçeri Ocağı'nın kaldırılması"
+   ],
+   "year": 1826,
+   "approx": false,
+   "src": "Q2665576",
+   "sl": 378
+  },
+  {
+   "label": "Patrona Halil İsyanı",
+   "aliases": [],
+   "year": 1730,
+   "approx": false,
+   "src": "Q9182090",
+   "sl": 377
+  },
+  {
+   "label": "Kabakçı Mustafa İsyanı",
+   "aliases": [],
+   "year": 1807,
+   "approx": false,
+   "src": "Q3197905",
+   "sl": 376
+  },
+  {
+   "label": "Osmanlı'nın Kuruluşu",
+   "aliases": [
+    "Osmanlı Devleti'nin kuruluşu"
+   ],
+   "year": 1299,
+   "approx": false,
+   "src": "m",
+   "sl": 375
+  },
+  {
+   "label": "Halifeliğin Osmanlı'ya Geçmesi",
+   "aliases": [],
+   "year": 1517,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "27 Mayıs Darbesi",
+   "aliases": [
+    "27 Mayıs",
+    "1960 darbesi"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q1859259",
+   "sl": 373
+  },
+  {
+   "label": "12 Mart Muhtırası",
+   "aliases": [
+    "12 Mart"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q931943",
+   "sl": 372
+  },
+  {
+   "label": "12 Eylül Darbesi",
+   "aliases": [
+    "12 Eylül",
+    "1980 darbesi"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q1758028",
+   "sl": 371
+  },
+  {
+   "label": "28 Şubat",
+   "aliases": [
+    "28 Şubat Süreci"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q3675479",
+   "sl": 370
+  },
+  {
+   "label": "15 Temmuz",
+   "aliases": [
+    "15 Temmuz Darbe Girişimi"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q25906338",
+   "sl": 369
+  },
+  {
+   "label": "17 Ağustos Depremi",
+   "aliases": [
+    "Gölcük Depremi",
+    "Marmara Depremi",
+    "1999 depremi"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q367449",
+   "sl": 368
+  },
+  {
+   "label": "6 Şubat Depremleri",
+   "aliases": [
+    "6 Şubat",
+    "Kahramanmaraş Depremi",
+    "Maraş depremi"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q116691303",
+   "sl": 367
+  },
+  {
+   "label": "Erzincan Depremi",
+   "aliases": [],
+   "year": 1939,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Van Depremi",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Gezi Parkı Olayları",
+   "aliases": [
+    "Gezi"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "Türkiye'nin NATO'ya Girişi",
+   "aliases": [
+    "NATO'ya giriş"
+   ],
+   "year": 1952,
+   "approx": false,
+   "src": "m",
+   "sl": 362
+  },
+  {
+   "label": "Köy Enstitülerinin Kuruluşu",
+   "aliases": [
+    "Köy Enstitüleri"
+   ],
+   "year": 1940,
+   "approx": false,
+   "src": "Q1244031",
+   "sl": 361
+  },
+  {
+   "label": "Çok Partili Hayata Geçiş",
+   "aliases": [
+    "Çok partili hayat"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "m",
+   "sl": 360
+  },
+  {
+   "label": "Boğaziçi Köprüsü'nün Açılışı",
+   "aliases": [
+    "Boğaziçi Köprüsü",
+    "Boğaz Köprüsü'nün açılışı"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q4484",
+   "sl": 358
+  },
+  {
+   "label": "Susurluk Kazası",
+   "aliases": [
+    "Susurluk"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q2825895",
+   "sl": 357
+  },
+  {
+   "label": "Madımak",
+   "aliases": [
+    "Sivas Katliamı",
+    "Madımak Olayı"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q897808",
+   "sl": 356
+  },
+  {
+   "label": "6-7 Eylül Olayları",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q934470",
+   "sl": 355
+  },
+  {
+   "label": "1 Mayıs 1977",
+   "aliases": [
+    "Kanlı 1 Mayıs"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "Q7678513",
+   "sl": 354
+  },
+  {
+   "label": "Soma Faciası",
+   "aliases": [
+    "Soma maden faciası",
+    "Soma"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15121353",
+   "sl": 353
+  },
+  {
+   "label": "Fransız Devrimi",
+   "aliases": [
+    "Fransız İhtilali"
+   ],
+   "year": 1789,
+   "approx": false,
+   "src": "Q6534",
+   "sl": 352
+  },
+  {
+   "label": "Amerika'nın Keşfi",
+   "aliases": [],
+   "year": 1492,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Amerikan Bağımsızlık Bildirgesi",
+   "aliases": [
+    "ABD'nin bağımsızlığı",
+    "Amerika'nın bağımsızlığı"
+   ],
+   "year": 1776,
+   "approx": false,
+   "src": "Q127912",
+   "sl": 349
+  },
+  {
+   "label": "Ekim Devrimi",
+   "aliases": [
+    "Rus Devrimi",
+    "Bolşevik Devrimi",
+    "Rus İhtilali"
+   ],
+   "year": 1917,
+   "approx": false,
+   "src": "Q42976",
+   "sl": 348
+  },
+  {
+   "label": "Sanayi Devrimi",
+   "aliases": [],
+   "year": 1760,
+   "approx": false,
+   "src": "Q2269",
+   "sl": 347
+  },
+  {
+   "label": "Reform",
+   "aliases": [
+    "Reform Hareketi",
+    "Martin Luther'in 95 Tezi"
+   ],
+   "year": 1517,
+   "approx": false,
+   "src": "Q12562",
+   "sl": 345
+  },
+  {
+   "label": "Magna Carta",
+   "aliases": [],
+   "year": 1215,
+   "approx": false,
+   "src": "Q12519",
+   "sl": 344
+  },
+  {
+   "label": "Batı Roma'nın Yıkılışı",
+   "aliases": [
+    "Roma'nın yıkılışı",
+    "Batı Roma İmparatorluğu'nun yıkılışı"
+   ],
+   "year": 476,
+   "approx": false,
+   "src": "m",
+   "sl": 343
+  },
+  {
+   "label": "Roma İmparatorluğu'nun Bölünmesi",
+   "aliases": [
+    "Roma'nın ikiye ayrılması"
+   ],
+   "year": 395,
+   "approx": false,
+   "src": "m",
+   "sl": 342
+  },
+  {
+   "label": "Kavimler Göçü",
+   "aliases": [],
+   "year": 375,
+   "approx": true,
+   "src": "Q131192",
+   "sl": 341
+  },
+  {
+   "label": "Hicret",
+   "aliases": [],
+   "year": 622,
+   "approx": false,
+   "src": "Q131482",
+   "sl": 340
+  },
+  {
+   "label": "Ay'a İniş",
+   "aliases": [
+    "Ay'a ayak basılması",
+    "Aya ayak basılması",
+    "Apollo 11",
+    "İnsanın Ay'a inişi"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "m",
+   "sl": 338
+  },
+  {
+   "label": "Gagarin'in Uzaya Çıkışı",
+   "aliases": [
+    "Uzaya ilk insan",
+    "İnsanlı ilk uzay uçuşu",
+    "Yuri Gagarin'in uzaya çıkışı"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "m",
+   "sl": 337
+  },
+  {
+   "label": "Sputnik'in Fırlatılması",
+   "aliases": [
+    "Sputnik",
+    "Sputnik 1"
+   ],
+   "year": 1957,
+   "approx": false,
+   "src": "Q170413",
+   "sl": 336
+  },
+  {
+   "label": "Challenger Faciası",
+   "aliases": [
+    "Challenger"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q1214813",
+   "sl": 335
+  },
+  {
+   "label": "Berlin Duvarı'nın Yıkılışı",
+   "aliases": [
+    "Berlin Duvarı"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q69163529",
+   "sl": 334
+  },
+  {
+   "label": "Berlin Duvarı'nın Yapılışı",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "m",
+   "sl": 333
+  },
+  {
+   "label": "SSCB'nin Dağılması",
+   "aliases": [
+    "Sovyetler Birliği'nin dağılması",
+    "Sovyetlerin yıkılması"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q5167679",
+   "sl": 332
+  },
+  {
+   "label": "Çernobil",
+   "aliases": [
+    "Çernobil Faciası",
+    "Çernobil kazası"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q486",
+   "sl": 331
+  },
+  {
+   "label": "Fukuşima",
+   "aliases": [
+    "Fukuşima nükleer kazası"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q161176",
+   "sl": 330
+  },
+  {
+   "label": "Hiroşima",
+   "aliases": [
+    "Hiroşima'ya atom bombası",
+    "Atom bombası atılması",
+    "Nagazaki"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q34664",
+   "sl": 329
+  },
+  {
+   "label": "Pearl Harbor",
+   "aliases": [
+    "Pearl Harbor Saldırısı"
+   ],
+   "year": 1941,
+   "approx": false,
+   "src": "Q52418",
+   "sl": 328
+  },
+  {
+   "label": "Titanik'in Batması",
+   "aliases": [
+    "Titanik",
+    "Titanic"
+   ],
+   "year": 1912,
+   "approx": false,
+   "src": "Q25173",
+   "sl": 327
+  },
+  {
+   "label": "11 Eylül Saldırıları",
+   "aliases": [
+    "11 Eylül",
+    "İkiz Kuleler"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "m",
+   "sl": 326
+  },
+  {
+   "label": "Kennedy Suikastı",
+   "aliases": [
+    "Kennedy'nin öldürülmesi",
+    "JFK suikastı"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "m",
+   "sl": 325
+  },
+  {
+   "label": "Saraybosna Suikastı",
+   "aliases": [
+    "Franz Ferdinand'ın öldürülmesi",
+    "Franz Ferdinand suikastı"
+   ],
+   "year": 1914,
+   "approx": false,
+   "src": "Q192050",
+   "sl": 324
+  },
+  {
+   "label": "Sezar'ın Öldürülmesi",
+   "aliases": [
+    "Jül Sezar'ın öldürülmesi"
+   ],
+   "year": -44,
+   "approx": false,
+   "src": "m",
+   "sl": 323
+  },
+  {
+   "label": "Lincoln Suikastı",
+   "aliases": [
+    "Lincoln'ün öldürülmesi"
+   ],
+   "year": 1865,
+   "approx": false,
+   "src": "m",
+   "sl": 322
+  },
+  {
+   "label": "Gandhi Suikastı",
+   "aliases": [
+    "Gandhi'nin öldürülmesi"
+   ],
+   "year": 1948,
+   "approx": false,
+   "src": "m",
+   "sl": 321
+  },
+  {
+   "label": "Martin Luther King Suikastı",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "m",
+   "sl": 320
+  },
+  {
+   "label": "Küba Füze Krizi",
+   "aliases": [
+    "Küba Krizi",
+    "Ekim Füzeleri Krizi"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q128160",
+   "sl": 319
+  },
+  {
+   "label": "Küba Devrimi",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q11264",
+   "sl": 318
+  },
+  {
+   "label": "İran Devrimi",
+   "aliases": [
+    "İran İslam Devrimi"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q126065",
+   "sl": 317
+  },
+  {
+   "label": "Arap Baharı",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q33761",
+   "sl": 316
+  },
+  {
+   "label": "Büyük Buhran",
+   "aliases": [
+    "1929 Ekonomik Buhranı",
+    "1929 krizi"
+   ],
+   "year": 1929,
+   "approx": false,
+   "src": "Q8698",
+   "sl": 315
+  },
+  {
+   "label": "2008 Krizi",
+   "aliases": [
+    "2008 ekonomik krizi"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q154510",
+   "sl": 314
+  },
+  {
+   "label": "Birleşmiş Milletler'in Kuruluşu",
+   "aliases": [
+    "BM'nin kuruluşu"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "m",
+   "sl": 313
+  },
+  {
+   "label": "NATO'nun Kuruluşu",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "m",
+   "sl": 312
+  },
+  {
+   "label": "Avrupa Birliği'nin Kuruluşu",
+   "aliases": [
+    "AB'nin kuruluşu",
+    "Maastricht Antlaşması"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q11146",
+   "sl": 311
+  },
+  {
+   "label": "Brexit",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q7888194",
+   "sl": 310
+  },
+  {
+   "label": "Kara Ölüm",
+   "aliases": [
+    "Kara Veba",
+    "Veba Salgını"
+   ],
+   "year": 1347,
+   "approx": false,
+   "src": "Q42005",
+   "sl": 309
+  },
+  {
+   "label": "İspanyol Gribi",
+   "aliases": [],
+   "year": 1918,
+   "approx": false,
+   "src": "Q178275",
+   "sl": 308
+  },
+  {
+   "label": "COVID-19 Salgını",
+   "aliases": [
+    "Korona",
+    "Koronavirüs",
+    "Pandemi",
+    "Covid"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q57751738",
+   "sl": 307
+  },
+  {
+   "label": "Holokost",
+   "aliases": [
+    "Yahudi Soykırımı"
+   ],
+   "year": 1941,
+   "approx": false,
+   "src": "Q2763",
+   "sl": 306
+  },
+  {
+   "label": "Srebrenitsa Katliamı",
+   "aliases": [
+    "Srebrenitsa",
+    "Srebrenitsa Soykırımı"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q170334",
+   "sl": 305
+  },
+  {
+   "label": "Ruanda Soykırımı",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q131297",
+   "sl": 304
+  },
+  {
+   "label": "Hocalı Katliamı",
+   "aliases": [
+    "Hocalı"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q218446",
+   "sl": 303
+  },
+  {
+   "label": "Tiananmen Olayları",
+   "aliases": [
+    "Tiananmen"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q83973",
+   "sl": 302
+  },
+  {
+   "label": "Mandela'nın Serbest Bırakılması",
+   "aliases": [
+    "Nelson Mandela'nın serbest bırakılması"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "m",
+   "sl": 301
+  },
+  {
+   "label": "Büyük Londra Yangını",
+   "aliases": [
+    "Londra Yangını"
+   ],
+   "year": 1666,
+   "approx": false,
+   "src": "Q164679",
+   "sl": 300
+  },
+  {
+   "label": "Lizbon Depremi",
+   "aliases": [],
+   "year": 1755,
+   "approx": false,
+   "src": "m",
+   "sl": 299
+  },
+  {
+   "label": "Vezüv'ün Patlaması",
+   "aliases": [
+    "Pompei",
+    "Pompeii'nin yok oluşu",
+    "Pompei'nin yok olması"
+   ],
+   "year": 79,
+   "approx": false,
+   "src": "m",
+   "sl": 298
+  },
+  {
+   "label": "Krakatoa Patlaması",
+   "aliases": [
+    "Krakatoa"
+   ],
+   "year": 1883,
+   "approx": false,
+   "src": "Q82613",
+   "sl": 297
+  },
+  {
+   "label": "2004 Tsunamisi",
+   "aliases": [
+    "Hint Okyanusu tsunamisi",
+    "Endonezya tsunamisi"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "m",
+   "sl": 296
+  },
+  {
+   "label": "Köleliğin Kaldırılması",
+   "aliases": [
+    "ABD'de köleliğin kaldırılması"
+   ],
+   "year": 1865,
+   "approx": false,
+   "src": "m",
+   "sl": 295
+  },
+  {
+   "label": "Kudüs'ün Fethi",
+   "aliases": [],
+   "year": 1187,
+   "approx": false,
+   "src": "m",
+   "sl": 294
+  },
+  {
+   "label": "Süveyş Krizi",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q49101",
+   "sl": 293
+  },
+  {
+   "label": "Süveyş Kanalı'nın Açılışı",
+   "aliases": [
+    "Süveyş Kanalı"
+   ],
+   "year": 1869,
+   "approx": false,
+   "src": "Q899",
+   "sl": 292
+  },
+  {
+   "label": "Panama Kanalı'nın Açılışı",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "m",
+   "sl": 291
+  },
+  {
+   "label": "İlk Modern Olimpiyatlar",
+   "aliases": [
+    "İlk olimpiyatlar",
+    "1896 Olimpiyatları"
+   ],
+   "year": 1896,
+   "approx": false,
+   "src": "Q8080",
+   "sl": 290
+  },
+  {
+   "label": "Münih Katliamı",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q229007",
+   "sl": 289
+  },
+  {
+   "label": "Viyana Kongresi",
+   "aliases": [],
+   "year": 1815,
+   "approx": false,
+   "src": "Q46362",
+   "sl": 287
+  },
+  {
+   "label": "Meiji Restorasyonu",
+   "aliases": [
+    "Meiji Reformu"
+   ],
+   "year": 1868,
+   "approx": false,
+   "src": "Q8707",
+   "sl": 286
+  },
+  {
+   "label": "Kültür Devrimi",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q8690",
+   "sl": 285
+  },
+  {
+   "label": "Çin Halk Cumhuriyeti'nin Kuruluşu",
+   "aliases": [
+    "Çin Devrimi"
+   ],
+   "year": 1949,
+   "approx": false,
+   "src": "m",
+   "sl": 284
+  },
+  {
+   "label": "İsrail'in Kuruluşu",
+   "aliases": [],
+   "year": 1948,
+   "approx": false,
+   "src": "m",
+   "sl": 283
+  },
+  {
+   "label": "Hindistan'ın Bağımsızlığı",
+   "aliases": [],
+   "year": 1947,
+   "approx": false,
+   "src": "m",
+   "sl": 282
+  },
+  {
+   "label": "Watergate",
+   "aliases": [
+    "Watergate Skandalı"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q42761",
+   "sl": 281
+  },
+  {
+   "label": "Woodstock",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q164815",
+   "sl": 280
+  },
+  {
+   "label": "Kıbrıs Harekâtı",
+   "aliases": [
+    "Kıbrıs Barış Harekatı"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q1050999",
+   "sl": 279
+  },
+  {
+   "label": "Diana'nın Ölümü",
+   "aliases": [
+    "Prenses Diana'nın ölümü",
+    "Lady Diana'nın ölümü"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "m",
+   "sl": 277
+  },
+  {
+   "label": "İstanbul'un Kuruluşu",
+   "aliases": [
+    "Konstantinopolis'in kuruluşu"
+   ],
+   "year": 330,
+   "approx": false,
+   "src": "m",
+   "sl": 276
+  },
+  {
+   "label": "Notre Dame Yangını",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "m",
+   "sl": 275
+  },
+  {
+   "label": "Boston Çay Partisi",
+   "aliases": [],
+   "year": 1773,
+   "approx": false,
+   "src": "Q19024",
+   "sl": 274
+  },
+  {
+   "label": "Haçlı Seferleri",
+   "aliases": [
+    "Birinci Haçlı Seferi"
+   ],
+   "year": 1096,
+   "approx": false,
+   "src": "Q12546",
+   "sl": 273
+  },
+  {
+   "label": "Latin İstilası",
+   "aliases": [
+    "İstanbul'un Haçlılarca yağmalanması",
+    "Dördüncü Haçlı Seferi"
+   ],
+   "year": 1204,
+   "approx": false,
+   "src": "Q51656",
+   "sl": 272
+  },
+  {
+   "label": "Bağdat'ın Düşüşü",
+   "aliases": [
+    "Moğolların Bağdat'ı alması"
+   ],
+   "year": 1258,
+   "approx": false,
+   "src": "m",
+   "sl": 271
+  }
+ ]
+}

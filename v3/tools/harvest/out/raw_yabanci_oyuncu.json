@@ -1,0 +1,1642 @@
+{
+ "pool": "yabanci_oyuncu",
+ "mode": "a",
+ "yearKind": "dogum",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Leonardo DiCaprio",
+   "aliases": [
+    "Di Caprio"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q38111",
+   "sl": 399
+  },
+  {
+   "label": "Brad Pitt",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q35332",
+   "sl": 398
+  },
+  {
+   "label": "Angelina Jolie",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q13909",
+   "sl": 397
+  },
+  {
+   "label": "Johnny Depp",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q37175",
+   "sl": 396
+  },
+  {
+   "label": "Tom Cruise",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q37079",
+   "sl": 395
+  },
+  {
+   "label": "Tom Hanks",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q2263",
+   "sl": 394
+  },
+  {
+   "label": "Will Smith",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q40096",
+   "sl": 393
+  },
+  {
+   "label": "Robert De Niro",
+   "aliases": [
+    "De Niro"
+   ],
+   "year": 1943,
+   "approx": false,
+   "src": "Q36949",
+   "sl": 392
+  },
+  {
+   "label": "Al Pacino",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q41163",
+   "sl": 391
+  },
+  {
+   "label": "Morgan Freeman",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "Q48337",
+   "sl": 390
+  },
+  {
+   "label": "Keanu Reeves",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q43416",
+   "sl": 389
+  },
+  {
+   "label": "Robert Downey Jr.",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q165219",
+   "sl": 388
+  },
+  {
+   "label": "Scarlett Johansson",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q34436",
+   "sl": 387
+  },
+  {
+   "label": "Chris Hemsworth",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q54314",
+   "sl": 386
+  },
+  {
+   "label": "Chris Evans",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q178348",
+   "sl": 385
+  },
+  {
+   "label": "Ryan Gosling",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q193815",
+   "sl": 384
+  },
+  {
+   "label": "Ryan Reynolds",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q192682",
+   "sl": 383
+  },
+  {
+   "label": "Margot Robbie",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1924847",
+   "sl": 382
+  },
+  {
+   "label": "Emma Watson",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q39476",
+   "sl": 381
+  },
+  {
+   "label": "Emma Stone",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q147077",
+   "sl": 380
+  },
+  {
+   "label": "Daniel Radcliffe",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q38119",
+   "sl": 379
+  },
+  {
+   "label": "Rupert Grint",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q19190",
+   "sl": 378
+  },
+  {
+   "label": "Jackie Chan",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q36970",
+   "sl": 377
+  },
+  {
+   "label": "Jet Li",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q159577",
+   "sl": 376
+  },
+  {
+   "label": "Bruce Lee",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q16397",
+   "sl": 375
+  },
+  {
+   "label": "Jason Statham",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q169963",
+   "sl": 374
+  },
+  {
+   "label": "Vin Diesel",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q178166",
+   "sl": 373
+  },
+  {
+   "label": "Dwayne Johnson",
+   "aliases": [
+    "The Rock"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q10738",
+   "sl": 372
+  },
+  {
+   "label": "Paul Walker",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q213864",
+   "sl": 371
+  },
+  {
+   "label": "Arnold Schwarzenegger",
+   "aliases": [
+    "Arnold"
+   ],
+   "year": 1947,
+   "approx": false,
+   "src": "Q2685",
+   "sl": 370
+  },
+  {
+   "label": "Sylvester Stallone",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q40026",
+   "sl": 369
+  },
+  {
+   "label": "Jean-Claude Van Damme",
+   "aliases": [
+    "Van Damme"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q308840",
+   "sl": 368
+  },
+  {
+   "label": "Bruce Willis",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q2680",
+   "sl": 367
+  },
+  {
+   "label": "Nicolas Cage",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q42869",
+   "sl": 366
+  },
+  {
+   "label": "Denzel Washington",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q42101",
+   "sl": 365
+  },
+  {
+   "label": "Samuel L. Jackson",
+   "aliases": [
+    "Samuel Jackson"
+   ],
+   "year": 1948,
+   "approx": false,
+   "src": "Q172678",
+   "sl": 364
+  },
+  {
+   "label": "Matt Damon",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q175535",
+   "sl": 363
+  },
+  {
+   "label": "Ben Affleck",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q483118",
+   "sl": 362
+  },
+  {
+   "label": "George Clooney",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "Q23844",
+   "sl": 361
+  },
+  {
+   "label": "Christian Bale",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q45772",
+   "sl": 360
+  },
+  {
+   "label": "Heath Ledger",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q40572",
+   "sl": 359
+  },
+  {
+   "label": "Joaquin Phoenix",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q185140",
+   "sl": 358
+  },
+  {
+   "label": "Hugh Jackman",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q129591",
+   "sl": 357
+  },
+  {
+   "label": "Tobey Maguire",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q165524",
+   "sl": 356
+  },
+  {
+   "label": "Andrew Garfield",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q23891",
+   "sl": 355
+  },
+  {
+   "label": "Tom Holland",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q2023710",
+   "sl": 354
+  },
+  {
+   "label": "Zendaya",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q189489",
+   "sl": 353
+  },
+  {
+   "label": "Timothée Chalamet",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q19877770",
+   "sl": 352
+  },
+  {
+   "label": "Cillian Murphy",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q202589",
+   "sl": 351
+  },
+  {
+   "label": "Benedict Cumberbatch",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q244674",
+   "sl": 350
+  },
+  {
+   "label": "Tom Hardy",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q208026",
+   "sl": 349
+  },
+  {
+   "label": "Henry Cavill",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q295498",
+   "sl": 348
+  },
+  {
+   "label": "Jason Momoa",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q315271",
+   "sl": 347
+  },
+  {
+   "label": "Gal Gadot",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q185654",
+   "sl": 346
+  },
+  {
+   "label": "Natalie Portman",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q37876",
+   "sl": 345
+  },
+  {
+   "label": "Anne Hathaway",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q36301",
+   "sl": 344
+  },
+  {
+   "label": "Jennifer Lawrence",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q189490",
+   "sl": 343
+  },
+  {
+   "label": "Jennifer Aniston",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q32522",
+   "sl": 342
+  },
+  {
+   "label": "Julia Roberts",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q40523",
+   "sl": 341
+  },
+  {
+   "label": "Sandra Bullock",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q40791",
+   "sl": 340
+  },
+  {
+   "label": "Meryl Streep",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q873",
+   "sl": 339
+  },
+  {
+   "label": "Nicole Kidman",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q37459",
+   "sl": 338
+  },
+  {
+   "label": "Cate Blanchett",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q80966",
+   "sl": 337
+  },
+  {
+   "label": "Kate Winslet",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q202765",
+   "sl": 336
+  },
+  {
+   "label": "Charlize Theron",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q80046",
+   "sl": 335
+  },
+  {
+   "label": "Halle Berry",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q1033016",
+   "sl": 334
+  },
+  {
+   "label": "Megan Fox",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q80069",
+   "sl": 333
+  },
+  {
+   "label": "Monica Bellucci",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q81819",
+   "sl": 332
+  },
+  {
+   "label": "Penélope Cruz",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q39666",
+   "sl": 331
+  },
+  {
+   "label": "Salma Hayek",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q125106",
+   "sl": 330
+  },
+  {
+   "label": "Javier Bardem",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q134895",
+   "sl": 329
+  },
+  {
+   "label": "Antonio Banderas",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q41548",
+   "sl": 328
+  },
+  {
+   "label": "Marilyn Monroe",
+   "aliases": [],
+   "year": 1926,
+   "approx": false,
+   "src": "Q4616",
+   "sl": 327
+  },
+  {
+   "label": "Audrey Hepburn",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "Q42786",
+   "sl": 326
+  },
+  {
+   "label": "Marlon Brando",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q34012",
+   "sl": 325
+  },
+  {
+   "label": "James Dean",
+   "aliases": [],
+   "year": 1931,
+   "approx": false,
+   "src": "Q83359",
+   "sl": 324
+  },
+  {
+   "label": "Clint Eastwood",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q43203",
+   "sl": 323
+  },
+  {
+   "label": "Charlie Chaplin",
+   "aliases": [
+    "Şarlo"
+   ],
+   "year": 1889,
+   "approx": false,
+   "src": "Q882",
+   "sl": 322
+  },
+  {
+   "label": "Jack Nicholson",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "Q39792",
+   "sl": 321
+  },
+  {
+   "label": "Dustin Hoffman",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "Q42930",
+   "sl": 320
+  },
+  {
+   "label": "Anthony Hopkins",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "Q65932",
+   "sl": 319
+  },
+  {
+   "label": "Sean Connery",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q4573",
+   "sl": 318
+  },
+  {
+   "label": "Pierce Brosnan",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q81520",
+   "sl": 317
+  },
+  {
+   "label": "Daniel Craig",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q4547",
+   "sl": 316
+  },
+  {
+   "label": "Roger Moore",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "Q134333",
+   "sl": 315
+  },
+  {
+   "label": "Harrison Ford",
+   "aliases": [],
+   "year": 1942,
+   "approx": false,
+   "src": "Q81328",
+   "sl": 314
+  },
+  {
+   "label": "Mel Gibson",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q42229",
+   "sl": 313
+  },
+  {
+   "label": "Russell Crowe",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q129817",
+   "sl": 312
+  },
+  {
+   "label": "Jim Carrey",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q40504",
+   "sl": 311
+  },
+  {
+   "label": "Adam Sandler",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q132952",
+   "sl": 310
+  },
+  {
+   "label": "Ben Stiller",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q47100",
+   "sl": 309
+  },
+  {
+   "label": "Eddie Murphy",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "Q43874",
+   "sl": 308
+  },
+  {
+   "label": "Robin Williams",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "Q83338",
+   "sl": 307
+  },
+  {
+   "label": "Owen Wilson",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q161916",
+   "sl": 306
+  },
+  {
+   "label": "Matthew McConaughey",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q188955",
+   "sl": 305
+  },
+  {
+   "label": "Edward Norton",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q125904",
+   "sl": 304
+  },
+  {
+   "label": "Jake Gyllenhaal",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q133313",
+   "sl": 303
+  },
+  {
+   "label": "Orlando Bloom",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q44467",
+   "sl": 302
+  },
+  {
+   "label": "Colin Farrell",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q172035",
+   "sl": 301
+  },
+  {
+   "label": "Gerard Butler",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q169982",
+   "sl": 300
+  },
+  {
+   "label": "Liam Neeson",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q58444",
+   "sl": 299
+  },
+  {
+   "label": "Ian McKellen",
+   "aliases": [],
+   "year": 1939,
+   "approx": false,
+   "src": "Q170510",
+   "sl": 298
+  },
+  {
+   "label": "Elijah Wood",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q483771",
+   "sl": 297
+  },
+  {
+   "label": "Alan Rickman",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q106481",
+   "sl": 296
+  },
+  {
+   "label": "Robert Pattinson",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q36767",
+   "sl": 295
+  },
+  {
+   "label": "Kristen Stewart",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q126599",
+   "sl": 294
+  },
+  {
+   "label": "Taylor Lautner",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q23359",
+   "sl": 293
+  },
+  {
+   "label": "Millie Bobby Brown",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q25936414",
+   "sl": 292
+  },
+  {
+   "label": "Jenna Ortega",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q21738166",
+   "sl": 291
+  },
+  {
+   "label": "Sydney Sweeney",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q49561909",
+   "sl": 290
+  },
+  {
+   "label": "Ana de Armas",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q698173",
+   "sl": 289
+  },
+  {
+   "label": "Pedro Pascal",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q14752155",
+   "sl": 288
+  },
+  {
+   "label": "Úrsula Corberó",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q2632981",
+   "sl": 287
+  },
+  {
+   "label": "Álvaro Morte",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q17566714",
+   "sl": 286
+  },
+  {
+   "label": "Emilia Clarke",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q235132",
+   "sl": 285
+  },
+  {
+   "label": "Kit Harington",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q357607",
+   "sl": 284
+  },
+  {
+   "label": "Peter Dinklage",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q310937",
+   "sl": 283
+  },
+  {
+   "label": "Bryan Cranston",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q23547",
+   "sl": 282
+  },
+  {
+   "label": "Aaron Paul",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q302491",
+   "sl": 281
+  },
+  {
+   "label": "Shah Rukh Khan",
+   "aliases": [
+    "Şahruh Han"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q9535",
+   "sl": 280
+  },
+  {
+   "label": "Aamir Khan",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q9557",
+   "sl": 279
+  },
+  {
+   "label": "Salman Khan",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q9543",
+   "sl": 278
+  },
+  {
+   "label": "Hrithik Roshan",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q233619",
+   "sl": 277
+  },
+  {
+   "label": "Aishwarya Rai",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q47059",
+   "sl": 276
+  },
+  {
+   "label": "Alain Delon",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "Q106529",
+   "sl": 275
+  },
+  {
+   "label": "Jean Reno",
+   "aliases": [],
+   "year": 1948,
+   "approx": false,
+   "src": "Q43697",
+   "sl": 274
+  },
+  {
+   "label": "Jean-Paul Belmondo",
+   "aliases": [],
+   "year": 1933,
+   "approx": false,
+   "src": "Q106255",
+   "sl": 273
+  },
+  {
+   "label": "Brigitte Bardot",
+   "aliases": [],
+   "year": 1934,
+   "approx": false,
+   "src": "Q36268",
+   "sl": 272
+  },
+  {
+   "label": "Sophia Loren",
+   "aliases": [],
+   "year": 1934,
+   "approx": false,
+   "src": "Q43252",
+   "sl": 271
+  },
+  {
+   "label": "Marion Cotillard",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q8927",
+   "sl": 270
+  },
+  {
+   "label": "Eva Green",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q191644",
+   "sl": 269
+  },
+  {
+   "label": "Louis de Funès",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q2737",
+   "sl": 268
+  },
+  {
+   "label": "Gérard Depardieu",
+   "aliases": [],
+   "year": 1948,
+   "approx": false,
+   "src": "Q106508",
+   "sl": 267
+  },
+  {
+   "label": "Mads Mikkelsen",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q294647",
+   "sl": 266
+  },
+  {
+   "label": "Christoph Waltz",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q76819",
+   "sl": 265
+  },
+  {
+   "label": "Elizabeth Taylor",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "Q34851",
+   "sl": 264
+  },
+  {
+   "label": "Grace Kelly",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "Q3925",
+   "sl": 263
+  },
+  {
+   "label": "Ingrid Bergman",
+   "aliases": [],
+   "year": 1915,
+   "approx": false,
+   "src": "Q43247",
+   "sl": 262
+  },
+  {
+   "label": "Humphrey Bogart",
+   "aliases": [],
+   "year": 1899,
+   "approx": false,
+   "src": "Q16390",
+   "sl": 261
+  },
+  {
+   "label": "Cary Grant",
+   "aliases": [],
+   "year": 1904,
+   "approx": false,
+   "src": "Q83410",
+   "sl": 260
+  },
+  {
+   "label": "Paul Newman",
+   "aliases": [],
+   "year": 1925,
+   "approx": false,
+   "src": "Q41871",
+   "sl": 259
+  },
+  {
+   "label": "Steve McQueen",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q159347",
+   "sl": 258
+  },
+  {
+   "label": "Patrick Swayze",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q49004",
+   "sl": 257
+  },
+  {
+   "label": "John Travolta",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q80938",
+   "sl": 256
+  },
+  {
+   "label": "Uma Thurman",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q125017",
+   "sl": 255
+  },
+  {
+   "label": "Jodie Foster",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q41351",
+   "sl": 254
+  },
+  {
+   "label": "Michael Douglas",
+   "aliases": [],
+   "year": 1944,
+   "approx": false,
+   "src": "Q119798",
+   "sl": 253
+  },
+  {
+   "label": "Kevin Costner",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q11930",
+   "sl": 252
+  },
+  {
+   "label": "Kevin Spacey",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q25144",
+   "sl": 251
+  },
+  {
+   "label": "Mark Wahlberg",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q164119",
+   "sl": 250
+  },
+  {
+   "label": "Channing Tatum",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q212064",
+   "sl": 249
+  },
+  {
+   "label": "Zac Efron",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q45229",
+   "sl": 248
+  },
+  {
+   "label": "Ashton Kutcher",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q164782",
+   "sl": 247
+  },
+  {
+   "label": "Mila Kunis",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q37628",
+   "sl": 246
+  },
+  {
+   "label": "Cameron Diaz",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q44380",
+   "sl": 245
+  },
+  {
+   "label": "Drew Barrymore",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q676094",
+   "sl": 244
+  },
+  {
+   "label": "Reese Witherspoon",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q44063",
+   "sl": 243
+  },
+  {
+   "label": "Keira Knightley",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q42581",
+   "sl": 242
+  },
+  {
+   "label": "Rachel McAdams",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q190386",
+   "sl": 241
+  },
+  {
+   "label": "Amy Adams",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q481832",
+   "sl": 240
+  },
+  {
+   "label": "Jessica Alba",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q44077",
+   "sl": 239
+  },
+  {
+   "label": "Jennifer Lopez",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q40715",
+   "sl": 238
+  },
+  {
+   "label": "Lady Gaga",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q19848",
+   "sl": 237
+  },
+  {
+   "label": "Chuck Norris",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q2673",
+   "sl": 236
+  },
+  {
+   "label": "Steven Seagal",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q82110",
+   "sl": 235
+  },
+  {
+   "label": "Wesley Snipes",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q189694",
+   "sl": 234
+  },
+  {
+   "label": "Jamie Foxx",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q171905",
+   "sl": 233
+  },
+  {
+   "label": "Idris Elba",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q342604",
+   "sl": 232
+  },
+  {
+   "label": "Chadwick Boseman",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q5066520",
+   "sl": 231
+  },
+  {
+   "label": "Michael B. Jordan",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q3308007",
+   "sl": 230
+  },
+  {
+   "label": "Paul Rudd",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q276525",
+   "sl": 229
+  },
+  {
+   "label": "Mark Ruffalo",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q41422",
+   "sl": 228
+  },
+  {
+   "label": "Jeremy Renner",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q23365",
+   "sl": 227
+  },
+  {
+   "label": "Chris Pratt",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q503706",
+   "sl": 226
+  },
+  {
+   "label": "Tom Hiddleston",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q295803",
+   "sl": 225
+  },
+  {
+   "label": "Elizabeth Olsen",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q234644",
+   "sl": 224
+  },
+  {
+   "label": "Rowan Atkinson",
+   "aliases": [
+    "Mr. Bean"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q23760",
+   "sl": 223
+  },
+  {
+   "label": "Macaulay Culkin",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q103578",
+   "sl": 222
+  },
+  {
+   "label": "Danny DeVito",
+   "aliases": [],
+   "year": 1944,
+   "approx": false,
+   "src": "Q26806",
+   "sl": 221
+  },
+  {
+   "label": "Joe Pesci",
+   "aliases": [],
+   "year": 1943,
+   "approx": false,
+   "src": "Q20178",
+   "sl": 220
+  },
+  {
+   "label": "Gary Oldman",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q83492",
+   "sl": 219
+  },
+  {
+   "label": "Ralph Fiennes",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q28493",
+   "sl": 218
+  },
+  {
+   "label": "Willem Dafoe",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q188772",
+   "sl": 217
+  },
+  {
+   "label": "Viggo Mortensen",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q171363",
+   "sl": 216
+  },
+  {
+   "label": "Hugh Grant",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q163286",
+   "sl": 215
+  },
+  {
+   "label": "Colin Firth",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q162492",
+   "sl": 214
+  },
+  {
+   "label": "Jude Law",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q160432",
+   "sl": 213
+  },
+  {
+   "label": "Rami Malek",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q375590",
+   "sl": 212
+  },
+  {
+   "label": "Adam Driver",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q4678990",
+   "sl": 211
+  },
+  {
+   "label": "Austin Butler",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q469954",
+   "sl": 210
+  },
+  {
+   "label": "Florence Pugh",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q22277803",
+   "sl": 209
+  },
+  {
+   "label": "Anya Taylor-Joy",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q20882479",
+   "sl": 208
+  },
+  {
+   "label": "Saoirse Ronan",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q228603",
+   "sl": 207
+  },
+  {
+   "label": "Lee Min-ho",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q80758",
+   "sl": 206
+  },
+  {
+   "label": "Lee Jung-jae",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q491318",
+   "sl": 205
+  },
+  {
+   "label": "Gong Yoo",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q623436",
+   "sl": 204
+  },
+  {
+   "label": "Donnie Yen",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q311723",
+   "sl": 203
+  },
+  {
+   "label": "Michelle Yeoh",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q214289",
+   "sl": 202
+  },
+  {
+   "label": "Bud Spencer",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "Q221074",
+   "sl": 201
+  },
+  {
+   "label": "Terence Hill",
+   "aliases": [],
+   "year": 1939,
+   "approx": false,
+   "src": "Q243430",
+   "sl": 200
+  },
+  {
+   "label": "Selena Gomez",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q83287",
+   "sl": 199
+  },
+  {
+   "label": "Wentworth Miller",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q484662",
+   "sl": 198
+  }
+ ]
+}

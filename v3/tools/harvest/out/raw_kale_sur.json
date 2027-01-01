@@ -1,0 +1,874 @@
+{
+ "pool": "kale_sur",
+ "mode": "a",
+ "yearKind": "yapim",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Çin Seddi",
+   "aliases": [],
+   "year": -220,
+   "approx": true,
+   "src": "m",
+   "sl": 399
+  },
+  {
+   "label": "Rumeli Hisarı",
+   "aliases": [],
+   "year": 1452,
+   "approx": false,
+   "src": "Q90801",
+   "sl": 398
+  },
+  {
+   "label": "Anadolu Hisarı",
+   "aliases": [
+    "Güzelce Hisar"
+   ],
+   "year": 1394,
+   "approx": false,
+   "src": "Q81650",
+   "sl": 397
+  },
+  {
+   "label": "İstanbul Surları",
+   "aliases": [
+    "Theodosius Surları",
+    "Konstantinopolis Surları"
+   ],
+   "year": 413,
+   "approx": true,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Yedikule",
+   "aliases": [
+    "Yedikule Hisarı",
+    "Yedikule Zindanları"
+   ],
+   "year": 1458,
+   "approx": false,
+   "src": "Q632795",
+   "sl": 395
+  },
+  {
+   "label": "Galata Kulesi",
+   "aliases": [],
+   "year": 1348,
+   "approx": false,
+   "src": "Q91274",
+   "sl": 394
+  },
+  {
+   "label": "Kız Kulesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 393
+  },
+  {
+   "label": "Diyarbakır Surları",
+   "aliases": [
+    "Diyarbakır Kalesi"
+   ],
+   "year": 349,
+   "approx": true,
+   "src": "m",
+   "sl": 392
+  },
+  {
+   "label": "Alanya Kalesi",
+   "aliases": [],
+   "year": 1226,
+   "approx": false,
+   "src": "Q81593",
+   "sl": 391
+  },
+  {
+   "label": "Kızıl Kule",
+   "aliases": [
+    "Kızılkule"
+   ],
+   "year": 1226,
+   "approx": false,
+   "src": "Q2470666",
+   "sl": 390
+  },
+  {
+   "label": "Bodrum Kalesi",
+   "aliases": [
+    "St. Peter Kalesi"
+   ],
+   "year": 1402,
+   "approx": false,
+   "src": "Q1113602",
+   "sl": 389
+  },
+  {
+   "label": "Kilitbahir Kalesi",
+   "aliases": [],
+   "year": 1462,
+   "approx": false,
+   "src": "Q6058053",
+   "sl": 388
+  },
+  {
+   "label": "Çimenlik Kalesi",
+   "aliases": [
+    "Kale-i Sultaniye"
+   ],
+   "year": 1462,
+   "approx": false,
+   "src": "Q6043340",
+   "sl": 387
+  },
+  {
+   "label": "Seddülbahir Kalesi",
+   "aliases": [],
+   "year": 1659,
+   "approx": false,
+   "src": "m",
+   "sl": 386
+  },
+  {
+   "label": "Kumkale",
+   "aliases": [
+    "Kumkale Kalesi"
+   ],
+   "year": 1659,
+   "approx": false,
+   "src": "m",
+   "sl": 385
+  },
+  {
+   "label": "Ankara Kalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Gaziantep Kalesi",
+   "aliases": [
+    "Antep Kalesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 383
+  },
+  {
+   "label": "Van Kalesi",
+   "aliases": [],
+   "year": -840,
+   "approx": true,
+   "src": "Q3187042",
+   "sl": 382
+  },
+  {
+   "label": "Hoşap Kalesi",
+   "aliases": [
+    "Güzelsu Kalesi"
+   ],
+   "year": 1643,
+   "approx": false,
+   "src": "Q1420248",
+   "sl": 381
+  },
+  {
+   "label": "Mamure Kalesi",
+   "aliases": [
+    "Anamur Kalesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 379
+  },
+  {
+   "label": "Kız Kalesi",
+   "aliases": [
+    "Kızkalesi",
+    "Korykos"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Kars Kalesi",
+   "aliases": [],
+   "year": 1153,
+   "approx": false,
+   "src": "Q5050393",
+   "sl": 375
+  },
+  {
+   "label": "Erzurum Kalesi",
+   "aliases": [],
+   "year": 415,
+   "approx": true,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "Harput Kalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "Trabzon Kalesi",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "Afyonkarahisar Kalesi",
+   "aliases": [
+    "Afyon Kalesi"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "İznik Surları",
+   "aliases": [],
+   "year": 260,
+   "approx": true,
+   "src": "m",
+   "sl": 367
+  },
+  {
+   "label": "Kayseri Kalesi",
+   "aliases": [],
+   "year": 240,
+   "approx": true,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Sinop Kalesi",
+   "aliases": [],
+   "year": -650,
+   "approx": true,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Marmaris Kalesi",
+   "aliases": [],
+   "year": 1522,
+   "approx": true,
+   "src": "m",
+   "sl": 362
+  },
+  {
+   "label": "Çeşme Kalesi",
+   "aliases": [],
+   "year": 1508,
+   "approx": false,
+   "src": "Q28221175",
+   "sl": 361
+  },
+  {
+   "label": "Kadifekale",
+   "aliases": [
+    "Kadifekale Kalesi"
+   ],
+   "year": -300,
+   "approx": true,
+   "src": "m",
+   "sl": 360
+  },
+  {
+   "label": "Babakale",
+   "aliases": [
+    "Babakale Kalesi"
+   ],
+   "year": 1723,
+   "approx": false,
+   "src": "m",
+   "sl": 359
+  },
+  {
+   "label": "Berlin Duvarı",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "Q5086",
+   "sl": 357
+  },
+  {
+   "label": "Hadrian Duvarı",
+   "aliases": [
+    "Hadrian'ın Duvarı"
+   ],
+   "year": 122,
+   "approx": true,
+   "src": "Q57357",
+   "sl": 356
+  },
+  {
+   "label": "Antoninus Duvarı",
+   "aliases": [],
+   "year": 142,
+   "approx": true,
+   "src": "Q210957",
+   "sl": 355
+  },
+  {
+   "label": "Bastille",
+   "aliases": [
+    "Bastille Kalesi"
+   ],
+   "year": 1370,
+   "approx": false,
+   "src": "Q1865480",
+   "sl": 354
+  },
+  {
+   "label": "Londra Kulesi",
+   "aliases": [
+    "Tower of London"
+   ],
+   "year": 1078,
+   "approx": false,
+   "src": "Q62378",
+   "sl": 353
+  },
+  {
+   "label": "Windsor Kalesi",
+   "aliases": [
+    "Windsor Şatosu"
+   ],
+   "year": 1070,
+   "approx": true,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "Edinburgh Kalesi",
+   "aliases": [],
+   "year": 1103,
+   "approx": true,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Neuschwanstein Şatosu",
+   "aliases": [
+    "Neuschwanstein"
+   ],
+   "year": 1869,
+   "approx": false,
+   "src": "Q4152",
+   "sl": 350
+  },
+  {
+   "label": "Prag Kalesi",
+   "aliases": [
+    "Prag Şatosu"
+   ],
+   "year": 870,
+   "approx": false,
+   "src": "Q193369",
+   "sl": 349
+  },
+  {
+   "label": "Bran Kalesi",
+   "aliases": [
+    "Drakula'nın Şatosu",
+    "Drakula Şatosu"
+   ],
+   "year": 1377,
+   "approx": false,
+   "src": "Q390275",
+   "sl": 348
+  },
+  {
+   "label": "Elhamra",
+   "aliases": [
+    "Elhamra Sarayı",
+    "El Hamra"
+   ],
+   "year": 1238,
+   "approx": false,
+   "src": "Q47476",
+   "sl": 347
+  },
+  {
+   "label": "Moskova Kremlini",
+   "aliases": [
+    "Kremlin"
+   ],
+   "year": 1482,
+   "approx": true,
+   "src": "m",
+   "sl": 346
+  },
+  {
+   "label": "Kızıl Kale",
+   "aliases": [
+    "Delhi Kızıl Kalesi",
+    "Red Fort"
+   ],
+   "year": 1639,
+   "approx": false,
+   "src": "Q45957",
+   "sl": 345
+  },
+  {
+   "label": "Agra Kalesi",
+   "aliases": [],
+   "year": 1565,
+   "approx": false,
+   "src": "Q171857",
+   "sl": 344
+  },
+  {
+   "label": "Himeji Kalesi",
+   "aliases": [],
+   "year": 1333,
+   "approx": false,
+   "src": "Q188754",
+   "sl": 343
+  },
+  {
+   "label": "Osaka Kalesi",
+   "aliases": [],
+   "year": 1583,
+   "approx": false,
+   "src": "Q321242",
+   "sl": 342
+  },
+  {
+   "label": "Krak des Chevaliers",
+   "aliases": [
+    "Hısnü'l-Ekrad"
+   ],
+   "year": 1142,
+   "approx": false,
+   "src": "Q177549",
+   "sl": 341
+  },
+  {
+   "label": "Kahire Kalesi",
+   "aliases": [
+    "Selahaddin Kalesi"
+   ],
+   "year": 1176,
+   "approx": false,
+   "src": "Q1988240",
+   "sl": 339
+  },
+  {
+   "label": "Kudüs Surları",
+   "aliases": [],
+   "year": 1537,
+   "approx": false,
+   "src": "Q2918723",
+   "sl": 338
+  },
+  {
+   "label": "Ağlama Duvarı",
+   "aliases": [
+    "Batı Duvarı"
+   ],
+   "year": -19,
+   "approx": true,
+   "src": "Q134821",
+   "sl": 337
+  },
+  {
+   "label": "Akropolis",
+   "aliases": [
+    "Atina Akropolisi"
+   ],
+   "year": -447,
+   "approx": true,
+   "src": "m",
+   "sl": 334
+  },
+  {
+   "label": "Masada",
+   "aliases": [],
+   "year": -31,
+   "approx": true,
+   "src": "Q186312",
+   "sl": 333
+  },
+  {
+   "label": "Mont Saint-Michel",
+   "aliases": [],
+   "year": 708,
+   "approx": true,
+   "src": "m",
+   "sl": 331
+  },
+  {
+   "label": "Chambord Şatosu",
+   "aliases": [],
+   "year": 1519,
+   "approx": false,
+   "src": "Q205367",
+   "sl": 329
+  },
+  {
+   "label": "Chenonceau Şatosu",
+   "aliases": [],
+   "year": 1514,
+   "approx": true,
+   "src": "m",
+   "sl": 328
+  },
+  {
+   "label": "Dover Kalesi",
+   "aliases": [],
+   "year": 1066,
+   "approx": true,
+   "src": "m",
+   "sl": 327
+  },
+  {
+   "label": "Alnwick Kalesi",
+   "aliases": [],
+   "year": 1096,
+   "approx": false,
+   "src": "Q1320427",
+   "sl": 326
+  },
+  {
+   "label": "Warwick Kalesi",
+   "aliases": [],
+   "year": 1068,
+   "approx": false,
+   "src": "Q941276",
+   "sl": 325
+  },
+  {
+   "label": "Conwy Kalesi",
+   "aliases": [],
+   "year": 1283,
+   "approx": false,
+   "src": "Q756830",
+   "sl": 324
+  },
+  {
+   "label": "Caernarfon Kalesi",
+   "aliases": [],
+   "year": 1283,
+   "approx": false,
+   "src": "Q275128",
+   "sl": 323
+  },
+  {
+   "label": "Heidelberg Kalesi",
+   "aliases": [
+    "Heidelberg Şatosu"
+   ],
+   "year": 1214,
+   "approx": true,
+   "src": "m",
+   "sl": 322
+  },
+  {
+   "label": "Eltz Kalesi",
+   "aliases": [
+    "Eltz Şatosu"
+   ],
+   "year": 1157,
+   "approx": true,
+   "src": "m",
+   "sl": 321
+  },
+  {
+   "label": "Hohenzollern Kalesi",
+   "aliases": [
+    "Hohenzollern Şatosu"
+   ],
+   "year": 1846,
+   "approx": true,
+   "src": "m",
+   "sl": 320
+  },
+  {
+   "label": "Wartburg",
+   "aliases": [],
+   "year": 1067,
+   "approx": false,
+   "src": "Q151545",
+   "sl": 319
+  },
+  {
+   "label": "Malbork Kalesi",
+   "aliases": [],
+   "year": 1280,
+   "approx": true,
+   "src": "m",
+   "sl": 318
+  },
+  {
+   "label": "Buda Kalesi",
+   "aliases": [
+    "Budapeşte Kalesi"
+   ],
+   "year": 1247,
+   "approx": true,
+   "src": "m",
+   "sl": 316
+  },
+  {
+   "label": "Belgrad Kalesi",
+   "aliases": [
+    "Kalemegdan"
+   ],
+   "year": -279,
+   "approx": true,
+   "src": "m",
+   "sl": 314
+  },
+  {
+   "label": "Petrovaradin Kalesi",
+   "aliases": [],
+   "year": 1692,
+   "approx": false,
+   "src": "Q2586088",
+   "sl": 313
+  },
+  {
+   "label": "Alcázar",
+   "aliases": [
+    "Segovia Alkazarı",
+    "Segovia Alcázar"
+   ],
+   "year": 1122,
+   "approx": true,
+   "src": "m",
+   "sl": 309
+  },
+  {
+   "label": "Sant'Angelo Kalesi",
+   "aliases": [
+    "Castel Sant'Angelo",
+    "Melek Kalesi"
+   ],
+   "year": 139,
+   "approx": true,
+   "src": "Q486382",
+   "sl": 308
+  },
+  {
+   "label": "Sforza Kalesi",
+   "aliases": [],
+   "year": 1450,
+   "approx": true,
+   "src": "m",
+   "sl": 307
+  },
+  {
+   "label": "Castel del Monte",
+   "aliases": [],
+   "year": 1240,
+   "approx": false,
+   "src": "Q215897",
+   "sl": 306
+  },
+  {
+   "label": "Rodos Kalesi",
+   "aliases": [
+    "Büyük Üstatlar Sarayı"
+   ],
+   "year": 1309,
+   "approx": false,
+   "src": "Q931371",
+   "sl": 305
+  },
+  {
+   "label": "Selanik Beyaz Kule",
+   "aliases": [
+    "Beyaz Kule"
+   ],
+   "year": 1536,
+   "approx": false,
+   "src": "m",
+   "sl": 304
+  },
+  {
+   "label": "Alcatraz",
+   "aliases": [],
+   "year": 1858,
+   "approx": true,
+   "src": "m",
+   "sl": 302
+  },
+  {
+   "label": "Chillon Kalesi",
+   "aliases": [
+    "Chillon Şatosu"
+   ],
+   "year": 1005,
+   "approx": false,
+   "src": "Q372647",
+   "sl": 301
+  },
+  {
+   "label": "Kronborg Kalesi",
+   "aliases": [
+    "Kronborg"
+   ],
+   "year": 1574,
+   "approx": false,
+   "src": "Q189358",
+   "sl": 300
+  },
+  {
+   "label": "Predjama Kalesi",
+   "aliases": [],
+   "year": 1274,
+   "approx": true,
+   "src": "m",
+   "sl": 299
+  },
+  {
+   "label": "Trakai Kalesi",
+   "aliases": [],
+   "year": 1409,
+   "approx": true,
+   "src": "m",
+   "sl": 298
+  },
+  {
+   "label": "Belém Kulesi",
+   "aliases": [],
+   "year": 1519,
+   "approx": true,
+   "src": "m",
+   "sl": 296
+  },
+  {
+   "label": "Hwaseong Kalesi",
+   "aliases": [],
+   "year": 1796,
+   "approx": false,
+   "src": "Q482423",
+   "sl": 294
+  },
+  {
+   "label": "Matsumoto Kalesi",
+   "aliases": [],
+   "year": 1504,
+   "approx": false,
+   "src": "Q739612",
+   "sl": 293
+  },
+  {
+   "label": "Peles Kalesi",
+   "aliases": [
+    "Peleş Şatosu"
+   ],
+   "year": 1873,
+   "approx": true,
+   "src": "m",
+   "sl": 292
+  },
+  {
+   "label": "Hunyad Kalesi",
+   "aliases": [
+    "Corvin Kalesi"
+   ],
+   "year": 1446,
+   "approx": false,
+   "src": "Q126576",
+   "sl": 291
+  },
+  {
+   "label": "Alamut Kalesi",
+   "aliases": [
+    "Alamut"
+   ],
+   "year": 865,
+   "approx": true,
+   "src": "m",
+   "sl": 286
+  },
+  {
+   "label": "Eğri Kalesi",
+   "aliases": [
+    "Eger Kalesi"
+   ],
+   "year": 1248,
+   "approx": true,
+   "src": "m",
+   "sl": 282
+  },
+  {
+   "label": "Payas Kalesi",
+   "aliases": [
+    "Cin Kulesi"
+   ],
+   "year": 1577,
+   "approx": true,
+   "src": "m",
+   "sl": 268
+  },
+  {
+   "label": "Rumelifeneri Kalesi",
+   "aliases": [],
+   "year": 1769,
+   "approx": true,
+   "src": "m",
+   "sl": 266
+  },
+  {
+   "label": "Chapultepec Kalesi",
+   "aliases": [],
+   "year": 1785,
+   "approx": false,
+   "src": "Q1072510",
+   "sl": 265
+  },
+  {
+   "label": "San Felipe de Barajas Kalesi",
+   "aliases": [],
+   "year": 1536,
+   "approx": true,
+   "src": "m",
+   "sl": 264
+  },
+  {
+   "label": "Castillo de San Marcos",
+   "aliases": [],
+   "year": 1672,
+   "approx": true,
+   "src": "m",
+   "sl": 263
+  },
+  {
+   "label": "Fort Knox",
+   "aliases": [],
+   "year": 1918,
+   "approx": false,
+   "src": "Q983650",
+   "sl": 262
+  },
+  {
+   "label": "Château de Vincennes",
+   "aliases": [],
+   "year": 1340,
+   "approx": false,
+   "src": "Q663673",
+   "sl": 261
+  }
+ ]
+}

@@ -1,0 +1,1596 @@
+{
+ "pool": "soygun_filmi",
+ "mode": "a",
+ "yearKind": "ilk-yayin",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "La Casa de Papel",
+   "aliases": [
+    "Money Heist"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q29647346",
+   "sl": 399
+  },
+  {
+   "label": "Ocean's Eleven",
+   "aliases": [
+    "Ocean's 11",
+    "Ocean'ın On Biri"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q205447",
+   "sl": 398
+  },
+  {
+   "label": "Ocean's Twelve",
+   "aliases": [
+    "Ocean's 12"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q504053",
+   "sl": 397
+  },
+  {
+   "label": "Ocean's Thirteen",
+   "aliases": [
+    "Ocean's 13"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q635632",
+   "sl": 396
+  },
+  {
+   "label": "Ocean's 8",
+   "aliases": [
+    "Ocean's Eight"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q25627545",
+   "sl": 395
+  },
+  {
+   "label": "İtalyan İşi",
+   "aliases": [
+    "The Italian Job"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q648312",
+   "sl": 394
+  },
+  {
+   "label": "İtalyan İşi (1969)",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q1051032",
+   "sl": 393
+  },
+  {
+   "label": "Büyük Hesaplaşma",
+   "aliases": [
+    "Heat"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q42198",
+   "sl": 392
+  },
+  {
+   "label": "Baby Driver",
+   "aliases": [
+    "Tam Gaz"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q23016644",
+   "sl": 391
+  },
+  {
+   "label": "Sihirbazlar Çetesi",
+   "aliases": [
+    "Now You See Me"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q499851",
+   "sl": 390
+  },
+  {
+   "label": "Sihirbazlar Çetesi 2",
+   "aliases": [
+    "Now You See Me 2"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18703028",
+   "sl": 389
+  },
+  {
+   "label": "Rezervuar Köpekleri",
+   "aliases": [
+    "Reservoir Dogs"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q72962",
+   "sl": 388
+  },
+  {
+   "label": "İçerideki Adam",
+   "aliases": [
+    "Inside Man"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q81224",
+   "sl": 387
+  },
+  {
+   "label": "Hırsızlar Şehri",
+   "aliases": [
+    "The Town"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q725539",
+   "sl": 386
+  },
+  {
+   "label": "Köpeklerin Günü",
+   "aliases": [
+    "Dog Day Afternoon"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q458656",
+   "sl": 385
+  },
+  {
+   "label": "Kapışma",
+   "aliases": [
+    "Snatch"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q335160",
+   "sl": 384
+  },
+  {
+   "label": "Ateşten Kalbe Akıldan Dumana",
+   "aliases": [
+    "Lock, Stock and Two Smoking Barrels"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q851095",
+   "sl": 383
+  },
+  {
+   "label": "Hızlı ve Öfkeli 5",
+   "aliases": [
+    "Fast Five",
+    "Hızlı ve Öfkeli 5: Rio Soygunu"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q401976",
+   "sl": 382
+  },
+  {
+   "label": "Olağan Şüpheliler",
+   "aliases": [
+    "The Usual Suspects"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q132351",
+   "sl": 381
+  },
+  {
+   "label": "Lüpen",
+   "aliases": [
+    "Lupin"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q104082429",
+   "sl": 380
+  },
+  {
+   "label": "Zor Ölüm",
+   "aliases": [
+    "Die Hard"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q105598",
+   "sl": 379
+  },
+  {
+   "label": "Belalılar",
+   "aliases": [
+    "The Sting"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q62665",
+   "sl": 378
+  },
+  {
+   "label": "Kaçış",
+   "aliases": [
+    "The Getaway"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q471864",
+   "sl": 377
+  },
+  {
+   "label": "Karınca Adam",
+   "aliases": [
+    "Ant-Man"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q5901134",
+   "sl": 376
+  },
+  {
+   "label": "Başlangıç",
+   "aliases": [
+    "Inception"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q25188",
+   "sl": 375
+  },
+  {
+   "label": "Sıkıysa Yakala",
+   "aliases": [
+    "Catch Me If You Can"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q208108",
+   "sl": 374
+  },
+  {
+   "label": "Skor",
+   "aliases": [
+    "The Score"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q241941",
+   "sl": 373
+  },
+  {
+   "label": "Banka İşi",
+   "aliases": [
+    "The Bank Job"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q790071",
+   "sl": 372
+  },
+  {
+   "label": "Kara Şövalye",
+   "aliases": [
+    "The Dark Knight"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q163872",
+   "sl": 371
+  },
+  {
+   "label": "Jackie Brown",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q431252",
+   "sl": 370
+  },
+  {
+   "label": "Kırılma Noktası",
+   "aliases": [
+    "Point Break"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q1146552",
+   "sl": 369
+  },
+  {
+   "label": "Dul Kadınlar",
+   "aliases": [
+    "Widows"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q29163736",
+   "sl": 368
+  },
+  {
+   "label": "Şanslı Logan",
+   "aliases": [
+    "Logan Lucky"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q24576050",
+   "sl": 367
+  },
+  {
+   "label": "Tuzak",
+   "aliases": [
+    "Entrapment"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q578873",
+   "sl": 366
+  },
+  {
+   "label": "Parayı Al ve Kaç",
+   "aliases": [
+    "Take the Money and Run"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q1146315",
+   "sl": 365
+  },
+  {
+   "label": "Kırmızı Bülten",
+   "aliases": [
+    "Red Notice"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q58815001",
+   "sl": 364
+  },
+  {
+   "label": "Ölüler Ordusu",
+   "aliases": [
+    "Army of the Dead"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q65648534",
+   "sl": 363
+  },
+  {
+   "label": "Hırsızlar Ordusu",
+   "aliases": [
+    "Army of Thieves"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q104854877",
+   "sl": 362
+  },
+  {
+   "label": "Üç Kral",
+   "aliases": [
+    "Three Kings"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1357016",
+   "sl": 361
+  },
+  {
+   "label": "Den of Thieves",
+   "aliases": [
+    "Hırsızlar İni"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q28860130",
+   "sl": 360
+  },
+  {
+   "label": "Organize İşler",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q639070",
+   "sl": 358
+  },
+  {
+   "label": "Organize İşler: Sazan Sarmalı",
+   "aliases": [
+    "Organize İşler 2"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q56877293",
+   "sl": 357
+  },
+  {
+   "label": "Tokatçı",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q4679634",
+   "sl": 354
+  },
+  {
+   "label": "Maskeli Beşler",
+   "aliases": [
+    "Maskeli Beşler: İntikam Peşinde"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1219034",
+   "sl": 352
+  },
+  {
+   "label": "Maskeli Beşler: Irak",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1907179",
+   "sl": 351
+  },
+  {
+   "label": "Maskeli Beşler: Kıbrıs",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q7750525",
+   "sl": 350
+  },
+  {
+   "label": "Kolay Para",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q31189054",
+   "sl": 349
+  },
+  {
+   "label": "Bonnie ve Clyde",
+   "aliases": [
+    "Bonnie and Clyde"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "Q181776",
+   "sl": 348
+  },
+  {
+   "label": "Asfalt Ormanı",
+   "aliases": [
+    "The Asphalt Jungle"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q728485",
+   "sl": 347
+  },
+  {
+   "label": "Son Darbe",
+   "aliases": [
+    "The Killing"
+   ],
+   "year": 1956,
+   "approx": false,
+   "src": "Q592072",
+   "sl": 346
+  },
+  {
+   "label": "Rififi",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q1856418",
+   "sl": 345
+  },
+  {
+   "label": "Topkapı",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q1516287",
+   "sl": 344
+  },
+  {
+   "label": "Milyon Dolarlık Hırsız",
+   "aliases": [
+    "How to Steal a Million"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q658847",
+   "sl": 343
+  },
+  {
+   "label": "Kelly'nin Kahramanları",
+   "aliases": [
+    "Kelly's Heroes"
+   ],
+   "year": 1970,
+   "approx": false,
+   "src": "Q756920",
+   "sl": 342
+  },
+  {
+   "label": "Thomas Crown Affair",
+   "aliases": [
+    "The Thomas Crown Affair",
+    "Kusursuz Suç"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1216770",
+   "sl": 341
+  },
+  {
+   "label": "The Gentlemen",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q60614686",
+   "sl": 339
+  },
+  {
+   "label": "American Hustle",
+   "aliases": [
+    "Düzenbaz"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q9013673",
+   "sl": 338
+  },
+  {
+   "label": "Yaşlı Hırsızlar",
+   "aliases": [
+    "Going in Style",
+    "Son Macera"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20762674",
+   "sl": 335
+  },
+  {
+   "label": "Kod Adı Kılıçbalığı",
+   "aliases": [
+    "Swordfish"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q486954",
+   "sl": 333
+  },
+  {
+   "label": "60 Saniye",
+   "aliases": [
+    "Gone in 60 Seconds"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q502384",
+   "sl": 332
+  },
+  {
+   "label": "Pembe Panter",
+   "aliases": [
+    "The Pink Panther"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q1131556",
+   "sl": 331
+  },
+  {
+   "label": "Görevimiz Tehlike",
+   "aliases": [
+    "Mission: Impossible"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1741232",
+   "sl": 330
+  },
+  {
+   "label": "Triple Frontier",
+   "aliases": [
+    "Üçlü Sınır"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q51260526",
+   "sl": 329
+  },
+  {
+   "label": "Hell or High Water",
+   "aliases": [
+    "Eli Kanlı"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20026847",
+   "sl": 328
+  },
+  {
+   "label": "Drive",
+   "aliases": [
+    "Sürücü"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q732960",
+   "sl": 327
+  },
+  {
+   "label": "Kasa Hırsızları",
+   "aliases": [
+    "Flypaper"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q636294",
+   "sl": 325
+  },
+  {
+   "label": "Berlin",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q109850709",
+   "sl": 323
+  },
+  {
+   "label": "White Collar",
+   "aliases": [
+    "Beyaz Yaka"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q31915",
+   "sl": 321
+  },
+  {
+   "label": "Leverage",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q868835",
+   "sl": 320
+  },
+  {
+   "label": "Sonsuz Ölüm",
+   "aliases": [
+    "Butch Cassidy and the Sundance Kid"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q232000",
+   "sl": 318
+  },
+  {
+   "label": "Takers",
+   "aliases": [
+    "Banka Soyguncuları"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q727285",
+   "sl": 317
+  },
+  {
+   "label": "21",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q213999",
+   "sl": 316
+  },
+  {
+   "label": "Halk Düşmanları",
+   "aliases": [
+    "Public Enemies"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q329448",
+   "sl": 315
+  },
+  {
+   "label": "Kızgın Nakit",
+   "aliases": [
+    "Hustlers"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q61951916",
+   "sl": 314
+  },
+  {
+   "label": "Barbar",
+   "aliases": [
+    "Ladykillers",
+    "The Ladykillers"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q83739",
+   "sl": 313
+  },
+  {
+   "label": "Hızlı ve Öfkeli 7",
+   "aliases": [
+    "Furious 7"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q14650496",
+   "sl": 61
+  },
+  {
+   "label": "Zor Ölüm 3",
+   "aliases": [
+    "Die Hard with a Vengeance"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q106871",
+   "sl": 57
+  },
+  {
+   "label": "Hızlı ve Öfkeli 6",
+   "aliases": [
+    "Fast & Furious 6"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q5516100",
+   "sl": 56
+  },
+  {
+   "label": "Wanda Adında Bir Balık",
+   "aliases": [
+    "A Fish Called Wanda",
+    "Fish Called Wanda",
+    "Fish Called Wanda, A"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q466186",
+   "sl": 48
+  },
+  {
+   "label": "Büyük Hazine",
+   "aliases": [
+    "National Treasure"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q309366",
+   "sl": 44
+  },
+  {
+   "label": "Ronin",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q751401",
+   "sl": 43
+  },
+  {
+   "label": "Parker",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3896119",
+   "sl": 40
+  },
+  {
+   "label": "A Takımı",
+   "aliases": [
+    "The A-Team"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q471746",
+   "sl": 39
+  },
+  {
+   "label": "Çılgın Dünya",
+   "aliases": [
+    "It's a Mad, Mad, Mad, Mad World"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q1306890",
+   "sl": 39
+  },
+  {
+   "label": "Gün Batarken",
+   "aliases": [
+    "After the Sunset"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q389151",
+   "sl": 37
+  },
+  {
+   "label": "Zorlu İkili",
+   "aliases": [
+    "2 Guns"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3598715",
+   "sl": 37
+  },
+  {
+   "label": "Pembe Panter (2006)",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q844497",
+   "sl": 36
+  },
+  {
+   "label": "Dhoom 2",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q517398",
+   "sl": 35
+  },
+  {
+   "label": "Bound",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q864930",
+   "sl": 35
+  },
+  {
+   "label": "Dhoom 3",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q14948561",
+   "sl": 35
+  },
+  {
+   "label": "Bandidas",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q754742",
+   "sl": 34
+  },
+  {
+   "label": "Üç Kağıtçı Mortdecai",
+   "aliases": [
+    "Mortdecai"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q15103254",
+   "sl": 34
+  },
+  {
+   "label": "Üçkağıtçılar",
+   "aliases": [
+    "Matchstick Men"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q4536",
+   "sl": 34
+  },
+  {
+   "label": "Dick ve Jane İşbaşında",
+   "aliases": [
+    "Fun with Dick and Jane"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q132266",
+   "sl": 33
+  },
+  {
+   "label": "Payback",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q279057",
+   "sl": 33
+  },
+  {
+   "label": "Hudson Hawk",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q518127",
+   "sl": 33
+  },
+  {
+   "label": "Out of Sight",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q571183",
+   "sl": 33
+  },
+  {
+   "label": "Pembe Panter'in Dönüşü",
+   "aliases": [
+    "The Return of the Pink Panther"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q579480",
+   "sl": 33
+  },
+  {
+   "label": "Tower Heist",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q778979",
+   "sl": 33
+  },
+  {
+   "label": "Para Treni",
+   "aliases": [
+    "Money Train"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1163081",
+   "sl": 33
+  },
+  {
+   "label": "I soliti ignoti",
+   "aliases": [
+    "Big Deal on Madonna Street"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q1233716",
+   "sl": 33
+  },
+  {
+   "label": "Kod 999",
+   "aliases": [
+    "Triple 9"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q17144452",
+   "sl": 33
+  },
+  {
+   "label": "Sihirbazlar Çetesi 3: Daha Bir Şey Görmediniz",
+   "aliases": [
+    "Now You See Me: Now You Don't"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q65146722",
+   "sl": 33
+  },
+  {
+   "label": "Soyguncular",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q464933",
+   "sl": 32
+  },
+  {
+   "label": "Dhoom Maçali",
+   "aliases": [
+    "Dhoom"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q431609",
+   "sl": 32
+  },
+  {
+   "label": "Metrodan Kaçış",
+   "aliases": [
+    "The Taking of Pelham 123"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q869719",
+   "sl": 32
+  },
+  {
+   "label": "Le Cercle rouge",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q1416440",
+   "sl": 32
+  },
+  {
+   "label": "Findik Isi",
+   "aliases": [
+    "The Nut Job"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q7754519",
+   "sl": 32
+  },
+  {
+   "label": "Şifreciler",
+   "aliases": [
+    "Sneakers"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q497082",
+   "sl": 31
+  },
+  {
+   "label": "Before the Devil Knows You're Dead",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1321503",
+   "sl": 31
+  },
+  {
+   "label": "Happy New Year",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q3127192",
+   "sl": 31
+  },
+  {
+   "label": "Kibar Soyguncu",
+   "aliases": [
+    "Thomas Crown Affair,The"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q1479998",
+   "sl": 30
+  },
+  {
+   "label": "Getaway",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q400117",
+   "sl": 30
+  },
+  {
+   "label": "High Sierra",
+   "aliases": [],
+   "year": 1941,
+   "approx": false,
+   "src": "Q1138382",
+   "sl": 30
+  },
+  {
+   "label": "Paul Blart: Mall Cop",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1194768",
+   "sl": 30
+  },
+  {
+   "label": "Haydutlar",
+   "aliases": [
+    "Bandits",
+    "Haydut"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q587847",
+   "sl": 29
+  },
+  {
+   "label": "Korkunç Soygun",
+   "aliases": [
+    "The Taking of Pelham One Two Three"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q633171",
+   "sl": 29
+  },
+  {
+   "label": "Trouble in Paradise",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "Q256416",
+   "sl": 28
+  },
+  {
+   "label": "Dolandırıcılar",
+   "aliases": [
+    "The Grifters"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q304488",
+   "sl": 28
+  },
+  {
+   "label": "The Ladykillers (1955)",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q794306",
+   "sl": 28
+  },
+  {
+   "label": "Bir Dilim Suç",
+   "aliases": [
+    "Layer Cake"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q969059",
+   "sl": 28
+  },
+  {
+   "label": "Gecelerin Adamı",
+   "aliases": [
+    "Un flic"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q974876",
+   "sl": 28
+  },
+  {
+   "label": "The Pink Panther Strikes Again",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q1133395",
+   "sl": 28
+  },
+  {
+   "label": "The Lavender Hill Mob",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "Q1168531",
+   "sl": 28
+  },
+  {
+   "label": "Şaşkın Dedektif",
+   "aliases": [
+    "Blue Streak"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1192922",
+   "sl": 28
+  },
+  {
+   "label": "Yıldırım Emri",
+   "aliases": [
+    "Thunderbolt and Lightfoot"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q1219013",
+   "sl": 28
+  },
+  {
+   "label": "Point Break (2015)",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17410299",
+   "sl": 28
+  },
+  {
+   "label": "Ambulans",
+   "aliases": [
+    "Ambulance"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q105095144",
+   "sl": 28
+  },
+  {
+   "label": "Bottle Rocket",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q514565",
+   "sl": 27
+  },
+  {
+   "label": "Small Time Crooks",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q610163",
+   "sl": 27
+  },
+  {
+   "label": "The Driver",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q1259427",
+   "sl": 27
+  },
+  {
+   "label": "Le clan des siciliens",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q1192783",
+   "sl": 27
+  },
+  {
+   "label": "Bande à part",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q1211216",
+   "sl": 27
+  },
+  {
+   "label": "Beşikten Mezara",
+   "aliases": [
+    "Cradle 2 the Grave"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q837536",
+   "sl": 26
+  },
+  {
+   "label": "Ölüm Yarışı 2",
+   "aliases": [
+    "Death Race 2"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q670551",
+   "sl": 26
+  },
+  {
+   "label": "3000 Miles to Graceland",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q348534",
+   "sl": 26
+  },
+  {
+   "label": "Dönüşü Olmayan Yol",
+   "aliases": [
+    "Point Blank"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "Q595047",
+   "sl": 26
+  },
+  {
+   "label": "Reindeer Games",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q676939",
+   "sl": 26
+  },
+  {
+   "label": "Dokuz Kraliçe",
+   "aliases": [
+    "Nine Queens"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1404323",
+   "sl": 26
+  },
+  {
+   "label": "Grisbi",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q2605493",
+   "sl": 26
+  },
+  {
+   "label": "Heist",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q964779",
+   "sl": 25
+  },
+  {
+   "label": "The 51st State",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1852729",
+   "sl": 25
+  },
+  {
+   "label": "The Angels’ Share",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q45318",
+   "sl": 25
+  },
+  {
+   "label": "Heist (2015)",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18386107",
+   "sl": 25
+  },
+  {
+   "label": "Kaos",
+   "aliases": [
+    "Chaos"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1062533",
+   "sl": 24
+  },
+  {
+   "label": "Kod Adı: JCVD",
+   "aliases": [
+    "JCVD"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1416896",
+   "sl": 24
+  },
+  {
+   "label": "Büyük Tren Soygunu",
+   "aliases": [
+    "The First Great Train Robbery"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q546471",
+   "sl": 24
+  },
+  {
+   "label": "Thief",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q1193098",
+   "sl": 24
+  },
+  {
+   "label": "The People Under the Stairs",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q27338",
+   "sl": 24
+  },
+  {
+   "label": "Sevimli Mahkûm",
+   "aliases": [
+    "After the Fox"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q330803",
+   "sl": 23
+  },
+  {
+   "label": "Mad Money",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q969425",
+   "sl": 23
+  },
+  {
+   "label": "Johnny Handsome",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1083412",
+   "sl": 23
+  },
+  {
+   "label": "Quick Change",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1305773",
+   "sl": 23
+  },
+  {
+   "label": "Catch That Kid",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1353151",
+   "sl": 23
+  },
+  {
+   "label": "Family Business",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1395374",
+   "sl": 23
+  },
+  {
+   "label": "Silahların Gölgesinde",
+   "aliases": [
+    "The Way of the Gun"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1693691",
+   "sl": 23
+  },
+  {
+   "label": "The Anderson Tapes",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q1192193",
+   "sl": 23
+  },
+  {
+   "label": "The War Wagon",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q1213015",
+   "sl": 23
+  },
+  {
+   "label": "Gambit",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q276778",
+   "sl": 22
+  },
+  {
+   "label": "Blood and Wine",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q470499",
+   "sl": 22
+  },
+  {
+   "label": "Harlem Nights",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q500232",
+   "sl": 22
+  },
+  {
+   "label": "Trance",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q502374",
+   "sl": 22
+  },
+  {
+   "label": "The Perfect Score",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q701064",
+   "sl": 22
+  },
+  {
+   "label": "Setup",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q778970",
+   "sl": 22
+  },
+  {
+   "label": "Gun Crazy",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q783258",
+   "sl": 22
+  },
+  {
+   "label": "Charley Varrick",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q860287",
+   "sl": 22
+  },
+  {
+   "label": "Pickup on South Street",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q1311296",
+   "sl": 22
+  },
+  {
+   "label": "Hard Rain",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1585018",
+   "sl": 22
+  },
+  {
+   "label": "Criss Cross",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q2077169",
+   "sl": 22
+  },
+  {
+   "label": "Any Number Can Win",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q2473093",
+   "sl": 22
+  },
+  {
+   "label": "Beklenmedik Hamle",
+   "aliases": [
+    "No Sudden Move"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q99796333",
+   "sl": 22
+  },
+  {
+   "label": "Locked Down",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q99897499",
+   "sl": 22
+  }
+ ]
+}

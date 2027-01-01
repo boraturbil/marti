@@ -1,0 +1,1850 @@
+{
+ "pool": "dovus_oyunu",
+ "mode": "a",
+ "yearKind": "piyasa-cikisi",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Mortal Kombat",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q150294",
+   "sl": 399
+  },
+  {
+   "label": "Mortal Kombat II",
+   "aliases": [
+    "Mortal Kombat 2"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q843486",
+   "sl": 398
+  },
+  {
+   "label": "Mortal Kombat 3",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q925253",
+   "sl": 397
+  },
+  {
+   "label": "Mortal Kombat 4",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q925269",
+   "sl": 396
+  },
+  {
+   "label": "Mortal Kombat (2011)",
+   "aliases": [
+    "Mortal Kombat 9"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q2074880",
+   "sl": 395
+  },
+  {
+   "label": "Mortal Kombat X",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17118361",
+   "sl": 394
+  },
+  {
+   "label": "Mortal Kombat 11",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q59511757",
+   "sl": 393
+  },
+  {
+   "label": "Mortal Kombat 1",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q118374430",
+   "sl": 392
+  },
+  {
+   "label": "Mortal Kombat: Deadly Alliance",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q775543",
+   "sl": 391
+  },
+  {
+   "label": "Mortal Kombat: Deception",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1317811",
+   "sl": 390
+  },
+  {
+   "label": "Mortal Kombat: Armageddon",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1299648",
+   "sl": 389
+  },
+  {
+   "label": "Street Fighter",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q1503511",
+   "sl": 388
+  },
+  {
+   "label": "Street Fighter II",
+   "aliases": [
+    "Street Fighter 2"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q1133204",
+   "sl": 387
+  },
+  {
+   "label": "Street Fighter III",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2467423",
+   "sl": 386
+  },
+  {
+   "label": "Street Fighter IV",
+   "aliases": [
+    "Street Fighter 4"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q914286",
+   "sl": 385
+  },
+  {
+   "label": "Street Fighter V",
+   "aliases": [
+    "Street Fighter 5"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18608589",
+   "sl": 384
+  },
+  {
+   "label": "Street Fighter 6",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q110999026",
+   "sl": 383
+  },
+  {
+   "label": "Street Fighter Alpha",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q2081133",
+   "sl": 382
+  },
+  {
+   "label": "Tekken",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1142893",
+   "sl": 381
+  },
+  {
+   "label": "Tekken 2",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q589359",
+   "sl": 380
+  },
+  {
+   "label": "Tekken 3",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1062106",
+   "sl": 379
+  },
+  {
+   "label": "Tekken 4",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1073511",
+   "sl": 378
+  },
+  {
+   "label": "Tekken 5",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1052488",
+   "sl": 377
+  },
+  {
+   "label": "Tekken 6",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q869960",
+   "sl": 376
+  },
+  {
+   "label": "Tekken 7",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17378799",
+   "sl": 375
+  },
+  {
+   "label": "Tekken 8",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q105486599",
+   "sl": 374
+  },
+  {
+   "label": "Tekken Tag Tournament",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1142527",
+   "sl": 373
+  },
+  {
+   "label": "Tekken Tag Tournament 2",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q672049",
+   "sl": 372
+  },
+  {
+   "label": "The King of Fighters '94",
+   "aliases": [
+    "The King of Fighters",
+    "King of Fighters",
+    "KOF"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q198081",
+   "sl": 371
+  },
+  {
+   "label": "The King of Fighters '97",
+   "aliases": [
+    "King of Fighters 97"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1071378",
+   "sl": 370
+  },
+  {
+   "label": "The King of Fighters '98",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q198096",
+   "sl": 369
+  },
+  {
+   "label": "The King of Fighters 2002",
+   "aliases": [
+    "King of Fighters 2002"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q198092",
+   "sl": 368
+  },
+  {
+   "label": "The King of Fighters XV",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q104758868",
+   "sl": 367
+  },
+  {
+   "label": "Soulcalibur",
+   "aliases": [
+    "Soul Calibur"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1060715",
+   "sl": 366
+  },
+  {
+   "label": "Soulcalibur II",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q2067832",
+   "sl": 365
+  },
+  {
+   "label": "Soul Edge",
+   "aliases": [
+    "Soul Blade"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1418354",
+   "sl": 364
+  },
+  {
+   "label": "Soulcalibur VI",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q45080517",
+   "sl": 363
+  },
+  {
+   "label": "Dead or Alive",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q2548236",
+   "sl": 362
+  },
+  {
+   "label": "Dead or Alive 5",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q1168536",
+   "sl": 361
+  },
+  {
+   "label": "Virtua Fighter",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1060660",
+   "sl": 360
+  },
+  {
+   "label": "Virtua Fighter 2",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q2410458",
+   "sl": 359
+  },
+  {
+   "label": "Virtua Fighter 5",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2334743",
+   "sl": 358
+  },
+  {
+   "label": "Super Smash Bros.",
+   "aliases": [
+    "Smash Bros"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q870981",
+   "sl": 357
+  },
+  {
+   "label": "Super Smash Bros. Melee",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1052131",
+   "sl": 356
+  },
+  {
+   "label": "Super Smash Bros. Brawl",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q843131",
+   "sl": 355
+  },
+  {
+   "label": "Super Smash Bros. Ultimate",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q54093632",
+   "sl": 354
+  },
+  {
+   "label": "Injustice: Gods Among Us",
+   "aliases": [
+    "Injustice"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q619427",
+   "sl": 353
+  },
+  {
+   "label": "Injustice 2",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q24717189",
+   "sl": 352
+  },
+  {
+   "label": "Brawlhalla",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q22262001",
+   "sl": 351
+  },
+  {
+   "label": "Killer Instinct",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q973459",
+   "sl": 350
+  },
+  {
+   "label": "Guilty Gear",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q2626555",
+   "sl": 349
+  },
+  {
+   "label": "Guilty Gear Strive",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q85863730",
+   "sl": 348
+  },
+  {
+   "label": "BlazBlue",
+   "aliases": [
+    "BlazBlue: Calamity Trigger"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q597079",
+   "sl": 347
+  },
+  {
+   "label": "Skullgirls",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q766633",
+   "sl": 346
+  },
+  {
+   "label": "Dragon Ball FighterZ",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q30246735",
+   "sl": 345
+  },
+  {
+   "label": "Dragon Ball Z: Budokai Tenkaichi",
+   "aliases": [
+    "Budokai Tenkaichi"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2414858",
+   "sl": 344
+  },
+  {
+   "label": "Dragon Ball: Sparking! Zero",
+   "aliases": [
+    "Sparking Zero"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q123698967",
+   "sl": 343
+  },
+  {
+   "label": "Dragon Ball Xenoverse",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17165866",
+   "sl": 342
+  },
+  {
+   "label": "Naruto Shippuden: Ultimate Ninja Storm 4",
+   "aliases": [
+    "Naruto Storm 4"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18655006",
+   "sl": 341
+  },
+  {
+   "label": "Naruto: Ultimate Ninja Storm",
+   "aliases": [
+    "Ultimate Ninja Storm"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1299620",
+   "sl": 340
+  },
+  {
+   "label": "Marvel vs. Capcom",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q2604486",
+   "sl": 339
+  },
+  {
+   "label": "Marvel vs. Capcom 2",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q383700",
+   "sl": 338
+  },
+  {
+   "label": "Marvel vs. Capcom 3",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q788134",
+   "sl": 337
+  },
+  {
+   "label": "Marvel vs. Capcom: Infinite",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q27971937",
+   "sl": 336
+  },
+  {
+   "label": "Marvel: Contest of Champions",
+   "aliases": [
+    "Contest of Champions"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18643731",
+   "sl": 335
+  },
+  {
+   "label": "Shadow Fight 2",
+   "aliases": [
+    "Shadow Fight"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q28839147",
+   "sl": 334
+  },
+  {
+   "label": "Shadow Fight 3",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q55662802",
+   "sl": 333
+  },
+  {
+   "label": "Def Jam: Fight for NY",
+   "aliases": [
+    "Def Jam"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q2101882",
+   "sl": 332
+  },
+  {
+   "label": "Def Jam Vendetta",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q953855",
+   "sl": 331
+  },
+  {
+   "label": "Fight Night Round 3",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2601461",
+   "sl": 330
+  },
+  {
+   "label": "Fight Night Champion",
+   "aliases": [
+    "Fight Night"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q2982191",
+   "sl": 329
+  },
+  {
+   "label": "UFC 4",
+   "aliases": [
+    "EA Sports UFC 4"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q98392863",
+   "sl": 328
+  },
+  {
+   "label": "EA Sports UFC",
+   "aliases": [
+    "UFC"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q14391653",
+   "sl": 327
+  },
+  {
+   "label": "UFC Undisputed 3",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q595474",
+   "sl": 326
+  },
+  {
+   "label": "WWE 2K14",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q5156776",
+   "sl": 325
+  },
+  {
+   "label": "WWE SmackDown! Here Comes the Pain",
+   "aliases": [
+    "Here Comes the Pain",
+    "SmackDown"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2024612",
+   "sl": 324
+  },
+  {
+   "label": "WWE SmackDown vs. Raw",
+   "aliases": [
+    "SmackDown vs Raw"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q934720",
+   "sl": 323
+  },
+  {
+   "label": "Fatal Fury",
+   "aliases": [
+    "Fatal Fury: King of Fighters"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q1074008",
+   "sl": 322
+  },
+  {
+   "label": "Art of Fighting",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q4156284",
+   "sl": 321
+  },
+  {
+   "label": "Samurai Shodown",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1209867",
+   "sl": 320
+  },
+  {
+   "label": "Bloody Roar",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q261446",
+   "sl": 319
+  },
+  {
+   "label": "Rival Schools",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2631370",
+   "sl": 318
+  },
+  {
+   "label": "Darkstalkers",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q5223793",
+   "sl": 317
+  },
+  {
+   "label": "Karate Champ",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q1439988",
+   "sl": 316
+  },
+  {
+   "label": "International Karate",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q1328570",
+   "sl": 315
+  },
+  {
+   "label": "Yie Ar Kung-Fu",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q91220",
+   "sl": 314
+  },
+  {
+   "label": "Double Dragon",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q698705",
+   "sl": 313
+  },
+  {
+   "label": "Final Fight",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1141946",
+   "sl": 312
+  },
+  {
+   "label": "Streets of Rage",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q1143285",
+   "sl": 311
+  },
+  {
+   "label": "Streets of Rage 4",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q56616859",
+   "sl": 310
+  },
+  {
+   "label": "Golden Axe",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1046574",
+   "sl": 309
+  },
+  {
+   "label": "Cadillacs and Dinosaurs",
+   "aliases": [
+    "Mustafa",
+    "Cadillacs ve Dinosaurs"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q2539142",
+   "sl": 308
+  },
+  {
+   "label": "Teenage Mutant Ninja Turtles: Turtles in Time",
+   "aliases": [
+    "Turtles in Time"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q2297364",
+   "sl": 307
+  },
+  {
+   "label": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+   "aliases": [
+    "Shredder's Revenge"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q105909744",
+   "sl": 306
+  },
+  {
+   "label": "Absolver",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q24664848",
+   "sl": 305
+  },
+  {
+   "label": "Sifu",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q108650420",
+   "sl": 304
+  },
+  {
+   "label": "For Honor",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20671114",
+   "sl": 303
+  },
+  {
+   "label": "MultiVersus",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q109633008",
+   "sl": 302
+  },
+  {
+   "label": "Gang Beasts",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q18668465",
+   "sl": 301
+  },
+  {
+   "label": "Little Fighter 2",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2334340",
+   "sl": 300
+  },
+  {
+   "label": "Urban Reign",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q964925",
+   "sl": 298
+  },
+  {
+   "label": "Castle Crashers",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q640567",
+   "sl": 297
+  },
+  {
+   "label": "The Punisher",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q2633916",
+   "sl": 296
+  },
+  {
+   "label": "Power Stone",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2713448",
+   "sl": 295
+  },
+  {
+   "label": "One Must Fall: 2097",
+   "aliases": [
+    "One Must Fall"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1923697",
+   "sl": 294
+  },
+  {
+   "label": "Primal Rage",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q614287",
+   "sl": 293
+  },
+  {
+   "label": "ClayFighter",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q2634403",
+   "sl": 292
+  },
+  {
+   "label": "Fighting Force",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1411913",
+   "sl": 291
+  },
+  {
+   "label": "Eternal Champions",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q3059230",
+   "sl": 290
+  },
+  {
+   "label": "Battle Arena Toshinden",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q810984",
+   "sl": 289
+  },
+  {
+   "label": "Garou: Mark of the Wolves",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1343613",
+   "sl": 288
+  },
+  {
+   "label": "Jump Force",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q54893842",
+   "sl": 287
+  },
+  {
+   "label": "Punch-Out!!",
+   "aliases": [
+    "Mike Tyson's Punch-Out!!"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q2705496",
+   "sl": 286
+  },
+  {
+   "label": "Granblue Fantasy Versus",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q59781516",
+   "sl": 285
+  },
+  {
+   "label": "Super Smash Bros. for Nintendo 3DS ve Wii U",
+   "aliases": [
+    "Super Smash Bros. for Nintendo 3DS and Wii U"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q1195150",
+   "sl": 31
+  },
+  {
+   "label": "Pokkén Tournament",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18185769",
+   "sl": 24
+  },
+  {
+   "label": "Street Fighter X Tekken",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q338486",
+   "sl": 23
+  },
+  {
+   "label": "Mortal Kombat vs. DC Universe",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q631367",
+   "sl": 23
+  },
+  {
+   "label": "Streets of Rage 2",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q2569030",
+   "sl": 22
+  },
+  {
+   "label": "M.U.G.E.N",
+   "aliases": [
+    "Mugen"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1314490",
+   "sl": 21
+  },
+  {
+   "label": "Sonic Battle",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q610923",
+   "sl": 21
+  },
+  {
+   "label": "Ultimate Mortal Kombat 3",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1313980",
+   "sl": 21
+  },
+  {
+   "label": "Soulcalibur IV",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1300262",
+   "sl": 20
+  },
+  {
+   "label": "Mortal Kombat Trilogy",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1300499",
+   "sl": 20
+  },
+  {
+   "label": "Mortal Kombat Mythologies: Sub-Zero",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1300673",
+   "sl": 20
+  },
+  {
+   "label": "Soulcalibur III",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1909600",
+   "sl": 20
+  },
+  {
+   "label": "The Warriors",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1974230",
+   "sl": 20
+  },
+  {
+   "label": "PlayStation All-Stars Battle Royale",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q2523519",
+   "sl": 20
+  },
+  {
+   "label": "Arms",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28312454",
+   "sl": 20
+  },
+  {
+   "label": "Comix Zone",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1114985",
+   "sl": 19
+  },
+  {
+   "label": "Kung-Fu Master",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q1319139",
+   "sl": 18
+  },
+  {
+   "label": "Altered Beast",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q1355850",
+   "sl": 18
+  },
+  {
+   "label": "WWE SmackDown vs. Raw 2008",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1990913",
+   "sl": 18
+  },
+  {
+   "label": "Sonic the Fighters",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q2270653",
+   "sl": 18
+  },
+  {
+   "label": "Tekken 5: Dark Resurrection",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2290448",
+   "sl": 18
+  },
+  {
+   "label": "Dead or Alive 4",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2608796",
+   "sl": 18
+  },
+  {
+   "label": "Streets of Rage 3",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q2785213",
+   "sl": 18
+  },
+  {
+   "label": "Super Street Fighter II",
+   "aliases": [
+    "Super Street Fighter II: The New Challengers"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q2913706",
+   "sl": 18
+  },
+  {
+   "label": "Dead or Alive 3",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2333813",
+   "sl": 17
+  },
+  {
+   "label": "X-Men vs. Street Fighter",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q2608244",
+   "sl": 17
+  },
+  {
+   "label": "Street Fighter Alpha 2",
+   "aliases": [
+    "Street fighter zero 2"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q2422795",
+   "sl": 16
+  },
+  {
+   "label": "X-Men: Children of the Atom",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q692715",
+   "sl": 16
+  },
+  {
+   "label": "Dead or Alive 2",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2332733",
+   "sl": 16
+  },
+  {
+   "label": "WWF No Mercy",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q2484974",
+   "sl": 16
+  },
+  {
+   "label": "Urban Champion",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q668757",
+   "sl": 15
+  },
+  {
+   "label": "Bad Dudes Vs. DragonNinja",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q798676",
+   "sl": 15
+  },
+  {
+   "label": "Ehrgeiz",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1121317",
+   "sl": 15
+  },
+  {
+   "label": "River City Ransom",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1194412",
+   "sl": 15
+  },
+  {
+   "label": "Tekken Advance",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2333614",
+   "sl": 15
+  },
+  {
+   "label": "Soulcalibur V",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q2501650",
+   "sl": 15
+  },
+  {
+   "label": "Samurai Shodown II",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q2736827",
+   "sl": 15
+  },
+  {
+   "label": "Renegade",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q88947",
+   "sl": 14
+  },
+  {
+   "label": "Jump Ultimate Stars",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q580279",
+   "sl": 14
+  },
+  {
+   "label": "Fatal Fury 2",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1152450",
+   "sl": 14
+  },
+  {
+   "label": "The King of Fighters XIII",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1206683",
+   "sl": 14
+  },
+  {
+   "label": "Super Street Fighter IV",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1302248",
+   "sl": 14
+  },
+  {
+   "label": "Final Fight 2",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1321249",
+   "sl": 14
+  },
+  {
+   "label": "Double Dragon 3: The Rosetta Stone",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1937488",
+   "sl": 14
+  },
+  {
+   "label": "Ultimate Marvel vs. Capcom 3",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q2073725",
+   "sl": 14
+  },
+  {
+   "label": "Marvel Super Heroes vs. Street Fighter",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2415700",
+   "sl": 14
+  },
+  {
+   "label": "Marvel vs. Capcom: Clash of Super Heroes",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q2415823",
+   "sl": 14
+  },
+  {
+   "label": "Captain Commando",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q2568609",
+   "sl": 14
+  },
+  {
+   "label": "Final Fight 3",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q2601047",
+   "sl": 14
+  },
+  {
+   "label": "Samurai Shodown IV: Amakusa's Revenge",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q3121514",
+   "sl": 14
+  },
+  {
+   "label": "Samurai Shodown III",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q3121523",
+   "sl": 14
+  },
+  {
+   "label": "Tekken Revolution",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q13423675",
+   "sl": 14
+  },
+  {
+   "label": "Dragon Ball Xenoverse 2",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24084701",
+   "sl": 14
+  },
+  {
+   "label": "Dead or Alive 6",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q56322867",
+   "sl": 14
+  },
+  {
+   "label": "Demon Slayer: Kimetsu no Yaiba – The Hinokami Chronicles",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q107367351",
+   "sl": 13
+  },
+  {
+   "label": "Tekken 3D: Prime Edition",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q499635",
+   "sl": 13
+  },
+  {
+   "label": "Golden Axe III",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q625305",
+   "sl": 13
+  },
+  {
+   "label": "The King of Fighters '95",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1071721",
+   "sl": 13
+  },
+  {
+   "label": "Tekken Card Challenge",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1153454",
+   "sl": 13
+  },
+  {
+   "label": "Marvel Super Heroes",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q2559819",
+   "sl": 13
+  },
+  {
+   "label": "Castlevania Judgment",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q2561727",
+   "sl": 13
+  },
+  {
+   "label": "Mortal Kombat Gold",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2598607",
+   "sl": 13
+  },
+  {
+   "label": "Guilty Gear X2",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q2629917",
+   "sl": 13
+  },
+  {
+   "label": "Street Fighter Alpha 3",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q2633628",
+   "sl": 13
+  },
+  {
+   "label": "Toribash",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2636258",
+   "sl": 13
+  },
+  {
+   "label": "Double Dragon II: The Revenge",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q2721797",
+   "sl": 13
+  },
+  {
+   "label": "Street Fighter II Turbo",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q196255",
+   "sl": 12
+  },
+  {
+   "label": "Capcom vs. SNK 2: Mark of the Millennium 2001",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q605271",
+   "sl": 12
+  },
+  {
+   "label": "The King of Fighters XI",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q733488",
+   "sl": 12
+  },
+  {
+   "label": "Virtua Fighter 3",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q770585",
+   "sl": 12
+  },
+  {
+   "label": "Golden Axe II",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q787462",
+   "sl": 12
+  },
+  {
+   "label": "The King of Fighters '96",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1071034",
+   "sl": 12
+  },
+  {
+   "label": "The King of Fighters '99",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1071919",
+   "sl": 12
+  },
+  {
+   "label": "The King of Fighters 2000",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1072003",
+   "sl": 12
+  },
+  {
+   "label": "Fatal Fury 3: Road to the Final Victory",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1074309",
+   "sl": 12
+  },
+  {
+   "label": "Fatal Fury Special",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1074369",
+   "sl": 12
+  },
+  {
+   "label": "Mighty Final Fight",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1977905",
+   "sl": 12
+  },
+  {
+   "label": "Way of the Warrior",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q3067859",
+   "sl": 12
+  },
+  {
+   "label": "Shaq Fu",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q3278677",
+   "sl": 12
+  },
+  {
+   "label": "J-Stars Victory Vs",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15007953",
+   "sl": 12
+  },
+  {
+   "label": "The King of Fighters 2001",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q390004",
+   "sl": 11
+  },
+  {
+   "label": "Dragon Ball Z: Budokai",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q587752",
+   "sl": 11
+  },
+  {
+   "label": "The King of Fighters XII",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1071062",
+   "sl": 11
+  },
+  {
+   "label": "The King of Fighters 2003",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1071749",
+   "sl": 11
+  },
+  {
+   "label": "Dead or Alive: Dimensions",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1088158",
+   "sl": 11
+  },
+  {
+   "label": "Real Bout Fatal Fury",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1136894",
+   "sl": 11
+  },
+  {
+   "label": "Street Fighter EX",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1138507",
+   "sl": 11
+  },
+  {
+   "label": "Super Street Fighter II Turbo",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1909895",
+   "sl": 11
+  },
+  {
+   "label": "Dragon Ball: Raging Blast",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q2444770",
+   "sl": 11
+  },
+  {
+   "label": "Tatsunoko vs. Capcom: Ultimate All-Stars",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q2556692",
+   "sl": 11
+  },
+  {
+   "label": "Teenage Mutant Ninja Turtles: Smash-Up",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q2629042",
+   "sl": 11
+  },
+  {
+   "label": "Guilty Gear X",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q2629908",
+   "sl": 11
+  },
+  {
+   "label": "Guilty Gear Isuka",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2630217",
+   "sl": 11
+  },
+  {
+   "label": "Samurai Shodown VI",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q3045091",
+   "sl": 11
+  },
+  {
+   "label": "Guilty Gear Xrd",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q14622847",
+   "sl": 11
+  },
+  {
+   "label": "Dragon Ball: Raging Blast 2",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q735242",
+   "sl": 10
+  },
+  {
+   "label": "Real Bout Fatal Fury 2: The Newcomers",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1053098",
+   "sl": 10
+  },
+  {
+   "label": "Final Fight Revenge",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q2035718",
+   "sl": 10
+  },
+  {
+   "label": "Virtua Fighter 4",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q2258213",
+   "sl": 10
+  },
+  {
+   "label": "Dragon Ball GT: Final Bout",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2544337",
+   "sl": 10
+  },
+  {
+   "label": "Dragon Ball Z Side Story: Plan to Eradicate the Saiyans",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q2630928",
+   "sl": 10
+  },
+  {
+   "label": "Soulcalibur: Broken Destiny",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q2635263",
+   "sl": 10
+  },
+  {
+   "label": "Fatal Fury: City of the Wolves",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q124984952",
+   "sl": 10
+  },
+  {
+   "label": "Dragon Ball Z: Budokai 3",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q3038707",
+   "sl": 10
+  },
+  {
+   "label": "Golden Axe: The Revenge of Death Adder",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q3110025",
+   "sl": 10
+  },
+  {
+   "label": "Samurai Shodown Sen",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q3122100",
+   "sl": 10
+  },
+  {
+   "label": "The King of Fighters XIV",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20990658",
+   "sl": 10
+  }
+ ]
+}

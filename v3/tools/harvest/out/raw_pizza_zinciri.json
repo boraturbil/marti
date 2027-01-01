@@ -1,0 +1,628 @@
+{
+ "pool": "pizza_zinciri",
+ "mode": "a",
+ "yearKind": "kurulus",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Domino's Pizza",
+   "aliases": [
+    "Domino's",
+    "Dominos"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q839466",
+   "sl": 399
+  },
+  {
+   "label": "Pizza Hut",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q191615",
+   "sl": 398
+  },
+  {
+   "label": "Little Caesars",
+   "aliases": [
+    "Little Caesar's"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "Q1393809",
+   "sl": 397
+  },
+  {
+   "label": "Papa John's",
+   "aliases": [
+    "Papa Johns"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q2759586",
+   "sl": 396
+  },
+  {
+   "label": "Sbarro",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q2589409",
+   "sl": 395
+  },
+  {
+   "label": "Terra Pizza",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "m",
+   "sl": 394
+  },
+  {
+   "label": "Pizza Pizza",
+   "aliases": [
+    "Pizza Pizza (Türkiye)"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "Q1194143",
+   "sl": 393
+  },
+  {
+   "label": "Pizza Lazza",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "m",
+   "sl": 392
+  },
+  {
+   "label": "Pasaport Pizza",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 391
+  },
+  {
+   "label": "Pizza Bulls",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "m",
+   "sl": 390
+  },
+  {
+   "label": "Pizza Tomato",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 388
+  },
+  {
+   "label": "Pizza Max",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 387
+  },
+  {
+   "label": "Vapiano",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q506252",
+   "sl": 385
+  },
+  {
+   "label": "PizzaExpress",
+   "aliases": [
+    "Pizza Express"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q662845",
+   "sl": 384
+  },
+  {
+   "label": "Telepizza",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q2699863",
+   "sl": 383
+  },
+  {
+   "label": "Dodo Pizza",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q61949318",
+   "sl": 382
+  },
+  {
+   "label": "Chuck E. Cheese",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q2438391",
+   "sl": 381
+  },
+  {
+   "label": "California Pizza Kitchen",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q15109854",
+   "sl": 380
+  },
+  {
+   "label": "Papa Murphy's",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q7132349",
+   "sl": 379
+  },
+  {
+   "label": "Marco's Pizza",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q6757382",
+   "sl": 378
+  },
+  {
+   "label": "Round Table Pizza",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q7371139",
+   "sl": 377
+  },
+  {
+   "label": "Shakey's Pizza",
+   "aliases": [
+    "Shakey's"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "Q6134929",
+   "sl": 376
+  },
+  {
+   "label": "Pizza Inn",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q4118850",
+   "sl": 375
+  },
+  {
+   "label": "Cici's Pizza",
+   "aliases": [
+    "CiCi's"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q2972189",
+   "sl": 374
+  },
+  {
+   "label": "Blaze Pizza",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q23016666",
+   "sl": 373
+  },
+  {
+   "label": "MOD Pizza",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q19903469",
+   "sl": 372
+  },
+  {
+   "label": "Godfather's Pizza",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q5576353",
+   "sl": 371
+  },
+  {
+   "label": "Jet's Pizza",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q16997713",
+   "sl": 370
+  },
+  {
+   "label": "Hungry Howie's",
+   "aliases": [
+    "Hungry Howie's Pizza"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q16985303",
+   "sl": 369
+  },
+  {
+   "label": "Uno Pizzeria",
+   "aliases": [
+    "Pizzeria Uno",
+    "Uno"
+   ],
+   "year": 1943,
+   "approx": false,
+   "src": "m",
+   "sl": 368
+  },
+  {
+   "label": "Giordano's",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q5563393",
+   "sl": 367
+  },
+  {
+   "label": "Lou Malnati's",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q6685628",
+   "sl": 366
+  },
+  {
+   "label": "Boston Pizza",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q894578",
+   "sl": 365
+  },
+  {
+   "label": "Pizza Nova",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q7199971",
+   "sl": 364
+  },
+  {
+   "label": "Pizza 73",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q7199950",
+   "sl": 363
+  },
+  {
+   "label": "Debonairs Pizza",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q65079407",
+   "sl": 362
+  },
+  {
+   "label": "The Pizza Company",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q2413520",
+   "sl": 361
+  },
+  {
+   "label": "Kotipizza",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q1628625",
+   "sl": 360
+  },
+  {
+   "label": "Call a Pizza",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q1027107",
+   "sl": 358
+  },
+  {
+   "label": "Hallo Pizza",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1571798",
+   "sl": 357
+  },
+  {
+   "label": "Sarpino's",
+   "aliases": [
+    "Sarpino's Pizzeria"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q28229116",
+   "sl": 355
+  },
+  {
+   "label": "Donatos",
+   "aliases": [
+    "Donatos Pizza"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q1240741",
+   "sl": 353
+  },
+  {
+   "label": "Mellow Mushroom",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q17021360",
+   "sl": 352
+  },
+  {
+   "label": "&pizza",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q21189222",
+   "sl": 351
+  },
+  {
+   "label": "Pieology",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q60746053",
+   "sl": 350
+  },
+  {
+   "label": "Yellow Cab Pizza",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q8051689",
+   "sl": 349
+  },
+  {
+   "label": "Greenwich Pizza",
+   "aliases": [
+    "Greenwich"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q2691308",
+   "sl": 348
+  },
+  {
+   "label": "Mr. Pizza",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q5361801",
+   "sl": 347
+  },
+  {
+   "label": "Pizza Fusion",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q7199958",
+   "sl": 346
+  },
+  {
+   "label": "Rocky Rococo",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q7356002",
+   "sl": 344
+  },
+  {
+   "label": "Happy Joe's",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q5652885",
+   "sl": 343
+  },
+  {
+   "label": "Monical's Pizza",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q6900121",
+   "sl": 342
+  },
+  {
+   "label": "Noble Roman's",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q7045772",
+   "sl": 341
+  },
+  {
+   "label": "Pizza Ranch",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q7199978",
+   "sl": 340
+  },
+  {
+   "label": "Peter Piper Pizza",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q7176401",
+   "sl": 339
+  },
+  {
+   "label": "Toppers Pizza",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q7825113",
+   "sl": 338
+  },
+  {
+   "label": "Fox's Pizza Den",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q5476498",
+   "sl": 337
+  },
+  {
+   "label": "Gino's East",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q5563202",
+   "sl": 336
+  },
+  {
+   "label": "Eagle Boys",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q5325031",
+   "sl": 335
+  },
+  {
+   "label": "Pizza Haven",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q10987872",
+   "sl": 334
+  },
+  {
+   "label": "Franco Manca",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q28404417",
+   "sl": 333
+  },
+  {
+   "label": "Ask Italian",
+   "aliases": [
+    "ASK"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q4807056",
+   "sl": 332
+  },
+  {
+   "label": "Zizzi",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q8072944",
+   "sl": 331
+  },
+  {
+   "label": "Prezzo",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q7242489",
+   "sl": 330
+  },
+  {
+   "label": "L'Osteria",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q17323478",
+   "sl": 329
+  },
+  {
+   "label": "Ledo Pizza",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q6512734",
+   "sl": 327
+  },
+  {
+   "label": "Imo's Pizza",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q6005623",
+   "sl": 326
+  },
+  {
+   "label": "Mazzio's",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "Q3853292",
+   "sl": 325
+  },
+  {
+   "label": "Mr. Gatti's Pizza",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q5527509",
+   "sl": 324
+  },
+  {
+   "label": "Pizza Capers",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q17021875",
+   "sl": 323
+  },
+  {
+   "label": "Pizza Delight",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q3389502",
+   "sl": 321
+  },
+  {
+   "label": "Gabriel Pizza",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q5515791",
+   "sl": 320
+  },
+  {
+   "label": "Panago",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q17111672",
+   "sl": 319
+  },
+  {
+   "label": "241 Pizza",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q4631768",
+   "sl": 316
+  }
+ ]
+}

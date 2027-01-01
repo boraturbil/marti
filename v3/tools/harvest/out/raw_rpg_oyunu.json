@@ -1,0 +1,2444 @@
+{
+ "pool": "rpg_oyunu",
+ "mode": "a",
+ "yearKind": "piyasa-cikisi",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Knight Online",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q495044",
+   "sl": 399
+  },
+  {
+   "label": "Metin2",
+   "aliases": [
+    "Metin 2"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q268616",
+   "sl": 398
+  },
+  {
+   "label": "World of Warcraft",
+   "aliases": [
+    "WoW"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q131007",
+   "sl": 397
+  },
+  {
+   "label": "Silkroad Online",
+   "aliases": [
+    "Silkroad"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q509269",
+   "sl": 396
+  },
+  {
+   "label": "The Witcher 3: Wild Hunt",
+   "aliases": [
+    "The Witcher 3",
+    "Witcher 3"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q4267401",
+   "sl": 395
+  },
+  {
+   "label": "The Witcher",
+   "aliases": [
+    "Witcher"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q287637",
+   "sl": 394
+  },
+  {
+   "label": "The Witcher 2: Assassins of Kings",
+   "aliases": [
+    "Witcher 2"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q917272",
+   "sl": 393
+  },
+  {
+   "label": "The Elder Scrolls V: Skyrim",
+   "aliases": [
+    "Skyrim"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q323862",
+   "sl": 392
+  },
+  {
+   "label": "The Elder Scrolls IV: Oblivion",
+   "aliases": [
+    "Oblivion"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q49607",
+   "sl": 391
+  },
+  {
+   "label": "The Elder Scrolls III: Morrowind",
+   "aliases": [
+    "Morrowind"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q718448",
+   "sl": 390
+  },
+  {
+   "label": "The Elder Scrolls Online",
+   "aliases": [
+    "ESO"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q1188904",
+   "sl": 389
+  },
+  {
+   "label": "Cyberpunk 2077",
+   "aliases": [
+    "Cyberpunk"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q3182559",
+   "sl": 388
+  },
+  {
+   "label": "Elden Ring",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q64826862",
+   "sl": 387
+  },
+  {
+   "label": "Dark Souls",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1166232",
+   "sl": 386
+  },
+  {
+   "label": "Dark Souls II",
+   "aliases": [
+    "Dark Souls 2"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q3702740",
+   "sl": 385
+  },
+  {
+   "label": "Dark Souls III",
+   "aliases": [
+    "Dark Souls 3"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20112508",
+   "sl": 384
+  },
+  {
+   "label": "Bloodborne",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17154554",
+   "sl": 383
+  },
+  {
+   "label": "Demon's Souls",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1153708",
+   "sl": 382
+  },
+  {
+   "label": "Sekiro: Shadows Die Twice",
+   "aliases": [
+    "Sekiro"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q54906424",
+   "sl": 381
+  },
+  {
+   "label": "Baldur's Gate 3",
+   "aliases": [
+    "Baldur's Gate III"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q64441774",
+   "sl": 380
+  },
+  {
+   "label": "Baldur's Gate",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q663583",
+   "sl": 379
+  },
+  {
+   "label": "Diablo",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q220960",
+   "sl": 378
+  },
+  {
+   "label": "Diablo II",
+   "aliases": [
+    "Diablo 2"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q244033",
+   "sl": 377
+  },
+  {
+   "label": "Diablo III",
+   "aliases": [
+    "Diablo 3"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q244030",
+   "sl": 376
+  },
+  {
+   "label": "Diablo IV",
+   "aliases": [
+    "Diablo 4"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q73154387",
+   "sl": 375
+  },
+  {
+   "label": "Path of Exile",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3790509",
+   "sl": 374
+  },
+  {
+   "label": "Fallout",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q60102",
+   "sl": 373
+  },
+  {
+   "label": "Fallout 3",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q221164",
+   "sl": 372
+  },
+  {
+   "label": "Fallout: New Vegas",
+   "aliases": [
+    "New Vegas"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q753749",
+   "sl": 371
+  },
+  {
+   "label": "Fallout 4",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q10493813",
+   "sl": 370
+  },
+  {
+   "label": "Fallout 76",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q54497595",
+   "sl": 369
+  },
+  {
+   "label": "Mass Effect",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q275960",
+   "sl": 368
+  },
+  {
+   "label": "Mass Effect 2",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q725057",
+   "sl": 367
+  },
+  {
+   "label": "Mass Effect 3",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q753511",
+   "sl": 366
+  },
+  {
+   "label": "Dragon Age: Origins",
+   "aliases": [
+    "Dragon Age"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q735926",
+   "sl": 365
+  },
+  {
+   "label": "Dragon Age: Inquisition",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q4037583",
+   "sl": 364
+  },
+  {
+   "label": "Genshin Impact",
+   "aliases": [
+    "Genshin"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q65059474",
+   "sl": 363
+  },
+  {
+   "label": "Honkai: Star Rail",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q108896777",
+   "sl": 362
+  },
+  {
+   "label": "Final Fantasy",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q1415970",
+   "sl": 361
+  },
+  {
+   "label": "Final Fantasy VII",
+   "aliases": [
+    "Final Fantasy 7",
+    "FF7"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q214232",
+   "sl": 360
+  },
+  {
+   "label": "Final Fantasy X",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q223381",
+   "sl": 359
+  },
+  {
+   "label": "Final Fantasy XIV",
+   "aliases": [
+    "Final Fantasy 14"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q868389",
+   "sl": 358
+  },
+  {
+   "label": "Final Fantasy XV",
+   "aliases": [
+    "Final Fantasy 15"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q1779100",
+   "sl": 357
+  },
+  {
+   "label": "Final Fantasy XVI",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q99397792",
+   "sl": 356
+  },
+  {
+   "label": "Kingdom Hearts",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q225912",
+   "sl": 355
+  },
+  {
+   "label": "Dragon Quest",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q2313869",
+   "sl": 354
+  },
+  {
+   "label": "Chrono Trigger",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q761815",
+   "sl": 353
+  },
+  {
+   "label": "Pokémon Red ve Blue",
+   "aliases": [
+    "Pokémon",
+    "Pokémon Red"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q239937",
+   "sl": 352
+  },
+  {
+   "label": "Pokémon GO",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20966579",
+   "sl": 351
+  },
+  {
+   "label": "Persona 5",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q15225985",
+   "sl": 350
+  },
+  {
+   "label": "Undertale",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q21039924",
+   "sl": 349
+  },
+  {
+   "label": "Mount & Blade",
+   "aliases": [
+    "Mount and Blade"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q901362",
+   "sl": 348
+  },
+  {
+   "label": "Mount & Blade: Warband",
+   "aliases": [
+    "Warband"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q2666353",
+   "sl": 347
+  },
+  {
+   "label": "Mount & Blade II: Bannerlord",
+   "aliases": [
+    "Bannerlord"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q18361009",
+   "sl": 346
+  },
+  {
+   "label": "Gothic",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q767456",
+   "sl": 345
+  },
+  {
+   "label": "Star Wars: Knights of the Old Republic",
+   "aliases": [
+    "KOTOR"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q725902",
+   "sl": 344
+  },
+  {
+   "label": "Star Wars: The Old Republic",
+   "aliases": [
+    "SWTOR"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q737308",
+   "sl": 343
+  },
+  {
+   "label": "Lineage",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q489800",
+   "sl": 342
+  },
+  {
+   "label": "Lineage II",
+   "aliases": [
+    "Lineage 2"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q477199",
+   "sl": 341
+  },
+  {
+   "label": "Ragnarok Online",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q475628",
+   "sl": 340
+  },
+  {
+   "label": "MapleStory",
+   "aliases": [
+    "Maple Story"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q569624",
+   "sl": 339
+  },
+  {
+   "label": "RuneScape",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q187732",
+   "sl": 338
+  },
+  {
+   "label": "Ultima Online",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1043550",
+   "sl": 337
+  },
+  {
+   "label": "EverQuest",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1134845",
+   "sl": 336
+  },
+  {
+   "label": "Guild Wars",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2918410",
+   "sl": 335
+  },
+  {
+   "label": "Guild Wars 2",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q484907",
+   "sl": 334
+  },
+  {
+   "label": "Black Desert Online",
+   "aliases": [
+    "Black Desert"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15095106",
+   "sl": 333
+  },
+  {
+   "label": "Lost Ark",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q21029108",
+   "sl": 332
+  },
+  {
+   "label": "Albion Online",
+   "aliases": [
+    "Albion"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q21039865",
+   "sl": 331
+  },
+  {
+   "label": "New World",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q61643718",
+   "sl": 330
+  },
+  {
+   "label": "Tibia",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q544071",
+   "sl": 329
+  },
+  {
+   "label": "Aion",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q406414",
+   "sl": 328
+  },
+  {
+   "label": "Cabal Online",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q495263",
+   "sl": 327
+  },
+  {
+   "label": "Rift",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q637271",
+   "sl": 326
+  },
+  {
+   "label": "Blade & Soul",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q488144",
+   "sl": 325
+  },
+  {
+   "label": "Horizon Zero Dawn",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20155528",
+   "sl": 324
+  },
+  {
+   "label": "Assassin's Creed Odyssey",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q54617566",
+   "sl": 323
+  },
+  {
+   "label": "Kingdom Come: Deliverance",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q15408545",
+   "sl": 322
+  },
+  {
+   "label": "Kingdom Come: Deliverance II",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q125430996",
+   "sl": 321
+  },
+  {
+   "label": "Divinity: Original Sin II",
+   "aliases": [
+    "Divinity 2"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20899735",
+   "sl": 320
+  },
+  {
+   "label": "Disco Elysium",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q71693825",
+   "sl": 319
+  },
+  {
+   "label": "Starfield",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q55286432",
+   "sl": 318
+  },
+  {
+   "label": "Hogwarts Legacy",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q99397854",
+   "sl": 317
+  },
+  {
+   "label": "Monster Hunter: World",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q30252256",
+   "sl": 316
+  },
+  {
+   "label": "Nier: Automata",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q21078985",
+   "sl": 315
+  },
+  {
+   "label": "Torchlight",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q201792",
+   "sl": 314
+  },
+  {
+   "label": "Dungeon Siege",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q866349",
+   "sl": 313
+  },
+  {
+   "label": "Borderlands 2",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q893422",
+   "sl": 312
+  },
+  {
+   "label": "Fable",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q944752",
+   "sl": 311
+  },
+  {
+   "label": "System Shock 2",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1371495",
+   "sl": 310
+  },
+  {
+   "label": "Deus Ex",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q644793",
+   "sl": 309
+  },
+  {
+   "label": "Vampire: The Masquerade – Bloodlines",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1755927",
+   "sl": 308
+  },
+  {
+   "label": "Rogue",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q2140407",
+   "sl": 307
+  },
+  {
+   "label": "NetHack",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q856904",
+   "sl": 306
+  },
+  {
+   "label": "Planescape: Torment",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q847638",
+   "sl": 305
+  },
+  {
+   "label": "Neverwinter Nights",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q549217",
+   "sl": 304
+  },
+  {
+   "label": "Icewind Dale",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1137949",
+   "sl": 303
+  },
+  {
+   "label": "Darkest Dungeon",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q16259390",
+   "sl": 302
+  },
+  {
+   "label": "Stardew Valley",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q23013817",
+   "sl": 301
+  },
+  {
+   "label": "Clair Obscur: Expedition 33",
+   "aliases": [
+    "Expedition 33"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q126462072",
+   "sl": 300
+  },
+  {
+   "label": "Perfect World",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q7168080",
+   "sl": 299
+  },
+  {
+   "label": "Rise Online World",
+   "aliases": [
+    "Rise Online"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 297
+  },
+  {
+   "label": "Nostale",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q390716",
+   "sl": 296
+  },
+  {
+   "label": "4Story",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q488623",
+   "sl": 295
+  },
+  {
+   "label": "Legend Online",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 292
+  },
+  {
+   "label": "Drakensang Online",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1255555",
+   "sl": 291
+  },
+  {
+   "label": "Hero Online",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q784308",
+   "sl": 289
+  },
+  {
+   "label": "Conquer Online",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2301510",
+   "sl": 288
+  },
+  {
+   "label": "Flyff",
+   "aliases": [
+    "Fly for Fun"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1138278",
+   "sl": 287
+  },
+  {
+   "label": "Final Fantasy VIII",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q245006",
+   "sl": 43
+  },
+  {
+   "label": "Black Myth: Wukong",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q98582386",
+   "sl": 41
+  },
+  {
+   "label": "Final Fantasy XII",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q327594",
+   "sl": 40
+  },
+  {
+   "label": "Final Fantasy IX",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q474573",
+   "sl": 39
+  },
+  {
+   "label": "Final Fantasy XIII",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q390595",
+   "sl": 37
+  },
+  {
+   "label": "Final Fantasy VI",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q535940",
+   "sl": 37
+  },
+  {
+   "label": "Fallout 2",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q910938",
+   "sl": 37
+  },
+  {
+   "label": "Final Fantasy IV",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q911226",
+   "sl": 37
+  },
+  {
+   "label": "Pokémon Yellow",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1988120",
+   "sl": 37
+  },
+  {
+   "label": "Deltarune",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q58045522",
+   "sl": 37
+  },
+  {
+   "label": "EVE Online",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q336177",
+   "sl": 36
+  },
+  {
+   "label": "Final Fantasy II",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q921957",
+   "sl": 36
+  },
+  {
+   "label": "Assassin's Creed Origins",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q30138024",
+   "sl": 36
+  },
+  {
+   "label": "Assassin's Creed Valhalla",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q92464687",
+   "sl": 36
+  },
+  {
+   "label": "Kingdom Hearts II",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q626802",
+   "sl": 35
+  },
+  {
+   "label": "South Park: The Stick of Truth",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q1707918",
+   "sl": 34
+  },
+  {
+   "label": "Pokémon Emerald",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q2045645",
+   "sl": 34
+  },
+  {
+   "label": "Final Fantasy III",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q687559",
+   "sl": 33
+  },
+  {
+   "label": "Tom Clancy's The Division",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q13431312",
+   "sl": 33
+  },
+  {
+   "label": "Final Fantasy X-2",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q633011",
+   "sl": 32
+  },
+  {
+   "label": "Deus Ex: Human Revolution",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q642107",
+   "sl": 32
+  },
+  {
+   "label": "Final Fantasy XI",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q678394",
+   "sl": 32
+  },
+  {
+   "label": "Pokémon Crystal",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q2351827",
+   "sl": 32
+  },
+  {
+   "label": "Hades",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q59756366",
+   "sl": 32
+  },
+  {
+   "label": "Pokémon Legends: Arceus",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q105688771",
+   "sl": 32
+  },
+  {
+   "label": "Paper Mario",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q149998",
+   "sl": 31
+  },
+  {
+   "label": "S.T.A.L.K.E.R.: Clear Sky",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q756558",
+   "sl": 31
+  },
+  {
+   "label": "Baldur's Gate II: Shadows of Amn",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q804859",
+   "sl": 31
+  },
+  {
+   "label": "Final Fantasy V",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q900305",
+   "sl": 31
+  },
+  {
+   "label": "Pokémon Platinum",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1154227",
+   "sl": 31
+  },
+  {
+   "label": "Horizon Forbidden West",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q96216443",
+   "sl": 31
+  },
+  {
+   "label": "The Elder Scrolls II: Daggerfall",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q739450",
+   "sl": 30
+  },
+  {
+   "label": "Persona 3",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q910889",
+   "sl": 30
+  },
+  {
+   "label": "Super Mario RPG: Legend of the Seven Stars",
+   "aliases": [
+    "Super Mario RPG"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1063119",
+   "sl": 30
+  },
+  {
+   "label": "Kingdom Hearts III",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q3265748",
+   "sl": 30
+  },
+  {
+   "label": "The Elder Scrolls: Arena",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1798032",
+   "sl": 29
+  },
+  {
+   "label": "Middle-earth: Shadow of Mordor",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15709637",
+   "sl": 29
+  },
+  {
+   "label": "Hytale",
+   "aliases": [],
+   "year": 2026,
+   "approx": false,
+   "src": "Q60187866",
+   "sl": 29
+  },
+  {
+   "label": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+   "aliases": [
+    "S.T.A.L.K.E.R. 2: Heart of Chernobyl"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q10865101",
+   "sl": 28
+  },
+  {
+   "label": "Crisis Core: Final Fantasy VII",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q833139",
+   "sl": 28
+  },
+  {
+   "label": "Dying Light",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q13415292",
+   "sl": 28
+  },
+  {
+   "label": "Shadow of the Tomb Raider",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q50562677",
+   "sl": 28
+  },
+  {
+   "label": "Omori",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q105618699",
+   "sl": 28
+  },
+  {
+   "label": "Assassin's Creed Shadows",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q117716202",
+   "sl": 28
+  },
+  {
+   "label": "Destiny",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q210275",
+   "sl": 27
+  },
+  {
+   "label": "Dirge of Cerberus: Final Fantasy VII",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q367135",
+   "sl": 27
+  },
+  {
+   "label": "Super Paper Mario",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q522508",
+   "sl": 27
+  },
+  {
+   "label": "Persona 4",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q568609",
+   "sl": 27
+  },
+  {
+   "label": "Chrono Cross",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1088142",
+   "sl": 27
+  },
+  {
+   "label": "Gothic II",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1456987",
+   "sl": 27
+  },
+  {
+   "label": "EarthBound",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q2529000",
+   "sl": 27
+  },
+  {
+   "label": "Titan Quest",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q324871",
+   "sl": 26
+  },
+  {
+   "label": "The Lord of the Rings Online",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q623479",
+   "sl": 26
+  },
+  {
+   "label": "Fable II",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q984024",
+   "sl": 26
+  },
+  {
+   "label": "Paper Mario: The Thousand-Year Door",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1075255",
+   "sl": 26
+  },
+  {
+   "label": "The World Ends with You",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1416303",
+   "sl": 26
+  },
+  {
+   "label": "To the Moon",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1711379",
+   "sl": 26
+  },
+  {
+   "label": "Mario & Luigi: Superstar Saga",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1797550",
+   "sl": 26
+  },
+  {
+   "label": "Mario & Luigi: Partners in Time",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1797666",
+   "sl": 26
+  },
+  {
+   "label": "Castlevania: Symphony of the Night",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2007022",
+   "sl": 26
+  },
+  {
+   "label": "Final Fantasy VII Remake",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q20155152",
+   "sl": 26
+  },
+  {
+   "label": "Destiny 2",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q29045915",
+   "sl": 26
+  },
+  {
+   "label": "Dying Light 2 Stay Human",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q55004330",
+   "sl": 26
+  },
+  {
+   "label": "Star Wars: Knights of the Old Republic II - Sith Lords",
+   "aliases": [
+    "Star Wars Knights of the Old Republic II: The Sith Lords",
+    "KtOR 2"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q74669",
+   "sl": 25
+  },
+  {
+   "label": "Kingdom Hearts: Chain of Memories",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q843205",
+   "sl": 25
+  },
+  {
+   "label": "Fable III",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q973159",
+   "sl": 25
+  },
+  {
+   "label": "Dragon Age II",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1064927",
+   "sl": 25
+  },
+  {
+   "label": "Jade Empire",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1143738",
+   "sl": 25
+  },
+  {
+   "label": "Dead island",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1180815",
+   "sl": 25
+  },
+  {
+   "label": "Xenoblade Chronicles",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1287714",
+   "sl": 25
+  },
+  {
+   "label": "Final Fantasy Type-0",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1774415",
+   "sl": 25
+  },
+  {
+   "label": "Mario & Luigi: Bowser's Inside Story",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q2079919",
+   "sl": 25
+  },
+  {
+   "label": "Mother",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q2323709",
+   "sl": 25
+  },
+  {
+   "label": "Deus Ex: Mankind Divided",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q19772510",
+   "sl": 25
+  },
+  {
+   "label": "The Outer Worlds",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q59535090",
+   "sl": 25
+  },
+  {
+   "label": "Wuthering Waves",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q117750031",
+   "sl": 25
+  },
+  {
+   "label": "Kingdom Hearts Birth by Sleep",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q281110",
+   "sl": 24
+  },
+  {
+   "label": "Xenogears",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q583360",
+   "sl": 24
+  },
+  {
+   "label": "Final Fantasy Tactics",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q591378",
+   "sl": 24
+  },
+  {
+   "label": "Gothic 3",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q738909",
+   "sl": 24
+  },
+  {
+   "label": "Final Fantasy XIII-2",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1416043",
+   "sl": 24
+  },
+  {
+   "label": "Nier",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1572908",
+   "sl": 24
+  },
+  {
+   "label": "Pokémon Colosseum",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2291002",
+   "sl": 24
+  },
+  {
+   "label": "Kingdom Hearts 3D: Dream Drop Distance",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q2301369",
+   "sl": 24
+  },
+  {
+   "label": "Mass Effect: Andromeda",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20113552",
+   "sl": 24
+  },
+  {
+   "label": "South Park: The Fractured but Whole",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q21083982",
+   "sl": 24
+  },
+  {
+   "label": "Middle-earth: Shadow of War",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28859887",
+   "sl": 24
+  },
+  {
+   "label": "Atomic Heart",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q60850588",
+   "sl": 24
+  },
+  {
+   "label": "Pokémon Legends: Z-A",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q124672125",
+   "sl": 24
+  },
+  {
+   "label": "Tales of Symphonia",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q496526",
+   "sl": 23
+  },
+  {
+   "label": "Neverwinter Nights 2",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q629577",
+   "sl": 23
+  },
+  {
+   "label": "Arcanum: Of Steamworks and Magick Obscura",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q631704",
+   "sl": 23
+  },
+  {
+   "label": "Shenmue",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q654354",
+   "sl": 23
+  },
+  {
+   "label": "Kingdom Hearts 358/2 Days",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q938641",
+   "sl": 23
+  },
+  {
+   "label": "Mother 3",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2383167",
+   "sl": 23
+  },
+  {
+   "label": "Xenoblade Chronicles X",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q15614860",
+   "sl": 23
+  },
+  {
+   "label": "Angry Birds Epic",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15957041",
+   "sl": 23
+  },
+  {
+   "label": "Vampyr",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q22019750",
+   "sl": 23
+  },
+  {
+   "label": "Paper Mario: Color Splash",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q23001119",
+   "sl": 23
+  },
+  {
+   "label": "Borderlands 3",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q62565771",
+   "sl": 23
+  },
+  {
+   "label": "Utawarerumono",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q773981",
+   "sl": 22
+  },
+  {
+   "label": "Secret of Mana",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1800173",
+   "sl": 22
+  },
+  {
+   "label": "Yakuza 0",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17634308",
+   "sl": 22
+  },
+  {
+   "label": "Xenoblade Chronicles 2",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28312052",
+   "sl": 22
+  },
+  {
+   "label": "Anthem",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q30247282",
+   "sl": 22
+  },
+  {
+   "label": "Octopath Traveler",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q40887608",
+   "sl": 22
+  },
+  {
+   "label": "Zenless Zone Zero",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q111983519",
+   "sl": 22
+  },
+  {
+   "label": "Pillars of Eternity",
+   "aliases": [
+    "Project Eternity"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q2617930",
+   "sl": 21
+  },
+  {
+   "label": "Revelations: Persona",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q947420",
+   "sl": 21
+  },
+  {
+   "label": "Vagrant Story",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1536626",
+   "sl": 21
+  },
+  {
+   "label": "Dragon Quest VIII",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1948338",
+   "sl": 21
+  },
+  {
+   "label": "Pokémon XD: Gale of Darkness",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2088354",
+   "sl": 21
+  },
+  {
+   "label": "Dragon's Dogma",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q3083413",
+   "sl": 21
+  },
+  {
+   "label": "Harry Potter: Wizards Unite",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q50296394",
+   "sl": 21
+  },
+  {
+   "label": "Fire Emblem: Three Houses",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q54960673",
+   "sl": 21
+  },
+  {
+   "label": "Paper Mario: The Origami King",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q94397518",
+   "sl": 21
+  },
+  {
+   "label": "Blue Archive",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q105344455",
+   "sl": 21
+  },
+  {
+   "label": "Fire Emblem: Shadow Dragon and the Blade of Light",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q150146",
+   "sl": 20
+  },
+  {
+   "label": "Alpha Protocol",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q266079",
+   "sl": 20
+  },
+  {
+   "label": "Dark Messiah of Might and Magic",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q588328",
+   "sl": 20
+  },
+  {
+   "label": "Inazuma Eleven",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q714145",
+   "sl": 20
+  },
+  {
+   "label": "Arx Fatalis",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q717733",
+   "sl": 20
+  },
+  {
+   "label": "Paper Mario: Sticker Star",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q764736",
+   "sl": 20
+  },
+  {
+   "label": "Pokémon Battle Revolution",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q765972",
+   "sl": 20
+  },
+  {
+   "label": "Bastion",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q810662",
+   "sl": 20
+  },
+  {
+   "label": "Dead Island: Riptide",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q974232",
+   "sl": 20
+  },
+  {
+   "label": "Icewind Dale II",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1143807",
+   "sl": 20
+  },
+  {
+   "label": "Valkyria Chronicles",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1154150",
+   "sl": 20
+  },
+  {
+   "label": "Eternal Sonata",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1338867",
+   "sl": 20
+  },
+  {
+   "label": "Blue Dragon",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1471287",
+   "sl": 20
+  },
+  {
+   "label": "King's Bounty",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q1742178",
+   "sl": 20
+  },
+  {
+   "label": "Phantasy Star Online",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q2084882",
+   "sl": 20
+  },
+  {
+   "label": "Phantasy Star",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q2361509",
+   "sl": 20
+  },
+  {
+   "label": "Dead Island 2",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q17167727",
+   "sl": 20
+  },
+  {
+   "label": "Monster Strike",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q24628305",
+   "sl": 20
+  },
+  {
+   "label": "Dragon Quest III",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q81288",
+   "sl": 19
+  },
+  {
+   "label": "Deus Ex: Invisible War",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q252198",
+   "sl": 19
+  },
+  {
+   "label": "Might and Magic Book One: The Secret of the Inner Sanctum",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q636411",
+   "sl": 19
+  },
+  {
+   "label": "Fallout Tactics: Brotherhood of Steel",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q995874",
+   "sl": 19
+  },
+  {
+   "label": "Star Trek Online",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1143426",
+   "sl": 19
+  },
+  {
+   "label": "Might and Magic VI: The Mandate of Heaven",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1176842",
+   "sl": 19
+  },
+  {
+   "label": "Final Fantasy Crystal Chronicles",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1470373",
+   "sl": 19
+  },
+  {
+   "label": "Dragon Quest IX",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q2221461",
+   "sl": 19
+  },
+  {
+   "label": "Dragon Quest VII",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q2294865",
+   "sl": 19
+  },
+  {
+   "label": "Dragon Quest VI",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q2301014",
+   "sl": 19
+  },
+  {
+   "label": "Final Fantasy XIV (2013)",
+   "aliases": [
+    "Final Fantasy XIV: A Realm Reborn"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q5449393",
+   "sl": 19
+  },
+  {
+   "label": "Nioh",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q7023416",
+   "sl": 19
+  },
+  {
+   "label": "Grandia",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q13462475",
+   "sl": 19
+  },
+  {
+   "label": "Borderlands: The Pre-Sequel",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q16466659",
+   "sl": 19
+  },
+  {
+   "label": "Cookie Run: Kingdom",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q105622819",
+   "sl": 19
+  },
+  {
+   "label": "Tales of the Abyss",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q82050",
+   "sl": 18
+  },
+  {
+   "label": "ActRaiser",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q343033",
+   "sl": 18
+  },
+  {
+   "label": "TERA",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q483207",
+   "sl": 18
+  },
+  {
+   "label": "Mu Online",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q494010",
+   "sl": 18
+  },
+  {
+   "label": "Sonic Chronicles: The Dark Brotherhood",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q546745",
+   "sl": 18
+  },
+  {
+   "label": "Lost Odyssey",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q558753",
+   "sl": 18
+  },
+  {
+   "label": "Phantasy Star II",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q721001",
+   "sl": 18
+  },
+  {
+   "label": "Wasteland",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q737653",
+   "sl": 18
+  },
+  {
+   "label": "Omikron: The Nomad Soul",
+   "aliases": [
+    "The Nomad Soul"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q738740",
+   "sl": 18
+  },
+  {
+   "label": "Final Fantasy Tactics Advance",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1072868",
+   "sl": 18
+  },
+  {
+   "label": "Final Fantasy Mystic Quest",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1249187",
+   "sl": 18
+  },
+  {
+   "label": "Pokémon Ranger",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1330234",
+   "sl": 18
+  },
+  {
+   "label": "EverQuest II",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1381947",
+   "sl": 18
+  },
+  {
+   "label": "Risen",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1513013",
+   "sl": 18
+  },
+  {
+   "label": "Sweet Home",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1523333",
+   "sl": 18
+  },
+  {
+   "label": "Ultima Underworld: The Stygian Abyss",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1891590",
+   "sl": 18
+  },
+  {
+   "label": "Lightning Returns: Final Fantasy XIII",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q2155150",
+   "sl": 18
+  },
+  {
+   "label": "Before Crisis: Final Fantasy VII",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q2291213",
+   "sl": 18
+  },
+  {
+   "label": "Dragon Quest V",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q2309271",
+   "sl": 18
+  },
+  {
+   "label": "Dragon Quest II",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q2312762",
+   "sl": 18
+  },
+  {
+   "label": "Skylanders: Spyro's Adventure",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q2360842",
+   "sl": 18
+  },
+  {
+   "label": "Legend of Mana",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2361986",
+   "sl": 18
+  },
+  {
+   "label": "Pokémon Ranger: Shadows of Almia",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q2456265",
+   "sl": 18
+  },
+  {
+   "label": "Ultima I: The First Age of Darkness",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q2457824",
+   "sl": 18
+  },
+  {
+   "label": "Mario & Luigi: Dream Team",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q4779680",
+   "sl": 18
+  },
+  {
+   "label": "Child of Light",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q16319370",
+   "sl": 18
+  },
+  {
+   "label": "Dragon Quest XI",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20736242",
+   "sl": 18
+  },
+  {
+   "label": "Honkai Impact 3rd",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q29169625",
+   "sl": 18
+  },
+  {
+   "label": "World of Warcraft: Battle for Azeroth",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q42623244",
+   "sl": 18
+  },
+  {
+   "label": "RAID: Shadow Legends",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q65040650",
+   "sl": 18
+  },
+  {
+   "label": "Yakuza: Like a Dragon",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q66900968",
+   "sl": 18
+  },
+  {
+   "label": "Forspoken",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q96240948",
+   "sl": 18
+  },
+  {
+   "label": "Gotham Knights",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q98558038",
+   "sl": 18
+  },
+  {
+   "label": "Lies of P",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q109820884",
+   "sl": 18
+  }
+ ]
+}

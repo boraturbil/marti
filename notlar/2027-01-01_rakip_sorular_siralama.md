@@ -17,3 +17,16 @@ abd_eyaleti, abd_baskani, kanada_eyalet, alman_eyaleti, italya_bolgesi, firavun,
 
 ## Sıralama (leaderboard)
 Sunucu `sunucu/siralama.mjs`, kurulum `sunucu/KURULUM.md`, arayüz `v3/ui/leader.js`. İsteğe bağlı katılım, oyunun verdiği takma ad, e-posta/IP kaydı yok. Sunucu kurulana kadar `yayin/ayar.json` `siralama: false` ve mağaza paketinde düğme gizli. Açılınca `magaza/BEYANLAR.md` ile birlikte beyan edilir. Puanı sunucu kademelerden hesaplar ama kademeyi cihaz bildirir; kararlı biri hile yapabilir.
+
+## İkinci parti: 26 soru daha (kullanıcı: "27'sini de ekle"; çikolata markası zaten vardı)
+bilim_kurgu_filmi, ask_filmi, muzikal_film, soygun_filmi, hapishane_filmi, film_serisi, cizgi_dizi, rpg_oyunu, dovus_oyunu, insa_oyunu, mario_oyunu, dondurma_markasi, pizza_zinciri, parfum_markasi, giyim_magazasi, operator, canta_markasi, asci, dovuscu, komedyen, manken, yabanci_oyuncu, bilimsel_kesif, tarihi_olay, kale_sur, bulut_depolama. Toplam 205 soru. Yalnız EN ESKİ/EN YENİ; pay ölçülünce diğer modlar açılır.
+- Zincir: `cekirdek2.txt` (elle liste) -> `dogrula.js`/`vikipedi.js` (env `IS=work_M CEK=cekirdek2.txt`) -> `derle2.js` -> 50/60/61 -> `bagla2.js` (geçersiz cevaplar da burada) -> `gen_pool_registry.js`. `50_merge`/`60_emit` `--only` tek havuz alır.
+- Yılı kaynakta bulunamayan tanınmış Türk markaları/aşçıları yılsız geçerli cevap (TAM olamaz, havuzun en çok ~%9'u); tanınmayanlar girmedi. Yıl uydurulmadı. Kalelerin çoğu "yaklaşık".
+- CZN Burak: Türk kaynakları 1994, İngilizce Vikipedi 1996; 1994 yazıldı (sırası değişmiyor).
+- Yeni yıl türleri: dogum, olay, yapim.
+
+## Hayvan ve sebze payları
+Trends ölçümü uygulandı. Yanlış konuya giden paylar atıldı: Patlıcan (itüzümü), Biber (karabiber), Kabak, Roka, Yeşil fasulye, Deve, Kelebek. `97_entity_check` bunları yalnız "gözle bak" diye listeler; pay uygulamadan önce o liste okunmalı.
+
+## Sıradaki adaylar (yılla oynanabilir, eklenmedi; kullanıcı kararı)
+Netflix dizisi, dövüş sanatları filmi, çevrimiçi oyun, aşk şarkısı, ayakkabı markası, kulaklık markası, çocuk kanalı, tarihe geçmiş kadın, astronot, Nobel ödüllü kişi, imparatorluk/hanedan, AB ülkesi (katılım yılı), Amerika kıtasından ülke (bağımsızlık yılı).

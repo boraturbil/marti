@@ -1138,6 +1138,188 @@
       "mode": "a",
       "worker": "K",
       "yearKind": "kurulus"
+    },
+    {
+      "no": 161,
+      "id": "bilim_kurgu_filmi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 162,
+      "id": "ask_filmi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 163,
+      "id": "muzikal_film",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 164,
+      "id": "soygun_filmi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 165,
+      "id": "hapishane_filmi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 166,
+      "id": "film_serisi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 167,
+      "id": "cizgi_dizi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 168,
+      "id": "rpg_oyunu",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 169,
+      "id": "dovus_oyunu",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 170,
+      "id": "insa_oyunu",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 171,
+      "id": "mario_oyunu",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 172,
+      "id": "dondurma_markasi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 173,
+      "id": "pizza_zinciri",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 174,
+      "id": "parfum_markasi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 175,
+      "id": "giyim_magazasi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 176,
+      "id": "operator",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 177,
+      "id": "canta_markasi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 178,
+      "id": "asci",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "dogum"
+    },
+    {
+      "no": 179,
+      "id": "dovuscu",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "dogum"
+    },
+    {
+      "no": 180,
+      "id": "komedyen",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "dogum"
+    },
+    {
+      "no": 181,
+      "id": "manken",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "dogum"
+    },
+    {
+      "no": 182,
+      "id": "yabanci_oyuncu",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "dogum"
+    },
+    {
+      "no": 183,
+      "id": "bilimsel_kesif",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "kesif"
+    },
+    {
+      "no": 184,
+      "id": "tarihi_olay",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "olay"
+    },
+    {
+      "no": 185,
+      "id": "kale_sur",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "yapim"
+    },
+    {
+      "no": 186,
+      "id": "bulut_depolama",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "ilk-yayin"
     }
   ]
 }

@@ -22,7 +22,7 @@
     kurulus: 'kuruluş', 'ilk-genel-surum': 'ilk genel sürüm', vizyon: 'vizyon', 'ilk-yayin': 'ilk yayın',
     'piyasa-cikisi': 'piyasaya çıkış', kesif: 'keşif', firlatma: 'fırlatma', 'tahta-cikis': 'tahta çıkış',
     'goreve-baslama': 'göreve başlama', 'ilk-ev-sahipligi': 'ilk ev sahipliği', 'ilk-sampiyonluk': 'ilk şampiyonluk',
-    'ilk-duzenleme': 'ilk düzenlenme', 'icat-yaklasik': 'icat (yaklaşık)'
+    'ilk-duzenleme': 'ilk düzenlenme', 'dogum': 'doğum', 'olay': 'olay', 'yapim': 'yapım', 'icat-yaklasik': 'icat (yaklaşık)'
   };
   function fmtSrc(src) {
     if (!src) return '';

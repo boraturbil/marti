@@ -1,0 +1,780 @@
+{
+ "pool": "operator",
+ "mode": "a",
+ "yearKind": "kurulus",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Turkcell",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q283852",
+   "sl": 399
+  },
+  {
+   "label": "Vodafone",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q122141",
+   "sl": 398
+  },
+  {
+   "label": "Türk Telekom",
+   "aliases": [
+    "TTNET"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q263700",
+   "sl": 397
+  },
+  {
+   "label": "Telsim",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1784943",
+   "sl": 396
+  },
+  {
+   "label": "Avea",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q790324",
+   "sl": 395
+  },
+  {
+   "label": "Aria",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q91802",
+   "sl": 394
+  },
+  {
+   "label": "Aycell",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q6059069",
+   "sl": 393
+  },
+  {
+   "label": "Superonline",
+   "aliases": [
+    "Turkcell Superonline"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "m",
+   "sl": 392
+  },
+  {
+   "label": "TurkNet",
+   "aliases": [
+    "Turk.net"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q6062010",
+   "sl": 391
+  },
+  {
+   "label": "Millenicom",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q12810875",
+   "sl": 390
+  },
+  {
+   "label": "Kablonet",
+   "aliases": [
+    "TurkKabloNet",
+    "Türksat Kablonet",
+    "Türksat"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "m",
+   "sl": 389
+  },
+  {
+   "label": "D-Smart",
+   "aliases": [
+    "D-Smart Net"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q12809113",
+   "sl": 388
+  },
+  {
+   "label": "Digiturk",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q635836",
+   "sl": 387
+  },
+  {
+   "label": "Netspeed",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 386
+  },
+  {
+   "label": "Vodafone Net",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 385
+  },
+  {
+   "label": "Bimcell",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Pttcell",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "m",
+   "sl": 383
+  },
+  {
+   "label": "Teknosacell",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "E-Kolay",
+   "aliases": [
+    "ekolay"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 379
+  },
+  {
+   "label": "Smile ADSL",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "KKTCELL",
+   "aliases": [
+    "Kuzey Kıbrıs Turkcell"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q6449187",
+   "sl": 374
+  },
+  {
+   "label": "Lifecell",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1936895",
+   "sl": 373
+  },
+  {
+   "label": "T-Mobile",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "Deutsche Telekom",
+   "aliases": [
+    "Telekom"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q9396",
+   "sl": 371
+  },
+  {
+   "label": "AT&T",
+   "aliases": [
+    "ATT"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q35476",
+   "sl": 370
+  },
+  {
+   "label": "Verizon",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q467752",
+   "sl": 369
+  },
+  {
+   "label": "Orange",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "m",
+   "sl": 368
+  },
+  {
+   "label": "Telefónica",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q160229",
+   "sl": 367
+  },
+  {
+   "label": "O2",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Movistar",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q967735",
+   "sl": 365
+  },
+  {
+   "label": "Sprint",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "EE",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 363
+  },
+  {
+   "label": "BT",
+   "aliases": [
+    "British Telecom",
+    "BT Group"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "m",
+   "sl": 362
+  },
+  {
+   "label": "Three",
+   "aliases": [
+    "3",
+    "Hutchison 3G"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "Virgin Mobile",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1325951",
+   "sl": 360
+  },
+  {
+   "label": "Free",
+   "aliases": [
+    "Free Mobile"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2467627",
+   "sl": 359
+  },
+  {
+   "label": "SFR",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q218765",
+   "sl": 358
+  },
+  {
+   "label": "Bouygues Telecom",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q581438",
+   "sl": 357
+  },
+  {
+   "label": "Telecom Italia",
+   "aliases": [
+    "TIM"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q144617",
+   "sl": 356
+  },
+  {
+   "label": "Wind",
+   "aliases": [
+    "Wind Tre"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q650467",
+   "sl": 355
+  },
+  {
+   "label": "KPN",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q338633",
+   "sl": 354
+  },
+  {
+   "label": "Swisscom",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q644324",
+   "sl": 353
+  },
+  {
+   "label": "Telenor",
+   "aliases": [],
+   "year": 1855,
+   "approx": false,
+   "src": "Q845632",
+   "sl": 351
+  },
+  {
+   "label": "Telia",
+   "aliases": [
+    "TeliaSonera"
+   ],
+   "year": 1853,
+   "approx": false,
+   "src": "Q862303",
+   "sl": 350
+  },
+  {
+   "label": "Proximus",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q2005282",
+   "sl": 349
+  },
+  {
+   "label": "Lebara",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2428816",
+   "sl": 348
+  },
+  {
+   "label": "Lycamobile",
+   "aliases": [
+    "Lyca Mobile"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2357706",
+   "sl": 347
+  },
+  {
+   "label": "China Mobile",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q741618",
+   "sl": 346
+  },
+  {
+   "label": "China Telecom",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q24834296",
+   "sl": 345
+  },
+  {
+   "label": "China Unicom",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1068485",
+   "sl": 344
+  },
+  {
+   "label": "NTT Docomo",
+   "aliases": [
+    "Docomo"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q853958",
+   "sl": 343
+  },
+  {
+   "label": "KDDI",
+   "aliases": [
+    "au"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q971946",
+   "sl": 341
+  },
+  {
+   "label": "SK Telecom",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q493145",
+   "sl": 340
+  },
+  {
+   "label": "KT",
+   "aliases": [
+    "Korea Telecom"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q485908",
+   "sl": 339
+  },
+  {
+   "label": "Airtel",
+   "aliases": [
+    "Bharti Airtel"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "m",
+   "sl": 338
+  },
+  {
+   "label": "Jio",
+   "aliases": [
+    "Reliance Jio"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q18643672",
+   "sl": 337
+  },
+  {
+   "label": "BSNL",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q278834",
+   "sl": 336
+  },
+  {
+   "label": "MTN",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1813361",
+   "sl": 335
+  },
+  {
+   "label": "Etisalat",
+   "aliases": [
+    "e&"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q543449",
+   "sl": 334
+  },
+  {
+   "label": "Ooredoo",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q919935",
+   "sl": 333
+  },
+  {
+   "label": "STC",
+   "aliases": [
+    "Saudi Telecom"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1535171",
+   "sl": 331
+  },
+  {
+   "label": "Du",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q3595390",
+   "sl": 330
+  },
+  {
+   "label": "MTS",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1368919",
+   "sl": 329
+  },
+  {
+   "label": "MegaFon",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1720713",
+   "sl": 328
+  },
+  {
+   "label": "Beeline",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q402880",
+   "sl": 327
+  },
+  {
+   "label": "Rostelecom",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1477012",
+   "sl": 326
+  },
+  {
+   "label": "Kyivstar",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q2288463",
+   "sl": 325
+  },
+  {
+   "label": "Azercell",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q2639931",
+   "sl": 324
+  },
+  {
+   "label": "Bakcell",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1984981",
+   "sl": 323
+  },
+  {
+   "label": "Nar Mobile",
+   "aliases": [
+    "Nar"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2640427",
+   "sl": 322
+  },
+  {
+   "label": "Kcell",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1737636",
+   "sl": 321
+  },
+  {
+   "label": "Claro",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1770208",
+   "sl": 320
+  },
+  {
+   "label": "América Móvil",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q482267",
+   "sl": 319
+  },
+  {
+   "label": "Vivo",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1428656",
+   "sl": 318
+  },
+  {
+   "label": "Telmex",
+   "aliases": [],
+   "year": 1947,
+   "approx": false,
+   "src": "Q1420164",
+   "sl": 316
+  },
+  {
+   "label": "Bell Canada",
+   "aliases": [
+    "Bell"
+   ],
+   "year": 1880,
+   "approx": false,
+   "src": "Q815694",
+   "sl": 314
+  },
+  {
+   "label": "Telstra",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q721162",
+   "sl": 312
+  },
+  {
+   "label": "Optus",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q865038",
+   "sl": 311
+  },
+  {
+   "label": "Comcast",
+   "aliases": [
+    "Xfinity"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q1113804",
+   "sl": 310
+  },
+  {
+   "label": "Charter",
+   "aliases": [
+    "Spectrum"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q2961234",
+   "sl": 309
+  },
+  {
+   "label": "Starlink",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q19867977",
+   "sl": 308
+  },
+  {
+   "label": "AOL",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q27585",
+   "sl": 307
+  },
+  {
+   "label": "Cosmote",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1136203",
+   "sl": 306
+  },
+  {
+   "label": "OTE",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q206678",
+   "sl": 305
+  },
+  {
+   "label": "Vivacom",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q7937522",
+   "sl": 304
+  },
+  {
+   "label": "PTT",
+   "aliases": [],
+   "year": 1840,
+   "approx": false,
+   "src": "Q3079259",
+   "sl": 302
+  },
+  {
+   "label": "Elisa",
+   "aliases": [],
+   "year": 1882,
+   "approx": false,
+   "src": "Q965268",
+   "sl": 301
+  },
+  {
+   "label": "Play",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "m",
+   "sl": 300
+  },
+  {
+   "label": "Plus",
+   "aliases": [
+    "Plus GSM"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q7205598",
+   "sl": 299
+  }
+ ]
+}

@@ -1,0 +1,3854 @@
+{
+ "pool": "bilim_kurgu_filmi",
+ "mode": "a",
+ "yearKind": "vizyon",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Matrix",
+   "aliases": [
+    "The Matrix"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q83495",
+   "sl": 399
+  },
+  {
+   "label": "Yıldızlararası",
+   "aliases": [
+    "Interstellar"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q13417189",
+   "sl": 398
+  },
+  {
+   "label": "Başlangıç",
+   "aliases": [
+    "Inception"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q25188",
+   "sl": 397
+  },
+  {
+   "label": "Avatar",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q24871",
+   "sl": 396
+  },
+  {
+   "label": "Avatar: Suyun Yolu",
+   "aliases": [
+    "Avatar 2",
+    "Avatar: The Way of Water"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q3604746",
+   "sl": 395
+  },
+  {
+   "label": "Geleceğe Dönüş",
+   "aliases": [
+    "Back to the Future"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q91540",
+   "sl": 394
+  },
+  {
+   "label": "Terminatör",
+   "aliases": [
+    "The Terminator"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q162255",
+   "sl": 393
+  },
+  {
+   "label": "Terminatör 2: Mahşer Günü",
+   "aliases": [
+    "Terminator 2"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q170564",
+   "sl": 392
+  },
+  {
+   "label": "Yıldız Savaşları: Yeni Bir Umut",
+   "aliases": [
+    "Star Wars",
+    "Yıldız Savaşları"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "Q17738",
+   "sl": 391
+  },
+  {
+   "label": "İmparator",
+   "aliases": [
+    "Star Wars: İmparator",
+    "The Empire Strikes Back"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q181795",
+   "sl": 390
+  },
+  {
+   "label": "E.T.",
+   "aliases": [
+    "ET",
+    "E.T. the Extra-Terrestrial"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q11621",
+   "sl": 389
+  },
+  {
+   "label": "Yaratık",
+   "aliases": [
+    "Alien"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q103569",
+   "sl": 388
+  },
+  {
+   "label": "Yaratık 2",
+   "aliases": [
+    "Aliens"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q104814",
+   "sl": 387
+  },
+  {
+   "label": "Predator",
+   "aliases": [
+    "Av"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q200804",
+   "sl": 386
+  },
+  {
+   "label": "RoboCop",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q372514",
+   "sl": 385
+  },
+  {
+   "label": "Gerçeğe Çağrı",
+   "aliases": [
+    "Total Recall"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q222018",
+   "sl": 384
+  },
+  {
+   "label": "Bıçak Sırtı",
+   "aliases": [
+    "Blade Runner"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q184843",
+   "sl": 383
+  },
+  {
+   "label": "Blade Runner 2049",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q21500755",
+   "sl": 382
+  },
+  {
+   "label": "2001: Bir Uzay Destanı",
+   "aliases": [
+    "2001: A Space Odyssey",
+    "2001 Uzay Yolu Macerası"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q103474",
+   "sl": 381
+  },
+  {
+   "label": "Metropolis",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "Q151599",
+   "sl": 380
+  },
+  {
+   "label": "Jurassic Park",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q167726",
+   "sl": 379
+  },
+  {
+   "label": "Jurassic World",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q3512046",
+   "sl": 378
+  },
+  {
+   "label": "Siyah Giyen Adamlar",
+   "aliases": [
+    "Men in Black"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q51416",
+   "sl": 377
+  },
+  {
+   "label": "Kurtuluş Günü",
+   "aliases": [
+    "Independence Day"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q105387",
+   "sl": 376
+  },
+  {
+   "label": "Armageddon",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q208344",
+   "sl": 375
+  },
+  {
+   "label": "Beşinci Element",
+   "aliases": [
+    "The Fifth Element",
+    "5. Element"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q106506",
+   "sl": 374
+  },
+  {
+   "label": "Dünyalar Savaşı",
+   "aliases": [
+    "War of the Worlds"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q202028",
+   "sl": 373
+  },
+  {
+   "label": "Ben Robot",
+   "aliases": [
+    "I, Robot"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q200572",
+   "sl": 372
+  },
+  {
+   "label": "Ben Efsaneyim",
+   "aliases": [
+    "I Am Legend"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q212689",
+   "sl": 371
+  },
+  {
+   "label": "Azınlık Raporu",
+   "aliases": [
+    "Minority Report"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q244604",
+   "sl": 370
+  },
+  {
+   "label": "Yapay Zekâ",
+   "aliases": [
+    "A.I. Artificial Intelligence"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q221113",
+   "sl": 369
+  },
+  {
+   "label": "Dune: Çöl Gezegeni",
+   "aliases": [
+    "Dune"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q60834962",
+   "sl": 368
+  },
+  {
+   "label": "Dune: Çöl Gezegeni Bölüm İki",
+   "aliases": [
+    "Dune 2",
+    "Dune Part Two"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q109228991",
+   "sl": 367
+  },
+  {
+   "label": "Marslı",
+   "aliases": [
+    "The Martian"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18547944",
+   "sl": 366
+  },
+  {
+   "label": "Yerçekimi",
+   "aliases": [
+    "Gravity"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q2579784",
+   "sl": 365
+  },
+  {
+   "label": "Açlık Oyunları",
+   "aliases": [
+    "The Hunger Games"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q212965",
+   "sl": 364
+  },
+  {
+   "label": "Labirent: Ölümcül Kaçış",
+   "aliases": [
+    "The Maze Runner",
+    "Labirent"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q13099455",
+   "sl": 363
+  },
+  {
+   "label": "Uyumsuz",
+   "aliases": [
+    "Divergent"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q8561227",
+   "sl": 362
+  },
+  {
+   "label": "Yarının Sınırında",
+   "aliases": [
+    "Edge of Tomorrow"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q1187607",
+   "sl": 361
+  },
+  {
+   "label": "Yaşam Şifresi",
+   "aliases": [
+    "Source Code"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q266209",
+   "sl": 360
+  },
+  {
+   "label": "Zaman Tüneli",
+   "aliases": [
+    "Looper",
+    "Tetikçiler"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q53719",
+   "sl": 359
+  },
+  {
+   "label": "Tenet",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q63985561",
+   "sl": 358
+  },
+  {
+   "label": "Geliş",
+   "aliases": [
+    "Arrival"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20382729",
+   "sl": 357
+  },
+  {
+   "label": "Ex Machina",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q16635326",
+   "sl": 356
+  },
+  {
+   "label": "Aşk",
+   "aliases": [
+    "Her"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q788822",
+   "sl": 355
+  },
+  {
+   "label": "Sil Baştan",
+   "aliases": [
+    "Eternal Sunshine of the Spotless Mind"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q208269",
+   "sl": 354
+  },
+  {
+   "label": "Donnie Darko",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q426828",
+   "sl": 353
+  },
+  {
+   "label": "12 Maymun",
+   "aliases": [
+    "Twelve Monkeys",
+    "12 Monkeys"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q175038",
+   "sl": 352
+  },
+  {
+   "label": "Maymunlar Cehennemi",
+   "aliases": [
+    "Planet of the Apes"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q469624",
+   "sl": 351
+  },
+  {
+   "label": "Maymunlar Cehennemi: Başlangıç",
+   "aliases": [
+    "Rise of the Planet of the Apes"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q243983",
+   "sl": 350
+  },
+  {
+   "label": "Transformers",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q171453",
+   "sl": 349
+  },
+  {
+   "label": "Çelik Yumruklar",
+   "aliases": [
+    "Real Steel"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q261759",
+   "sl": 348
+  },
+  {
+   "label": "Pasifik Savaşı",
+   "aliases": [
+    "Pacific Rim"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q1388653",
+   "sl": 347
+  },
+  {
+   "label": "Godzilla",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q7731172",
+   "sl": 346
+  },
+  {
+   "label": "King Kong",
+   "aliases": [],
+   "year": 1933,
+   "approx": false,
+   "src": "Q309048",
+   "sl": 345
+  },
+  {
+   "label": "Limit Yok",
+   "aliases": [
+    "Limitless"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q753517",
+   "sl": 344
+  },
+  {
+   "label": "Lucy",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15624215",
+   "sl": 343
+  },
+  {
+   "label": "Ada",
+   "aliases": [
+    "The Island"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q224069",
+   "sl": 342
+  },
+  {
+   "label": "Zamana Karşı",
+   "aliases": [
+    "In Time"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q628082",
+   "sl": 341
+  },
+  {
+   "label": "Yenilmezler",
+   "aliases": [
+    "The Avengers"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q182218",
+   "sl": 340
+  },
+  {
+   "label": "G.O.R.A.",
+   "aliases": [
+    "GORA"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q934718",
+   "sl": 339
+  },
+  {
+   "label": "A.R.O.G",
+   "aliases": [
+    "AROG"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q278190",
+   "sl": 338
+  },
+  {
+   "label": "Arif V 216",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q29022414",
+   "sl": 337
+  },
+  {
+   "label": "Dünyayı Kurtaran Adam",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q1271948",
+   "sl": 336
+  },
+  {
+   "label": "Turist Ömer Uzay Yolunda",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q8078964",
+   "sl": 335
+  },
+  {
+   "label": "Akira",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q1905968",
+   "sl": 334
+  },
+  {
+   "label": "Alita: Savaş Meleği",
+   "aliases": [
+    "Alita: Battle Angel"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q24053265",
+   "sl": 333
+  },
+  {
+   "label": "Başlat: Ready Player One",
+   "aliases": [
+    "Ready Player One"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q22000542",
+   "sl": 332
+  },
+  {
+   "label": "Yabancı",
+   "aliases": [
+    "The Thing",
+    "Şey"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q210756",
+   "sl": 331
+  },
+  {
+   "label": "Sinek",
+   "aliases": [
+    "The Fly"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q468700",
+   "sl": 330
+  },
+  {
+   "label": "Üçüncü Türden Yakın İlişkiler",
+   "aliases": [
+    "Close Encounters of the Third Kind"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "Q320588",
+   "sl": 329
+  },
+  {
+   "label": "Mesaj",
+   "aliases": [
+    "Contact"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q270215",
+   "sl": 328
+  },
+  {
+   "label": "Küp",
+   "aliases": [
+    "Cube"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q467840",
+   "sl": 327
+  },
+  {
+   "label": "District 9",
+   "aliases": [
+    "Yasak Bölge 9"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q201819",
+   "sl": 326
+  },
+  {
+   "label": "Prometheus",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q192686",
+   "sl": 325
+  },
+  {
+   "label": "Oblivion",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q638544",
+   "sl": 324
+  },
+  {
+   "label": "Elysium: Yeni Cennet",
+   "aliases": [
+    "Elysium"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q80959",
+   "sl": 323
+  },
+  {
+   "label": "Kar Küreyici",
+   "aliases": [
+    "Snowpiercer"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q492908",
+   "sl": 322
+  },
+  {
+   "label": "Yolcular",
+   "aliases": [
+    "Passengers"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20962283",
+   "sl": 321
+  },
+  {
+   "label": "Yukarı Bakma",
+   "aliases": [
+    "Don't Look Up"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q100361490",
+   "sl": 320
+  },
+  {
+   "label": "Truman Show",
+   "aliases": [
+    "The Truman Show"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q214801",
+   "sl": 319
+  },
+  {
+   "label": "Yarından Sonra",
+   "aliases": [
+    "The Day After Tomorrow"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q14320",
+   "sl": 318
+  },
+  {
+   "label": "2012",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q184605",
+   "sl": 317
+  },
+  {
+   "label": "Kelebek Etkisi",
+   "aliases": [
+    "The Butterfly Effect"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q221109",
+   "sl": 316
+  },
+  {
+   "label": "Star Trek",
+   "aliases": [
+    "Uzay Yolu"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q213081",
+   "sl": 315
+  },
+  {
+   "label": "Mad Max",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q248775",
+   "sl": 314
+  },
+  {
+   "label": "Mad Max: Fury Road",
+   "aliases": [
+    "Çılgın Max: Öfkeli Yollar"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q1757288",
+   "sl": 313
+  },
+  {
+   "label": "Her Şey Her Yerde Aynı Anda",
+   "aliases": [
+    "Everything Everywhere All at Once"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q83808444",
+   "sl": 312
+  },
+  {
+   "label": "Ay",
+   "aliases": [
+    "Moon"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q26751",
+   "sl": 311
+  },
+  {
+   "label": "Tron",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q149612",
+   "sl": 310
+  },
+  {
+   "label": "Solaris",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q125772",
+   "sl": 309
+  },
+  {
+   "label": "İz Sürücü",
+   "aliases": [
+    "Stalker"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q200437",
+   "sl": 308
+  },
+  {
+   "label": "Galaksinin Koruyucuları",
+   "aliases": [
+    "Guardians of the Galaxy"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q5887360",
+   "sl": 307
+  },
+  {
+   "label": "Hayalet Avcıları",
+   "aliases": [
+    "Ghostbusters"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q108745",
+   "sl": 306
+  },
+  {
+   "label": "Aya Seyahat",
+   "aliases": [
+    "A Trip to the Moon"
+   ],
+   "year": 1902,
+   "approx": false,
+   "src": "Q244971",
+   "sl": 305
+  },
+  {
+   "label": "Gattaca",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q491800",
+   "sl": 304
+  },
+  {
+   "label": "M3GAN",
+   "aliases": [
+    "Megan"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q110661062",
+   "sl": 303
+  },
+  {
+   "label": "Proje Hail Mary",
+   "aliases": [
+    "Project Hail Mary"
+   ],
+   "year": 2026,
+   "approx": false,
+   "src": "Q107105860",
+   "sl": 302
+  },
+  {
+   "label": "Yıldız Savaşları: Bölüm I - Gizli Tehlike",
+   "aliases": [
+    "Star Wars: Episode I – The Phantom Menace"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q165713",
+   "sl": 91
+  },
+  {
+   "label": "Yıldız Savaşları: Bölüm III - Sith'in İntikamı",
+   "aliases": [
+    "Star Wars: Episode III – Revenge of the Sith",
+    "Yıldız Savaşları Bölüm III",
+    "Yıldız Savaşları: Bölüm III - Sith'in Öcü"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q42051",
+   "sl": 86
+  },
+  {
+   "label": "Avengers: Sonsuzluk Savaşı",
+   "aliases": [
+    "Avengers: Infinity War",
+    "Yenilmezler: Sonsuzluk Savaşı"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q23780914",
+   "sl": 86
+  },
+  {
+   "label": "Örümcek Adam",
+   "aliases": [
+    "Spider-Man"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q484442",
+   "sl": 84
+  },
+  {
+   "label": "Iron Man",
+   "aliases": [
+    "Demir Adam"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q192724",
+   "sl": 84
+  },
+  {
+   "label": "Yıldız Savaşları: Bölüm VI - Jedi'ın Dönüşü",
+   "aliases": [
+    "Star Wars: Episode VI – Return of the Jedi",
+    "Return of Jedi",
+    "The Return of the Jedi",
+    "Yıldız Savaşları: Bölüm VI - Jedi'ın"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q181803",
+   "sl": 83
+  },
+  {
+   "label": "Yıldız Savaşları: Bölüm II - Klonların Saldırısı",
+   "aliases": [
+    "Star Wars: Episode II – Attack of the Clones",
+    "Yıldız Savaşları Bölüm İki: Klonların Saldırısı"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q181069",
+   "sl": 82
+  },
+  {
+   "label": "Avengers: Age of Ultron",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q14171368",
+   "sl": 82
+  },
+  {
+   "label": "İlk Yenilmez: Kaptan Amerika",
+   "aliases": [
+    "Captain America: The First Avenger"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q275120",
+   "sl": 79
+  },
+  {
+   "label": "Thor",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q217020",
+   "sl": 78
+  },
+  {
+   "label": "Black Panther",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q23780734",
+   "sl": 77
+  },
+  {
+   "label": "Star Wars: Güç Uyanıyor",
+   "aliases": [
+    "Star Wars: Episode VII – The Force Awakens",
+    "Yıldız Savaşları: Bölüm VII",
+    "Yıldız Savaşları: Güç Uyanıyor"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q6074",
+   "sl": 75
+  },
+  {
+   "label": "Iron Man 2",
+   "aliases": [
+    "Demir Adam 2"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q205028",
+   "sl": 74
+  },
+  {
+   "label": "Doktor Strange",
+   "aliases": [
+    "Doctor Strange"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18406872",
+   "sl": 73
+  },
+  {
+   "label": "Geleceğe Dönüş II",
+   "aliases": [
+    "Back to the Future Part II",
+    "Back to the Future II",
+    "Geleceğe Dönüş 2"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q109331",
+   "sl": 72
+  },
+  {
+   "label": "Otomatik Portakal",
+   "aliases": [
+    "A Clockwork Orange"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q181086",
+   "sl": 72
+  },
+  {
+   "label": "Iron Man 3",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q209538",
+   "sl": 71
+  },
+  {
+   "label": "Kaptan Amerika: Kış Askeri",
+   "aliases": [
+    "Captain America: The Winter Soldier"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q1765358",
+   "sl": 71
+  },
+  {
+   "label": "Thor: Ragnarok",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q22665878",
+   "sl": 71
+  },
+  {
+   "label": "Örümcek-Adam: Evden Uzakta",
+   "aliases": [
+    "Spider-Man: Far From Home"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q27985819",
+   "sl": 70
+  },
+  {
+   "label": "Örümcek Adam 2",
+   "aliases": [
+    "Spider-Man 2"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q190145",
+   "sl": 70
+  },
+  {
+   "label": "Örümcek-Adam: Eve Dönüş Yok",
+   "aliases": [
+    "Spider-Man: No Way Home"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q68934496",
+   "sl": 70
+  },
+  {
+   "label": "Karınca Adam",
+   "aliases": [
+    "Ant-Man"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q5901134",
+   "sl": 69
+  },
+  {
+   "label": "Çelik Adam",
+   "aliases": [
+    "Man of Steel"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q622769",
+   "sl": 69
+  },
+  {
+   "label": "Örümcek Adam 3",
+   "aliases": [
+    "Spider-Man 3",
+    "Spiderman 3"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q182212",
+   "sl": 68
+  },
+  {
+   "label": "Thor: Karanlık Dünya",
+   "aliases": [
+    "Thor: The Dark World"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q1201853",
+   "sl": 68
+  },
+  {
+   "label": "İnanılmaz Örümcek Adam",
+   "aliases": [
+    "The Amazing Spider-Man",
+    "Örümcek Adam 4"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q229808",
+   "sl": 67
+  },
+  {
+   "label": "Galaksinin Koruyucuları 2",
+   "aliases": [
+    "Guardians of the Galaxy Vol. 2"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20001199",
+   "sl": 67
+  },
+  {
+   "label": "Geleceğe Dönüş III",
+   "aliases": [
+    "Back to the Future Part III",
+    "Geleceğe Dönüş 3"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q230552",
+   "sl": 66
+  },
+  {
+   "label": "Matrix Reloaded",
+   "aliases": [
+    "The Matrix Reloaded"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q189600",
+   "sl": 66
+  },
+  {
+   "label": "İnanılmaz Örümcek Adam 2",
+   "aliases": [
+    "The Amazing Spider-Man 2"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q4254026",
+   "sl": 66
+  },
+  {
+   "label": "İntihar Timi: Gerçek Kötüler",
+   "aliases": [
+    "Suicide Squad"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18604504",
+   "sl": 66
+  },
+  {
+   "label": "Terminatör 3: Makinelerin Yükselişi",
+   "aliases": [
+    "Terminator 3: Rise of the Machines"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q29054009",
+   "sl": 66
+  },
+  {
+   "label": "The Lost World: Jurassic Park",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q200873",
+   "sl": 65
+  },
+  {
+   "label": "Matrix Revolutions",
+   "aliases": [
+    "The Matrix Revolutions"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q207536",
+   "sl": 65
+  },
+  {
+   "label": "Ant-Man ve Wasp",
+   "aliases": [
+    "Ant-Man and the Wasp"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q22957393",
+   "sl": 64
+  },
+  {
+   "label": "X-Men",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q106182",
+   "sl": 64
+  },
+  {
+   "label": "The Incredible Hulk",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q466611",
+   "sl": 64
+  },
+  {
+   "label": "Aquaman",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q22998395",
+   "sl": 64
+  },
+  {
+   "label": "Captain Marvel",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q23781129",
+   "sl": 64
+  },
+  {
+   "label": "Yıldız Savaşları: Son Jedi",
+   "aliases": [
+    "Star Wars: Episode VIII – The Last Jedi",
+    "Yıldız Savaşları: Bölüm VIII - Son Jedi"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q18486021",
+   "sl": 62
+  },
+  {
+   "label": "Transformers: Ay'ın Karanlık Yüzü",
+   "aliases": [
+    "Transformers: Dark of the Moon",
+    "Transformers 3"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q232774",
+   "sl": 62
+  },
+  {
+   "label": "Jurassic Park III",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1102220",
+   "sl": 61
+  },
+  {
+   "label": "X2",
+   "aliases": [
+    "X-Men 2: X-Men United",
+    "X2: X-Men United"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q219776",
+   "sl": 61
+  },
+  {
+   "label": "X-Men: Geçmiş Günler Gelecek",
+   "aliases": [
+    "X-Men: Days of Future Past"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q4985891",
+   "sl": 61
+  },
+  {
+   "label": "Logan",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q24053263",
+   "sl": 61
+  },
+  {
+   "label": "Doctor Strange in the Multiverse of Madness",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q64211112",
+   "sl": 61
+  },
+  {
+   "label": "X-Men: Son Direniş",
+   "aliases": [
+    "X-Men: The Last Stand"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q221168",
+   "sl": 60
+  },
+  {
+   "label": "Terminatör 4: Kurtuluş",
+   "aliases": [
+    "Terminator Salvation"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q191543",
+   "sl": 60
+  },
+  {
+   "label": "Kara Dul",
+   "aliases": [
+    "Black Widow"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q23894626",
+   "sl": 60
+  },
+  {
+   "label": "Kirpi Sonic",
+   "aliases": [
+    "Sonic the Hedgehog"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q29906232",
+   "sl": 60
+  },
+  {
+   "label": "Transformers: Yenilenlerin İntikamı",
+   "aliases": [
+    "Transformers: Revenge of the Fallen",
+    "Transformers 2"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q191100",
+   "sl": 59
+  },
+  {
+   "label": "Star Trek Into Darkness",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q171711",
+   "sl": 59
+  },
+  {
+   "label": "Ailem Robotlara Karşı",
+   "aliases": [
+    "The Mitchells vs. The Machines"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q54021143",
+   "sl": 58
+  },
+  {
+   "label": "Fantastik Dörtlü",
+   "aliases": [
+    "Fantastic Four"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q224130",
+   "sl": 58
+  },
+  {
+   "label": "Rogue One",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q19590955",
+   "sl": 58
+  },
+  {
+   "label": "Eternals",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q23894629",
+   "sl": 58
+  },
+  {
+   "label": "Örümcek-Adam: Yepyeni Bir Gün",
+   "aliases": [
+    "Spider-Man: Brand New Day"
+   ],
+   "year": 2026,
+   "approx": false,
+   "src": "Q113244935",
+   "sl": 58
+  },
+  {
+   "label": "Dünya Savaşı Z",
+   "aliases": [
+    "World War Z"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q28196",
+   "sl": 58
+  },
+  {
+   "label": "Ölümcül Deney",
+   "aliases": [
+    "Resident Evil"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q153484",
+   "sl": 57
+  },
+  {
+   "label": "X-Men Başlangıç: Wolverine",
+   "aliases": [
+    "X-Men Origins: Wolverine",
+    "X-Men Ba: Wolverine"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q217552",
+   "sl": 57
+  },
+  {
+   "label": "Son Umut",
+   "aliases": [
+    "Children of Men"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q221090",
+   "sl": 57
+  },
+  {
+   "label": "Terminatör: Genisys",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q15140437",
+   "sl": 57
+  },
+  {
+   "label": "X-Men: Apocalypse",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q17042878",
+   "sl": 57
+  },
+  {
+   "label": "Thor: Love and Thunder",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q65768604",
+   "sl": 57
+  },
+  {
+   "label": "Adalet Birliği",
+   "aliases": [
+    "Justice League",
+    "Adalet Birliği Bölüm 1",
+    "Justice League: Adalet Birliği"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20501835",
+   "sl": 56
+  },
+  {
+   "label": "Yıldız Geçidi",
+   "aliases": [
+    "Stargate"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q105801",
+   "sl": 56
+  },
+  {
+   "label": "X-Men: Birinci Sınıf",
+   "aliases": [
+    "X-Men: First Class",
+    "X-Men Başlangıç: First Class"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q223596",
+   "sl": 56
+  },
+  {
+   "label": "Vanilla Sky",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q110278",
+   "sl": 56
+  },
+  {
+   "label": "Maymunlar Cehennemi: Şafak Vakti",
+   "aliases": [
+    "Dawn of the Planet of the Apes"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q11220194",
+   "sl": 56
+  },
+  {
+   "label": "Galaksinin Koruyucuları 3",
+   "aliases": [
+    "Guardians of the Galaxy Vol. 3"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q29226331",
+   "sl": 56
+  },
+  {
+   "label": "Avatar: Ateş ve Kül",
+   "aliases": [
+    "Avatar: Fire and Ash"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q29580929",
+   "sl": 56
+  },
+  {
+   "label": "Kirpi Sonic 2",
+   "aliases": [
+    "Sonic the Hedgehog 2"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q105970894",
+   "sl": 56
+  },
+  {
+   "label": "Han Solo: Bir Star Wars Hikayesi",
+   "aliases": [
+    "Solo: A Star Wars Story",
+    "Han Solo: Bir Yıldız Savaşları Hikayesi"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q27038847",
+   "sl": 55
+  },
+  {
+   "label": "The Wolverine",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q197491",
+   "sl": 55
+  },
+  {
+   "label": "Transformers: Kayıp Çağ",
+   "aliases": [
+    "Transformers: Age of Extinction"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q6151665",
+   "sl": 55
+  },
+  {
+   "label": "Ölümcül Deney: Kıyamet",
+   "aliases": [
+    "Resident Evil: Apocalypse"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q161400",
+   "sl": 54
+  },
+  {
+   "label": "The Suicide Squad: İntihar Timi",
+   "aliases": [
+    "The Suicide Squad",
+    "İntihar Timi"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q57317060",
+   "sl": 54
+  },
+  {
+   "label": "Yaşayan Ölülerin Gecesi",
+   "aliases": [
+    "Night of the Living Dead"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q623051",
+   "sl": 54
+  },
+  {
+   "label": "Siyah Giyen Adamlar 2",
+   "aliases": [
+    "Men in Black II"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q156597",
+   "sl": 54
+  },
+  {
+   "label": "Superman",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q213053",
+   "sl": 54
+  },
+  {
+   "label": "Uzay Yolu VIII: İlk Temas",
+   "aliases": [
+    "Star Trek: First Contact"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q221236",
+   "sl": 54
+  },
+  {
+   "label": "Demir Dev",
+   "aliases": [
+    "The Iron Giant"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q867283",
+   "sl": 54
+  },
+  {
+   "label": "Açlık Oyunları: Ateşi Yakalamak",
+   "aliases": [
+    "The Hunger Games: Catching Fire"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q574583",
+   "sl": 54
+  },
+  {
+   "label": "Jurassic World: Yıkılmış Krallık",
+   "aliases": [
+    "Jurassic World: Fallen Kingdom"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q21877685",
+   "sl": 54
+  },
+  {
+   "label": "Jurassic World: Hakimiyet",
+   "aliases": [
+    "Jurassic World Dominion"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q55178974",
+   "sl": 54
+  },
+  {
+   "label": "Deadpool & Wolverine",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q102180106",
+   "sl": 54
+  },
+  {
+   "label": "Superman Dönüyor",
+   "aliases": [
+    "Superman Returns",
+    "Süpermen Dönüyor"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q328695",
+   "sl": 53
+  },
+  {
+   "label": "Yaratık 3",
+   "aliases": [
+    "Alien 3"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q108543",
+   "sl": 53
+  },
+  {
+   "label": "Superman (2025)",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q116547790",
+   "sl": 53
+  },
+  {
+   "label": "Brazil",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q25057",
+   "sl": 53
+  },
+  {
+   "label": "Star Trek (1979)",
+   "aliases": [
+    "Star Trek: The Motion Picture"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q107940",
+   "sl": 52
+  },
+  {
+   "label": "Blade II",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q159638",
+   "sl": 52
+  },
+  {
+   "label": "Matrix Resurrections",
+   "aliases": [
+    "The Matrix Resurrections"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q80322391",
+   "sl": 52
+  },
+  {
+   "label": "Ant-Man ve Wasp: Quantumania",
+   "aliases": [
+    "Ant-Man and the Wasp: Quantumania"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q105359456",
+   "sl": 52
+  },
+  {
+   "label": "28 Gün Sonra",
+   "aliases": [
+    "28 Days Later"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q221075",
+   "sl": 51
+  },
+  {
+   "label": "Uzay Yolu II: Han'ın Gazabı",
+   "aliases": [
+    "Star Trek II: The Wrath of Khan"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q465478",
+   "sl": 51
+  },
+  {
+   "label": "Siyah Giyen Adamlar 3",
+   "aliases": [
+    "Men in Black 3"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q327713",
+   "sl": 51
+  },
+  {
+   "label": "Hulk",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q696042",
+   "sl": 51
+  },
+  {
+   "label": "Fantastik Dörtlü (2015)",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q16795448",
+   "sl": 51
+  },
+  {
+   "label": "X-Men: Dark Phoenix",
+   "aliases": [
+    "Dark Phoenix"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q31188935",
+   "sl": 51
+  },
+  {
+   "label": "Terminatör: Kara Kader",
+   "aliases": [
+    "Terminator: Dark Fate"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q39072454",
+   "sl": 51
+  },
+  {
+   "label": "Fantastik Dörtlü: Gümüş Sörfçü'nün Yükselişi",
+   "aliases": [
+    "Fantastic Four: Rise of the Silver Surfer",
+    "Fantastik 4:Gümüş Sörfçünün Yükselişi",
+    "Fantastik Dörtlü: Gümüş Sörfçünün Yükselişi"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q390063",
+   "sl": 50
+  },
+  {
+   "label": "Ölümcül Deney: İnsanlığın Sonu",
+   "aliases": [
+    "Resident Evil: Extinction",
+    "Ölümcül Deney 3: İnsanlığın Sonu"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q156069",
+   "sl": 50
+  },
+  {
+   "label": "Yaratık: Covenant",
+   "aliases": [
+    "Alien: Covenant",
+    "Covenant"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20430699",
+   "sl": 50
+  },
+  {
+   "label": "Blade",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q3429263",
+   "sl": 50
+  },
+  {
+   "label": "Açlık Oyunları: Alaycı Kuş Bölüm 1",
+   "aliases": [
+    "The Hunger Games: Mockingjay – Part 1"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q4142083",
+   "sl": 50
+  },
+  {
+   "label": "Jüpiter Yükseliyor",
+   "aliases": [
+    "Jupiter Ascending"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q12125299",
+   "sl": 50
+  },
+  {
+   "label": "Frankenstein",
+   "aliases": [],
+   "year": 1931,
+   "approx": false,
+   "src": "Q546829",
+   "sl": 50
+  },
+  {
+   "label": "Captain America: New World Order",
+   "aliases": [
+    "Captain America: Brave New World"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q112322116",
+   "sl": 50
+  },
+  {
+   "label": "Cevher",
+   "aliases": [
+    "The Substance"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q113380226",
+   "sl": 50
+  },
+  {
+   "label": "Tron Efsanesi",
+   "aliases": [
+    "Tron: Legacy"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q18954",
+   "sl": 50
+  },
+  {
+   "label": "Bulut Atlası",
+   "aliases": [
+    "Cloud Atlas"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q28936",
+   "sl": 50
+  },
+  {
+   "label": "Yıldız Gemisi Askerleri",
+   "aliases": [
+    "Starship Troopers",
+    "Yıldız Gemisi Savaşçıları"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q478626",
+   "sl": 49
+  },
+  {
+   "label": "Hancock",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q220376",
+   "sl": 49
+  },
+  {
+   "label": "John Carter",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q235347",
+   "sl": 49
+  },
+  {
+   "label": "Yaratık: Diriliş",
+   "aliases": [
+    "Alien Resurrection"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q458314",
+   "sl": 49
+  },
+  {
+   "label": "Uzay Yolu IV: Eve Yolculuk",
+   "aliases": [
+    "Star Trek IV: The Voyage Home"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q471842",
+   "sl": 49
+  },
+  {
+   "label": "Déjà Vu",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q252409",
+   "sl": 49
+  },
+  {
+   "label": "İvan Vasileviç İşini Değiştiriyor",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q777739",
+   "sl": 49
+  },
+  {
+   "label": "Star Trek Beyond",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q15929448",
+   "sl": 49
+  },
+  {
+   "label": "Parçalanmış",
+   "aliases": [
+    "Split"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q21869840",
+   "sl": 49
+  },
+  {
+   "label": "The Flash",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q23562553",
+   "sl": 49
+  },
+  {
+   "label": "Fantastic Four (2025)",
+   "aliases": [
+    "The Fantastic Four: First Steps"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q105105219",
+   "sl": 49
+  },
+  {
+   "label": "Godzilla (1998)",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q24075",
+   "sl": 49
+  },
+  {
+   "label": "Ölümsüz",
+   "aliases": [
+    "Unbreakable"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q650613",
+   "sl": 48
+  },
+  {
+   "label": "Ölümcül Deney: Ölümden Sonra",
+   "aliases": [
+    "Resident Evil: Afterlife",
+    "Ölümcül Deney: Yaşamdan Sonra",
+    "Resident Evil: Yaşamdan Sonra"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q324557",
+   "sl": 48
+  },
+  {
+   "label": "The Abyss",
+   "aliases": [
+    "Abyss",
+    "Işığın Bittiği Yer"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q336517",
+   "sl": 48
+  },
+  {
+   "label": "Uzay Yolu III: Spock'un Peşinde",
+   "aliases": [
+    "Star Trek III: The Search for Spock"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q221305",
+   "sl": 48
+  },
+  {
+   "label": "Superman II",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q267672",
+   "sl": 48
+  },
+  {
+   "label": "Su dünyası",
+   "aliases": [
+    "Waterworld"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q272595",
+   "sl": 48
+  },
+  {
+   "label": "Yeşil Fener",
+   "aliases": [
+    "Green Lantern"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q903885",
+   "sl": 48
+  },
+  {
+   "label": "Bumblebee",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q34220038",
+   "sl": 48
+  },
+  {
+   "label": "The Marvels",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q89474225",
+   "sl": 48
+  },
+  {
+   "label": "Dehşet Kapanı",
+   "aliases": [
+    "The Cabin in the Woods"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q45394",
+   "sl": 48
+  },
+  {
+   "label": "Kirpi Sonic 3",
+   "aliases": [
+    "Sonic the Hedgehog 3"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q115859490",
+   "sl": 48
+  },
+  {
+   "label": "Kehanet",
+   "aliases": [
+    "Knowing"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q244296",
+   "sl": 47
+  },
+  {
+   "label": "Maymunlar Cehennemi: Savaş",
+   "aliases": [
+    "War for the Planet of the Apes",
+    "Maymunlar Cehennemi 3"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q19938437",
+   "sl": 47
+  },
+  {
+   "label": "The Lake House",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q487138",
+   "sl": 47
+  },
+  {
+   "label": "Hayalet Avcıları 2",
+   "aliases": [
+    "Ghostbusters II"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q492214",
+   "sl": 47
+  },
+  {
+   "label": "Uzay Topları",
+   "aliases": [
+    "Spaceballs"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q498442",
+   "sl": 47
+  },
+  {
+   "label": "Çılgın Marslılar",
+   "aliases": [
+    "Mars Attacks!"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q271690",
+   "sl": 47
+  },
+  {
+   "label": "Chappie",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q15209986",
+   "sl": 47
+  },
+  {
+   "label": "Godzilla II: Canavarlar Kralı",
+   "aliases": [
+    "Godzilla: King of the Monsters"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q17501972",
+   "sl": 47
+  },
+  {
+   "label": "Space Jam 2",
+   "aliases": [
+    "Space Jam: A New Legacy"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q56850065",
+   "sl": 47
+  },
+  {
+   "label": "Thunderbolts*",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q112322474",
+   "sl": 47
+  },
+  {
+   "label": "Jurassic World: Yeniden Doğuş",
+   "aliases": [
+    "Jurassic World Rebirth"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q124380480",
+   "sl": 47
+  },
+  {
+   "label": "İşaretler",
+   "aliases": [
+    "Signs"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q22432",
+   "sl": 47
+  },
+  {
+   "label": "Bay Hiçkimse",
+   "aliases": [
+    "Mr. Nobody"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q732022",
+   "sl": 46
+  },
+  {
+   "label": "Kader Ajanları",
+   "aliases": [
+    "The Adjustment Bureau"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q492089",
+   "sl": 46
+  },
+  {
+   "label": "Alien Predator'e Karşı",
+   "aliases": [
+    "Alien vs. Predator"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q155163",
+   "sl": 46
+  },
+  {
+   "label": "Melankoli",
+   "aliases": [
+    "Melancholia"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q165699",
+   "sl": 46
+  },
+  {
+   "label": "Blade: Trinity",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q217008",
+   "sl": 46
+  },
+  {
+   "label": "28 Hafta Sonra",
+   "aliases": [
+    "28 Weeks Later"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q221102",
+   "sl": 46
+  },
+  {
+   "label": "İsyan",
+   "aliases": [
+    "Equilibrium"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q507461",
+   "sl": 46
+  },
+  {
+   "label": "G.I. Joe: Kobra'nın Yükselişi",
+   "aliases": [
+    "G.I. Joe: The Rise of Cobra"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q288645",
+   "sl": 46
+  },
+  {
+   "label": "Uzay Yolu X: Nemesis",
+   "aliases": [
+    "Star Trek: Nemesis"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q388319",
+   "sl": 46
+  },
+  {
+   "label": "Açlık Oyunları: Alaycı Kuş Bölüm 2",
+   "aliases": [
+    "The Hunger Games: Mockingjay – Part 2"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q10307713",
+   "sl": 46
+  },
+  {
+   "label": "Uzay Yolu VI: Keşfedilmemiş Ülke",
+   "aliases": [
+    "Star Trek VI: The Undiscovered Country"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q579757",
+   "sl": 46
+  },
+  {
+   "label": "Black Adam",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q28657013",
+   "sl": 46
+  },
+  {
+   "label": "Sessiz Bir Yer",
+   "aliases": [
+    "A Quiet Place"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q39070473",
+   "sl": 46
+  },
+  {
+   "label": "Godzilla vs. Kong",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q56307503",
+   "sl": 46
+  },
+  {
+   "label": "Derin Darbe",
+   "aliases": [
+    "Deep Impact"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q49498",
+   "sl": 46
+  },
+  {
+   "label": "Zathura",
+   "aliases": [
+    "Zathura: A Space Adventure"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q148326",
+   "sl": 45
+  },
+  {
+   "label": "Uzay Yolu V: Son Sınır",
+   "aliases": [
+    "Star Trek V: The Final Frontier"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q241218",
+   "sl": 45
+  },
+  {
+   "label": "Dünya: Yeni Bir Başlangıç",
+   "aliases": [
+    "After Earth"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q1254088",
+   "sl": 45
+  },
+  {
+   "label": "Tomorrowland",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q7820305",
+   "sl": 45
+  },
+  {
+   "label": "Ratchet & Clank",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q12127045",
+   "sl": 45
+  },
+  {
+   "label": "Av 2",
+   "aliases": [
+    "Predator 2"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q720357",
+   "sl": 45
+  },
+  {
+   "label": "Yeni Mutantlar",
+   "aliases": [
+    "The New Mutants"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q28912376",
+   "sl": 45
+  },
+  {
+   "label": "Yildizlara Dogru",
+   "aliases": [
+    "Ad Astra"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q38774788",
+   "sl": 45
+  },
+  {
+   "label": "Morbius: Yaşayan Vampir",
+   "aliases": [
+    "Morbius"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q55405369",
+   "sl": 45
+  },
+  {
+   "label": "Backrooms",
+   "aliases": [],
+   "year": 2026,
+   "approx": false,
+   "src": "Q125131076",
+   "sl": 45
+  },
+  {
+   "label": "Click",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q496654",
+   "sl": 44
+  },
+  {
+   "label": "The Lobster",
+   "aliases": [
+    "Lobster"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q16996794",
+   "sl": 44
+  },
+  {
+   "label": "Zamanda Yolculuk",
+   "aliases": [
+    "The Time Machine"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q499633",
+   "sl": 44
+  },
+  {
+   "label": "Dünyanın Durduğu Gün",
+   "aliases": [
+    "The Day the Earth Stood Still"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q187154",
+   "sl": 44
+  },
+  {
+   "label": "Superman III",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q528095",
+   "sl": 44
+  },
+  {
+   "label": "Predators",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q380667",
+   "sl": 44
+  },
+  {
+   "label": "Escape from New York",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q403033",
+   "sl": 44
+  },
+  {
+   "label": "Hellboy II: Altın Ordu",
+   "aliases": [
+    "Hellboy II: The Golden Army"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q651196",
+   "sl": 44
+  },
+  {
+   "label": "Uzay Yolu IX: İsyan",
+   "aliases": [
+    "Star Trek: Insurrection"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q673198",
+   "sl": 44
+  },
+  {
+   "label": "Pixels",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17182905",
+   "sl": 44
+  },
+  {
+   "label": "Ghostbusters: Hayalet Avcıları",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20120108",
+   "sl": 44
+  },
+  {
+   "label": "Yok Oluş",
+   "aliases": [
+    "Annihilation"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q25136228",
+   "sl": 44
+  },
+  {
+   "label": "Hayalet Avcıları: Öteki Dünya",
+   "aliases": [
+    "Ghostbusters: Afterlife"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q61883088",
+   "sl": 44
+  },
+  {
+   "label": "Dune: Çöl Gezegeni Bölüm Üç",
+   "aliases": [
+    "Dune: Part Three"
+   ],
+   "year": 2026,
+   "approx": false,
+   "src": "Q124714245",
+   "sl": 44
+  },
+  {
+   "label": "28 Yıl Sonra",
+   "aliases": [
+    "28 Years Later"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q125392328",
+   "sl": 44
+  },
+  {
+   "label": "Gerçek Kahraman",
+   "aliases": [
+    "Free Guy"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q38685497",
+   "sl": 43
+  },
+  {
+   "label": "Pokémon Dedektif Pikachu",
+   "aliases": [
+    "Pokémon: Detective Pikachu",
+    "Dedektif Pikachu"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q47492499",
+   "sl": 43
+  },
+  {
+   "label": "Gerçeğe Çağrı (2012)",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q634810",
+   "sl": 43
+  },
+  {
+   "label": "Battleship",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q474033",
+   "sl": 43
+  },
+  {
+   "label": "Değişen Dünyanın İnsanları",
+   "aliases": [
+    "Fahrenheit 451"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q261546",
+   "sl": 43
+  },
+  {
+   "label": "Super 8",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q379877",
+   "sl": 43
+  },
+  {
+   "label": "İkizler",
+   "aliases": [
+    "Twins"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q785157",
+   "sl": 43
+  },
+  {
+   "label": "RoboCop (2014)",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q864518",
+   "sl": 43
+  },
+  {
+   "label": "Ölüme Karşı Koşan",
+   "aliases": [
+    "The Running Man"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q1058512",
+   "sl": 43
+  },
+  {
+   "label": "About Time",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q4668586",
+   "sl": 43
+  },
+  {
+   "label": "Transcendence",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q10384115",
+   "sl": 43
+  },
+  {
+   "label": "Jumper",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q541079",
+   "sl": 43
+  },
+  {
+   "label": "Öldüren Sis",
+   "aliases": [
+    "The Mist"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q695209",
+   "sl": 43
+  },
+  {
+   "label": "Assassin's Creed",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18816889",
+   "sl": 43
+  },
+  {
+   "label": "Kabuktaki Hayalet",
+   "aliases": [
+    "Ghost in the Shell"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q22575835",
+   "sl": 43
+  },
+  {
+   "label": "Siyah Giyen Adamlar: Global Tehdit",
+   "aliases": [
+    "Men in Black: International"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q55439830",
+   "sl": 43
+  },
+  {
+   "label": "Aquaman ve Kayıp Krallık",
+   "aliases": [
+    "Aquaman and the Lost Kingdom"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q91226161",
+   "sl": 43
+  },
+  {
+   "label": "Uzaylıların 9 Numaralı Planı",
+   "aliases": [
+    "Plan 9 from Outer Space"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "Q257515",
+   "sl": 42
+  },
+  {
+   "label": "Yaşıyorlar",
+   "aliases": [
+    "They Live"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q72909",
+   "sl": 42
+  },
+  {
+   "label": "Ölümcül Deney: İntikam",
+   "aliases": [
+    "Resident Evil: Retribution"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q83542",
+   "sl": 42
+  },
+  {
+   "label": "Çılgın Max 3: Gökkubbenin Ardında",
+   "aliases": [
+    "Mad Max Beyond Thunderdome"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q426663",
+   "sl": 42
+  },
+  {
+   "label": "K-PAX",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q315664",
+   "sl": 42
+  },
+  {
+   "label": "G.I. Joe: Misilleme",
+   "aliases": [
+    "G.I. Joe: Retaliation"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q1146345",
+   "sl": 42
+  },
+  {
+   "label": "Ahmaklar",
+   "aliases": [
+    "Idiocracy"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1347609",
+   "sl": 42
+  },
+  {
+   "label": "Yargıç Dredd",
+   "aliases": [
+    "Judge Dredd"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q645597",
+   "sl": 42
+  },
+  {
+   "label": "Uzay Yolu 7: Yeni Nesil",
+   "aliases": [
+    "Star Trek: Generations"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q723679",
+   "sl": 42
+  },
+  {
+   "label": "The Rocky Horror Picture Show",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q751921",
+   "sl": 42
+  },
+  {
+   "label": "Valerian ve Bin Gezegen İmparatorluğu",
+   "aliases": [
+    "Valerian and The City of A Thousand Planets"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20926273",
+   "sl": 42
+  },
+  {
+   "label": "Bird Box",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q43370937",
+   "sl": 42
+  },
+  {
+   "label": "Mistik Olay",
+   "aliases": [
+    "The Happening"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q681092",
+   "sl": 41
+  },
+  {
+   "label": "Gün Işığı",
+   "aliases": [
+    "Sunshine"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q478212",
+   "sl": 41
+  },
+  {
+   "label": "Denizin Altında 20.000 Fersah",
+   "aliases": [
+    "20,000 Leagues Under the Sea",
+    "Deniz Altında 20.000 Fersah"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "Q64110",
+   "sl": 41
+  },
+  {
+   "label": "Dünyanın Merkezine Yolculuk",
+   "aliases": [
+    "Journey to the Center of the Earth"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q250770",
+   "sl": 41
+  },
+  {
+   "label": "Doom",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q755523",
+   "sl": 41
+  },
+  {
+   "label": "Peggy Sue Got Married",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q903257",
+   "sl": 41
+  },
+  {
+   "label": "Ninja Kaplumbağalar",
+   "aliases": [
+    "Teenage Mutant Ninja Turtles"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q9653404",
+   "sl": 41
+  },
+  {
+   "label": "The League of Extraordinary Gentlemen",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q567577",
+   "sl": 41
+  },
+  {
+   "label": "Serenity",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q691611",
+   "sl": 41
+  },
+  {
+   "label": "Glass",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q30939513",
+   "sl": 41
+  },
+  {
+   "label": "Asteroit Şehir",
+   "aliases": [
+    "Asteroid City"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q108086029",
+   "sl": 41
+  },
+  {
+   "label": "Alien: Romulus",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q115932544",
+   "sl": 41
+  },
+  {
+   "label": "Frankenstein (2025)",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q124393045",
+   "sl": 41
+  },
+  {
+   "label": "Invasion of the Body Snatchers",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q45386",
+   "sl": 41
+  },
+  {
+   "label": "Sihirli Şehir",
+   "aliases": [
+    "City of Ember"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1094125",
+   "sl": 40
+  },
+  {
+   "label": "Katil Otomobil",
+   "aliases": [
+    "Christine"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q753449",
+   "sl": 40
+  },
+  {
+   "label": "Soylent Green",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q426196",
+   "sl": 40
+  },
+  {
+   "label": "Derin Karanlık",
+   "aliases": [
+    "Pitch Black"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q429934",
+   "sl": 40
+  },
+  {
+   "label": "Animatrix",
+   "aliases": [
+    "The Animatrix"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q335340",
+   "sl": 40
+  },
+  {
+   "label": "Kuralsız",
+   "aliases": [
+    "Insurgent"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q16997069",
+   "sl": 40
+  },
+  {
+   "label": "5. Dalga",
+   "aliases": [
+    "The 5th Wave"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q17436508",
+   "sl": 40
+  },
+  {
+   "label": "Uzaydan Gelen Fırtına",
+   "aliases": [
+    "Geostorm"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q18342910",
+   "sl": 40
+  },
+  {
+   "label": "10 Cloverfield Lane",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18703038",
+   "sl": 40
+  },
+  {
+   "label": "Kurtuluş Günü 2",
+   "aliases": [
+    "Independence Day: Resurgence"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q19614711",
+   "sl": 40
+  },
+  {
+   "label": "Hayat",
+   "aliases": [
+    "Life"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q26465665",
+   "sl": 40
+  },
+  {
+   "label": "Rampage: Büyük Yıkım",
+   "aliases": [
+    "Rampage"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q29470162",
+   "sl": 40
+  },
+  {
+   "label": "Lilo & Stiç",
+   "aliases": [
+    "Lilo & Stitch"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q59395971",
+   "sl": 40
+  },
+  {
+   "label": "Banlieue 13",
+   "aliases": [
+    "B13",
+    "Banliyö 13",
+    "Bölge 13"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q70069",
+   "sl": 39
+  },
+  {
+   "label": "Ufuk Faciası",
+   "aliases": [
+    "Event Horizon"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q849162",
+   "sl": 39
+  },
+  {
+   "label": "Evrenin Askerleri",
+   "aliases": [
+    "Universal Soldier",
+    "Universal Soldiers"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q640547",
+   "sl": 39
+  },
+  {
+   "label": "Süper Mario Kardeşler",
+   "aliases": [
+    "Super Mario Bros."
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q535550",
+   "sl": 39
+  },
+  {
+   "label": "Gizemli Adaya Yolculuk",
+   "aliases": [
+    "Journey 2: The Mysterious Island"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q211545",
+   "sl": 39
+  },
+  {
+   "label": "Riddick Günlükleri",
+   "aliases": [
+    "The Chronicles of Riddick"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q471976",
+   "sl": 39
+  },
+  {
+   "label": "Uzay Oyunları",
+   "aliases": [
+    "Ender's Game"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q1758112",
+   "sl": 39
+  },
+  {
+   "label": "Kovboylar ve Uzaylılar",
+   "aliases": [
+    "Cowboys & Aliens"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q725578",
+   "sl": 39
+  },
+  {
+   "label": "Sleeper",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q750003",
+   "sl": 39
+  },
+  {
+   "label": "Teenage Mutant Ninja Turtles (2016)",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q19842746",
+   "sl": 39
+  },
+  {
+   "label": "Predator (2018)",
+   "aliases": [
+    "The Predator"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q25461297",
+   "sl": 39
+  },
+  {
+   "label": "Biz",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q56000996",
+   "sl": 39
+  },
+  {
+   "label": "Moonfall",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q101440388",
+   "sl": 39
+  },
+  {
+   "label": "Yaratıcı",
+   "aliases": [
+    "The Creator"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q110617876",
+   "sl": 39
+  },
+  {
+   "label": "Mickey 17",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q112977213",
+   "sl": 39
+  },
+  {
+   "label": "Bugonia",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q125971387",
+   "sl": 39
+  },
+  {
+   "label": "İfşa Günü",
+   "aliases": [
+    "Disclosure Day"
+   ],
+   "year": 2026,
+   "approx": false,
+   "src": "Q126683577",
+   "sl": 39
+  },
+  {
+   "label": "Barbarella",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q41132",
+   "sl": 39
+  },
+  {
+   "label": "Aliens vs. Predator: Requiem",
+   "aliases": [
+    "Alien vs. Predator: Requiem",
+    "AVPR: Aliens vs Predator - Requiem"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q650076",
+   "sl": 38
+  },
+  {
+   "label": "Ölümcül Deney: Son Bölüm",
+   "aliases": [
+    "Resident Evil: The Final Chapter",
+    "Resident Evil: Son Bölüm",
+    "Resident Evil: Son Bölüm IMAX 3D"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q12049257",
+   "sl": 38
+  },
+  {
+   "label": "Bir Otostopçunun Galaksi Rehberi",
+   "aliases": [
+    "The Hitchhiker's Guide to the Galaxy",
+    "Otostopçunun Galaksi Rehberi"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q836821",
+   "sl": 38
+  },
+  {
+   "label": "Görünmez Adam",
+   "aliases": [
+    "The Invisible Man",
+    "Invisible Man"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q64004122",
+   "sl": 38
+  },
+  {
+   "label": "Ustura Dönüyor",
+   "aliases": [
+    "Machete Kills"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q128187",
+   "sl": 38
+  },
+  {
+   "label": "The Invisible Man (1933)",
+   "aliases": [],
+   "year": 1933,
+   "approx": false,
+   "src": "Q135932",
+   "sl": 38
+  },
+  {
+   "label": "Bin Dokuz Yüz Seksen Dört",
+   "aliases": [
+    "Nineteen Eighty-Four"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q208424",
+   "sl": 38
+  },
+  {
+   "label": "Uzay Kovboyları",
+   "aliases": [
+    "Space Cowboys"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q502189",
+   "sl": 38
+  },
+  {
+   "label": "Yargıç Dredd (2012)",
+   "aliases": [
+    "Dredd"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q276772",
+   "sl": 38
+  },
+  {
+   "label": "Tehlikeli Tür",
+   "aliases": [
+    "Species"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q337747",
+   "sl": 38
+  },
+  {
+   "label": "Dünyanın Durduğu Gün (1951)",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "Q425992",
+   "sl": 38
+  },
+  {
+   "label": "RoboCop 2",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q834021",
+   "sl": 38
+  },
+  {
+   "label": "Frankenstein'ın Gelini",
+   "aliases": [
+    "Bride of Frankenstein"
+   ],
+   "year": 1935,
+   "approx": false,
+   "src": "Q875904",
+   "sl": 38
+  },
+  {
+   "label": "Karanlık Şehir",
+   "aliases": [
+    "Dark City"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1127281",
+   "sl": 38
+  },
+  {
+   "label": "King Kong (1976)",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q1142862",
+   "sl": 38
+  },
+  {
+   "label": "Honey, I Shrunk the Kids",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1426248",
+   "sl": 38
+  },
+  {
+   "label": "Ölülerin Şafağı",
+   "aliases": [
+    "Dawn of the Dead"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q749011",
+   "sl": 38
+  },
+  {
+   "label": "Robot Ron: Bir Sorun Var",
+   "aliases": [
+    "Ron's Gone Wrong"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q106299119",
+   "sl": 38
+  },
+  {
+   "label": "Avcı Kraven",
+   "aliases": [
+    "Kraven the Hunter"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q107390449",
+   "sl": 38
+  },
+  {
+   "label": "Kaynak",
+   "aliases": [
+    "The Fountain"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q842770",
+   "sl": 37
+  },
+  {
+   "label": "Dünyalı",
+   "aliases": [
+    "The Man from Earth",
+    "Jerome Bixby's The Man from Earth"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q93701",
+   "sl": 37
+  },
+  {
+   "label": "Esrarengiz Yolculuk",
+   "aliases": [
+    "Fantastic Voyage",
+    "Fantastik Yolculuk"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q1219171",
+   "sl": 37
+  },
+  {
+   "label": "Uyumsuz Serisi: Yandaş Bölüm 1",
+   "aliases": [
+    "The Divergent Series: Allegiant",
+    "Yandaş"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q19648591",
+   "sl": 37
+  },
+  {
+   "label": "Ufaklık",
+   "aliases": [
+    "Junior"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q129265",
+   "sl": 37
+  },
+  {
+   "label": "Robot Adam",
+   "aliases": [
+    "Bicentennial Man"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q170250",
+   "sl": 37
+  },
+  {
+   "label": "Evolution",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q500460",
+   "sl": 37
+  },
+  {
+   "label": "Galaxy Quest",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q502067",
+   "sl": 37
+  },
+  {
+   "label": "Gremlinler 2",
+   "aliases": [
+    "Gremlins 2: The New Batch"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q505712",
+   "sl": 37
+  },
+  {
+   "label": "Battlefield Earth",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q811023",
+   "sl": 37
+  },
+  {
+   "label": "Battle: Los Angeles",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q868177",
+   "sl": 37
+  },
+  {
+   "label": "Pi",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q937762",
+   "sl": 37
+  },
+  {
+   "label": "Superman IV: The Quest for Peace",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q1123006",
+   "sl": 37
+  },
+  {
+   "label": "Alphaville",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q542688",
+   "sl": 37
+  },
+  {
+   "label": "The Host",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q552775",
+   "sl": 37
+  },
+  {
+   "label": "İstila",
+   "aliases": [
+    "The Invasion"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q652592",
+   "sl": 37
+  },
+  {
+   "label": "Küre",
+   "aliases": [
+    "Sphere"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q744500",
+   "sl": 37
+  },
+  {
+   "label": "Hellboy",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q30895665",
+   "sl": 37
+  },
+  {
+   "label": "Teenage Mutant Ninja Turtles (1990)",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q58439",
+   "sl": 37
+  },
+  {
+   "label": "Mission to Mars",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q128582",
+   "sl": 36
+  },
+  {
+   "label": "Timecop",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q240849",
+   "sl": 36
+  },
+  {
+   "label": "Batı Dünyası",
+   "aliases": [
+    "Westworld"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q503343",
+   "sl": 36
+  },
+  {
+   "label": "Riddick",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q1960913",
+   "sl": 36
+  },
+  {
+   "label": "Tuhaf günler",
+   "aliases": [
+    "Strange Days"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q550529",
+   "sl": 36
+  },
+  {
+   "label": "Mavi Korku",
+   "aliases": [
+    "Deep Blue Sea"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q599095",
+   "sl": 36
+  }
+ ]
+}

@@ -147,6 +147,46 @@
     "reason": "share_drop.json: topic is not this answer, unranked"
    }
   ],
+  "sebze_01": [
+   {
+    "answer": "Biber",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Patlıcan",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Kabak",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Roka",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Yeşil fasulye",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Mantar",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   }
+  ],
+  "hayvan_01": [
+   {
+    "answer": "Kelebek",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Deve",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "At",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   }
+  ],
   "turk_markasi_01": [
    {
     "answer": "Paşabahçe",
