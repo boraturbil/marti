@@ -8,7 +8,8 @@ struct CapacitorApp: App {
     var body: some Scene {
         WindowGroup {
             CapacitorView()
-                .ignoresSafeArea()
+                // Yalnız çentik/alt çubuk payı yok sayılır; klavye açılınca SwiftUI görünümü küçültür (cevap kutusu klavyenin üstünde kalır).
+                .ignoresSafeArea(.container)
                 .onOpenURL { url in
                     SceneDelegateProxy.shared.handle(openURL: url)
                 }

@@ -10,6 +10,6 @@
   "plugins": {
     "SystemBars": { "insetsHandling": "css", "initialViewportFitValueHint": "cover", "style": "DARK" },
     "SplashScreen": { "launchAutoHide": false, "launchShowDuration": 8000, "backgroundColor": "#3a2140", "showSpinner": false },
-    "Keyboard": { "resize": "native" }
+    "Keyboard": { "resize": "none" }
   }
 }

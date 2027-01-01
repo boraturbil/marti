@@ -12,10 +12,13 @@ kok.classList.add('yayin', yerel ? 'yerel' : 'tarayici', 'p-' + Capacitor.getPla
 
 // Klavye açılınca görünen alan küçülür: soru ekranı o yüksekliğe sığar.
 const vv = window.visualViewport;
+let klavyeBoyu = 0, tam = window.innerHeight; // yalnız iOS uygulaması: pencere küçülmezse yedek hesap
 function boyut() {
   if (!vv || vv.scale > 1.05) return;
-  const acik = window.innerHeight - vv.height > 120 || vv.height < Math.min(460, screen.height * 0.62);
-  kok.style.setProperty('--gorunen', Math.round(vv.height) + 'px');
+  if (!klavyeBoyu) tam = window.innerHeight;
+  const boy = klavyeBoyu ? Math.min(vv.height, tam - klavyeBoyu) : vv.height;
+  const acik = window.innerHeight - boy > 120 || boy < Math.min(460, screen.height * 0.62);
+  kok.style.setProperty('--gorunen', Math.round(boy) + 'px');
   kok.classList.toggle('klavye', acik && document.activeElement?.tagName === 'INPUT');
   if (acik && window.scrollY && document.body.dataset.phase !== 'menu') window.scrollTo(0, 0);
 }
@@ -45,7 +48,11 @@ if (yerel) {
     if (document.body.dataset.phase === 'menu' && !pencere) { App.minimizeApp(); return; }
     (document.activeElement || document.body).dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', code: 'Escape', bubbles: true, cancelable: true }));
   });
-  if (Capacitor.getPlatform() === 'ios') Keyboard.setAccessoryBarVisible({ isVisible: false }).catch(() => {});
+  if (Capacitor.getPlatform() === 'ios') {
+    Keyboard.setAccessoryBarVisible({ isVisible: false }).catch(() => {});
+    Keyboard.addListener('keyboardWillShow', (e) => { if (!klavyeBoyu) tam = Math.max(tam, window.innerHeight); klavyeBoyu = e.keyboardHeight || 0; setTimeout(boyut, 350); });
+    Keyboard.addListener('keyboardDidHide', () => { klavyeBoyu = 0; setTimeout(boyut, 60); });
+  }
   const kapat = () => SplashScreen.hide({ fadeOutDuration: 250 }).catch(() => {});
   if (document.readyState === 'complete') setTimeout(kapat, 150); else window.addEventListener('load', () => setTimeout(kapat, 150));
 } else if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {

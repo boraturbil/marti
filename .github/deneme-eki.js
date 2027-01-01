@@ -8,7 +8,8 @@
     PUSULLA.actions.startDaily();
     await kadar(function () { return document.body.dataset.phase === 'question' && girdi(); });
     PUSULLA.game.stopTimer(); girdi().focus();
-    await bekle(45000);                       // soru + klavye görüntüsü; Android'de bu arada geri tuşu denenir
+    await bekle(document.documentElement.classList.contains('p-ios') ? 150000 : 45000);                       // soru + klavye görüntüsü; Android'de bu arada geri tuşu denenir
+    document.activeElement.blur(); await bekle(1500);
     PUSULLA.ui.parts.story.open({ score: 1210, max: 2400, dayNumber: 32, streak: 1, legs: [], shareText: 'PUSULLA #32' });
     var d; await kadar(function () { d = [].slice.call(document.querySelectorAll('.story-acts button')).find(function (b) { return /PAYLAŞ/.test(b.textContent); }); return d; });
     await bekle(6000); d.click();
