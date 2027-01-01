@@ -4,6 +4,7 @@
 - Shares: wrong Trends topics are listed in `tools/harvest/share_drop.json`. Measure with `TRENDS_PAUSE=9000 node tools/harvest/92_trends_v2.js --only <id>`, then 97, then `96 --apply --only`, then `gen_pool_registry.js`; add yaygin/nadir (and cross modes) to MODE_FIT only when the share is applied. check.js "gecerli eksen yok" = still waiting for Trends; such questions are not shown.
 - Leaderboard: `sunucu/` (server, test, install guide) + `v3/ui/leader.js`. OFF in release packages until the server runs; then set `siralama: true` in `yayin/ayar.json` and keep `magaza/BEYANLAR.md` in step.
 - Drafts without years wait in `v3/rev/new200/bekleyen/`.
+- Engine fix: in EN ESKİ/EN YENİ one extreme year (776 BC) used to push every other answer to score 0, so fame decided the order (7 questions). `engine.js` evalRow no longer clamps in time-only modes; `tier_full_test` fails on reversed order.
 
 ## UPDATE 2027-01-01 (branch `claude/magaza-yayin`; read second) — store and web release package
 - Goal (user): ship to Play Store, App Store and browser. Steps for a human: `magaza/GONDERIM_REHBERI.md`; form answers `magaza/BEYANLAR.md`; rights questions `magaza/HAK_KONTROLU.md`; texts `magaza/metin/`.
