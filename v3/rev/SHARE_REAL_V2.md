@@ -15,9 +15,9 @@ User decision: no AI-estimated answer shares anywhere. Shares come from Google T
 
 ## Coverage
 
-- Questions: T2 (Trends) 80, A 5, B 1, no share 83.
-- Answers with signal in T2 lists: tr 0, topic(TR) 1584, en-TR 0, en-world 0, topic-world 415.
-- No share: sinan_yapisi_01, ist_muze_01, ankara_ilce_01, turk_universitesi_01, antik_kent_tr_01, milli_park_tr_01, avrupa_kulubu_01, nba_takimi_01, f1_pilotu_01, spor_ekipmani_01, bilim_insani_01, insan_organi_01, degerli_tas_01, takimyildiz_01, turk_kebabi_01, peynir_cesidi_01, baharat_01, icecek_01, muzik_turu_01, turk_muzik_grubu_01, klasik_besteci_01, deniz_okyanus_01, dag_01, ada_01, antik_uygarlik_01, savas_antlasma_01, dunya_harikasi_01, dosya_uzantisi_01, bilgisayar_donanimi_01, tr_gazete_01, tr_tv_kanali_01, tr_banka_01, cikolata_markasi_01, spor_markasi_01, uygulama_01, web_sitesi_01, teknoloji_sirketi_01, bilgisayar_markasi_01, yazilim_01, elektronik_markasi_01, fast_food_01, moda_markasi_01, gazli_icecek_01, motosiklet_markasi_01, saat_markasi_01, kozmetik_markasi_01, oyuncak_markasi_01, disney_filmi_01, marvel_filmi_01, oscar_filmi_01, anime_01, yabanci_dizi_01, super_kahraman_01, kutu_oyunu_01, dunya_muzesi_01, eurovision_tr_01, tablo_01, dunya_romani_01, tr_romani_01, tr_havalimani_01, dinozor_01, vitamin_01, tr_oyuncu_01, tr_halk_oyunu_01, abd_baskani_01, filozof_01, ressam_01, kasif_01, muharebe_01, yunan_tanri_01, nobel_edebiyat_01, dunya_yazari_01, firavun_01, tr_futbolcu_01, tr_olimpiyat_01, futbolcu_01, tenisci_01, nba_oyuncusu_01, ballon_dor_01, f1_takimi_01, sl_sampiyon_01, stadyum_01, satranc_sampiyon_01.
+- Questions: T2 (Trends) 76, A 5, B 1, no share 97.
+- Answers with signal in T2 lists: tr 0, topic(TR) 1513, en-TR 0, en-world 0, topic-world 415.
+- No share: sinan_yapisi_01, ist_muze_01, ankara_ilce_01, turk_universitesi_01, antik_kent_tr_01, milli_park_tr_01, avrupa_kulubu_01, nba_takimi_01, f1_pilotu_01, spor_ekipmani_01, bilim_insani_01, insan_organi_01, degerli_tas_01, turk_kebabi_01, peynir_cesidi_01, baharat_01, icecek_01, muzik_turu_01, turk_muzik_grubu_01, klasik_besteci_01, deniz_okyanus_01, dag_01, ada_01, antik_uygarlik_01, savas_antlasma_01, dunya_harikasi_01, dosya_uzantisi_01, bilgisayar_donanimi_01, tr_gazete_01, tr_tv_kanali_01, tr_banka_01, cikolata_markasi_01, spor_markasi_01, uygulama_01, web_sitesi_01, teknoloji_sirketi_01, bilgisayar_markasi_01, yazilim_01, elektronik_markasi_01, fast_food_01, moda_markasi_01, gazli_icecek_01, motosiklet_markasi_01, saat_markasi_01, kozmetik_markasi_01, oyuncak_markasi_01, disney_filmi_01, marvel_filmi_01, oscar_filmi_01, anime_01, yabanci_dizi_01, super_kahraman_01, kutu_oyunu_01, dunya_muzesi_01, eurovision_tr_01, tablo_01, dunya_romani_01, tr_romani_01, tr_havalimani_01, dinozor_01, vitamin_01, tr_oyuncu_01, tr_halk_oyunu_01, filozof_01, ressam_01, kasif_01, muharebe_01, yunan_tanri_01, dunya_yazari_01, tr_futbolcu_01, tr_olimpiyat_01, futbolcu_01, tenisci_01, nba_oyuncusu_01, ballon_dor_01, f1_takimi_01, sl_sampiyon_01, stadyum_01, alisveris_sitesi_01, mesajlasma_01, yemek_uygulamasi_01, kahve_zinciri_01, otel_zinciri_01, polisiye_dizi_01, komedi_dizisi_01, animasyon_filmi_01, korku_filmi_01, biyografi_filmi_01, tv_yarismasi_01, cocuk_kitabi_01, oto_modeli_01, yabanci_grup_01, nisanci_oyunu_01, strateji_oyunu_01, spor_oyunu_01, spor_turnuvasi_01, devlet_01.
 
 ## Per question
 
@@ -31,7 +31,7 @@ User decision: no AI-estimated answer shares anywhere. Shares come from Google T
 | corba_01 | A | source | 7/7 | 7/0/0/0 | Paça çorbası 26.59, Mercimek çorbası 22.45, Tarhana çorbası 15.6, Ezogelin çorbası 14.93, Yayla çorbası 8.31 | kaynak_A Areda Survey, 'Türkiye'de En Çok Sevilen Çorba' (question: en sevdiğiniz çorba ç (2022 (article 19 Jan 2022; fieldwork date not stated)).  |
 | kahvaltilik_01 | T2 | tr:topic | 17/25 | 0/17/0/0 | çay 28.67, yumurta 17.78, ekmek 17.15, bal 8.68, zeytin 7.76 | no topic entity (unranked): yeşil zeytin, bal-kaymak, tereyağı, salatalık; 9 flagged answers (see Flagged answers) |
 | tatli_01 | T2 | tr:topic | 20/25 | 0/20/0/0 | Çikolata 44.86, Dondurma 21.31, Baklava 12.94, Sütlaç 5.28, Tiramisu 5.28 | no topic entity (unranked): Bupyeon; 4 flagged answers (see Flagged answers) |
-| meyve_01 | T2 | tr:topic | 23/25 | 0/23/0/0 | Limon 18.5, Elma 12.18, Üzüm 10.3, Muz 8.83, Karpuz 6.73 | 1 flagged answers (see Flagged answers) |
+| meyve_01 | T2 | tr:topic | 31/32 | 0/31/0/0 | Limon 14.98, Elma 9.77, Üzüm 8.4, Muz 7.25, Karpuz 5.43 | 1 flagged answers (see Flagged answers) |
 | sebze_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Patates 21.17, Domates 11.04, Soğan 9.24, Sarımsak 6.58, Nohut 6.25 |  |
 | hayvan_01 | T2 | tr:topic | 24/25 | 0/24/0/0 | Kedi 30.99, Köpek 20.27, Tavuk 18.55, At 12.84, aslan 4.09 |  |
 | meslek_01 | T2 | tr:topic | 15/25 | 0/15/0/0 | öğretmen 46.65, mühendis 23.4, şarkıcı 5.67, Aşçı 4.98, Berber 4.41 | no topic entity (unranked): pratisyen hekimlik, yazar, Elektrikçi, gazeteci, futbolcu, siyasetçi, bilim insanı; 10 flagged answers (see Flagged answers) |
@@ -73,7 +73,6 @@ User decision: no AI-estimated answer shares anywhere. Shares come from Google T
 | bilim_insani_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | insan_organi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | degerli_tas_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
-| takimyildiz_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | turk_kebabi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | peynir_cesidi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | baharat_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
@@ -141,10 +140,6 @@ User decision: no AI-estimated answer shares anywhere. Shares come from Google T
 | dans_01 | T2 | tr:topic | 10/25 | 0/4/0/6 | Tango 29.15, Bale 18.49, Oryantal dans 10.01, Breakdance 8.67, Flamenko 7.76 | 6 flagged answers (see Flagged answers) |
 | yabanci_sarkici_01 | T2 | tr:topic | 25/25 | 0/25/0/0 | Michael Jackson 11.26, Taylor Swift 9.98, Shakira 8.93, Rihanna 8.53, Eminem 8.4 |  |
 | yonetmen_01 | T2 | tr:topic | 20/25 | 0/20/0/0 | Quentin Tarantino 14.4, Charlie Chaplin 13.34, Clint Eastwood 10.18, Stanley Kubrick 9.18, David Lynch 7.59 | 5 flagged answers (see Flagged answers) |
-| abd_eyaleti_01 | T2 | tr:topic | 30/30 | 0/30/0/0 | Kaliforniya 14.1, Teksas 10.56, Florida 9.87, New Jersey 4.96, Alaska 4.13 |  |
-| alman_eyaleti_01 | T2 | tr:topic | 16/16 | 0/16/0/0 | Berlin 55.05, Hamburg 18.85, Bavyera 6.21, Kuzey Ren-Vestfalya 5.16, Baden-Württemberg 2.26 |  |
-| italya_bolgesi_01 | T2 | tr:topic | 20/20 | 0/20/0/0 | Sicilya 25.02, Toskana 16.19, Sardinya 10.97, Puglia 5.76, Lombardiya 4.18 |  |
-| kanada_eyalet_01 | T2 | tr:topic | 13/13 | 0/13/0/0 | Ontario 27.72, Britanya Kolumbiyası 18.63, Alberta 11.2, Québec 8.42, Saskatchewan 4.99 |  |
 | col_01 | T2 | tr:topic | 24/25 | 0/21/0/3 | Arabistan Çölü 22.26, Karakum Çölü 14.27, Sahra 10.45, Gobi Çölü 4.57, Suriye Çölü 4.21 | 4 flagged answers (see Flagged answers) |
 | yanardag_01 | T2 | tr:topic | 25/25 | 0/24/0/1 | Ağrı Dağı 29.04, Santorini 28.74, Etna Yanardağı 8.02, Fuji Dağı 4.81, Olympus Mons 3.43 | 1 flagged answers (see Flagged answers) |
 | gol_01 | T2 | tr:topic | 25/25 | 0/23/0/2 | Van Gölü 28.35, Hazar Denizi 9.45, Como Gölü 7.56, Titikaka Gölü 7.37, Lut Gölü 6.81 | 3 flagged answers (see Flagged answers) |
@@ -172,15 +167,12 @@ User decision: no AI-estimated answer shares anywhere. Shares come from Google T
 | tr_sarkici_01 | T2 | tr:topic | 25/25 | 0/24/0/1 | İbrahim Tatlıses 10.79, Ferdi Tayfur 10.11, Sezen Aksu 9.73, Ahmet Kaya 9.57, Tarkan 8.57 | 1 flagged answers (see Flagged answers) |
 | tr_oyuncu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | tr_halk_oyunu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
-| abd_baskani_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | filozof_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | ressam_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | kasif_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | muharebe_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | yunan_tanri_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
-| nobel_edebiyat_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | dunya_yazari_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
-| firavun_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | tr_futbolcu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | tr_olimpiyat_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | futbolcu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
@@ -191,7 +183,25 @@ User decision: no AI-estimated answer shares anywhere. Shares come from Google T
 | sl_sampiyon_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 | dk_ev_sahibi_01 | T2 | tr:topic | 19/19 | 0/19/0/0 | Amerika Birleşik Devletleri 16.76, Almanya 14.46, Japonya 10.52, Rusya 9.14, Fransa 9.03 |  |
 | stadyum_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
-| satranc_sampiyon_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| alisveris_sitesi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| mesajlasma_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| yemek_uygulamasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| kahve_zinciri_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| otel_zinciri_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| polisiye_dizi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| komedi_dizisi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| animasyon_filmi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| korku_filmi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| biyografi_filmi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| tv_yarismasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| cocuk_kitabi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| oto_modeli_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| yabanci_grup_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| nisanci_oyunu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| strateji_oyunu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| spor_oyunu_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| spor_turnuvasi_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
+| devlet_01 | NONE | - | 0/0 | 0/0/0/0 | - | not fetched (trends_v2 missing) |
 
 ## Flagged answers (ambiguity detector)
 
