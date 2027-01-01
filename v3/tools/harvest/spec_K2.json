@@ -1,0 +1,91 @@
+[
+  {
+    "id": "nisanci_oyunu",
+    "wd": "{ ?i wdt:P31 wd:Q7058673 } UNION { ?i wdt:P31 wd:Q7889 } . ?i wdt:P136 ?g . VALUES ?g { wd:Q185029 wd:Q380266 wd:Q1044478 wd:Q2249370 wd:Q39081450 }",
+    "cats": ["Birinci şahıs nişancı oyunları", "Üçüncü şahıs nişancı oyunları"],
+    "depth": 0,
+    "yearProps": ["P577", "P571"],
+    "yearKind": "ilk-yayin",
+    "minSl": 15,
+    "max": 350,
+    "latin": true
+  },
+  {
+    "id": "strateji_oyunu",
+    "wd": "{ ?i wdt:P31 wd:Q7058673 } UNION { ?i wdt:P31 wd:Q7889 } . ?i wdt:P136 ?g . VALUES ?g { wd:Q472246 wd:Q208189 wd:Q1143269 wd:Q1143400 wd:Q589310 wd:Q1610017 wd:Q1075126 wd:Q1320987 wd:Q856625 }",
+    "cats": ["Strateji video oyunları", "Gerçek zamanlı strateji oyunları", "Simülasyon video oyunları"],
+    "depth": 0,
+    "yearProps": ["P577", "P571"],
+    "yearKind": "ilk-yayin",
+    "minSl": 15,
+    "max": 350,
+    "latin": true
+  },
+  {
+    "id": "spor_oyunu",
+    "wd": "{ ?i wdt:P31 wd:Q7058673 } UNION { ?i wdt:P31 wd:Q7889 } . ?i wdt:P136 ?g . VALUES ?g { wd:Q868217 wd:Q860750 wd:Q2754984 }",
+    "cats": ["Spor video oyunları", "Yarış video oyunları"],
+    "depth": 0,
+    "yearProps": ["P577", "P571"],
+    "yearKind": "ilk-yayin",
+    "minSl": 12,
+    "max": 350,
+    "latin": true
+  },
+  {
+    "id": "spor_turnuvasi",
+    "wd": "VALUES ?c { wd:Q15991303 wd:Q623109 wd:Q18608583 } ?i wdt:P31 ?c .",
+    "cats": ["Türkiye'deki futbol ligleri", "Uluslararası futbol turnuvaları", "Tenis Grand Slam turnuvaları"],
+    "depth": 0,
+    "yearProps": ["P571"],
+    "yearKind": "ilk-duzenleme",
+    "minSl": 20,
+    "max": 350,
+    "latin": true
+  },
+  {
+    "id": "imparatorluk",
+    "wd": "VALUES ?c { wd:Q48349 wd:Q3024240 } ?i wdt:P31 ?c .",
+    "cats": ["Eski imparatorluklar", "Tarihî devletler", "Türk devletleri"],
+    "depth": 0,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 30,
+    "max": 350,
+    "latin": true
+  },
+  {
+    "id": "surungen",
+    "cats": ["Sürüngenler", "Yılanlar", "Kertenkeleler", "Kaplumbağalar", "Timsahlar"],
+    "depth": 1,
+    "minSl": 10,
+    "max": 300,
+    "latin": true
+  },
+  {
+    "id": "kedigil",
+    "wd": "?i wdt:P171+ wd:Q25265 ; wdt:P105 wd:Q7432 .",
+    "cats": ["Kedigiller", "Büyük kediler"],
+    "depth": 1,
+    "minSl": 5,
+    "max": 200,
+    "latin": true
+  },
+  {
+    "id": "maymun",
+    "cats": ["Primatlar", "Maymunlar", "İnsansılar", "Lemurlar"],
+    "depth": 1,
+    "minSl": 10,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "efsanevi_yaratik",
+    "wd": "{ ?i wdt:P31 wd:Q2239243 } UNION { ?i wdt:P31 wd:Q24334299 }",
+    "cats": ["Efsanevi yaratıklar", "Mitolojik yaratıklar", "Türk mitolojisindeki yaratıklar"],
+    "depth": 1,
+    "minSl": 10,
+    "max": 300,
+    "latin": true
+  }
+]

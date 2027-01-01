@@ -1,0 +1,1087 @@
+{
+ "pool": "nobel_odullu",
+ "mode": "a",
+ "yearKind": "nobel",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Orhan Pamuk",
+   "aliases": [
+    "Pamuk"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q241248",
+   "sl": 399
+  },
+  {
+   "label": "Aziz Sancar",
+   "aliases": [
+    "Sancar"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q15118973",
+   "sl": 398
+  },
+  {
+   "label": "Albert Einstein",
+   "aliases": [
+    "Einstein"
+   ],
+   "year": 1921,
+   "approx": false,
+   "src": "Q937",
+   "sl": 397
+  },
+  {
+   "label": "Marie Curie",
+   "aliases": [],
+   "year": 1903,
+   "approx": false,
+   "src": "Q7186",
+   "sl": 396
+  },
+  {
+   "label": "Pierre Curie",
+   "aliases": [],
+   "year": 1903,
+   "approx": false,
+   "src": "Q37463",
+   "sl": 395
+  },
+  {
+   "label": "Martin Luther King",
+   "aliases": [
+    "King"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q8027",
+   "sl": 394
+  },
+  {
+   "label": "Nelson Mandela",
+   "aliases": [
+    "Mandela"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q8023",
+   "sl": 393
+  },
+  {
+   "label": "Rahibe Teresa",
+   "aliases": [
+    "Teresa"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q30547",
+   "sl": 392
+  },
+  {
+   "label": "Barack Obama",
+   "aliases": [
+    "Obama"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q17603158",
+   "sl": 391
+  },
+  {
+   "label": "Malala Yusufzay",
+   "aliases": [
+    "Malala",
+    "Yusufzay"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q112861884",
+   "sl": 390
+  },
+  {
+   "label": "Gabriel García Márquez",
+   "aliases": [
+    "Marquez"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q5878",
+   "sl": 389
+  },
+  {
+   "label": "Ernest Hemingway",
+   "aliases": [
+    "Hemingway"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "Q23434",
+   "sl": 388
+  },
+  {
+   "label": "Albert Camus",
+   "aliases": [
+    "Camus"
+   ],
+   "year": 1957,
+   "approx": false,
+   "src": "Q34670",
+   "sl": 387
+  },
+  {
+   "label": "José Saramago",
+   "aliases": [
+    "Saramago"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q37060",
+   "sl": 386
+  },
+  {
+   "label": "John Steinbeck",
+   "aliases": [
+    "Steinbeck"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q39212",
+   "sl": 385
+  },
+  {
+   "label": "Bob Dylan",
+   "aliases": [
+    "Dylan"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q392",
+   "sl": 384
+  },
+  {
+   "label": "Winston Churchill",
+   "aliases": [
+    "Churchill"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q8016",
+   "sl": 383
+  },
+  {
+   "label": "Kazuo Ishiguro",
+   "aliases": [
+    "Ishiguro"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q272855",
+   "sl": 382
+  },
+  {
+   "label": "Mihail Şolohov",
+   "aliases": [
+    "Şolohov"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q42398",
+   "sl": 381
+  },
+  {
+   "label": "Boris Pasternak",
+   "aliases": [
+    "Pasternak"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q41223",
+   "sl": 380
+  },
+  {
+   "label": "Aleksandr Soljenitsin",
+   "aliases": [
+    "Soljenitsin"
+   ],
+   "year": 1970,
+   "approx": false,
+   "src": "Q34474",
+   "sl": 379
+  },
+  {
+   "label": "Hermann Hesse",
+   "aliases": [
+    "Hesse"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q25973",
+   "sl": 378
+  },
+  {
+   "label": "Thomas Mann",
+   "aliases": [
+    "Mann"
+   ],
+   "year": 1929,
+   "approx": false,
+   "src": "Q37030",
+   "sl": 377
+  },
+  {
+   "label": "Pablo Neruda",
+   "aliases": [
+    "Neruda"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q34189",
+   "sl": 376
+  },
+  {
+   "label": "Rabindranath Tagore",
+   "aliases": [
+    "Tagore"
+   ],
+   "year": 1913,
+   "approx": false,
+   "src": "Q7241",
+   "sl": 375
+  },
+  {
+   "label": "Jean-Paul Sartre",
+   "aliases": [
+    "Sartre"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q9364",
+   "sl": 374
+  },
+  {
+   "label": "Samuel Beckett",
+   "aliases": [
+    "Beckett"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q37327",
+   "sl": 373
+  },
+  {
+   "label": "George Bernard Shaw",
+   "aliases": [
+    "Shaw"
+   ],
+   "year": 1925,
+   "approx": false,
+   "src": "Q19185",
+   "sl": 372
+  },
+  {
+   "label": "T. S. Eliot",
+   "aliases": [
+    "Eliot"
+   ],
+   "year": 1948,
+   "approx": false,
+   "src": "Q37767",
+   "sl": 371
+  },
+  {
+   "label": "William Faulkner",
+   "aliases": [
+    "Faulkner"
+   ],
+   "year": 1949,
+   "approx": false,
+   "src": "Q38392",
+   "sl": 370
+  },
+  {
+   "label": "Bertrand Russell",
+   "aliases": [
+    "Russell"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q33760",
+   "sl": 369
+  },
+  {
+   "label": "Toni Morrison",
+   "aliases": [
+    "Morrison"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q72334",
+   "sl": 368
+  },
+  {
+   "label": "Doris Lessing",
+   "aliases": [
+    "Lessing"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q40874",
+   "sl": 367
+  },
+  {
+   "label": "Mario Vargas Llosa",
+   "aliases": [
+    "Llosa"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q39803",
+   "sl": 366
+  },
+  {
+   "label": "Alice Munro",
+   "aliases": [
+    "Munro"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q234819",
+   "sl": 365
+  },
+  {
+   "label": "Annie Ernaux",
+   "aliases": [
+    "Ernaux"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q1153825",
+   "sl": 364
+  },
+  {
+   "label": "Han Kang",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q5646626",
+   "sl": 363
+  },
+  {
+   "label": "Jon Fosse",
+   "aliases": [
+    "Fosse"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q443868",
+   "sl": 362
+  },
+  {
+   "label": "Mo Yan",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q8998",
+   "sl": 361
+  },
+  {
+   "label": "Necip Mahfuz",
+   "aliases": [
+    "Mahfuz"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "m",
+   "sl": 360
+  },
+  {
+   "label": "Günter Grass",
+   "aliases": [
+    "Grass"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q6538",
+   "sl": 359
+  },
+  {
+   "label": "Knut Hamsun",
+   "aliases": [
+    "Hamsun"
+   ],
+   "year": 1920,
+   "approx": false,
+   "src": "Q40826",
+   "sl": 358
+  },
+  {
+   "label": "Selma Lagerlöf",
+   "aliases": [
+    "Lagerlöf"
+   ],
+   "year": 1909,
+   "approx": false,
+   "src": "Q10665407",
+   "sl": 357
+  },
+  {
+   "label": "Rudyard Kipling",
+   "aliases": [
+    "Kipling"
+   ],
+   "year": 1907,
+   "approx": false,
+   "src": "Q34743",
+   "sl": 356
+  },
+  {
+   "label": "Sully Prudhomme",
+   "aliases": [
+    "Prudhomme"
+   ],
+   "year": 1901,
+   "approx": false,
+   "src": "Q42247",
+   "sl": 355
+  },
+  {
+   "label": "Wilhelm Röntgen",
+   "aliases": [
+    "Röntgen"
+   ],
+   "year": 1901,
+   "approx": false,
+   "src": "Q35149",
+   "sl": 354
+  },
+  {
+   "label": "Henry Dunant",
+   "aliases": [
+    "Dunant"
+   ],
+   "year": 1901,
+   "approx": false,
+   "src": "Q12091",
+   "sl": 353
+  },
+  {
+   "label": "Max Planck",
+   "aliases": [
+    "Planck"
+   ],
+   "year": 1918,
+   "approx": false,
+   "src": "Q9021",
+   "sl": 352
+  },
+  {
+   "label": "Niels Bohr",
+   "aliases": [
+    "Bohr"
+   ],
+   "year": 1922,
+   "approx": false,
+   "src": "Q7085",
+   "sl": 351
+  },
+  {
+   "label": "Werner Heisenberg",
+   "aliases": [
+    "Heisenberg"
+   ],
+   "year": 1932,
+   "approx": false,
+   "src": "Q40904",
+   "sl": 350
+  },
+  {
+   "label": "Erwin Schrödinger",
+   "aliases": [
+    "Schrödinger"
+   ],
+   "year": 1933,
+   "approx": false,
+   "src": "Q9130",
+   "sl": 349
+  },
+  {
+   "label": "Paul Dirac",
+   "aliases": [
+    "Dirac"
+   ],
+   "year": 1933,
+   "approx": false,
+   "src": "Q47480",
+   "sl": 348
+  },
+  {
+   "label": "Enrico Fermi",
+   "aliases": [
+    "Fermi"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "Q8753",
+   "sl": 347
+  },
+  {
+   "label": "Richard Feynman",
+   "aliases": [
+    "Feynman"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q39246",
+   "sl": 346
+  },
+  {
+   "label": "Peter Higgs",
+   "aliases": [
+    "Higgs"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q402",
+   "sl": 345
+  },
+  {
+   "label": "Roger Penrose",
+   "aliases": [
+    "Penrose"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q193803",
+   "sl": 344
+  },
+  {
+   "label": "Alexander Fleming",
+   "aliases": [
+    "Fleming"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q37064",
+   "sl": 343
+  },
+  {
+   "label": "Robert Koch",
+   "aliases": [
+    "Koch"
+   ],
+   "year": 1905,
+   "approx": false,
+   "src": "Q83796240",
+   "sl": 342
+  },
+  {
+   "label": "Ivan Pavlov",
+   "aliases": [
+    "Pavlov"
+   ],
+   "year": 1904,
+   "approx": false,
+   "src": "Q42985",
+   "sl": 341
+  },
+  {
+   "label": "James Watson",
+   "aliases": [
+    "Watson"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q83333",
+   "sl": 340
+  },
+  {
+   "label": "Francis Crick",
+   "aliases": [
+    "Crick"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q123280",
+   "sl": 339
+  },
+  {
+   "label": "Ernest Rutherford",
+   "aliases": [
+    "Rutherford"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "Q9123",
+   "sl": 338
+  },
+  {
+   "label": "Linus Pauling",
+   "aliases": [
+    "Pauling"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "Q48983",
+   "sl": 337
+  },
+  {
+   "label": "Fritz Haber",
+   "aliases": [
+    "Haber"
+   ],
+   "year": 1918,
+   "approx": false,
+   "src": "Q57075",
+   "sl": 336
+  },
+  {
+   "label": "Otto Hahn",
+   "aliases": [
+    "Hahn"
+   ],
+   "year": 1944,
+   "approx": false,
+   "src": "Q57065",
+   "sl": 335
+  },
+  {
+   "label": "Guglielmo Marconi",
+   "aliases": [
+    "Marconi"
+   ],
+   "year": 1909,
+   "approx": false,
+   "src": "Q36488",
+   "sl": 334
+  },
+  {
+   "label": "John Nash",
+   "aliases": [
+    "Nash"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q128736",
+   "sl": 333
+  },
+  {
+   "label": "Daron Acemoğlu",
+   "aliases": [
+    "Acemoğlu"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q718581",
+   "sl": 332
+  },
+  {
+   "label": "Muhammed Yunus",
+   "aliases": [
+    "Yunus"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q43969",
+   "sl": 331
+  },
+  {
+   "label": "Yaser Arafat",
+   "aliases": [
+    "Arafat"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q34211",
+   "sl": 330
+  },
+  {
+   "label": "İzak Rabin",
+   "aliases": [
+    "Rabin"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q34060",
+   "sl": 329
+  },
+  {
+   "label": "Şimon Peres",
+   "aliases": [
+    "Peres"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q57410",
+   "sl": 328
+  },
+  {
+   "label": "Enver Sedat",
+   "aliases": [
+    "Sedat"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q42013",
+   "sl": 327
+  },
+  {
+   "label": "Menahem Begin",
+   "aliases": [
+    "Begin"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q130873",
+   "sl": 326
+  },
+  {
+   "label": "Mihail Gorbaçov",
+   "aliases": [
+    "Gorbaçov"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q30487",
+   "sl": 325
+  },
+  {
+   "label": "Dalay Lama",
+   "aliases": [
+    "14. Dalay Lama"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "m",
+   "sl": 324
+  },
+  {
+   "label": "Lech Wałęsa",
+   "aliases": [
+    "Walesa"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q444",
+   "sl": 323
+  },
+  {
+   "label": "Desmond Tutu",
+   "aliases": [
+    "Tutu"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q141775319",
+   "sl": 322
+  },
+  {
+   "label": "Kofi Annan",
+   "aliases": [
+    "Annan"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1254",
+   "sl": 321
+  },
+  {
+   "label": "Jimmy Carter",
+   "aliases": [
+    "Carter"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q23685",
+   "sl": 320
+  },
+  {
+   "label": "Al Gore",
+   "aliases": [
+    "Gore"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q19673",
+   "sl": 319
+  },
+  {
+   "label": "Henry Kissinger",
+   "aliases": [
+    "Kissinger"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q66107",
+   "sl": 318
+  },
+  {
+   "label": "Theodore Roosevelt",
+   "aliases": [
+    "Roosevelt"
+   ],
+   "year": 1906,
+   "approx": false,
+   "src": "Q33866",
+   "sl": 317
+  },
+  {
+   "label": "Woodrow Wilson",
+   "aliases": [
+    "Wilson"
+   ],
+   "year": 1919,
+   "approx": false,
+   "src": "Q134005699",
+   "sl": 316
+  },
+  {
+   "label": "Aung San Suu Kyi",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q36740",
+   "sl": 315
+  },
+  {
+   "label": "Nadia Murad",
+   "aliases": [
+    "Murad"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q22007112",
+   "sl": 314
+  },
+  {
+   "label": "Abiy Ahmed",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q50365049",
+   "sl": 313
+  },
+  {
+   "label": "Nergis Muhammedi",
+   "aliases": [
+    "Muhammedi"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "m",
+   "sl": 312
+  },
+  {
+   "label": "Avrupa Birliği",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q458",
+   "sl": 311
+  },
+  {
+   "label": "Birleşmiş Milletler",
+   "aliases": [
+    "BM"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1065",
+   "sl": 310
+  },
+  {
+   "label": "UNICEF",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q740308",
+   "sl": 309
+  },
+  {
+   "label": "Kızılhaç",
+   "aliases": [
+    "Uluslararası Kızılhaç Komitesi"
+   ],
+   "year": 1917,
+   "approx": false,
+   "src": "Q5987345",
+   "sl": 308
+  },
+  {
+   "label": "Sınır Tanımayan Doktorlar",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q49330",
+   "sl": 307
+  },
+  {
+   "label": "Uluslararası Af Örgütü",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q42970",
+   "sl": 306
+  },
+  {
+   "label": "Dünya Gıda Programı",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q204344",
+   "sl": 305
+  },
+  {
+   "label": "Irène Joliot-Curie",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "Q7504",
+   "sl": 304
+  },
+  {
+   "label": "Katalin Karikó",
+   "aliases": [
+    "Karikó"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q88608397",
+   "sl": 303
+  },
+  {
+   "label": "Jennifer Doudna",
+   "aliases": [
+    "Doudna"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q56068",
+   "sl": 302
+  },
+  {
+   "label": "Emmanuelle Charpentier",
+   "aliases": [
+    "Charpentier"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q17280087",
+   "sl": 301
+  },
+  {
+   "label": "Geoffrey Hinton",
+   "aliases": [
+    "Hinton"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q92894",
+   "sl": 300
+  },
+  {
+   "label": "Demis Hassabis",
+   "aliases": [
+    "Hassabis"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q3022141",
+   "sl": 299
+  },
+  {
+   "label": "Olga Tokarczuk",
+   "aliases": [
+    "Tokarczuk"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q254032",
+   "sl": 298
+  },
+  {
+   "label": "Peter Handke",
+   "aliases": [
+    "Handke"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q44107",
+   "sl": 297
+  },
+  {
+   "label": "Svetlana Aleksiyeviç",
+   "aliases": [
+    "Aleksiyeviç"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "m",
+   "sl": 296
+  },
+  {
+   "label": "László Krasznahorkai",
+   "aliases": [
+    "Krasznahorkai"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q512062",
+   "sl": 295
+  },
+  {
+   "label": "María Corina Machado",
+   "aliases": [
+    "Machado"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q439564",
+   "sl": 294
+  },
+  {
+   "label": "Otto Warburg",
+   "aliases": [
+    "Warburg"
+   ],
+   "year": 1931,
+   "approx": false,
+   "src": "Q76464",
+   "sl": 293
+  },
+  {
+   "label": "Karl Landsteiner",
+   "aliases": [
+    "Landsteiner"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q84405",
+   "sl": 292
+  },
+  {
+   "label": "Milton Friedman",
+   "aliases": [
+    "Friedman"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q47426",
+   "sl": 291
+  },
+  {
+   "label": "Shirin Ebadi",
+   "aliases": [
+    "Şirin Ebadi",
+    "Ebadi"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q131152",
+   "sl": 290
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "pool": "bulut_depolama",
+ "mode": "a",
+ "yearKind": "ilk-yayin",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Google Drive",
+   "aliases": [
+    "Drive",
+    "Google Dokümanlar"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q9340",
+   "sl": 399
+  },
+  {
+   "label": "iCloud",
+   "aliases": [
+    "iCloud Drive",
+    "Apple iCloud"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q283469",
+   "sl": 398
+  },
+  {
+   "label": "Dropbox",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q142539",
+   "sl": 397
+  },
+  {
+   "label": "OneDrive",
+   "aliases": [
+    "SkyDrive",
+    "Microsoft OneDrive"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q864889",
+   "sl": 396
+  },
+  {
+   "label": "WeTransfer",
+   "aliases": [
+    "We Transfer"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q15142862",
+   "sl": 395
+  },
+  {
+   "label": "Yandex Disk",
+   "aliases": [
+    "Yandex 360"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q4537978",
+   "sl": 394
+  },
+  {
+   "label": "MEGA",
+   "aliases": [
+    "Mega.nz"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q2580273",
+   "sl": 393
+  },
+  {
+   "label": "Megaupload",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q483",
+   "sl": 392
+  },
+  {
+   "label": "MediaFire",
+   "aliases": [
+    "Media Fire"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1139037",
+   "sl": 391
+  },
+  {
+   "label": "RapidShare",
+   "aliases": [
+    "Rapid Share"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q208194",
+   "sl": 390
+  },
+  {
+   "label": "lifebox",
+   "aliases": [
+    "Turkcell Depo",
+    "Akıllı Depo"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "m",
+   "sl": 389
+  },
+  {
+   "label": "Hotfile",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 388
+  },
+  {
+   "label": "4shared",
+   "aliases": [
+    "4 shared"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q973569",
+   "sl": 387
+  },
+  {
+   "label": "pCloud",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q25484955",
+   "sl": 385
+  },
+  {
+   "label": "Google Fotoğraflar",
+   "aliases": [
+    "Google Photos"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20007086",
+   "sl": 384
+  },
+  {
+   "label": "Amazon S3",
+   "aliases": [
+    "AWS S3",
+    "Amazon Web Services",
+    "AWS"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2593067",
+   "sl": 382
+  },
+  {
+   "label": "Google Cloud",
+   "aliases": [
+    "Google Cloud Storage",
+    "Google Cloud Platform"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q17054505",
+   "sl": 381
+  },
+  {
+   "label": "Microsoft Azure",
+   "aliases": [
+    "Azure"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q725967",
+   "sl": 380
+  },
+  {
+   "label": "Turbobit",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "DepositFiles",
+   "aliases": [
+    "Deposit Files"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q4037223",
+   "sl": 376
+  },
+  {
+   "label": "Zippyshare",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q111943939",
+   "sl": 375
+  },
+  {
+   "label": "Scribd",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1467888",
+   "sl": 370
+  },
+  {
+   "label": "SlideShare",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1426432",
+   "sl": 369
+  },
+  {
+   "label": "Flickr",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q103204",
+   "sl": 368
+  },
+  {
+   "label": "Imgur",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q355022",
+   "sl": 367
+  },
+  {
+   "label": "ImageShack",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q50911",
+   "sl": 366
+  },
+  {
+   "label": "Photobucket",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q840895",
+   "sl": 365
+  },
+  {
+   "label": "Nextcloud",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q25874683",
+   "sl": 364
+  },
+  {
+   "label": "ownCloud",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q290284",
+   "sl": 363
+  },
+  {
+   "label": "Sync.com",
+   "aliases": [
+    "Sync"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "m",
+   "sl": 362
+  },
+  {
+   "label": "SpiderOak",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1632657",
+   "sl": 361
+  },
+  {
+   "label": "SugarSync",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q641596",
+   "sl": 360
+  },
+  {
+   "label": "Backblaze",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q4839566",
+   "sl": 358
+  },
+  {
+   "label": "Carbonite",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q5038056",
+   "sl": 357
+  },
+  {
+   "label": "CrashPlan",
+   "aliases": [
+    "CrashPlan (Code42)"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q892970",
+   "sl": 356
+  },
+  {
+   "label": "Proton Drive",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q30537036",
+   "sl": 352
+  },
+  {
+   "label": "Baidu Wangpan",
+   "aliases": [
+    "Baidu Cloud",
+    "Baidu Disk"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q17150417",
+   "sl": 349
+  },
+  {
+   "label": "Ubuntu One",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q259821",
+   "sl": 348
+  },
+  {
+   "label": "Wuala",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1274094",
+   "sl": 347
+  },
+  {
+   "label": "Bitcasa",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q4189715",
+   "sl": 346
+  },
+  {
+   "label": "Mozy",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q4044611",
+   "sl": 344
+  },
+  {
+   "label": "YouSendIt",
+   "aliases": [
+    "Hightail"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q8056783",
+   "sl": 334
+  },
+  {
+   "label": "SharePoint",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q18833",
+   "sl": 330
+  },
+  {
+   "label": "Alibaba Cloud",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q17062154",
+   "sl": 327
+  },
+  {
+   "label": "DigitalOcean",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q17052116",
+   "sl": 326
+  },
+  {
+   "label": "Internet Archive",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q461",
+   "sl": 324
+  },
+  {
+   "label": "Pastebin",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q21086059",
+   "sl": 323
+  },
+  {
+   "label": "Firefox Send",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q62394165",
+   "sl": 322
+  }
+ ],
+ "onay": true
+}

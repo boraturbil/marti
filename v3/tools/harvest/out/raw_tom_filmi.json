@@ -1,0 +1,783 @@
+{
+ "pool": "tom_filmi",
+ "mode": "a",
+ "yearKind": "vizyon",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Forrest Gump",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q134773",
+   "sl": 399
+  },
+  {
+   "label": "Yeşil Yol",
+   "aliases": [
+    "The Green Mile"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q208263",
+   "sl": 398
+  },
+  {
+   "label": "Er Ryan'ı Kurtarmak",
+   "aliases": [
+    "Saving Private Ryan"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q165817",
+   "sl": 397
+  },
+  {
+   "label": "Yeni Hayat",
+   "aliases": [
+    "Cast Away"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q213411",
+   "sl": 396
+  },
+  {
+   "label": "Terminal",
+   "aliases": [
+    "The Terminal"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q318766",
+   "sl": 395
+  },
+  {
+   "label": "Da Vinci Şifresi",
+   "aliases": [
+    "The Da Vinci Code"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q160560",
+   "sl": 394
+  },
+  {
+   "label": "Melekler ve Şeytanlar",
+   "aliases": [
+    "Angels & Demons"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q192934",
+   "sl": 393
+  },
+  {
+   "label": "Cehennem",
+   "aliases": [
+    "Inferno"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18192306",
+   "sl": 392
+  },
+  {
+   "label": "Sıkıysa Yakala",
+   "aliases": [
+    "Catch Me If You Can"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q208108",
+   "sl": 391
+  },
+  {
+   "label": "Apollo 13",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q106428",
+   "sl": 390
+  },
+  {
+   "label": "Philadelphia",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q204057",
+   "sl": 389
+  },
+  {
+   "label": "Büyük",
+   "aliases": [
+    "Big"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q858467",
+   "sl": 388
+  },
+  {
+   "label": "Oyuncak Hikâyesi",
+   "aliases": [
+    "Toy Story"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q171048",
+   "sl": 387
+  },
+  {
+   "label": "Kaptan Phillips",
+   "aliases": [
+    "Captain Phillips"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q2937646",
+   "sl": 386
+  },
+  {
+   "label": "Sully",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q21062112",
+   "sl": 385
+  },
+  {
+   "label": "Casuslar Köprüsü",
+   "aliases": [
+    "Bridge of Spies"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18067135",
+   "sl": 384
+  },
+  {
+   "label": "Kutup Ekspresi",
+   "aliases": [
+    "The Polar Express"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q862197",
+   "sl": 383
+  },
+  {
+   "label": "Mesajınız Var",
+   "aliases": [
+    "You've Got Mail"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q284229",
+   "sl": 382
+  },
+  {
+   "label": "Sevginin Bağladıkları",
+   "aliases": [
+    "Sleepless in Seattle"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q107167",
+   "sl": 381
+  },
+  {
+   "label": "Azap Yolu",
+   "aliases": [
+    "Road to Perdition"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q468033",
+   "sl": 380
+  },
+  {
+   "label": "Bulut Atlası",
+   "aliases": [
+    "Cloud Atlas"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q28936",
+   "sl": 379
+  },
+  {
+   "label": "Dünyadan Haberler",
+   "aliases": [
+    "News of the World"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q73537408",
+   "sl": 378
+  },
+  {
+   "label": "Greyhound",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q50404285",
+   "sl": 377
+  },
+  {
+   "label": "Finch",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q55605492",
+   "sl": 376
+  },
+  {
+   "label": "Elvis",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q84362533",
+   "sl": 375
+  },
+  {
+   "label": "Hayata Röveşata Çeken Adam",
+   "aliases": [
+    "A Man Called Otto"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q111608782",
+   "sl": 374
+  },
+  {
+   "label": "The Post",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q30203425",
+   "sl": 373
+  },
+  {
+   "label": "Turner ve Hooch",
+   "aliases": [
+    "Turner & Hooch"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1537568",
+   "sl": 372
+  },
+  {
+   "label": "Splash",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q1127184",
+   "sl": 371
+  },
+  {
+   "label": "Kadınlar Ligi",
+   "aliases": [
+    "A League of Their Own"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1306472",
+   "sl": 370
+  },
+  {
+   "label": "Saving Mr. Banks",
+   "aliases": [
+    "Bay Banks'i Kurtarmak"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3474574",
+   "sl": 369
+  },
+  {
+   "label": "Charlie Wilson'ın Savaşı",
+   "aliases": [
+    "Charlie Wilson's War"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q273568",
+   "sl": 368
+  },
+  {
+   "label": "The Circle",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q21010849",
+   "sl": 367
+  },
+  {
+   "label": "Here",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q112054756",
+   "sl": 366
+  },
+  {
+   "label": "Görevimiz Tehlike",
+   "aliases": [
+    "Mission: Impossible"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1741232",
+   "sl": 365
+  },
+  {
+   "label": "Görevimiz Tehlike 2",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q505790",
+   "sl": 364
+  },
+  {
+   "label": "Görevimiz Tehlike 3",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q288173",
+   "sl": 363
+  },
+  {
+   "label": "Görevimiz Tehlike 4",
+   "aliases": [
+    "Hayalet Protokol",
+    "Ghost Protocol"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q628154",
+   "sl": 362
+  },
+  {
+   "label": "Görevimiz Tehlike 5",
+   "aliases": [
+    "Rogue Nation"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17548046",
+   "sl": 361
+  },
+  {
+   "label": "Görevimiz Tehlike 6",
+   "aliases": [
+    "Yansımalar",
+    "Fallout"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q29261993",
+   "sl": 360
+  },
+  {
+   "label": "Görevimiz Tehlike 7",
+   "aliases": [
+    "Ölümcül Hesaplaşma",
+    "Dead Reckoning"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q61876370",
+   "sl": 359
+  },
+  {
+   "label": "Görevimiz Tehlike 8",
+   "aliases": [
+    "Son Hesaplaşma",
+    "The Final Reckoning"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "m",
+   "sl": 358
+  },
+  {
+   "label": "Top Gun",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q110138",
+   "sl": 357
+  },
+  {
+   "label": "Top Gun: Maverick",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q31202708",
+   "sl": 356
+  },
+  {
+   "label": "Son Samuray",
+   "aliases": [
+    "The Last Samurai"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q207130",
+   "sl": 355
+  },
+  {
+   "label": "Azınlık Raporu",
+   "aliases": [
+    "Minority Report"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q244604",
+   "sl": 354
+  },
+  {
+   "label": "Yağmur Adam",
+   "aliases": [
+    "Rain Man"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q188845",
+   "sl": 353
+  },
+  {
+   "label": "Jerry Maguire",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q329131",
+   "sl": 352
+  },
+  {
+   "label": "Gözleri Tamamen Kapalı",
+   "aliases": [
+    "Eyes Wide Shut"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q209481",
+   "sl": 351
+  },
+  {
+   "label": "Vampirle Görüşme",
+   "aliases": [
+    "Interview with the Vampire"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q318910",
+   "sl": 350
+  },
+  {
+   "label": "Dünyalar Savaşı",
+   "aliases": [
+    "War of the Worlds"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q202028",
+   "sl": 349
+  },
+  {
+   "label": "Vanilla Sky",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q110278",
+   "sl": 348
+  },
+  {
+   "label": "Yarının Sınırında",
+   "aliases": [
+    "Edge of Tomorrow"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q1187607",
+   "sl": 347
+  },
+  {
+   "label": "Oblivion",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q638544",
+   "sl": 346
+  },
+  {
+   "label": "Jack Reacher",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q590252",
+   "sl": 345
+  },
+  {
+   "label": "Jack Reacher: Asla Geri Dönme",
+   "aliases": [
+    "Never Go Back"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q21168538",
+   "sl": 344
+  },
+  {
+   "label": "Mumya",
+   "aliases": [
+    "The Mummy"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q23759268",
+   "sl": 343
+  },
+  {
+   "label": "Collateral",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q110203",
+   "sl": 342
+  },
+  {
+   "label": "Birkaç İyi Adam",
+   "aliases": [
+    "A Few Good Men"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q108946",
+   "sl": 341
+  },
+  {
+   "label": "Şirket",
+   "aliases": [
+    "The Firm"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q821692",
+   "sl": 340
+  },
+  {
+   "label": "Paranın Rengi",
+   "aliases": [
+    "The Color of Money"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q470916",
+   "sl": 339
+  },
+  {
+   "label": "Kokteyl",
+   "aliases": [
+    "Cocktail"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q1105359",
+   "sl": 338
+  },
+  {
+   "label": "Doğum Günü 4 Temmuz",
+   "aliases": [
+    "Born on the Fourth of July"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q471159",
+   "sl": 337
+  },
+  {
+   "label": "Magnolia",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q588420",
+   "sl": 336
+  },
+  {
+   "label": "Operasyon Valkyrie",
+   "aliases": [
+    "Valkyrie"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q159054",
+   "sl": 335
+  },
+  {
+   "label": "Gece ve Gündüz",
+   "aliases": [
+    "Knight and Day"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q679918",
+   "sl": 334
+  },
+  {
+   "label": "Barry Seal: Kaçakçı",
+   "aliases": [
+    "American Made"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q18811617",
+   "sl": 333
+  },
+  {
+   "label": "Riskli İş",
+   "aliases": [
+    "Risky Business"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q1325589",
+   "sl": 332
+  },
+  {
+   "label": "Yıldırım Günler",
+   "aliases": [
+    "Days of Thunder"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q603696",
+   "sl": 331
+  },
+  {
+   "label": "Far and Away",
+   "aliases": [
+    "Uzak Ufuklar"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q839341",
+   "sl": 330
+  },
+  {
+   "label": "Tropic Thunder",
+   "aliases": [
+    "Tropik Fırtına"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q380981",
+   "sl": 329
+  },
+  {
+   "label": "Rock of Ages",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q651060",
+   "sl": 328
+  },
+  {
+   "label": "Legend",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q509913",
+   "sl": 327
+  },
+  {
+   "label": "Lions for Lambs",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q367163",
+   "sl": 326
+  },
+  {
+   "label": "Oyuncak Hikâyesi 2",
+   "aliases": [
+    "Toy Story 2"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q187266",
+   "sl": 325
+  },
+  {
+   "label": "Oyuncak Hikâyesi 3",
+   "aliases": [
+    "Toy Story 3"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q187278",
+   "sl": 324
+  },
+  {
+   "label": "Oyuncak Hikâyesi 4",
+   "aliases": [
+    "Toy Story 4"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q18517638",
+   "sl": 323
+  },
+  {
+   "label": "Extremely Loud & Incredibly Close",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q918769",
+   "sl": 322
+  },
+  {
+   "label": "Larry Crowne",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q382864",
+   "sl": 321
+  },
+  {
+   "label": "Joe Versus the Volcano",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1740645",
+   "sl": 319
+  },
+  {
+   "label": "Bachelor Party",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q798133",
+   "sl": 318
+  },
+  {
+   "label": "The Burbs",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1740544",
+   "sl": 317
+  },
+  {
+   "label": "The Outsiders",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q1055332",
+   "sl": 316
+  }
+ ]
+}

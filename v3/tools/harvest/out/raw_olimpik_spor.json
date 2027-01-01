@@ -1,0 +1,593 @@
+{
+ "pool": "olimpik_spor",
+ "mode": "a",
+ "yearKind": "olimpiyat-ilk",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Futbol",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 399
+  },
+  {
+   "label": "Basketbol",
+   "aliases": [],
+   "year": 1936,
+   "approx": false,
+   "src": "m",
+   "sl": 398
+  },
+  {
+   "label": "Voleybol",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "m",
+   "sl": 397
+  },
+  {
+   "label": "Plaj Voleybolu",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Hentbol",
+   "aliases": [],
+   "year": 1936,
+   "approx": false,
+   "src": "m",
+   "sl": 395
+  },
+  {
+   "label": "Tenis",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 394
+  },
+  {
+   "label": "Masa Tenisi",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "m",
+   "sl": 393
+  },
+  {
+   "label": "Badminton",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "m",
+   "sl": 392
+  },
+  {
+   "label": "Güreş",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 391
+  },
+  {
+   "label": "Halter",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 390
+  },
+  {
+   "label": "Boks",
+   "aliases": [],
+   "year": 1904,
+   "approx": false,
+   "src": "m",
+   "sl": 389
+  },
+  {
+   "label": "Judo",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "m",
+   "sl": 388
+  },
+  {
+   "label": "Tekvando",
+   "aliases": [
+    "Taekwondo"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "m",
+   "sl": 387
+  },
+  {
+   "label": "Karate",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q93740571",
+   "sl": 386
+  },
+  {
+   "label": "Yüzme",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 385
+  },
+  {
+   "label": "Su Topu",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Atlama",
+   "aliases": [
+    "Kule Atlama"
+   ],
+   "year": 1904,
+   "approx": false,
+   "src": "m",
+   "sl": 383
+  },
+  {
+   "label": "Senkronize Yüzme",
+   "aliases": [
+    "Artistik Yüzme"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "Kürek",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 381
+  },
+  {
+   "label": "Yelken",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 380
+  },
+  {
+   "label": "Kano",
+   "aliases": [],
+   "year": 1936,
+   "approx": false,
+   "src": "m",
+   "sl": 379
+  },
+  {
+   "label": "Atletizm",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Jimnastik",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 377
+  },
+  {
+   "label": "Ritmik Jimnastik",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "m",
+   "sl": 376
+  },
+  {
+   "label": "Trambolin",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "m",
+   "sl": 375
+  },
+  {
+   "label": "Bisiklet",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "BMX",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "Dağ Bisikleti",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "Triatlon",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "Modern Pentatlon",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "Atıcılık",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "Okçuluk",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 368
+  },
+  {
+   "label": "Eskrim",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 367
+  },
+  {
+   "label": "Binicilik",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Golf",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Ragbi",
+   "aliases": [
+    "Rugby"
+   ],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "Kriket",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 363
+  },
+  {
+   "label": "Beyzbol",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "m",
+   "sl": 362
+  },
+  {
+   "label": "Softbol",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "Çim Hokeyi",
+   "aliases": [],
+   "year": 1908,
+   "approx": false,
+   "src": "m",
+   "sl": 360
+  },
+  {
+   "label": "Kaykay",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "m",
+   "sl": 359
+  },
+  {
+   "label": "Sörf",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "m",
+   "sl": 358
+  },
+  {
+   "label": "Spor Tırmanışı",
+   "aliases": [
+    "Tırmanış"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "m",
+   "sl": 357
+  },
+  {
+   "label": "Breaking",
+   "aliases": [
+    "Breakdans"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "m",
+   "sl": 356
+  },
+  {
+   "label": "Kayak",
+   "aliases": [
+    "Alp Disiplini"
+   ],
+   "year": 1936,
+   "approx": false,
+   "src": "Q6380403",
+   "sl": 355
+  },
+  {
+   "label": "Kayaklı Koşu",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "m",
+   "sl": 354
+  },
+  {
+   "label": "Kayakla Atlama",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "m",
+   "sl": 353
+  },
+  {
+   "label": "Snowboard",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "Buz Pateni",
+   "aliases": [
+    "Artistik Patinaj"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Sürat Pateni",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "Kısa Kulvar Sürat Pateni",
+   "aliases": [
+    "Short Track"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "m",
+   "sl": 349
+  },
+  {
+   "label": "Buz Hokeyi",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "m",
+   "sl": 348
+  },
+  {
+   "label": "Curling",
+   "aliases": [
+    "Körling"
+   ],
+   "year": 1924,
+   "approx": false,
+   "src": "m",
+   "sl": 347
+  },
+  {
+   "label": "Kızak",
+   "aliases": [
+    "Luge"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "m",
+   "sl": 346
+  },
+  {
+   "label": "Bobsled",
+   "aliases": [
+    "Bobsley"
+   ],
+   "year": 1924,
+   "approx": false,
+   "src": "m",
+   "sl": 345
+  },
+  {
+   "label": "Skeleton",
+   "aliases": [],
+   "year": 1928,
+   "approx": false,
+   "src": "m",
+   "sl": 344
+  },
+  {
+   "label": "Biatlon",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "m",
+   "sl": 343
+  },
+  {
+   "label": "Serbest Stil Kayak",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "m",
+   "sl": 342
+  },
+  {
+   "label": "Kuzey Kombine",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Dağ Kayağı",
+   "aliases": [
+    "Ski Mountaineering"
+   ],
+   "year": 2026,
+   "approx": false,
+   "src": "m",
+   "sl": 340
+  },
+  {
+   "label": "Polo",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 339
+  },
+  {
+   "label": "Kroket",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 338
+  },
+  {
+   "label": "Halat Çekme",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 337
+  },
+  {
+   "label": "Lakros",
+   "aliases": [
+    "Lacrosse"
+   ],
+   "year": 1904,
+   "approx": false,
+   "src": "m",
+   "sl": 336
+  },
+  {
+   "label": "Pelota",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 335
+  },
+  {
+   "label": "Rüzgâr Sörfü",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "m",
+   "sl": 334
+  },
+  {
+   "label": "Kitesurf",
+   "aliases": [
+    "Uçurtma Sörfü"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "m",
+   "sl": 333
+  },
+  {
+   "label": "3x3 Basketbol",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "m",
+   "sl": 332
+  },
+  {
+   "label": "Maraton Yüzme",
+   "aliases": [
+    "Açık Su Yüzme"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "m",
+   "sl": 331
+  }
+ ]
+}

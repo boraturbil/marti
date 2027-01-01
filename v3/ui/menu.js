@@ -30,10 +30,10 @@
   function cap(t) { t = String(t || ''); return t.charAt(0).toLocaleUpperCase('tr') + t.slice(1).toLocaleLowerCase('tr'); }
 
   function todayText() {
-    var d = new Date();
     try {
-      var wd = d.toLocaleDateString('tr-TR', { weekday: 'long' });
-      var dt = d.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
+      var d = window.PUSULLA.daily.trDate(); // Türkiye günü
+      var wd = d.toLocaleDateString('tr-TR', { weekday: 'long', timeZone: 'UTC' });
+      var dt = d.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
       return cap(wd) + ', ' + dt;
     } catch (e) { return ''; }
   }
@@ -57,15 +57,14 @@
       h('p', { class: 'mi-desc', text: DESC[id] || '' })
     ]);
 
-    var f1, f2;
-    if (id === 'rota') { f1 = ['Bugün', meta.done, '/ ' + meta.total]; f2 = ['Seri', data.streak || 0, 'gün']; }
-    else { f1 = ['Günlük', Math.min(3, +prog[id] || 0), '/ 3']; f2 = ['Oyun', 'Serbest', '']; }
+    var f1 = id === 'rota' ? ['Bugün', meta.done, '/ ' + meta.total] : ['Bugün', Math.min(3, +prog[id] || 0), '/ 3'];
+    var f2 = ['Seri', data.streak || 0, 'gün'];
     U.append(box, h('div', { class: 'facts' }, [f1, f2].map(function (f) {
       return h('div', null, [h('span', { class: 'over', text: f[0] }), h('b', null, [String(f[1]), f[2] ? h('small', { text: ' ' + f[2] }) : null])]);
     })));
 
-    var label = id === 'rota' ? (meta.completed ? 'Sonucu gör' : (meta.started ? 'Devam et' : 'Oyna')) : 'Serbest oyna';
-    var btn = h('button', { class: 'btn btn-primary btn-cta', type: 'button', style: '--accent:' + color, onclick: function () { start(id); } }, [label, U.kbd('↵')]);
+    var label = meta.completed ? 'Sonucu gör' : (meta.started ? 'Devam et' : 'Oyna');
+    var btn = h('button', { class: 'btn btn-primary btn-cta', type: 'button', style: '--accent:' + color, onclick: start }, [label, U.kbd('↵')]);
     U.append(box, btn);
   }
 
@@ -98,6 +97,7 @@
     U.append(box, h('div', { class: 'sub', text: sub.join(' · ') }));
     if (rose) rose.setProgress(prog, meta);
     els.streak.textContent = 'Seri ' + (data.streak || 0) + ' gün';
+    els.date.textContent = todayText();
     syncCountdown(meta);
   }
 
@@ -131,14 +131,11 @@
     if (emit) U.act('focusMode', id); // yalnız değişince: iğne tıkı bir kez
   }
 
-  function start(id) {
-    id = id || (rose && rose.current()) || 'rota';
-    var go = function () {
-      if (id === 'rota') U.act('startDaily');
-      else U.act('selectMode', id);
-    };
+  // Tek oyun: günün oyunu. Yönler yalnız modu anlatır (kullanıcı kararı 2027-01-01).
+  function start() {
+    var go = function () { U.act('startDaily'); };
     // OYNA ortası: çark bir tur döner (spin.js); ikinci basış yutulur
-    if (id === 'rota' && ui.parts.spin && ui.parts.spin.oyna && ui.parts.spin.oyna(go)) return;
+    if (ui.parts.spin && ui.parts.spin.oyna && ui.parts.spin.oyna(go)) return;
     go();
   }
 
@@ -168,10 +165,11 @@
       var snd = window.PUSULLA && window.PUSULLA.sound;
       els.streak = h('span', { class: 'streak', text: 'Seri 0 gün' });
       var top = h('header', { class: 'top' }, [
-        h('div', { class: 'top-l' }, [h('div', { class: 'date', text: todayText() }), els.streak]),
+        h('div', { class: 'top-l' }, [els.date = h('div', { class: 'date', text: todayText() }), els.streak]),
         h('div', { class: 'brand' }, [brandGlyph(), h('span', { text: 'Pusulla' })]),
         h('nav', { class: 'nav' }, [
           h('button', { class: 'lnk', type: 'button', text: 'Nasıl oynanır', onclick: function () { if (ui.parts.overlay) ui.parts.overlay.open('help'); } }),
+          ui.parts.leader ? h('button', { class: 'lnk', type: 'button', text: 'Sıralama', onclick: function () { ui.parts.overlay.open('leader'); } }) : null,
           h('button', { class: 'lnk', type: 'button', text: 'İstatistik', onclick: function () { U.act('showStats'); } }),
           h('button', { class: 'lnk', type: 'button', text: 'Hakkında', onclick: function () { if (ui.parts.overlay) ui.parts.overlay.open('about'); } }),
           els.snd = h('button', { class: 'lnk lnk-snd', type: 'button', 'data-snd': '1', text: 'Ses', title: 'Sesi aç/kapat (M)', onclick: function () {
@@ -204,7 +202,7 @@
       rose = ui.parts.rose.create(els.roseWrap);
       if (ui.parts.spin) ui.parts.spin.attach(rose, sec, { // pusula dönüşü (yalnız kağıt pusula)
         active: function () { return ui.screen === 'menu'; },
-        launch: function (id) { setFocus(id, false); start(id); }
+        land: renderInfo
       });
       var hits = rose.el.querySelectorAll('.hit');
       for (var i = 0; i < hits.length; i++) {
@@ -212,7 +210,7 @@
           var id = el.getAttribute('data-id');
           el.addEventListener('mouseenter', function () { if (rose.isSpinning && rose.isSpinning()) return; setFocus(id, true); });
           el.addEventListener('focus', function () { if (rose.isSpinning && rose.isSpinning()) return; setFocus(id, true); });
-          el.addEventListener('click', function () { setFocus(id, false); start(id); });
+          el.addEventListener('click', function () { if (id === 'rota') start(); else setFocus(id, true); });
         })(hits[i]);
       }
       global.document.addEventListener('keyup', function (e) { held[e.code] = false; });
@@ -242,7 +240,7 @@
         // odak bir düğmedeyse (ör. İstatistik) tarayıcı varsayılanı çalışsın
         if (tag === 'BUTTON') return;
         e.preventDefault();
-        start(rose.current());
+        start();
       }
     },
     roseEl: function () { return rose && (rose.canvas || rose.el); },

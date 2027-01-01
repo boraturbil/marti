@@ -1,0 +1,1094 @@
+{
+ "pool": "netflix_dizisi",
+ "mode": "a",
+ "yearKind": "ilk-yayin",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Stranger Things",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q19798734",
+   "sl": 399
+  },
+  {
+   "label": "La Casa de Papel",
+   "aliases": [
+    "Money Heist"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q29647346",
+   "sl": 398
+  },
+  {
+   "label": "Squid Game",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q106582931",
+   "sl": 397
+  },
+  {
+   "label": "Wednesday",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q105553568",
+   "sl": 396
+  },
+  {
+   "label": "Bridgerton",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q85748936",
+   "sl": 395
+  },
+  {
+   "label": "Dark",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28443710",
+   "sl": 394
+  },
+  {
+   "label": "The Witcher",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q47500433",
+   "sl": 393
+  },
+  {
+   "label": "Narcos",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20642206",
+   "sl": 392
+  },
+  {
+   "label": "You",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q39082126",
+   "sl": 391
+  },
+  {
+   "label": "Peaky Blinders",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q14944179",
+   "sl": 390
+  },
+  {
+   "label": "Breaking Bad",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1079",
+   "sl": 389
+  },
+  {
+   "label": "Black Mirror",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q558112",
+   "sl": 388
+  },
+  {
+   "label": "Lucifer",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q19520525",
+   "sl": 387
+  },
+  {
+   "label": "Elite",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q53000974",
+   "sl": 386
+  },
+  {
+   "label": "Sex Education",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q55632932",
+   "sl": 385
+  },
+  {
+   "label": "The Crown",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20707362",
+   "sl": 384
+  },
+  {
+   "label": "House of Cards",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3330940",
+   "sl": 383
+  },
+  {
+   "label": "Orange Is the New Black",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q7099650",
+   "sl": 382
+  },
+  {
+   "label": "Ozark",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q25205293",
+   "sl": 381
+  },
+  {
+   "label": "Mindhunter",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q25340152",
+   "sl": 380
+  },
+  {
+   "label": "13 Reasons Why",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q18464203",
+   "sl": 379
+  },
+  {
+   "label": "Riverdale",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q23001951",
+   "sl": 378
+  },
+  {
+   "label": "Emily in Paris",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q64584978",
+   "sl": 377
+  },
+  {
+   "label": "The Queen's Gambit",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q85808226",
+   "sl": 376
+  },
+  {
+   "label": "Lupin",
+   "aliases": [
+    "Lüpen"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q104082429",
+   "sl": 375
+  },
+  {
+   "label": "Hakan: Muhafız",
+   "aliases": [
+    "The Protector",
+    "Muhafız"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q52201581",
+   "sl": 374
+  },
+  {
+   "label": "Atiye",
+   "aliases": [
+    "The Gift"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q63540684",
+   "sl": 373
+  },
+  {
+   "label": "Bir Başkadır",
+   "aliases": [
+    "Ethos"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q101542419",
+   "sl": 372
+  },
+  {
+   "label": "Fatma",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q106471984",
+   "sl": 371
+  },
+  {
+   "label": "Kulüp",
+   "aliases": [
+    "The Club"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q109437152",
+   "sl": 370
+  },
+  {
+   "label": "50m2",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q83388453",
+   "sl": 369
+  },
+  {
+   "label": "Yakamoz S-245",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q111665905",
+   "sl": 368
+  },
+  {
+   "label": "Pera Palas'ta Gece Yarısı",
+   "aliases": [
+    "Midnight at the Pera Palace"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q110978820",
+   "sl": 367
+  },
+  {
+   "label": "Zeytin Ağacı",
+   "aliases": [
+    "Another Self"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q113326229",
+   "sl": 366
+  },
+  {
+   "label": "Şahmaran",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q116450102",
+   "sl": 365
+  },
+  {
+   "label": "Terzi",
+   "aliases": [
+    "The Tailor"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q110420086",
+   "sl": 364
+  },
+  {
+   "label": "Aşk 101",
+   "aliases": [
+    "Love 101"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q81227567",
+   "sl": 363
+  },
+  {
+   "label": "Mezarlık",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q113028954",
+   "sl": 362
+  },
+  {
+   "label": "Sıcak Kafa",
+   "aliases": [
+    "Hot Skull"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q115613236",
+   "sl": 361
+  },
+  {
+   "label": "Uysallar",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q111437010",
+   "sl": 360
+  },
+  {
+   "label": "Erşan Kuneri",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q108544067",
+   "sl": 359
+  },
+  {
+   "label": "Andropoz",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q114668232",
+   "sl": 358
+  },
+  {
+   "label": "Ayak İşleri",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q114391590",
+   "sl": 357
+  },
+  {
+   "label": "Biz Kimden Kaçıyorduk Anne",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "m",
+   "sl": 356
+  },
+  {
+   "label": "Kübra",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q124399079",
+   "sl": 355
+  },
+  {
+   "label": "Asaf",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q131363775",
+   "sl": 354
+  },
+  {
+   "label": "Kuvvetli Bir Alkış",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q124632978",
+   "sl": 353
+  },
+  {
+   "label": "Kimler Geldi Kimler Geçti",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q125582356",
+   "sl": 352
+  },
+  {
+   "label": "Rise of Empires: Ottoman",
+   "aliases": [
+    "Osmanlı İmparatorluğunun Yükselişi"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q80146705",
+   "sl": 351
+  },
+  {
+   "label": "Yaratılan",
+   "aliases": [
+    "Creature"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q131150194",
+   "sl": 350
+  },
+  {
+   "label": "Masumiyet Müzesi",
+   "aliases": [],
+   "year": 2026,
+   "approx": false,
+   "src": "Q137786390",
+   "sl": 349
+  },
+  {
+   "label": "Alice in Borderland",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q103967305",
+   "sl": 348
+  },
+  {
+   "label": "All of Us Are Dead",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q96414952",
+   "sl": 347
+  },
+  {
+   "label": "Sweet Home",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q65266317",
+   "sl": 346
+  },
+  {
+   "label": "Kingdom",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q30947892",
+   "sl": 345
+  },
+  {
+   "label": "The Glory",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q113197148",
+   "sl": 344
+  },
+  {
+   "label": "Baby Reindeer",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q115516641",
+   "sl": 343
+  },
+  {
+   "label": "Adolescence",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q127774333",
+   "sl": 342
+  },
+  {
+   "label": "Dahmer",
+   "aliases": [
+    "Monster"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q116687945",
+   "sl": 341
+  },
+  {
+   "label": "Ginny & Georgia",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q85763545",
+   "sl": 340
+  },
+  {
+   "label": "Outer Banks",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q89414035",
+   "sl": 339
+  },
+  {
+   "label": "The Umbrella Academy",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q44535025",
+   "sl": 338
+  },
+  {
+   "label": "Locke & Key",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q56274745",
+   "sl": 337
+  },
+  {
+   "label": "Cobra Kai",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q48326845",
+   "sl": 336
+  },
+  {
+   "label": "Arcane",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q85518571",
+   "sl": 335
+  },
+  {
+   "label": "BoJack Horseman",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17733404",
+   "sl": 334
+  },
+  {
+   "label": "Big Mouth",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q26812666",
+   "sl": 333
+  },
+  {
+   "label": "Love, Death & Robots",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q61740435",
+   "sl": 332
+  },
+  {
+   "label": "Daredevil",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q16977365",
+   "sl": 331
+  },
+  {
+   "label": "Jessica Jones",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18605540",
+   "sl": 330
+  },
+  {
+   "label": "Luke Cage",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20646602",
+   "sl": 329
+  },
+  {
+   "label": "The Punisher",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q27089570",
+   "sl": 328
+  },
+  {
+   "label": "Sense8",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17080059",
+   "sl": 327
+  },
+  {
+   "label": "Marco Polo",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q6757674",
+   "sl": 326
+  },
+  {
+   "label": "Lost in Space",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q25341232",
+   "sl": 325
+  },
+  {
+   "label": "Altered Carbon",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q22906308",
+   "sl": 324
+  },
+  {
+   "label": "Maniac",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q24144688",
+   "sl": 323
+  },
+  {
+   "label": "Unorthodox",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q88759629",
+   "sl": 322
+  },
+  {
+   "label": "Maid",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q99955255",
+   "sl": 321
+  },
+  {
+   "label": "Inventing Anna",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q82396632",
+   "sl": 320
+  },
+  {
+   "label": "The Sandman",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q92590789",
+   "sl": 319
+  },
+  {
+   "label": "One Piece",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q109526557",
+   "sl": 318
+  },
+  {
+   "label": "Berlin",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q109850709",
+   "sl": 317
+  },
+  {
+   "label": "The Lincoln Lawyer",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q106536181",
+   "sl": 315
+  },
+  {
+   "label": "The Night Agent",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q116909156",
+   "sl": 314
+  },
+  {
+   "label": "The Diplomat",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q117425241",
+   "sl": 313
+  },
+  {
+   "label": "The Gentlemen",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q115860329",
+   "sl": 312
+  },
+  {
+   "label": "3 Cisim Problemi",
+   "aliases": [
+    "3 Body Problem"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q110652727",
+   "sl": 311
+  },
+  {
+   "label": "Avatar: Son Hava Bükücü",
+   "aliases": [
+    "Avatar The Last Airbender"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q109608844",
+   "sl": 310
+  },
+  {
+   "label": "Ripley",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q116769269",
+   "sl": 309
+  },
+  {
+   "label": "Who Is Erin Carter",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "m",
+   "sl": 308
+  },
+  {
+   "label": "Behind Her Eyes",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q65120235",
+   "sl": 307
+  },
+  {
+   "label": "The Haunting of Hill House",
+   "aliases": [
+    "Tepedeki Ev"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q43379503",
+   "sl": 306
+  },
+  {
+   "label": "Midnight Mass",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q98915688",
+   "sl": 305
+  },
+  {
+   "label": "Grace and Frankie",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18150372",
+   "sl": 304
+  },
+  {
+   "label": "Unbreakable Kimmy Schmidt",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q16889037",
+   "sl": 303
+  },
+  {
+   "label": "Atypical",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28443618",
+   "sl": 302
+  },
+  {
+   "label": "Never Have I Ever",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q90138922",
+   "sl": 301
+  },
+  {
+   "label": "The OA",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q19798744",
+   "sl": 300
+  },
+  {
+   "label": "Santa Clarita Diet",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q23680123",
+   "sl": 299
+  },
+  {
+   "label": "Chilling Adventures of Sabrina",
+   "aliases": [
+    "Sabrina"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q50809037",
+   "sl": 298
+  },
+  {
+   "label": "The Rain",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q48855569",
+   "sl": 297
+  },
+  {
+   "label": "The Society",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q62769546",
+   "sl": 296
+  },
+  {
+   "label": "Ragnarok",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q83962233",
+   "sl": 295
+  },
+  {
+   "label": "Barbarians",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q99591764",
+   "sl": 294
+  },
+  {
+   "label": "The Last Kingdom",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18085820",
+   "sl": 293
+  },
+  {
+   "label": "Vikings: Valhalla",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q104145677",
+   "sl": 292
+  },
+  {
+   "label": "Marseille",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18215247",
+   "sl": 291
+  },
+  {
+   "label": "The Chestnut Man",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q108817800",
+   "sl": 290
+  },
+  {
+   "label": "Friends",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q79784",
+   "sl": 289
+  },
+  {
+   "label": "Suits",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q370185",
+   "sl": 288
+  },
+  {
+   "label": "Prison Break",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q80044",
+   "sl": 287
+  },
+  {
+   "label": "Gilmore Girls",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q193462",
+   "sl": 286
+  },
+  {
+   "label": "The Walking Dead",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q232737",
+   "sl": 285
+  },
+  {
+   "label": "Better Call Saul",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q14925221",
+   "sl": 284
+  },
+  {
+   "label": "Seinfeld",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q23733",
+   "sl": 283
+  },
+  {
+   "label": "Lost",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q23567",
+   "sl": 282
+  },
+  {
+   "label": "Dexter",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q23577",
+   "sl": 281
+  },
+  {
+   "label": "Supernatural",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q130585",
+   "sl": 280
+  },
+  {
+   "label": "Brooklyn Nine-Nine",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q13417244",
+   "sl": 279
+  },
+  {
+   "label": "Leyla ile Mecnun",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q3237434",
+   "sl": 278
+  },
+  {
+   "label": "Behzat Ç.",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q4881030",
+   "sl": 277
+  },
+  {
+   "label": "Diriliş: Ertuğrul",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18338011",
+   "sl": 276
+  },
+  {
+   "label": "Kiralık Aşk",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "m",
+   "sl": 275
+  },
+  {
+   "label": "Kara Sevda",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q21205134",
+   "sl": 274
+  },
+  {
+   "label": "Ezel",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q840657",
+   "sl": 273
+  },
+  {
+   "label": "Heartstopper",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q106623586",
+   "sl": 272
+  },
+  {
+   "label": "Beef",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q112168983",
+   "sl": 271
+  },
+  {
+   "label": "Nobody Wants This",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q117184121",
+   "sl": 270
+  },
+  {
+   "label": "Zero Day",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q120142655",
+   "sl": 269
+  },
+  {
+   "label": "Dept. Q",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q124466034",
+   "sl": 268
+  }
+ ]
+}

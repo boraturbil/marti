@@ -13,7 +13,16 @@ const b = await pup.launch({ executablePath: exe, headless: true, args: ['--mute
 const s = await b.newPage(), hata = [];
 await s.setViewport({ width: w, height: h, deviceScaleFactor: +olcek, isMobile: w < 1100, hasTouch: w < 1100 });
 s.on('pageerror', (e) => hata.push('JS: ' + e.message)); s.on('response', (r) => { if (r.status() >= 400) hata.push(r.status() + ' ' + r.url()); });
-s.on('request', (r) => { if (!r.url().startsWith(process.env.PUSULLA_ADRES || 'http://127.0.0.1') && !/^(data|blob):/.test(r.url())) hata.push('DIŞ İSTEK ' + r.url()); });
+s.on('request', (r) => { if (!r.url().startsWith('https://pusulla.com/api/') && !r.url().startsWith(process.env.PUSULLA_ADRES || 'http://127.0.0.1') && !/^(data|blob):/.test(r.url())) hata.push('DIŞ İSTEK ' + r.url()); });
+// sıralama açıksa: istekler PUSULLA_API'ye (yerel sunucu) gider, verilmezse "ulaşılamadı" hali denenir
+const API = 'https://pusulla.com/api/'; let apiSay = 0;
+await s.setRequestInterception(true);
+s.on('request', async (r) => {
+  if (!r.url().startsWith(API)) return r.continue();
+  apiSay++; const kok = { 'access-control-allow-origin': '*', 'access-control-allow-headers': 'content-type' };
+  if (r.method() === 'OPTIONS') return r.respond({ status: 204, headers: kok });
+  try { const y = await fetch(process.env.PUSULLA_API + r.url().slice(API.length), { method: r.method(), body: r.postData(), headers: { 'content-type': 'application/json' } }); await r.respond({ status: y.status, headers: kok, contentType: 'application/json', body: await y.text() }); } catch { await r.abort(); }
+});
 const bekle = (ms) => new Promise((o) => setTimeout(o, ms));
 let n = 0; const kare = async (ad) => { await s.screenshot({ path: path.join(cikti, `${boyut}_${String(++n).padStart(2, '0')}_${ad}.png`) }); const t = await s.evaluate(() => { const W = innerWidth, k = []; for (const e of document.querySelectorAll('button,input,.pane,h1,h2,p,.ds-row .pt,.ds-total b,.story-win')) { const r = e.getBoundingClientRect(); if (r.width && r.height && e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true }) && (r.right > W + 1 || r.left < -1)) k.push((e.className || e.tagName) + ' ' + Math.round(r.left) + '..' + Math.round(r.right)); } return { yatay: document.documentElement.scrollWidth > W + 1, tasan: k.slice(0, 5) }; }); if (t.yatay || t.tasan.length) console.log('TAŞMA', ad, JSON.stringify(t)); };
 const faz = () => s.evaluate(() => document.body.dataset.phase);
@@ -39,6 +48,14 @@ while (Date.now() < son) {
 }
 await bekle(1500); await kare('gun-sonu'); console.log('soru', soru, 'faz', await faz());
 if (await s.evaluate(() => { const x = [...document.querySelectorAll('button')].find((e) => e.offsetParent && /PAYLAŞ/.test(e.textContent)); x && x.click(); return !!x; })) { await bekle(2500); await kare('paylas'); await s.keyboard.press('Escape'); }
+if (await s.evaluate(() => !!window.PUSULLA_SIRALAMA)) {
+  if (apiSay) hata.push('SIRALAMA: katılmadan istek gitti');
+  await s.evaluate(() => PUSULLA.ui.parts.overlay.open('leader')); await bekle(1200); await kare('siralama');
+  await s.evaluate(() => document.querySelector('.ov-acts .btn-primary').click()); await bekle(2000); await kare('siralama-katildi');
+  const t = await s.evaluate(() => [!!document.querySelector('.ld-me'), (document.querySelector('.ld-row.is-me') || {}).innerText || '', document.querySelector('.ld-list').innerText.slice(0, 80)]); console.log('sıralama', JSON.stringify(t));
+  if (process.env.PUSULLA_API && !t[1]) hata.push('SIRALAMA: puan tabloya düşmedi');
+  await s.evaluate(() => PUSULLA.ui.parts.overlay.close());
+} else if (await s.evaluate(() => [...document.querySelectorAll('button')].some((e) => e.textContent === 'Sıralama'))) hata.push('SIRALAMA kapalı ama düğme görünüyor');
 await s.evaluate(() => PUSULLA.actions.showStats()); await bekle(800); await kare('istatistik');
 if (tur === 'web') { const c = await s.evaluate(async () => { await navigator.serviceWorker.ready; return (await caches.keys()).join(); }); console.log('önbellek', c); await s.setOfflineMode(true); await s.reload(); await bekle(1500); console.log('çevrimdışı açılış', await faz()); await s.setOfflineMode(false); }
 await s.goto(`${ADRES}/gizlilik.html`); await kare('gizlilik');

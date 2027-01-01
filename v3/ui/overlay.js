@@ -8,7 +8,7 @@
   var U = ui.util, h = U.h, doc = global.document;
 
   var back = null, win = null, openName = null, returnTo = null, asOf = null, sessionReports = 0;
-  var FALLBACK_ATTR = 'Soru adayları Vikiveri (CC0), Vikipedi (CC BY-SA 4.0) ve GeoNames (CC BY 4.0) verilerinden derlenmiştir. Paylar yapay zekâ tahminidir.';
+  var FALLBACK_ATTR = 'Soru adayları Vikiveri (CC0), Vikipedi (CC BY-SA 4.0) ve GeoNames (CC BY 4.0) verilerinden derlenmiştir.';
   var KIND = { none: 'havuzda yok', fuzzy: 'yanlış eşleşme şüphesi', wrong: 'yanlış eşleşti' };
 
   function metaAttribution() {
@@ -77,7 +77,7 @@
       h('div', { class: 'ov-cols' }, [
         h('div', null, [
           h('div', { class: 'over', text: 'Oyna' }),
-          h('p', { text: 'Pusulanın 8 yönünden saat yönünde 3’er soru, toplam 24. Günün oyunu herkes için aynıdır ve serini belirler; çıkarsan kaldığın yerden devam edersin. Bir yöne tıklarsan o modda 5 soruluk serbest tur oynarsın.' }),
+          h('p', { text: 'Pusulanın 8 yönünden saat yönünde 3’er soru, toplam 24. Günün oyunu herkes için aynıdır ve serini belirler; çıkarsan kaldığın yerden devam edersin. Yeni sorular her gece Türkiye saatiyle 00:00’da gelir. Bir yöne dokunursan o modun açıklamasını görürsün.' }),
           h('div', { class: 'over', text: 'Süre ve cevap' }),
           h('p', { text: 'Her soruda 30 saniye. 10 saniye sonra GEÇ açılır. Yazım hatasında “Şunu mu demek istedin?” diye sorulur. Havuzda bulunmayan bir cevabı BİLDİR ile işaretleyebilirsin.' })
         ]),
@@ -86,7 +86,7 @@
           h('div', { class: 'ov-tiers' }, tiers.map(function (t) {
             return h('div', null, [h('i', { style: 'background:var(--tier-' + t.id + ')' }), h('span', { text: t.label }), h('b', { text: String(t.points) })]);
           })),
-          h('p', { class: 'ov-small', text: 'Serbest tur 5 soru, en çok 500 puan; günün oyunu en çok 2400 puan (8 mod x 3 soru). Her modda soru puanı katmana göre sabittir: 100, 70, 50, 30, 10. Paylar yapay zekâ tahminidir.' })
+          h('p', { class: 'ov-small', text: 'Günün oyunu en çok 2400 puan (8 mod x 3 soru). Her modda soru puanı katmana göre sabittir: 100, 70, 50, 30, 10. Yüzdeler tahmin değildir; gerçek arama ve ilgi verilerinden hesaplanır.' })
         ])
       ]),
       h('div', { class: 'over', text: 'Klavye' }),
@@ -110,7 +110,7 @@
       h('p', { class: 'ov-attr', text: a.text }),
       asOf ? h('p', { class: 'ov-small', text: 'Veri tarihi: ' + asOf + '. Bu tarihten yeni cevaplar havuzda olmayabilir; BİLDİR ile işaretleyebilirsin.' }) : null,
       h('div', { class: 'over', text: 'Gizlilik' }),
-      h('p', { class: 'ov-small', text: 'Oyun internete bağlanmaz. İlerlemen ve bildirimlerin yalnız bu cihazda saklanır; kimlik bilgisi tutulmaz.' }),
+      h('p', { class: 'ov-small', text: 'İlerlemen ve bildirimlerin yalnız bu cihazda saklanır. Sıralamaya katılırsan yalnız oyunun verdiği ad ve günlük puanın sunucumuza gider; oradan istediğin an çıkabilirsin.' }),
       P.version ? h('p', { class: 'ov-small', text: 'Sürüm ' + P.version }) : null
     ], [
       h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { open('reports'); } }, ['Bildirimlerim (' + n + ')']),
@@ -183,7 +183,7 @@
     if (!openName) returnTo = doc.activeElement;
     openName = name;
     win.setAttribute('data-name', name);
-    if (name === 'help') help(); else if (name === 'about') about(); else reports();
+    if (ui.parts.overlay.pages[name]) ui.parts.overlay.pages[name](frame, close); else if (name === 'help') help(); else if (name === 'about') about(); else reports();
     back.hidden = false;
     var first = win.querySelector('.ov-acts .btn-primary:not([disabled])') || win.querySelector('.btn');
     if (first) { try { first.focus({ preventScroll: true }); } catch (e) { first.focus(); } }
@@ -209,6 +209,7 @@
       root.appendChild(back);
     },
     open: open, close: close, onKey: onKey,
+    pages: {}, // ek pencereler (ör. leader.js): pages.ad = function (frame, close)
     isOpen: function () { return !!openName; },
     events: {
       'app:ready': function (d) { asOf = d && d.asOf; },

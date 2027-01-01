@@ -1,0 +1,409 @@
+{
+ "pool": "cocuk_kanali",
+ "mode": "a",
+ "yearKind": "ilk-yayin",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "TRT Çocuk",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1337011",
+   "sl": 399
+  },
+  {
+   "label": "Cartoon Network",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q708290",
+   "sl": 398
+  },
+  {
+   "label": "Disney Channel",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q178837",
+   "sl": 397
+  },
+  {
+   "label": "Disney Junior",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q313621",
+   "sl": 396
+  },
+  {
+   "label": "Nickelodeon",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q1431693",
+   "sl": 395
+  },
+  {
+   "label": "Nick Jr.",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1985439",
+   "sl": 394
+  },
+  {
+   "label": "Minika Çocuk",
+   "aliases": [
+    "Minika"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 393
+  },
+  {
+   "label": "Yumurcak TV",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q8061166",
+   "sl": 391
+  },
+  {
+   "label": "JoJo TV",
+   "aliases": [
+    "Jojo"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 390
+  },
+  {
+   "label": "Kidz TV",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 389
+  },
+  {
+   "label": "Boomerang",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q157906",
+   "sl": 388
+  },
+  {
+   "label": "Baby TV",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2014847",
+   "sl": 387
+  },
+  {
+   "label": "Duck TV",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q752030",
+   "sl": 386
+  },
+  {
+   "label": "Jetix",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q156073",
+   "sl": 385
+  },
+  {
+   "label": "Fox Kids",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q626178",
+   "sl": 384
+  },
+  {
+   "label": "Disney XD",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q4817764",
+   "sl": 383
+  },
+  {
+   "label": "Maxi TV",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "m",
+   "sl": 380
+  },
+  {
+   "label": "Zarok TV",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q21527387",
+   "sl": 379
+  },
+  {
+   "label": "Diyanet Çocuk",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Cartoonito",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q378852",
+   "sl": 376
+  },
+  {
+   "label": "Nicktoons",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q18878",
+   "sl": 375
+  },
+  {
+   "label": "CBeebies",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q936111",
+   "sl": 374
+  },
+  {
+   "label": "CBBC",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q935802",
+   "sl": 373
+  },
+  {
+   "label": "PBS Kids",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q3245159",
+   "sl": 372
+  },
+  {
+   "label": "KiKA",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "Teletoon",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1183935",
+   "sl": 370
+  },
+  {
+   "label": "Pop",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q7228978",
+   "sl": 369
+  },
+  {
+   "label": "Gulli",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q612022",
+   "sl": 368
+  },
+  {
+   "label": "Tiji",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q932969",
+   "sl": 367
+  },
+  {
+   "label": "Rai Gulp",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1569327",
+   "sl": 365
+  },
+  {
+   "label": "Rai Yoyo",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q776201",
+   "sl": 364
+  },
+  {
+   "label": "Boing",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q2633066",
+   "sl": 363
+  },
+  {
+   "label": "Clan",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2527617",
+   "sl": 362
+  },
+  {
+   "label": "Spacetoon",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q497465",
+   "sl": 360
+  },
+  {
+   "label": "Al Jazeera Children's",
+   "aliases": [
+    "Jeem TV"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "m",
+   "sl": 358
+  },
+  {
+   "label": "Baraem",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1775962",
+   "sl": 357
+  },
+  {
+   "label": "Pogo",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q2830336",
+   "sl": 356
+  },
+  {
+   "label": "Hungama TV",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q986349",
+   "sl": 355
+  },
+  {
+   "label": "Discovery Kids",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q565847",
+   "sl": 354
+  },
+  {
+   "label": "YTV",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q1789910",
+   "sl": 353
+  },
+  {
+   "label": "Super RTL",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q684994",
+   "sl": 352
+  },
+  {
+   "label": "Minimax",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Animax",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q161405",
+   "sl": 350
+  },
+  {
+   "label": "Toon Disney",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q313173",
+   "sl": 349
+  },
+  {
+   "label": "BabyFirst",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "m",
+   "sl": 348
+  },
+  {
+   "label": "Kids WB",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "m",
+   "sl": 347
+  },
+  {
+   "label": "Da Vinci",
+   "aliases": [
+    "Da Vinci Learning"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q901055",
+   "sl": 346
+  },
+  {
+   "label": "Canal J",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q1235679",
+   "sl": 342
+  },
+  {
+   "label": "Piwi+",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q3389457",
+   "sl": 341
+  }
+ ]
+}

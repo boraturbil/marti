@@ -62,6 +62,12 @@ function filterAliases(label, rawAliases, otherLabelsSet, opts) {
       continue;
     }
 
+    // elle yazılmış liste (raw.onay): uzun, kısa ya da rakamla başlayan ad da geçerli; başka etiketle çakışan yine elenir
+    if (options.onay && rawTrim.length > 1 && /^(virgullu|rakam-ile-basliyor|cok-sozcuklu|cok-kisa)$/.test(isSuspicious(rawTrim, label, null) || '') && !(otherLabelsSet && otherLabelsSet.has(rawFold))) {
+      if (rawFold && !seenFold.has(rawFold)) { seenFold.add(rawFold); accepted.push(rawTrim); }
+      continue;
+    }
+
     const suspRaw = isSuspicious(rawTrim, label, otherLabelsSet);
     const cleaned = cleanCandidate(rawTrim);
     if (!cleaned) continue;

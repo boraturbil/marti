@@ -1,0 +1,434 @@
+{
+ "pool": "denizsiz_ulke",
+ "mode": "a",
+ "yearKind": "bm-uyelik",
+ "source": "curated+wikidata",
+ "onay": true,
+ "rows": [
+  {
+   "label": "İsviçre",
+   "aliases": [
+    "İsviçre Konfederasyonu",
+    "Switzerland"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q39",
+   "sl": 387
+  },
+  {
+   "label": "Avusturya",
+   "aliases": [
+    "Avusturya Cumhuriyeti",
+    "Austria"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q40",
+   "sl": 372
+  },
+  {
+   "label": "Afganistan",
+   "aliases": [
+    "Afghanistan"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q889",
+   "sl": 364
+  },
+  {
+   "label": "Azerbaycan",
+   "aliases": [
+    "aze",
+    "Azerbaycan Cumhuriyeti",
+    "Azerbaijan"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q227",
+   "sl": 364
+  },
+  {
+   "label": "Belarus",
+   "aliases": [
+    "Beyaz Rusya"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q184",
+   "sl": 360
+  },
+  {
+   "label": "Macaristan",
+   "aliases": [
+    "Hungary"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q28",
+   "sl": 359
+  },
+  {
+   "label": "Ermenistan",
+   "aliases": [
+    "Ermenistan Cumhuriyeti",
+    "Armenia"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q399",
+   "sl": 356
+  },
+  {
+   "label": "Çekya",
+   "aliases": [
+    "Çek Cumhuriyeti",
+    "Czechia",
+    "Czech Republic"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q213",
+   "sl": 355
+  },
+  {
+   "label": "Sırbistan",
+   "aliases": [
+    "Serbia"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q403",
+   "sl": 352
+  },
+  {
+   "label": "Kazakistan",
+   "aliases": [
+    "Kazakhstan"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q232",
+   "sl": 350
+  },
+  {
+   "label": "Etiyopya",
+   "aliases": [
+    "Ethiopia"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q115",
+   "sl": 348
+  },
+  {
+   "label": "Slovakya",
+   "aliases": [
+    "Slovakia"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q214",
+   "sl": 341
+  },
+  {
+   "label": "Lüksemburg",
+   "aliases": [
+    "Lüksemburg Büyük Dükalığı",
+    "Luxembourg"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q32",
+   "sl": 335
+  },
+  {
+   "label": "Andorra",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q228",
+   "sl": 333
+  },
+  {
+   "label": "Moldova",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q217",
+   "sl": 331
+  },
+  {
+   "label": "Kuzey Makedonya",
+   "aliases": [
+    "Kuzey Makedonya Cumhuriyeti",
+    "Makedonya Cumhuriyeti",
+    "Makedonya",
+    "North Macedonia"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q221",
+   "sl": 327
+  },
+  {
+   "label": "Nepal",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q837",
+   "sl": 325
+  },
+  {
+   "label": "Moğolistan",
+   "aliases": [
+    "Mongolia"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q711",
+   "sl": 323
+  },
+  {
+   "label": "Kırgızistan",
+   "aliases": [
+    "Kyrgyzstan"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q813",
+   "sl": 321
+  },
+  {
+   "label": "Zimbabve",
+   "aliases": [
+    "Zimbabi",
+    "Zimbabwe"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q954",
+   "sl": 320
+  },
+  {
+   "label": "Çad",
+   "aliases": [
+    "Çad Cumhuriyeti",
+    "Chad"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q657",
+   "sl": 319
+  },
+  {
+   "label": "Laos",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q819",
+   "sl": 317
+  },
+  {
+   "label": "Lihtenştayn",
+   "aliases": [
+    "Lihtenştayn Prensliği",
+    "Liechtenstein"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q347",
+   "sl": 316
+  },
+  {
+   "label": "Botsvana",
+   "aliases": [
+    "Botswana"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q963",
+   "sl": 315
+  },
+  {
+   "label": "San Marino",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q238",
+   "sl": 314
+  },
+  {
+   "label": "Bolivya",
+   "aliases": [
+    "Bolivia"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q750",
+   "sl": 314
+  },
+  {
+   "label": "Mali",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q912",
+   "sl": 312
+  },
+  {
+   "label": "Uganda",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q1036",
+   "sl": 312
+  },
+  {
+   "label": "Paraguay",
+   "aliases": [],
+   "year": 1945,
+   "approx": false,
+   "src": "Q733",
+   "sl": 312
+  },
+  {
+   "label": "Özbekistan",
+   "aliases": [
+    "Uzbekistan"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q265",
+   "sl": 310
+  },
+  {
+   "label": "Burkina Faso",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q965",
+   "sl": 309
+  },
+  {
+   "label": "Zambiya",
+   "aliases": [
+    "Zambia"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q953",
+   "sl": 309
+  },
+  {
+   "label": "Tacikistan",
+   "aliases": [
+    "Tajikistan"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q863",
+   "sl": 308
+  },
+  {
+   "label": "Butan",
+   "aliases": [
+    "Bhutan"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q917",
+   "sl": 306
+  },
+  {
+   "label": "Burundi",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q967",
+   "sl": 304
+  },
+  {
+   "label": "Ruanda",
+   "aliases": [
+    "Rwanda"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q1037",
+   "sl": 303
+  },
+  {
+   "label": "Nijer",
+   "aliases": [
+    "Niger"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q1032",
+   "sl": 302
+  },
+  {
+   "label": "Orta Afrika Cumhuriyeti",
+   "aliases": [
+    "OAC",
+    "Central African Republic"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q929",
+   "sl": 302
+  },
+  {
+   "label": "Türkmenistan",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q874",
+   "sl": 299
+  },
+  {
+   "label": "Malavi",
+   "aliases": [
+    "Malawi"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q1020",
+   "sl": 298
+  },
+  {
+   "label": "Esvatini",
+   "aliases": [
+    "Svaziland",
+    "Swaziland",
+    "Eswatini"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q1050",
+   "sl": 287
+  },
+  {
+   "label": "Güney Sudan",
+   "aliases": [
+    "South Sudan"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q958",
+   "sl": 283
+  },
+  {
+   "label": "Lesotho",
+   "aliases": [
+    "Lesotho Krallığı"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q1013",
+   "sl": 282
+  }
+ ]
+}

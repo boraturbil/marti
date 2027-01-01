@@ -17,7 +17,7 @@ const YEARS = 3, BATCH = 4, PROBE = 5;
 const CAP_OPEN = 25, CAP_CLOSED = 30;
 const WEAK = 0.5;        // raw batch mean below this (0-100 batch scale) = no measurable signal
 const CHAIN = 1.5;       // raw below this against the main anchor -> re-measure against a weaker anchor
-const SKIP = new Set(['corba_01', 'tarayici_01', 'isletim_sistemi_01', 'sosyal_medya_01', 'telefon_markasi_01', 'yapay_zeka_01']); // real A/B sources kept
+const SKIP = new Set(['tarayici_01', 'isletim_sistemi_01', 'sosyal_medya_01', 'telefon_markasi_01', 'yapay_zeka_01']); // real A/B sources kept
 
 // Topic-mode pools: candidate -> Trends topic entity whose English type matches the hint.
 const TOPIC = {
@@ -48,7 +48,6 @@ const TOPIC = {
   dunya_yemegi: /dish|food|cuisine|soup|stew|meal|noodle|rice|meat|dessert/i,
   kuruyemis: /nut|seed|fruit|food|snack|plant|legume|kernel/i,
   sos: /sauce|condiment|dip|dressing|spread|paste|food/i,
-  zeytinyagli: /dish|food|cuisine|vegetable|stuffed|stew/i,
   meze: /dish|food|meze|dip|salad|appetizer|spread|cuisine/i,
   bakliyat: /legume|bean|lentil|pea|chickpea|pulse|seed|plant|food/i,
   tr_unesco: /site|city|mosque|ruins|park|palace|monument|heritage|fortress|church|cathedral|town|archaeological/i,
@@ -120,7 +119,7 @@ async function cachedCall(key, fn, pause) {
   const file = path.join(CACHE, key + '.json');
   if (fs.existsSync(file)) return { ...JSON.parse(fs.readFileSync(file, 'utf8')), cached: true };
   if (OFFLINE) throw new Blocked('offline: not cached ' + key);
-  const waits = [20e3, 60e3, 120e3, 240e3, 480e3];
+  const waits = process.env.TRENDS_PAUSE ? [] : [20e3, 60e3, 120e3, 240e3, 480e3]; // kuyrukla calisirken beklemeyi kuyruk yapar
   for (let attempt = 0; ; attempt++) {
     try {
       const rec = await fn();
@@ -190,7 +189,7 @@ const QUAL = { baskent: 'city', meyve: 'fruit', sebze: 'vegetable', hayvan: 'ani
   bilgisayar_donanimi: '', dosya_uzantisi: 'file format', para_birimi: 'currency', bm_genel_sekreter: '',
   nehir: 'river', ada: 'island', muzik_aleti: 'instrument', degerli_tas: 'gemstone', klasik_besteci: 'composer', bilim_insani: 'scientist',
   f1_pilotu: 'driver', avrupa_kulubu: 'FC', antik_uygarlik: 'civilization', savas_antlasma: 'treaty', baharat: 'spice', peynir_cesidi: 'cheese',
-  icecek: 'drink', spor_ekipmani: 'sport', tatli: 'dessert', kahvaltilik: 'food', turk_kebabi: 'kebab', milli_park_tr: 'national park',
+  icecek: 'drink', spor_ekipmani: 'sport', tatli: 'dessert', turk_kebabi: 'kebab', milli_park_tr: 'national park',
   ankara_ilce: 'district', turk_universitesi: 'university', ist_muze: 'museum', ist_ilce: 'district', sinan_yapisi: 'mosque',
   spor_dali: 'sport', sarki: 'song', cumhurbaskani: 'president', super_lig: 'FC', nba_takimi: 'NBA', corba: 'soup' };
 // Turkish qualifier for the Wikidata label search fallback (Turkish Wikidata labels often carry it)
@@ -219,14 +218,19 @@ async function fetchBatch(keywords, geo) {
       return pts.reduce((s, p) => s + (+p.value[i] || 0), 0) / Math.max(1, pts.length);
     });
     return { keywords, geo: geo || 'world', years: YEARS, fetched: new Date().toISOString(), points: tl.length, means };
-  }, 3200);
+  }, +process.env.TRENDS_PAUSE || 3200);
 }
 
+// oyuna henüz girmemiş, ölçüm bekleyen konular (rev/new200/bekleyen)
+const BEKLEYEN = path.join(ROOT, 'rev/new200/bekleyen') + path.sep;
+const poolFile = id => { const a = path.join(ROOT, 'data/pool', id + '.js'); return fs.existsSync(a) ? a : BEKLEYEN + 'pool/' + id + '.js'; };
 function loadQuestions() {
   const qs = [];
   for (const f of ['data/q_demo.js', 'data/q_demo2.js', 'data/q_new100.js']) qs.push(...loadGlobal(path.join(ROOT, f)).PUSULLA_QUESTIONS);
+  if (fs.existsSync(BEKLEYEN + 'q_bekleyen.js')) qs.push(...loadGlobal(BEKLEYEN + 'q_bekleyen.js').PUSULLA_QUESTIONS);
   return qs;
 }
+const BILINIR = JSON.parse(fs.readFileSync(path.join(__dirname, 'bilinirlik.json'), 'utf8')); // elle bilinirlik sirasi olan havuzlar: once onlar
 const EXTRA = { hayvan: ['Kedi', 'Köpek', 'At', 'İnek', 'Tavuk', 'Kaplan', 'Kurt', 'Tavşan'] };
 const ORIG = JSON.parse(fs.readFileSync(path.join(OUT, 'share_backup_20261129', 'original_shares.json'), 'utf8'));
 
@@ -236,12 +240,12 @@ function candidateLabels(q, pool) {
   const bySl = [...pool.rows].sort((a, b) => (b[si] || 0) - (a[si] || 0)).map(r => r[li]);
   const old = ((ORIG[q.id] && ORIG[q.id].list) || []).map(x => byKey.get(normTr(x[0]))).filter(Boolean);
   const closed = Boolean(q.closed !== undefined ? q.closed : pool.closed);
-  const cap = closed ? (pool.rows.length <= CAP_CLOSED ? pool.rows.length : CAP_CLOSED) : CAP_OPEN;
+  const cap = closed ? (pool.rows.length <= CAP_CLOSED ? pool.rows.length : CAP_CLOSED) : (BILINIR[q.pool] ? 32 : q.pool === 'sarki' ? 40 : CAP_OPEN);
   // text mode keeps the 90_* order (top-20 by sl first) so cached batches are reused
   // EXTRA: obvious everyday answers missing from both the old list and the salience top (pool sl is 0 for them).
   // Only widens the candidate set; their shares still come from Trends.
   const extra = (EXTRA[q.pool] || []).map(x => byKey.get(normTr(x))).filter(Boolean);
-  const order = TOPIC[q.pool] ? [...extra, ...old, ...bySl] : [...extra, ...bySl.slice(0, 20), ...old, ...bySl.slice(20)];
+  const order = BILINIR[q.pool] ? [...bySl.slice(0, 32), ...old, ...bySl.slice(32)] : TOPIC[q.pool] ? [...extra, ...old, ...bySl] : [...extra, ...bySl.slice(0, 20), ...old, ...bySl.slice(20)];
   const seen = new Set(), out = [];
   for (const l of order) { const k = normTr(l); if (seen.has(k)) continue; seen.add(k); out.push(l); if (out.length >= cap) break; }
   return { labels: out, closed, cap };
@@ -278,10 +282,10 @@ const GHINT = {
   bilim_insani: /physicist|chemist|scientist|mathematician|biologist|inventor|astronomer|engineer|naturalist|philosopher/i,
   klasik_besteci: /composer|pianist|musician/i, nehir: /river/i, ada: /island|archipelago|country/i,
   antik_uygarlik: /civilization|empire|state|kingdom|culture|dynasty|country|people/i, savas_antlasma: /treaty|agreement|accord|conference|peace/i,
-  degerli_tas: /mineral|gemstone|gem|stone|crystal|metal/i, havayolu: /airline/i, otomobil_markasi: /company|brand|automaker|manufacturer|car|automobile|vehicle/i,
+  degerli_tas: /mineral|gemstone|gem|stone|crystal|metal/i, havayolu: /airline/i, otomobil_markasi: /company|brand|automaker|manufacturer|make/i,
   sarki: /song|single/i, spor_dali: /sport|game/i, spor_ekipmani: /equipment|sport|ball|gear|tool|object/i, muzik_aleti: /instrument/i,
   icecek: /drink|beverage|soda|brand|juice|food/i, telefon_markasi: /company|brand|manufacturer/i, baharat: /spice|herb|plant|food|seasoning/i,
-  peynir_cesidi: /cheese|food/i, tatli: /dessert|food|dish|cake|pastry|confection|sweet|pudding/i, kahvaltilik: /food|dish|drink|ingredient|bread|pastry|cheese|sausage|condiment|spread|vegetable|fruit/i,
+  peynir_cesidi: /cheese|food/i, tatli: /dessert|food|dish|cake|pastry|confection|sweet|pudding/i,
   ist_ilce: /district|neighbo|municipality|town|city|quarter|area/i, tr_il: /province|city|capital|town/i, ankara_ilce: /district|municipality|town|city|area/i,
   super_lig: /soccer club|football club|soccer team/i, cumhurbaskani: /president|politician|statesman|former|leader/i,
   sinan_yapisi: /mosque|building|bridge|structure|landmark|complex|tomb|bath|madrasa|historic|monument/i,
@@ -289,6 +293,12 @@ const GHINT = {
   turk_universitesi: /university|college|institute|school/i, milli_park_tr: /park|nature|mountain|lake|reserve|forest|valley|canyon|site|peninsula/i,
   turk_kebabi: /dish|food|kebab|cuisine|meat/i,
 };
+const HAYVAN_H = /animal|species|mammal|bird|fish|insect|reptile|amphibian|breed|organism|genus|family|order|whale|snake|primate|cat|dog/i, SPOR_H = /sport|game|activity/i, MEYVE_H = /fruit|berry|nut|plant|food/i, ULKE_H = /country|nation|state|kingdom|republic|island/i;
+['surungen', 'kedigil', 'kopekgil', 'balina_penguen', 'primat', 'siyah_beyaz_hayvan', 'col_hayvani'].forEach(p => { GHINT[p] = HAYVAN_H; });
+['kis_sporu', 'topla_spor', 'raket_sporu', 'su_sporu'].forEach(p => { GHINT[p] = SPOR_H; });
+['tropik_meyve', 'cekirdekli_meyve'].forEach(p => { GHINT[p] = MEYVE_H; });
+['ada_ulkesi', 'denizsiz_ulke', 'krallik', 'soldan_trafik', 'akdeniz_ulkesi', 'guney_ulkesi', 'ab_ulkesi', 'amerika_ulkesi'].forEach(p => { GHINT[p] = ULKE_H; });
+GHINT.uflemeli_calgi = /instrument/i;
 function scopeOf(q) {
   const s = SCOPE[q.id];
   if (GEO_OVERRIDE[q.id]) return GEO_OVERRIDE[q.id];
@@ -411,7 +421,7 @@ async function main() {
   const qs = loadQuestions().filter(q => !SKIP.has(q.id) && (!ONLY || ONLY.has(q.id)));
   let blocked = null;
   for (const q of qs) {
-    const pool = loadGlobal(path.join(ROOT, 'data/pool', q.pool + '.js')).PUSULLA_POOLS[q.pool];
+    const pool = loadGlobal(poolFile(q.pool)).PUSULLA_POOLS[q.pool];
     const sp = scopesOf(q);
     try {
       const runs = {};

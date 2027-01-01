@@ -1,0 +1,765 @@
+{
+ "pool": "buyucu_vampir",
+ "mode": "a",
+ "yearKind": "ilk-gorunus",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Harry Potter",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q43361",
+   "sl": 399
+  },
+  {
+   "label": "Hermione",
+   "aliases": [
+    "Hermione Granger"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q174009",
+   "sl": 398
+  },
+  {
+   "label": "Ron Weasley",
+   "aliases": [
+    "Ron"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q173998",
+   "sl": 397
+  },
+  {
+   "label": "Dumbledore",
+   "aliases": [
+    "Albus Dumbledore"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q712548",
+   "sl": 396
+  },
+  {
+   "label": "Voldemort",
+   "aliases": [
+    "Lord Voldemort"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q176132",
+   "sl": 395
+  },
+  {
+   "label": "Snape",
+   "aliases": [
+    "Severus Snape"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q176772",
+   "sl": 394
+  },
+  {
+   "label": "Draco Malfoy",
+   "aliases": [
+    "Malfoy"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q179641",
+   "sl": 393
+  },
+  {
+   "label": "Hagrid",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q177439",
+   "sl": 392
+  },
+  {
+   "label": "McGonagall",
+   "aliases": [
+    "Minerva McGonagall"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q192179",
+   "sl": 391
+  },
+  {
+   "label": "Sirius Black",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q713701",
+   "sl": 390
+  },
+  {
+   "label": "Bellatrix",
+   "aliases": [
+    "Bellatrix Lestrange"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1057918",
+   "sl": 389
+  },
+  {
+   "label": "Newt Scamander",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "m",
+   "sl": 388
+  },
+  {
+   "label": "Grindelwald",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "m",
+   "sl": 387
+  },
+  {
+   "label": "Gandalf",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "Q177499",
+   "sl": 386
+  },
+  {
+   "label": "Saruman",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q216489",
+   "sl": 385
+  },
+  {
+   "label": "Radagast",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Merlin",
+   "aliases": [],
+   "year": 1136,
+   "approx": true,
+   "src": "m",
+   "sl": 383
+  },
+  {
+   "label": "Morgan le Fay",
+   "aliases": [
+    "Morgana"
+   ],
+   "year": 1150,
+   "approx": true,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "Oz Büyücüsü",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "Q130295",
+   "sl": 381
+  },
+  {
+   "label": "Batının Kötü Cadısı",
+   "aliases": [
+    "Wicked Witch of the West",
+    "Elphaba"
+   ],
+   "year": 1900,
+   "approx": false,
+   "src": "Q3822980",
+   "sl": 380
+  },
+  {
+   "label": "Glinda",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "Q2292767",
+   "sl": 379
+  },
+  {
+   "label": "Gargamel",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q920224",
+   "sl": 378
+  },
+  {
+   "label": "Sabrina",
+   "aliases": [
+    "Genç Cadı Sabrina"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q17159169",
+   "sl": 377
+  },
+  {
+   "label": "Doctor Strange",
+   "aliases": [
+    "Doktor Strange"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q907767",
+   "sl": 376
+  },
+  {
+   "label": "Scarlet Witch",
+   "aliases": [
+    "Wanda",
+    "Wanda Maximoff"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q929285",
+   "sl": 375
+  },
+  {
+   "label": "Zatanna",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q860922",
+   "sl": 374
+  },
+  {
+   "label": "Agatha Harkness",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "Baba Yaga",
+   "aliases": [],
+   "year": 1755,
+   "approx": true,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "Beyaz Cadı",
+   "aliases": [
+    "Jadis"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q1997439",
+   "sl": 371
+  },
+  {
+   "label": "Ursula",
+   "aliases": [],
+   "year": 1837,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "Malefiz",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "Yennefer",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "m",
+   "sl": 368
+  },
+  {
+   "label": "Triss Merigold",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q4463198",
+   "sl": 367
+  },
+  {
+   "label": "Geralt",
+   "aliases": [
+    "Witcher Geralt"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q2492923",
+   "sl": 366
+  },
+  {
+   "label": "Prospero",
+   "aliases": [],
+   "year": 1611,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Winnie Sanderson",
+   "aliases": [
+    "Sanderson Kardeşler"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "Kiki",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q54557695",
+   "sl": 363
+  },
+  {
+   "label": "Willow Rosenberg",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1042244",
+   "sl": 362
+  },
+  {
+   "label": "Samantha Stephens",
+   "aliases": [
+    "Tatlı Cadı"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q1044635",
+   "sl": 361
+  },
+  {
+   "label": "Prue Halliwell",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1750877",
+   "sl": 360
+  },
+  {
+   "label": "Küçük Cadı",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "Q16673720",
+   "sl": 359
+  },
+  {
+   "label": "Medea",
+   "aliases": [],
+   "year": -431,
+   "approx": true,
+   "src": "Q286381",
+   "sl": 358
+  },
+  {
+   "label": "Kirke",
+   "aliases": [
+    "Circe"
+   ],
+   "year": -700,
+   "approx": true,
+   "src": "m",
+   "sl": 357
+  },
+  {
+   "label": "Faust",
+   "aliases": [],
+   "year": 1587,
+   "approx": false,
+   "src": "Q332885",
+   "sl": 356
+  },
+  {
+   "label": "Melisandre",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 355
+  },
+  {
+   "label": "Cafer",
+   "aliases": [
+    "Jafar"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q2331578",
+   "sl": 354
+  },
+  {
+   "label": "Yzma",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1143257",
+   "sl": 353
+  },
+  {
+   "label": "Dr. Facilier",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q27971928",
+   "sl": 352
+  },
+  {
+   "label": "Dracula",
+   "aliases": [
+    "Drakula",
+    "Kont Drakula"
+   ],
+   "year": 1897,
+   "approx": false,
+   "src": "Q41542",
+   "sl": 351
+  },
+  {
+   "label": "Edward Cullen",
+   "aliases": [
+    "Edward"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q191527",
+   "sl": 350
+  },
+  {
+   "label": "Bella Swan",
+   "aliases": [
+    "Bella"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q815759",
+   "sl": 349
+  },
+  {
+   "label": "Jacob Black",
+   "aliases": [
+    "Jacob"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2931710",
+   "sl": 348
+  },
+  {
+   "label": "Lestat",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q2295321",
+   "sl": 347
+  },
+  {
+   "label": "Louis",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q3260960",
+   "sl": 346
+  },
+  {
+   "label": "Damon Salvatore",
+   "aliases": [
+    "Damon"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q641424",
+   "sl": 345
+  },
+  {
+   "label": "Stefan Salvatore",
+   "aliases": [
+    "Stefan"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q1038555",
+   "sl": 344
+  },
+  {
+   "label": "Elena Gilbert",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q908634",
+   "sl": 343
+  },
+  {
+   "label": "Klaus Mikaelson",
+   "aliases": [
+    "Klaus"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q18343443",
+   "sl": 342
+  },
+  {
+   "label": "Nosferatu",
+   "aliases": [
+    "Kont Orlok"
+   ],
+   "year": 1922,
+   "approx": false,
+   "src": "Q151895",
+   "sl": 341
+  },
+  {
+   "label": "Carmilla",
+   "aliases": [],
+   "year": 1872,
+   "approx": false,
+   "src": "Q1043792",
+   "sl": 340
+  },
+  {
+   "label": "Blade",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q881024",
+   "sl": 339
+  },
+  {
+   "label": "Alucard",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q282514",
+   "sl": 338
+  },
+  {
+   "label": "Selene",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q3478091",
+   "sl": 337
+  },
+  {
+   "label": "Angel",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2005341",
+   "sl": 336
+  },
+  {
+   "label": "Spike",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1063142",
+   "sl": 335
+  },
+  {
+   "label": "Mavis",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 333
+  },
+  {
+   "label": "Kont Duckula",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "m",
+   "sl": 332
+  },
+  {
+   "label": "Kont Say",
+   "aliases": [
+    "Count von Count"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q12345",
+   "sl": 331
+  },
+  {
+   "label": "Kurt Adam",
+   "aliases": [
+    "Larry Talbot",
+    "The Wolf Man"
+   ],
+   "year": 1941,
+   "approx": false,
+   "src": "Q431873",
+   "sl": 330
+  },
+  {
+   "label": "Remus Lupin",
+   "aliases": [
+    "Lupin"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q208657",
+   "sl": 329
+  },
+  {
+   "label": "Scott McCall",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q17652204",
+   "sl": 328
+  },
+  {
+   "label": "Lucian",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "m",
+   "sl": 327
+  },
+  {
+   "label": "Morbius",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "m",
+   "sl": 326
+  },
+  {
+   "label": "Eli",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "m",
+   "sl": 325
+  },
+  {
+   "label": "Bill Compton",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "m",
+   "sl": 324
+  },
+  {
+   "label": "Lord Ruthven",
+   "aliases": [],
+   "year": 1819,
+   "approx": false,
+   "src": "Q3836784",
+   "sl": 323
+  },
+  {
+   "label": "Tyler Lockwood",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "m",
+   "sl": 322
+  },
+  {
+   "label": "Lady Dimitrescu",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q105988888",
+   "sl": 321
+  },
+  {
+   "label": "Astarion",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q123472476",
+   "sl": 320
+  },
+  {
+   "label": "Teen Wolf",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q1067125",
+   "sl": 319
+  },
+  {
+   "label": "Van Helsing",
+   "aliases": [],
+   "year": 1897,
+   "approx": false,
+   "src": "Q1622359",
+   "sl": 318
+  },
+  {
+   "label": "Rasputin",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2132040",
+   "sl": 316
+  },
+  {
+   "label": "Magica de Spell",
+   "aliases": [
+    "Cadı Hazel"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "m",
+   "sl": 315
+  },
+  {
+   "label": "Cadı Hazel (Looney Tunes)",
+   "aliases": [
+    "Witch Hazel"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "m",
+   "sl": 314
+  },
+  {
+   "label": "Hotel Transilvanya Drakula",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 313
+  },
+  {
+   "label": "Draculaura",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 310
+  }
+ ]
+}

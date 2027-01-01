@@ -1,0 +1,340 @@
+{
+ "pool": "kahve_zinciri",
+ "mode": "a",
+ "yearKind": "kurulus",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Starbucks",
+   "aliases": [
+    "starbaks"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q37158",
+   "sl": 93
+  },
+  {
+   "label": "Dunkin'",
+   "aliases": [
+    "Dunkin Donuts"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q847743",
+   "sl": 55
+  },
+  {
+   "label": "Tim Hortons",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q175106",
+   "sl": 36
+  },
+  {
+   "label": "Costa Coffee",
+   "aliases": [
+    "Costa"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q608845",
+   "sl": 30
+  },
+  {
+   "label": "Lavazza",
+   "aliases": [],
+   "year": 1895,
+   "approx": false,
+   "src": "Q543750",
+   "sl": 30
+  },
+  {
+   "label": "Nespresso",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q301301",
+   "sl": 30
+  },
+  {
+   "label": "McCafé",
+   "aliases": [
+    "McCafe"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q3114287",
+   "sl": 23
+  },
+  {
+   "label": "Illy",
+   "aliases": [
+    "illy Caffè"
+   ],
+   "year": 1933,
+   "approx": false,
+   "src": "Q969999",
+   "sl": 22
+  },
+  {
+   "label": "Tchibo",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q564213",
+   "sl": 21
+  },
+  {
+   "label": "Luckin Coffee",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q56811344",
+   "sl": 18
+  },
+  {
+   "label": "Gloria Jean's",
+   "aliases": [
+    "Gloria Jeans"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q2666365",
+   "sl": 17
+  },
+  {
+   "label": "Peet's Coffee",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q1094101",
+   "sl": 16
+  },
+  {
+   "label": "The Coffee Bean & Tea Leaf",
+   "aliases": [
+    "Coffee Bean"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q1141384",
+   "sl": 15
+  },
+  {
+   "label": "Julius Meinl",
+   "aliases": [],
+   "year": 1862,
+   "approx": false,
+   "src": "Q670154",
+   "sl": 13
+  },
+  {
+   "label": "Caffè Nero",
+   "aliases": [
+    "Nero",
+    "Cafe Nero"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q675808",
+   "sl": 12
+  },
+  {
+   "label": "Doutor Coffee",
+   "aliases": [
+    "Doutor"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q5302338",
+   "sl": 10
+  },
+  {
+   "label": "Caribou Coffee",
+   "aliases": [
+    "Caribou"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q5039494",
+   "sl": 8
+  },
+  {
+   "label": "Blue Bottle Coffee",
+   "aliases": [
+    "Blue Bottle"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q4928917",
+   "sl": 8
+  },
+  {
+   "label": "Barista",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q644735",
+   "sl": 8
+  },
+  {
+   "label": "Second Cup",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q862180",
+   "sl": 7
+  },
+  {
+   "label": "Joe & The Juice",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q26221514",
+   "sl": 7
+  },
+  {
+   "label": "Tully's Coffee",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q3541983",
+   "sl": 7
+  },
+  {
+   "label": "Dutch Bros",
+   "aliases": [
+    "Dutch Bros. Coffee"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q5317253",
+   "sl": 6
+  },
+  {
+   "label": "%Arabica",
+   "aliases": [
+    "Arabica"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q107639197",
+   "sl": 5
+  },
+  {
+   "label": "Robert's Coffee",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q1445337",
+   "sl": 5
+  },
+  {
+   "label": "Coffee Republic",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q5140923",
+   "sl": 4
+  },
+  {
+   "label": "Kahve Dünyası",
+   "aliases": [],
+   "year": 2004,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Espressolab",
+   "aliases": [
+    "Espresso Lab"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q97599059",
+   "sl": 3
+  },
+  {
+   "label": "Mikel Coffee",
+   "aliases": [
+    "Mikel"
+   ],
+   "year": 2008,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Coffy",
+   "aliases": [],
+   "year": 2020,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Kahve Diyarı",
+   "aliases": [],
+   "year": 2007,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Pret A Manger",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q2109109",
+   "sl": 3
+  },
+  {
+   "label": "Kurukahveci Mehmet Efendi",
+   "aliases": [
+    "Mehmet Efendi"
+   ],
+   "year": 1871,
+   "approx": false,
+   "src": "Q12810467",
+   "sl": 3
+  },
+  {
+   "label": "Kronotrop",
+   "aliases": [],
+   "year": 2012,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Juan Valdez",
+   "aliases": [
+    "Juan Valdez Café"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q6301102",
+   "sl": 3
+  },
+  {
+   "label": "Cotti Coffee",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q123370986",
+   "sl": 3
+  },
+  {
+   "label": "Kopi Kenangan",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q97221992",
+   "sl": 3
+  }
+ ],
+ "onay": true
+}

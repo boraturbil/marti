@@ -1,0 +1,1407 @@
+{
+ "pool": "insa_oyunu",
+ "mode": "a",
+ "yearKind": "piyasa-cikisi",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Minecraft",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q49740",
+   "sl": 399
+  },
+  {
+   "label": "Roblox",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q692989",
+   "sl": 398
+  },
+  {
+   "label": "Terraria",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q332697",
+   "sl": 397
+  },
+  {
+   "label": "The Sims",
+   "aliases": [
+    "Sims"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q184816",
+   "sl": 396
+  },
+  {
+   "label": "The Sims 2",
+   "aliases": [
+    "Sims 2"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q182771",
+   "sl": 395
+  },
+  {
+   "label": "The Sims 3",
+   "aliases": [
+    "Sims 3"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q185482",
+   "sl": 394
+  },
+  {
+   "label": "The Sims 4",
+   "aliases": [
+    "Sims 4"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q12579896",
+   "sl": 393
+  },
+  {
+   "label": "SimCity",
+   "aliases": [
+    "Sim City"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q7798922",
+   "sl": 392
+  },
+  {
+   "label": "SimCity 2000",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1767176",
+   "sl": 391
+  },
+  {
+   "label": "SimCity 3000",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1750905",
+   "sl": 390
+  },
+  {
+   "label": "SimCity 4",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q719670",
+   "sl": 389
+  },
+  {
+   "label": "SimCity (2013)",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q917647",
+   "sl": 388
+  },
+  {
+   "label": "Cities: Skylines",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18149274",
+   "sl": 387
+  },
+  {
+   "label": "Cities: Skylines II",
+   "aliases": [
+    "Cities Skylines 2"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q116995799",
+   "sl": 386
+  },
+  {
+   "label": "Fortnite",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q349375",
+   "sl": 385
+  },
+  {
+   "label": "Garry's Mod",
+   "aliases": [
+    "Gmod"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q837923",
+   "sl": 384
+  },
+  {
+   "label": "LittleBigPlanet",
+   "aliases": [
+    "Little Big Planet"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q6579517",
+   "sl": 383
+  },
+  {
+   "label": "Rust",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q15304961",
+   "sl": 382
+  },
+  {
+   "label": "ARK: Survival Evolved",
+   "aliases": [
+    "ARK"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20031747",
+   "sl": 381
+  },
+  {
+   "label": "Valheim",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q105100327",
+   "sl": 380
+  },
+  {
+   "label": "Factorio",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q16972008",
+   "sl": 379
+  },
+  {
+   "label": "Satisfactory",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q62049495",
+   "sl": 378
+  },
+  {
+   "label": "RollerCoaster Tycoon",
+   "aliases": [
+    "Roller Coaster Tycoon"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q5800778",
+   "sl": 377
+  },
+  {
+   "label": "RollerCoaster Tycoon 2",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q928874",
+   "sl": 376
+  },
+  {
+   "label": "RollerCoaster Tycoon 3",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q901405",
+   "sl": 375
+  },
+  {
+   "label": "Zoo Tycoon",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q220102",
+   "sl": 374
+  },
+  {
+   "label": "Planet Coaster",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q19744696",
+   "sl": 373
+  },
+  {
+   "label": "Planet Zoo",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q63339904",
+   "sl": 372
+  },
+  {
+   "label": "Theme Park",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1543280",
+   "sl": 371
+  },
+  {
+   "label": "Theme Hospital",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q588710",
+   "sl": 370
+  },
+  {
+   "label": "Two Point Hospital",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q47474030",
+   "sl": 369
+  },
+  {
+   "label": "Transport Tycoon",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q651591",
+   "sl": 368
+  },
+  {
+   "label": "OpenTTD",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q725120",
+   "sl": 367
+  },
+  {
+   "label": "Railroad Tycoon",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q5400123",
+   "sl": 366
+  },
+  {
+   "label": "Tropico",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1050924",
+   "sl": 365
+  },
+  {
+   "label": "Tropico 6",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q52521135",
+   "sl": 364
+  },
+  {
+   "label": "Frostpunk",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q50356175",
+   "sl": 363
+  },
+  {
+   "label": "Banished",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q12145459",
+   "sl": 362
+  },
+  {
+   "label": "Caesar III",
+   "aliases": [
+    "Caesar 3"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q908008",
+   "sl": 361
+  },
+  {
+   "label": "Pharaoh",
+   "aliases": [
+    "Firavun"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q717202",
+   "sl": 360
+  },
+  {
+   "label": "Zeus: Master of Olympus",
+   "aliases": [
+    "Zeus"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q736865",
+   "sl": 359
+  },
+  {
+   "label": "Emperor: Rise of the Middle Kingdom",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q510054",
+   "sl": 358
+  },
+  {
+   "label": "Anno 1800",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q52432849",
+   "sl": 357
+  },
+  {
+   "label": "Anno 1602",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q567250",
+   "sl": 356
+  },
+  {
+   "label": "The Settlers",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q17048660",
+   "sl": 355
+  },
+  {
+   "label": "Stronghold",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q846549",
+   "sl": 354
+  },
+  {
+   "label": "Dwarf Fortress",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q248810",
+   "sl": 353
+  },
+  {
+   "label": "RimWorld",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q19581568",
+   "sl": 352
+  },
+  {
+   "label": "Prison Architect",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q7245729",
+   "sl": 351
+  },
+  {
+   "label": "Kerbal Space Program",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q1471545",
+   "sl": 350
+  },
+  {
+   "label": "Space Engineers",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q15269265",
+   "sl": 349
+  },
+  {
+   "label": "Subnautica",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q21039915",
+   "sl": 348
+  },
+  {
+   "label": "Don't Starve",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3208174",
+   "sl": 347
+  },
+  {
+   "label": "Raft",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q55084497",
+   "sl": 346
+  },
+  {
+   "label": "The Forest",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q16267841",
+   "sl": 345
+  },
+  {
+   "label": "Stardew Valley",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q23013817",
+   "sl": 344
+  },
+  {
+   "label": "Farming Simulator",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1804779",
+   "sl": 343
+  },
+  {
+   "label": "Animal Crossing: New Horizons",
+   "aliases": [
+    "Animal Crossing"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q64566657",
+   "sl": 342
+  },
+  {
+   "label": "Animal Crossing (2001)",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q5345827",
+   "sl": 341
+  },
+  {
+   "label": "Lego Worlds",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20024451",
+   "sl": 340
+  },
+  {
+   "label": "Lego Fortnite",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q123698368",
+   "sl": 339
+  },
+  {
+   "label": "Super Mario Maker",
+   "aliases": [
+    "Mario Maker"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17164955",
+   "sl": 338
+  },
+  {
+   "label": "Starbound",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q6332857",
+   "sl": 337
+  },
+  {
+   "label": "No Man's Sky",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q15297043",
+   "sl": 336
+  },
+  {
+   "label": "Astroneer",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q28044889",
+   "sl": 335
+  },
+  {
+   "label": "Scrap Mechanic",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q55084488",
+   "sl": 334
+  },
+  {
+   "label": "Besiege",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q21152203",
+   "sl": 333
+  },
+  {
+   "label": "Poly Bridge",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q55099390",
+   "sl": 332
+  },
+  {
+   "label": "World of Goo",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q637312",
+   "sl": 331
+  },
+  {
+   "label": "Spore",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q210844",
+   "sl": 330
+  },
+  {
+   "label": "Black & White",
+   "aliases": [
+    "Black and White"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q880022",
+   "sl": 329
+  },
+  {
+   "label": "Clash of Clans",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q13399098",
+   "sl": 328
+  },
+  {
+   "label": "Hay Day",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q15984270",
+   "sl": 327
+  },
+  {
+   "label": "FarmVille",
+   "aliases": [
+    "Farm Ville"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q719337",
+   "sl": 326
+  },
+  {
+   "label": "CityVille",
+   "aliases": [
+    "City Ville"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q76794",
+   "sl": 325
+  },
+  {
+   "label": "Township",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q19658446",
+   "sl": 324
+  },
+  {
+   "label": "Megapolis",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q117116520",
+   "sl": 323
+  },
+  {
+   "label": "SimCity BuildIt",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q20796085",
+   "sl": 322
+  },
+  {
+   "label": "The Sims FreePlay",
+   "aliases": [
+    "Sims Freeplay"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q3990161",
+   "sl": 321
+  },
+  {
+   "label": "The Sims Mobile",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q30092983",
+   "sl": 320
+  },
+  {
+   "label": "Fallout Shelter",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20116199",
+   "sl": 319
+  },
+  {
+   "label": "Palworld",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q113989188",
+   "sl": 318
+  },
+  {
+   "label": "Enshrouded",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q122914994",
+   "sl": 317
+  },
+  {
+   "label": "Conan Exiles",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q28753362",
+   "sl": 316
+  },
+  {
+   "label": "7 Days to Die",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q14753828",
+   "sl": 315
+  },
+  {
+   "label": "Dragon Quest Builders",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20679959",
+   "sl": 314
+  },
+  {
+   "label": "Teardown",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q82791936",
+   "sl": 313
+  },
+  {
+   "label": "Powder Toy",
+   "aliases": [
+    "The Powder Toy"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q10853009",
+   "sl": 312
+  },
+  {
+   "label": "Incredible Machine",
+   "aliases": [
+    "The Incredible Machine"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1194063",
+   "sl": 311
+  },
+  {
+   "label": "Crazy Machines",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1139254",
+   "sl": 310
+  },
+  {
+   "label": "Core Keeper",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q111226203",
+   "sl": 309
+  },
+  {
+   "label": "House Flipper",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q55381990",
+   "sl": 308
+  },
+  {
+   "label": "PowerWash Simulator",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q107303968",
+   "sl": 307
+  },
+  {
+   "label": "Manor Lords",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q97338068",
+   "sl": 306
+  },
+  {
+   "label": "Townscaper",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q97574737",
+   "sl": 305
+  },
+  {
+   "label": "Surviving Mars",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q30639185",
+   "sl": 304
+  },
+  {
+   "label": "Oxygen Not Included",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q28232693",
+   "sl": 303
+  },
+  {
+   "label": "Timberborn",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q104704303",
+   "sl": 302
+  },
+  {
+   "label": "Mini World",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q48938271",
+   "sl": 300
+  },
+  {
+   "label": "Unturned",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q17501827",
+   "sl": 299
+  },
+  {
+   "label": "Trackmania",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q813266",
+   "sl": 298
+  },
+  {
+   "label": "Habbo",
+   "aliases": [
+    "Habbo Hotel"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q743920",
+   "sl": 297
+  },
+  {
+   "label": "Second Life",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q106827",
+   "sl": 296
+  },
+  {
+   "label": "Monopoly Tycoon",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1787009",
+   "sl": 295
+  },
+  {
+   "label": "Game Dev Tycoon",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q13077230",
+   "sl": 294
+  },
+  {
+   "label": "Mad Games Tycoon",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q68207241",
+   "sl": 293
+  },
+  {
+   "label": "Project Zomboid",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3603390",
+   "sl": 292
+  },
+  {
+   "label": "Grounded",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q96418509",
+   "sl": 291
+  },
+  {
+   "label": "Sons of the Forest",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q110379185",
+   "sl": 290
+  },
+  {
+   "label": "Hytale",
+   "aliases": [],
+   "year": 2026,
+   "approx": false,
+   "src": "Q60187866",
+   "sl": 29
+  },
+  {
+   "label": "Minecraft Earth",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q63927755",
+   "sl": 28
+  },
+  {
+   "label": "MySims",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1750429",
+   "sl": 26
+  },
+  {
+   "label": "City Life",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1133782",
+   "sl": 23
+  },
+  {
+   "label": "Caesar IV",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1261992",
+   "sl": 23
+  },
+  {
+   "label": "SimCity Societies",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1750895",
+   "sl": 23
+  },
+  {
+   "label": "Tropico 5",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q14737197",
+   "sl": 23
+  },
+  {
+   "label": "Bu, Benim Savaşımdır",
+   "aliases": [
+    "This War of Mine"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q16743212",
+   "sl": 23
+  },
+  {
+   "label": "Anno 2070",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q128291",
+   "sl": 22
+  },
+  {
+   "label": "Anno 1404",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q567246",
+   "sl": 21
+  },
+  {
+   "label": "Cities XL",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1067441",
+   "sl": 21
+  },
+  {
+   "label": "Harvest Moon 64",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2702506",
+   "sl": 21
+  },
+  {
+   "label": "Cities in Motion",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q867658",
+   "sl": 20
+  },
+  {
+   "label": "SimTower",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1057055",
+   "sl": 20
+  },
+  {
+   "label": "The Settlers II",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1995487",
+   "sl": 20
+  },
+  {
+   "label": "Banjo-Kazooie: Nuts & Bolts",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q806592",
+   "sl": 19
+  },
+  {
+   "label": "ActRaiser",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q343033",
+   "sl": 18
+  },
+  {
+   "label": "Immortal Cities: Children of the Nile",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q604773",
+   "sl": 18
+  },
+  {
+   "label": "Simutrans",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q931056",
+   "sl": 18
+  },
+  {
+   "label": "CivCity: Rome",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2063462",
+   "sl": 18
+  },
+  {
+   "label": "Tropico 2: Pirate Cove",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2271529",
+   "sl": 18
+  },
+  {
+   "label": "Anno 2205",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20144161",
+   "sl": 18
+  },
+  {
+   "label": "Subnautica: Below Zero",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q56432842",
+   "sl": 18
+  },
+  {
+   "label": "SimCity Creator",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q547836",
+   "sl": 17
+  },
+  {
+   "label": "The Simpsons: Tapped Out",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q768821",
+   "sl": 17
+  },
+  {
+   "label": "SimFarm",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1146191",
+   "sl": 17
+  },
+  {
+   "label": "Cult of the Lamb",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q108273566",
+   "sl": 17
+  },
+  {
+   "label": "Caesar",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1025416",
+   "sl": 16
+  },
+  {
+   "label": "SimCity DS",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1192060",
+   "sl": 16
+  },
+  {
+   "label": "SimCity 64",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q2545123",
+   "sl": 16
+  },
+  {
+   "label": "Harvest Moon: Animal Parade",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q2701206",
+   "sl": 16
+  },
+  {
+   "label": "Cities in Motion 2",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3205367",
+   "sl": 16
+  },
+  {
+   "label": "Minicraft",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q3858424",
+   "sl": 16
+  },
+  {
+   "label": "Stranded Deep",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q19360224",
+   "sl": 16
+  },
+  {
+   "label": "Traffic Giant",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1079127",
+   "sl": 15
+  },
+  {
+   "label": "Dreams",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q22000976",
+   "sl": 15
+  },
+  {
+   "label": "Ancestors: The Humankind Odyssey",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q55080111",
+   "sl": 15
+  },
+  {
+   "label": "WorldBox",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q76916723",
+   "sl": 15
+  },
+  {
+   "label": "The Settlers IV",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2363298",
+   "sl": 14
+  },
+  {
+   "label": "The Settlers III",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q2579674",
+   "sl": 14
+  },
+  {
+   "label": "Workers & Resources: Soviet Republic",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q65051080",
+   "sl": 14
+  },
+  {
+   "label": "Green Hell",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q68573911",
+   "sl": 14
+  },
+  {
+   "label": "Ace of Spades",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q1053797",
+   "sl": 13
+  },
+  {
+   "label": "Hamurabi",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q1646143",
+   "sl": 13
+  },
+  {
+   "label": "The Settlers 7: Paths to a Kingdom",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1814358",
+   "sl": 13
+  },
+  {
+   "label": "SimSafari",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q2609037",
+   "sl": 13
+  },
+  {
+   "label": "The Settlers: Rise of an Empire",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q3522664",
+   "sl": 13
+  },
+  {
+   "label": "Growtopia",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q20379504",
+   "sl": 13
+  },
+  {
+   "label": "Spiritfarer",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q80533334",
+   "sl": 13
+  },
+  {
+   "label": "V Rising",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q112055534",
+   "sl": 13
+  },
+  {
+   "label": "SimTown",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q201390",
+   "sl": 12
+  },
+  {
+   "label": "Lord of Ultima",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1065375",
+   "sl": 12
+  },
+  {
+   "label": "Caesar II",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1079765",
+   "sl": 12
+  },
+  {
+   "label": "Theme Park World",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1399967",
+   "sl": 12
+  },
+  {
+   "label": "Cities XL 2011",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q2424926",
+   "sl": 12
+  },
+  {
+   "label": "Harvest Moon: Tree of Tranquility",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q2700360",
+   "sl": 12
+  },
+  {
+   "label": "RollerCoaster Tycoon World",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q17042829",
+   "sl": 12
+  },
+  {
+   "label": "Dragon Quest Builders 2",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q52161838",
+   "sl": 12
+  },
+  {
+   "label": "Mindustry",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q57206016",
+   "sl": 12
+  },
+  {
+   "label": "The Alters",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q112435027",
+   "sl": 12
+  }
+ ],
+ "onay": true
+}

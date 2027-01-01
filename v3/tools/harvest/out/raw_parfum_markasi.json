@@ -1,0 +1,961 @@
+{
+ "pool": "parfum_markasi",
+ "mode": "a",
+ "yearKind": "kurulus",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Chanel",
+   "aliases": [],
+   "year": 1910,
+   "approx": false,
+   "src": "Q218115",
+   "sl": 399
+  },
+  {
+   "label": "Dior",
+   "aliases": [
+    "Christian Dior"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q542767",
+   "sl": 398
+  },
+  {
+   "label": "Yves Saint Laurent",
+   "aliases": [
+    "YSL"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q2282172",
+   "sl": 397
+  },
+  {
+   "label": "Paco Rabanne",
+   "aliases": [
+    "Rabanne"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q467754",
+   "sl": 396
+  },
+  {
+   "label": "Versace",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q696376",
+   "sl": 395
+  },
+  {
+   "label": "Giorgio Armani",
+   "aliases": [
+    "Armani",
+    "Emporio Armani"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q635484",
+   "sl": 394
+  },
+  {
+   "label": "Calvin Klein",
+   "aliases": [
+    "CK"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q1068628",
+   "sl": 393
+  },
+  {
+   "label": "Hugo Boss",
+   "aliases": [
+    "Boss"
+   ],
+   "year": 1924,
+   "approx": false,
+   "src": "Q491627",
+   "sl": 392
+  },
+  {
+   "label": "Gucci",
+   "aliases": [],
+   "year": 1921,
+   "approx": false,
+   "src": "Q178516",
+   "sl": 391
+  },
+  {
+   "label": "Lancôme",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "Q1541268",
+   "sl": 390
+  },
+  {
+   "label": "Carolina Herrera",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q29017366",
+   "sl": 389
+  },
+  {
+   "label": "Jean Paul Gaultier",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q242868",
+   "sl": 388
+  },
+  {
+   "label": "Lacoste",
+   "aliases": [],
+   "year": 1933,
+   "approx": false,
+   "src": "Q309031",
+   "sl": 387
+  },
+  {
+   "label": "Dolce & Gabbana",
+   "aliases": [
+    "D&G"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q214480",
+   "sl": 386
+  },
+  {
+   "label": "Givenchy",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q759210",
+   "sl": 385
+  },
+  {
+   "label": "Guerlain",
+   "aliases": [],
+   "year": 1828,
+   "approx": false,
+   "src": "Q1553251",
+   "sl": 384
+  },
+  {
+   "label": "Hermès",
+   "aliases": [],
+   "year": 1837,
+   "approx": false,
+   "src": "Q843887",
+   "sl": 383
+  },
+  {
+   "label": "Tom Ford",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q318149",
+   "sl": 382
+  },
+  {
+   "label": "Jo Malone",
+   "aliases": [
+    "Jo Malone London"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q20724743",
+   "sl": 381
+  },
+  {
+   "label": "Creed",
+   "aliases": [],
+   "year": 1760,
+   "approx": false,
+   "src": "Q1139471",
+   "sl": 380
+  },
+  {
+   "label": "Maison Francis Kurkdjian",
+   "aliases": [
+    "Kurkdjian"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q104381586",
+   "sl": 379
+  },
+  {
+   "label": "Davidoff",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q142174894",
+   "sl": 378
+  },
+  {
+   "label": "Burberry",
+   "aliases": [],
+   "year": 1856,
+   "approx": false,
+   "src": "Q390107",
+   "sl": 377
+  },
+  {
+   "label": "Bvlgari",
+   "aliases": [
+    "Bulgari"
+   ],
+   "year": 1884,
+   "approx": false,
+   "src": "Q752515",
+   "sl": 376
+  },
+  {
+   "label": "Prada",
+   "aliases": [],
+   "year": 1913,
+   "approx": false,
+   "src": "Q193136",
+   "sl": 375
+  },
+  {
+   "label": "Valentino",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q649646",
+   "sl": 374
+  },
+  {
+   "label": "Azzaro",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "Thierry Mugler",
+   "aliases": [
+    "Mugler"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "Kenzo",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q895795",
+   "sl": 371
+  },
+  {
+   "label": "Issey Miyake",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q469027",
+   "sl": 370
+  },
+  {
+   "label": "Cacharel",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q576316",
+   "sl": 369
+  },
+  {
+   "label": "Nina Ricci",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "Q1439858",
+   "sl": 368
+  },
+  {
+   "label": "Chloé",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q1075391",
+   "sl": 367
+  },
+  {
+   "label": "Marc Jacobs",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Montblanc",
+   "aliases": [
+    "Mont Blanc"
+   ],
+   "year": 1906,
+   "approx": false,
+   "src": "Q142691",
+   "sl": 365
+  },
+  {
+   "label": "Cartier",
+   "aliases": [],
+   "year": 1847,
+   "approx": false,
+   "src": "Q538587",
+   "sl": 364
+  },
+  {
+   "label": "Ralph Lauren",
+   "aliases": [
+    "Polo Ralph Lauren"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "Q1641437",
+   "sl": 363
+  },
+  {
+   "label": "Diesel",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q158285",
+   "sl": 362
+  },
+  {
+   "label": "DKNY",
+   "aliases": [
+    "Donna Karan"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q938773",
+   "sl": 361
+  },
+  {
+   "label": "Elizabeth Arden",
+   "aliases": [],
+   "year": 1910,
+   "approx": false,
+   "src": "Q235509",
+   "sl": 360
+  },
+  {
+   "label": "Estée Lauder",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q1260606",
+   "sl": 359
+  },
+  {
+   "label": "Clinique",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q2655764",
+   "sl": 358
+  },
+  {
+   "label": "Narciso Rodriguez",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1775942",
+   "sl": 357
+  },
+  {
+   "label": "Viktor & Rolf",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q2707765",
+   "sl": 356
+  },
+  {
+   "label": "Byredo",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q30595852",
+   "sl": 355
+  },
+  {
+   "label": "Le Labo",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q29469190",
+   "sl": 354
+  },
+  {
+   "label": "Diptyque",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "Q1227345",
+   "sl": 353
+  },
+  {
+   "label": "Penhaligon's",
+   "aliases": [],
+   "year": 1870,
+   "approx": false,
+   "src": "Q3374732",
+   "sl": 352
+  },
+  {
+   "label": "Acqua di Parma",
+   "aliases": [],
+   "year": 1916,
+   "approx": false,
+   "src": "Q2056628",
+   "sl": 351
+  },
+  {
+   "label": "Amouage",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q2843943",
+   "sl": 350
+  },
+  {
+   "label": "Parfums de Marly",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q106103930",
+   "sl": 346
+  },
+  {
+   "label": "Nishane",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q138576985",
+   "sl": 345
+  },
+  {
+   "label": "Frederic Malle",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q3090004",
+   "sl": 341
+  },
+  {
+   "label": "L'Artisan Parfumeur",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q6455604",
+   "sl": 340
+  },
+  {
+   "label": "4711",
+   "aliases": [],
+   "year": 1799,
+   "approx": false,
+   "src": "Q236101",
+   "sl": 338
+  },
+  {
+   "label": "Rebul",
+   "aliases": [
+    "Atelier Rebul"
+   ],
+   "year": 1895,
+   "approx": false,
+   "src": "Q126811307",
+   "sl": 337
+  },
+  {
+   "label": "Bargello",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 336
+  },
+  {
+   "label": "D&P",
+   "aliases": [
+    "D&P Perfumum"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 335
+  },
+  {
+   "label": "Eyfel",
+   "aliases": [
+    "Eyfel Parfüm"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 334
+  },
+  {
+   "label": "Loris",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 333
+  },
+  {
+   "label": "Farmasi",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q119168262",
+   "sl": 332
+  },
+  {
+   "label": "Avon",
+   "aliases": [],
+   "year": 1886,
+   "approx": false,
+   "src": "Q791285",
+   "sl": 331
+  },
+  {
+   "label": "Oriflame",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q730893",
+   "sl": 330
+  },
+  {
+   "label": "Hunca",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 329
+  },
+  {
+   "label": "Emotion",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 328
+  },
+  {
+   "label": "Axe",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q791930",
+   "sl": 327
+  },
+  {
+   "label": "Old Spice",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "Q2325626",
+   "sl": 326
+  },
+  {
+   "label": "Adidas",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q3895",
+   "sl": 325
+  },
+  {
+   "label": "Nike",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q483915",
+   "sl": 324
+  },
+  {
+   "label": "Puma",
+   "aliases": [],
+   "year": 1948,
+   "approx": false,
+   "src": "Q157064",
+   "sl": 323
+  },
+  {
+   "label": "Zara",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q147662",
+   "sl": 322
+  },
+  {
+   "label": "Victoria's Secret",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q332477",
+   "sl": 321
+  },
+  {
+   "label": "Bath & Body Works",
+   "aliases": [
+    "Bath and Body Works"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q810773",
+   "sl": 320
+  },
+  {
+   "label": "The Body Shop",
+   "aliases": [
+    "Body Shop"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q837851",
+   "sl": 319
+  },
+  {
+   "label": "Yves Rocher",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q1477321",
+   "sl": 318
+  },
+  {
+   "label": "L'Occitane",
+   "aliases": [
+    "L'Occitane en Provence"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q1880676",
+   "sl": 317
+  },
+  {
+   "label": "Lattafa",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q138766541",
+   "sl": 316
+  },
+  {
+   "label": "Salvatore Ferragamo",
+   "aliases": [
+    "Ferragamo"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "Q3946053",
+   "sl": 309
+  },
+  {
+   "label": "Moschino",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q659863",
+   "sl": 308
+  },
+  {
+   "label": "Trussardi",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "Q2456630",
+   "sl": 307
+  },
+  {
+   "label": "Roberto Cavalli",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q3938666",
+   "sl": 306
+  },
+  {
+   "label": "Balenciaga",
+   "aliases": [],
+   "year": 1917,
+   "approx": false,
+   "src": "Q1530892",
+   "sl": 305
+  },
+  {
+   "label": "Bottega Veneta",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q894874",
+   "sl": 304
+  },
+  {
+   "label": "Loewe",
+   "aliases": [],
+   "year": 1846,
+   "approx": false,
+   "src": "Q966905",
+   "sl": 303
+  },
+  {
+   "label": "Louis Vuitton",
+   "aliases": [],
+   "year": 1854,
+   "approx": false,
+   "src": "Q191485",
+   "sl": 302
+  },
+  {
+   "label": "Chopard",
+   "aliases": [],
+   "year": 1860,
+   "approx": false,
+   "src": "Q670112",
+   "sl": 301
+  },
+  {
+   "label": "Escada",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q600986",
+   "sl": 297
+  },
+  {
+   "label": "Jil Sander",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q17101930",
+   "sl": 296
+  },
+  {
+   "label": "Elie Saab",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q456638",
+   "sl": 295
+  },
+  {
+   "label": "Juicy Couture",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1568588",
+   "sl": 294
+  },
+  {
+   "label": "Jimmy Choo",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q5213855",
+   "sl": 293
+  },
+  {
+   "label": "Michael Kors",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 292
+  },
+  {
+   "label": "Coach",
+   "aliases": [],
+   "year": 1941,
+   "approx": false,
+   "src": "Q727697",
+   "sl": 291
+  },
+  {
+   "label": "Tommy Hilfiger",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q634881",
+   "sl": 290
+  },
+  {
+   "label": "Abercrombie & Fitch",
+   "aliases": [
+    "Abercrombie"
+   ],
+   "year": 1892,
+   "approx": false,
+   "src": "Q319344",
+   "sl": 289
+  },
+  {
+   "label": "Police",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q3907262",
+   "sl": 288
+  },
+  {
+   "label": "Benetton",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q817139",
+   "sl": 287
+  },
+  {
+   "label": "Mexx",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q1837290",
+   "sl": 286
+  },
+  {
+   "label": "Maison Margiela",
+   "aliases": [
+    "Margiela",
+    "Martin Margiela"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q1726925",
+   "sl": 283
+  },
+  {
+   "label": "Comme des Garçons",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q1115170",
+   "sl": 282
+  },
+  {
+   "label": "Houbigant",
+   "aliases": [],
+   "year": 1775,
+   "approx": false,
+   "src": "Q731488",
+   "sl": 281
+  },
+  {
+   "label": "Coty",
+   "aliases": [],
+   "year": 1904,
+   "approx": false,
+   "src": "Q1104787",
+   "sl": 280
+  },
+  {
+   "label": "Caron",
+   "aliases": [],
+   "year": 1904,
+   "approx": false,
+   "src": "Q3365052",
+   "sl": 279
+  },
+  {
+   "label": "Lanvin",
+   "aliases": [],
+   "year": 1889,
+   "approx": false,
+   "src": "Q866899",
+   "sl": 278
+  },
+  {
+   "label": "Rochas",
+   "aliases": [],
+   "year": 1925,
+   "approx": false,
+   "src": "Q1578717",
+   "sl": 277
+  },
+  {
+   "label": "Jean Patou",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q1229352",
+   "sl": 276
+  },
+  {
+   "label": "Lalique",
+   "aliases": [],
+   "year": 1888,
+   "approx": false,
+   "src": "Q2406369",
+   "sl": 275
+  },
+  {
+   "label": "Zadig & Voltaire",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q3574548",
+   "sl": 271
+  },
+  {
+   "label": "Pierre Cardin",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q22921009",
+   "sl": 270
+  },
+  {
+   "label": "Shiseido",
+   "aliases": [],
+   "year": 1872,
+   "approx": false,
+   "src": "Q728185",
+   "sl": 268
+  },
+  {
+   "label": "Ferrari",
+   "aliases": [],
+   "year": 1939,
+   "approx": false,
+   "src": "Q27586",
+   "sl": 266
+  },
+  {
+   "label": "Bentley",
+   "aliases": [],
+   "year": 1919,
+   "approx": false,
+   "src": "Q27224",
+   "sl": 265
+  },
+  {
+   "label": "Lush",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1585448",
+   "sl": 263
+  }
+ ],
+ "onay": true
+}

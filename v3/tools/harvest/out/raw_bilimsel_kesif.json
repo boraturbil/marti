@@ -1,0 +1,1095 @@
+{
+ "pool": "bilimsel_kesif",
+ "mode": "a",
+ "yearKind": "kesif",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Yer çekimi",
+   "aliases": [
+    "Yerçekimi",
+    "Kütle çekimi",
+    "Kütleçekim yasası",
+    "Evrensel çekim yasası"
+   ],
+   "year": 1687,
+   "approx": false,
+   "src": "m",
+   "sl": 399
+  },
+  {
+   "label": "Görelilik",
+   "aliases": [
+    "İzafiyet",
+    "Görelilik teorisi",
+    "İzafiyet teorisi",
+    "Özel görelilik"
+   ],
+   "year": 1905,
+   "approx": false,
+   "src": "Q43514",
+   "sl": 398
+  },
+  {
+   "label": "Genel görelilik",
+   "aliases": [],
+   "year": 1915,
+   "approx": false,
+   "src": "Q11452",
+   "sl": 397
+  },
+  {
+   "label": "Penisilin",
+   "aliases": [
+    "Penisilinin keşfi"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "Q12190",
+   "sl": 396
+  },
+  {
+   "label": "DNA'nın yapısı",
+   "aliases": [
+    "DNA",
+    "DNA sarmalı"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q3771876",
+   "sl": 395
+  },
+  {
+   "label": "Evrim",
+   "aliases": [
+    "Evrim teorisi",
+    "Doğal seçilim"
+   ],
+   "year": 1859,
+   "approx": false,
+   "src": "Q43478",
+   "sl": 394
+  },
+  {
+   "label": "X ışını",
+   "aliases": [
+    "X ışınları",
+    "Röntgen",
+    "Röntgen ışınları"
+   ],
+   "year": 1895,
+   "approx": false,
+   "src": "Q34777",
+   "sl": 393
+  },
+  {
+   "label": "Radyoaktivite",
+   "aliases": [
+    "Radyoaktiflik"
+   ],
+   "year": 1896,
+   "approx": false,
+   "src": "Q11448",
+   "sl": 392
+  },
+  {
+   "label": "Elektron",
+   "aliases": [
+    "Elektronun keşfi"
+   ],
+   "year": 1897,
+   "approx": false,
+   "src": "Q2225",
+   "sl": 391
+  },
+  {
+   "label": "Proton",
+   "aliases": [],
+   "year": 1917,
+   "approx": false,
+   "src": "Q2294",
+   "sl": 390
+  },
+  {
+   "label": "Nötron",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "Q2348",
+   "sl": 389
+  },
+  {
+   "label": "Atom çekirdeği",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "Q37147",
+   "sl": 388
+  },
+  {
+   "label": "Hücre",
+   "aliases": [
+    "Hücrenin keşfi"
+   ],
+   "year": 1665,
+   "approx": false,
+   "src": "Q7868",
+   "sl": 387
+  },
+  {
+   "label": "Bakteri",
+   "aliases": [
+    "Mikrop",
+    "Mikroorganizma",
+    "Bakteriler"
+   ],
+   "year": 1676,
+   "approx": false,
+   "src": "m",
+   "sl": 386
+  },
+  {
+   "label": "Virüs",
+   "aliases": [
+    "Virüsler"
+   ],
+   "year": 1892,
+   "approx": false,
+   "src": "Q808",
+   "sl": 385
+  },
+  {
+   "label": "Kan dolaşımı",
+   "aliases": [],
+   "year": 1628,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Kan grupları",
+   "aliases": [
+    "Kan grubu"
+   ],
+   "year": 1901,
+   "approx": false,
+   "src": "Q47657",
+   "sl": 383
+  },
+  {
+   "label": "Aşı",
+   "aliases": [
+    "Çiçek aşısı",
+    "Aşılama"
+   ],
+   "year": 1796,
+   "approx": false,
+   "src": "Q134808",
+   "sl": 382
+  },
+  {
+   "label": "Oksijen",
+   "aliases": [],
+   "year": 1774,
+   "approx": false,
+   "src": "Q629",
+   "sl": 381
+  },
+  {
+   "label": "Hidrojen",
+   "aliases": [],
+   "year": 1766,
+   "approx": false,
+   "src": "Q556",
+   "sl": 380
+  },
+  {
+   "label": "Azot",
+   "aliases": [],
+   "year": 1772,
+   "approx": false,
+   "src": "Q627",
+   "sl": 379
+  },
+  {
+   "label": "Karbondioksit",
+   "aliases": [],
+   "year": 1754,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Radyum",
+   "aliases": [],
+   "year": 1898,
+   "approx": false,
+   "src": "Q1128",
+   "sl": 377
+  },
+  {
+   "label": "Polonyum",
+   "aliases": [],
+   "year": 1898,
+   "approx": false,
+   "src": "Q979",
+   "sl": 376
+  },
+  {
+   "label": "Helyum",
+   "aliases": [],
+   "year": 1868,
+   "approx": false,
+   "src": "Q560",
+   "sl": 375
+  },
+  {
+   "label": "Uranyum",
+   "aliases": [],
+   "year": 1789,
+   "approx": false,
+   "src": "Q1098",
+   "sl": 374
+  },
+  {
+   "label": "Neptün",
+   "aliases": [],
+   "year": 1846,
+   "approx": false,
+   "src": "Q332",
+   "sl": 373
+  },
+  {
+   "label": "Uranüs",
+   "aliases": [],
+   "year": 1781,
+   "approx": false,
+   "src": "Q324",
+   "sl": 372
+  },
+  {
+   "label": "Plüton",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q339",
+   "sl": 371
+  },
+  {
+   "label": "Jüpiter'in uyduları",
+   "aliases": [
+    "Galileo uyduları"
+   ],
+   "year": 1610,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "Satürn'ün halkaları",
+   "aliases": [],
+   "year": 1655,
+   "approx": false,
+   "src": "Q194",
+   "sl": 369
+  },
+  {
+   "label": "Titan",
+   "aliases": [
+    "Titan uydusu"
+   ],
+   "year": 1655,
+   "approx": false,
+   "src": "Q2565",
+   "sl": 368
+  },
+  {
+   "label": "Ceres",
+   "aliases": [],
+   "year": 1801,
+   "approx": false,
+   "src": "Q596",
+   "sl": 367
+  },
+  {
+   "label": "Dünya'nın Güneş etrafında dönmesi",
+   "aliases": [
+    "Güneş merkezli sistem",
+    "Güneş merkezli evren",
+    "Dünya'nın dönmesi"
+   ],
+   "year": 1543,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Dünya'nın çevresi",
+   "aliases": [
+    "Dünya'nın çevresinin ölçümü"
+   ],
+   "year": -240,
+   "approx": true,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Suyun kaldırma kuvveti",
+   "aliases": [
+    "Kaldırma kuvveti",
+    "Arşimet prensibi"
+   ],
+   "year": -250,
+   "approx": true,
+   "src": "Q181404",
+   "sl": 364
+  },
+  {
+   "label": "Kalıtım yasaları",
+   "aliases": [
+    "Kalıtım",
+    "Genetik",
+    "Mendel yasaları"
+   ],
+   "year": 1866,
+   "approx": false,
+   "src": "Q178694",
+   "sl": 362
+  },
+  {
+   "label": "Kromozom",
+   "aliases": [
+    "Kromozomlar"
+   ],
+   "year": 1882,
+   "approx": false,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "Mitokondri",
+   "aliases": [],
+   "year": 1890,
+   "approx": false,
+   "src": "m",
+   "sl": 360
+  },
+  {
+   "label": "Periyodik tablo",
+   "aliases": [
+    "Periyodik sistem"
+   ],
+   "year": 1869,
+   "approx": false,
+   "src": "Q10693",
+   "sl": 359
+  },
+  {
+   "label": "Elektromanyetizma",
+   "aliases": [
+    "Elektromanyetik etki"
+   ],
+   "year": 1820,
+   "approx": false,
+   "src": "Q11406",
+   "sl": 358
+  },
+  {
+   "label": "Elektromanyetik indüksiyon",
+   "aliases": [
+    "İndüksiyon"
+   ],
+   "year": 1831,
+   "approx": false,
+   "src": "Q988780",
+   "sl": 357
+  },
+  {
+   "label": "Elektromanyetik dalgalar",
+   "aliases": [
+    "Radyo dalgaları",
+    "Radyo dalgası"
+   ],
+   "year": 1887,
+   "approx": false,
+   "src": "Q4262",
+   "sl": 356
+  },
+  {
+   "label": "Kızılötesi",
+   "aliases": [
+    "Kızılötesi ışınlar"
+   ],
+   "year": 1800,
+   "approx": false,
+   "src": "m",
+   "sl": 355
+  },
+  {
+   "label": "Morötesi",
+   "aliases": [
+    "Ultraviyole",
+    "Morötesi ışınlar"
+   ],
+   "year": 1801,
+   "approx": false,
+   "src": "m",
+   "sl": 354
+  },
+  {
+   "label": "Gama ışını",
+   "aliases": [
+    "Gama ışınları"
+   ],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 353
+  },
+  {
+   "label": "Işık hızı",
+   "aliases": [
+    "Işığın hızı"
+   ],
+   "year": 1676,
+   "approx": false,
+   "src": "Q2111",
+   "sl": 352
+  },
+  {
+   "label": "Beyaz ışığın renkleri",
+   "aliases": [
+    "Işığın kırılması",
+    "Işığın renkleri"
+   ],
+   "year": 1672,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Kuantum",
+   "aliases": [
+    "Kuantum teorisi",
+    "Kuantum mekaniği"
+   ],
+   "year": 1900,
+   "approx": false,
+   "src": "Q944",
+   "sl": 350
+  },
+  {
+   "label": "Belirsizlik ilkesi",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "Q44746",
+   "sl": 349
+  },
+  {
+   "label": "Fotoelektrik etki",
+   "aliases": [
+    "Fotoelektrik olay"
+   ],
+   "year": 1887,
+   "approx": false,
+   "src": "Q83213",
+   "sl": 348
+  },
+  {
+   "label": "Higgs bozonu",
+   "aliases": [
+    "Higgs",
+    "Tanrı parçacığı"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q402",
+   "sl": 347
+  },
+  {
+   "label": "Kütle çekim dalgaları",
+   "aliases": [
+    "Yerçekimi dalgaları",
+    "Kütleçekim dalgaları"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "m",
+   "sl": 346
+  },
+  {
+   "label": "Kara delik fotoğrafı",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "m",
+   "sl": 345
+  },
+  {
+   "label": "Kara delik",
+   "aliases": [
+    "Kara delikler"
+   ],
+   "year": 1916,
+   "approx": false,
+   "src": "Q589",
+   "sl": 344
+  },
+  {
+   "label": "Evrenin genişlemesi",
+   "aliases": [
+    "Hubble yasası"
+   ],
+   "year": 1929,
+   "approx": false,
+   "src": "m",
+   "sl": 343
+  },
+  {
+   "label": "Büyük patlama",
+   "aliases": [
+    "Big Bang"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "Q323",
+   "sl": 342
+  },
+  {
+   "label": "Kozmik mikrodalga arka plan ışıması",
+   "aliases": [
+    "Kozmik arka plan ışıması",
+    "Kozmik ışıma"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Karanlık madde",
+   "aliases": [],
+   "year": 1933,
+   "approx": false,
+   "src": "Q79925",
+   "sl": 340
+  },
+  {
+   "label": "Karanlık enerji",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q18343",
+   "sl": 339
+  },
+  {
+   "label": "Ötegezegen",
+   "aliases": [
+    "Ötegezegenler",
+    "Güneş dışı gezegen"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q44559",
+   "sl": 338
+  },
+  {
+   "label": "Nükleer fisyon",
+   "aliases": [
+    "Fisyon",
+    "Çekirdek bölünmesi"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "m",
+   "sl": 337
+  },
+  {
+   "label": "Nükleer füzyon",
+   "aliases": [
+    "Füzyon"
+   ],
+   "year": 1932,
+   "approx": false,
+   "src": "m",
+   "sl": 336
+  },
+  {
+   "label": "Süperiletkenlik",
+   "aliases": [
+    "Süper iletkenlik"
+   ],
+   "year": 1911,
+   "approx": false,
+   "src": "Q124131",
+   "sl": 335
+  },
+  {
+   "label": "Grafen",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q169917",
+   "sl": 334
+  },
+  {
+   "label": "İnsülin",
+   "aliases": [],
+   "year": 1921,
+   "approx": false,
+   "src": "Q50265665",
+   "sl": 333
+  },
+  {
+   "label": "C vitamini",
+   "aliases": [
+    "Vitaminler",
+    "Vitamin"
+   ],
+   "year": 1912,
+   "approx": false,
+   "src": "Q34956",
+   "sl": 332
+  },
+  {
+   "label": "Verem basili",
+   "aliases": [
+    "Verem mikrobu",
+    "Tüberküloz basili"
+   ],
+   "year": 1882,
+   "approx": false,
+   "src": "m",
+   "sl": 331
+  },
+  {
+   "label": "AIDS virüsü",
+   "aliases": [
+    "HIV"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q15787",
+   "sl": 330
+  },
+  {
+   "label": "Koronavirüs",
+   "aliases": [
+    "COVID-19",
+    "Covid"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q84263196",
+   "sl": 329
+  },
+  {
+   "label": "Sıtma paraziti",
+   "aliases": [
+    "Sıtma"
+   ],
+   "year": 1880,
+   "approx": false,
+   "src": "m",
+   "sl": 328
+  },
+  {
+   "label": "Kuduz aşısı",
+   "aliases": [],
+   "year": 1885,
+   "approx": false,
+   "src": "Q4007169",
+   "sl": 327
+  },
+  {
+   "label": "Çocuk felci aşısı",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "m",
+   "sl": 326
+  },
+  {
+   "label": "Anestezi",
+   "aliases": [
+    "Eter anestezisi"
+   ],
+   "year": 1846,
+   "approx": false,
+   "src": "m",
+   "sl": 325
+  },
+  {
+   "label": "İnsan genomu",
+   "aliases": [
+    "İnsan Genom Projesi",
+    "İnsan genom haritası"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q192446",
+   "sl": 323
+  },
+  {
+   "label": "Klonlama",
+   "aliases": [
+    "Koyun Dolly",
+    "Dolly"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q171433",
+   "sl": 322
+  },
+  {
+   "label": "CRISPR",
+   "aliases": [
+    "Gen düzenleme"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q412563",
+   "sl": 321
+  },
+  {
+   "label": "Kıtaların kayması",
+   "aliases": [
+    "Kıta kayması",
+    "Levha hareketleri",
+    "Pangea"
+   ],
+   "year": 1912,
+   "approx": false,
+   "src": "Q178605",
+   "sl": 320
+  },
+  {
+   "label": "Ozon deliği",
+   "aliases": [
+    "Ozon tabakasındaki delik"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "m",
+   "sl": 319
+  },
+  {
+   "label": "Ozon",
+   "aliases": [],
+   "year": 1840,
+   "approx": false,
+   "src": "m",
+   "sl": 318
+  },
+  {
+   "label": "Ay'ın kraterleri",
+   "aliases": [],
+   "year": 1610,
+   "approx": false,
+   "src": "m",
+   "sl": 316
+  },
+  {
+   "label": "Halley kuyruklu yıldızı",
+   "aliases": [
+    "Halley"
+   ],
+   "year": 1705,
+   "approx": false,
+   "src": "Q23054",
+   "sl": 315
+  },
+  {
+   "label": "Foton",
+   "aliases": [],
+   "year": 1905,
+   "approx": false,
+   "src": "Q3198",
+   "sl": 314
+  },
+  {
+   "label": "Mutlak sıfır",
+   "aliases": [],
+   "year": 1848,
+   "approx": false,
+   "src": "m",
+   "sl": 313
+  },
+  {
+   "label": "Atom teorisi",
+   "aliases": [
+    "Atom"
+   ],
+   "year": 1803,
+   "approx": false,
+   "src": "Q9121",
+   "sl": 312
+  },
+  {
+   "label": "Gaz yasaları",
+   "aliases": [
+    "Boyle yasası"
+   ],
+   "year": 1662,
+   "approx": false,
+   "src": "Q379231",
+   "sl": 311
+  },
+  {
+   "label": "Hareket yasaları",
+   "aliases": [
+    "Newton yasaları",
+    "Newton'un hareket yasaları"
+   ],
+   "year": 1687,
+   "approx": false,
+   "src": "Q38433",
+   "sl": 310
+  },
+  {
+   "label": "Termodinamik",
+   "aliases": [
+    "Enerjinin korunumu"
+   ],
+   "year": 1847,
+   "approx": false,
+   "src": "m",
+   "sl": 309
+  },
+  {
+   "label": "Gezegenlerin hareketi",
+   "aliases": [
+    "Kepler yasaları"
+   ],
+   "year": 1609,
+   "approx": false,
+   "src": "Q83219",
+   "sl": 308
+  },
+  {
+   "label": "Rosetta Taşı",
+   "aliases": [],
+   "year": 1799,
+   "approx": false,
+   "src": "Q48584",
+   "sl": 303
+  },
+  {
+   "label": "Tutankamon'un mezarı",
+   "aliases": [
+    "Tutankhamun'un mezarı"
+   ],
+   "year": 1922,
+   "approx": false,
+   "src": "Q835309",
+   "sl": 302
+  },
+  {
+   "label": "Dinozor fosili",
+   "aliases": [
+    "Dinozor fosilleri",
+    "Dinozorlar",
+    "Dinozor"
+   ],
+   "year": 1824,
+   "approx": false,
+   "src": "m",
+   "sl": 301
+  },
+  {
+   "label": "Lucy",
+   "aliases": [
+    "Lucy fosili"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q245388",
+   "sl": 300
+  },
+  {
+   "label": "Göbeklitepe",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q214944",
+   "sl": 299
+  },
+  {
+   "label": "Fotosentez",
+   "aliases": [],
+   "year": 1779,
+   "approx": false,
+   "src": "m",
+   "sl": 298
+  },
+  {
+   "label": "Alyuvar",
+   "aliases": [
+    "Kırmızı kan hücresi"
+   ],
+   "year": 1658,
+   "approx": false,
+   "src": "Q37187",
+   "sl": 297
+  },
+  {
+   "label": "Protein",
+   "aliases": [],
+   "year": 1838,
+   "approx": false,
+   "src": "Q8054",
+   "sl": 296
+  },
+  {
+   "label": "Enzim",
+   "aliases": [],
+   "year": 1833,
+   "approx": false,
+   "src": "m",
+   "sl": 295
+  },
+  {
+   "label": "Hormon",
+   "aliases": [
+    "Hormonlar"
+   ],
+   "year": 1902,
+   "approx": false,
+   "src": "m",
+   "sl": 294
+  },
+  {
+   "label": "Nöron",
+   "aliases": [
+    "Sinir hücresi"
+   ],
+   "year": 1837,
+   "approx": false,
+   "src": "m",
+   "sl": 293
+  },
+  {
+   "label": "REM uykusu",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "m",
+   "sl": 292
+  },
+  {
+   "label": "Antimadde",
+   "aliases": [
+    "Pozitron"
+   ],
+   "year": 1932,
+   "approx": false,
+   "src": "Q83197",
+   "sl": 291
+  },
+  {
+   "label": "Nötrino",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q2126",
+   "sl": 290
+  },
+  {
+   "label": "Kuark",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q6718",
+   "sl": 289
+  },
+  {
+   "label": "Neptunyum",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q1105",
+   "sl": 288
+  },
+  {
+   "label": "Alüminyum",
+   "aliases": [],
+   "year": 1825,
+   "approx": false,
+   "src": "Q663",
+   "sl": 287
+  },
+  {
+   "label": "Klor",
+   "aliases": [],
+   "year": 1774,
+   "approx": false,
+   "src": "Q688",
+   "sl": 286
+  },
+  {
+   "label": "Fosfor",
+   "aliases": [],
+   "year": 1669,
+   "approx": false,
+   "src": "Q674",
+   "sl": 285
+  },
+  {
+   "label": "Neon",
+   "aliases": [],
+   "year": 1898,
+   "approx": false,
+   "src": "Q654",
+   "sl": 284
+  },
+  {
+   "label": "Argon",
+   "aliases": [],
+   "year": 1894,
+   "approx": false,
+   "src": "Q696",
+   "sl": 283
+  },
+  {
+   "label": "Venüs'ün evreleri",
+   "aliases": [
+    "Venüs evreleri"
+   ],
+   "year": 1610,
+   "approx": false,
+   "src": "Q3132911",
+   "sl": 280
+  },
+  {
+   "label": "Güneş lekeleri",
+   "aliases": [],
+   "year": 1610,
+   "approx": false,
+   "src": "m",
+   "sl": 279
+  },
+  {
+   "label": "Andromeda'nın galaksi olduğu",
+   "aliases": [
+    "Andromeda Galaksisi"
+   ],
+   "year": 1924,
+   "approx": false,
+   "src": "m",
+   "sl": 278
+  },
+  {
+   "label": "Koşullu refleks",
+   "aliases": [
+    "Şartlı refleks",
+    "Pavlov'un köpeği"
+   ],
+   "year": 1897,
+   "approx": false,
+   "src": "m",
+   "sl": 277
+  }
+ ],
+ "onay": true
+}

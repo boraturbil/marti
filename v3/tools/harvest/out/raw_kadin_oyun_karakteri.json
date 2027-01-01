@@ -1,0 +1,833 @@
+{
+ "pool": "kadin_oyun_karakteri",
+ "mode": "a",
+ "yearKind": "ilk-gorunus",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Lara Croft",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q223684",
+   "sl": 399
+  },
+  {
+   "label": "Prenses Peach",
+   "aliases": [
+    "Peach"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q507001",
+   "sl": 398
+  },
+  {
+   "label": "Zelda",
+   "aliases": [
+    "Prenses Zelda"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q12393",
+   "sl": 397
+  },
+  {
+   "label": "Samus",
+   "aliases": [
+    "Samus Aran"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q12400",
+   "sl": 396
+  },
+  {
+   "label": "Chun-Li",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q1945499",
+   "sl": 395
+  },
+  {
+   "label": "Cortana",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2744250",
+   "sl": 394
+  },
+  {
+   "label": "Ellie",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q9252893",
+   "sl": 393
+  },
+  {
+   "label": "Aloy",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q53737957",
+   "sl": 392
+  },
+  {
+   "label": "Tifa",
+   "aliases": [
+    "Tifa Lockhart"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1199059",
+   "sl": 391
+  },
+  {
+   "label": "Aerith",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2294772",
+   "sl": 390
+  },
+  {
+   "label": "Jill Valentine",
+   "aliases": [
+    "Jill"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q46372460",
+   "sl": 389
+  },
+  {
+   "label": "Claire Redfield",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q615565",
+   "sl": 388
+  },
+  {
+   "label": "Ada Wong",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1145624",
+   "sl": 387
+  },
+  {
+   "label": "Sonya Blade",
+   "aliases": [
+    "Sonya"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1653903",
+   "sl": 386
+  },
+  {
+   "label": "Kitana",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1654171",
+   "sl": 385
+  },
+  {
+   "label": "Mileena",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q2300118",
+   "sl": 384
+  },
+  {
+   "label": "Nina Williams",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q2340829",
+   "sl": 383
+  },
+  {
+   "label": "Cammy",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "Mai Shiranui",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1317441",
+   "sl": 381
+  },
+  {
+   "label": "Kasumi",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q2520527",
+   "sl": 380
+  },
+  {
+   "label": "Jinx",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q100255008",
+   "sl": 379
+  },
+  {
+   "label": "Ahri",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Ashe",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 377
+  },
+  {
+   "label": "Miss Fortune",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q25409872",
+   "sl": 376
+  },
+  {
+   "label": "Lux",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q100255030",
+   "sl": 375
+  },
+  {
+   "label": "Katarina",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "Vi",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "Caitlyn",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q100254976",
+   "sl": 372
+  },
+  {
+   "label": "Seraphine",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q105413923",
+   "sl": 371
+  },
+  {
+   "label": "Akali",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "Irelia",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "D.Va",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q25204472",
+   "sl": 368
+  },
+  {
+   "label": "Tracer",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q23925067",
+   "sl": 367
+  },
+  {
+   "label": "Mercy",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q26971594",
+   "sl": 366
+  },
+  {
+   "label": "Widowmaker",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q25204967",
+   "sl": 365
+  },
+  {
+   "label": "Kiriko",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q114153088",
+   "sl": 364
+  },
+  {
+   "label": "Jett",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q55615043",
+   "sl": 363
+  },
+  {
+   "label": "Sage",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q109468446",
+   "sl": 362
+  },
+  {
+   "label": "Reyna",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "Raze",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q120685811",
+   "sl": 360
+  },
+  {
+   "label": "Viper",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "m",
+   "sl": 359
+  },
+  {
+   "label": "Killjoy",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q85774385",
+   "sl": 358
+  },
+  {
+   "label": "Ciri",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q1994909",
+   "sl": 357
+  },
+  {
+   "label": "Yennefer",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "m",
+   "sl": 356
+  },
+  {
+   "label": "Triss Merigold",
+   "aliases": [
+    "Triss"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q4463198",
+   "sl": 355
+  },
+  {
+   "label": "Bayonetta",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q791569",
+   "sl": 354
+  },
+  {
+   "label": "2B",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q102349530",
+   "sl": 353
+  },
+  {
+   "label": "Chell",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q851814",
+   "sl": 352
+  },
+  {
+   "label": "GLaDOS",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q605125",
+   "sl": 351
+  },
+  {
+   "label": "Alyx Vance",
+   "aliases": [
+    "Alyx"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q250221",
+   "sl": 350
+  },
+  {
+   "label": "Ms. Pac-Man",
+   "aliases": [
+    "Bayan Pac-Man"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q2141683",
+   "sl": 349
+  },
+  {
+   "label": "Daisy",
+   "aliases": [
+    "Prenses Daisy"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q5209675",
+   "sl": 348
+  },
+  {
+   "label": "Rosalina",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q2208427",
+   "sl": 347
+  },
+  {
+   "label": "Pauline",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q35992",
+   "sl": 346
+  },
+  {
+   "label": "Amy Rose",
+   "aliases": [
+    "Amy"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1072866",
+   "sl": 345
+  },
+  {
+   "label": "Coco Bandicoot",
+   "aliases": [
+    "Coco"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q2617674",
+   "sl": 344
+  },
+  {
+   "label": "Tina Armstrong",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q9087729",
+   "sl": 343
+  },
+  {
+   "label": "Yuna",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1334722",
+   "sl": 342
+  },
+  {
+   "label": "Rinoa",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Lightning",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q11230125",
+   "sl": 340
+  },
+  {
+   "label": "Elizabeth",
+   "aliases": [
+    "Elizabeth Comstock"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q121365342",
+   "sl": 339
+  },
+  {
+   "label": "Clementine",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q5131493",
+   "sl": 338
+  },
+  {
+   "label": "Max Caulfield",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q58416525",
+   "sl": 337
+  },
+  {
+   "label": "Chloe Price",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q47467669",
+   "sl": 336
+  },
+  {
+   "label": "Chloe Frazer",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q431166",
+   "sl": 335
+  },
+  {
+   "label": "Elena Fisher",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q730496",
+   "sl": 334
+  },
+  {
+   "label": "Lady Dimitrescu",
+   "aliases": [
+    "Dimitrescu"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q105988888",
+   "sl": 332
+  },
+  {
+   "label": "Joanna Dark",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q3179649",
+   "sl": 331
+  },
+  {
+   "label": "Carmen Sandiego",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "m",
+   "sl": 330
+  },
+  {
+   "label": "Kerrigan",
+   "aliases": [
+    "Sarah Kerrigan"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q286359",
+   "sl": 329
+  },
+  {
+   "label": "Jaina Proudmoore",
+   "aliases": [
+    "Jaina"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q819585",
+   "sl": 328
+  },
+  {
+   "label": "Sylvanas",
+   "aliases": [
+    "Sylvanas Windrunner"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q820011",
+   "sl": 327
+  },
+  {
+   "label": "Tyrande",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "m",
+   "sl": 326
+  },
+  {
+   "label": "Morrigan",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q30899673",
+   "sl": 325
+  },
+  {
+   "label": "Liara",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q16572370",
+   "sl": 324
+  },
+  {
+   "label": "Tali",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q13584579",
+   "sl": 323
+  },
+  {
+   "label": "Evie Frye",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "m",
+   "sl": 322
+  },
+  {
+   "label": "Kassandra",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "m",
+   "sl": 321
+  },
+  {
+   "label": "Aveline",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 320
+  },
+  {
+   "label": "Judy Alvarez",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "m",
+   "sl": 319
+  },
+  {
+   "label": "Panam",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "m",
+   "sl": 318
+  },
+  {
+   "label": "Lucia",
+   "aliases": [
+    "Lucia Caminos"
+   ],
+   "year": 2026,
+   "approx": false,
+   "src": "Q119133151",
+   "sl": 317
+  },
+  {
+   "label": "Catalina",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2610242",
+   "sl": 316
+  },
+  {
+   "label": "Abby",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q141189587",
+   "sl": 315
+  },
+  {
+   "label": "Princess Daphne",
+   "aliases": [
+    "Prenses Daphne"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "m",
+   "sl": 314
+  },
+  {
+   "label": "Malenia",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q111995972",
+   "sl": 313
+  },
+  {
+   "label": "Ranni",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "m",
+   "sl": 312
+  },
+  {
+   "label": "Raiden Shogun",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q111655115",
+   "sl": 311
+  },
+  {
+   "label": "Tekken Lili",
+   "aliases": [
+    "Lili"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q82195",
+   "sl": 310
+  },
+  {
+   "label": "Ling Xiaoyu",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2337920",
+   "sl": 309
+  },
+  {
+   "label": "Juri",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q5358943",
+   "sl": 308
+  },
+  {
+   "label": "Cynthia",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q3651393",
+   "sl": 307
+  },
+  {
+   "label": "Jesse Faden",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q67513001",
+   "sl": 306
+  },
+  {
+   "label": "Senua",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q100355751",
+   "sl": 305
+  },
+  {
+   "label": "Amanda Ripley",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18857265",
+   "sl": 304
+  },
+  {
+   "label": "Shadowheart",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "m",
+   "sl": 303
+  },
+  {
+   "label": "Karlach",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "m",
+   "sl": 302
+  },
+  {
+   "label": "Freya",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q113293207",
+   "sl": 301
+  }
+ ]
+}

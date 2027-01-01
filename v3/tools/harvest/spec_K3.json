@@ -1,0 +1,93 @@
+[
+  {
+    "id": "kagit_oyunu",
+    "wd": "?i wdt:P31/wdt:P279* wd:Q142714 .",
+    "cats": ["İskambil oyunları"],
+    "depth": 0,
+    "minSl": 1,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "kis_sporu",
+    "wd": "{ ?i wdt:P31/wdt:P279* wd:Q204686 } UNION { ?i wdt:P279 wd:Q204686 }",
+    "cats": ["Kış sporları"],
+    "depth": 0,
+    "minSl": 3,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "su_sporu",
+    "wd": "{ ?i wdt:P31/wdt:P279* wd:Q61065 } UNION { ?i wdt:P279 wd:Q61065 }",
+    "cats": ["Su sporları"],
+    "depth": 0,
+    "minSl": 5,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "atletizm_dali",
+    "wd": "{ ?i wdt:P31/wdt:P279* wd:Q2312410 ; wdt:P279* wd:Q542 } UNION { ?i wdt:P31/wdt:P279* wd:Q2312410 ; wdt:P361* wd:Q542 } UNION { ?i wdt:P31/wdt:P279* wd:Q2312410 ; wdt:P641 wd:Q542 } UNION { ?i wdt:P279 wd:Q3312129 } FILTER NOT EXISTS { ?i wdt:P31 wd:Q18536594 } FILTER NOT EXISTS { ?i wdt:P31 wd:Q27020041 }",
+    "minSl": 5,
+    "max": 200,
+    "latin": true
+  },
+  {
+    "id": "bilim_dali",
+    "wd": "{ ?i wdt:P31 wd:Q2465832 } UNION { ?i wdt:P31 wd:Q11862829 }",
+    "minSl": 25,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "ayakkabi",
+    "wd": "{ ?i wdt:P279 wd:Q22676 } UNION { ?i wdt:P279 wd:Q161928 } UNION { ?i wdt:P31 wd:Q161928 }",
+    "minSl": 8,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "giysi",
+    "wd": "{ ?i wdt:P279 wd:Q11460 } UNION { ?i wdt:P31 wd:Q11460 }",
+    "minSl": 20,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "salata",
+    "wd": "{ ?i wdt:P31/wdt:P279* wd:Q9266 } UNION { ?i wdt:P279 wd:Q9266 }",
+    "cats": ["Salatalar"],
+    "depth": 1,
+    "minSl": 5,
+    "max": 200,
+    "latin": true
+  },
+  {
+    "id": "sandvic",
+    "wd": "{ ?i wdt:P31/wdt:P279* wd:Q28803 } UNION { ?i wdt:P279 wd:Q28803 }",
+    "cats": ["Sandviçler"],
+    "depth": 1,
+    "minSl": 5,
+    "max": 200,
+    "latin": true
+  },
+  {
+    "id": "uzakdogu_yemegi",
+    "wd": "?i wdt:P31/wdt:P279* wd:Q746549 ; wdt:P495 ?c . VALUES ?c { wd:Q17 wd:Q148 wd:Q884 wd:Q29520 }",
+    "cats": ["Japon mutfağı", "Çin mutfağı", "Kore mutfağı"],
+    "depth": 0,
+    "minSl": 15,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "el_aleti",
+    "wd": "{ ?i wdt:P31/wdt:P279* wd:Q2578402 } UNION { ?i wdt:P279 wd:Q2578402 }",
+    "cats": ["El aletleri"],
+    "depth": 0,
+    "minSl": 5,
+    "max": 250,
+    "latin": true
+  }
+]

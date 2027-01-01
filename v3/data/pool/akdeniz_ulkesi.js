@@ -1,0 +1,33 @@
+(function(r){ (r.PUSULLA_POOLS = r.PUSULLA_POOLS || {})["akdeniz_ulkesi"] = {
+  id: "akdeniz_ulkesi",
+  asOf: "2026-11",
+  closed: false,
+  expect: null,
+  yearKind: "bm-uyelik",
+  sources: [],
+  license: [],
+  cols: ["label","aliases","year","src","sl","f"],
+  rows: [
+    ["Türkiye",["Türkiye Cumhuriyeti","Turkey","TC"],1945,"Q43",430,0],
+    ["Fransa",["Fransa Cumhuriyeti","Fransız Cumhuriyeti","France"],1945,"Q142",428,0],
+    ["İtalya",["İtalya Cumhuriyeti","İtalyan Cumhuriyeti","Italy"],1955,"Q38",409,0],
+    ["İspanya",["İspanya Krallığı","Spain","Espana"],1955,"Q29",397,0],
+    ["Mısır",["Egypt"],1945,"Q79",392,0],
+    ["Arnavutluk",["Arnavutluk Cumhuriyeti","Albania"],1955,"Q222",387,0],
+    ["İsrail",["İbrani devleti","ISR","İsrail Devleti","Siyonist devlet","Israel"],1949,"Q801",380,0],
+    ["Yunanistan",["Yunanistan Cumhuriyeti","Helen Cumhuriyeti","Greece"],1945,"Q41",378,0],
+    ["Cezayir",["Algeria"],1962,"Q262",374,0],
+    ["Hırvatistan",["Croatia"],1992,"Q224",356,0],
+    ["Bosna Hersek",["Bosna","Bosnia","Bosnia and Herzegovina"],1992,"Q225",342,0],
+    ["Suriye",["Suriye Arap Cumhuriyeti","Syria"],1945,"Q858",338,0],
+    ["Fas",["Fas Krallığı","Morocco"],1956,"Q1028",335,0],
+    ["Libya",[],1955,"Q1016",334,0],
+    ["Slovenya",["Slovenia"],1992,"Q215",332,0],
+    ["Lübnan",["Lübnan Cumhuriyeti","Lebanon"],1945,"Q822",330,0],
+    ["Tunus",["Tunisia"],1956,"Q948",329,0],
+    ["Kıbrıs Cumhuriyeti",["Güney Kıbrıs","Kıbrıs Rum Kesimi","Cyprus","Kıbrıs"],1960,"Q229",327,0],
+    ["Malta",[],1964,"Q233",327,0],
+    ["Karadağ",["Çernogorya","Montenegro"],2006,"Q236",323,0],
+    ["Monako",["Monako Prensliği","Monaco"],1993,"Q235",322,0]
+  ]
+}; })(typeof window!=='undefined'?window:globalThis);

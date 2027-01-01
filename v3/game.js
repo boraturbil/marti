@@ -44,14 +44,7 @@
     return d.getUTCFullYear() + '-' + String(d.getUTCMonth() + 1).padStart(2, '0') + '-' + String(d.getUTCDate()).padStart(2, '0');
   }
   function getTodayKey() {
-    if (P.daily && typeof P.daily.getTodayKey === 'function') {
-      return P.daily.getTodayKey();
-    }
-    var d = new Date();
-    var y = d.getFullYear();
-    var m = String(d.getMonth() + 1).padStart(2, '0');
-    var day = String(d.getDate()).padStart(2, '0');
-    return y + '-' + m + '-' + day;
+    return P.daily.getTodayKey(); // Türkiye günü
   }
 
   function getYesterdayKey(dayKey) {
@@ -648,12 +641,6 @@
     var st = s.stats || {};
     var best = st.bestDayScore || 0;
     var dp = getDailyProgressForToday(s);
-    if (st.bestByMode) {
-      var keys = Object.keys(st.bestByMode);
-      for (var i = 0; i < keys.length; i++) {
-        if (st.bestByMode[keys[i]] > best) best = st.bestByMode[keys[i]];
-      }
-    }
     return {
       playedDays: st.playedDays || 0,
       streak: st.streak || 0,
@@ -959,12 +946,12 @@
         var ali = aliIdx >= 0 ? r[aliIdx] : r[1];
         var flg = fIdx >= 0 ? (r[fIdx] || 0) : 0;
         if (lbl) addKey(lbl);
-        if (!(flg & 8) && Array.isArray(ali)) {
+        if (Array.isArray(ali)) {
           for (var a = 0; a < ali.length; a++) addKey(ali[a]);
         }
       } else if (typeof r === 'object') {
         if (r.label) addKey(r.label);
-        if (!(r.f & 8) && Array.isArray(r.aliases)) {
+        if (Array.isArray(r.aliases)) {
           for (var a2 = 0; a2 < r.aliases.length; a2++) addKey(r.aliases[a2]);
         }
       }
@@ -1739,6 +1726,12 @@
     var last = state.rows[state.rows.length - 1];
     s.stats.tierCounts = s.stats.tierCounts || { tam: 0, cokyakin: 0, yakin: 0, uzak: 0, zayif: 0 };
     if (last && s.stats.tierCounts[last.tierId] !== undefined) s.stats.tierCounts[last.tierId] += 1;
+    if (last) { // mod ortalaması (soru başı)
+      var mt = s.stats.modeTotals = s.stats.modeTotals || {}, mc = s.stats.modeCounts = s.stats.modeCounts || {};
+      mt[m] = (mt[m] || 0) + (last.points || 0);
+      mc[m] = (mc[m] || 0) + 1;
+      s.stats.modeAvgV = 2;
+    }
     writeStore(s);
   }
 
@@ -1919,58 +1912,6 @@
     }
   }
 
-  function resumeFromPending(pending) {
-    if (!pending || !pending.modeId || !Array.isArray(pending.questionIds) || !pending.questionIds.length) {
-      return false;
-    }
-    if (pending.daily) {
-      // Eski günlük (4x5) bekleyen kaydı: artık geçersiz
-      clearPending();
-      return false;
-    }
-    var all = getLoadedQuestions();
-    var qMap = {};
-    for (var i = 0; i < all.length; i++) qMap[all[i].id] = all[i];
-    var rQs = [];
-    for (var j = 0; j < pending.questionIds.length; j++) {
-      var pq = qMap[pending.questionIds[j]];
-      if (pq && isEligibleForMode(pq, pending.modeId)) rQs.push(pq);
-    }
-    if (!rQs.length) {
-      clearPending();
-      return false;
-    }
-
-    state.modeId = pending.modeId;
-    state.activeSubModeId = pending.activeSubModeId || pending.modeId;
-    state.daily = false;
-    state.index = pending.index || 0;
-    state.total = pending.total || rQs.length;
-    state.score = pending.score || 0;
-    state.rows = Array.isArray(pending.rows) ? pending.rows : [];
-    state.roundQuestions = rQs;
-    state.deadline = 0;
-    state.pendingConfirm = null;
-
-    safeSetModeScene(state.modeId);
-    bus.emit('mode:start', { modeId: state.modeId, daily: false, total: state.total });
-
-    if (pending.phase === 'result' && pending.lastResult) {
-      state.question = rQs[state.index] || rQs[0];
-      state.phase = 'result';
-      state.lastResult = pending.lastResult;
-      state.locked = false;
-      setBodyAttrs();
-      if (state.question && state.question.scene) safeSetScene('simdi', { year: null, modeId: state.modeId, scene: state.question.scene });
-      preloadNextQuestionPool();
-      bus.emit('result:show', pending.lastResult);
-    } else {
-      var dl = (pending.phase === 'question' && typeof pending.deadline === 'number') ? pending.deadline : 0;
-      showQuestion(dl);
-    }
-    return true;
-  }
-
   // Tüm §2.9 olaylarını tek seferde yayan ?mock turu
   function runMockTour() {
     var modes = getConfig('MODES', DEFAULT_MODES);
@@ -2098,12 +2039,15 @@
       writeStore(s);
       P.actions.startDaily();
     },
+    // Tek mod turu oyunda yok (kullanıcı kararı 2027-01-01: yalnız günlük 8x3). Arayüzden çağrılmaz;
+    // testler ve soru denemeleri için durur, yayın paketinde kapalıdır.
     selectMode: function (modeId) {
       if (!modeId) return;
       if (modeId === 'rota') {
         P.actions.startDaily();
         return;
       }
+      if (global.PUSULLA_RELEASE) return;
       state.locked = false;
       startMode(modeId);
     },
@@ -2308,12 +2252,10 @@
     });
     warmAxes();
 
-    var s = readStore();
-    if (s.pending && resumeFromPending(s.pending)) {
-      return;
-    }
-
+    clearPending(); // eski sürümden kalan yarım serbest tur
     showMenu();
+    // cihaz saati yanlışsa düzelt; gün değiştiyse ve oyuncu menüdeyse taze günü göster
+    if (P.daily.syncClock) P.daily.syncClock(function (changed) { if (changed && state.phase === 'menu') showMenu(); });
   }
 
   if (global.document) {

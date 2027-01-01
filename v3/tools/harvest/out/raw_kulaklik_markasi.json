@@ -1,0 +1,660 @@
+{
+ "pool": "kulaklik_markasi",
+ "mode": "a",
+ "yearKind": "kurulus",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Sony",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q41187",
+   "sl": 399
+  },
+  {
+   "label": "Apple",
+   "aliases": [
+    "AirPods",
+    "Apple AirPods"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q312",
+   "sl": 398
+  },
+  {
+   "label": "Samsung",
+   "aliases": [
+    "Galaxy Buds"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "Q20716",
+   "sl": 397
+  },
+  {
+   "label": "JBL",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q1153754",
+   "sl": 396
+  },
+  {
+   "label": "Beats",
+   "aliases": [
+    "Beats by Dre"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1961036",
+   "sl": 395
+  },
+  {
+   "label": "Bose",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q328568",
+   "sl": 394
+  },
+  {
+   "label": "Sennheiser",
+   "aliases": [],
+   "year": 1945,
+   "approx": false,
+   "src": "Q167221",
+   "sl": 393
+  },
+  {
+   "label": "AKG",
+   "aliases": [],
+   "year": 1947,
+   "approx": false,
+   "src": "Q294205",
+   "sl": 392
+  },
+  {
+   "label": "Xiaomi",
+   "aliases": [
+    "Redmi"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1636958",
+   "sl": 391
+  },
+  {
+   "label": "Huawei",
+   "aliases": [
+    "FreeBuds"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q160120",
+   "sl": 390
+  },
+  {
+   "label": "Philips",
+   "aliases": [],
+   "year": 1891,
+   "approx": false,
+   "src": "Q170416",
+   "sl": 389
+  },
+  {
+   "label": "Panasonic",
+   "aliases": [],
+   "year": 1918,
+   "approx": false,
+   "src": "Q53247",
+   "sl": 388
+  },
+  {
+   "label": "Pioneer",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "Q156034",
+   "sl": 387
+  },
+  {
+   "label": "Audio-Technica",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q700466",
+   "sl": 386
+  },
+  {
+   "label": "Razer",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q367412",
+   "sl": 385
+  },
+  {
+   "label": "Logitech",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q223127",
+   "sl": 384
+  },
+  {
+   "label": "HyperX",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q28610155",
+   "sl": 383
+  },
+  {
+   "label": "SteelSeries",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2629769",
+   "sl": 382
+  },
+  {
+   "label": "Corsair",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q552969",
+   "sl": 381
+  },
+  {
+   "label": "Marshall",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q671465",
+   "sl": 380
+  },
+  {
+   "label": "Bang & Olufsen",
+   "aliases": [
+    "B&O"
+   ],
+   "year": 1925,
+   "approx": false,
+   "src": "Q790020",
+   "sl": 379
+  },
+  {
+   "label": "Beyerdynamic",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q264997",
+   "sl": 378
+  },
+  {
+   "label": "Shure",
+   "aliases": [],
+   "year": 1925,
+   "approx": false,
+   "src": "Q1537163",
+   "sl": 377
+  },
+  {
+   "label": "Skullcandy",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2982090",
+   "sl": 376
+  },
+  {
+   "label": "Jabra",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q6110273",
+   "sl": 375
+  },
+  {
+   "label": "Plantronics",
+   "aliases": [
+    "Poly"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q1531473",
+   "sl": 374
+  },
+  {
+   "label": "Anker",
+   "aliases": [
+    "Soundcore"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q28452620",
+   "sl": 373
+  },
+  {
+   "label": "Nothing",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q110339215",
+   "sl": 372
+  },
+  {
+   "label": "OnePlus",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q16499972",
+   "sl": 371
+  },
+  {
+   "label": "Oppo",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q2084900",
+   "sl": 370
+  },
+  {
+   "label": "Realme",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q56275466",
+   "sl": 369
+  },
+  {
+   "label": "Honor",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q27070331",
+   "sl": 368
+  },
+  {
+   "label": "Edifier",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q5338060",
+   "sl": 367
+  },
+  {
+   "label": "QCY",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Haylou",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Baseus",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "Ugreen",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 363
+  },
+  {
+   "label": "TCL",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q733958",
+   "sl": 362
+  },
+  {
+   "label": "Motorola",
+   "aliases": [],
+   "year": 1928,
+   "approx": false,
+   "src": "Q259011",
+   "sl": 361
+  },
+  {
+   "label": "Nokia",
+   "aliases": [],
+   "year": 1865,
+   "approx": false,
+   "src": "Q1418",
+   "sl": 360
+  },
+  {
+   "label": "LG",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q162345",
+   "sl": 359
+  },
+  {
+   "label": "Denon",
+   "aliases": [],
+   "year": 1910,
+   "approx": false,
+   "src": "Q1189726",
+   "sl": 358
+  },
+  {
+   "label": "Grado",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "m",
+   "sl": 357
+  },
+  {
+   "label": "Koss",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "m",
+   "sl": 356
+  },
+  {
+   "label": "Audeze",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 355
+  },
+  {
+   "label": "Focal",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "m",
+   "sl": 353
+  },
+  {
+   "label": "Yamaha",
+   "aliases": [],
+   "year": 1887,
+   "approx": false,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "Creative",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Trust",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q571464",
+   "sl": 349
+  },
+  {
+   "label": "Asus",
+   "aliases": [
+    "ROG"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q152864",
+   "sl": 348
+  },
+  {
+   "label": "Dell",
+   "aliases": [
+    "Alienware"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q30873",
+   "sl": 347
+  },
+  {
+   "label": "HP",
+   "aliases": [],
+   "year": 1939,
+   "approx": false,
+   "src": "Q80978",
+   "sl": 346
+  },
+  {
+   "label": "Turtle Beach",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q7856379",
+   "sl": 345
+  },
+  {
+   "label": "Astro",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q18162361",
+   "sl": 344
+  },
+  {
+   "label": "Rampage",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 343
+  },
+  {
+   "label": "Snopy",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 342
+  },
+  {
+   "label": "Everest",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Lenovo",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q14799",
+   "sl": 340
+  },
+  {
+   "label": "Master & Dynamic",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q24910430",
+   "sl": 338
+  },
+  {
+   "label": "Bowers & Wilkins",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q366353",
+   "sl": 337
+  },
+  {
+   "label": "FiiO",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q19060036",
+   "sl": 334
+  },
+  {
+   "label": "Aftershokz",
+   "aliases": [
+    "Shokz"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "m",
+   "sl": 332
+  },
+  {
+   "label": "Urbanears",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 331
+  },
+  {
+   "label": "Jaybird",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q24206907",
+   "sl": 329
+  },
+  {
+   "label": "Google",
+   "aliases": [
+    "Pixel Buds"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q95",
+   "sl": 328
+  },
+  {
+   "label": "Microsoft",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q2283",
+   "sl": 327
+  },
+  {
+   "label": "Amazon",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q3884",
+   "sl": 326
+  },
+  {
+   "label": "Dyson",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q621429",
+   "sl": 325
+  },
+  {
+   "label": "Sonos",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q3492619",
+   "sl": 324
+  },
+  {
+   "label": "JVC",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "Q215901",
+   "sl": 323
+  },
+  {
+   "label": "Harman Kardon",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q1476454",
+   "sl": 322
+  },
+  {
+   "label": "Technics",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q1426394",
+   "sl": 320
+  },
+  {
+   "label": "Bloody",
+   "aliases": [
+    "A4Tech"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q280218",
+   "sl": 318
+  },
+  {
+   "label": "Redragon",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 314
+  },
+  {
+   "label": "Aiwa",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "Q411186",
+   "sl": 313
+  },
+  {
+   "label": "Maxell",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q1913796",
+   "sl": 312
+  },
+  {
+   "label": "Behringer",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q2073765",
+   "sl": 311
+  },
+  {
+   "label": "Klipsch",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "m",
+   "sl": 310
+  }
+ ]
+}

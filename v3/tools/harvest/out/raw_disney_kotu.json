@@ -1,0 +1,684 @@
+{
+ "pool": "disney_kotu",
+ "mode": "a",
+ "yearKind": "vizyon",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Ursula",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q6175066",
+   "sl": 399
+  },
+  {
+   "label": "Scar",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1977325",
+   "sl": 398
+  },
+  {
+   "label": "Cafer",
+   "aliases": [
+    "Jafar"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q2331578",
+   "sl": 397
+  },
+  {
+   "label": "Malefiz",
+   "aliases": [
+    "Maleficent"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "Q1660555",
+   "sl": 396
+  },
+  {
+   "label": "Gru",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Kraliçe Grimhilde",
+   "aliases": [
+    "Kötü Kraliçe",
+    "Evil Queen",
+    "Pamuk Prenses'in Üvey Annesi"
+   ],
+   "year": 1937,
+   "approx": false,
+   "src": "m",
+   "sl": 395
+  },
+  {
+   "label": "Cruella de Vil",
+   "aliases": [
+    "Cruella"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q27145067",
+   "sl": 394
+  },
+  {
+   "label": "Kaptan Kanca",
+   "aliases": [
+    "Hook"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "m",
+   "sl": 393
+  },
+  {
+   "label": "Gaston",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q17150181",
+   "sl": 392
+  },
+  {
+   "label": "Hades",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2328889",
+   "sl": 391
+  },
+  {
+   "label": "Lady Tremaine",
+   "aliases": [
+    "Üvey Anne",
+    "Külkedisi'nin Üvey Annesi"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q1141265",
+   "sl": 390
+  },
+  {
+   "label": "Gothel Ana",
+   "aliases": [
+    "Mother Gothel",
+    "Gothel"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q18152783",
+   "sl": 389
+  },
+  {
+   "label": "Hans",
+   "aliases": [
+    "Prens Hans"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q16251007",
+   "sl": 388
+  },
+  {
+   "label": "Kupa Kraliçesi",
+   "aliases": [
+    "Queen of Hearts"
+   ],
+   "year": 1951,
+   "approx": false,
+   "src": "Q27468496",
+   "sl": 387
+  },
+  {
+   "label": "Shere Khan",
+   "aliases": [
+    "Şir Han"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "m",
+   "sl": 386
+  },
+  {
+   "label": "Kaa",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q15723848",
+   "sl": 385
+  },
+  {
+   "label": "Frollo",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q9016340",
+   "sl": 384
+  },
+  {
+   "label": "Shan Yu",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 383
+  },
+  {
+   "label": "Vali Ratcliffe",
+   "aliases": [
+    "Ratcliffe"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "Dr. Facilier",
+   "aliases": [
+    "Gölge Adam"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q27971928",
+   "sl": 381
+  },
+  {
+   "label": "Yzma",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1143257",
+   "sl": 380
+  },
+  {
+   "label": "Clayton",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q111947959",
+   "sl": 379
+  },
+  {
+   "label": "Stromboli",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q27067917",
+   "sl": 378
+  },
+  {
+   "label": "Profesör Ratigan",
+   "aliases": [
+    "Ratigan"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q1622838",
+   "sl": 377
+  },
+  {
+   "label": "Medusa",
+   "aliases": [
+    "Madam Medusa"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "Q10749631",
+   "sl": 376
+  },
+  {
+   "label": "Edgar",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "m",
+   "sl": 375
+  },
+  {
+   "label": "Prens John",
+   "aliases": [
+    "Prince John"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "Nottingham Şerifi",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "Sid",
+   "aliases": [
+    "Sid Phillips"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "Stinky Pete",
+   "aliases": [
+    "Maden Arayıcısı"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q64732281",
+   "sl": 371
+  },
+  {
+   "label": "Lotso",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q10749037",
+   "sl": 370
+  },
+  {
+   "label": "Gabby Gabby",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "Zurg",
+   "aliases": [
+    "İmparator Zurg"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1625719",
+   "sl": 368
+  },
+  {
+   "label": "Hopper",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q64826642",
+   "sl": 367
+  },
+  {
+   "label": "Randall",
+   "aliases": [
+    "Randall Boggs"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q16594539",
+   "sl": 366
+  },
+  {
+   "label": "Syndrome",
+   "aliases": [
+    "Sendrom"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q6137169",
+   "sl": 365
+  },
+  {
+   "label": "Screenslaver",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "Chick Hicks",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q26807260",
+   "sl": 363
+  },
+  {
+   "label": "Jackson Storm",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q24265069",
+   "sl": 362
+  },
+  {
+   "label": "Chef Skinner",
+   "aliases": [
+    "Skinner"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "Anton Ego",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "m",
+   "sl": 360
+  },
+  {
+   "label": "AUTO",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "m",
+   "sl": 359
+  },
+  {
+   "label": "Charles Muntz",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 358
+  },
+  {
+   "label": "Ernesto de la Cruz",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "m",
+   "sl": 357
+  },
+  {
+   "label": "Bellwether",
+   "aliases": [
+    "Belediye Başkan Yardımcısı Bellwether"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 356
+  },
+  {
+   "label": "Kral Şeker",
+   "aliases": [
+    "King Candy"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 355
+  },
+  {
+   "label": "Callaghan",
+   "aliases": [
+    "Yokai"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q28027560",
+   "sl": 354
+  },
+  {
+   "label": "Tamatoa",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 353
+  },
+  {
+   "label": "Te Ka",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "Magnifico",
+   "aliases": [
+    "Kral Magnifico"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Rourke",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "John Silver",
+   "aliases": [
+    "Long John Silver"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "m",
+   "sl": 349
+  },
+  {
+   "label": "Lord Farquaad",
+   "aliases": [
+    "Farquaad"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2916413",
+   "sl": 348
+  },
+  {
+   "label": "Peri Anne",
+   "aliases": [
+    "Fairy Godmother"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q6316745",
+   "sl": 347
+  },
+  {
+   "label": "Yakışıklı Prens",
+   "aliases": [
+    "Prince Charming"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q9290769",
+   "sl": 346
+  },
+  {
+   "label": "Rumpelstiltskin",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q18280652",
+   "sl": 345
+  },
+  {
+   "label": "Tai Lung",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q60528978",
+   "sl": 344
+  },
+  {
+   "label": "Lord Shen",
+   "aliases": [
+    "Shen"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q7494104",
+   "sl": 343
+  },
+  {
+   "label": "Kai",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q55735220",
+   "sl": 342
+  },
+  {
+   "label": "Bukalemun",
+   "aliases": [
+    "Chameleon"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Megamind",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q81205",
+   "sl": 340
+  },
+  {
+   "label": "Titan",
+   "aliases": [
+    "Hal Stewart"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q18888446",
+   "sl": 339
+  },
+  {
+   "label": "Vector",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 338
+  },
+  {
+   "label": "El Macho",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "m",
+   "sl": 337
+  },
+  {
+   "label": "Balthazar Bratt",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "m",
+   "sl": 336
+  },
+  {
+   "label": "Scarlet Overkill",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "m",
+   "sl": 335
+  },
+  {
+   "label": "Profesör Poopypants",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "m",
+   "sl": 334
+  },
+  {
+   "label": "Son Dilek Kurdu",
+   "aliases": [
+    "Ölüm",
+    "Death"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q116750058",
+   "sl": 333
+  },
+  {
+   "label": "Drago Bludvist",
+   "aliases": [
+    "Drago"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q24885183",
+   "sl": 331
+  },
+  {
+   "label": "Grimmel",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "m",
+   "sl": 330
+  },
+  {
+   "label": "General Mandible",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 328
+  },
+  {
+   "label": "Rasputin",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q2132040",
+   "sl": 327
+  },
+  {
+   "label": "Kaptan Chantel DuBois",
+   "aliases": [
+    "Chantel DuBois"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q110010194",
+   "sl": 325
+  },
+  {
+   "label": "Makunga",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "m",
+   "sl": 324
+  },
+  {
+   "label": "Snowball",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 323
+  }
+ ]
+}

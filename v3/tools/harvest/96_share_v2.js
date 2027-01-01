@@ -46,6 +46,9 @@ const SRC_B = Object.fromEntries(readJson(path.join(REV, 'kaynak_B.json')).quest
 const A_IDS = ['corba_01', 'tarayici_01', 'isletim_sistemi_01', 'sosyal_medya_01', 'telefon_markasi_01'];
 const B_IDS = ['yapay_zeka_01'];
 const T2 = Object.fromEntries(readJson(path.join(OUT, 'trends_v2.json')).questions.map(x => [x.id, x]));
+// elle denetim: konusu yanlış cevaplar paysız kalır (share_drop.json)
+const DROP = readJson(path.join(__dirname, 'share_drop.json'));
+for (const [id, ls] of Object.entries(DROP)) { if (id[0] === '_' || !T2[id]) continue; const s = new Set(ls.map(normTr)); for (const r of Object.values(T2[id].runs || {})) r.candidates.forEach(c => { if (s.has(normTr(c.label))) { c.signal = false; flag(id, c.label, 'share_drop.json: topic is not this answer, unranked'); } }); }
 const num = v => typeof v === 'number' && isFinite(v) && v > 0;
 
 const poolCache = {};

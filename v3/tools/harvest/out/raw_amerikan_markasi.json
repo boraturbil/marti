@@ -1,0 +1,991 @@
+{
+ "pool": "amerikan_markasi",
+ "mode": "a",
+ "yearKind": "kurulus",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Apple",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q312",
+   "sl": 399
+  },
+  {
+   "label": "Microsoft",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q2283",
+   "sl": 398
+  },
+  {
+   "label": "Google",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q95",
+   "sl": 397
+  },
+  {
+   "label": "Amazon",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q3884",
+   "sl": 396
+  },
+  {
+   "label": "Coca-Cola",
+   "aliases": [
+    "Kola"
+   ],
+   "year": 1886,
+   "approx": false,
+   "src": "Q2813",
+   "sl": 395
+  },
+  {
+   "label": "Pepsi",
+   "aliases": [],
+   "year": 1893,
+   "approx": false,
+   "src": "Q47719",
+   "sl": 394
+  },
+  {
+   "label": "McDonald's",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q38076",
+   "sl": 393
+  },
+  {
+   "label": "Burger King",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q177054",
+   "sl": 392
+  },
+  {
+   "label": "KFC",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q524757",
+   "sl": 391
+  },
+  {
+   "label": "Starbucks",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q37158",
+   "sl": 390
+  },
+  {
+   "label": "Nike",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q483915",
+   "sl": 389
+  },
+  {
+   "label": "Levi's",
+   "aliases": [],
+   "year": 1853,
+   "approx": false,
+   "src": "Q127962",
+   "sl": 388
+  },
+  {
+   "label": "Ford",
+   "aliases": [],
+   "year": 1903,
+   "approx": false,
+   "src": "Q44294",
+   "sl": 387
+  },
+  {
+   "label": "Tesla",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q478214",
+   "sl": 386
+  },
+  {
+   "label": "Chevrolet",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "Q29570",
+   "sl": 385
+  },
+  {
+   "label": "Jeep",
+   "aliases": [],
+   "year": 1941,
+   "approx": false,
+   "src": "Q30113",
+   "sl": 384
+  },
+  {
+   "label": "Dodge",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "Q27564",
+   "sl": 383
+  },
+  {
+   "label": "Cadillac",
+   "aliases": [],
+   "year": 1902,
+   "approx": false,
+   "src": "Q27436",
+   "sl": 382
+  },
+  {
+   "label": "Harley-Davidson",
+   "aliases": [],
+   "year": 1903,
+   "approx": false,
+   "src": "Q192814",
+   "sl": 381
+  },
+  {
+   "label": "Disney",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q7414",
+   "sl": 380
+  },
+  {
+   "label": "Netflix",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q116452644",
+   "sl": 379
+  },
+  {
+   "label": "Facebook",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q355",
+   "sl": 378
+  },
+  {
+   "label": "Instagram",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q209330",
+   "sl": 377
+  },
+  {
+   "label": "Intel",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q248",
+   "sl": 376
+  },
+  {
+   "label": "HP",
+   "aliases": [
+    "Hewlett-Packard"
+   ],
+   "year": 1939,
+   "approx": false,
+   "src": "Q80978",
+   "sl": 375
+  },
+  {
+   "label": "Dell",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q30873",
+   "sl": 374
+  },
+  {
+   "label": "IBM",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "Q37156",
+   "sl": 373
+  },
+  {
+   "label": "Nvidia",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q182477",
+   "sl": 372
+  },
+  {
+   "label": "AMD",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q128896",
+   "sl": 371
+  },
+  {
+   "label": "Cisco",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q173395",
+   "sl": 370
+  },
+  {
+   "label": "Oracle",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q19900",
+   "sl": 369
+  },
+  {
+   "label": "Adobe",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q11463",
+   "sl": 368
+  },
+  {
+   "label": "Visa",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q328840",
+   "sl": 367
+  },
+  {
+   "label": "Mastercard",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q489921",
+   "sl": 366
+  },
+  {
+   "label": "American Express",
+   "aliases": [],
+   "year": 1850,
+   "approx": false,
+   "src": "Q194360",
+   "sl": 365
+  },
+  {
+   "label": "PayPal",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q483959",
+   "sl": 364
+  },
+  {
+   "label": "eBay",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q58024",
+   "sl": 363
+  },
+  {
+   "label": "Uber",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q780442",
+   "sl": 362
+  },
+  {
+   "label": "Airbnb",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q63327",
+   "sl": 361
+  },
+  {
+   "label": "Boeing",
+   "aliases": [],
+   "year": 1916,
+   "approx": false,
+   "src": "Q66",
+   "sl": 360
+  },
+  {
+   "label": "Lockheed Martin",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q7240",
+   "sl": 359
+  },
+  {
+   "label": "General Electric",
+   "aliases": [],
+   "year": 1892,
+   "approx": false,
+   "src": "m",
+   "sl": 358
+  },
+  {
+   "label": "General Motors",
+   "aliases": [
+    "GM"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "Q81965",
+   "sl": 357
+  },
+  {
+   "label": "Procter & Gamble",
+   "aliases": [
+    "P&G"
+   ],
+   "year": 1837,
+   "approx": false,
+   "src": "Q212405",
+   "sl": 356
+  },
+  {
+   "label": "Gillette",
+   "aliases": [],
+   "year": 1901,
+   "approx": false,
+   "src": "Q503592",
+   "sl": 355
+  },
+  {
+   "label": "Colgate",
+   "aliases": [],
+   "year": 1806,
+   "approx": false,
+   "src": "m",
+   "sl": 354
+  },
+  {
+   "label": "Johnson & Johnson",
+   "aliases": [],
+   "year": 1886,
+   "approx": false,
+   "src": "Q333718",
+   "sl": 353
+  },
+  {
+   "label": "Pfizer",
+   "aliases": [],
+   "year": 1849,
+   "approx": false,
+   "src": "Q206921",
+   "sl": 352
+  },
+  {
+   "label": "Marlboro",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q15075",
+   "sl": 351
+  },
+  {
+   "label": "Converse",
+   "aliases": [],
+   "year": 1908,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "Vans",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q1135366",
+   "sl": 349
+  },
+  {
+   "label": "New Balance",
+   "aliases": [],
+   "year": 1906,
+   "approx": false,
+   "src": "Q742988",
+   "sl": 348
+  },
+  {
+   "label": "Under Armour",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q2031485",
+   "sl": 347
+  },
+  {
+   "label": "The North Face",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q152784",
+   "sl": 346
+  },
+  {
+   "label": "Columbia",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "Q1112588",
+   "sl": 345
+  },
+  {
+   "label": "Timberland",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q1539185",
+   "sl": 344
+  },
+  {
+   "label": "Calvin Klein",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q1068628",
+   "sl": 343
+  },
+  {
+   "label": "Ralph Lauren",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q1641437",
+   "sl": 342
+  },
+  {
+   "label": "Tommy Hilfiger",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q634881",
+   "sl": 341
+  },
+  {
+   "label": "Michael Kors",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "m",
+   "sl": 340
+  },
+  {
+   "label": "Guess",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q2470307",
+   "sl": 339
+  },
+  {
+   "label": "Gap",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q420822",
+   "sl": 338
+  },
+  {
+   "label": "Victoria's Secret",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q332477",
+   "sl": 337
+  },
+  {
+   "label": "Tiffany & Co.",
+   "aliases": [
+    "Tiffany"
+   ],
+   "year": 1837,
+   "approx": false,
+   "src": "Q1066858",
+   "sl": 336
+  },
+  {
+   "label": "Estée Lauder",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q1260606",
+   "sl": 335
+  },
+  {
+   "label": "Maybelline",
+   "aliases": [],
+   "year": 1915,
+   "approx": false,
+   "src": "Q1351054",
+   "sl": 334
+  },
+  {
+   "label": "MAC",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q2624442",
+   "sl": 333
+  },
+  {
+   "label": "Walmart",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q483551",
+   "sl": 332
+  },
+  {
+   "label": "Costco",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q715583",
+   "sl": 331
+  },
+  {
+   "label": "Subway",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q244457",
+   "sl": 330
+  },
+  {
+   "label": "Pizza Hut",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q191615",
+   "sl": 329
+  },
+  {
+   "label": "Domino's",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q839466",
+   "sl": 328
+  },
+  {
+   "label": "Popeyes",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q1330910",
+   "sl": 327
+  },
+  {
+   "label": "Dunkin'",
+   "aliases": [
+    "Dunkin Donuts"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q847743",
+   "sl": 326
+  },
+  {
+   "label": "Heinz",
+   "aliases": [],
+   "year": 1869,
+   "approx": false,
+   "src": "Q850324",
+   "sl": 325
+  },
+  {
+   "label": "Kraft",
+   "aliases": [],
+   "year": 1903,
+   "approx": false,
+   "src": "m",
+   "sl": 324
+  },
+  {
+   "label": "Kellogg's",
+   "aliases": [],
+   "year": 1906,
+   "approx": false,
+   "src": "Q856897",
+   "sl": 323
+  },
+  {
+   "label": "Mars",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "Q695087",
+   "sl": 322
+  },
+  {
+   "label": "Hershey's",
+   "aliases": [],
+   "year": 1894,
+   "approx": false,
+   "src": "Q1056637",
+   "sl": 321
+  },
+  {
+   "label": "Oreo",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "Q138585",
+   "sl": 320
+  },
+  {
+   "label": "Doritos",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "m",
+   "sl": 319
+  },
+  {
+   "label": "Lay's",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "m",
+   "sl": 318
+  },
+  {
+   "label": "Pringles",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q528187",
+   "sl": 317
+  },
+  {
+   "label": "7 Up",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "Q270059",
+   "sl": 316
+  },
+  {
+   "label": "Mountain Dew",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q896",
+   "sl": 315
+  },
+  {
+   "label": "Monster",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q459057",
+   "sl": 314
+  },
+  {
+   "label": "Gatorade",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q304992",
+   "sl": 313
+  },
+  {
+   "label": "Kodak",
+   "aliases": [],
+   "year": 1892,
+   "approx": false,
+   "src": "m",
+   "sl": 312
+  },
+  {
+   "label": "Polaroid",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "Q494389",
+   "sl": 311
+  },
+  {
+   "label": "Xerox",
+   "aliases": [],
+   "year": 1906,
+   "approx": false,
+   "src": "Q152433",
+   "sl": 310
+  },
+  {
+   "label": "Motorola",
+   "aliases": [],
+   "year": 1928,
+   "approx": false,
+   "src": "Q259011",
+   "sl": 309
+  },
+  {
+   "label": "Bose",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q328568",
+   "sl": 308
+  },
+  {
+   "label": "JBL",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q1153754",
+   "sl": 307
+  },
+  {
+   "label": "GoPro",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q733482",
+   "sl": 306
+  },
+  {
+   "label": "Zippo",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "Q205533",
+   "sl": 305
+  },
+  {
+   "label": "Barbie",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q167447",
+   "sl": 304
+  },
+  {
+   "label": "Mattel",
+   "aliases": [],
+   "year": 1945,
+   "approx": false,
+   "src": "Q596139",
+   "sl": 303
+  },
+  {
+   "label": "Hasbro",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q501476",
+   "sl": 302
+  },
+  {
+   "label": "Caterpillar",
+   "aliases": [],
+   "year": 1925,
+   "approx": false,
+   "src": "Q459965",
+   "sl": 301
+  },
+  {
+   "label": "John Deere",
+   "aliases": [],
+   "year": 1837,
+   "approx": false,
+   "src": "Q496302",
+   "sl": 300
+  },
+  {
+   "label": "3M",
+   "aliases": [],
+   "year": 1902,
+   "approx": false,
+   "src": "Q159433",
+   "sl": 299
+  },
+  {
+   "label": "Whirlpool",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "Q1471346",
+   "sl": 298
+  },
+  {
+   "label": "Tupperware",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q1129117",
+   "sl": 297
+  },
+  {
+   "label": "Ray-Ban",
+   "aliases": [],
+   "year": 1936,
+   "approx": false,
+   "src": "Q653941",
+   "sl": 296
+  },
+  {
+   "label": "Coach",
+   "aliases": [],
+   "year": 1941,
+   "approx": false,
+   "src": "Q727697",
+   "sl": 295
+  },
+  {
+   "label": "Ben & Jerry's",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q816412",
+   "sl": 294
+  },
+  {
+   "label": "Warner Bros.",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q126399",
+   "sl": 293
+  },
+  {
+   "label": "Paramount",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "Q159846",
+   "sl": 292
+  },
+  {
+   "label": "Universal",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "m",
+   "sl": 291
+  },
+  {
+   "label": "HBO",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q23633",
+   "sl": 290
+  },
+  {
+   "label": "CNN",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q48340",
+   "sl": 289
+  },
+  {
+   "label": "NBC",
+   "aliases": [],
+   "year": 1926,
+   "approx": false,
+   "src": "Q13974",
+   "sl": 288
+  },
+  {
+   "label": "Western Union",
+   "aliases": [],
+   "year": 1851,
+   "approx": false,
+   "src": "Q861042",
+   "sl": 287
+  },
+  {
+   "label": "FedEx",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q782557",
+   "sl": 286
+  },
+  {
+   "label": "UPS",
+   "aliases": [],
+   "year": 1907,
+   "approx": false,
+   "src": "Q155026",
+   "sl": 285
+  },
+  {
+   "label": "Goodyear",
+   "aliases": [],
+   "year": 1898,
+   "approx": false,
+   "src": "Q620875",
+   "sl": 284
+  },
+  {
+   "label": "Duracell",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "m",
+   "sl": 283
+  },
+  {
+   "label": "Energizer",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "m",
+   "sl": 282
+  },
+  {
+   "label": "Twitter",
+   "aliases": [
+    "X"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q918",
+   "sl": 281
+  },
+  {
+   "label": "YouTube",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q866",
+   "sl": 280
+  },
+  {
+   "label": "OpenAI",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q21708200",
+   "sl": 279
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "pool": "disney_prensesi",
+ "mode": "a",
+ "yearKind": "vizyon",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Pamuk Prenses",
+   "aliases": [
+    "Snow White"
+   ],
+   "year": 1937,
+   "approx": false,
+   "src": "Q134430",
+   "sl": 399
+  },
+  {
+   "label": "Külkedisi",
+   "aliases": [
+    "Sindirella",
+    "Cinderella"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q191753",
+   "sl": 398
+  },
+  {
+   "label": "Uyuyan Güzel",
+   "aliases": [
+    "Aurora"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "Q215617",
+   "sl": 397
+  },
+  {
+   "label": "Ariel",
+   "aliases": [
+    "Küçük Deniz Kızı"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q190135",
+   "sl": 396
+  },
+  {
+   "label": "Belle",
+   "aliases": [
+    "Güzel"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q4883586",
+   "sl": 395
+  },
+  {
+   "label": "Yasemin",
+   "aliases": [
+    "Jasmine"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q951483",
+   "sl": 394
+  },
+  {
+   "label": "Pocahontas",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q218894",
+   "sl": 393
+  },
+  {
+   "label": "Mulan",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q537407",
+   "sl": 392
+  },
+  {
+   "label": "Tiana",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q958289",
+   "sl": 391
+  },
+  {
+   "label": "Rapunzel",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q188439",
+   "sl": 390
+  },
+  {
+   "label": "Merida",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q6819227",
+   "sl": 389
+  },
+  {
+   "label": "Elsa",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q15620419",
+   "sl": 388
+  },
+  {
+   "label": "Anna",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3277324",
+   "sl": 387
+  },
+  {
+   "label": "Moana",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18647981",
+   "sl": 386
+  },
+  {
+   "label": "Raya",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q115152605",
+   "sl": 385
+  },
+  {
+   "label": "Asha",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q125817311",
+   "sl": 384
+  },
+  {
+   "label": "Megara",
+   "aliases": [
+    "Meg"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q12094271",
+   "sl": 383
+  },
+  {
+   "label": "Esmeralda",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q654402",
+   "sl": 382
+  },
+  {
+   "label": "Kida",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q18243400",
+   "sl": 381
+  },
+  {
+   "label": "Giselle",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q3107762",
+   "sl": 380
+  },
+  {
+   "label": "Vanellope",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 379
+  },
+  {
+   "label": "Sofia",
+   "aliases": [
+    "Prenses Sofia"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q20077798",
+   "sl": 378
+  },
+  {
+   "label": "Elena",
+   "aliases": [
+    "Avalorlu Elena"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q38239742",
+   "sl": 377
+  },
+  {
+   "label": "Eilonwy",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "m",
+   "sl": 376
+  },
+  {
+   "label": "Mirabel",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q20715058",
+   "sl": 375
+  },
+  {
+   "label": "Nala",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q2365445",
+   "sl": 374
+  },
+  {
+   "label": "Maid Marian",
+   "aliases": [
+    "Marian"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q29842196",
+   "sl": 373
+  },
+  {
+   "label": "Tinker Bell",
+   "aliases": [
+    "Çan Çan"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q3092255",
+   "sl": 372
+  },
+  {
+   "label": "Jane",
+   "aliases": [
+    "Jane Porter"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q52084600",
+   "sl": 371
+  },
+  {
+   "label": "Alice",
+   "aliases": [
+    "Alis"
+   ],
+   "year": 1951,
+   "approx": false,
+   "src": "Q112310",
+   "sl": 370
+  }
+ ]
+}

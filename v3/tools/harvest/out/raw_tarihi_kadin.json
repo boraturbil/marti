@@ -1,0 +1,1057 @@
+{
+ "pool": "tarihi_kadin",
+ "mode": "a",
+ "yearKind": "dogum",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Kleopatra",
+   "aliases": [
+    "Cleopatra"
+   ],
+   "year": -69,
+   "approx": true,
+   "src": "Q635",
+   "sl": 399
+  },
+  {
+   "label": "Marie Curie",
+   "aliases": [
+    "Curie"
+   ],
+   "year": 1867,
+   "approx": false,
+   "src": "Q7186",
+   "sl": 398
+  },
+  {
+   "label": "Jeanne d'Arc",
+   "aliases": [
+    "Jan Dark"
+   ],
+   "year": 1412,
+   "approx": false,
+   "src": "Q7226",
+   "sl": 397
+  },
+  {
+   "label": "Hürrem Sultan",
+   "aliases": [],
+   "year": 1505,
+   "approx": false,
+   "src": "Q255809",
+   "sl": 396
+  },
+  {
+   "label": "Tomris Hatun",
+   "aliases": [
+    "Tomris"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Kösem Sultan",
+   "aliases": [],
+   "year": 1589,
+   "approx": false,
+   "src": "Q61127",
+   "sl": 395
+  },
+  {
+   "label": "Zübeyde Hanım",
+   "aliases": [],
+   "year": 1857,
+   "approx": false,
+   "src": "Q2473445",
+   "sl": 394
+  },
+  {
+   "label": "Halide Edib Adıvar",
+   "aliases": [
+    "Adıvar"
+   ],
+   "year": 1884,
+   "approx": false,
+   "src": "Q234289",
+   "sl": 393
+  },
+  {
+   "label": "Sabiha Gökçen",
+   "aliases": [
+    "Gökçen"
+   ],
+   "year": 1913,
+   "approx": false,
+   "src": "Q459104",
+   "sl": 392
+  },
+  {
+   "label": "Nene Hatun",
+   "aliases": [],
+   "year": 1857,
+   "approx": false,
+   "src": "Q2559066",
+   "sl": 391
+  },
+  {
+   "label": "Kara Fatma",
+   "aliases": [],
+   "year": 1888,
+   "approx": false,
+   "src": "Q3701685",
+   "sl": 390
+  },
+  {
+   "label": "Afet İnan",
+   "aliases": [],
+   "year": 1908,
+   "approx": false,
+   "src": "Q382163",
+   "sl": 389
+  },
+  {
+   "label": "Rahibe Teresa",
+   "aliases": [
+    "Teresa"
+   ],
+   "year": 1910,
+   "approx": false,
+   "src": "Q30547",
+   "sl": 388
+  },
+  {
+   "label": "Kraliçe Elizabeth",
+   "aliases": [
+    "II. Elizabeth"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q9682",
+   "sl": 387
+  },
+  {
+   "label": "I. Elizabeth",
+   "aliases": [],
+   "year": 1533,
+   "approx": false,
+   "src": "Q7207",
+   "sl": 386
+  },
+  {
+   "label": "Kraliçe Victoria",
+   "aliases": [
+    "Victoria"
+   ],
+   "year": 1819,
+   "approx": false,
+   "src": "Q9439",
+   "sl": 385
+  },
+  {
+   "label": "Marie Antoinette",
+   "aliases": [
+    "Antoinette"
+   ],
+   "year": 1755,
+   "approx": false,
+   "src": "Q47365",
+   "sl": 384
+  },
+  {
+   "label": "Anne Frank",
+   "aliases": [
+    "Frank"
+   ],
+   "year": 1929,
+   "approx": false,
+   "src": "Q4583",
+   "sl": 383
+  },
+  {
+   "label": "Frida Kahlo",
+   "aliases": [
+    "Kahlo"
+   ],
+   "year": 1907,
+   "approx": false,
+   "src": "Q5588",
+   "sl": 382
+  },
+  {
+   "label": "Prenses Diana",
+   "aliases": [
+    "Lady Diana",
+    "Diana"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q9685",
+   "sl": 381
+  },
+  {
+   "label": "Florence Nightingale",
+   "aliases": [
+    "Nightingale"
+   ],
+   "year": 1820,
+   "approx": false,
+   "src": "Q37103",
+   "sl": 380
+  },
+  {
+   "label": "Rosa Parks",
+   "aliases": [
+    "Parks"
+   ],
+   "year": 1913,
+   "approx": false,
+   "src": "Q41921",
+   "sl": 379
+  },
+  {
+   "label": "Ada Lovelace",
+   "aliases": [
+    "Lovelace"
+   ],
+   "year": 1815,
+   "approx": false,
+   "src": "Q7259",
+   "sl": 378
+  },
+  {
+   "label": "Amelia Earhart",
+   "aliases": [
+    "Earhart"
+   ],
+   "year": 1897,
+   "approx": false,
+   "src": "Q3355",
+   "sl": 377
+  },
+  {
+   "label": "Coco Chanel",
+   "aliases": [
+    "Chanel"
+   ],
+   "year": 1883,
+   "approx": false,
+   "src": "Q45661",
+   "sl": 376
+  },
+  {
+   "label": "Indira Gandhi",
+   "aliases": [
+    "Gandhi"
+   ],
+   "year": 1917,
+   "approx": false,
+   "src": "Q1149",
+   "sl": 375
+  },
+  {
+   "label": "Margaret Thatcher",
+   "aliases": [
+    "Thatcher"
+   ],
+   "year": 1925,
+   "approx": false,
+   "src": "Q7416",
+   "sl": 374
+  },
+  {
+   "label": "Benazir Butto",
+   "aliases": [
+    "Butto"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q34413",
+   "sl": 373
+  },
+  {
+   "label": "Tansu Çiller",
+   "aliases": [
+    "Çiller"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q208377",
+   "sl": 372
+  },
+  {
+   "label": "Marilyn Monroe",
+   "aliases": [
+    "Monroe"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q4616",
+   "sl": 371
+  },
+  {
+   "label": "II. Katerina",
+   "aliases": [
+    "Büyük Katerina",
+    "Katerina"
+   ],
+   "year": 1729,
+   "approx": false,
+   "src": "Q36450",
+   "sl": 370
+  },
+  {
+   "label": "Nefertiti",
+   "aliases": [],
+   "year": -1370,
+   "approx": true,
+   "src": "Q40930",
+   "sl": 369
+  },
+  {
+   "label": "Hatşepsut",
+   "aliases": [],
+   "year": -1507,
+   "approx": true,
+   "src": "Q129234",
+   "sl": 368
+  },
+  {
+   "label": "Hypatia",
+   "aliases": [],
+   "year": 360,
+   "approx": true,
+   "src": "Q11903",
+   "sl": 367
+  },
+  {
+   "label": "Theodora",
+   "aliases": [],
+   "year": 500,
+   "approx": true,
+   "src": "Q204843",
+   "sl": 366
+  },
+  {
+   "label": "Hz. Hatice",
+   "aliases": [
+    "Hatice"
+   ],
+   "year": 555,
+   "approx": true,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Hz. Ayşe",
+   "aliases": [
+    "Ayşe"
+   ],
+   "year": 614,
+   "approx": true,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "Hz. Fatma",
+   "aliases": [
+    "Fatıma"
+   ],
+   "year": 605,
+   "approx": true,
+   "src": "m",
+   "sl": 363
+  },
+  {
+   "label": "Mihrimah Sultan",
+   "aliases": [],
+   "year": 1522,
+   "approx": false,
+   "src": "Q80764",
+   "sl": 362
+  },
+  {
+   "label": "Safiye Sultan",
+   "aliases": [],
+   "year": 1550,
+   "approx": false,
+   "src": "Q437197",
+   "sl": 361
+  },
+  {
+   "label": "Nurbanu Sultan",
+   "aliases": [],
+   "year": 1525,
+   "approx": false,
+   "src": "Q238091",
+   "sl": 360
+  },
+  {
+   "label": "Turhan Sultan",
+   "aliases": [
+    "Hatice Turhan"
+   ],
+   "year": 1627,
+   "approx": false,
+   "src": "Q621548",
+   "sl": 359
+  },
+  {
+   "label": "Latife Hanım",
+   "aliases": [
+    "Latife Uşşaki"
+   ],
+   "year": 1898,
+   "approx": false,
+   "src": "Q464994",
+   "sl": 358
+  },
+  {
+   "label": "Virginia Woolf",
+   "aliases": [
+    "Woolf"
+   ],
+   "year": 1882,
+   "approx": false,
+   "src": "Q40909",
+   "sl": 357
+  },
+  {
+   "label": "Jane Austen",
+   "aliases": [
+    "Austen"
+   ],
+   "year": 1775,
+   "approx": false,
+   "src": "Q36322",
+   "sl": 356
+  },
+  {
+   "label": "Agatha Christie",
+   "aliases": [
+    "Christie"
+   ],
+   "year": 1890,
+   "approx": false,
+   "src": "Q35064",
+   "sl": 355
+  },
+  {
+   "label": "Simone de Beauvoir",
+   "aliases": [
+    "Beauvoir"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "Q7197",
+   "sl": 354
+  },
+  {
+   "label": "Hannah Arendt",
+   "aliases": [
+    "Arendt"
+   ],
+   "year": 1906,
+   "approx": false,
+   "src": "Q60025",
+   "sl": 353
+  },
+  {
+   "label": "Rosa Luxemburg",
+   "aliases": [
+    "Luxemburg"
+   ],
+   "year": 1871,
+   "approx": false,
+   "src": "Q7231",
+   "sl": 352
+  },
+  {
+   "label": "Clara Zetkin",
+   "aliases": [
+    "Zetkin"
+   ],
+   "year": 1857,
+   "approx": false,
+   "src": "Q75823",
+   "sl": 351
+  },
+  {
+   "label": "Susan B. Anthony",
+   "aliases": [
+    "Anthony"
+   ],
+   "year": 1820,
+   "approx": false,
+   "src": "Q192245",
+   "sl": 350
+  },
+  {
+   "label": "Emmeline Pankhurst",
+   "aliases": [
+    "Pankhurst"
+   ],
+   "year": 1858,
+   "approx": false,
+   "src": "Q211519",
+   "sl": 349
+  },
+  {
+   "label": "Helen Keller",
+   "aliases": [
+    "Keller"
+   ],
+   "year": 1880,
+   "approx": false,
+   "src": "Q38203",
+   "sl": 348
+  },
+  {
+   "label": "Harriet Tubman",
+   "aliases": [
+    "Tubman"
+   ],
+   "year": 1822,
+   "approx": false,
+   "src": "Q102870",
+   "sl": 347
+  },
+  {
+   "label": "Malala Yusufzay",
+   "aliases": [
+    "Malala",
+    "Yusufzay"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q32732",
+   "sl": 346
+  },
+  {
+   "label": "Valentina Tereşkova",
+   "aliases": [
+    "Tereşkova"
+   ],
+   "year": 1937,
+   "approx": false,
+   "src": "Q44371",
+   "sl": 345
+  },
+  {
+   "label": "Rosalind Franklin",
+   "aliases": [
+    "Franklin"
+   ],
+   "year": 1920,
+   "approx": false,
+   "src": "Q7474",
+   "sl": 344
+  },
+  {
+   "label": "Jane Goodall",
+   "aliases": [
+    "Goodall"
+   ],
+   "year": 1934,
+   "approx": false,
+   "src": "Q184746",
+   "sl": 343
+  },
+  {
+   "label": "Katherine Johnson",
+   "aliases": [
+    "Johnson"
+   ],
+   "year": 1918,
+   "approx": false,
+   "src": "Q11740",
+   "sl": 342
+  },
+  {
+   "label": "Evita Peron",
+   "aliases": [
+    "Eva Peron",
+    "Peron"
+   ],
+   "year": 1919,
+   "approx": false,
+   "src": "Q40933",
+   "sl": 341
+  },
+  {
+   "label": "Mata Hari",
+   "aliases": [],
+   "year": 1876,
+   "approx": false,
+   "src": "Q82180",
+   "sl": 340
+  },
+  {
+   "label": "Anne Boleyn",
+   "aliases": [
+    "Boleyn"
+   ],
+   "year": 1501,
+   "approx": false,
+   "src": "Q80823",
+   "sl": 339
+  },
+  {
+   "label": "Mary Stuart",
+   "aliases": [
+    "İskoçya Kraliçesi Mary",
+    "Stuart"
+   ],
+   "year": 1542,
+   "approx": false,
+   "src": "Q131412",
+   "sl": 338
+  },
+  {
+   "label": "I. Mary",
+   "aliases": [
+    "Kanlı Mary"
+   ],
+   "year": 1516,
+   "approx": false,
+   "src": "Q82674",
+   "sl": 337
+  },
+  {
+   "label": "I. Isabel",
+   "aliases": [
+    "Kastilyalı Isabel"
+   ],
+   "year": 1451,
+   "approx": false,
+   "src": "Q45859",
+   "sl": 336
+  },
+  {
+   "label": "Caterina de' Medici",
+   "aliases": [],
+   "year": 1519,
+   "approx": false,
+   "src": "m",
+   "sl": 335
+  },
+  {
+   "label": "Maria Theresia",
+   "aliases": [
+    "Theresia"
+   ],
+   "year": 1717,
+   "approx": false,
+   "src": "Q131706",
+   "sl": 334
+  },
+  {
+   "label": "Sappho",
+   "aliases": [],
+   "year": -630,
+   "approx": true,
+   "src": "m",
+   "sl": 333
+  },
+  {
+   "label": "Mileva Marić",
+   "aliases": [
+    "Marić"
+   ],
+   "year": 1875,
+   "approx": false,
+   "src": "Q76346",
+   "sl": 332
+  },
+  {
+   "label": "Lise Meitner",
+   "aliases": [
+    "Meitner"
+   ],
+   "year": 1878,
+   "approx": false,
+   "src": "Q56189",
+   "sl": 331
+  },
+  {
+   "label": "Emmy Noether",
+   "aliases": [
+    "Noether"
+   ],
+   "year": 1882,
+   "approx": false,
+   "src": "Q7099",
+   "sl": 330
+  },
+  {
+   "label": "Safiye Ali",
+   "aliases": [],
+   "year": 1894,
+   "approx": false,
+   "src": "Q7398816",
+   "sl": 329
+  },
+  {
+   "label": "Fatma Aliye Hanım",
+   "aliases": [
+    "Fatma Aliye Topuz"
+   ],
+   "year": 1862,
+   "approx": false,
+   "src": "Q1136761",
+   "sl": 328
+  },
+  {
+   "label": "Semiha Berksoy",
+   "aliases": [
+    "Berksoy"
+   ],
+   "year": 1910,
+   "approx": false,
+   "src": "Q7449431",
+   "sl": 327
+  },
+  {
+   "label": "Türkan Saylan",
+   "aliases": [
+    "Saylan"
+   ],
+   "year": 1935,
+   "approx": false,
+   "src": "Q124297",
+   "sl": 326
+  },
+  {
+   "label": "Muazzez İlmiye Çığ",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q464906",
+   "sl": 325
+  },
+  {
+   "label": "Cahide Sonku",
+   "aliases": [
+    "Sonku"
+   ],
+   "year": 1919,
+   "approx": false,
+   "src": "Q12069604",
+   "sl": 324
+  },
+  {
+   "label": "Bedia Muvahhit",
+   "aliases": [
+    "Muvahhit"
+   ],
+   "year": 1896,
+   "approx": false,
+   "src": "Q6096801",
+   "sl": 323
+  },
+  {
+   "label": "Afife Jale",
+   "aliases": [],
+   "year": 1902,
+   "approx": false,
+   "src": "Q6095524",
+   "sl": 322
+  },
+  {
+   "label": "Adile Sultan",
+   "aliases": [],
+   "year": 1826,
+   "approx": false,
+   "src": "Q4682828",
+   "sl": 321
+  },
+  {
+   "label": "Nigâr Hanım",
+   "aliases": [],
+   "year": 1862,
+   "approx": false,
+   "src": "Q7034181",
+   "sl": 320
+  },
+  {
+   "label": "Behice Boran",
+   "aliases": [
+    "Boran"
+   ],
+   "year": 1910,
+   "approx": false,
+   "src": "Q2377908",
+   "sl": 319
+  },
+  {
+   "label": "Jale İnan",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q1679740",
+   "sl": 318
+  },
+  {
+   "label": "Remziye Hisar",
+   "aliases": [
+    "Hisar"
+   ],
+   "year": 1902,
+   "approx": false,
+   "src": "Q5364158",
+   "sl": 317
+  },
+  {
+   "label": "Dilhan Eryurt",
+   "aliases": [
+    "Eryurt"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q6096461",
+   "sl": 316
+  },
+  {
+   "label": "Süreyya Ağaoğlu",
+   "aliases": [
+    "Ağaoğlu"
+   ],
+   "year": 1903,
+   "approx": false,
+   "src": "Q10967747",
+   "sl": 315
+  },
+  {
+   "label": "Keriman Halis",
+   "aliases": [
+    "Keriman Halis Ece",
+    "Halis"
+   ],
+   "year": 1913,
+   "approx": false,
+   "src": "Q3136148",
+   "sl": 314
+  },
+  {
+   "label": "Aliye Berger",
+   "aliases": [
+    "Berger"
+   ],
+   "year": 1903,
+   "approx": false,
+   "src": "Q12808445",
+   "sl": 313
+  },
+  {
+   "label": "Füreya Koral",
+   "aliases": [
+    "Koral"
+   ],
+   "year": 1910,
+   "approx": false,
+   "src": "Q5511758",
+   "sl": 312
+  },
+  {
+   "label": "Fahrelnissa Zeid",
+   "aliases": [],
+   "year": 1901,
+   "approx": false,
+   "src": "Q3064473",
+   "sl": 311
+  },
+  {
+   "label": "Mihri Müşfik",
+   "aliases": [
+    "Müşfik"
+   ],
+   "year": 1886,
+   "approx": false,
+   "src": "m",
+   "sl": 310
+  },
+  {
+   "label": "Golda Meir",
+   "aliases": [
+    "Meir"
+   ],
+   "year": 1898,
+   "approx": false,
+   "src": "Q42992",
+   "sl": 309
+  },
+  {
+   "label": "Angela Merkel",
+   "aliases": [
+    "Merkel"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "Q567",
+   "sl": 308
+  },
+  {
+   "label": "Lucrezia Borgia",
+   "aliases": [
+    "Borgia"
+   ],
+   "year": 1480,
+   "approx": false,
+   "src": "Q191103",
+   "sl": 307
+  },
+  {
+   "label": "Mary Shelley",
+   "aliases": [
+    "Shelley"
+   ],
+   "year": 1797,
+   "approx": false,
+   "src": "Q47152",
+   "sl": 306
+  },
+  {
+   "label": "Artemisia Gentileschi",
+   "aliases": [
+    "Gentileschi"
+   ],
+   "year": 1593,
+   "approx": false,
+   "src": "Q212657",
+   "sl": 305
+  },
+  {
+   "label": "Mary Anning",
+   "aliases": [
+    "Anning"
+   ],
+   "year": 1799,
+   "approx": false,
+   "src": "Q230491",
+   "sl": 304
+  },
+  {
+   "label": "Cixi",
+   "aliases": [
+    "İmparatoriçe Cixi"
+   ],
+   "year": 1835,
+   "approx": false,
+   "src": "Q47842",
+   "sl": 303
+  },
+  {
+   "label": "Wu Zetian",
+   "aliases": [
+    "Zetian"
+   ],
+   "year": 624,
+   "approx": true,
+   "src": "Q9738",
+   "sl": 302
+  },
+  {
+   "label": "Pocahontas",
+   "aliases": [],
+   "year": 1596,
+   "approx": false,
+   "src": "Q193406",
+   "sl": 301
+  },
+  {
+   "label": "Sacagawea",
+   "aliases": [],
+   "year": 1788,
+   "approx": false,
+   "src": "Q238960",
+   "sl": 300
+  },
+  {
+   "label": "Nur Jahan",
+   "aliases": [],
+   "year": 1577,
+   "approx": false,
+   "src": "Q541530",
+   "sl": 299
+  },
+  {
+   "label": "Mümtaz Mahal",
+   "aliases": [],
+   "year": 1593,
+   "approx": false,
+   "src": "Q231693",
+   "sl": 298
+  },
+  {
+   "label": "Eleanor Roosevelt",
+   "aliases": [
+    "Roosevelt"
+   ],
+   "year": 1884,
+   "approx": false,
+   "src": "Q83396",
+   "sl": 297
+  },
+  {
+   "label": "Jacqueline Kennedy",
+   "aliases": [
+    "Kennedy"
+   ],
+   "year": 1929,
+   "approx": false,
+   "src": "Q165421",
+   "sl": 296
+  },
+  {
+   "label": "Edith Piaf",
+   "aliases": [
+    "Piaf"
+   ],
+   "year": 1915,
+   "approx": false,
+   "src": "Q1631",
+   "sl": 295
+  },
+  {
+   "label": "Selma Ekrem",
+   "aliases": [
+    "Ekrem"
+   ],
+   "year": 1902,
+   "approx": false,
+   "src": "Q132858823",
+   "sl": 294
+  },
+  {
+   "label": "Gertrude Bell",
+   "aliases": [
+    "Bell"
+   ],
+   "year": 1868,
+   "approx": false,
+   "src": "Q231360",
+   "sl": 293
+  },
+  {
+   "label": "Terken Hatun",
+   "aliases": [],
+   "year": 1053,
+   "approx": false,
+   "src": "Q5948034",
+   "sl": 292
+  },
+  {
+   "label": "Raziye Sultan",
+   "aliases": [
+    "Raziye Begüm"
+   ],
+   "year": 1205,
+   "approx": false,
+   "src": "Q465076",
+   "sl": 289
+  }
+ ]
+}
