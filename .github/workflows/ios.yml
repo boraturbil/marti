@@ -7,7 +7,7 @@ on:
       yukle: { description: "İmzala ve App Store Connect'e yükle", type: boolean, default: false }
   push:
     branches: [claude/magaza-yayin]
-    paths: ['mobil/**', 'yayin/**', 'v3/*.js', 'v3/*.css', 'v3/ui/**', '.github/workflows/ios.yml']
+    paths: ['mobil/**', 'yayin/**', 'v3/*.js', 'v3/*.css', 'v3/ui/**', '.github/workflows/ios.yml', '.github/deneme-eki.js']
 permissions: { contents: read }
 concurrency: { group: 'ios-${{ github.ref }}', cancel-in-progress: true }
 jobs:
@@ -31,8 +31,9 @@ jobs:
         run: |
           cd mobil/ios/App && xcodebuild -project App.xcodeproj -scheme App -configuration Release -sdk iphonesimulator -derivedDataPath /tmp/ds CODE_SIGNING_ALLOWED=NO build | tail -3
           APP=$(find /tmp/ds/Build/Products -name App.app | head -1); mkdir -p /tmp/kare
-          # Yalnız bu denemede: menüden sonra oyun kendiliğinden başlasın ki soru ve sonuç ekranı da görünsün.
-          sed -i '' 's#</body>#<script>setTimeout(function(){PUSULLA.actions.startDaily()},45000);setTimeout(function(){PUSULLA.actions.pass()},85000)</script></body>#' "$APP/public/index.html"
+          # Yalnız bu denemede: oyunu kendisi götüren ek.
+          node -e "const f=require('fs'),p=process.argv[1];f.writeFileSync(p,f.readFileSync(p,'utf8').replace('</body>',()=>'<script>'+f.readFileSync(process.argv[2],'utf8')+'</script></body>'))" "$APP/public/index.html" "$GITHUB_WORKSPACE/.github/deneme-eki.js"
+          defaults write com.apple.iphonesimulator ConnectHardwareKeyboard -bool false
           for AD in "iPhone" "iPad"; do
             ID=$(AD="$AD" python3 - <<'PY'
           import json,os,subprocess
@@ -43,7 +44,7 @@ jobs:
           )
             xcrun simctl boot "$ID"; xcrun simctl bootstatus "$ID" -b >/dev/null
             xcrun simctl install "$ID" "$APP" && xcrun simctl launch "$ID" io.pusulla.app
-            for n in 1 2 3 4 5 6; do sleep 17; xcrun simctl io "$ID" screenshot "/tmp/kare/${AD}_$n.png"; done
+            for n in 1 2 3 4 5 6 7 8 9; do sleep 12; xcrun simctl io "$ID" screenshot "/tmp/kare/${AD}_$n.png"; done
             xcrun simctl shutdown "$ID"
           done
       - uses: actions/upload-artifact@v4

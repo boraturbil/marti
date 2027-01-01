@@ -15,7 +15,7 @@ Dayanak: paket hiçbir dış adrese istek atmıyor (`yayin/dene.mjs` her denemed
 | Kategori | Oyun > Bilgi Yarışması (Trivia) |
 
 İçerik derecelendirmesi (IARC), kategori "Oyun": şiddet, korku, cinsellik, küfür, uyuşturucu, kumar, kullanıcı etkileşimi, konum paylaşımı, dijital satın alma: hepsi **Hayır**.
-Alkol/tütün sorusunda dikkat: görsel ya da kullanım yok; cevap havuzlarında içki adı geçip geçmediğine göre "seyrek, yalnız sözel değinme" seçilebilir (ör. meze ve film havuzları).
+Alkol/tütün: **Hayır**. 1 Ocak 2027 taramasında cevap havuzlarının ana adlarında içki ya da tütün ürünü çıkmadı.
 
 ## App Store Connect
 | Form | Cevap |

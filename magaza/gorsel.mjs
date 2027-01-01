@@ -17,7 +17,8 @@ for (const [ad, [W, H, cw]] of Object.entries(HEDEF)) {
   const out = path.join(C, ad); fs.mkdirSync(out, { recursive: true });
   const ust = Math.round(H * .135), ic = Math.round(W * .86), ich = H - ust - Math.round(H * .03), dpr = ic / cw, ch = Math.round(ich / dpr);
   const s = await b.newPage(); s.setDefaultTimeout(90000); await s.setViewport({ width: cw, height: ch, deviceScaleFactor: dpr, isMobile: true, hasTouch: true });
-  await s.evaluateOnNewDocument(() => { addEventListener('DOMContentLoaded', () => { const t = document.createElement('style'); t.textContent = '.btn:focus-visible{outline:none!important}'; document.head.append(t); }); });
+  await s.evaluateOnNewDocument(() => { window.PUSULLA_NATIVE = { shareImage: async () => {} }; // uygulamadaki düğmeler görünsün
+    addEventListener('DOMContentLoaded', () => { const t = document.createElement('style'); t.textContent = '.btn:focus-visible{outline:none!important}'; document.head.append(t); }); });
   await s.goto(U + 'index.html', { waitUntil: 'load', timeout: 90000 }); await bekle(2500);
   const kare = {}; const al = async (n) => { kare[n] = await s.screenshot({ type: 'png' }); };
   await al('menu');

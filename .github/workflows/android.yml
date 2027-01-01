@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [claude/magaza-yayin]
-    paths: ['mobil/**', 'yayin/**', 'v3/*.js', 'v3/*.css', 'v3/ui/**', '.github/workflows/android.yml', '.github/android-dene.sh']
+    paths: ['mobil/**', 'yayin/**', 'v3/*.js', 'v3/*.css', 'v3/ui/**', '.github/workflows/android.yml', '.github/android-dene.sh', '.github/deneme-eki.js']
 permissions: { contents: read }
 concurrency: { group: 'android-${{ github.ref }}', cancel-in-progress: true }
 jobs:
@@ -22,6 +22,8 @@ jobs:
         with: { distribution: temurin, java-version: 21 }
       - run: cd mobil && npm ci && npm run android
       - run: yes | "$ANDROID_HOME"/cmdline-tools/latest/bin/sdkmanager "platforms;android-37" "build-tools;36.0.0" | tail -2 || true
+      - name: Deneme eki (yalnız burada; mağaza paketinde yok)
+        run: node -e "const f=require('fs'),p=process.argv[1];f.writeFileSync(p,f.readFileSync(p,'utf8').replace('</body>',()=>'<script>'+f.readFileSync(process.argv[2],'utf8')+'</script></body>'))" mobil/android/app/src/main/assets/public/index.html .github/deneme-eki.js
       - name: Derle
         run: |
           export PUSULLA_ANAHTAR=/tmp/gecici.jks PUSULLA_ANAHTAR_PAROLA=gecici-anahtar
