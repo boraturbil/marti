@@ -1,3 +1,12 @@
+## UPDATE 2027-01-01 (branch `claude/magaza-yayin`; read first) — store and web release package
+- Goal (user): ship to Play Store, App Store and browser. Steps for a human: `magaza/GONDERIM_REHBERI.md`; form answers `magaza/BEYANLAR.md`; rights questions `magaza/HAK_KONTROLU.md`; texts `magaza/metin/`.
+- `yayin/ayar.json` = single source for version, build number, site, contact e-mail. `yapi` must grow with every upload. App id `io.pusulla.app` (permanent after the first upload).
+- `node yayin/paketle.mjs` copies only runtime files of v3 -> `yayin/dist/web` and `mobil/www` (both ignored by git) and stops on a missing file. Release flag `PUSULLA_RELEASE` turns dev mode and query flags off (the app runs on localhost, so dev mode would have been ON).
+- `yayin/kopru.js`: Android back = Esc, native share sheet, keyboard height, service worker (web only). `yayin/yayin.css`: safe areas, 360 px fixes. Game changes: `sound.js` (silent in background, iOS volume through Web Audio), `ui/story.js` (native share, address only when `site` is set), `ui/overlay.js` (privacy link).
+- Android: `bash yayin/android-derle.sh` -> signed .aab/.apk in `yayin/dist/android`. The upload key is OUTSIDE the repo; never commit it. iOS: no Mac needed, `.github/workflows/ios.yml` (unsigned build + simulator on push; signed upload by hand, needs 4 repo secrets). Web: `.github/workflows/web.yml`, by hand, needs Pages enabled by the repo owner.
+- Checks: `node yayin/dene.mjs app|web WxH` plays the package start to finish; `node magaza/gorsel.mjs` rebuilds store screenshots.
+- Known: `walk_sync_test` fails on this PC before these changes too (page script not ready in time: `startDaily` of undefined).
+
 ## UPDATE 2026-12-06 (dal `claude/new100-finish`; read first)
 - 100 new questions wired: data/q_new100.js + data/pool/<100 ids>.js (plan/briefs/reports: v3/rev/new100/PLAN_FINISH.md, N1/N2/P2_report.md). Playable 78 (36 year axis, 42 Trends share axis). 22 have `modes: []` until shares exist: 19 Trends-blocked (list in P2_report.md §4), bakliyat_01 (entity check), market_zinciri_01 + dans_01 (coverage <60%). Next: rerun 92_trends_v2.js for those 19 when Google unblocks.
 - Lazy pool loading (user decision): pool_loader.js + pool_registry.js (tools/gen_pool_registry.js); start data 1647 KB -> ~212 KB incl. q_new100. Note: notlar/2026-12-06_lazy_pool_loading.md.

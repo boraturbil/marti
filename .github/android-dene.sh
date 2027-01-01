@@ -6,11 +6,12 @@ kare() { adb exec-out screencap -p > $K/$1.png; }
 adb install -r mobil/android/app/build/outputs/apk/release/app-release.apk || exit 1
 adb shell cmd connectivity airplane-mode enable
 adb shell settings put secure show_ime_with_hard_keyboard 1
+adb shell settings put global hide_error_dialogs 1; adb shell input keyevent 3; sleep 15 # sahte telefonun kendi uyarıları oyunu örtmesin
 adb logcat -c
 adb shell am start -W -n $P/.MainActivity
 sleep 4; kare 01_acilis; sleep 20; kare 02_menu
 read -r W H < <(adb shell wm size | grep -oE '[0-9]+x[0-9]+' | tail -1 | tr x ' ')
-adb shell input tap $((W/2)) $((H*41/100)); sleep 5; kare 03_oyna; sleep 4; kare 04_soru
+adb shell input tap $((W/2)) $((H*427/1000)); sleep 5; kare 03_oyna; sleep 4; kare 04_soru
 adb shell input tap $((W*35/100)) $((H*93/100)); sleep 3; kare 05_klavye
 adb shell input text keman; sleep 1; kare 06_yazi; adb shell input keyevent 66; sleep 4; kare 07_sonuc
 adb shell input keyevent 4; sleep 2; kare 08_geri1; adb shell input keyevent 4; sleep 3; kare 09_geri2

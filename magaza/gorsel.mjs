@@ -9,7 +9,7 @@ const exe = ['C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', '/u
 const bekle = (ms) => new Promise((o) => setTimeout(o, ms));
 // [klasör, genişlik, yükseklik, oyunun css genişliği]
 const HEDEF = { 'app-store/iphone-6.9': [1320, 2868, 400], 'app-store/iphone-6.3': [1206, 2622, 393], 'app-store/ipad-13': [2064, 2752, 900], 'play/telefon': [1080, 1920, 393], 'play/tablet-7': [1200, 1920, 720], 'play/tablet-10': [1600, 2560, 860] };
-const BASLIK = { menu: 'Bir yön seç', soru: '30 saniyede tek cevap', sonuc: 'Hedefe ne kadar yakınsın?', sahne: 'Her soruda yeni bir sahne', gun: 'Her gün 24 yeni soru', paylas: 'Sonucunu paylaş' };
+const BASLIK = { menu: 'Bir yön seç', soru: '30 saniyede tek cevap', sonuc: 'Ne kadar yakınsın?', sahne: 'Her soruya ayrı sahne', gun: 'Her gün 24 soru', paylas: 'Sonucunu paylaş' };
 const sec = process.argv[2];
 const b = await pup.launch({ executablePath: exe, headless: true, protocolTimeout: 120000, args: ['--mute-audio', '--hide-scrollbars'] });
 for (const [ad, [W, H, cw]] of Object.entries(HEDEF)) {
@@ -23,16 +23,17 @@ for (const [ad, [W, H, cw]] of Object.entries(HEDEF)) {
   await al('menu');
   await s.evaluate(() => PUSULLA.actions.startDaily());
   const git = async (f, ms = 60000) => { const t = Date.now(); while (Date.now() - t < ms) { if (await s.evaluate((f) => document.body.dataset.phase === f && (f !== 'question' || (!!document.querySelector('.scr:not([hidden]) input')?.offsetParent && !document.querySelector('.q-intro'))), f)) return true; await bekle(150); } throw new Error(ad + ' faz gelmedi: ' + f + ' / ' + await s.evaluate(() => document.body.dataset.phase)); };
-  const cevap = () => s.evaluate(() => { const id = PUSULLA.state.get().question.id, q = PUSULLA_QUESTIONS.find((x) => x.id === id), p = PUSULLA_POOLS[q.pool], r = p.rows || p; const e = (x) => x.label || x.t || x.a || x.n || x[0]; for (const x of r) { const y = e(x); if (typeof y === 'string') return y; } return ''; });
+  const cevap = () => s.evaluate(() => { const id = PUSULLA.state.get().question.id, q = (PUSULLA.questions || PUSULLA_QUESTIONS).find((x) => x.id === id) || {}, p = (window.PUSULLA_POOLS || {})[q.pool] || ((PUSULLA.data || {}).pools || {})[q.pool] || [], r = p.rows || p; const e = (x) => x.label || x.t || x.a || x.n || x[0]; for (const x of r) { const y = e(x); if (typeof y === 'string') return y; } return ''; });
   await git('question'); await bekle(1500); await s.evaluate(() => { const i = document.querySelector('.scr:not([hidden]) input'); i.focus(); }); await s.keyboard.type('Nazım Hik'); await bekle(300); await al('soru');
-  await s.evaluate(() => { document.querySelector('.scr:not([hidden]) input').value = ''; }); await s.evaluate((c) => PUSULLA.actions.submit(c), await cevap()); await bekle(300);
+  await s.evaluate(() => { document.querySelector('.scr:not([hidden]) input').value = ''; }); await s.evaluate((c) => c ? PUSULLA.actions.submit(c) : PUSULLA.actions.pass(), await cevap()); await bekle(300);
   if (await s.evaluate(() => document.body.dataset.phase) === 'question') await s.evaluate(() => PUSULLA.actions.submit('Nazım Hikmet'));
-  await git('result'); await bekle(4500); await al('sonuc');
+  await git('result'); await bekle(600);
   await s.evaluate(() => PUSULLA.actions.next()); await git('question'); await bekle(3500); await al('sahne');
-  for (let i = 0; i < 60; i++) {
+  await s.evaluate((c) => c ? PUSULLA.actions.submit(c) : PUSULLA.actions.pass(), await cevap()); await git('result'); await bekle(4500); await al('sonuc');
+  for (let i = 0; i < 400; i++) {
     const f = await s.evaluate(() => document.querySelector('.ds-title')?.offsetParent ? 'bitti' : document.body.dataset.phase);
     if (f === 'bitti') break;
-    if (f === 'question') { if (await s.evaluate(() => !document.querySelector('.q-intro') && !!document.querySelector('.scr:not([hidden]) input')?.offsetParent)) { await s.evaluate((c) => PUSULLA.actions.submit(c), await cevap()); await bekle(200); if (await s.evaluate(() => document.body.dataset.phase) === 'question') await s.evaluate(() => PUSULLA.actions.pass()); } else { await bekle(400); i--; } }
+    if (f === 'question') { if (await s.evaluate(() => !document.querySelector('.q-intro') && !!document.querySelector('.scr:not([hidden]) input')?.offsetParent)) { await s.evaluate((c) => c ? PUSULLA.actions.submit(c) : PUSULLA.actions.pass(), await cevap()); await bekle(200); if (await s.evaluate(() => document.body.dataset.phase) === 'question') await s.evaluate(() => PUSULLA.actions.pass()); } else { await bekle(300); } }
     else if (f === 'result') await s.evaluate(() => PUSULLA.actions.next());
     else await s.evaluate(() => [...document.querySelectorAll('.btn-primary')].find((e) => e.offsetParent)?.click());
     await bekle(200);

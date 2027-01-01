@@ -4,7 +4,7 @@
 Pusulla: Günlük Bilgi Oyunu
 
 ## Kısa açıklama (en çok 80)
-Bir yön seç, 30 saniyede tek cevap söyle. Her gün 24 yeni Türkçe soru.
+Bir yön seç, 30 saniyede tek cevap söyle. Her gün 24 Türkçe soru.
 
 ## Tam açıklama (en çok 4000)
 Herkesin aklına gelen mi, kimsenin bilmediği mi?
@@ -22,7 +22,7 @@ NASIL OYNANIR
 • Her gün 8 mod, mod başına 3 soru: toplam 24 soru
 • Her soruda 30 saniye
 • Hedefe yakınlığına göre 100 puana kadar kazan: Tam İsabet, Çok Yakın, Yakın, Uzak, Zayıf
-• Günün oyunu herkes için aynı; sorular gece 00:00'da yenilenir
+• Günün oyunu herkes için aynı; yeni oyun gece 00:00'da gelir
 • Yarıda bırakırsan kaldığın yerden devam et
 
 NELER VAR
