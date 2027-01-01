@@ -115,6 +115,7 @@
     ], [
       h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { open('reports'); } }, ['Bildirimlerim (' + n + ')']),
       global.PUSULLA_RELEASE ? h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { global.location.href = 'gizlilik.html'; } }, ['Gizlilik politikası']) : null,
+      global.PUSULLA_RELEASE && !global.PUSULLA_NATIVE && global.PUSULLA_SITE ? h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { global.location.href = 'nasil-oynanir/'; } }, ['Tanıtım sayfası']) : null,
       h('button', { class: 'btn btn-primary', type: 'button', onclick: close }, ['Tamam', U.kbd('↵')])
     ]);
   }

@@ -6,6 +6,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
+import { tanitim, oyunVerisi, sitemap, robots, YOL } from './tanitim.mjs';
 
 const KOK = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const Y = path.join(KOK, 'yayin'), V3 = path.join(KOK, 'v3'), WEB = path.join(Y, 'dist/web'), APP = path.join(KOK, 'mobil/www');
@@ -48,11 +49,17 @@ const webBas = `
   <meta property="og:description" content="${esc(ayar.aciklama)}">${ayar.site ? `
   <link rel="canonical" href="https://${ayar.site}/">
   <meta property="og:url" content="https://${ayar.site}/">
-  <meta property="og:image" content="https://${ayar.site}/simge/og.png">` : ''}`;
+  <meta property="og:image" content="https://${ayar.site}/simge/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  ${oyunVerisi(ayar)}` : ''}`;
 function degis(s, a, b) { if (s.split(a).length !== 2) throw new Error('index.html beklenen yerde değil: ' + a); return s.replace(a, () => b); }
 function sayfa(web) {
   let s = index.replaceAll('\r\n', '\n');
   s = degis(s, '  <meta name="viewport" content="width=device-width, initial-scale=1">', bas + (web ? webBas : '') + '\n  <script src="surum.js"></script>');
+  if (web) {
+    s = degis(s, '<title>PUSULLA</title>', '<title>Pusulla: günlük Türkçe bilgi oyunu</title>');
+    s = degis(s, '<body data-phase="menu" data-mode="" data-era="simdi">', `<body data-phase="menu" data-mode="" data-era="simdi">\n  <noscript><h1>Pusulla</h1><p>${esc(ayar.aciklama)} Oynamak için tarayıcında JavaScript açık olmalı.</p><p><a href="${YOL.tr}">Nasıl oynanır?</a> <a href="${YOL.en}" lang="en">How to play</a></p></noscript>`);
+  }
   s = degis(s, '  <!-- GORSEL:BITIR -->', '  <link rel="stylesheet" href="yayin.css">\n  <!-- GORSEL:BITIR -->');
   s = degis(s, '  <script src="bus.js"></script>', '  <script src="kopru.js"></script>\n  <script src="bus.js"></script>');
   return degis(s, '  <script src="store.js"></script>', '  <script>PUSULLA.config.SITE = PUSULLA_SITE;</script>\n  <script src="store.js"></script>');
@@ -72,7 +79,11 @@ for (const [hedef, web] of [[WEB, true], [APP, false]]) {
   if (!web) continue;
   for (const f of ['180.png', '192.png', '512.png', 'maskeli.png', 'og.png']) yaz('simge/' + f, fs.readFileSync(path.join(Y, 'simge', f)));
   yaz('.nojekyll', '');
-  if (ayar.site) yaz('CNAME', ayar.site + '\n');
+  if (ayar.site) {
+    yaz('CNAME', ayar.site + '\n'); yaz('robots.txt', robots(ayar.site)); yaz('sitemap.xml', sitemap(ayar.site, new Date().toISOString().slice(0, 10)));
+    for (const dil of ['tr', 'en']) yaz(YOL[dil] + 'index.html', tanitim(dil, ayar.site));
+    for (const f of ['menu', 'soru', 'sonuc']) yaz(`tanitim/${f}.webp`, fs.readFileSync(path.join(Y, 'tanitim', f + '.webp')));
+  }
   yaz('manifest.webmanifest', JSON.stringify({ name: ayar.ad, short_name: ayar.ad, description: ayar.aciklama, lang: 'tr', start_url: './', scope: './', display: 'standalone', background_color: '#3a2140', theme_color: '#3a2140', categories: ['games', 'trivia'],
     icons: [{ src: 'simge/192.png', sizes: '192x192', type: 'image/png' }, { src: 'simge/512.png', sizes: '512x512', type: 'image/png' }, { src: 'simge/maskeli.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }] }, null, 1));
   const kabuk = ['./', 'kopru.js', 'surum.js', 'yayin.css', 'gizlilik.html', 'manifest.webmanifest', 'simge/192.png', ...[...liste].filter((f) => !f.startsWith('sound/') && !f.endsWith('.txt') && !/assets\/paper\/bg_(?!bogaz\.)/.test(f))];
