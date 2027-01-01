@@ -70,7 +70,7 @@ const webBas = (dil) => `
   <meta property="og:description" content="${esc(ACIKLAMA[dil])}">${ayar.site ? `
   <link rel="canonical" href="https://${ayar.site}/${KOKENLER[dil]}">${EN ? '\n  ' + dilBaglari(ayar.site, KOKENLER).replaceAll('\n', '\n  ') : ''}
   <meta property="og:url" content="https://${ayar.site}/${KOKENLER[dil]}">
-  <meta property="og:image" content="https://${ayar.site}/simge/og.png">
+  <meta property="og:image" content="https://${ayar.site}/simge/og${dil === 'en' ? '-en' : ''}.png">
   <meta name="twitter:card" content="summary_large_image">
   ${oyunVerisi(ayar, dil, ACIKLAMA[dil])}` : ''}`;
 function degis(s, a, b) { if (s.split(a).length !== 2) throw new Error('index.html beklenen yerde değil: ' + a); return s.replace(a, () => b); }
@@ -108,7 +108,7 @@ for (const [hedef, web] of [[WEB, true], [APP, false]]) {
   yaz('gizlilik.html', oku(path.join(Y, 'gizlilik.html')).replace('__ILETISIM__', () => iletisim('uygulama mağazasındaki Pusulla sayfasında yazan geliştirici e-posta adresi.')));
   if (EN) yaz('privacy.html', oku(path.join(Y, 'gizlilik.en.html')).replace('__GERI__', web ? 'en/' : 'index.html').replace('__ILETISIM__', () => iletisim('the developer email address shown on the Pusulla page in the app store.')));
   if (!web) continue;
-  for (const f of ['180.png', '192.png', '512.png', 'maskeli.png', 'og.png']) yaz('simge/' + f, fs.readFileSync(path.join(Y, 'simge', f)));
+  for (const f of ['180.png', '192.png', '512.png', 'maskeli.png', 'og.png', 'og-en.png']) yaz('simge/' + f, fs.readFileSync(path.join(Y, 'simge', f)));
   yaz('.nojekyll', '');
   if (ayar.site) {
     yaz('CNAME', ayar.site + '\n'); yaz('robots.txt', robots(ayar.site)); yaz('sitemap.xml', sitemap(ayar.site, new Date().toISOString().slice(0, 10), EN));

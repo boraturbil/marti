@@ -22,7 +22,7 @@ Google Play tam açıklamasının aynısı (play.md).
 Birincil: Oyunlar (Bilgi Yarışması, Kelime). İkincil: Eğlence.
 
 ## İnceleme notu (App Review, İngilizce)
-Pusulla is a daily Turkish trivia/word game. No login, no purchases, no ads, no network use: all questions are bundled in the app.
+Pusulla is a daily trivia game in Turkish and English (phone language decides; TR/EN button in the menu). No login, no purchases, no ads. All questions are bundled in the app; the only network use is an optional leaderboard in the Turkish edition.
 How to test: tap the compass centre (OYNA). Each question says "Bir tane X söyle" ("Name one X"). Type an answer in Turkish and tap "Gönder"; "GEÇ" (skip) appears after 10 seconds.
 Sample answers: Türk şairi: Nazım Hikmet; müzik aleti: Keman; gezegen: Mars.
-A new daily set starts at local midnight. Tapping any compass direction starts a free practice round.
+A new daily set starts at midnight (Turkey time in Turkish, local time in English). Tapping a compass direction shows what that mode asks for.

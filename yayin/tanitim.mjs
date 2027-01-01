@@ -52,7 +52,7 @@ ${dilBaglari(site)}
 <meta property="og:title" content="${esc(m.title)}">
 <meta property="og:description" content="${esc(m.desc)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="https://${site}/simge/og.png">
+<meta property="og:image" content="https://${site}/simge/og${dil === 'en' ? '-en' : ''}.png">
 <meta name="twitter:card" content="summary_large_image">
 ${ld({ '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: dil, mainEntity: m.sss.map(([s, c]) => ({ '@type': 'Question', name: s, acceptedAnswer: { '@type': 'Answer', text: c } })) })}
 <style>

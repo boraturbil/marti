@@ -1,7 +1,7 @@
 // Mağaza görselleri: oyunun gerçek ekran görüntüleri + başlık. node magaza/gorsel.mjs   (önce: node yayin/paketle.mjs)
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url';
 const KOK = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), req = createRequire(path.join(KOK, 'mobil/package.json')), pup = req('puppeteer-core'), sharp = req('sharp');
-const dir = path.join(KOK, 'mobil/www'), C = path.join(KOK, 'magaza/gorsel');
+const dir = path.join(KOK, 'mobil/www'), DIL = process.env.DIL === 'en' ? 'en' : 'tr', C = path.join(KOK, 'magaza/gorsel' + (DIL === 'en' ? '-en' : '')); // DIL=en: İngilizce görseller; GUN=3: üç gün sonrasının soruları
 const tip = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.mp3': 'audio/mpeg' };
 const sun = http.createServer((q, r) => { const f = path.join(dir, decodeURIComponent(q.url.split('?')[0])); if (!f.startsWith(dir) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': tip[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); });
 await new Promise((o) => sun.listen(0, '127.0.0.1', o)); const U = `http://127.0.0.1:${sun.address().port}/`;
@@ -9,7 +9,7 @@ const exe = ['C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', '/u
 const bekle = (ms) => new Promise((o) => setTimeout(o, ms));
 // [klasör, genişlik, yükseklik, oyunun css genişliği]
 const HEDEF = { 'app-store/iphone-6.9': [1320, 2868, 400], 'app-store/iphone-6.3': [1206, 2622, 393], 'app-store/ipad-13': [2064, 2752, 900], 'play/telefon': [1080, 1920, 393], 'play/tablet-7': [1200, 1920, 720], 'play/tablet-10': [1600, 2560, 860] };
-const BASLIK = { menu: 'Bir yön seç', soru: '30 saniyede tek cevap', sonuc: 'Ne kadar yakınsın?', sahne: 'Her soruya ayrı sahne', gun: 'Her gün 24 soru', paylas: 'Sonucunu paylaş' };
+const BASLIK = DIL === 'en' ? { menu: 'Choose a direction', soru: 'One answer, 30 seconds', sonuc: 'How close are you?', sahne: 'A scene for every question', gun: '24 questions every day', paylas: 'Share your result' } : { menu: 'Bir yön seç', soru: '30 saniyede tek cevap', sonuc: 'Ne kadar yakınsın?', sahne: 'Her soruya ayrı sahne', gun: 'Her gün 24 soru', paylas: 'Sonucunu paylaş' };
 const sec = process.argv[2];
 const b = await pup.launch({ executablePath: exe, headless: true, protocolTimeout: 120000, args: ['--mute-audio', '--hide-scrollbars'] });
 for (const [ad, [W, H, cw]] of Object.entries(HEDEF)) {
@@ -19,6 +19,7 @@ for (const [ad, [W, H, cw]] of Object.entries(HEDEF)) {
   const s = await b.newPage(); s.setDefaultTimeout(90000); await s.setViewport({ width: cw, height: ch, deviceScaleFactor: dpr, isMobile: true, hasTouch: true });
   await s.evaluateOnNewDocument(() => { window.PUSULLA_NATIVE = { shareImage: async () => {} }; // uygulamadaki düğmeler görünsün
     addEventListener('DOMContentLoaded', () => { const t = document.createElement('style'); t.textContent = '.btn:focus-visible{outline:none!important}'; document.head.append(t); }); });
+  await s.evaluateOnNewDocument((dil, kay) => { localStorage.setItem('pusulla.lang', dil); if (kay) { const D = Date; window.Date = class extends D { constructor(...a) { if (a.length) super(...a); else super(D.now() + kay); } static now() { return D.now() + kay; } }; } }, DIL, (+process.env.GUN || 0) * 864e5);
   await s.goto(U + 'index.html', { waitUntil: 'load', timeout: 90000 }); await bekle(2500);
   const kare = {}; const al = async (n) => { kare[n] = await s.screenshot({ type: 'png' }); };
   await al('menu');
@@ -44,7 +45,7 @@ for (const [ad, [W, H, cw]] of Object.entries(HEDEF)) {
     await bekle(200);
   }
   await bekle(6000); await al('gun');
-  await s.evaluate(() => [...document.querySelectorAll('button')].find((e) => e.offsetParent && /PAYLAŞ/.test(e.textContent)).click()); await bekle(3500); await al('paylas');
+  await s.evaluate(() => [...document.querySelectorAll('button')].find((e) => e.offsetParent && /PAYLAŞ|^SHARE/.test(e.textContent)).click()); await bekle(3500); await al('paylas');
   await s.close();
   const a = await b.newPage(); await a.setViewport({ width: W, height: H }); let n = 0;
   for (const [k, t] of Object.entries(BASLIK)) {
@@ -60,14 +61,14 @@ for (const [ad, [W, H, cw]] of Object.entries(HEDEF)) {
 }
 if (!sec || sec === 'afis') {
   const a = await b.newPage();
-  for (const [f, W, H] of [[path.join(C, 'play/afis-1024x500.png'), 1024, 500], [path.join(KOK, 'yayin/simge/og.png'), 1200, 630]]) {
+  for (const [f, W, H] of [[path.join(C, 'play/afis-1024x500.png'), 1024, 500], [path.join(KOK, `yayin/simge/og${DIL === 'en' ? '-en' : ''}.png`), 1200, 630]]) {
     await a.setViewport({ width: W, height: H }); await a.goto(U + 'gizlilik.html');
     const harf = [...'Pusulla'].map((c, i) => `<i style="background:${i === 0 ? '#c8363c' : i === 4 ? '#e8a526' : '#f6ead2'};color:${i === 0 ? '#f6ead2' : i === 4 ? '#2c1d38' : '#2448a0'};transform:rotate(${[-4, 3, -2, 4, -3, 2, -4][i]}deg)">${c}</i>`).join('');
     await a.setContent(`<base href="${U}"><style>@font-face{font-family:B;src:url(fonts/baloo2-latin-ext.woff2);font-weight:400 800;unicode-range:U+0100-02FF}@font-face{font-family:B;src:url(fonts/baloo2-latin.woff2);font-weight:400 800;unicode-range:U+0000-00FF}
     body{margin:0;width:${W}px;height:${H}px;overflow:hidden;position:relative;background:url(assets/paper/bg_bogaz.webp) 50% 22%/118% auto}
     .l{position:absolute;left:${W * .06}px;top:${H * .26}px}.l i{display:inline-block;font:800 ${W * .075}px/1.15 B;padding:0 .2em;margin-right:.07em;border-radius:.14em;box-shadow:0 .07em 0 #bfa274,0 .16em .25em #230c3280}
     p{margin:${H * .05}px 0 0;display:inline-block;font:700 ${W * .031}px/1.3 B;color:#2c1d38;background:#f6ead2;padding:.25em .7em;border-radius:.4em;box-shadow:0 .12em 0 #bfa274}
-    .p{position:absolute;right:${W * .05}px;top:${H * .1}px;height:${H * .8}px;filter:drop-shadow(0 12px 16px #230c3299)}</style><div class="l">${harf}<br><p>Bir yön seç, tek cevap söyle</p></div><img class="p" src="assets/paper/pusula.webp">`, { waitUntil: 'load' });
+    .p{position:absolute;right:${W * .05}px;top:${H * .1}px;height:${H * .8}px;filter:drop-shadow(0 12px 16px #230c3299)}</style><div class="l">${harf}<br><p>${DIL === 'en' ? 'Choose a direction, name one' : 'Bir yön seç, tek cevap söyle'}</p></div><img class="p" src="assets/paper/pusula.webp">`, { waitUntil: 'load' });
     await a.evaluate(() => document.fonts.ready); await bekle(300); fs.mkdirSync(path.dirname(f), { recursive: true });
     await sharp(await a.screenshot({ type: 'png' })).removeAlpha().png().toFile(f);
   }
