@@ -32,6 +32,6 @@ NELER VAR
 • Cevapları göstermeyen, paylaşmaya hazır sonuç görseli
 
 İNTERNETSİZ ÇALIŞIR
-Hesap yok, reklam yok, uygulama içi satın alma yok. İlerlemen yalnız telefonunda saklanır.
+Hesap yok, reklam yok, uygulama içi satın alma yok. İlerlemen telefonunda saklanır. İstersen sıralamaya katılabilirsin: adını oyun verir, istediğin an çıkıp puanlarını silebilirsin.
 
 Bugün hangi yöne gidiyorsun?

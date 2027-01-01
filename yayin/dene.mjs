@@ -19,7 +19,8 @@ const API = 'https://pusulla.com/api/'; let apiSay = 0;
 await s.setRequestInterception(true);
 s.on('request', async (r) => {
   if (!r.url().startsWith(API)) return r.continue();
-  apiSay++; const kok = { 'access-control-allow-origin': '*', 'access-control-allow-headers': 'content-type' };
+  apiSay++; if (process.env.PUSULLA_ADRES) return r.continue(); // gerçek site: gerçek sunucu
+  const kok = { 'access-control-allow-origin': '*', 'access-control-allow-headers': 'content-type' };
   if (r.method() === 'OPTIONS') return r.respond({ status: 204, headers: kok });
   try { const y = await fetch(process.env.PUSULLA_API + r.url().slice(API.length), { method: r.method(), body: r.postData(), headers: { 'content-type': 'application/json' } }); await r.respond({ status: y.status, headers: kok, contentType: 'application/json', body: await y.text() }); } catch { await r.abort(); }
 });
@@ -53,7 +54,14 @@ if (await s.evaluate(() => !!window.PUSULLA_SIRALAMA)) {
   await s.evaluate(() => PUSULLA.ui.parts.overlay.open('leader')); await bekle(1200); await kare('siralama');
   await s.evaluate(() => document.querySelector('.ov-acts .btn-primary').click()); await bekle(2000); await kare('siralama-katildi');
   const t = await s.evaluate(() => [!!document.querySelector('.ld-me'), (document.querySelector('.ld-row.is-me') || {}).innerText || '', document.querySelector('.ld-list').innerText.slice(0, 80)]); console.log('sıralama', JSON.stringify(t));
-  if (process.env.PUSULLA_API && !t[1]) hata.push('SIRALAMA: puan tabloya düşmedi');
+  if ((process.env.PUSULLA_API || process.env.PUSULLA_ADRES) && !t[1]) hata.push('SIRALAMA: puan tabloya düşmedi');
+  // deneme oyuncusu tabloda kalmasın: gerçek düğmeyle (iki basış) çık, silindiğini gör
+  if (t[0]) {
+    const cik = () => s.evaluate(() => { const x = [...document.querySelectorAll('.ov-acts button')].find((e) => /Sıralamadan çık|Emin misin/.test(e.textContent)); if (x) x.click(); });
+    await cik(); await bekle(200); await cik(); await bekle(2000);
+    const c = await s.evaluate(() => [localStorage.getItem('pusulla.v3.siralama'), !!document.querySelector('.ld-me, .ld-row.is-me')]); console.log('sıralamadan çıkış', JSON.stringify(c));
+    if (c[0] || c[1]) hata.push('SIRALAMA: deneme oyuncusu silinemedi');
+  }
   await s.evaluate(() => PUSULLA.ui.parts.overlay.close());
 } else if (await s.evaluate(() => [...document.querySelectorAll('button')].some((e) => e.textContent === 'Sıralama'))) hata.push('SIRALAMA kapalı ama düğme görünüyor');
 await s.evaluate(() => PUSULLA.actions.showStats()); await bekle(800); await kare('istatistik');
