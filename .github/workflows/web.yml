@@ -1,0 +1,19 @@
+# Tarayıcı sürümünü GitHub Pages'e koyar. Yalnız ELLE çalışır. Önce: depo Settings > Pages > Source = "GitHub Actions" (depo sahibi açar).
+name: Web
+on: { workflow_dispatch: {} }
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages }
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout-cone-mode: false, sparse-checkout: "/mobil/\n/yayin/\n/v3/\n!/v3/shots/\n!/v3/rev/\n!/v3/tools/" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: cd mobil && npm ci && npm run paketle
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: yayin/dist/web }
+      - id: d
+        uses: actions/deploy-pages@v4

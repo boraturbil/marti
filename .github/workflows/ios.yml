@@ -1,0 +1,87 @@
+# iOS yalnız Mac'te derlenir. Kendiliğinden: imzasız derler, iPhone/iPad benzetiminde açıp görüntü alır.
+# Elle (yukle=true): imzalar ve App Store Connect'e yükler. Gereken depo sırları: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, APPLE_TEAM_ID.
+name: iOS
+on:
+  workflow_dispatch:
+    inputs:
+      yukle: { description: "İmzala ve App Store Connect'e yükle", type: boolean, default: false }
+  push:
+    branches: [claude/magaza-yayin]
+    paths: ['mobil/**', 'yayin/**', 'v3/*.js', 'v3/*.css', 'v3/ui/**', '.github/workflows/ios.yml']
+permissions: { contents: read }
+concurrency: { group: 'ios-${{ github.ref }}', cancel-in-progress: true }
+jobs:
+  derle:
+    if: ${{ !inputs.yukle }}
+    runs-on: macos-15
+    timeout-minutes: 40
+    defaults: { run: { shell: bash } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout-cone-mode: false, sparse-checkout: "/mobil/\n/yayin/\n/.github/\n/v3/\n!/v3/shots/\n!/v3/rev/\n!/v3/tools/" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: cd mobil && npm ci && npm run ios
+      - run: sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)" && xcodebuild -version
+      - name: Cihaz için imzasız derleme
+        run: |
+          cd mobil/ios/App && xcodebuild -project App.xcodeproj -scheme App -configuration Release -sdk iphoneos -derivedDataPath /tmp/dd CODE_SIGNING_ALLOWED=NO build | tail -15
+          A=$(find /tmp/dd/Build/Products -name App.app | head -1); ls "$A"; test -f "$A/PrivacyInfo.xcprivacy"; test -f "$A/public/data/_meta.js"; du -sh "$A"
+      - name: Benzetimde aç ve görüntüle
+        run: |
+          cd mobil/ios/App && xcodebuild -project App.xcodeproj -scheme App -configuration Release -sdk iphonesimulator -derivedDataPath /tmp/ds CODE_SIGNING_ALLOWED=NO build | tail -3
+          APP=$(find /tmp/ds/Build/Products -name App.app | head -1); mkdir -p /tmp/kare
+          # Yalnız bu denemede: menüden sonra oyun kendiliğinden başlasın ki soru ve sonuç ekranı da görünsün.
+          sed -i '' 's#</body>#<script>setTimeout(function(){PUSULLA.actions.startDaily()},45000);setTimeout(function(){PUSULLA.actions.pass()},85000)</script></body>#' "$APP/public/index.html"
+          for AD in "iPhone" "iPad"; do
+            ID=$(AD="$AD" python3 - <<'PY'
+          import json,os,subprocess
+          d=json.loads(subprocess.check_output(['xcrun','simctl','list','devices','available','-j']))['devices']
+          a=os.environ['AD']; l=[x for k in sorted(d) for x in d[k] if a in x['name'] and ('Pro' in x['name'])]
+          print(l[-1]['udid'])
+          PY
+          )
+            xcrun simctl boot "$ID"; xcrun simctl bootstatus "$ID" -b >/dev/null
+            xcrun simctl install "$ID" "$APP" && xcrun simctl launch "$ID" io.pusulla.app
+            for n in 1 2 3 4 5 6; do sleep 17; xcrun simctl io "$ID" screenshot "/tmp/kare/${AD}_$n.png"; done
+            xcrun simctl shutdown "$ID"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ios-kare, path: /tmp/kare, retention-days: 7 }
+  yukle:
+    if: ${{ inputs.yukle }}
+    runs-on: macos-15
+    timeout-minutes: 45
+    defaults: { run: { shell: bash } }
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - name: Anahtar
+        env: { ASC_KEY_P8: '${{ secrets.ASC_KEY_P8 }}' }
+        run: |
+          for v in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 APPLE_TEAM_ID; do [ -n "${!v}" ] || { echo "::error::Depo sırrı eksik: $v"; exit 1; }; done
+          mkdir -p ~/.appstoreconnect/private_keys && printf '%s\n' "$ASC_KEY_P8" > ~/.appstoreconnect/private_keys/AuthKey_"$ASC_KEY_ID".p8
+      - uses: actions/checkout@v4
+        with: { sparse-checkout-cone-mode: false, sparse-checkout: "/mobil/\n/yayin/\n/v3/\n!/v3/shots/\n!/v3/rev/\n!/v3/tools/" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: cd mobil && npm ci && npm run ios
+      - run: sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)" && xcodebuild -version
+      - name: Arşiv (imza dışa aktarırken atılır)
+        run: |
+          S=$(node -p "require('./yayin/ayar.json').surum")
+          cd mobil/ios/App && xcodebuild -project App.xcodeproj -scheme App -configuration Release -destination 'generic/platform=iOS' -archivePath /tmp/App.xcarchive MARKETING_VERSION="$S" CURRENT_PROJECT_VERSION="${{ github.run_number }}" DEVELOPMENT_TEAM="$APPLE_TEAM_ID" CODE_SIGNING_ALLOWED=NO archive | tail -15
+      - name: İmzala ve yükle
+        run: |
+          cat > /tmp/disari.plist <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict><key>method</key><string>app-store-connect</string><key>destination</key><string>export</string><key>signingStyle</key><string>automatic</string><key>teamID</key><string>$APPLE_TEAM_ID</string><key>manageAppVersionAndBuildNumber</key><false/></dict></plist>
+          EOF
+          xcodebuild -exportArchive -archivePath /tmp/App.xcarchive -exportOptionsPlist /tmp/disari.plist -exportPath /tmp/ipa -allowProvisioningUpdates -authenticationKeyPath ~/.appstoreconnect/private_keys/AuthKey_"$ASC_KEY_ID".p8 -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" | tail -25
+          xcrun altool --upload-app -t ios -f "$(ls /tmp/ipa/*.ipa | head -1)" --apiKey "$ASC_KEY_ID" --apiIssuer "$ASC_ISSUER_ID"
+      - if: always()
+        run: rm -rf ~/.appstoreconnect

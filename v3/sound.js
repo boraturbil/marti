@@ -28,6 +28,19 @@
     return cache[name];
   }
 
+  /* iOS, Audio.volume yazımını yok sayar: orada ses düzeyi Web Audio gain düğümüyle verilir. */
+  var volFixed = (function () { try { var t = new Audio(); t.volume = 0.5; return t.volume !== 0.5; } catch (e) { return false; } })();
+  function setVol(a, v) {
+    v = Math.max(0, Math.min(1, v));
+    if (!volFixed) { a.volume = v; return; }
+    try {
+      var c = ac();
+      if (!c) return;
+      if (!a._g) { a._g = c.createGain(); c.createMediaElementSource(a).connect(a._g); a._g.connect(c.destination); }
+      a._g.gain.value = v;
+    } catch (e) {}
+  }
+
   /* ---- SFX ---- */
   var lastPlay = {};
   function sfx(name, gap) {
@@ -37,7 +50,8 @@
     lastPlay[name] = now;
     try {
       var a = base(name).cloneNode(true);
-      a.volume = Math.min(1, cfg.vol * SFX_VOL);
+      setVol(a, cfg.vol * SFX_VOL);
+      if (a._g) a.addEventListener('ended', function () { try { a._g.disconnect(); } catch (e) {} });
       var pr = a.play();
       if (pr && pr.catch) pr.catch(function () {});
     } catch (e) {}
@@ -116,7 +130,7 @@
     for (var i = fades.length - 1; i >= 0; i--) {
       var f = fades[i], t = Math.min(1, (Date.now() - f.t0) / f.ms);
       var v = f.from + (f.to - f.from) * t;
-      f.a.volume = Math.max(0, Math.min(1, v * cfg.vol * MUSIC_VOL));
+      setVol(f.a, v * cfg.vol * MUSIC_VOL);
       f.a._lv = v;
       if (t >= 1) { if (f.to === 0) { try { f.a.pause(); } catch (e) {} } fades.splice(i, 1); }
     }
@@ -137,12 +151,24 @@
     curName = name;
     if (!name) { cur = null; return; }
     var a = new Audio(DIR + name + '.mp3');
-    a.loop = true; a._lv = 0; a.volume = 0;
+    a.loop = true; a._lv = 0; setVol(a, 0);
     cur = a;
     var pr = a.play();
     if (pr && pr.catch) pr.catch(function () {});
     fade(a, 1, 1200);
   }
+
+  /* ---- Uygulama arkaya alınınca sus, dönünce sürdür ---- */
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) {
+      fades.forEach(function (f) { if (f.to === 0) { try { f.a.pause(); } catch (e) {} } });
+      if (cur) { try { cur.pause(); } catch (e) {} }
+      if (actx && actx.suspend) { try { actx.suspend(); } catch (e) {} }
+    } else if (cfg.on && unlocked) {
+      if (actx && actx.resume) { try { actx.resume(); } catch (e) {} }
+      if (cur) { var pr = cur.play(); if (pr && pr.catch) pr.catch(function () {}); }
+    }
+  });
 
   /* ---- Açma/kapama ---- */
   function applyEnabled() {
@@ -165,7 +191,7 @@
     synth: synth,
     setEnabled: function (b) { cfg.on = !!b; save(); applyEnabled(); },
     isEnabled: function () { return cfg.on; },
-    setVolume: function (v) { cfg.vol = Math.min(1, Math.max(0, +v || 0)); save(); if (cur) cur.volume = cfg.vol * MUSIC_VOL * (cur._lv == null ? 1 : cur._lv); },
+    setVolume: function (v) { cfg.vol = Math.min(1, Math.max(0, +v || 0)); save(); if (cur) setVol(cur, cfg.vol * MUSIC_VOL * (cur._lv == null ? 1 : cur._lv)); },
     getVolume: function () { return cfg.vol; },
     refresh: applyEnabled
   };

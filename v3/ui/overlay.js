@@ -110,10 +110,11 @@
       h('p', { class: 'ov-attr', text: a.text }),
       asOf ? h('p', { class: 'ov-small', text: 'Veri tarihi: ' + asOf + '. Bu tarihten yeni cevaplar havuzda olmayabilir; BİLDİR ile işaretleyebilirsin.' }) : null,
       h('div', { class: 'over', text: 'Gizlilik' }),
-      h('p', { class: 'ov-small', text: 'Oyun internete bağlanmaz. İlerlemen ve bildirimlerin yalnız bu tarayıcıda saklanır; kimlik bilgisi tutulmaz.' }),
+      h('p', { class: 'ov-small', text: 'Oyun internete bağlanmaz. İlerlemen ve bildirimlerin yalnız bu cihazda saklanır; kimlik bilgisi tutulmaz.' }),
       P.version ? h('p', { class: 'ov-small', text: 'Sürüm ' + P.version }) : null
     ], [
       h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { open('reports'); } }, ['Bildirimlerim (' + n + ')']),
+      global.PUSULLA_RELEASE ? h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { global.location.href = 'gizlilik.html'; } }, ['Gizlilik politikası']) : null,
       h('button', { class: 'btn btn-primary', type: 'button', onclick: close }, ['Tamam', U.kbd('↵')])
     ]);
   }

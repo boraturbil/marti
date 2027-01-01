@@ -5,6 +5,7 @@
   var bus = P.events || P.bus;
 
   function hasQueryFlag(flag) {
+    if (global.PUSULLA_RELEASE) return false; // yayın paketinde deneme bayrakları kapalı
     try {
       if (!global.location || !global.location.search) return false;
       var re = new RegExp('(?:^\\?|&)' + flag + '(?:=|&|$)');
@@ -22,6 +23,7 @@
   // Geliştirici modu: yerelde (localhost/file) varsayılan AÇIK; ?dev=0 kapatır, ?dev=1 açar (localStorage'a yazılır).
   var devCache = null;
   function isDevMode() {
+    if (global.PUSULLA_RELEASE) return false; // yayın paketi (yayin/paketle.mjs); telefon uygulaması da localhost'tan açılır
     if (devCache !== null) return devCache;
     var v = null;
     try {

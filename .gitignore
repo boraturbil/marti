@@ -9,3 +9,14 @@ v3/tools/harvest/out/cache/
 v3/tools/harvest/out/raw_*.json
 v3/tools/harvest/out/merged_*.json
 v3/tools/harvest/out/trwiki_*.json
+
+yayin/dist/
+mobil/www/
+mobil/node_modules/
+mobil/anahtar*
+*.keystore
+*.jks
+# ekran görüntüleri büyük: node magaza/gorsel.mjs ile üretilir
+magaza/gorsel/**/*.jpg
+mobil/android/.kotlin/
+mobil/ios/App/CapApp-SPM/symlinks/

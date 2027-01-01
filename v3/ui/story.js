@@ -178,7 +178,8 @@
       }
     }
     c.fillStyle = '#6f5d70'; c.font = '700 34px ' + FONT;
-    c.fillText('Sen de oyna: pusulla.io', W / 2, y + 330);
+    var site = (P.config && P.config.SITE) || '';
+    c.fillText(site ? 'Sen de oyna: ' + site : 'Sen de oyna: Pusulla', W / 2, y + 330);
     c.restore();
   }
 
@@ -246,6 +247,15 @@
         var file = null;
         try { file = new global.File([blob], name, { type: 'image/png' }); } catch (e) { file = null; }
         var nav = global.navigator;
+        var native = global.PUSULLA_NATIVE; // telefon uygulaması: sistem paylaşım penceresi (yayin/kopru.js)
+        if (native && native.shareImage) {
+          acts.appendChild(h('button', { class: 'btn btn-primary', type: 'button', onclick: function () {
+            native.shareImage(blob, name, d.shareText ? String(d.shareText) : 'Pusulla').then(function () { note.textContent = ''; }, function () { note.textContent = 'Paylaşım açılamadı.'; });
+          } }, ['PAYLAŞ']));
+          acts.appendChild(h('button', { class: 'btn btn-ghost', type: 'button', onclick: close }, ['KAPAT']));
+          note.textContent = '';
+          return;
+        }
         var canShare = !!(file && nav && nav.share && nav.canShare && nav.canShare({ files: [file] }));
         function download() {
           var url = global.URL.createObjectURL(blob);
