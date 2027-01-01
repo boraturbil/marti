@@ -1,4 +1,4 @@
-package com.pusulla.app;
+package com.pusulla;
 
 import android.os.Bundle;
 import androidx.activity.EdgeToEdge;
