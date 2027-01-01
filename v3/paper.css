@@ -708,3 +708,32 @@ body.paper .pu-scene { display: none; }
 @media (max-width: 640px) { .paper .scr--menu .nav .lnk-lang { position: absolute; left: var(--s4); top: var(--s2); } }
 /* DISCOVERY, TRENDING: gün sonucundaki dar ad sütununa sığsın */
 @media (max-width: 640px) { .paper:lang(en) .day-sum .ds-row .nm { font-size: 13px; letter-spacing: 0; } }
+/* ---------- sıralama (ui/leader.js) ---------- */
+.paper .ld-me { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 12px; color: var(--muted); font-weight: 600; }
+.paper .ld-me b { font: 800 22px/1.2 var(--font-display); color: var(--cobalt); }
+.paper .ld-tabs { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.paper .ld-tab[aria-pressed="true"] { background: var(--cobalt); color: #fff; }
+.paper .ld-count { margin-left: auto; font-weight: 700; color: var(--muted); font-size: 15px; }
+.paper .ld-list { min-height: 220px; }
+.paper .ld-msg { padding: 24px 0 12px; font-size: 17px !important; }
+.paper .ld-row { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; align-items: center; gap: 10px; min-height: 40px; padding: 2px 10px; border-bottom: 2px dashed var(--line); font-size: 17px; color: var(--cream-hi); }
+.paper .ld-no { font: 800 18px/1 var(--font-display); color: var(--muted); font-variant-numeric: tabular-nums; }
+.paper .ld-ad { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.paper .ld-ad small { margin-left: 8px; font-weight: 700; color: var(--cobalt); }
+.paper .ld-p { font: 800 20px/1 var(--font-display); font-variant-numeric: tabular-nums; }
+.paper .ld-row.is-me { background: var(--gold-hi); border-radius: 7px 9px 6px 10px; border-bottom-color: transparent; }
+.paper .ld-row.is-me .ld-no { color: var(--cream-hi); }
+.paper .day-sum .ds-rank .btn { flex: none; }
+@media (max-width: 640px) {
+  .paper .day-sum .ds-rank { flex-direction: row; align-items: center; }
+  .paper .day-sum .ds-rank .btn { padding-inline: 14px; font-size: 14px; }
+  /* beş düğme tek satıra sığsın: ses yalnız simge */
+  .paper .scr--menu .nav { flex-wrap: nowrap; }
+  .paper .scr--menu .nav .lnk { white-space: nowrap; }
+  .paper .scr--menu .nav .lnk-snd { font-size: 0; gap: 0; padding-inline: 10px; }
+}
+@media (max-width: 440px) {
+  .paper .scr--menu .nav { gap: 4px; }
+  .paper .scr--menu .nav .lnk { font-size: 12px; padding-inline: 5px; }
+  .paper .scr--menu .nav .lnk-snd { font-size: 0; padding-inline: 8px; }
+}

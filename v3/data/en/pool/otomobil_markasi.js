@@ -889,7 +889,7 @@
 ["Toyota Motor Manufacturing Canada",["TMMC"],1988,"Q1464318",5,4],
 ["Società Torinese Automobili Rapid",[],1904,"Q1475941",5,4],
 ["FH vehicles",[],1956,"Q1478655",5,4],
-["Alba",[],1906,"Q1478659",5,5],
+["Alba",[],1952,"Q1478659",5,5],
 ["Fratelli Ceirano",[],1901,"Q1484249",5,4],
 ["Wolseley Italiana",["Wolsit"],1907,"Q1493023",5,4],
 ["General Motors Thailand",[],1993,"Q1501637",5,4],

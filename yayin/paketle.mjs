@@ -33,6 +33,9 @@ const klasor = (d, re) => { for (const f of fs.readdirSync(path.join(V3, d), { r
 klasor('fonts', /\.(woff2|txt)$/);
 klasor('sound', /\.mp3$/);
 klasor('assets/paper', /\.webp$/);
+// oyundan çıkarılan soruların arka planları (kaynakta durur, pakete girmez)
+const KULLANILMAYAN = ['abd_eyaleti', 'abd_baskani', 'kanada_eyalet', 'alman_eyaleti', 'italya_bolgesi', 'firavun', 'satranc_sampiyon', 'nobel_edebiyat'];
+if (!EN) for (const k of KULLANILMAYAN) liste.delete(`assets/paper/bg_${k}.webp`);
 klasor('ui', /\.svg$/);
 klasor('data/pool', /\.js$/);
 const kayitlar = ['pool_registry.js', ...(EN ? ['data/en/pool_registry.js'] : [])];
@@ -89,7 +92,8 @@ function sayfa(web, dil = 'tr') {
   return degis(s, '  <script src="store.js"></script>', '  <script>PUSULLA.config.SITE = PUSULLA_SITE;</script>\n  <script src="store.js"></script>');
 }
 const kopru = (await esbuild.build({ entryPoints: [path.join(Y, 'kopru.js')], bundle: true, minify: true, write: false, format: 'iife', target: ['es2020'], absWorkingDir: path.join(KOK, 'mobil'), nodePaths: [path.join(KOK, 'mobil/node_modules')], logLevel: 'error' })).outputFiles[0].text;
-const surum = (web) => `window.PUSULLA_RELEASE = true;\n${web ? '' : 'window.PUSULLA_APP = true;\n'}${EN ? 'window.PUSULLA_EN_READY = true;\n' : ''}window.PUSULLA_SITE = ${JSON.stringify(ayar.site)};\nwindow.PUSULLA = window.PUSULLA || {};\nwindow.PUSULLA.version = ${JSON.stringify(ayar.surum)};\n`;
+const siralama = Boolean(ayar.site && (ayar.siralama || process.env.SIRALAMA === '1')); // sunucu kurulunca ayar.json'da açılır (sunucu/KURULUM.md)
+const surum = (web) => `window.PUSULLA_RELEASE = true;\n${web ? '' : 'window.PUSULLA_APP = true;\n'}${EN ? 'window.PUSULLA_EN_READY = true;\n' : ''}window.PUSULLA_SITE = ${JSON.stringify(ayar.site)};\nwindow.PUSULLA_SIRALAMA = ${siralama};\nwindow.PUSULLA = window.PUSULLA || {};\nwindow.PUSULLA.version = ${JSON.stringify(ayar.surum)};\n`;
 const iletisim = (yok) => ayar.iletisim ? `<a href="mailto:${esc(ayar.iletisim)}">${esc(ayar.iletisim)}</a>` : yok;
 
 // --- yaz
@@ -109,7 +113,7 @@ for (const [hedef, web] of [[WEB, true], [APP, false]]) {
   if (ayar.site) {
     yaz('CNAME', ayar.site + '\n'); yaz('robots.txt', robots(ayar.site)); yaz('sitemap.xml', sitemap(ayar.site, new Date().toISOString().slice(0, 10), EN));
     for (const dil of ['tr', 'en']) yaz(YOL[dil] + 'index.html', tanitim(dil, ayar.site, EN));
-    for (const f of ['menu', 'soru', 'sonuc']) yaz(`tanitim/${f}.webp`, fs.readFileSync(path.join(Y, 'tanitim', f + '.webp')));
+    for (const f of ['menu', 'soru', 'sonuc', ...(EN ? ['en-menu', 'en-soru', 'en-sonuc'] : [])]) yaz(`tanitim/${f}.webp`, fs.readFileSync(path.join(Y, 'tanitim', f + '.webp')));
   }
   if (EN) yaz('en/index.html', sayfa(true, 'en'));
   for (const dil of EN ? ['tr', 'en'] : ['tr']) yaz(KOKENLER[dil] + 'manifest.webmanifest', JSON.stringify({ name: ayar.ad, short_name: ayar.ad, description: ACIKLAMA[dil], lang: dil, start_url: './', scope: './', display: 'standalone', background_color: '#3a2140', theme_color: '#3a2140', categories: ['games', 'trivia'],
@@ -128,4 +132,5 @@ for (const [hedef, web] of [[WEB, true], [APP, false]]) {
 const boy = [...liste].reduce((t, f) => t + fs.statSync(kaynak(f)).size, 0);
 console.log(`Paket hazır: ${liste.size} oyun dosyası, ${(boy / 1048576).toFixed(1)} MB. Sürüm ${ayar.surum}. ${EN ? 'Türkçe + İngilizce' : 'Yalnız Türkçe (EN_READY: false)'}.`);
 if (!ayar.site) console.log('NOT: ayar.json "site" boş; paylaşım görselinde adres yazmaz.');
+if (!siralama) console.log('NOT: ayar.json "siralama" kapalı; sıralama düğmesi pakette görünmez (sunucu/KURULUM.md).');
 if (!ayar.iletisim) console.log('NOT: ayar.json "iletisim" boş; gizlilik sayfası mağazadaki adrese yönlendirir.');

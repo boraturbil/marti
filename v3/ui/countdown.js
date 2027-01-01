@@ -1,5 +1,5 @@
-/* PUSULLA görsel katman — yeni güne geri sayım (sorular her gece yerel 00:00'da yenilenir).
- * Günün anahtarı cihaz saatinden (daily.getTodayKey: yerel tarih) üretildiği için sayaç yerel gece yarısına sayar.
+/* PUSULLA görsel katman — yeni güne geri sayım (sorular her gece Türkiye saatiyle 00:00'da yenilenir).
+ * Gün ve kalan süre daily.js'ten gelir (getTodayKey, msToNextDay): telefonun saat dilimi sayacı değiştirmez.
  * Tek bir saniyelik sayaç tüm kayıtlı öğeleri günceller; öğe DOM'dan çıkınca kendiliğinden bırakılır.
  * Sıfıra inince menü ya da özet ekranındaysa yeni gün yüklenir (toMenu: günün kaydı yeniden okunur).
  *   ui.parts.countdown.tiles()  -> kağıt rakam taşları (SA : DK : SN)
@@ -13,9 +13,7 @@
   var U = ui.util, h = U.h;
 
   function msLeft(now) {
-    now = now || new Date();
-    var next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0, 0); // yaz saati geçişinde de doğru
-    return Math.max(0, next.getTime() - now.getTime());
+    return P.daily.msToNextDay(now);
   }
   function parts(ms) {
     var s = Math.ceil(ms / 1000);

@@ -1,0 +1,2477 @@
+{
+ "pool": "ask_filmi",
+ "mode": "a",
+ "yearKind": "vizyon",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Titanik",
+   "aliases": [
+    "Titanic"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q44578",
+   "sl": 399
+  },
+  {
+   "label": "Not Defteri",
+   "aliases": [
+    "The Notebook"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q223374",
+   "sl": 398
+  },
+  {
+   "label": "Aşk ve Gurur",
+   "aliases": [
+    "Pride & Prejudice",
+    "Gurur ve Önyargı"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q270385",
+   "sl": 397
+  },
+  {
+   "label": "Selvi Boylum Al Yazmalım",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q2278004",
+   "sl": 396
+  },
+  {
+   "label": "Issız Adam",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q3275371",
+   "sl": 395
+  },
+  {
+   "label": "Aşk Tesadüfleri Sever",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q4808148",
+   "sl": 394
+  },
+  {
+   "label": "Delibal",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q21524966",
+   "sl": 393
+  },
+  {
+   "label": "Kelebeğin Rüyası",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q12208610",
+   "sl": 392
+  },
+  {
+   "label": "Evim Sensin",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q6743263",
+   "sl": 390
+  },
+  {
+   "label": "Bir Küçük Eylül Meselesi",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17434124",
+   "sl": 389
+  },
+  {
+   "label": "Romantik Komedi",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q6073585",
+   "sl": 388
+  },
+  {
+   "label": "Kaybedenler Kulübü",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q6683587",
+   "sl": 387
+  },
+  {
+   "label": "Sadece Sen",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17450868",
+   "sl": 386
+  },
+  {
+   "label": "Sen Aydınlatırsın Geceyi",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q6088221",
+   "sl": 385
+  },
+  {
+   "label": "Ah Nerede",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q6081761",
+   "sl": 384
+  },
+  {
+   "label": "Mavi Boncuk",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q6794200",
+   "sl": 383
+  },
+  {
+   "label": "Hazal",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q6074757",
+   "sl": 382
+  },
+  {
+   "label": "Sevmek Zamanı",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q7805464",
+   "sl": 381
+  },
+  {
+   "label": "Vesikalı Yarim",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q3556327",
+   "sl": 380
+  },
+  {
+   "label": "Casablanca",
+   "aliases": [
+    "Kazablanka"
+   ],
+   "year": 1942,
+   "approx": false,
+   "src": "Q132689",
+   "sl": 379
+  },
+  {
+   "label": "Rüzgâr Gibi Geçti",
+   "aliases": [
+    "Gone with the Wind"
+   ],
+   "year": 1939,
+   "approx": false,
+   "src": "Q2875",
+   "sl": 378
+  },
+  {
+   "label": "Roma Tatili",
+   "aliases": [
+    "Roman Holiday"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q201293",
+   "sl": 377
+  },
+  {
+   "label": "Tiffany'de Kahvaltı",
+   "aliases": [
+    "Breakfast at Tiffany's"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q193066",
+   "sl": 376
+  },
+  {
+   "label": "Hayalet",
+   "aliases": [
+    "Ghost"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q49003",
+   "sl": 375
+  },
+  {
+   "label": "Özel Bir Kadın",
+   "aliases": [
+    "Pretty Woman"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q207954",
+   "sl": 374
+  },
+  {
+   "label": "Aşk Engel Tanımaz",
+   "aliases": [
+    "Notting Hill"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q200672",
+   "sl": 373
+  },
+  {
+   "label": "Aşk Her Yerde",
+   "aliases": [
+    "Love Actually"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q190588",
+   "sl": 372
+  },
+  {
+   "label": "Alacakaranlık",
+   "aliases": [
+    "Twilight"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q160071",
+   "sl": 371
+  },
+  {
+   "label": "Grinin Elli Tonu",
+   "aliases": [
+    "Fifty Shades of Grey"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q14566553",
+   "sl": 370
+  },
+  {
+   "label": "Karanlığın Elli Tonu",
+   "aliases": [
+    "Fifty Shades Darker"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q22662385",
+   "sl": 369
+  },
+  {
+   "label": "Aynı Yıldızın Altında",
+   "aliases": [
+    "The Fault in Our Stars"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q14704171",
+   "sl": 368
+  },
+  {
+   "label": "Senden Önce Ben",
+   "aliases": [
+    "Me Before You"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20735644",
+   "sl": 367
+  },
+  {
+   "label": "Sil Baştan",
+   "aliases": [
+    "Eternal Sunshine of the Spotless Mind"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q208269",
+   "sl": 366
+  },
+  {
+   "label": "Gün Doğmadan",
+   "aliases": [
+    "Before Sunrise"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q659609",
+   "sl": 365
+  },
+  {
+   "label": "Gün Batmadan",
+   "aliases": [
+    "Before Sunset"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q652186",
+   "sl": 364
+  },
+  {
+   "label": "Geceyarısından Önce",
+   "aliases": [
+    "Before Midnight"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q2909183",
+   "sl": 363
+  },
+  {
+   "label": "500 Gün",
+   "aliases": [
+    "(500) Days of Summer",
+    "Aşkın 500 Günü"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q154935",
+   "sl": 362
+  },
+  {
+   "label": "Aşıklar Şehri",
+   "aliases": [
+    "La La Land"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20856802",
+   "sl": 361
+  },
+  {
+   "label": "Romeo ve Juliet",
+   "aliases": [
+    "Romeo + Juliet"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q463313",
+   "sl": 360
+  },
+  {
+   "label": "Aşık Shakespeare",
+   "aliases": [
+    "Shakespeare in Love"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q182944",
+   "sl": 359
+  },
+  {
+   "label": "Amelie",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q484048",
+   "sl": 358
+  },
+  {
+   "label": "Beni Adınla Çağır",
+   "aliases": [
+    "Call Me by Your Name"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q25136757",
+   "sl": 357
+  },
+  {
+   "label": "Brokeback Dağı",
+   "aliases": [
+    "Brokeback Mountain"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q160618",
+   "sl": 356
+  },
+  {
+   "label": "Mavi En Sıcak Renktir",
+   "aliases": [
+    "Blue Is the Warmest Colour"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q11648811",
+   "sl": 355
+  },
+  {
+   "label": "Bir Yıldız Doğuyor",
+   "aliases": [
+    "A Star Is Born"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q3286391",
+   "sl": 354
+  },
+  {
+   "label": "50 İlk Öpücük",
+   "aliases": [
+    "50 First Dates"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q241482",
+   "sl": 353
+  },
+  {
+   "label": "Kadınlar Ne İster",
+   "aliases": [
+    "What Women Want"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q156394",
+   "sl": 352
+  },
+  {
+   "label": "Harry Sally ile Tanışınca",
+   "aliases": [
+    "When Harry Met Sally..."
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q471169",
+   "sl": 351
+  },
+  {
+   "label": "Mesajınız Var",
+   "aliases": [
+    "You've Got Mail"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q284229",
+   "sl": 350
+  },
+  {
+   "label": "Seattle'da Uykusuz",
+   "aliases": [
+    "Sleepless in Seattle"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q107167",
+   "sl": 349
+  },
+  {
+   "label": "Manhattan'da Aşk",
+   "aliases": [
+    "Maid in Manhattan"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q749661",
+   "sl": 348
+  },
+  {
+   "label": "Bridget Jones'un Günlüğü",
+   "aliases": [
+    "Bridget Jones's Diary"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q752313",
+   "sl": 347
+  },
+  {
+   "label": "Sevgililer Günü",
+   "aliases": [
+    "Valentine's Day"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q244975",
+   "sl": 346
+  },
+  {
+   "label": "Aşkın Gücü",
+   "aliases": [
+    "What Dreams May Come"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q839434",
+   "sl": 345
+  },
+  {
+   "label": "P.S. I Love You",
+   "aliases": [
+    "Not: Seni Seviyorum"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q593726",
+   "sl": 344
+  },
+  {
+   "label": "Dirty Dancing",
+   "aliases": [
+    "İlk Aşk İlk Dans"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q253978",
+   "sl": 343
+  },
+  {
+   "label": "Ömür Boyu Aşk",
+   "aliases": [
+    "If Only"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q853351",
+   "sl": 341
+  },
+  {
+   "label": "City of Angels",
+   "aliases": [
+    "Melekler Şehri"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q168010",
+   "sl": 340
+  },
+  {
+   "label": "Joe Black",
+   "aliases": [
+    "Meet Joe Black"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q676513",
+   "sl": 339
+  },
+  {
+   "label": "Zaman Yolcusunun Karısı",
+   "aliases": [
+    "The Time Traveler's Wife"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q785406",
+   "sl": 338
+  },
+  {
+   "label": "Unutma Beni",
+   "aliases": [
+    "A Walk to Remember"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q219442",
+   "sl": 337
+  },
+  {
+   "label": "Aşkın Son Mevsimi",
+   "aliases": [
+    "The Lake House",
+    "Göl Evi"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q487138",
+   "sl": 335
+  },
+  {
+   "label": "Yüzüncü Gün",
+   "aliases": [
+    "Dear John",
+    "Sevgili John"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q867138",
+   "sl": 334
+  },
+  {
+   "label": "İngiliz Hasta",
+   "aliases": [
+    "The English Patient"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q63026",
+   "sl": 333
+  },
+  {
+   "label": "Aşk ve Yaşam",
+   "aliases": [
+    "Sense and Sensibility"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q643263",
+   "sl": 332
+  },
+  {
+   "label": "Kefaret",
+   "aliases": [
+    "Atonement"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1626186",
+   "sl": 331
+  },
+  {
+   "label": "Kıskanç Kadın",
+   "aliases": [
+    "Love Story",
+    "Aşk Hikayesi"
+   ],
+   "year": 1970,
+   "approx": false,
+   "src": "Q729991",
+   "sl": 330
+  },
+  {
+   "label": "Doktor Jivago",
+   "aliases": [
+    "Doctor Zhivago"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q323827",
+   "sl": 329
+  },
+  {
+   "label": "Çılgın Zengin Asyalılar",
+   "aliases": [
+    "Crazy Rich Asians"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q29588623",
+   "sl": 328
+  },
+  {
+   "label": "Erkek Güzeli Sefil Bilo",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q6053891",
+   "sl": 327
+  },
+  {
+   "label": "Tatlı Dillim",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q7688193",
+   "sl": 326
+  },
+  {
+   "label": "Ateş Böceği",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q6053200",
+   "sl": 325
+  },
+  {
+   "label": "Acı Aşk",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q3446812",
+   "sl": 324
+  },
+  {
+   "label": "Ayla",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q31193403",
+   "sl": 323
+  },
+  {
+   "label": "Bana Masal Anlatma",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q19473346",
+   "sl": 321
+  },
+  {
+   "label": "Aşk Sana Benzer",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q19473344",
+   "sl": 320
+  },
+  {
+   "label": "Aşk Kırmızı",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q12808694",
+   "sl": 318
+  },
+  {
+   "label": "Hadi İnşallah",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q19473376",
+   "sl": 317
+  },
+  {
+   "label": "Çılgın Dersane",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q5167336",
+   "sl": 316
+  },
+  {
+   "label": "Beastly",
+   "aliases": [
+    "Çirkin"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q813057",
+   "sl": 314
+  },
+  {
+   "label": "Milyoner",
+   "aliases": [
+    "Slumdog Millionaire"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q125076",
+   "sl": 313
+  },
+  {
+   "label": "After",
+   "aliases": [
+    "After: Her Şey Burada Başlıyor"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q55815471",
+   "sl": 312
+  },
+  {
+   "label": "Geçmiş Yaşamlar",
+   "aliases": [
+    "Past Lives"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q116025865",
+   "sl": 311
+  },
+  {
+   "label": "Kız Kulesi Aşıkları",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q31189014",
+   "sl": 309
+  },
+  {
+   "label": "Sev Kardeşim",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q17450883",
+   "sl": 308
+  },
+  {
+   "label": "Şehir Işıkları",
+   "aliases": [
+    "City Lights"
+   ],
+   "year": 1931,
+   "approx": false,
+   "src": "Q238211",
+   "sl": 305
+  },
+  {
+   "label": "Bir Gecede Oldu",
+   "aliases": [
+    "It Happened One Night"
+   ],
+   "year": 1934,
+   "approx": false,
+   "src": "Q208632",
+   "sl": 304
+  },
+  {
+   "label": "Aşkın Büyüsü",
+   "aliases": [
+    "In the Mood for Love"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1056853",
+   "sl": 303
+  },
+  {
+   "label": "Mucize",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18729081",
+   "sl": 302
+  },
+  {
+   "label": "Mezunlar",
+   "aliases": [
+    "The Graduate",
+    "Aşk Mevsimi"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "Q217627",
+   "sl": 301
+  },
+  {
+   "label": "Jerry Maguire",
+   "aliases": [
+    "Yeni Bir Başlangıç"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q329131",
+   "sl": 300
+  },
+  {
+   "label": "Vicky Cristina Barcelona",
+   "aliases": [
+    "Barselona Barselona"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q212123",
+   "sl": 299
+  },
+  {
+   "label": "Evlenme Teklifi",
+   "aliases": [
+    "The Proposal",
+    "Teklif"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q108586",
+   "sl": 298
+  },
+  {
+   "label": "Seninle Başım Dertte",
+   "aliases": [
+    "10 Things I Hate About You",
+    "Senden Nefret Etmemin 10 Sebebi"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q169082",
+   "sl": 297
+  },
+  {
+   "label": "Bir Erkekten 10 Günde Nasıl Kurtulursunuz",
+   "aliases": [
+    "How to Lose a Guy in 10 Days"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1327370",
+   "sl": 296
+  },
+  {
+   "label": "Anyone But You",
+   "aliases": [
+    "Senden Başka Herkes"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q118405167",
+   "sl": 295
+  },
+  {
+   "label": "It Ends with Us",
+   "aliases": [
+    "Bizimle Başladı Bizimle Bitti"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q118641054",
+   "sl": 294
+  },
+  {
+   "label": "Artist",
+   "aliases": [
+    "The Artist"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q171861",
+   "sl": 73
+  },
+  {
+   "label": "Neşeli Günler",
+   "aliases": [
+    "The Sound of Music",
+    "Sound of Music"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q60072",
+   "sl": 71
+  },
+  {
+   "label": "Suyun Sesi",
+   "aliases": [
+    "The Shape of Water"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q26698156",
+   "sl": 71
+  },
+  {
+   "label": "Kaplan ve Ejderha",
+   "aliases": [
+    "Crouching Tiger, Hidden Dragon"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q273978",
+   "sl": 66
+  },
+  {
+   "label": "Eğlenceli ve Özgür",
+   "aliases": [
+    "Fun and Fancy Free"
+   ],
+   "year": 1947,
+   "approx": false,
+   "src": "Q853718",
+   "sl": 66
+  },
+  {
+   "label": "Her Şeyin Teorisi",
+   "aliases": [
+    "The Theory of Everything"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15079318",
+   "sl": 65
+  },
+  {
+   "label": "Benjamin Button'ın Tuhaf Hikayesi",
+   "aliases": [
+    "The Curious Case of Benjamin Button",
+    "Benjamin Button'un Tuhaf Hikayesi"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q183239",
+   "sl": 64
+  },
+  {
+   "label": "Rebecca",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q204212",
+   "sl": 63
+  },
+  {
+   "label": "Benim Afrikam",
+   "aliases": [
+    "Out of Africa"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q208266",
+   "sl": 63
+  },
+  {
+   "label": "Aladdin",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q27188178",
+   "sl": 63
+  },
+  {
+   "label": "Yeni Ay",
+   "aliases": [
+    "The Twilight Saga: New Moon",
+    "Alacakaranlık Efsanesi: Yeni Ay"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q116928",
+   "sl": 62
+  },
+  {
+   "label": "Benim Güzel Meleğim",
+   "aliases": [
+    "My Fair Lady"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q201215",
+   "sl": 62
+  },
+  {
+   "label": "Bugün Aslında Dündü",
+   "aliases": [
+    "Groundhog Day"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q488655",
+   "sl": 62
+  },
+  {
+   "label": "Kırmızı Değirmen",
+   "aliases": [
+    "Moulin Rouge!"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q193573",
+   "sl": 61
+  },
+  {
+   "label": "İnsanlar Yaşadıkça",
+   "aliases": [
+    "From Here to Eternity"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q207588",
+   "sl": 61
+  },
+  {
+   "label": "Muhteşem Gatsby",
+   "aliases": [
+    "The Great Gatsby"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q892735",
+   "sl": 60
+  },
+  {
+   "label": "Güzel ve Çirkin",
+   "aliases": [
+    "Beauty and the Beast"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q19946102",
+   "sl": 60
+  },
+  {
+   "label": "Okuyucu",
+   "aliases": [
+    "The Reader"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q159063",
+   "sl": 59
+  },
+  {
+   "label": "Makas Eller",
+   "aliases": [
+    "Edward Scissorhands"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q217182",
+   "sl": 58
+  },
+  {
+   "label": "Batı Yakasının Hikâyesi",
+   "aliases": [
+    "West Side Story"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q273704",
+   "sl": 57
+  },
+  {
+   "label": "Mamma Mia!",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q188850",
+   "sl": 57
+  },
+  {
+   "label": "Pearl Harbor",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q194413",
+   "sl": 57
+  },
+  {
+   "label": "Tutulma",
+   "aliases": [
+    "The Twilight Saga: Eclipse",
+    "Eclipse",
+    "Alacakaranlık Efsanesi: Tutulma"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q217010",
+   "sl": 56
+  },
+  {
+   "label": "Bram Stoker'dan Dracula",
+   "aliases": [
+    "Bram Stoker's Dracula",
+    "Bram Stoker'ın Drakula",
+    "Bram Stoker'ın Drakula'sı"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q107325",
+   "sl": 56
+  },
+  {
+   "label": "Vanilla Sky",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q110278",
+   "sl": 56
+  },
+  {
+   "label": "Aşk Gözyaşlarına İnanmıyor",
+   "aliases": [
+    "Moscow Does Not Believe in Tears"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q53105",
+   "sl": 55
+  },
+  {
+   "label": "Sindirella",
+   "aliases": [
+    "Cinderella"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q15046091",
+   "sl": 55
+  },
+  {
+   "label": "Danimarkalı Kız",
+   "aliases": [
+    "The Danish Girl"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q19347583",
+   "sl": 54
+  },
+  {
+   "label": "Alacakaranlık Efsanesi: Şafak Vakti Bölüm 1",
+   "aliases": [
+    "The Twilight Saga: Breaking Dawn – Part 1",
+    "Alacakaranlık: Şafak Vakti Bölüm 2",
+    "The Twilight Saga: Breaking Dawn - Part 2"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q60506",
+   "sl": 54
+  },
+  {
+   "label": "Juno",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q79503",
+   "sl": 54
+  },
+  {
+   "label": "Büyük Otel",
+   "aliases": [
+    "Grand Hotel"
+   ],
+   "year": 1932,
+   "approx": false,
+   "src": "Q246656",
+   "sl": 54
+  },
+  {
+   "label": "Yasak İlişki",
+   "aliases": [
+    "The Bridges of Madison County"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q399823",
+   "sl": 54
+  },
+  {
+   "label": "Broadway Melodisi",
+   "aliases": [
+    "The Broadway Melody"
+   ],
+   "year": 1929,
+   "approx": false,
+   "src": "Q463620",
+   "sl": 54
+  },
+  {
+   "label": "Uyumsuz",
+   "aliases": [
+    "Divergent"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q8561227",
+   "sl": 53
+  },
+  {
+   "label": "The Piano",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q117315",
+   "sl": 53
+  },
+  {
+   "label": "Bayan Miniver",
+   "aliases": [
+    "Mrs. Miniver"
+   ],
+   "year": 1942,
+   "approx": false,
+   "src": "Q478371",
+   "sl": 53
+  },
+  {
+   "label": "Manhattan",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q731310",
+   "sl": 53
+  },
+  {
+   "label": "Hannah ve Kız Kardeşleri",
+   "aliases": [
+    "Hannah and Her Sisters"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q845057",
+   "sl": 53
+  },
+  {
+   "label": "Öldüren Şüphe",
+   "aliases": [
+    "Charade"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q496266",
+   "sl": 52
+  },
+  {
+   "label": "Manhattan'da Sihir",
+   "aliases": [
+    "Enchanted"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q490464",
+   "sl": 51
+  },
+  {
+   "label": "Yolumda Giderken",
+   "aliases": [
+    "Going My Way"
+   ],
+   "year": 1944,
+   "approx": false,
+   "src": "Q468877",
+   "sl": 51
+  },
+  {
+   "label": "Çikolata",
+   "aliases": [
+    "Chocolat"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q220423",
+   "sl": 51
+  },
+  {
+   "label": "Daha Yaklaş",
+   "aliases": [
+    "Closer"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q212098",
+   "sl": 51
+  },
+  {
+   "label": "Caz Muganisi",
+   "aliases": [
+    "The Jazz Singer"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "Q465087",
+   "sl": 51
+  },
+  {
+   "label": "Soğuk Dağ",
+   "aliases": [
+    "Cold Mountain"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q390097",
+   "sl": 50
+  },
+  {
+   "label": "Mona Lisa Gülüşü",
+   "aliases": [
+    "Mona Lisa Smile"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q642546",
+   "sl": 50
+  },
+  {
+   "label": "Kabhi Khushi Kabhie Gham",
+   "aliases": [
+    "Sometimes Happiness Sometimes Sadness..."
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q466443",
+   "sl": 50
+  },
+  {
+   "label": "Kuch Kuch Hota Hai",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q623336",
+   "sl": 50
+  },
+  {
+   "label": "Alacakaranlık Efsanesi: Şafak Vakti Bölüm 2",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q60487",
+   "sl": 50
+  },
+  {
+   "label": "Bir Geyşanın Anıları",
+   "aliases": [
+    "Memoirs of a Geisha",
+    "Bir Geyşa'nın Anıları"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q45839",
+   "sl": 49
+  },
+  {
+   "label": "Gentlemen Prefer Blondes",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q383355",
+   "sl": 49
+  },
+  {
+   "label": "The Quiet Man",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q470560",
+   "sl": 49
+  },
+  {
+   "label": "Saksı Olmanın Faydaları",
+   "aliases": [
+    "The Perks of Being a Wallflower"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q675468",
+   "sl": 49
+  },
+  {
+   "label": "İhtiras Rüzgarları",
+   "aliases": [
+    "Legends of the Fall"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q913324",
+   "sl": 49
+  },
+  {
+   "label": "Masumiyet Çağı",
+   "aliases": [
+    "The Age of Innocence"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1125442",
+   "sl": 49
+  },
+  {
+   "label": "Muhteşem Showman",
+   "aliases": [
+    "The Greatest Showman"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q27942936",
+   "sl": 49
+  },
+  {
+   "label": "Avustralya",
+   "aliases": [
+    "Australia"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q275180",
+   "sl": 48
+  },
+  {
+   "label": "Devdas",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q247854",
+   "sl": 48
+  },
+  {
+   "label": "Tatil",
+   "aliases": [
+    "The Holiday"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q478748",
+   "sl": 48
+  },
+  {
+   "label": "You Can't Take it With You",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "Q637835",
+   "sl": 48
+  },
+  {
+   "label": "Aşk Doktoru",
+   "aliases": [
+    "Hitch"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q943338",
+   "sl": 48
+  },
+  {
+   "label": "Scott Pilgrim vs. the World",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q753899",
+   "sl": 48
+  },
+  {
+   "label": "Phantom Thread",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28840386",
+   "sl": 48
+  },
+  {
+   "label": "Carol",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q15963780",
+   "sl": 48
+  },
+  {
+   "label": "Şövalye",
+   "aliases": [
+    "A Knight's Tale"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q114076",
+   "sl": 47
+  },
+  {
+   "label": "Bir Kadın ve Bir Erkek",
+   "aliases": [
+    "Un homme et une femme"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q261403",
+   "sl": 47
+  },
+  {
+   "label": "Tanrının Eseri Şeytanın Parçası",
+   "aliases": [
+    "The Cider House Rules"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q648977",
+   "sl": 47
+  },
+  {
+   "label": "A Place in the Sun",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "Q733627",
+   "sl": 47
+  },
+  {
+   "label": "Kalbinin sesini dinle",
+   "aliases": [
+    "My Big Fat Greek Wedding"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q525415",
+   "sl": 47
+  },
+  {
+   "label": "Aşktan da Üstün",
+   "aliases": [
+    "Notorious"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q587419",
+   "sl": 47
+  },
+  {
+   "label": "Ahlaksız Teklif",
+   "aliases": [
+    "Indecent Proposal"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q603448",
+   "sl": 47
+  },
+  {
+   "label": "Dilwale Dulhania Le Jayenge",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q849343",
+   "sl": 47
+  },
+  {
+   "label": "Kleopatra",
+   "aliases": [
+    "Cleopatra"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q4430",
+   "sl": 47
+  },
+  {
+   "label": "Snow White",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q27660145",
+   "sl": 47
+  },
+  {
+   "label": "Kader Ajanları",
+   "aliases": [
+    "The Adjustment Bureau"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q492089",
+   "sl": 46
+  },
+  {
+   "label": "Öldüren Hatıralar",
+   "aliases": [
+    "Spellbound"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q497311",
+   "sl": 46
+  },
+  {
+   "label": "Sex and the City",
+   "aliases": [
+    "Sex and the City: The Movie"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q381751",
+   "sl": 46
+  },
+  {
+   "label": "Bay Hiçkimse",
+   "aliases": [
+    "Mr. Nobody"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q732022",
+   "sl": 46
+  },
+  {
+   "label": "Kahire'nin Mor Gülü",
+   "aliases": [
+    "The Purple Rose of Cairo",
+    "Purple Rose of Cairo"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q912729",
+   "sl": 46
+  },
+  {
+   "label": "Şafak",
+   "aliases": [
+    "Sunrise: A Song of Two Humans"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "Q431093",
+   "sl": 46
+  },
+  {
+   "label": "Anna and the King",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q563743",
+   "sl": 46
+  },
+  {
+   "label": "Friends with Benefits",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q629596",
+   "sl": 46
+  },
+  {
+   "label": "Shane",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q1045165",
+   "sl": 46
+  },
+  {
+   "label": "Acemi Prenses",
+   "aliases": [
+    "The Princess Diaries"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1046295",
+   "sl": 46
+  },
+  {
+   "label": "True Romance",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1127709",
+   "sl": 46
+  },
+  {
+   "label": "Lagaan",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q843949",
+   "sl": 46
+  },
+  {
+   "label": "Cennetin Doğusu",
+   "aliases": [
+    "East of Eden"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q1129778",
+   "sl": 45
+  },
+  {
+   "label": "Kaybolan Kadın",
+   "aliases": [
+    "The Lady Vanishes"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "Q500044",
+   "sl": 45
+  },
+  {
+   "label": "Hayallerin Peşinde",
+   "aliases": [
+    "Revolutionary Road"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q276299",
+   "sl": 45
+  },
+  {
+   "label": "Maç Sayısı",
+   "aliases": [
+    "Match Point"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q733677",
+   "sl": 45
+  },
+  {
+   "label": "Benim Adım Khan",
+   "aliases": [
+    "My Name Is Khan"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q330663",
+   "sl": 45
+  },
+  {
+   "label": "A Good Year",
+   "aliases": [
+    "İyi Bir Yıl"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q912877",
+   "sl": 45
+  },
+  {
+   "label": "Postacı",
+   "aliases": [
+    "Il Postino: The Postman"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q258647",
+   "sl": 45
+  },
+  {
+   "label": "Julie & Julia",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q380848",
+   "sl": 45
+  },
+  {
+   "label": "The Bodyguard",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q725946",
+   "sl": 45
+  },
+  {
+   "label": "Kötü Öğretmen",
+   "aliases": [
+    "Bad Teacher"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q798797",
+   "sl": 45
+  },
+  {
+   "label": "Ölümsüz Aşk",
+   "aliases": [
+    "The Age of Adaline"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q16242543",
+   "sl": 45
+  },
+  {
+   "label": "Küçük Deniz Kızı",
+   "aliases": [
+    "The Little Mermaid"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q24357415",
+   "sl": 45
+  },
+  {
+   "label": "İnci Küpeli Kız",
+   "aliases": [
+    "Girl with a Pearl Earring"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q392441",
+   "sl": 44
+  },
+  {
+   "label": "Erkekler Ağlamaz",
+   "aliases": [
+    "Boys Don't Cry"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q465646",
+   "sl": 44
+  },
+  {
+   "label": "Sihirbaz",
+   "aliases": [
+    "The Illusionist"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q645735",
+   "sl": 44
+  },
+  {
+   "label": "Elveda Las Vegas",
+   "aliases": [
+    "Leaving Las Vegas"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q280918",
+   "sl": 44
+  },
+  {
+   "label": "Bağlanmak Yok",
+   "aliases": [
+    "No Strings Attached"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q474087",
+   "sl": 44
+  },
+  {
+   "label": "Jules ve Jim",
+   "aliases": [
+    "Jules et Jim"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q512350",
+   "sl": 44
+  },
+  {
+   "label": "Siyah Orfe",
+   "aliases": [
+    "Black Orpheus"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "Q538266",
+   "sl": 44
+  },
+  {
+   "label": "Yedi Yaşam",
+   "aliases": [
+    "Seven Pounds"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q635924",
+   "sl": 44
+  },
+  {
+   "label": "Gözlerindeki Giz",
+   "aliases": [
+    "The Secret in Their Eyes"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q748851",
+   "sl": 44
+  },
+  {
+   "label": "40 Yıllık Bekâr",
+   "aliases": [
+    "The 40-Year-Old Virgin"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1139794",
+   "sl": 44
+  },
+  {
+   "label": "Uğultulu Tepeler",
+   "aliases": [
+    "Wuthering Heights"
+   ],
+   "year": 1939,
+   "approx": false,
+   "src": "Q1140611",
+   "sl": 44
+  },
+  {
+   "label": "Sevgiler, Simon",
+   "aliases": [
+    "Love, Simon"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q29169280",
+   "sl": 44
+  },
+  {
+   "label": "Evlilik Hikayesi",
+   "aliases": [
+    "Marriage Story"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q48671199",
+   "sl": 44
+  },
+  {
+   "label": "Büyük Gözler",
+   "aliases": [
+    "Big Eyes"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q10858674",
+   "sl": 44
+  },
+  {
+   "label": "Cherbourg Şemsiyeleri",
+   "aliases": [
+    "The Umbrellas of Cherbourg",
+    "Parapluies de Cherbourg",
+    "Umbrellas of Cherbourg"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q163868",
+   "sl": 43
+  },
+  {
+   "label": "Çanlar Kimin İçin Çalıyor",
+   "aliases": [
+    "For Whom the Bell Tolls"
+   ],
+   "year": 1942,
+   "approx": false,
+   "src": "Q515572",
+   "sl": 43
+  },
+  {
+   "label": "En İyi Arkadaşım Evleniyor",
+   "aliases": [
+    "My Best Friend's Wedding"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q918380",
+   "sl": 43
+  },
+  {
+   "label": "Cruel Intentions",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q64151",
+   "sl": 43
+  },
+  {
+   "label": "About Time",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q4668586",
+   "sl": 43
+  },
+  {
+   "label": "Les Enfants du Paradis",
+   "aliases": [
+    "Children of Paradise"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q865580",
+   "sl": 42
+  },
+  {
+   "label": "Step Up",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q180125",
+   "sl": 42
+  },
+  {
+   "label": "Hiroşima Sevgilim",
+   "aliases": [
+    "Hiroshima mon amour"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "Q283036",
+   "sl": 42
+  },
+  {
+   "label": "Gilda",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q382307",
+   "sl": 42
+  },
+  {
+   "label": "Romeo and Juliet",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q517265",
+   "sl": 42
+  },
+  {
+   "label": "Alice Artık Burada Oturmuyor",
+   "aliases": [
+    "Alice Doesn't Live Here Anymore"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q916431",
+   "sl": 42
+  },
+  {
+   "label": "Üç Renk: Kırmızı",
+   "aliases": [
+    "Trois couleurs: Rouge"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q952142",
+   "sl": 42
+  },
+  {
+   "label": "Günaha Davet",
+   "aliases": [
+    "A Bronx Tale"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1130705",
+   "sl": 42
+  },
+  {
+   "label": "Şüphe",
+   "aliases": [
+    "Suspicion"
+   ],
+   "year": 1941,
+   "approx": false,
+   "src": "Q1509470",
+   "sl": 42
+  },
+  {
+   "label": "West Side Story (2021)",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q63643994",
+   "sl": 42
+  },
+  {
+   "label": "Subay ve Centilmen",
+   "aliases": [
+    "An Officer and a Gentleman"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q1132575",
+   "sl": 41
+  },
+  {
+   "label": "Leylekler Uçarken",
+   "aliases": [
+    "Cranes Are Flying",
+    "Letjat Zhuravli",
+    "Letyat Zhuravli",
+    "The Cranes Are Flying"
+   ],
+   "year": 1957,
+   "approx": false,
+   "src": "Q714524",
+   "sl": 41
+  },
+  {
+   "label": "Monte Kristo Kontu",
+   "aliases": [
+    "The Count of Monte Cristo"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q839596",
+   "sl": 41
+  },
+  {
+   "label": "Gelinlerin Savaşı",
+   "aliases": [
+    "Bride Wars"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q842086",
+   "sl": 41
+  },
+  {
+   "label": "Beni Unutma",
+   "aliases": [
+    "Remember Me"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q632680",
+   "sl": 41
+  },
+  {
+   "label": "Rüya Kızlar",
+   "aliases": [
+    "Dreamgirls"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q329056",
+   "sl": 41
+  },
+  {
+   "label": "Born Yesterday",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q375594",
+   "sl": 41
+  },
+  {
+   "label": "Ninotchka",
+   "aliases": [],
+   "year": 1939,
+   "approx": false,
+   "src": "Q589894",
+   "sl": 41
+  },
+  {
+   "label": "Kızıllar",
+   "aliases": [
+    "Reds"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q597239",
+   "sl": 41
+  },
+  {
+   "label": "Peggy Sue Got Married",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q903257",
+   "sl": 41
+  },
+  {
+   "label": "Oyunun Kuralı",
+   "aliases": [
+    "La Règle du jeu"
+   ],
+   "year": 1939,
+   "approx": false,
+   "src": "Q748599",
+   "sl": 41
+  },
+  {
+   "label": "Chungking Ekspresi",
+   "aliases": [
+    "Chungking Express"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q766263",
+   "sl": 41
+  },
+  {
+   "label": "Beyaz Çöl Güneşi",
+   "aliases": [
+    "White Sun of the Desert"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q2306068",
+   "sl": 41
+  },
+  {
+   "label": "Ölümcül Oyuncaklar: Kemikler Şehri",
+   "aliases": [
+    "The Mortal Instruments: City of Bones"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q59346",
+   "sl": 41
+  },
+  {
+   "label": "Haberci",
+   "aliases": [
+    "The Postman"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1122688",
+   "sl": 40
+  },
+  {
+   "label": "Brief Encounter",
+   "aliases": [],
+   "year": 1945,
+   "approx": false,
+   "src": "Q814296",
+   "sl": 40
+  },
+  {
+   "label": "Bir Yıldız Doğuyor (1937)",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "Q873186",
+   "sl": 40
+  },
+  {
+   "label": "Cyrano de Bergerac",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q128982",
+   "sl": 40
+  },
+  {
+   "label": "How to Marry a Millionaire",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q284362",
+   "sl": 40
+  },
+  {
+   "label": "Seventh Heaven",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "Q368451",
+   "sl": 40
+  },
+  {
+   "label": "Altın Göl",
+   "aliases": [
+    "On Golden Pond"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q451603",
+   "sl": 40
+  },
+  {
+   "label": "Sen Uyurken",
+   "aliases": [
+    "While You Were Sleeping"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q492093",
+   "sl": 40
+  },
+  {
+   "label": "The Year of Living Dangerously",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q505148",
+   "sl": 40
+  },
+  {
+   "label": "The Princess Diaries 2: Royal Engagement",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q696096",
+   "sl": 40
+  },
+  {
+   "label": "New York, New York",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q743367",
+   "sl": 40
+  },
+  {
+   "label": "The Room",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q533383",
+   "sl": 40
+  },
+  {
+   "label": "Dikkat Bebek Var",
+   "aliases": [
+    "What to Expect When You're Expecting"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q616649",
+   "sl": 40
+  },
+  {
+   "label": "Çılgın Pierrot",
+   "aliases": [
+    "Pierrot le Fou"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q938851",
+   "sl": 40
+  },
+  {
+   "label": "We Bought a Zoo",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q956681",
+   "sl": 40
+  },
+  {
+   "label": "Kahramanlar Şehri",
+   "aliases": [
+    "Rio Bravo"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "Q1008351",
+   "sl": 40
+  },
+  {
+   "label": "To Have and Have Not",
+   "aliases": [],
+   "year": 1944,
+   "approx": false,
+   "src": "Q786996",
+   "sl": 40
+  },
+  {
+   "label": "Babette'in Şöleni",
+   "aliases": [
+    "Babette's Feast"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q797679",
+   "sl": 40
+  },
+  {
+   "label": "Kaçak Gelin",
+   "aliases": [
+    "Runaway Bride"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1160813",
+   "sl": 40
+  },
+  {
+   "label": "Kidnapping, Caucasian Style",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q1953944",
+   "sl": 40
+  },
+  {
+   "label": "Zimna wojna",
+   "aliases": [
+    "Cold War"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q51834363",
+   "sl": 40
+  },
+  {
+   "label": "Kuralsız",
+   "aliases": [
+    "Insurgent"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q16997069",
+   "sl": 40
+  }
+ ],
+ "onay": true
+}

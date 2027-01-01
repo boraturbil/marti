@@ -1,10 +1,11 @@
 {
   "ad": "Pusulla",
-  "uygulamaKimligi": "com.pusulla.app",
-  "surum": "1.0.0",
-  "yapi": 1,
+  "uygulamaKimligi": "com.pusulla",
+  "surum": "1.0.1",
+  "yapi": 2,
   "site": "pusulla.com",
   "iletisim": "",
+  "siralama": true,
   "aciklama": "Günlük Türkçe kelime ve bilgi oyunu: bir yön seç, 30 saniyede tek cevap söyle.",
   "aciklama_en": "A free daily trivia game with a compass: choose a direction and give one answer in 30 seconds."
 }

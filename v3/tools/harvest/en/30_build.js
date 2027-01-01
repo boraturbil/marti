@@ -9,10 +9,11 @@ const FIX = B.FIX;
 const pv60 = L.store('pv60').data, pv12 = L.store('pv12m').data;
 
 globalThis.PUSULLA_QUESTIONS = [];
-for (const f of ['q_demo', 'q_demo2', 'q_new100']) require(path.join(L.V3, 'data', f + '.js'));
+for (const f of ['q_demo', 'q_demo2', 'q_new100']) require(path.join(L.TR, f + '.js'));
 const TRQ = {}; for (const q of globalThis.PUSULLA_QUESTIONS) TRQ[q.pool] = q;
 
 const report = { pools: {} };
+const YF = require('./year_fixes.json'), fixed = new Set();
 fs.rmSync(path.join(OUT, 'pool'), { recursive: true, force: true });
 fs.mkdirSync(path.join(OUT, 'pool'), { recursive: true });
 const wrap = (id, pool) => '(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})[' + JSON.stringify(id) + ']={\n' +
@@ -36,6 +37,8 @@ for (const s of B.questionsSrc()) {
   const shared = new Set(list.map((x) => x[0]));
   const cols = ['label', 'aliases', 'year', 'src', 'sl', 'f']; const multi = tr.cols.includes('years'); if (multi) cols.push('years');
   const pool = { id: s.id, asOf: tr.asOf, closed: tr.closed, expect: tr.closed ? (fix.expect ? fix.expect.n : tr.expect) : null, yearKind: tr.yearKind || null, modesOff: tr.modesOff, sources: ['wikidata'], license: ['CC0'], cols };
+  // years of a different work with the same name, corrected by QID (year_fixes.json; early access games are left alone)
+  for (const r of rows) { const k = (/Q\d+/.exec(JSON.stringify(r.src)) || [])[0]; if (k && r.year != null && k in YF) { r.year = YF[k]; fixed.add(k); } }
   pool.rows = rows.map((r) => { const a = [r.label, r.aliases, r.year, r.src, r.sl, shared.has(r) ? r.f & ~16 : r.f]; if (multi) a.push(r.years || null); return a; });
   fs.writeFileSync(path.join(OUT, 'pool', s.id + '.js'), wrap(s.id, pool)); pools[s.id] = pool;
   // wrong-answer lists must not contain a valid answer
@@ -72,3 +75,4 @@ fs.writeFileSync(path.join(OUT, 'pool_registry.js'), '/* PUSULLA English edition
   ";\n  root.PUSULLA_POOL_REGISTRY = reg;\n  root.PUSULLA = root.PUSULLA || {};\n  root.PUSULLA.poolRegistry = reg;\n  if (typeof module !== 'undefined' && module.exports) module.exports = reg;\n})(typeof window !== 'undefined' ? window : globalThis);\n");
 fs.writeFileSync(path.join(L.CACHE, 'build_report.json'), JSON.stringify(report, null, 1));
 for (const [p, r] of Object.entries(report.pools)) console.log([p, r.src + '->' + r.rows, 'sh' + r.shares, 'noQ' + r.noQid.length, 'noL' + r.noLabel.length, 'noE' + r.noEntity.length, 'dup' + r.dupQid.length + '/' + r.dupLabel.length, 'y' + r.yearRatio, 'cov' + r.coverage, 'm' + r.modes.length, r.full ? '12m' : '60d'].join(' | '));
+console.log('year fixes: ' + fixed.size + ' of ' + Object.keys(YF).length);

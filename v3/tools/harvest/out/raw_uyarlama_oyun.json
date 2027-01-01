@@ -1,0 +1,781 @@
+{
+ "pool": "uyarlama_oyun",
+ "mode": "a",
+ "yearKind": "piyasa-cikisi",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Hogwarts Legacy",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q99397854",
+   "sl": 399
+  },
+  {
+   "label": "Harry Potter ve Felsefe Taşı",
+   "aliases": [
+    "Harry Potter and the Philosopher's Stone",
+    "Harry Potter"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q102438",
+   "sl": 398
+  },
+  {
+   "label": "Harry Potter ve Sırlar Odası",
+   "aliases": [
+    "Harry Potter and the Chamber of Secrets"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q102244",
+   "sl": 397
+  },
+  {
+   "label": "LEGO Harry Potter",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Star Wars (1983)",
+   "aliases": [
+    "Star Wars",
+    "Yıldız Savaşları"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "GoldenEye 007",
+   "aliases": [
+    "GoldenEye",
+    "James Bond"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q369086",
+   "sl": 395
+  },
+  {
+   "label": "Alien: Isolation",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15613717",
+   "sl": 394
+  },
+  {
+   "label": "Star Wars: Battlefront",
+   "aliases": [
+    "Battlefront"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q54859",
+   "sl": 393
+  },
+  {
+   "label": "Star Wars Battlefront II",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q29154231",
+   "sl": 392
+  },
+  {
+   "label": "Star Wars Jedi: Fallen Order",
+   "aliases": [
+    "Jedi Fallen Order"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q55449345",
+   "sl": 391
+  },
+  {
+   "label": "Star Wars Jedi: Survivor",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q112704136",
+   "sl": 390
+  },
+  {
+   "label": "Star Wars Outlaws",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q119361001",
+   "sl": 389
+  },
+  {
+   "label": "Star Wars: Knights of the Old Republic",
+   "aliases": [
+    "KOTOR"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q725902",
+   "sl": 388
+  },
+  {
+   "label": "The Force Unleashed",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q3225845",
+   "sl": 387
+  },
+  {
+   "label": "LEGO Star Wars",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q55216",
+   "sl": 386
+  },
+  {
+   "label": "LEGO Yüzüklerin Efendisi",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 385
+  },
+  {
+   "label": "Middle-earth: Shadow of Mordor",
+   "aliases": [
+    "Shadow of Mordor"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15709637",
+   "sl": 384
+  },
+  {
+   "label": "Middle-earth: Shadow of War",
+   "aliases": [
+    "Shadow of War"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28859887",
+   "sl": 383
+  },
+  {
+   "label": "The Battle for Middle-earth",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "Yüzüklerin Efendisi: Kralın Dönüşü",
+   "aliases": [
+    "Yüzüklerin Efendisi"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q131074",
+   "sl": 381
+  },
+  {
+   "label": "The Lord of the Rings Online",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q623479",
+   "sl": 380
+  },
+  {
+   "label": "The Godfather",
+   "aliases": [
+    "Baba"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1139696",
+   "sl": 379
+  },
+  {
+   "label": "The Godfather II",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1196167",
+   "sl": 378
+  },
+  {
+   "label": "Scarface: The World Is Yours",
+   "aliases": [
+    "Scarface"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1139501",
+   "sl": 377
+  },
+  {
+   "label": "Mad Max",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q14126363",
+   "sl": 376
+  },
+  {
+   "label": "E.T.",
+   "aliases": [
+    "E.T. the Extra-Terrestrial"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q11621",
+   "sl": 375
+  },
+  {
+   "label": "Terminator: Resistance",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q68888832",
+   "sl": 374
+  },
+  {
+   "label": "RoboCop: Rogue City",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q107510346",
+   "sl": 373
+  },
+  {
+   "label": "Ghostbusters",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "The Simpsons: Hit & Run",
+   "aliases": [
+    "Simpsons Hit and Run",
+    "Simpsons",
+    "Simpsonlar",
+    "The Simpsons"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q836690",
+   "sl": 371
+  },
+  {
+   "label": "South Park: The Stick of Truth",
+   "aliases": [
+    "South Park"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q1707918",
+   "sl": 370
+  },
+  {
+   "label": "South Park: The Fractured But Whole",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q21083982",
+   "sl": 369
+  },
+  {
+   "label": "The Walking Dead",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q939588",
+   "sl": 368
+  },
+  {
+   "label": "Game of Thrones",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18150581",
+   "sl": 367
+  },
+  {
+   "label": "Friday the 13th",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q73717559",
+   "sl": 366
+  },
+  {
+   "label": "Predator: Hunting Grounds",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q63666303",
+   "sl": 365
+  },
+  {
+   "label": "Aliens vs. Predator",
+   "aliases": [
+    "Alien vs Predator"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1770108",
+   "sl": 364
+  },
+  {
+   "label": "King Kong",
+   "aliases": [
+    "Peter Jackson's King Kong"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q160215",
+   "sl": 363
+  },
+  {
+   "label": "Avatar: Frontiers of Pandora",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q107208649",
+   "sl": 362
+  },
+  {
+   "label": "James Cameron's Avatar",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q24871",
+   "sl": 361
+  },
+  {
+   "label": "Spider-Man 2",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q190145",
+   "sl": 360
+  },
+  {
+   "label": "Spider-Man",
+   "aliases": [
+    "Örümcek Adam"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q484442",
+   "sl": 359
+  },
+  {
+   "label": "Enter the Matrix",
+   "aliases": [
+    "Matrix"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q736528",
+   "sl": 358
+  },
+  {
+   "label": "The Matrix: Path of Neo",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1203242",
+   "sl": 357
+  },
+  {
+   "label": "Aladdin",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q215518",
+   "sl": 356
+  },
+  {
+   "label": "Aslan Kral",
+   "aliases": [
+    "The Lion King"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q36479",
+   "sl": 355
+  },
+  {
+   "label": "DuckTales",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q933328",
+   "sl": 354
+  },
+  {
+   "label": "Toy Story",
+   "aliases": [
+    "Oyuncak Hikâyesi"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q171048",
+   "sl": 353
+  },
+  {
+   "label": "Arabalar",
+   "aliases": [
+    "Cars"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q182153",
+   "sl": 352
+  },
+  {
+   "label": "Ratatouille",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q170035",
+   "sl": 351
+  },
+  {
+   "label": "Jurassic World Evolution",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q37598390",
+   "sl": 350
+  },
+  {
+   "label": "Jurassic Park",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q167726",
+   "sl": 349
+  },
+  {
+   "label": "Indiana Jones and the Great Circle",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q124312399",
+   "sl": 348
+  },
+  {
+   "label": "Indiana Jones and the Fate of Atlantis",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q74401",
+   "sl": 347
+  },
+  {
+   "label": "Karayip Korsanları: Dünyanın Sonu",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q54274",
+   "sl": 346
+  },
+  {
+   "label": "LEGO Karayip Korsanları",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "m",
+   "sl": 345
+  },
+  {
+   "label": "Narnia Günlükleri",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1211909",
+   "sl": 344
+  },
+  {
+   "label": "Shrek 2",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q485983",
+   "sl": 343
+  },
+  {
+   "label": "Madagascar",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q174555",
+   "sl": 342
+  },
+  {
+   "label": "Ice Age 2",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q190910",
+   "sl": 341
+  },
+  {
+   "label": "Bee Movie",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q275167",
+   "sl": 340
+  },
+  {
+   "label": "Die Hard Trilogy",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q761941",
+   "sl": 338
+  },
+  {
+   "label": "Blade Runner",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q881018",
+   "sl": 337
+  },
+  {
+   "label": "The Warriors",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1974230",
+   "sl": 336
+  },
+  {
+   "label": "Reservoir Dogs",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2032494",
+   "sl": 335
+  },
+  {
+   "label": "The Thing",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "m",
+   "sl": 334
+  },
+  {
+   "label": "X-Men Origins: Wolverine",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q217552",
+   "sl": 333
+  },
+  {
+   "label": "Iron Man",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q192724",
+   "sl": 332
+  },
+  {
+   "label": "Disney Infinity",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q5282456",
+   "sl": 331
+  },
+  {
+   "label": "Kingdom Hearts",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q225912",
+   "sl": 330
+  },
+  {
+   "label": "Top Gun",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q110138",
+   "sl": 329
+  },
+  {
+   "label": "Rambo",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q3929863",
+   "sl": 328
+  },
+  {
+   "label": "Back to the Future: The Game",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q613511",
+   "sl": 327
+  },
+  {
+   "label": "Stranger Things 3",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "m",
+   "sl": 326
+  },
+  {
+   "label": "World War Z",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q56218638",
+   "sl": 324
+  },
+  {
+   "label": "Cobra Kai",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "m",
+   "sl": 323
+  },
+  {
+   "label": "Lost: Via Domus",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1193623",
+   "sl": 322
+  },
+  {
+   "label": "24: The Game",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q217241",
+   "sl": 321
+  },
+  {
+   "label": "CSI",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "m",
+   "sl": 320
+  },
+  {
+   "label": "Prison Break: The Conspiracy",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q2618531",
+   "sl": 319
+  },
+  {
+   "label": "Sünger Bob: Battle for Bikini Bottom",
+   "aliases": [
+    "Battle for Bikini Bottom"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q3288573",
+   "sl": 318
+  },
+  {
+   "label": "Tintin'in Maceraları",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "m",
+   "sl": 317
+  },
+  {
+   "label": "Dune II",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q596631",
+   "sl": 316
+  },
+  {
+   "label": "Tron 2.0",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2713382",
+   "sl": 315
+  },
+  {
+   "label": "The Goonies",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q3521086",
+   "sl": 314
+  },
+  {
+   "label": "Batman Begins",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2891561",
+   "sl": 313
+  },
+  {
+   "label": "Squid Game: Unleashed",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "m",
+   "sl": 312
+  },
+  {
+   "label": "John Wick Hex",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q63873533",
+   "sl": 311
+  },
+  {
+   "label": "Evil Dead: The Game",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q104172911",
+   "sl": 310
+  },
+  {
+   "label": "The Texas Chain Saw Massacre",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q110027796",
+   "sl": 309
+  }
+ ]
+}

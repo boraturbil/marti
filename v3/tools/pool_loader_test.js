@@ -93,8 +93,8 @@ function runAll() {
       var html = fs.readFileSync(path.join(V3, 'index.html'), 'utf8');
       assert.ok(!/src="data\/pool\//.test(html), 'index.html icinde data/pool/* olmamali');
       assert.ok(!/src="data\/invalid_/.test(html), 'index.html icinde data/invalid_* olmamali');
-      assert.ok(/src="pool_registry\.js"/.test(html), 'pool_registry.js olmali');
-      assert.ok(/src="pool_loader\.js"/.test(html), 'pool_loader.js olmali');
+      assert.ok(/src="pool_registry\.js(\?[^"]*)?"/.test(html), 'pool_registry.js olmali');
+      assert.ok(/src="pool_loader\.js(\?[^"]*)?"/.test(html), 'pool_loader.js olmali');
     });
   });
 

@@ -1,0 +1,478 @@
+{
+ "pool": "ofis_malzemesi",
+ "mode": "a",
+ "yearKind": "icat-yaklasik",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Ataş",
+   "aliases": [
+    "Ataç"
+   ],
+   "year": 1899,
+   "approx": false,
+   "src": "m",
+   "sl": 399
+  },
+  {
+   "label": "Post-it",
+   "aliases": [
+    "Yapışkan Not"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "m",
+   "sl": 398
+  },
+  {
+   "label": "Zımba",
+   "aliases": [],
+   "year": 1877,
+   "approx": false,
+   "src": "m",
+   "sl": 397
+  },
+  {
+   "label": "Kaşe",
+   "aliases": [
+    "Mühür",
+    "Damga"
+   ],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Delgeç",
+   "aliases": [],
+   "year": 1886,
+   "approx": false,
+   "src": "m",
+   "sl": 395
+  },
+  {
+   "label": "Kurşun Kalem",
+   "aliases": [
+    "Kalem"
+   ],
+   "year": 1564,
+   "approx": true,
+   "src": "m",
+   "sl": 394
+  },
+  {
+   "label": "Tükenmez Kalem",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "m",
+   "sl": 393
+  },
+  {
+   "label": "Dolma Kalem",
+   "aliases": [],
+   "year": 1827,
+   "approx": false,
+   "src": "m",
+   "sl": 392
+  },
+  {
+   "label": "Keçeli Kalem",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "m",
+   "sl": 391
+  },
+  {
+   "label": "Fosforlu Kalem",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 390
+  },
+  {
+   "label": "Silgi",
+   "aliases": [],
+   "year": 1770,
+   "approx": false,
+   "src": "m",
+   "sl": 388
+  },
+  {
+   "label": "Kalemtıraş",
+   "aliases": [],
+   "year": 1828,
+   "approx": false,
+   "src": "m",
+   "sl": 387
+  },
+  {
+   "label": "Daksil",
+   "aliases": [
+    "Tipp-Ex",
+    "Düzeltici"
+   ],
+   "year": 1956,
+   "approx": false,
+   "src": "m",
+   "sl": 386
+  },
+  {
+   "label": "Bant",
+   "aliases": [
+    "Selobant",
+    "Seloteyp"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "m",
+   "sl": 385
+  },
+  {
+   "label": "Pritt",
+   "aliases": [
+    "Yapıştırıcı Stick"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q937966",
+   "sl": 383
+  },
+  {
+   "label": "Japon Yapıştırıcısı",
+   "aliases": [
+    "Süper Yapıştırıcı"
+   ],
+   "year": 1951,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "UHU",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "Q2467152",
+   "sl": 381
+  },
+  {
+   "label": "Fotokopi Makinesi",
+   "aliases": [
+    "Fotokopi"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "m",
+   "sl": 380
+  },
+  {
+   "label": "Yazıcı",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "m",
+   "sl": 379
+  },
+  {
+   "label": "Faks",
+   "aliases": [
+    "Faks Makinesi"
+   ],
+   "year": 1843,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Hesap Makinesi",
+   "aliases": [],
+   "year": 1642,
+   "approx": true,
+   "src": "m",
+   "sl": 377
+  },
+  {
+   "label": "Cep Hesap Makinesi",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "m",
+   "sl": 376
+  },
+  {
+   "label": "Daktilo",
+   "aliases": [],
+   "year": 1868,
+   "approx": false,
+   "src": "m",
+   "sl": 375
+  },
+  {
+   "label": "Bilgisayar",
+   "aliases": [],
+   "year": 1945,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "Klasör",
+   "aliases": [
+    "Dosya"
+   ],
+   "year": 1886,
+   "approx": false,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "Karbon Kâğıdı",
+   "aliases": [],
+   "year": 1806,
+   "approx": false,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "Kâğıt",
+   "aliases": [],
+   "year": 105,
+   "approx": true,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "Zarf",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "Pul",
+   "aliases": [],
+   "year": 1840,
+   "approx": false,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "Cetvel",
+   "aliases": [],
+   "year": -2650,
+   "approx": true,
+   "src": "m",
+   "sl": 368
+  },
+  {
+   "label": "Makas",
+   "aliases": [],
+   "year": -1500,
+   "approx": true,
+   "src": "m",
+   "sl": 367
+  },
+  {
+   "label": "Raptiye",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Lazer Yazıcı",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Projeksiyon",
+   "aliases": [
+    "Projektör"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "Beyaz Tahta",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 363
+  },
+  {
+   "label": "Kara Tahta",
+   "aliases": [],
+   "year": 1801,
+   "approx": false,
+   "src": "m",
+   "sl": 362
+  },
+  {
+   "label": "Flash Bellek",
+   "aliases": [
+    "USB Bellek"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "Disket",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "m",
+   "sl": 360
+  },
+  {
+   "label": "Mouse",
+   "aliases": [
+    "Fare"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q461311",
+   "sl": 359
+  },
+  {
+   "label": "Klavye",
+   "aliases": [],
+   "year": 1868,
+   "approx": false,
+   "src": "m",
+   "sl": 358
+  },
+  {
+   "label": "Maket Bıçağı",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "m",
+   "sl": 357
+  },
+  {
+   "label": "Kâğıt Kıyma Makinesi",
+   "aliases": [
+    "Evrak İmha Makinesi"
+   ],
+   "year": 1935,
+   "approx": false,
+   "src": "m",
+   "sl": 356
+  },
+  {
+   "label": "Koli Bandı",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 355
+  },
+  {
+   "label": "Çengelli İğne",
+   "aliases": [],
+   "year": 1849,
+   "approx": false,
+   "src": "m",
+   "sl": 354
+  },
+  {
+   "label": "Mürekkep",
+   "aliases": [],
+   "year": -2500,
+   "approx": true,
+   "src": "m",
+   "sl": 353
+  },
+  {
+   "label": "Defter",
+   "aliases": [],
+   "year": 1888,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "PowerPoint",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "m",
+   "sl": 349
+  },
+  {
+   "label": "Excel",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q11272",
+   "sl": 348
+  },
+  {
+   "label": "Lastik",
+   "aliases": [
+    "Paket Lastiği"
+   ],
+   "year": 1845,
+   "approx": false,
+   "src": "m",
+   "sl": 347
+  },
+  {
+   "label": "Büyüteç",
+   "aliases": [],
+   "year": 1250,
+   "approx": true,
+   "src": "m",
+   "sl": 346
+  },
+  {
+   "label": "Uçlu Kalem",
+   "aliases": [
+    "Versatil Kalem"
+   ],
+   "year": 1822,
+   "approx": false,
+   "src": "m",
+   "sl": 345
+  },
+  {
+   "label": "Pastel Boya",
+   "aliases": [],
+   "year": 1903,
+   "approx": false,
+   "src": "m",
+   "sl": 344
+  },
+  {
+   "label": "Barkod",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "m",
+   "sl": 343
+  },
+  {
+   "label": "Telefon",
+   "aliases": [],
+   "year": 1876,
+   "approx": false,
+   "src": "Q11035",
+   "sl": 342
+  }
+ ]
+}

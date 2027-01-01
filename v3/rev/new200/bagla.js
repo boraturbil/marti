@@ -1,0 +1,17 @@
+// Yeni soruları bağlar, çok zor olanları çıkarır. İki kez çalıştırmak zararsız.
+const fs=require('fs');const rd=f=>fs.readFileSync(f,'utf8'),wr=(f,s)=>fs.writeFileSync(f,s);
+const Y=[['alisveris_sitesi','teknoloji','ALIŞVERİŞ veya İLAN SİTESİ','carsi_bulvari'],['mesajlasma','teknoloji','MESAJLAŞMA veya GÖRÜŞME UYGULAMASI','uygulama'],['yemek_uygulamasi','teknoloji','YEMEK veya MARKET SİPARİŞİ UYGULAMASI','fast_food'],['kahve_zinciri','marka','KAHVECİ veya KAHVE MARKASI','kahve_cesidi'],['otel_zinciri','marka','OTEL ZİNCİRİ','singapur_marina'],['polisiye_dizi','kultur','POLİSİYE veya SUÇ DİZİSİ','dizi_seti'],['komedi_dizisi','kultur','KOMEDİ DİZİSİ','yabanci_dizi'],['animasyon_filmi','kultur','ANİMASYON FİLMİ','disney_filmi'],['korku_filmi','kultur','KORKU veya GERİLİM FİLMİ','col_gecesi'],['biyografi_filmi','kultur','GERÇEK BİR HAYATI ANLATAN FİLM','hollywood_1950'],['tv_yarismasi','kultur','TELEVİZYON YARIŞMASI','tr_tv_kanali'],['cocuk_kitabi','kultur','ÇOCUK veya GENÇLİK KİTABI','masal'],['oto_modeli','marka','OTOMOBİL MODELİ','otomobil_kenti'],['yabanci_grup','kultur','YABANCI MÜZİK GRUBU','acik_konser'],['nisanci_oyunu','teknoloji','NİŞANCI veya SAVAŞ OYUNU','oyun_karakteri'],['strateji_oyunu','teknoloji','STRATEJİ OYUNU','oyun_dunyasi'],['spor_oyunu','teknoloji','SPOR veya YARIŞ OYUNU','arcade_sokagi'],['spor_turnuvasi','spor','SPOR LİGİ veya TURNUVASI','derbi_stadyum'],['devlet','toplum','TARİHTE KALMIŞ DEVLET veya İMPARATORLUK','roma']];
+const SIL=['abd_eyaleti','abd_baskani','kanada_eyalet','alman_eyaleti','italya_bolgesi','firavun','satranc_sampiyon','nobel_edebiyat','takimyildiz'];
+const yk={};let pj=JSON.parse(rd('tools/harvest/pools.json'));pj.pools=pj.pools.filter(p=>!SIL.includes(p.id));let no=Math.max(...pj.pools.map(p=>p.no));
+for(const [id] of Y){yk[id]=JSON.parse(rd('tools/harvest/out/raw_'+id+'.json')).yearKind;if(!pj.pools.find(p=>p.id===id))pj.pools.push({no:++no,id,mode:'a',worker:'K',yearKind:yk[id]})}
+wr('tools/harvest/pools.json',JSON.stringify(pj,null,2)+'\n');
+for(const f of['q_demo','q_demo2','q_new100']){let s=rd('data/'+f+'.js').split('\n');s=s.filter(l=>!SIL.some(x=>new RegExp('"pool":\\s*"'+x+'"').test(l)));
+ if(f==='q_new100'){s=s.filter(l=>!Y.some(y=>l.includes('"id":"'+y[0]+'_01"')));const i=s.findIndex(l=>l.startsWith("})(typeof window"));s.splice(i-1,0,...Y.map(([id,cat,sub,sc])=>'  r.PUSULLA_QUESTIONS.push('+JSON.stringify({id:id+'_01',cat,subject:sub,text:'Bir tane '+sub+' söyle.',pool:id,scene:sc,closed:false,yearKind:yk[id],invalid:[]})+');'))}wr('data/'+f+'.js',s.join('\n'))}
+let m=rd('data/_meta.js');for(const x of SIL)m=m.replace(new RegExp("'"+x+"', |, '"+x+"'(?=[,\\]])"),'');
+for(const [id,cat] of Y)if(!m.includes("'"+id+"'"))m=m.replace(new RegExp("('"+cat+"':\\s*\\{[^\\n]*?pools: \\[[^\\]]*)\\]"),"$1, '"+id+"']");
+if(!m.includes('ilk-duzenleme'))m=m.replace("    'icat-yaklasik'","    'ilk-duzenleme':    { label: 'İlk düzenlenme',     approxNote: 'Yaklaşık ilk düzenlenme yılı' },\n    'icat-yaklasik'");
+m=m.replace(' Paylar yapay zekâ tahminidir.','');wr('data/_meta.js',m);
+let c=rd('config.js');for(const x of SIL)c=c.replace(new RegExp("\\n\\s*"+x+"_01: \\[[^\\]]*\\],?"),'');
+for(const [id] of Y)if(!c.includes(id+'_01:'))c=c.replace(/(stadyum_01: \[[^\]]*\]),?/,"$1,\n      "+id+"_01: ['eski', 'yeni']");wr('config.js',c);
+let h=rd('ui/charts.js');if(!h.includes('ilk-duzenleme'))h=h.replace("'icat-yaklasik':","'ilk-duzenleme': 'ilk düzenlenme', 'icat-yaklasik':");wr('ui/charts.js',h);
+console.log('bağlandı',Y.length,'çıkan',SIL.length);

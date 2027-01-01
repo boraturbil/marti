@@ -485,7 +485,10 @@
       // yaygın: daha yeni yıl; nadir: daha düşük sl
       out.sec = shape.pop === 'yaygin' ? (yOk ? yv : -Infinity) : -(typeof row.sl === 'number' ? row.sl : 0);
     } else {
-      out.S = gT;
+      // Yalnız zaman modunda skor 0'a kırpılmaz: tek bir uç yıl (ör. MÖ 776) diğer bütün cevapları 0'a yığıp
+      // sırayı yıl yerine ünlülüğe (sl) bırakıyordu (2027-01-01: Kırkpınar 1346 < Wimbledon 1877).
+      var tgt = shape.time === 'eski' ? ts.ymin : ts.ymax;
+      out.S = 1 - Math.abs(tgt - yv) / ts.tau;
       out.sec = e ? e.share : -1; // yüksek ölçülmüş pay önce, sonra sl
     }
     out.gPop = gPop;

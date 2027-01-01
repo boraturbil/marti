@@ -54,11 +54,20 @@ function store(name) {
 
 function chunk(a, n) { const o = []; for (let i = 0; i < a.length; i += n) o.push(a.slice(i, i + n)); return o; }
 
-/* Turkish edition source pools. */
+/* Turkish edition source, pinned: the Turkish edition later dropped or changed pools that the English data was reviewed against. */
+const TR_COMMIT = 'dbe0f50';
+const TR = path.join(CACHE, 'tr-' + TR_COMMIT);
+if (!fs.existsSync(path.join(TR, 'ok'))) {
+  const { execFileSync } = require('child_process'); const git = (...a) => execFileSync('git', a, { cwd: V3, maxBuffer: 1 << 28 });
+  fs.mkdirSync(path.join(TR, 'pool'), { recursive: true });
+  const names = git('ls-tree', '--full-tree', '--name-only', TR_COMMIT, 'v3/data/pool/').toString().trim().split('\n').map((n) => 'pool/' + path.posix.basename(n)).concat(['q_demo.js', 'q_demo2.js', 'q_new100.js']);
+  for (const n of names) fs.writeFileSync(path.join(TR, n), git('show', TR_COMMIT + ':v3/data/' + n));
+  fs.writeFileSync(path.join(TR, 'ok'), '');
+}
 function loadTrPool(id) {
   globalThis.PUSULLA_POOLS = globalThis.PUSULLA_POOLS || {};
-  delete require.cache[require.resolve(path.join(V3, 'data', 'pool', id + '.js'))];
-  require(path.join(V3, 'data', 'pool', id + '.js'));
+  delete require.cache[require.resolve(path.join(TR, 'pool', id + '.js'))];
+  require(path.join(TR, 'pool', id + '.js'));
   const p = globalThis.PUSULLA_POOLS[id];
   delete globalThis.PUSULLA_POOLS[id];
   return p;
@@ -77,4 +86,4 @@ function extras() {
 }
 const isQ = (s) => /^Q\d+$/.test(s || '');
 
-module.exports = { V3, CACHE, UA, sleep, getJson, cachedJson, store, chunk, loadTrPool, rowsOf, isQ, extras };
+module.exports = { V3, TR, CACHE, UA, sleep, getJson, cachedJson, store, chunk, loadTrPool, rowsOf, isQ, extras };

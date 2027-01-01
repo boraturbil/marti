@@ -1,13 +1,15 @@
 # Pusulla: yayına alma adımları
 
 Sürüm, ad, site ve iletişim tek yerde: `yayin/ayar.json`. Her yeni yüklemede `yapi` bir artmalı.
-Uygulama kimliği `com.pusulla.app`: ilk yüklemeden sonra DEĞİŞTİRİLEMEZ.
+Uygulama kimliği `com.pusulla`: ilk yüklemeden sonra DEĞİŞTİRİLEMEZ.
 
 ## 0. Önce (sahibinin yapması gerekenler)
 1. Alan adı `pusulla.com` (alındı, `ayar.json` içinde yazılı). DNS: `@` için tek A kaydı sunucunun IP adresine, `www` için CNAME `@`; eski park kayıtları ve yönlendirme silinir, ad sunucuları değişmez.
 2. Destek e-postası aç, `ayar.json` içinde `iletisim` alanına yaz. İki alan da paketi değiştirir; ardından yeniden derle.
 3. `HAK_KONTROLU.md` maddelerini gözden geçir.
 4. Yükleme anahtarı klasörünü (`%USERPROFILE%\pusulla-anahtar`) güvenli bir yere yedekle. Parola aynı klasörde. Depoya KOYMA.
+
+5. Sıralama sunucusu kuruldu ve açık (1 Ocak 2027); `BEYANLAR.md` içindeki cevaplar buna göre.
 
 ## 1. Tarayıcı
 - Hazır klasör: `yayin/dist/web` (`node yayin/paketle.mjs` üretir). Herhangi bir statik barındırmaya olduğu gibi konur.
@@ -25,7 +27,7 @@ Uygulama kimliği `com.pusulla.app`: ilk yüklemeden sonra DEĞİŞTİRİLEMEZ.
 
 ## 3. App Store
 1. Apple Developer Program üyeliği (yıllık ücretli).
-2. App Store Connect: yeni uygulama, paket kimliği `com.pusulla.app`, dil Türkçe. Metinler `metin/app-store.md`, görseller `gorsel/app-store`.
+2. App Store Connect: yeni uygulama, paket kimliği `com.pusulla`, dil Türkçe. Metinler `metin/app-store.md`, görseller `gorsel/app-store`.
 3. Users and Access > Integrations içinden Admin yetkili API anahtarı oluştur. Depo sırları (depo sahibi ekler): `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_KEY_P8`, `APPLE_TEAM_ID`.
 4. Dal `main`'e alındıktan sonra Actions > iOS > Run workflow > "yukle" işaretli. Derleme numarası kendiliğinden artar. Mac gerekmez.
 5. TestFlight'ta gerçek iPhone'da dene (ses düzeyi, klavye, paylaşım), sonra incelemeye gönder.
@@ -33,4 +35,4 @@ Uygulama kimliği `com.pusulla.app`: ilk yüklemeden sonra DEĞİŞTİRİLEMEZ.
 
 ## Denetim komutları
 - `node yayin/dene.mjs app 360x640` ve `node yayin/dene.mjs web 1366x768`: paketi tarayıcı motorunda baştan sona oynatır, hata/taşma/dış istek yazar.
-- `node magaza/gorsel.mjs [telefon|tablet|iphone|ipad|afis]`: mağaza görsellerini yeniden üretir.
+- `node magaza/gorsel.mjs [telefon|tablet|iphone|ipad|afis]`: mağaza görsellerini yeniden üretir. Günün sorularını gösterir; ikinci soruda marka ya da film karakteri varsa başına `ATLA=1` yaz.

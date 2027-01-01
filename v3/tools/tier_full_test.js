@@ -30,6 +30,11 @@ qs.forEach(function (q) {
     // sabit puan kuralı: satır puanı her zaman katmanının puanı (100/70/50/30/10), yüzdelik yok
     var offPts = r.results.filter(function (x) { var t = P.config.TIER_MAP[x.tierId]; return !t || x.points !== t.points; });
     if (offPts.length) bad.push(q.id + ' ' + m + ' katman dışı puan: ' + offPts[0].tierId + ' ' + offPts[0].points);
+    // zaman modunda daha uygun yıl asla daha düşük puan alamaz (uç yıl sırayı ünlülüğe bırakmasın)
+    if (m === 'eski' || m === 'yeni') {
+      var byY = r.results.filter(function (x) { return !x.obscure && x.year !== null; }).sort(function (a, b) { return m === 'eski' ? a.year - b.year : b.year - a.year; });
+      for (var yi = 1; yi < byY.length; yi++) if (byY[yi].year !== byY[yi - 1].year && byY[yi].points > byY[yi - 1].points) { bad.push(q.id + ' ' + m + ' ters sıra: ' + byY[yi - 1].row.label + ' < ' + byY[yi].row.label); break; }
+    }
   });
   // Ek kesin kural: uygun olmayan modlarda bile belirsiz satır ASLA TAM olamaz
   MODES.forEach(function (m) {

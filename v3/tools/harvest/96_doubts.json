@@ -1,63 +1,233 @@
 {
  "manual": {},
  "auto": {
-  "ulke_01": [
+  "tr_sairi_01": [
    {
-    "answer": "Türkiye",
-    "reason": "tr: dominance cap, 9.2x the runner-up, capped at 3x"
+    "answer": "II. Mehmed",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Bülent Ecevit",
+    "reason": "share_drop.json: topic is not this answer, unranked"
    }
   ],
-  "baskent_01": [
+  "yonetmen_01": [
    {
-    "answer": "Ottawa",
-    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+    "answer": "Andy Warhol",
+    "reason": "share_drop.json: topic is not this answer, unranked"
    },
    {
-    "answer": "Canberra",
-    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+    "answer": "Jackie Chan",
+    "reason": "share_drop.json: topic is not this answer, unranked"
    },
    {
-    "answer": "Yeni Delhi",
-    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+    "answer": "George Clooney",
+    "reason": "share_drop.json: topic is not this answer, unranked"
    },
    {
-    "answer": "Ankara",
-    "reason": "tr: dominance cap, 31.6x the runner-up, capped at 3x"
+    "answer": "Sylvester Stallone",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Mel Gibson",
+    "reason": "share_drop.json: topic is not this answer, unranked"
    }
   ],
-  "kahvaltilik_01": [
+  "makarna_01": [
    {
-    "answer": "yeşil zeytin",
-    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+    "answer": "Soba",
+    "reason": "share_drop.json: topic is not this answer, unranked"
    },
    {
-    "answer": "bal-kaymak",
-    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+    "answer": "Orecchiette",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   }
+  ],
+  "meze_01": [
+   {
+    "answer": "Atom",
+    "reason": "share_drop.json: topic is not this answer, unranked"
    },
    {
-    "answer": "tereyağı",
-    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+    "answer": "Yoğurtlu semizotu",
+    "reason": "share_drop.json: topic is not this answer, unranked"
    },
    {
-    "answer": "tahin-pekmez",
-    "reason": "tr: entity \"Tahini & Molasses [Food]\" may be a different sense, check"
+    "answer": "Levrek marin",
+    "reason": "share_drop.json: topic is not this answer, unranked"
    },
    {
-    "answer": "salatalık",
-    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+    "answer": "Hamsi marin",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   }
+  ],
+  "sos_01": [
+   {
+    "answer": "Karamel sosu",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Tahin sos",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Trüf sosu",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   }
+  ],
+  "kuruyemis_01": [
+   {
+    "answer": "Karpuz çekirdeği",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Kuru ananas",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Kuru mango",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Kuru yaban mersini",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Kavun çekirdeği",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Hindistan cevizi cipsi",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   }
+  ],
+  "col_01": [
+   {
+    "answer": "Antarktika",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Libya Çölü",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Kevir Çölü",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Patagonya Çölü",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
    }
   ],
   "tatli_01": [
    {
-    "answer": "Bupyeon",
-    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+    "answer": "Tatlı",
+    "reason": "share_drop.json: topic is not this answer, unranked"
    },
    {
-    "answer": "Tatlı",
-    "reason": "tr: label equals the category word, its interest is the whole category; unranked"
+    "answer": "Çerez",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Kompot",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Bupyeon",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   }
+  ],
+  "meyve_01": [
+   {
+    "answer": "Vişne",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Hurma",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   }
+  ],
+  "sebze_01": [
+   {
+    "answer": "Biber",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Patlıcan",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Kabak",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Roka",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Yeşil fasulye",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Mantar",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   }
+  ],
+  "hayvan_01": [
+   {
+    "answer": "Kelebek",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Deve",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "At",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   }
+  ],
+  "turk_markasi_01": [
+   {
+    "answer": "Paşabahçe",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "ASELSAN",
+    "reason": "tr: entity \"Aselsan [Arms manufacturers company]\" may be a different sense, check"
+   },
+   {
+    "answer": "TUSAŞ",
+    "reason": "tr: entity \"Turkish Aerospace Industries [Aerospace and defense company]\" may be a different sense, check"
+   }
+  ],
+  "bakliyat_01": [
+   {
+    "answer": "Şeker fasulye",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Yeşil mercimek",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Meksika fasulyesi",
+    "reason": "share_drop.json: topic is not this answer, unranked"
    }
   ],
   "meslek_01": [
+   {
+    "answer": "oyuncu",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "pilot",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "itfaiye",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
    {
     "answer": "pratisyen hekimlik",
     "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
@@ -87,6 +257,170 @@
     "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
    }
   ],
+  "film_01": [
+   {
+    "answer": "Terminatör",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Joker",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Terminatör",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Joker",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   }
+  ],
+  "pixar_01": [
+   {
+    "answer": "Soul",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Ters Yüz 2",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "İnanılmaz Aile 2",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Kırmızı",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Sevimli Canavarlar",
+    "reason": "global: entity \"Monsters, Inc. [2001 film]\" may be a different sense, check"
+   }
+  ],
+  "turk_filmi_01": [
+   {
+    "answer": "Yol",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   }
+  ],
+  "video_oyunu_01": [
+   {
+    "answer": "Grand Theft Auto V",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "The Sims",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Assassin's Creed",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "God of War",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Grand Theft Auto V",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "The Sims",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Assassin's Creed",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "God of War",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   }
+  ],
+  "sarki_01": [
+   {
+    "answer": "Gülümse",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Dağlar Dağlar",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Happy",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "Dağlar Dağlar",
+    "reason": "tr: entity \"Ses Verin Sesime Dağlar [Song by Sabahat Akkiraz]\" may be a different sense, check"
+   },
+   {
+    "answer": "Bangaranga",
+    "reason": "tr: dominance cap, 3.1x the runner-up, capped at 3x"
+   }
+  ],
+  "kahvaltilik_01": [
+   {
+    "answer": "peynir",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "beyaz peynir",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "siyah zeytin",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "domates",
+    "reason": "share_drop.json: topic is not this answer, unranked"
+   },
+   {
+    "answer": "yeşil zeytin",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "bal-kaymak",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "tereyağı",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   },
+   {
+    "answer": "tahin-pekmez",
+    "reason": "tr: entity \"Tahini & Molasses [Food]\" may be a different sense, check"
+   },
+   {
+    "answer": "salatalık",
+    "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
+   }
+  ],
+  "ulke_01": [
+   {
+    "answer": "Türkiye",
+    "reason": "tr: dominance cap, 9.2x the runner-up, capped at 3x"
+   }
+  ],
+  "baskent_01": [
+   {
+    "answer": "Ottawa",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Canberra",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Yeni Delhi",
+    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
+   },
+   {
+    "answer": "Ankara",
+    "reason": "tr: dominance cap, 31.6x the runner-up, capped at 3x"
+   }
+  ],
   "spor_dali_01": [
    {
     "answer": "atletizm",
@@ -107,16 +441,6 @@
    {
     "answer": "bisiklet sporu",
     "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
-   }
-  ],
-  "turk_markasi_01": [
-   {
-    "answer": "ASELSAN",
-    "reason": "tr: entity \"Aselsan [Arms manufacturers company]\" may be a different sense, check"
-   },
-   {
-    "answer": "TUSAŞ",
-    "reason": "tr: entity \"Turkish Aerospace Industries [Aerospace and defense company]\" may be a different sense, check"
    }
   ],
   "havayolu_01": [
@@ -175,16 +499,6 @@
     "reason": "tr: entity \"What is Fatmagül's Fault? [Turkish television series]\" may be a different sense, check"
    }
   ],
-  "sarki_01": [
-   {
-    "answer": "Dağlar Dağlar",
-    "reason": "tr: entity \"Ses Verin Sesime Dağlar [Song by Sabahat Akkiraz]\" may be a different sense, check"
-   },
-   {
-    "answer": "Gülümse",
-    "reason": "tr: dominance cap, 28.9x the runner-up, capped at 3x"
-   }
-  ],
   "super_lig_01": [
    {
     "answer": "Galatasaray",
@@ -193,12 +507,6 @@
    {
     "answer": "Fenerbahçe",
     "reason": "tr: no topic entity of the pool type, unranked (raw term not used)"
-   }
-  ],
-  "pixar_01": [
-   {
-    "answer": "Sevimli Canavarlar",
-    "reason": "global: entity \"Monsters, Inc. [2001 film]\" may be a different sense, check"
    }
   ],
   "element_01": [
@@ -353,12 +661,6 @@
     "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
    }
   ],
-  "makarna_01": [
-   {
-    "answer": "Orecchiette",
-    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
-   }
-  ],
   "kahve_cesidi_01": [
    {
     "answer": "Frappuccino",
@@ -394,20 +696,6 @@
    },
    {
     "answer": "Salsa",
-    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
-   }
-  ],
-  "col_01": [
-   {
-    "answer": "Libya Çölü",
-    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
-   },
-   {
-    "answer": "Kevir Çölü",
-    "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
-   },
-   {
-    "answer": "Patagonya Çölü",
     "reason": "tr: no measurable TR signal; worldwide value capped below the weakest TR answer"
    }
   ],

@@ -174,7 +174,7 @@
     if (!openName) returnTo = doc.activeElement;
     openName = name;
     win.setAttribute('data-name', name);
-    if (name === 'help') help(); else if (name === 'about') about(); else reports();
+    if (ui.parts.overlay.pages[name]) ui.parts.overlay.pages[name](frame, close); else if (name === 'help') help(); else if (name === 'about') about(); else reports();
     back.hidden = false;
     var first = win.querySelector('.ov-acts .btn-primary:not([disabled])') || win.querySelector('.btn');
     if (first) { try { first.focus({ preventScroll: true }); } catch (e) { first.focus(); } }
@@ -200,6 +200,7 @@
       root.appendChild(back);
     },
     open: open, close: close, onKey: onKey,
+    pages: {}, // ek pencereler (ör. leader.js): pages.ad = function (frame, close)
     isOpen: function () { return !!openName; },
     events: {
       'app:ready': function (d) { asOf = d && d.asOf; },

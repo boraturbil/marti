@@ -1,6 +1,6 @@
 /* PUSULLA PUSULA SPIN — menü pusulasını çevirme (DOM katmanı).
  * Saf mantık: ui/spin_core.js. Kadran SABİT; yalnız iğne döner. Üç giriş:
- *  1) basılı sürükleme (eski), 2) imleç turu (basılı tuş yok, daire): 3 tam tur -> iğnenin gösterdiği mod başlar,
+ *  1) basılı sürükleme (eski), 2) imleç turu (basılı tuş yok, daire): 3 tam tur -> iğnenin gösterdiği mod seçilir (bilgisi açılır),
  *  3) OYNA ortası: iğne bir tur döner, YAYGIN'a yerleşir, sonra oyun başlar. */
 (function (global) {
   'use strict';
@@ -17,7 +17,7 @@
   var settleFrom = 0, settleTo = 0, settleT0 = 0;
   var hoverIdleT = 0, launchT = 0, pendingId = null, hvShown = 0, hvTarget = 0, hvFrom = null, hvV = 0, hvIdleSpin = 0, hvProgAt = 0;
   var oynaBusy = false, oynaT = 0, oynaGo = null, oynaFrom = 0, oynaTo = 0, oynaT0 = 0, lastSegO = 0;
-  var activeFn = null, launchFn = null;
+  var activeFn = null, landFn = null;
   var lastText = {};
   var bound = false;
 
@@ -256,7 +256,7 @@
     if (reduced()) { rose.spinSet(Math.round(core.spin / 360) * 360); finishSettle(); return; }
     startSettle();
   }
-  // 3. tam tur: kutlama, 350 ms sonra iğnenin gösterdiği mod başlar
+  // 3. tam tur: kutlama, 350 ms sonra iğnenin gösterdiği mod seçilir
   function onHoverLaunch() {
     mode = 'launch';
     global.clearTimeout(hoverIdleT); hoverIdleT = 0;
@@ -274,7 +274,11 @@
     if (!id) { startSettle(); return; } // geçerli mod yok: yalnız sayaç kalır
     mode = 'idle';
     rose.commitSpin(id);
-    if (launchFn) launchFn(id);
+    if (raf) { global.cancelAnimationFrame(raf); raf = 0; }
+    lastFrame = 0;
+    global.clearTimeout(sessionT);
+    endSession();
+    if (landFn) landFn(id);
   }
 
   /* ---------- OYNA ortası: çark dönüşü, sonra YAYGIN ve oyun ---------- */
@@ -421,14 +425,14 @@
   }
 
   ui.parts.spin = {
-    // opts: {active: fn() -> menü ekranı açık mı, launch: fn(id) -> modu seç ve başlat (menu.js)}
+    // opts: {active: fn() -> menü ekranı açık mı, land: fn(id) -> iğnenin durduğu modun bilgisini göster (menu.js)}
     attach: function (r, sec, opts) {
       if (!r || !r.spinBegin || !r.el || !sec || bound) return;
       bound = true;
       rose = r;
       wrap = r.el;
       activeFn = opts && opts.active || null;
-      launchFn = opts && opts.launch || null;
+      landFn = opts && opts.land || null;
       core = P.spinCore.createCore({ best: loadBest() });
       buildHud(sec);
       wrap.addEventListener('pointerdown', onDown);

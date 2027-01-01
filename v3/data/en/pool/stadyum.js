@@ -141,7 +141,7 @@
 ["Levi's Stadium",["49ers Stadium","Santa Clara Stadium","San Francisco 49ers Stadium","San Francisco Bay Area Stadium"],2014,"Q7419343",43,0],
 ["Carrow Road",[],1935,"Q123017",42,0],
 ["Volkswagen Arena",[],2002,"Q155603",42,0],
-["San Mamés Stadium",["Estadio San Mamés","San Mamés Barria","Athletic Stadium"],1913,"Q182864",42,1],
+["San Mamés Stadium",["Estadio San Mamés","San Mamés Barria","Athletic Stadium"],2013,"Q182864",42,1],
 ["Lilleküla Stadium",["A. Le Coq Arena","Le Coq Arena","Lilleküla Staadion","Lillekuela Stadium","Lillekuela Staadion","Lilleküla Arena"],2001,"Q278923",42,0],
 ["Estadio de La Cartuja",["Estadio La Cartuja"],1999,"Q368737",42,0],
 ["American Express Stadium",["Brighton Community Stadium","Amex Stadium","Falmer Stadium","American Express Community Stadium"],2011,"Q619409",42,0],

@@ -717,7 +717,7 @@
 ["Venezolana",["RAVSA"],2001,"Q1531524",10,20],
 ["GoJet Airlines",["GoJet Airlines LLC"],2004,"Q1533365",10,20],
 ["V Air",[],2014,"Q15642610",10,20],
-["Eastern Airlines",["Eastern Airlines, LLC","Dynamic Airways","Dynamic International Airways"],2010,"Q17109272",10,20],
+["Eastern Airlines",["Eastern Airlines, LLC","Dynamic Airways","Dynamic International Airways"],2018,"Q17109272",10,20],
 ["Kenn Borek Air",[],1970,"Q1738781",10,20],
 ["Copenhagen AirTaxi",[],1961,"Q1777879",10,20],
 ["Air Cargo Global",[],2013,"Q18010500",10,20],

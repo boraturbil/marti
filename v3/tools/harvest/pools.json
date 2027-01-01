@@ -735,34 +735,6 @@
       "worker": "W2"
     },
     {
-      "no": 92,
-      "id": "abd_eyaleti",
-      "mode": "k",
-      "worker": "W3",
-      "expect": 50
-    },
-    {
-      "no": 93,
-      "id": "alman_eyaleti",
-      "mode": "k",
-      "worker": "W3",
-      "expect": 16
-    },
-    {
-      "no": 94,
-      "id": "italya_bolgesi",
-      "mode": "k",
-      "worker": "W3",
-      "expect": 20
-    },
-    {
-      "no": 95,
-      "id": "kanada_eyalet",
-      "mode": "k",
-      "worker": "W3",
-      "expect": 13
-    },
-    {
       "no": 96,
       "id": "col",
       "mode": "a",
@@ -933,13 +905,6 @@
       "worker": "W3"
     },
     {
-      "no": 123,
-      "id": "abd_baskani",
-      "mode": "k",
-      "worker": "W4",
-      "expect": 45
-    },
-    {
       "no": 124,
       "id": "filozof",
       "mode": "a",
@@ -970,21 +935,8 @@
       "worker": "W4"
     },
     {
-      "no": 129,
-      "id": "nobel_edebiyat",
-      "mode": "k",
-      "worker": "W4",
-      "expect": 123
-    },
-    {
       "no": 130,
       "id": "dunya_yazari",
-      "mode": "a",
-      "worker": "W4"
-    },
-    {
-      "no": 131,
-      "id": "firavun",
       "mode": "a",
       "worker": "W4"
     },
@@ -1056,10 +1008,654 @@
     },
     {
       "no": 142,
-      "id": "satranc_sampiyon",
-      "mode": "k",
-      "worker": "W4",
-      "expect": 22
+      "id": "alisveris_sitesi",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 143,
+      "id": "mesajlasma",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 144,
+      "id": "yemek_uygulamasi",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 145,
+      "id": "kahve_zinciri",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 146,
+      "id": "otel_zinciri",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 147,
+      "id": "polisiye_dizi",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 148,
+      "id": "komedi_dizisi",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 149,
+      "id": "animasyon_filmi",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 150,
+      "id": "korku_filmi",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 151,
+      "id": "biyografi_filmi",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 152,
+      "id": "tv_yarismasi",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 153,
+      "id": "cocuk_kitabi",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 154,
+      "id": "oto_modeli",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 155,
+      "id": "yabanci_grup",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 156,
+      "id": "nisanci_oyunu",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 157,
+      "id": "strateji_oyunu",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 158,
+      "id": "spor_oyunu",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 159,
+      "id": "spor_turnuvasi",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "ilk-duzenleme"
+    },
+    {
+      "no": 160,
+      "id": "devlet",
+      "mode": "a",
+      "worker": "K",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 161,
+      "id": "bilim_kurgu_filmi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 162,
+      "id": "ask_filmi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 163,
+      "id": "muzikal_film",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 164,
+      "id": "soygun_filmi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 165,
+      "id": "hapishane_filmi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 166,
+      "id": "film_serisi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 167,
+      "id": "cizgi_dizi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 168,
+      "id": "rpg_oyunu",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 169,
+      "id": "dovus_oyunu",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 170,
+      "id": "insa_oyunu",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 171,
+      "id": "mario_oyunu",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 172,
+      "id": "dondurma_markasi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 173,
+      "id": "pizza_zinciri",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 174,
+      "id": "parfum_markasi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 175,
+      "id": "giyim_magazasi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 176,
+      "id": "operator",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 177,
+      "id": "canta_markasi",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 178,
+      "id": "asci",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "dogum"
+    },
+    {
+      "no": 179,
+      "id": "dovuscu",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "dogum"
+    },
+    {
+      "no": 180,
+      "id": "komedyen",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "dogum"
+    },
+    {
+      "no": 181,
+      "id": "manken",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "dogum"
+    },
+    {
+      "no": 182,
+      "id": "yabanci_oyuncu",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "dogum"
+    },
+    {
+      "no": 183,
+      "id": "bilimsel_kesif",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "kesif"
+    },
+    {
+      "no": 184,
+      "id": "tarihi_olay",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "olay"
+    },
+    {
+      "no": 185,
+      "id": "kale_sur",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "yapim"
+    },
+    {
+      "no": 186,
+      "id": "bulut_depolama",
+      "mode": "a",
+      "worker": "M",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 187,
+      "id": "ada_ulkesi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "bm-uyelik"
+    },
+    {
+      "no": 188,
+      "id": "denizsiz_ulke",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "bm-uyelik"
+    },
+    {
+      "no": 189,
+      "id": "krallik",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "bm-uyelik"
+    },
+    {
+      "no": 190,
+      "id": "soldan_trafik",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "bm-uyelik"
+    },
+    {
+      "no": 191,
+      "id": "akdeniz_ulkesi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "bm-uyelik"
+    },
+    {
+      "no": 192,
+      "id": "guney_ulkesi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "bm-uyelik"
+    },
+    {
+      "no": 193,
+      "id": "ab_ulkesi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ab-uyelik"
+    },
+    {
+      "no": 194,
+      "id": "amerika_ulkesi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "bagimsizlik"
+    },
+    {
+      "no": 195,
+      "id": "ayakkabi_markasi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 196,
+      "id": "disney_kotu",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 197,
+      "id": "netflix_dizisi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 198,
+      "id": "astronot",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "dogum"
+    },
+    {
+      "no": 199,
+      "id": "atletizm_bransi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "olimpiyat-ilk"
+    },
+    {
+      "no": 200,
+      "id": "olimpik_spor",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "olimpiyat-ilk"
+    },
+    {
+      "no": 201,
+      "id": "dovus_filmi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 202,
+      "id": "ask_sarkisi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 203,
+      "id": "kulaklik_markasi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 204,
+      "id": "tarihi_kadin",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "dogum"
+    },
+    {
+      "no": 205,
+      "id": "cocuk_kanali",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-yayin"
+    },
+    {
+      "no": 206,
+      "id": "online_oyun",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 207,
+      "id": "dunya_havalimani",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "acilis"
+    },
+    {
+      "no": 208,
+      "id": "nobel_odullu",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "nobel"
+    },
+    {
+      "no": 209,
+      "id": "tom_filmi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 210,
+      "id": "amerikan_markasi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 211,
+      "id": "avrupa_markasi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "kurulus"
+    },
+    {
+      "no": 212,
+      "id": "nintendo_oyunu",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 213,
+      "id": "kadin_oyun_karakteri",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 214,
+      "id": "disney_prensesi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 215,
+      "id": "anime_karakteri",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 216,
+      "id": "kurgusal_ikili",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 217,
+      "id": "kurgusal_aile",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 218,
+      "id": "cizgi_hayvan",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 219,
+      "id": "kurgusal_robot",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 220,
+      "id": "kurgusal_uzayli",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 221,
+      "id": "buyucu_vampir",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 222,
+      "id": "kahraman_ekibi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 223,
+      "id": "uyarlama_oyun",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 224,
+      "id": "noel_filmi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "vizyon"
+    },
+    {
+      "no": 225,
+      "id": "kurgusal_yer",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
+    },
+    {
+      "no": 226,
+      "id": "ev_aleti",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "icat-yaklasik"
+    },
+    {
+      "no": 227,
+      "id": "tibbi_icat",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "icat-yaklasik"
+    },
+    {
+      "no": 228,
+      "id": "olcum_aleti",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "icat-yaklasik"
+    },
+    {
+      "no": 229,
+      "id": "baglanti_teknolojisi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "icat-yaklasik"
+    },
+    {
+      "no": 230,
+      "id": "muzik_cihazi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "icat-yaklasik"
+    },
+    {
+      "no": 231,
+      "id": "hava_araci",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-ucus"
+    },
+    {
+      "no": 232,
+      "id": "ofis_malzemesi",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "icat-yaklasik"
+    },
+    {
+      "no": 233,
+      "id": "akilli_cihaz",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "piyasa-cikisi"
+    },
+    {
+      "no": 234,
+      "id": "kahraman_gucsuz",
+      "mode": "a",
+      "worker": "N",
+      "yearKind": "ilk-gorunus"
     }
   ]
 }

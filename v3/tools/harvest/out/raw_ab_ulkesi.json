@@ -1,0 +1,308 @@
+{
+ "pool": "ab_ulkesi",
+ "mode": "a",
+ "yearKind": "ab-uyelik",
+ "source": "curated+wikidata",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Fransa",
+   "aliases": [
+    "Fransa Cumhuriyeti",
+    "Fransız Cumhuriyeti",
+    "France"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q142",
+   "sl": 428
+  },
+  {
+   "label": "İtalya",
+   "aliases": [
+    "İtalya Cumhuriyeti",
+    "İtalyan Cumhuriyeti",
+    "Italy"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q38",
+   "sl": 409
+  },
+  {
+   "label": "Almanya",
+   "aliases": [
+    "Almanya Federal Cumhuriyeti",
+    "Germany",
+    "Deutschland"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q183",
+   "sl": 405
+  },
+  {
+   "label": "Finlandiya",
+   "aliases": [
+    "Finlandiya Cumhuriyeti",
+    "Finland"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q33",
+   "sl": 403
+  },
+  {
+   "label": "İspanya",
+   "aliases": [
+    "İspanya Krallığı",
+    "Spain",
+    "Espana"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q29",
+   "sl": 397
+  },
+  {
+   "label": "Polonya",
+   "aliases": [
+    "Polonya Cumhuriyeti",
+    "Poland"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q36",
+   "sl": 391
+  },
+  {
+   "label": "Belçika",
+   "aliases": [
+    "Belçika Krallığı",
+    "Belgium"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q31",
+   "sl": 385
+  },
+  {
+   "label": "Yunanistan",
+   "aliases": [
+    "Yunanistan Cumhuriyeti",
+    "Helen Cumhuriyeti",
+    "Greece"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q41",
+   "sl": 378
+  },
+  {
+   "label": "Portekiz",
+   "aliases": [
+    "Portekiz Cumhuriyeti",
+    "Portugal"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q45",
+   "sl": 372
+  },
+  {
+   "label": "Avusturya",
+   "aliases": [
+    "Avusturya Cumhuriyeti",
+    "Austria"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q40",
+   "sl": 372
+  },
+  {
+   "label": "İsveç",
+   "aliases": [
+    "İsveç Krallığı",
+    "Konungariket Sverige",
+    "Sverige",
+    "Sweden"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q34",
+   "sl": 370
+  },
+  {
+   "label": "Bulgaristan",
+   "aliases": [
+    "Bulgaristan Cumhuriyeti",
+    "Bulgaria"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q219",
+   "sl": 361
+  },
+  {
+   "label": "Macaristan",
+   "aliases": [
+    "Hungary"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q28",
+   "sl": 359
+  },
+  {
+   "label": "Hırvatistan",
+   "aliases": [
+    "Croatia"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q224",
+   "sl": 356
+  },
+  {
+   "label": "Çekya",
+   "aliases": [
+    "Çek Cumhuriyeti",
+    "Czechia",
+    "Czech Republic"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q213",
+   "sl": 355
+  },
+  {
+   "label": "Estonya",
+   "aliases": [
+    "Estonya Cumhuriyeti",
+    "Estonia"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q191",
+   "sl": 354
+  },
+  {
+   "label": "Litvanya",
+   "aliases": [
+    "Litvanya Cumhuriyeti",
+    "Lithuania"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q37",
+   "sl": 352
+  },
+  {
+   "label": "Romanya",
+   "aliases": [
+    "Romania"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q218",
+   "sl": 349
+  },
+  {
+   "label": "İrlanda",
+   "aliases": [
+    "İrlanda Cumhuriyeti",
+    "Ireland"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q27",
+   "sl": 343
+  },
+  {
+   "label": "Slovakya",
+   "aliases": [
+    "Slovakia"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q214",
+   "sl": 341
+  },
+  {
+   "label": "Letonya",
+   "aliases": [
+    "Latvia"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q211",
+   "sl": 336
+  },
+  {
+   "label": "Lüksemburg",
+   "aliases": [
+    "Lüksemburg Büyük Dükalığı",
+    "Luxembourg"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q32",
+   "sl": 335
+  },
+  {
+   "label": "Slovenya",
+   "aliases": [
+    "Slovenia"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q215",
+   "sl": 332
+  },
+  {
+   "label": "Malta",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q233",
+   "sl": 327
+  },
+  {
+   "label": "Kıbrıs Cumhuriyeti",
+   "aliases": [
+    "Güney Kıbrıs",
+    "Kıbrıs Rum Kesimi",
+    "Cyprus",
+    "Kıbrıs"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q229",
+   "sl": 327
+  },
+  {
+   "label": "Hollanda",
+   "aliases": [
+    "Netherlands",
+    "Holland",
+    "Hollanda Krallığı"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q29999",
+   "sl": 108
+  },
+  {
+   "label": "Danimarka",
+   "aliases": [
+    "Danimarka Krallığı",
+    "Denmark"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q756617",
+   "sl": 56
+  }
+ ]
+}

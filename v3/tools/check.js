@@ -107,6 +107,8 @@ function main() {
       } catch (e) { /* ignore */ }
     }
 
+    // raw.onay: elle yazılmış liste; yalnız başka etiketle çakışan ad hatadır
+    const elleOnay = (p) => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'harvest', 'out', 'raw_' + p + '.json'), 'utf8')).onay === true; } catch (e) { return false; } };
     const otherLabels = new Set(rows.map((r) => matcher.normFold(r.label)));
     for (let i = 0; i < rows.length; i++) {
       const r = rows[i];
@@ -118,7 +120,7 @@ function main() {
       for (const al of r.aliases || []) {
         if (!isNfc(al)) err(`Havuz ${pid}[${i}] (${r.label}): alias NFC degil ("${al}")`);
         // f&8 alias oyunda olmamali (data/manual ile acikca onaylananlar haric)
-        if ((r.f & 8) !== 0 && isSuspicious(al, r.label, otherLabels) && !(appr && appr.has(matcher.normFold(al)))) {
+        if ((r.f & 8) !== 0 && isSuspicious(al, r.label, otherLabels) && !(elleOnay(pid) && !otherLabels.has(matcher.normFold(al))) && !(appr && appr.has(matcher.normFold(al)))) {
           err(`Havuz ${pid}[${i}] (${r.label}): supheli alias oyuna yazilmis ("${al}")`);
         }
       }

@@ -14,7 +14,7 @@ const E = (m) => err.push(m), W = (m) => warn.push(m);
 const key = (s) => M.compact(M.normFold(s));
 
 // Turkish questions, for id and scene parity
-globalThis.PUSULLA_QUESTIONS = []; for (const f of ['q_demo', 'q_demo2', 'q_new100']) require(path.join(V3, 'data', f + '.js'));
+globalThis.PUSULLA_QUESTIONS = []; for (const f of ['q_demo', 'q_demo2', 'q_new100']) require(path.join(require('./lib').TR, f + '.js'));
 const TR = {}; for (const q of globalThis.PUSULLA_QUESTIONS) TR[q.id] = q;
 globalThis.PUSULLA_QUESTIONS = []; globalThis.PUSULLA_POOLS = {};
 require(path.join(EN, 'questions.js')); const reg = require(path.join(EN, 'pool_registry.js'));

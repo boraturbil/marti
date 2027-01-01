@@ -1,0 +1,656 @@
+{
+ "pool": "kurgusal_aile",
+ "mode": "a",
+ "yearKind": "ilk-gorunus",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Simpsonlar",
+   "aliases": [
+    "Simpson Ailesi"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "m",
+   "sl": 399
+  },
+  {
+   "label": "Çakmaktaşlar",
+   "aliases": [
+    "Taş Devri",
+    "Flintstones",
+    "Çakmaktaş",
+    "Çakmaktaş Ailesi"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q201358",
+   "sl": 398
+  },
+  {
+   "label": "Jetgiller",
+   "aliases": [
+    "Jetsons"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q457409",
+   "sl": 397
+  },
+  {
+   "label": "Addams Ailesi",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "İnanılmaz Aile",
+   "aliases": [
+    "The Incredibles",
+    "Parr Ailesi",
+    "Incredibles"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q213326",
+   "sl": 395
+  },
+  {
+   "label": "Griffin Ailesi",
+   "aliases": [
+    "Family Guy"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q5930",
+   "sl": 394
+  },
+  {
+   "label": "Stark Ailesi",
+   "aliases": [
+    "Stark"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "m",
+   "sl": 393
+  },
+  {
+   "label": "Lannister Ailesi",
+   "aliases": [
+    "Lannister"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "m",
+   "sl": 392
+  },
+  {
+   "label": "Targaryen Ailesi",
+   "aliases": [
+    "Targaryen"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "m",
+   "sl": 391
+  },
+  {
+   "label": "Corleone Ailesi",
+   "aliases": [
+    "Corleone"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q2341640",
+   "sl": 390
+  },
+  {
+   "label": "Weasley Ailesi",
+   "aliases": [
+    "Weasleyler"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "m",
+   "sl": 389
+  },
+  {
+   "label": "Malfoy Ailesi",
+   "aliases": [
+    "Malfoy"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q179641",
+   "sl": 388
+  },
+  {
+   "label": "Dursley Ailesi",
+   "aliases": [
+    "Dursleyler"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "m",
+   "sl": 387
+  },
+  {
+   "label": "Skywalker Ailesi",
+   "aliases": [
+    "Skywalker"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "m",
+   "sl": 386
+  },
+  {
+   "label": "Shelby Ailesi",
+   "aliases": [
+    "Shelby"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q48672639",
+   "sl": 385
+  },
+  {
+   "label": "Soprano Ailesi",
+   "aliases": [
+    "Sopranolar"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Cullen Ailesi",
+   "aliases": [
+    "Cullen"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "m",
+   "sl": 383
+  },
+  {
+   "label": "Madrigal Ailesi",
+   "aliases": [
+    "Madrigal"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "Munsters",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "m",
+   "sl": 381
+  },
+  {
+   "label": "Ewing Ailesi",
+   "aliases": [
+    "Ewingler",
+    "Dallas"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q168708",
+   "sl": 380
+  },
+  {
+   "label": "Bundy Ailesi",
+   "aliases": [
+    "Evli ve Çocuklu"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q208647",
+   "sl": 379
+  },
+  {
+   "label": "Tanner Ailesi",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Dunphy Ailesi",
+   "aliases": [
+    "Modern Aile"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 377
+  },
+  {
+   "label": "Pritchett Ailesi",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 376
+  },
+  {
+   "label": "Banks Ailesi",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "m",
+   "sl": 375
+  },
+  {
+   "label": "Bridgerton Ailesi",
+   "aliases": [
+    "Bridgerton"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "Crawley Ailesi",
+   "aliases": [
+    "Downton Abbey"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q83071",
+   "sl": 373
+  },
+  {
+   "label": "Roy Ailesi",
+   "aliases": [
+    "Succession"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q30599007",
+   "sl": 372
+  },
+  {
+   "label": "Belcher Ailesi",
+   "aliases": [
+    "Bob's Burgers"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q392396",
+   "sl": 370
+  },
+  {
+   "label": "Darling Ailesi",
+   "aliases": [],
+   "year": 1904,
+   "approx": false,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "Bennet Ailesi",
+   "aliases": [],
+   "year": 1813,
+   "approx": false,
+   "src": "m",
+   "sl": 368
+  },
+  {
+   "label": "Karamazov Kardeşler",
+   "aliases": [
+    "Karamazov Ailesi"
+   ],
+   "year": 1879,
+   "approx": false,
+   "src": "Q183157",
+   "sl": 367
+  },
+  {
+   "label": "Buendía Ailesi",
+   "aliases": [
+    "Buendia"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Ingalls Ailesi",
+   "aliases": [
+    "Küçük Ev"
+   ],
+   "year": 1932,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Walton Ailesi",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "Duck Ailesi",
+   "aliases": [
+    "Vakvak Ailesi"
+   ],
+   "year": 1937,
+   "approx": false,
+   "src": "m",
+   "sl": 363
+  },
+  {
+   "label": "Ziyagil Ailesi",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "m",
+   "sl": 362
+  },
+  {
+   "label": "Tekin Ailesi",
+   "aliases": [
+    "Yaprak Dökümü"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q751177",
+   "sl": 361
+  },
+  {
+   "label": "Koçovalı Ailesi",
+   "aliases": [
+    "Çukur"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q45504593",
+   "sl": 360
+  },
+  {
+   "label": "Karabey Ailesi",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "m",
+   "sl": 359
+  },
+  {
+   "label": "Ünal Ailesi",
+   "aliases": [
+    "Kızılcık Şerbeti"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "m",
+   "sl": 358
+  },
+  {
+   "label": "Sütçüoğlu Ailesi",
+   "aliases": [
+    "Avrupa Yakası"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q782999",
+   "sl": 355
+  },
+  {
+   "label": "Bizimkiler",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q6102834",
+   "sl": 353
+  },
+  {
+   "label": "Süper Baba",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "Çocuklar Duymasın",
+   "aliases": [
+    "Taşfırın Ailesi"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Geniş Aile",
+   "aliases": [
+    "Kaygısızlar"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q522873",
+   "sl": 350
+  },
+  {
+   "label": "Forger Ailesi",
+   "aliases": [
+    "Spy x Family"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q65231576",
+   "sl": 349
+  },
+  {
+   "label": "Uchiha Ailesi",
+   "aliases": [
+    "Uchiha"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "m",
+   "sl": 348
+  },
+  {
+   "label": "Peppa Pig Ailesi",
+   "aliases": [
+    "Peppa Pig"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q938985",
+   "sl": 347
+  },
+  {
+   "label": "Barbapapa Ailesi",
+   "aliases": [
+    "Barbapapa"
+   ],
+   "year": 1970,
+   "approx": false,
+   "src": "Q755021",
+   "sl": 346
+  },
+  {
+   "label": "Şirinler",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q11221",
+   "sl": 345
+  },
+  {
+   "label": "Croods Ailesi",
+   "aliases": [
+    "Crood Ailesi",
+    "Croodlar"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "m",
+   "sl": 344
+  },
+  {
+   "label": "Croft Ailesi",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "m",
+   "sl": 343
+  },
+  {
+   "label": "Kent Ailesi",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "m",
+   "sl": 342
+  },
+  {
+   "label": "Wayne Ailesi",
+   "aliases": [
+    "Wayne"
+   ],
+   "year": 1939,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Van Helsing",
+   "aliases": [],
+   "year": 1897,
+   "approx": false,
+   "src": "Q1622359",
+   "sl": 340
+  },
+  {
+   "label": "Montague Ailesi",
+   "aliases": [],
+   "year": 1597,
+   "approx": false,
+   "src": "m",
+   "sl": 339
+  },
+  {
+   "label": "Capulet Ailesi",
+   "aliases": [],
+   "year": 1597,
+   "approx": false,
+   "src": "m",
+   "sl": 338
+  },
+  {
+   "label": "Kim Ailesi",
+   "aliases": [
+    "Parazit"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q61448040",
+   "sl": 337
+  },
+  {
+   "label": "Gilmore Kızları",
+   "aliases": [
+    "Gilmore"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "m",
+   "sl": 336
+  },
+  {
+   "label": "Baudelaire Kardeşler",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "m",
+   "sl": 335
+  },
+  {
+   "label": "Mitchell Ailesi",
+   "aliases": [
+    "Mitchells"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "m",
+   "sl": 334
+  },
+  {
+   "label": "McCallister Ailesi",
+   "aliases": [
+    "Evde Tek Başına"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q105031",
+   "sl": 333
+  },
+  {
+   "label": "Robinson Ailesi",
+   "aliases": [],
+   "year": 1812,
+   "approx": false,
+   "src": "m",
+   "sl": 332
+  },
+  {
+   "label": "Pearson Ailesi",
+   "aliases": [
+    "This Is Us"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24068191",
+   "sl": 330
+  },
+  {
+   "label": "Korhan Ailesi",
+   "aliases": [
+    "Yalı Çapkını"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "m",
+   "sl": 330
+  },
+  {
+   "label": "Gallagher Ailesi",
+   "aliases": [
+    "Shameless"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q23605",
+   "sl": 329
+  },
+  {
+   "label": "Halliwell Kardeşler",
+   "aliases": [
+    "Charmed"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q162371",
+   "sl": 328
+  }
+ ]
+}

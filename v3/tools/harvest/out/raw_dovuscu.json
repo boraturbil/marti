@@ -1,0 +1,1054 @@
+{
+ "pool": "dovuscu",
+ "mode": "a",
+ "yearKind": "dogum",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Muhammed Ali",
+   "aliases": [
+    "Muhammad Ali",
+    "Cassius Clay"
+   ],
+   "year": 1942,
+   "approx": false,
+   "src": "Q36107",
+   "sl": 399
+  },
+  {
+   "label": "Mike Tyson",
+   "aliases": [
+    "Tyson"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q79031",
+   "sl": 398
+  },
+  {
+   "label": "Khabib Nurmagomedov",
+   "aliases": [
+    "Habib Nurmagomedov",
+    "Khabib",
+    "Habib"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q3526023",
+   "sl": 397
+  },
+  {
+   "label": "Conor McGregor",
+   "aliases": [
+    "McGregor",
+    "Konor McGregor"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q5162259",
+   "sl": 396
+  },
+  {
+   "label": "Floyd Mayweather",
+   "aliases": [
+    "Mayweather",
+    "Floyd Mayweather Jr."
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "Q318204",
+   "sl": 395
+  },
+  {
+   "label": "Manny Pacquiao",
+   "aliases": [
+    "Pacquiao"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q486359",
+   "sl": 394
+  },
+  {
+   "label": "Tyson Fury",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q1000592",
+   "sl": 393
+  },
+  {
+   "label": "Anthony Joshua",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q573463",
+   "sl": 392
+  },
+  {
+   "label": "Oleksandr Usyk",
+   "aliases": [
+    "Usyk",
+    "Aleksandr Usyk"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q938027",
+   "sl": 391
+  },
+  {
+   "label": "Canelo Álvarez",
+   "aliases": [
+    "Canelo"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q2117769",
+   "sl": 390
+  },
+  {
+   "label": "Evander Holyfield",
+   "aliases": [
+    "Holyfield"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q313451",
+   "sl": 389
+  },
+  {
+   "label": "Lennox Lewis",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q295328",
+   "sl": 388
+  },
+  {
+   "label": "George Foreman",
+   "aliases": [
+    "Foreman"
+   ],
+   "year": 1949,
+   "approx": false,
+   "src": "Q213919",
+   "sl": 387
+  },
+  {
+   "label": "Joe Frazier",
+   "aliases": [],
+   "year": 1944,
+   "approx": false,
+   "src": "Q102301",
+   "sl": 386
+  },
+  {
+   "label": "Rocky Marciano",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q188362",
+   "sl": 385
+  },
+  {
+   "label": "Sugar Ray Robinson",
+   "aliases": [],
+   "year": 1921,
+   "approx": false,
+   "src": "Q316706",
+   "sl": 384
+  },
+  {
+   "label": "Sugar Ray Leonard",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q335798",
+   "sl": 383
+  },
+  {
+   "label": "Joe Louis",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "Q273206",
+   "sl": 382
+  },
+  {
+   "label": "Jack Dempsey",
+   "aliases": [],
+   "year": 1895,
+   "approx": false,
+   "src": "Q313686",
+   "sl": 381
+  },
+  {
+   "label": "Jake LaMotta",
+   "aliases": [],
+   "year": 1922,
+   "approx": false,
+   "src": "Q335855",
+   "sl": 380
+  },
+  {
+   "label": "Roberto Durán",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "Q471571",
+   "sl": 379
+  },
+  {
+   "label": "Julio César Chávez",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q471461",
+   "sl": 378
+  },
+  {
+   "label": "Oscar De La Hoya",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q293534",
+   "sl": 377
+  },
+  {
+   "label": "Marvin Hagler",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q560421",
+   "sl": 376
+  },
+  {
+   "label": "Thomas Hearns",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q560409",
+   "sl": 375
+  },
+  {
+   "label": "Roy Jones Jr.",
+   "aliases": [
+    "Roy Jones"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q955619",
+   "sl": 374
+  },
+  {
+   "label": "Wladimir Klitschko",
+   "aliases": [
+    "Vladimir Klitschko"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q18797",
+   "sl": 373
+  },
+  {
+   "label": "Vitali Klitschko",
+   "aliases": [
+    "Vitaliy Klitschko"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q31919",
+   "sl": 372
+  },
+  {
+   "label": "Deontay Wilder",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q933423",
+   "sl": 371
+  },
+  {
+   "label": "Gennady Golovkin",
+   "aliases": [
+    "Golovkin",
+    "GGG"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q1009230",
+   "sl": 370
+  },
+  {
+   "label": "Joe Calzaghe",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q471383",
+   "sl": 369
+  },
+  {
+   "label": "Naseem Hamed",
+   "aliases": [
+    "Prens Naseem",
+    "Prince Naseem"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q1355898",
+   "sl": 368
+  },
+  {
+   "label": "Ricky Hatton",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q116516",
+   "sl": 367
+  },
+  {
+   "label": "Larry Holmes",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q370932",
+   "sl": 366
+  },
+  {
+   "label": "Sonny Liston",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q313684",
+   "sl": 365
+  },
+  {
+   "label": "Andy Ruiz",
+   "aliases": [
+    "Andy Ruiz Jr."
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q4761262",
+   "sl": 364
+  },
+  {
+   "label": "Nikolai Valuev",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q508929",
+   "sl": 363
+  },
+  {
+   "label": "Gervonta Davis",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q24450231",
+   "sl": 362
+  },
+  {
+   "label": "Ryan Garcia",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q47452754",
+   "sl": 361
+  },
+  {
+   "label": "Jake Paul",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q25714026",
+   "sl": 360
+  },
+  {
+   "label": "Terence Crawford",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q7701880",
+   "sl": 359
+  },
+  {
+   "label": "Vasyl Lomachenko",
+   "aliases": [
+    "Lomaçenko"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q1402369",
+   "sl": 358
+  },
+  {
+   "label": "Artur Beterbiev",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q388359",
+   "sl": 357
+  },
+  {
+   "label": "Dmitry Bivol",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q18236558",
+   "sl": 356
+  },
+  {
+   "label": "Naoya Inoue",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q11372978",
+   "sl": 355
+  },
+  {
+   "label": "Sinan Şamil Sam",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q964125",
+   "sl": 354
+  },
+  {
+   "label": "Garbis Zakaryan",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q4818208",
+   "sl": 353
+  },
+  {
+   "label": "Cemal Kamacı",
+   "aliases": [],
+   "year": 1943,
+   "approx": false,
+   "src": "Q1053278",
+   "sl": 352
+  },
+  {
+   "label": "Eyüp Can",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q3496037",
+   "sl": 351
+  },
+  {
+   "label": "Malik Beyleroğlu",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q1339426",
+   "sl": 350
+  },
+  {
+   "label": "Selçuk Aydın",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q898173",
+   "sl": 349
+  },
+  {
+   "label": "Avni Yıldırım",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q24451796",
+   "sl": 348
+  },
+  {
+   "label": "Busenaz Sürmeneli",
+   "aliases": [
+    "Buse Naz Sürmeneli"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q70720436",
+   "sl": 347
+  },
+  {
+   "label": "Buse Naz Çakıroğlu",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q64910596",
+   "sl": 346
+  },
+  {
+   "label": "Hatice Akbaş",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q112081403",
+   "sl": 345
+  },
+  {
+   "label": "Esra Yıldız Kahraman",
+   "aliases": [
+    "Esra Yıldız"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q97370737",
+   "sl": 344
+  },
+  {
+   "label": "Yakup Kılıç",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q256625",
+   "sl": 343
+  },
+  {
+   "label": "Önder Şipal",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q8078985",
+   "sl": 342
+  },
+  {
+   "label": "Adem Kılıççı",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q355668",
+   "sl": 341
+  },
+  {
+   "label": "Fırat Arslan",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q63949",
+   "sl": 340
+  },
+  {
+   "label": "Ünsal Arık",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q19312252",
+   "sl": 339
+  },
+  {
+   "label": "Atagün Yalçınkaya",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q753168",
+   "sl": 338
+  },
+  {
+   "label": "Turgut Aykaç",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q3496776",
+   "sl": 337
+  },
+  {
+   "label": "Jon Jones",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q285450",
+   "sl": 336
+  },
+  {
+   "label": "Anderson Silva",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q356871",
+   "sl": 335
+  },
+  {
+   "label": "Georges St-Pierre",
+   "aliases": [
+    "GSP"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q356271",
+   "sl": 334
+  },
+  {
+   "label": "Islam Makhachev",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q18637676",
+   "sl": 333
+  },
+  {
+   "label": "Khamzat Chimaev",
+   "aliases": [
+    "Hamzat Çimayev"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q76476288",
+   "sl": 332
+  },
+  {
+   "label": "Israel Adesanya",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q27050195",
+   "sl": 331
+  },
+  {
+   "label": "Alex Pereira",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q15987809",
+   "sl": 330
+  },
+  {
+   "label": "Ilia Topuria",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q97185032",
+   "sl": 329
+  },
+  {
+   "label": "Max Holloway",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q6794874",
+   "sl": 328
+  },
+  {
+   "label": "Dustin Poirier",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q2060146",
+   "sl": 327
+  },
+  {
+   "label": "Charles Oliveira",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q5081361",
+   "sl": 326
+  },
+  {
+   "label": "Nate Diaz",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q2698008",
+   "sl": 325
+  },
+  {
+   "label": "Nick Diaz",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q919177",
+   "sl": 324
+  },
+  {
+   "label": "José Aldo",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q512119",
+   "sl": 323
+  },
+  {
+   "label": "Kamaru Usman",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q21290332",
+   "sl": 322
+  },
+  {
+   "label": "Alexander Volkanovski",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q30123133",
+   "sl": 321
+  },
+  {
+   "label": "Daniel Cormier",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q644831",
+   "sl": 320
+  },
+  {
+   "label": "Stipe Miocic",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q40266",
+   "sl": 319
+  },
+  {
+   "label": "Francis Ngannou",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q23883298",
+   "sl": 318
+  },
+  {
+   "label": "Brock Lesnar",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q220556",
+   "sl": 317
+  },
+  {
+   "label": "Fedor Emelianenko",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q205953",
+   "sl": 316
+  },
+  {
+   "label": "Ronda Rousey",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q242201",
+   "sl": 315
+  },
+  {
+   "label": "Amanda Nunes",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q4739716",
+   "sl": 314
+  },
+  {
+   "label": "Zhang Weili",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q61949317",
+   "sl": 313
+  },
+  {
+   "label": "Valentina Shevchenko",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q4522047",
+   "sl": 312
+  },
+  {
+   "label": "Holly Holm",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q2414305",
+   "sl": 311
+  },
+  {
+   "label": "Chuck Liddell",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q380050",
+   "sl": 310
+  },
+  {
+   "label": "Royce Gracie",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q553469",
+   "sl": 309
+  },
+  {
+   "label": "Tony Ferguson",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q7822327",
+   "sl": 308
+  },
+  {
+   "label": "Justin Gaethje",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q15634226",
+   "sl": 307
+  },
+  {
+   "label": "Randy Couture",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q352733",
+   "sl": 306
+  },
+  {
+   "label": "Ken Shamrock",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q380834",
+   "sl": 305
+  },
+  {
+   "label": "Tito Ortiz",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q459809",
+   "sl": 304
+  },
+  {
+   "label": "Cain Velasquez",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q455759",
+   "sl": 303
+  },
+  {
+   "label": "Ciryl Gane",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q79372882",
+   "sl": 302
+  },
+  {
+   "label": "Tom Aspinall",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q105612429",
+   "sl": 301
+  },
+  {
+   "label": "Badr Hari",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q368711",
+   "sl": 300
+  },
+  {
+   "label": "Gökhan Saki",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q1194484",
+   "sl": 299
+  },
+  {
+   "label": "Rico Verhoeven",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q7332289",
+   "sl": 298
+  },
+  {
+   "label": "Mirko Cro Cop",
+   "aliases": [
+    "Mirko Filipović",
+    "Cro Cop"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q354790",
+   "sl": 297
+  },
+  {
+   "label": "Ernesto Hoost",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q185180",
+   "sl": 296
+  },
+  {
+   "label": "Peter Aerts",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q463580",
+   "sl": 295
+  },
+  {
+   "label": "Semmy Schilt",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q311016",
+   "sl": 294
+  },
+  {
+   "label": "Remy Bonjasky",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q444334",
+   "sl": 293
+  },
+  {
+   "label": "Katie Taylor",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q262699",
+   "sl": 292
+  },
+  {
+   "label": "Claressa Shields",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q452598",
+   "sl": 291
+  },
+  {
+   "label": "Laila Ali",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q255099",
+   "sl": 290
+  },
+  {
+   "label": "Regina Halmich",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q65937",
+   "sl": 289
+  },
+  {
+   "label": "Arthur Abraham",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q77028",
+   "sl": 288
+  },
+  {
+   "label": "Marco Huck",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q61326",
+   "sl": 287
+  },
+  {
+   "label": "Felix Sturm",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q77343",
+   "sl": 286
+  },
+  {
+   "label": "Max Schmeling",
+   "aliases": [],
+   "year": 1905,
+   "approx": false,
+   "src": "Q77102",
+   "sl": 285
+  },
+  {
+   "label": "Jack Johnson",
+   "aliases": [],
+   "year": 1878,
+   "approx": false,
+   "src": "Q316689",
+   "sl": 284
+  },
+  {
+   "label": "Teófilo Stevenson",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q508514",
+   "sl": 283
+  },
+  {
+   "label": "Riddick Bowe",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q708185",
+   "sl": 282
+  },
+  {
+   "label": "Buster Douglas",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q536007",
+   "sl": 281
+  },
+  {
+   "label": "Carl Froch",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q277750",
+   "sl": 280
+  },
+  {
+   "label": "Amir Khan",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q469870",
+   "sl": 279
+  },
+  {
+   "label": "Miguel Cotto",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q543778",
+   "sl": 278
+  },
+  {
+   "label": "Juan Manuel Márquez",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q557497",
+   "sl": 277
+  },
+  {
+   "label": "Bernard Hopkins",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q531804",
+   "sl": 276
+  }
+ ],
+ "onay": true
+}

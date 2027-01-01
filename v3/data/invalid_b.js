@@ -110,15 +110,6 @@ o["degerli_tas_01"] = [
   { "aliases": ["kırmızı", "mavi", "sarı", "turuncu", "beyaz", "siyah", "bordo", "eflatun"], "reason": "Bu bir renk adıdır, değerli taş veya mineral değildir." }
 ];
 
-o["takimyildiz_01"] = [
-  { "aliases": ["merkür", "dünya", "uranüs", "neptün", "plüton", "ceres", "eris", "makemake"], "reason": "Bu bir gezegen veya cüce gezegendir, takımyıldız değildir." },
-  { "aliases": ["titan", "europa", "ganymede", "phobos", "deimos", "io", "enceladus", "triton"], "reason": "Bu bir gezegenin doğal uydusudur, takımyıldız değildir." },
-  { "aliases": ["sirius", "polaris", "kutup yıldızı", "betelgeuse", "vega", "rigel", "alfa centauri", "aldebaran"], "reason": "Bu tek bir yıldızdır, takımyıldız değildir." },
-  { "aliases": ["sombrero galaksisi", "girdap galaksisi", "macellan bulutu", "kuasar", "pulsar", "süpernova", "nötron yıldızı", "beyaz cüce"], "reason": "Bu bir gökada veya kozmik gökcismidir, takımyıldız değildir." },
-  { "aliases": ["halley", "meteor", "asteroit", "göktaşı", "kuyruklu yıldız", "kuiper kuşağı", "oort bulutu"], "reason": "Bu bir kuyruklu yıldız, göktaşı veya kuşaktır; takımyıldız değildir." },
-  { "aliases": ["james webb", "voyager", "apollo", "sputnik", "iss", "starlink", "curiosity", "rosetta"], "reason": "Bu bir uzay aracı, uydu veya teleskoptur; takımyıldız değildir." },
-  { "aliases": ["burç", "astroloji", "güneş tutulması", "ay tutulması", "kuzey ışıkları", "aurora", "gökkuşağı", "dolunay"], "reason": "Bu bir gökyüzü olayı veya kavramdır, takımyıldız adı değildir." }
-];
 
 o["turk_kebabi_01"] = [
   { "aliases": ["domates çorbası", "şehriye çorbası", "tavuk suyu çorbası", "işkembe çorbası", "kelle paça", "analı kızlı", "düğün çorbası", "brokoli çorbası"], "reason": "Bu bir çorbadır, kebap veya ana et yemeği değildir." },

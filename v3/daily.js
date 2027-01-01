@@ -63,12 +63,32 @@
     return y + '-' + m + '-' + d;
   }
 
-  function getTodayKey(dateObj) {
-    var d = dateObj || new Date();
-    var y = d.getFullYear();
-    var m = String(d.getMonth() + 1).padStart(2, '0');
-    var day = String(d.getDate()).padStart(2, '0');
-    return y + '-' + m + '-' + day;
+  /* Oyunun saati: herkes için Türkiye saati (UTC+3, yaz saati yok). Telefonun saat dilimi günü değiştirmez.
+   * clockOffset: web sitesinde sunucunun saatinden ölçülen cihaz saati hatası (syncClock). */
+  // İngilizce sürüm dünya içindir: orada gün, oyuncunun kendi gece yarısında başlar.
+  var EN = Boolean(root.PUSULLA && root.PUSULLA.lang === 'en'), TR_MS = 3 * 3600000, DAY_MS = 86400000, clockOffset = 0;
+  function tzMs(ms) { return EN ? -new Date(ms).getTimezoneOffset() * 60000 : TR_MS; }
+  function nowMs() { return Date.now() + clockOffset; }
+  // Türkiye saatini UTC alanlarında taşıyan tarih (getUTC... ile ya da timeZone: 'UTC' ile okunur)
+  function trDate(dateObj) { var ms = dateObj ? dateObj.getTime() : nowMs(); return new Date(ms + tzMs(ms)); }
+  function getTodayKey(dateObj) { return trDate(dateObj).toISOString().slice(0, 10); }
+  // Türkiye'de gece yarısına kalan süre
+  function msToNextDay(dateObj) { return DAY_MS - (trDate(dateObj).getTime() % DAY_MS); }
+  /* Cihaz saati yanlış ayarlıysa düzelt: kendi sitemizin yanıtındaki Date başlığı. Telefon uygulaması ve
+   * yerel sunucu (localhost) internetsizdir, orada cihaz saati kullanılır. done(gunDegisti) */
+  function syncClock(done) {
+    var L = root.location;
+    if (!L || L.protocol !== 'https:' || L.hostname === 'localhost' || !root.fetch) return;
+    var t0 = Date.now();
+    root.fetch(L.pathname, { method: 'HEAD', cache: 'no-store', credentials: 'omit' }).then(function (r) {
+      var t = Date.parse(r.headers.get('date') || ''), t1 = Date.now();
+      if (!r.ok || isNaN(t) || t1 - t0 > 10000) return;
+      var off = t + 500 + (Number(r.headers.get('age')) || 0) * 1000 - (t0 + t1) / 2; // başlık saniyeye yuvarlıdır
+      if (Math.abs(off) < 5000) return;
+      var before = getTodayKey();
+      clockOffset = Math.round(off);
+      if (done) done(getTodayKey() !== before);
+    }).catch(function () { /* bağlantı yok: cihaz saati */ });
   }
 
   var _cachedEngine = null;
@@ -592,6 +612,10 @@
     dayKeyToEpochDay: dayKeyToEpochDay,
     epochDayToDayKey: epochDayToDayKey,
     getTodayKey: getTodayKey,
+    nowMs: nowMs,
+    trDate: trDate,
+    msToNextDay: msToNextDay,
+    syncClock: syncClock,
     getDailySet: getDailySet,
     getDailyRoute: getDailyRoute,
     computeRouteCycleDays: computeRouteCycleDays

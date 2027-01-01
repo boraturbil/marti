@@ -1,0 +1,1780 @@
+{
+ "pool": "nisanci_oyunu",
+ "mode": "a",
+ "yearKind": "piyasa-cikisi",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "PlayerUnknown's Battlegrounds",
+   "aliases": [
+    "PUBG"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28937399",
+   "sl": 75
+  },
+  {
+   "label": "Fortnite",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q349375",
+   "sl": 74
+  },
+  {
+   "label": "Half-Life",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q279744",
+   "sl": 72
+  },
+  {
+   "label": "Team Fortress 2",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q382108",
+   "sl": 72
+  },
+  {
+   "label": "Counter-Strike",
+   "aliases": [
+    "CS"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q163628",
+   "sl": 65
+  },
+  {
+   "label": "Half-Life 2",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q193581",
+   "sl": 62
+  },
+  {
+   "label": "Counter-Strike: Global Offensive",
+   "aliases": [
+    "CS:GO",
+    "CSGO"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q842146",
+   "sl": 60
+  },
+  {
+   "label": "Call of Duty 4: Modern Warfare",
+   "aliases": [
+    "Modern Warfare"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q76255",
+   "sl": 60
+  },
+  {
+   "label": "Doom",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q189784",
+   "sl": 56
+  },
+  {
+   "label": "BioShock",
+   "aliases": [
+    "Bioshock"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q57270",
+   "sl": 54
+  },
+  {
+   "label": "Call of Duty: Modern Warfare 2",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q486351",
+   "sl": 53
+  },
+  {
+   "label": "Far Cry 3",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q796529",
+   "sl": 52
+  },
+  {
+   "label": "Call of Duty: World at War",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q207797",
+   "sl": 52
+  },
+  {
+   "label": "Valorant",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q86919275",
+   "sl": 51
+  },
+  {
+   "label": "Call of Duty",
+   "aliases": [
+    "COD"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q211096",
+   "sl": 50
+  },
+  {
+   "label": "Max Payne",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1175156",
+   "sl": 50
+  },
+  {
+   "label": "Call of Duty: Modern Warfare 3",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q486233",
+   "sl": 49
+  },
+  {
+   "label": "Left 4 Dead",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q323981",
+   "sl": 48
+  },
+  {
+   "label": "Halo: Combat Evolved",
+   "aliases": [
+    "Halo"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q276217",
+   "sl": 47
+  },
+  {
+   "label": "Call of Duty: Black Ops",
+   "aliases": [
+    "Black Ops"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q207986",
+   "sl": 46
+  },
+  {
+   "label": "Overwatch",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18515944",
+   "sl": 46
+  },
+  {
+   "label": "Far Cry",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q337865",
+   "sl": 46
+  },
+  {
+   "label": "Far Cry 4",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15992359",
+   "sl": 45
+  },
+  {
+   "label": "Far Cry 5",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q30015130",
+   "sl": 45
+  },
+  {
+   "label": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+   "aliases": [
+    "Stalker"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q215861",
+   "sl": 45
+  },
+  {
+   "label": "Call of Duty 2",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q210298",
+   "sl": 45
+  },
+  {
+   "label": "Apex Legends",
+   "aliases": [
+    "Apex"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q61478103",
+   "sl": 44
+  },
+  {
+   "label": "Quake",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q217423",
+   "sl": 44
+  },
+  {
+   "label": "Call of Duty: Ghosts",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q12147068",
+   "sl": 44
+  },
+  {
+   "label": "Call of Duty 3",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q308961",
+   "sl": 44
+  },
+  {
+   "label": "Call of Duty: Black Ops II",
+   "aliases": [
+    "Black Ops 2",
+    "Black Ops II",
+    "BO2"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q380918",
+   "sl": 44
+  },
+  {
+   "label": "Battlefield 3",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q791454",
+   "sl": 43
+  },
+  {
+   "label": "Call of Duty: Advanced Warfare",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q16743064",
+   "sl": 43
+  },
+  {
+   "label": "Crysis",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q237484",
+   "sl": 42
+  },
+  {
+   "label": "Left 4 Dead 2",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q472909",
+   "sl": 42
+  },
+  {
+   "label": "Counter-Strike 2",
+   "aliases": [
+    "CS2"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q111165107",
+   "sl": 41
+  },
+  {
+   "label": "Far Cry 2",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q176336",
+   "sl": 41
+  },
+  {
+   "label": "Battlefield 4",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q2618557",
+   "sl": 40
+  },
+  {
+   "label": "Doom 3",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q203310",
+   "sl": 39
+  },
+  {
+   "label": "Battlefield 1",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24031560",
+   "sl": 39
+  },
+  {
+   "label": "Rainbow Six Siege",
+   "aliases": [
+    "Rainbow Six"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17183996",
+   "sl": 39
+  },
+  {
+   "label": "Halo 3",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q137802",
+   "sl": 39
+  },
+  {
+   "label": "Far Cry 6",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q97120062",
+   "sl": 38
+  },
+  {
+   "label": "Battlefield 2",
+   "aliases": [
+    "BF 2",
+    "BF2"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q206653",
+   "sl": 38
+  },
+  {
+   "label": "Halo 2",
+   "aliases": [
+    "H 2"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q252804",
+   "sl": 38
+  },
+  {
+   "label": "Wolfenstein 3D",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q18940",
+   "sl": 37
+  },
+  {
+   "label": "Call of Duty: WWII",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q29577137",
+   "sl": 37
+  },
+  {
+   "label": "Max Payne 3",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q736040",
+   "sl": 37
+  },
+  {
+   "label": "Half-Life 2: Episode One",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q18951",
+   "sl": 37
+  },
+  {
+   "label": "Counter-Strike: Source",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q473673",
+   "sl": 36
+  },
+  {
+   "label": "Gears of War",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q636219",
+   "sl": 36
+  },
+  {
+   "label": "Doom II: Hell on Earth",
+   "aliases": [
+    "Doom 2",
+    "Doom II"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q755186",
+   "sl": 36
+  },
+  {
+   "label": "Duck Hunt",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q764069",
+   "sl": 36
+  },
+  {
+   "label": "Metro 2033",
+   "aliases": [
+    "Metro"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q162751",
+   "sl": 35
+  },
+  {
+   "label": "Garena Free Fire",
+   "aliases": [
+    "Free Fire"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q51883198",
+   "sl": 35
+  },
+  {
+   "label": "BioShock Infinite",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q2074746",
+   "sl": 35
+  },
+  {
+   "label": "Metro: Last Light",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q569898",
+   "sl": 35
+  },
+  {
+   "label": "Half-Life: Blue Shift",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q831796",
+   "sl": 35
+  },
+  {
+   "label": "Max Payne 2: The Fall of Max Payne",
+   "aliases": [
+    "Max Payne 2"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q946795",
+   "sl": 35
+  },
+  {
+   "label": "Battlefield V",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q21043786",
+   "sl": 34
+  },
+  {
+   "label": "Duke Nukem 3D",
+   "aliases": [
+    "Duke Nukem"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q728061",
+   "sl": 34
+  },
+  {
+   "label": "Call of Duty: Black Ops III",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q19789342",
+   "sl": 34
+  },
+  {
+   "label": "Call of Duty: Infinite Warfare",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q23978200",
+   "sl": 34
+  },
+  {
+   "label": "Halo: Reach",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q283878",
+   "sl": 34
+  },
+  {
+   "label": "Half-Life 2: Episode Two",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q553308",
+   "sl": 34
+  },
+  {
+   "label": "Half-Life: Opposing Force",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q693937",
+   "sl": 34
+  },
+  {
+   "label": "Half-Life: Alyx",
+   "aliases": [
+    "Half-Life VR"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q75653574",
+   "sl": 34
+  },
+  {
+   "label": "Counter-Strike: Condition Zero",
+   "aliases": [
+    "Condition Zero",
+    "CSCZ"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q847820",
+   "sl": 34
+  },
+  {
+   "label": "Contra",
+   "aliases": [
+    "Gryzor",
+    "Probotector"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q849328",
+   "sl": 34
+  },
+  {
+   "label": "Call of Duty: Black Ops Cold War",
+   "aliases": [
+    "CODBOCW"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q98514334",
+   "sl": 34
+  },
+  {
+   "label": "Far Cry Primal",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q21072291",
+   "sl": 34
+  },
+  {
+   "label": "Call of Duty: Mobile",
+   "aliases": [
+    "COD Mobile"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q64029241",
+   "sl": 33
+  },
+  {
+   "label": "GoldenEye 007",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q369086",
+   "sl": 33
+  },
+  {
+   "label": "Splatoon",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17490239",
+   "sl": 33
+  },
+  {
+   "label": "BioShock 2",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q302839",
+   "sl": 33
+  },
+  {
+   "label": "Unreal Tournament",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q627877",
+   "sl": 32
+  },
+  {
+   "label": "Battlefield Hardline",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q16968699",
+   "sl": 32
+  },
+  {
+   "label": "Call of Duty: Modern Warfare",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q64083878",
+   "sl": 32
+  },
+  {
+   "label": "Quake III Arena",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q726545",
+   "sl": 32
+  },
+  {
+   "label": "Quake II",
+   "aliases": [
+    "Quake 2",
+    "Quake2"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q737103",
+   "sl": 32
+  },
+  {
+   "label": "Return to Castle : Wolfenstein",
+   "aliases": [
+    "RtCW"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q748317",
+   "sl": 32
+  },
+  {
+   "label": "Doom Eternal",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q55662649",
+   "sl": 31
+  },
+  {
+   "label": "Wolfenstein: The New Order",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q12956031",
+   "sl": 31
+  },
+  {
+   "label": "Team Fortress Classic",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1799621",
+   "sl": 31
+  },
+  {
+   "label": "Metro Exodus",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q30238508",
+   "sl": 31
+  },
+  {
+   "label": "Call of Duty: Black Ops 4",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q50376633",
+   "sl": 31
+  },
+  {
+   "label": "Crysis 3",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q538821",
+   "sl": 31
+  },
+  {
+   "label": "Medal of Honor: Allied Assault",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q692360",
+   "sl": 31
+  },
+  {
+   "label": "S.T.A.L.K.E.R.: Clear Sky",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q756558",
+   "sl": 31
+  },
+  {
+   "label": "Warframe",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q7969348",
+   "sl": 31
+  },
+  {
+   "label": "Call of Duty: Warzone",
+   "aliases": [
+    "Warzone"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q87416343",
+   "sl": 30
+  },
+  {
+   "label": "Battlefield 1942",
+   "aliases": [
+    "Battlefield"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q791439",
+   "sl": 30
+  },
+  {
+   "label": "Battlefield 2042",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q106686950",
+   "sl": 30
+  },
+  {
+   "label": "Wolfenstein II: The New Colossus",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q30276412",
+   "sl": 30
+  },
+  {
+   "label": "Crysis 2",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q671152",
+   "sl": 30
+  },
+  {
+   "label": "Gears of War 2",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q728989",
+   "sl": 30
+  },
+  {
+   "label": "S.T.A.L.K.E.R.: Call of Pripyat",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q788762",
+   "sl": 30
+  },
+  {
+   "label": "Battlefield 2142",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q811024",
+   "sl": 30
+  },
+  {
+   "label": "Halo 4",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q45028",
+   "sl": 30
+  },
+  {
+   "label": "Borderlands",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q893423",
+   "sl": 29
+  },
+  {
+   "label": "Borderlands 2",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q893422",
+   "sl": 29
+  },
+  {
+   "label": "F.E.A.R.",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q817163",
+   "sl": 29
+  },
+  {
+   "label": "Call of Duty: Modern Warfare II",
+   "aliases": [
+    "CoD MW 2",
+    "CoD MW II",
+    "Modern Warfare 2",
+    "Modern Warfare II"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q110206584",
+   "sl": 29
+  },
+  {
+   "label": "Battlefield: Bad Company",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q648128",
+   "sl": 29
+  },
+  {
+   "label": "Battlefield: Bad Company 2",
+   "aliases": [
+    "Bad Company 2",
+    "BFBC2"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q676563",
+   "sl": 29
+  },
+  {
+   "label": "Medal of Honor",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1069537",
+   "sl": 28
+  },
+  {
+   "label": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+   "aliases": [
+    "Stalker 2"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q10865101",
+   "sl": 28
+  },
+  {
+   "label": "Payday 2",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q7156711",
+   "sl": 28
+  },
+  {
+   "label": "ARMA 3",
+   "aliases": [
+    "Arma 3"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q676123",
+   "sl": 28
+  },
+  {
+   "label": "Resistance: Fall of Man",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q370549",
+   "sl": 28
+  },
+  {
+   "label": "Killzone",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1129775",
+   "sl": 28
+  },
+  {
+   "label": "Gears of War 3",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1050833",
+   "sl": 28
+  },
+  {
+   "label": "Half-Life Black Mesa",
+   "aliases": [
+    "Black Mesa"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q211229",
+   "sl": 28
+  },
+  {
+   "label": "Half-Life 2: Lost Coast",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q223629",
+   "sl": 28
+  },
+  {
+   "label": "Star Wars Battlefront II",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q29154231",
+   "sl": 28
+  },
+  {
+   "label": "Day of Defeat",
+   "aliases": [
+    "DoD"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q771553",
+   "sl": 28
+  },
+  {
+   "label": "Battlefield Vietnam",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q791444",
+   "sl": 28
+  },
+  {
+   "label": "Call of Duty: United Offensive",
+   "aliases": [
+    "CoD UO",
+    "CODUO",
+    "United Offensive"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q846863",
+   "sl": 28
+  },
+  {
+   "label": "Serious Sam",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q857427",
+   "sl": 27
+  },
+  {
+   "label": "Destiny",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q210275",
+   "sl": 27
+  },
+  {
+   "label": "Titanfall",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q13473778",
+   "sl": 27
+  },
+  {
+   "label": "Call of Duty: Vanguard",
+   "aliases": [
+    "CoD Vanguard"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q108054772",
+   "sl": 27
+  },
+  {
+   "label": "ARMA 2",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q296744",
+   "sl": 27
+  },
+  {
+   "label": "Brothers in Arms: Road to Hill 30",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q796916",
+   "sl": 27
+  },
+  {
+   "label": "Battlefield Heroes",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q866424",
+   "sl": 27
+  },
+  {
+   "label": "Overwatch 2",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q73163646",
+   "sl": 26
+  },
+  {
+   "label": "Destiny 2",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q29045915",
+   "sl": 26
+  },
+  {
+   "label": "Titanfall 2",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24044813",
+   "sl": 26
+  },
+  {
+   "label": "Helldivers 2",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q118645527",
+   "sl": 26
+  },
+  {
+   "label": "Battlefield 2: Modern Combat",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1092945",
+   "sl": 26
+  },
+  {
+   "label": "Splatoon 2",
+   "aliases": [
+    "S 2"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28129061",
+   "sl": 26
+  },
+  {
+   "label": "Counter-Strike Online",
+   "aliases": [
+    "CSO"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q483919",
+   "sl": 26
+  },
+  {
+   "label": "Killzone 3",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q528128",
+   "sl": 26
+  },
+  {
+   "label": "Halo Infinite",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q54913666",
+   "sl": 26
+  },
+  {
+   "label": "Unreal",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q588147",
+   "sl": 26
+  },
+  {
+   "label": "Medal of Honor: Airborne",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q932113",
+   "sl": 26
+  },
+  {
+   "label": "Duke Nukem Forever",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q962129",
+   "sl": 26
+  },
+  {
+   "label": "Warface",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q1052646",
+   "sl": 25
+  },
+  {
+   "label": "Escape from Tarkov",
+   "aliases": [
+    "Tarkov"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q23038939",
+   "sl": 25
+  },
+  {
+   "label": "Day of Defeat: Source",
+   "aliases": [
+    "DoD Source",
+    "DoDS"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1045397",
+   "sl": 25
+  },
+  {
+   "label": "Medal of Honor: Warfighter",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q1057630",
+   "sl": 25
+  },
+  {
+   "label": "Call of Duty: Finest Hour",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1982333",
+   "sl": 25
+  },
+  {
+   "label": "Quake 4",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q290534",
+   "sl": 25
+  },
+  {
+   "label": "Far Cry: New Dawn",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q59536524",
+   "sl": 25
+  },
+  {
+   "label": "Killzone 2",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q608954",
+   "sl": 25
+  },
+  {
+   "label": "Payday",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q618266",
+   "sl": 25
+  },
+  {
+   "label": "Bulletstorm",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q733561",
+   "sl": 25
+  },
+  {
+   "label": "Brothers in Arms: Hell's Highway",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q850092",
+   "sl": 25
+  },
+  {
+   "label": "Wolfenstein: Enemy Territory",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q873037",
+   "sl": 25
+  },
+  {
+   "label": "Battlefield 6",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q132178505",
+   "sl": 24
+  },
+  {
+   "label": "Metal Slug",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q636707",
+   "sl": 24
+  },
+  {
+   "label": "Unreal Tournament 3",
+   "aliases": [
+    "Unreal tournament III",
+    "Unreal Tournament 2007",
+    "UT2007",
+    "UT3"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1051980",
+   "sl": 24
+  },
+  {
+   "label": "Far Cry 3: Blood Dragon",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q10857764",
+   "sl": 24
+  },
+  {
+   "label": "Call of Duty: Modern Warfare III",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q121295422",
+   "sl": 24
+  },
+  {
+   "label": "Halo 5: Guardians",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q16888147",
+   "sl": 24
+  },
+  {
+   "label": "Wolfenstein: The Old Blood",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q19515406",
+   "sl": 24
+  },
+  {
+   "label": "Medal of Honor: Frontline",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q2226763",
+   "sl": 24
+  },
+  {
+   "label": "Homefront",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q349413",
+   "sl": 24
+  },
+  {
+   "label": "Atomic Heart",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q60850588",
+   "sl": 24
+  },
+  {
+   "label": "Half-Life: Decay",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q796776",
+   "sl": 24
+  },
+  {
+   "label": "Battlefield 1943",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q811018",
+   "sl": 24
+  },
+  {
+   "label": "Medal of Honor: Pacific Assault",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q932349",
+   "sl": 24
+  },
+  {
+   "label": "Spec Ops: The Line",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q962443",
+   "sl": 24
+  },
+  {
+   "label": "Star Wars: Battlefront",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q54862",
+   "sl": 24
+  },
+  {
+   "label": "PUBG Mobile",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q63595820",
+   "sl": 23
+  },
+  {
+   "label": "CrossFire",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q498866",
+   "sl": 23
+  },
+  {
+   "label": "Medal of Honor: Underground",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1064176",
+   "sl": 23
+  },
+  {
+   "label": "Medal of Honor: Vanguard",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1117741",
+   "sl": 23
+  },
+  {
+   "label": "Call of Duty: Black Ops 6",
+   "aliases": [
+    "CoDBO6",
+    "Black Ops 6",
+    "BO 6",
+    "BO6"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q125962931",
+   "sl": 23
+  },
+  {
+   "label": "Medal of Honor: Rising Sun",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2000727",
+   "sl": 23
+  },
+  {
+   "label": "Gears of War 4",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20125373",
+   "sl": 23
+  },
+  {
+   "label": "Tanki Online",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q4451202",
+   "sl": 23
+  },
+  {
+   "label": "Borderlands 3",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q62565771",
+   "sl": 23
+  },
+  {
+   "label": "Battlefield Play4Free",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q791432",
+   "sl": 23
+  },
+  {
+   "label": "Unreal Tournament 2004",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q913536",
+   "sl": 23
+  },
+  {
+   "label": "Crysis Warhead",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1045393",
+   "sl": 23
+  },
+  {
+   "label": "Marvel Rivals",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q125175413",
+   "sl": 22
+  },
+  {
+   "label": "Doom 64",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1071278",
+   "sl": 22
+  },
+  {
+   "label": "Half-Life 2: Deathmatch",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1325680",
+   "sl": 22
+  },
+  {
+   "label": "Call of Duty: Modern Warfare 4",
+   "aliases": [],
+   "year": 2026,
+   "approx": false,
+   "src": "Q139969024",
+   "sl": 22
+  },
+  {
+   "label": "Medal of Honor: European Assault",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2201608",
+   "sl": 22
+  },
+  {
+   "label": "Call of Duty: Roads to Victory",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q2289071",
+   "sl": 22
+  },
+  {
+   "label": "Sniper Elite 4",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q23013242",
+   "sl": 22
+  },
+  {
+   "label": "Gears of War: Judgment",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3281061",
+   "sl": 22
+  },
+  {
+   "label": "Killzone: Shadow Fall",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q5087859",
+   "sl": 22
+  },
+  {
+   "label": "Delta Force",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1184892",
+   "sl": 21
+  },
+  {
+   "label": "Call of Duty: Black Ops 7",
+   "aliases": [
+    "Black Ops 7",
+    "BO 7",
+    "BO7",
+    "CoD BO 7"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q134739948",
+   "sl": 21
+  },
+  {
+   "label": "ARMA: Armed Assault",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q590516",
+   "sl": 21
+  },
+  {
+   "label": "Sniper Elite III",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q7547811",
+   "sl": 21
+  },
+  {
+   "label": "Call of Duty 2: Big Red One",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q784143",
+   "sl": 21
+  },
+  {
+   "label": "Doom 3: Resurrection Of Evil",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q572500",
+   "sl": 21
+  },
+  {
+   "label": "Sniper: Ghost Warrior",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1781767",
+   "sl": 19
+  },
+  {
+   "label": "Painkiller",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q939447",
+   "sl": 19
+  },
+  {
+   "label": "Sniper Elite",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2708028",
+   "sl": 18
+  },
+  {
+   "label": "Hell Let Loose",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q65319932",
+   "sl": 17
+  },
+  {
+   "label": "Insurgency",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17385447",
+   "sl": 15
+  },
+  {
+   "label": "H1Z1",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q16336114",
+   "sl": 14
+  },
+  {
+   "label": "Hunt: Showdown",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q17182512",
+   "sl": 14
+  },
+  {
+   "label": "DayZ",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q391616",
+   "sl": 12
+  },
+  {
+   "label": "Standoff 2",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q105715874",
+   "sl": 10
+  },
+  {
+   "label": "Soldier Front",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q497296",
+   "sl": 10
+  },
+  {
+   "label": "Zula",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q32860678",
+   "sl": 6
+  },
+  {
+   "label": "Point Blank",
+   "aliases": [],
+   "year": 2008,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Critical Ops",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q51796801",
+   "sl": 5
+  },
+  {
+   "label": "Counter-Strike 1.6",
+   "aliases": [],
+   "year": 2003,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Wolfteam",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q4020685",
+   "sl": 3
+  },
+  {
+   "label": "IGI: I'm Going In",
+   "aliases": [
+    "IGI",
+    "Project IGI"
+   ],
+   "year": 2000,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  }
+ ],
+ "onay": true
+}

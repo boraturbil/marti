@@ -48,7 +48,7 @@
     'lang.aria': 'Switch to Turkish', 'streak.days': 'Day streak: {n}', 'best': 'Best {n}', 'total': 'Total',
     // menu
     'menu.center': 'Centre · daily', 'menu.diagonal': ' · diagonal', 'menu.play': 'Play', 'menu.today': 'Today', 'menu.streak': 'Streak', 'menu.daysUnit': 'd',
-    'menu.daily': 'Daily', 'menu.game': 'Game', 'menu.free': 'Free play', 'menu.seeResult': 'See result', 'menu.continue': 'Continue', 'menu.freePlay': 'Free play',
+    'menu.seeResult': 'See result', 'menu.continue': 'Continue',
     'menu.todayGame': 'Today’s game', 'menu.doneNext': 'Daily game complete. Next game in {t}', 'menu.howto': 'How to play', 'menu.stats': 'Statistics', 'menu.about': 'About',
     'menu.sound': 'Sound', 'menu.soundTitle': 'Sound on/off (M)', 'menu.pick': 'Choose a direction', 'menu.start': 'Start', 'sound.on': 'Sound: on', 'sound.off': 'Sound: off',
     // countdown
@@ -75,12 +75,13 @@
     'src.wikidata': 'Wikidata', 'src.wikipedia': 'Wikipedia: {s}', 'src.manual': 'compiled by hand', 'src.stub': 'test data',
     'yk.kurulus': 'founded', 'yk.ilk-genel-surum': 'first public release', 'yk.vizyon': 'released', 'yk.ilk-yayin': 'first published', 'yk.piyasa-cikisi': 'launched', 'yk.kesif': 'discovered', 'yk.firlatma': 'launched into space',
     'yk.tahta-cikis': 'took the throne', 'yk.goreve-baslama': 'took office', 'yk.ilk-ev-sahipligi': 'first hosted', 'yk.ilk-sampiyonluk': 'first title', 'yk.icat-yaklasik': 'invented (approx.)',
+    'yk.ilk-duzenleme': "first held", 'yk.dogum': "born", 'yk.olay': "event", 'yk.yapim': "made", 'yk.bm-uyelik': "joined the UN", 'yk.ab-uyelik': "joined the EU", 'yk.bagimsizlik': "independence", 'yk.olimpiyat-ilk': "first at the Olympics", 'yk.acilis': "opened", 'yk.nobel': "award", 'yk.ilk-gorunus': "first appearance", 'yk.ilk-ucus': "first flight",
     // summaries
-    's.roundOver': 'ROUND OVER', 's.modeRoundOver': '{mode} · round over', 's.roundTable': 'Round summary', 's.again': 'PLAY AGAIN', 's.timeUp': 'time up', 's.passed': 'passed',
+    's.roundOver': 'ROUND OVER', 's.modeRoundOver': '{mode} · round over', 's.roundTable': 'Round summary', 's.timeUp': 'time up', 's.passed': 'passed',
     's.modeN': 'Mode {i} / {n}', 's.modeTable': 'Mode result', 's.dayScore': 'Day score', 's.nextMode': 'NEXT MODE', 's.day': 'Daily result', 's.dayGame': 'Daily game', 's.streak': ' · day streak: {n}',
     's.ofPts': '/ {n} points', 's.newGame': 'Next game', 's.midnight': 'New questions every night at 00:00.', 's.share': 'SHARE', 's.dayDone': 'DAILY GAME COMPLETE', 's.header': 'SUMMARY',
     'st.header': 'STATISTICS', 'st.title': 'Statistics', 'st.played': 'Days played', 'st.streak': 'Streak', 'st.longest': 'Longest streak', 'st.best': 'Best day', 'st.modeAvg': 'Mode average (per question, /100)',
-    'st.tiers': 'Tiers', 'st.empty': 'Mode averages and tiers appear here after you play a few rounds.', 'st.reports': 'MY REPORTS',
+    'st.tiers': 'Tiers', 'st.empty': 'Mode averages and tiers appear here as you play.', 'st.reports': 'MY REPORTS',
     // share image
     'sh.points': 'points', 'sh.streak': '  ·  day streak: {n}', 'sh.playToo': 'Play too: {site}', 'sh.preparing': 'Preparing the image…', 'sh.aria': 'Share image', 'sh.title': 'Share your result',
     'sh.sub': 'Your score and your 24 squares. Your answers are not shown.', 'sh.file': 'day', 'sh.imgAria': 'Pusulla daily result: {s} / {n} points', 'sh.fileLocked': 'To save the image, open the game from a web address (the browser does not allow it from a file).',
@@ -90,14 +91,14 @@
     'm.generic': 'Type a specific name.', 'm.invalid': 'This answer is not valid for this question.', 'e.noYear': 'Valid, but without a year', 'e.noRow': 'Row not found in the pool',
     // dialogs
     'o.close': 'Close', 'o.help': 'How to play', 'o.lead1': 'Every question has the same form: ', 'o.lead2': 'Name a ___.', 'o.lead3': ' Type an answer you know. The direction you choose on the compass decides your score.',
-    'o.play': 'Play', 'o.playText': '3 questions from each of the 8 directions, clockwise, 24 in total. The daily game is the same for everyone and counts for your streak; if you leave, you continue where you stopped. Click a direction to play a free round of 5 questions in that mode.',
+    'o.play': 'Play', 'o.playText': '3 questions from each of the 8 directions, clockwise, 24 in total. The daily game is the same for everyone and counts for your streak; if you leave, you continue where you stopped. New questions come every night at 00:00. Tap a direction to see what that mode asks for.',
     'o.time': 'Time and answers', 'o.timeText': '30 seconds for each question. PASS appears after a few seconds. If you misspell a name, the game may ask “Did you mean?”. If an answer is missing from the list, mark it with REPORT.',
-    'o.points': 'Score (per question)', 'o.pointsText': 'A free round has 5 questions and a maximum of 500 points; the daily game has a maximum of 2400 points (8 modes x 3 questions). The points of each tier are fixed in every mode: 100, 70, 50, 30, 10. Popularity is measured by English Wikipedia page views; it shows interest, not what other players answered.',
+    'o.points': 'Score (per question)', 'o.pointsText': 'The daily game has a maximum of 2400 points (8 modes x 3 questions). The points of each tier are fixed in every mode: 100, 70, 50, 30, 10. Popularity is measured by English Wikipedia page views; it shows interest, not what other players answered.',
     'o.keys': 'Keyboard', 'o.kDir': 'direction (two arrows together: diagonal)', 'o.kDir2': 'direction', 'o.kOr': 'or ', 'o.kPlay': 'play (daily game)', 'o.kStart': 'start / send', 'o.gotIt': 'Got it',
     'o.about': 'About', 'o.aboutLead': ': a daily trivia game with a compass. Do you want the answer everyone knows, or the one nobody knows? Choose a direction and name one.', 'o.data': 'Data and credits',
     'o.attr': 'Answers are compiled from Wikidata (CC0), Wikipedia (CC BY-SA 4.0) and GeoNames (CC BY 4.0). Popularity is measured by English Wikipedia page views; it shows interest, not what other players answered.',
     'o.asof': 'Data date: {d}. Answers newer than this may be missing; you can mark them with REPORT.', 'o.privacy': 'Privacy',
-    'o.privacyText': 'The game does not connect to the internet. Your progress and reports are stored only on this device; no identity data is kept.', 'o.version': 'Version {v}', 'o.reportsN': 'My reports ({n})',
+    'o.privacyText': 'Your progress and reports are stored only on this device. The English edition sends nothing about you or your game to us.', 'o.version': 'Version {v}', 'o.reportsN': 'My reports ({n})',
     'o.policy': 'Privacy policy', 'o.landing': 'About the game', 'o.ok': 'OK', 'o.lang': 'Türkçe', 'url.privacy': 'privacy.html', 'url.landing': 'en/how-to-play/',
     'rep.title': 'My reports', 'rep.session': 'Reports in this session: {n}. No saved record was found (test mode, or browser storage is off).',
     'rep.none': 'No reports yet. When you type an answer that is not in the list, you can mark it with REPORT.', 'rep.count': 'Records: {n}. You can copy them and send them to the developer; they contain no identity data.',

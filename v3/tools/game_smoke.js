@@ -337,6 +337,17 @@ test('mod ortalamasi (modeTotals/modeCounts) <= 100, eski kayit onarilir', funct
   assert.ok(fixed.modeTotals.yaygin / fixed.modeCounts.yaygin <= 100, 'migrasyon');
 });
 
+// 9b. Günün oyunu da mod ortalamasını besler (serbest tur kalktı)
+test('gunluk cevaplar mod ortalamasina girer', function () {
+  resetAll();
+  P.actions.startDaily();
+  var m0 = P.state.get().modeId;
+  answerCurrent();
+  var st = P.store.read().stats;
+  assert.strictEqual(st.modeCounts[m0], 1);
+  assert.strictEqual(st.modeTotals[m0], P.state.get().lastResult.points);
+});
+
 // 1b. Gün içinde soru tekrarı yok (kullanıcı kuralı 2026-12-02): çapraz modlar şimdilik kendi aralarında paylaşabilir
 var COMBO = ['klasik', 'gundem', 'antika', 'kesif'];
 function checkNoRepeat(qids, label) {

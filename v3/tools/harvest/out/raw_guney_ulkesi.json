@@ -1,0 +1,481 @@
+{
+ "pool": "guney_ulkesi",
+ "mode": "a",
+ "yearKind": "bm-uyelik",
+ "source": "curated+wikidata",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Avustralya",
+   "aliases": [
+    "Australia"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q408",
+   "sl": 400
+  },
+  {
+   "label": "Brezilya",
+   "aliases": [
+    "Brezilya Federatif Cumhuriyeti",
+    "Brazil"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q155",
+   "sl": 387
+  },
+  {
+   "label": "Şili",
+   "aliases": [
+    "CHI",
+    "Republica de Chile",
+    "Şili Cumhuriyeti",
+    "Chile"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q298",
+   "sl": 384
+  },
+  {
+   "label": "Arjantin",
+   "aliases": [
+    "Arjantin Cumhuriyeti",
+    "Argentina"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q414",
+   "sl": 372
+  },
+  {
+   "label": "Güney Afrika",
+   "aliases": [
+    "Güney Afrika Cumhuriyeti",
+    "South Africa"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q258",
+   "sl": 368
+  },
+  {
+   "label": "Kolombiya",
+   "aliases": [
+    "Colombia"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q739",
+   "sl": 367
+  },
+  {
+   "label": "Endonezya",
+   "aliases": [
+    "Indonesia"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q252",
+   "sl": 366
+  },
+  {
+   "label": "Yeni Zelanda",
+   "aliases": [
+    "New Zealand"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q664",
+   "sl": 352
+  },
+  {
+   "label": "Kenya",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q114",
+   "sl": 338
+  },
+  {
+   "label": "Kongo Demokratik Cumhuriyeti",
+   "aliases": [
+    "KDC",
+    "Kongo DC",
+    "DRC",
+    "DR Congo",
+    "Demokratik Kongo"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q974",
+   "sl": 335
+  },
+  {
+   "label": "Peru",
+   "aliases": [
+    "Peru Cumhuriyeti"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q419",
+   "sl": 333
+  },
+  {
+   "label": "Somali",
+   "aliases": [
+    "Somalia"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q1045",
+   "sl": 326
+  },
+  {
+   "label": "Uruguay",
+   "aliases": [
+    "Uruguay Doğu Cumhuriyeti"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q77",
+   "sl": 325
+  },
+  {
+   "label": "Angola",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q916",
+   "sl": 324
+  },
+  {
+   "label": "Madagaskar",
+   "aliases": [
+    "Madagascar"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q1019",
+   "sl": 321
+  },
+  {
+   "label": "Tanzanya",
+   "aliases": [
+    "Tanzania"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q924",
+   "sl": 321
+  },
+  {
+   "label": "Zimbabve",
+   "aliases": [
+    "Zimbabi",
+    "Zimbabwe"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q954",
+   "sl": 320
+  },
+  {
+   "label": "Ekvador",
+   "aliases": [
+    "Ekvador Cumhuriyeti",
+    "Ecuador"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q736",
+   "sl": 317
+  },
+  {
+   "label": "Namibya",
+   "aliases": [
+    "Namibia"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q1030",
+   "sl": 317
+  },
+  {
+   "label": "Botsvana",
+   "aliases": [
+    "Botswana"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q963",
+   "sl": 315
+  },
+  {
+   "label": "Bolivya",
+   "aliases": [
+    "Bolivia"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q750",
+   "sl": 314
+  },
+  {
+   "label": "Paraguay",
+   "aliases": [],
+   "year": 1945,
+   "approx": false,
+   "src": "Q733",
+   "sl": 312
+  },
+  {
+   "label": "Uganda",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q1036",
+   "sl": 312
+  },
+  {
+   "label": "Zambiya",
+   "aliases": [
+    "Zambia"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q953",
+   "sl": 309
+  },
+  {
+   "label": "Burundi",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q967",
+   "sl": 304
+  },
+  {
+   "label": "Mozambik",
+   "aliases": [
+    "Mozambique"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q1029",
+   "sl": 303
+  },
+  {
+   "label": "Ruanda",
+   "aliases": [
+    "Rwanda"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q1037",
+   "sl": 303
+  },
+  {
+   "label": "Kongo",
+   "aliases": [
+    "Kongo Cumhuriyeti",
+    "Congo",
+    "Republic of the Congo"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q971",
+   "sl": 300
+  },
+  {
+   "label": "Malavi",
+   "aliases": [
+    "Malawi"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q1020",
+   "sl": 298
+  },
+  {
+   "label": "Gabon",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q1000",
+   "sl": 296
+  },
+  {
+   "label": "Doğu Timor",
+   "aliases": [
+    "Timor-Leste",
+    "East Timor"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q574",
+   "sl": 292
+  },
+  {
+   "label": "Maldivler",
+   "aliases": [
+    "Maldives"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q826",
+   "sl": 291
+  },
+  {
+   "label": "Papua Yeni Gine",
+   "aliases": [
+    "Papua New Guinea"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q691",
+   "sl": 289
+  },
+  {
+   "label": "Esvatini",
+   "aliases": [
+    "Svaziland",
+    "Swaziland",
+    "Eswatini"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q1050",
+   "sl": 287
+  },
+  {
+   "label": "Mauritius",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q1027",
+   "sl": 285
+  },
+  {
+   "label": "Ekvator Ginesi",
+   "aliases": [
+    "Ekvatoral Gine",
+    "Equatorial Guinea"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q983",
+   "sl": 285
+  },
+  {
+   "label": "Komorlar",
+   "aliases": [
+    "Comoros"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q970",
+   "sl": 284
+  },
+  {
+   "label": "Fiji",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q712",
+   "sl": 282
+  },
+  {
+   "label": "Lesotho",
+   "aliases": [
+    "Lesotho Krallığı"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q1013",
+   "sl": 282
+  },
+  {
+   "label": "Seyşeller",
+   "aliases": [
+    "Seyşeller Cumhuriyeti",
+    "Seychelles"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q1042",
+   "sl": 278
+  },
+  {
+   "label": "São Tomé ve Príncipe",
+   "aliases": [
+    "Sao Tome ve Principe",
+    "Sao Tome"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q1039",
+   "sl": 274
+  },
+  {
+   "label": "Vanuatu",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q686",
+   "sl": 266
+  },
+  {
+   "label": "Nauru",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q697",
+   "sl": 266
+  },
+  {
+   "label": "Samoa",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q683",
+   "sl": 263
+  },
+  {
+   "label": "Tonga",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q678",
+   "sl": 263
+  },
+  {
+   "label": "Tuvalu",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q672",
+   "sl": 255
+  },
+  {
+   "label": "Kiribati",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q710",
+   "sl": 251
+  },
+  {
+   "label": "Solomon Adaları",
+   "aliases": [
+    "Solomon Islands"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q685",
+   "sl": 245
+  }
+ ]
+}

@@ -1,0 +1,890 @@
+{
+ "pool": "online_oyun",
+ "mode": "a",
+ "yearKind": "piyasa-cikisi",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "League of Legends",
+   "aliases": [
+    "LoL"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q223341",
+   "sl": 399
+  },
+  {
+   "label": "Valorant",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q86919275",
+   "sl": 398
+  },
+  {
+   "label": "Counter-Strike: Global Offensive",
+   "aliases": [
+    "CS:GO",
+    "CSGO"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q842146",
+   "sl": 397
+  },
+  {
+   "label": "Counter-Strike 2",
+   "aliases": [
+    "CS2"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q111165107",
+   "sl": 396
+  },
+  {
+   "label": "Counter-Strike",
+   "aliases": [
+    "CS 1.6",
+    "CS",
+    "Counter"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q163628",
+   "sl": 395
+  },
+  {
+   "label": "PUBG",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28937399",
+   "sl": 394
+  },
+  {
+   "label": "PUBG Mobile",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q63595820",
+   "sl": 393
+  },
+  {
+   "label": "Fortnite",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q349375",
+   "sl": 392
+  },
+  {
+   "label": "Dota 2",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q771541",
+   "sl": 391
+  },
+  {
+   "label": "Dota",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q871164",
+   "sl": 390
+  },
+  {
+   "label": "Minecraft",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q49740",
+   "sl": 389
+  },
+  {
+   "label": "Roblox",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q692989",
+   "sl": 388
+  },
+  {
+   "label": "Metin2",
+   "aliases": [
+    "Metin 2"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q268616",
+   "sl": 387
+  },
+  {
+   "label": "Knight Online",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q495044",
+   "sl": 386
+  },
+  {
+   "label": "World of Warcraft",
+   "aliases": [
+    "WoW"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q131007",
+   "sl": 385
+  },
+  {
+   "label": "GTA Online",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q14594724",
+   "sl": 384
+  },
+  {
+   "label": "Among Us",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q96417649",
+   "sl": 383
+  },
+  {
+   "label": "Apex Legends",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q61478103",
+   "sl": 382
+  },
+  {
+   "label": "Overwatch",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18515944",
+   "sl": 381
+  },
+  {
+   "label": "Overwatch 2",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q73163646",
+   "sl": 380
+  },
+  {
+   "label": "Rocket League",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20031743",
+   "sl": 379
+  },
+  {
+   "label": "Call of Duty: Warzone",
+   "aliases": [
+    "Warzone"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q87416343",
+   "sl": 378
+  },
+  {
+   "label": "Call of Duty: Mobile",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q64029241",
+   "sl": 377
+  },
+  {
+   "label": "Free Fire",
+   "aliases": [
+    "Garena Free Fire"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q51883198",
+   "sl": 376
+  },
+  {
+   "label": "Brawl Stars",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q30330493",
+   "sl": 375
+  },
+  {
+   "label": "Clash of Clans",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q13399098",
+   "sl": 374
+  },
+  {
+   "label": "Clash Royale",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q22095476",
+   "sl": 373
+  },
+  {
+   "label": "Mobile Legends",
+   "aliases": [
+    "Mobile Legends: Bang Bang"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q29564198",
+   "sl": 372
+  },
+  {
+   "label": "Wolfteam",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q4020685",
+   "sl": 371
+  },
+  {
+   "label": "Point Blank",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q3393325",
+   "sl": 370
+  },
+  {
+   "label": "Silkroad",
+   "aliases": [
+    "Silkroad Online"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q509269",
+   "sl": 369
+  },
+  {
+   "label": "Travian",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q170331",
+   "sl": 368
+  },
+  {
+   "label": "OGame",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q219743",
+   "sl": 367
+  },
+  {
+   "label": "Agar.io",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20012932",
+   "sl": 366
+  },
+  {
+   "label": "Slither.io",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q23895358",
+   "sl": 365
+  },
+  {
+   "label": "Rainbow Six Siege",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q17183996",
+   "sl": 364
+  },
+  {
+   "label": "Team Fortress 2",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q382108",
+   "sl": 363
+  },
+  {
+   "label": "Rust",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q15304961",
+   "sl": 362
+  },
+  {
+   "label": "ARK",
+   "aliases": [
+    "ARK: Survival Evolved"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20031747",
+   "sl": 361
+  },
+  {
+   "label": "DayZ",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q10279881",
+   "sl": 360
+  },
+  {
+   "label": "Escape from Tarkov",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q23038939",
+   "sl": 359
+  },
+  {
+   "label": "Lost Ark",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q21029108",
+   "sl": 358
+  },
+  {
+   "label": "Black Desert",
+   "aliases": [
+    "Black Desert Online"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15095106",
+   "sl": 357
+  },
+  {
+   "label": "Final Fantasy XIV",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q5449393",
+   "sl": 356
+  },
+  {
+   "label": "RuneScape",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q187732",
+   "sl": 355
+  },
+  {
+   "label": "EVE Online",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q336177",
+   "sl": 354
+  },
+  {
+   "label": "Guild Wars 2",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q484907",
+   "sl": 353
+  },
+  {
+   "label": "Lineage II",
+   "aliases": [
+    "Lineage 2"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q477199",
+   "sl": 352
+  },
+  {
+   "label": "MapleStory",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q569624",
+   "sl": 351
+  },
+  {
+   "label": "Ragnarok Online",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q475628",
+   "sl": 350
+  },
+  {
+   "label": "Ultima Online",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1043550",
+   "sl": 349
+  },
+  {
+   "label": "EverQuest",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1134845",
+   "sl": 348
+  },
+  {
+   "label": "Habbo",
+   "aliases": [
+    "Habbo Hotel"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q743920",
+   "sl": 347
+  },
+  {
+   "label": "Club Penguin",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q390223",
+   "sl": 346
+  },
+  {
+   "label": "Second Life",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q106827",
+   "sl": 345
+  },
+  {
+   "label": "World of Tanks",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q590342",
+   "sl": 344
+  },
+  {
+   "label": "War Thunder",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q4052939",
+   "sl": 343
+  },
+  {
+   "label": "CrossFire",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q498866",
+   "sl": 342
+  },
+  {
+   "label": "Zula",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q32860678",
+   "sl": 341
+  },
+  {
+   "label": "Smite",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q2357719",
+   "sl": 340
+  },
+  {
+   "label": "Paladins",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 339
+  },
+  {
+   "label": "Heroes of the Storm",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q15139655",
+   "sl": 338
+  },
+  {
+   "label": "Hearthstone",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q8262784",
+   "sl": 337
+  },
+  {
+   "label": "Fall Guys",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q85760410",
+   "sl": 336
+  },
+  {
+   "label": "Sea of Thieves",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q20113718",
+   "sl": 335
+  },
+  {
+   "label": "Dead by Daylight",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24514682",
+   "sl": 334
+  },
+  {
+   "label": "Destiny 2",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q29045915",
+   "sl": 333
+  },
+  {
+   "label": "Warframe",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q7969348",
+   "sl": 332
+  },
+  {
+   "label": "Path of Exile",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3790509",
+   "sl": 331
+  },
+  {
+   "label": "The Elder Scrolls Online",
+   "aliases": [
+    "ESO"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q1188904",
+   "sl": 330
+  },
+  {
+   "label": "New World",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q61643718",
+   "sl": 329
+  },
+  {
+   "label": "Throne and Liberty",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q600784",
+   "sl": 328
+  },
+  {
+   "label": "Helldivers 2",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q118645527",
+   "sl": 327
+  },
+  {
+   "label": "Marvel Rivals",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q125175413",
+   "sl": 326
+  },
+  {
+   "label": "XDefiant",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q107578877",
+   "sl": 325
+  },
+  {
+   "label": "The Finals",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q113586393",
+   "sl": 324
+  },
+  {
+   "label": "Palworld",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q113989188",
+   "sl": 323
+  },
+  {
+   "label": "Phasmophobia",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q99990957",
+   "sl": 322
+  },
+  {
+   "label": "FIFA Online 3",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q579353",
+   "sl": 321
+  },
+  {
+   "label": "Star Wars: The Old Republic",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q737308",
+   "sl": 320
+  },
+  {
+   "label": "Star Wars Galaxies",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q55272",
+   "sl": 319
+  },
+  {
+   "label": "Age of Conan",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q392183",
+   "sl": 318
+  },
+  {
+   "label": "Aion",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q406414",
+   "sl": 317
+  },
+  {
+   "label": "Rift",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q637271",
+   "sl": 316
+  },
+  {
+   "label": "Battlefield 2042",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q106686950",
+   "sl": 315
+  },
+  {
+   "label": "Pokémon Go",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20966579",
+   "sl": 314
+  },
+  {
+   "label": "Pokémon Unite",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q96622951",
+   "sl": 313
+  },
+  {
+   "label": "Genshin Impact",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q65059474",
+   "sl": 312
+  },
+  {
+   "label": "Standoff 2",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q105715874",
+   "sl": 311
+  },
+  {
+   "label": "Critical Ops",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q51796801",
+   "sl": 310
+  },
+  {
+   "label": "8 Ball Pool",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 309
+  },
+  {
+   "label": "Ludo King",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q97299546",
+   "sl": 308
+  },
+  {
+   "label": "Arena of Valor",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q55812491",
+   "sl": 307
+  },
+  {
+   "label": "Honor of Kings",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q28360116",
+   "sl": 306
+  },
+  {
+   "label": "Tibia",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q544071",
+   "sl": 304
+  },
+  {
+   "label": "Quake III Arena",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q726545",
+   "sl": 303
+  },
+  {
+   "label": "Unreal Tournament",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q627877",
+   "sl": 302
+  },
+  {
+   "label": "Neverwinter Nights",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q1628944",
+   "sl": 301
+  },
+  {
+   "label": "Albion Online",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q21039865",
+   "sl": 300
+  },
+  {
+   "label": "ARC Raiders",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q110029330",
+   "sl": 298
+  },
+  {
+   "label": "Naraka: Bladepoint",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q104817349",
+   "sl": 297
+  },
+  {
+   "label": "Rocket Arena",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q96419261",
+   "sl": 296
+  },
+  {
+   "label": "Splatoon 3",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q105552720",
+   "sl": 295
+  },
+  {
+   "label": "Foxhole",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q39073579",
+   "sl": 294
+  },
+  {
+   "label": "Squad",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q19792993",
+   "sl": 293
+  },
+  {
+   "label": "Meridian 59",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1921686",
+   "sl": 292
+  }
+ ]
+}

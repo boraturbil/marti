@@ -1,0 +1,451 @@
+{
+ "pool": "krallik",
+ "mode": "a",
+ "yearKind": "bm-uyelik",
+ "source": "curated+wikidata",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Japonya",
+   "aliases": [
+    "Doğan Güneşin Ülkesi",
+    "Japonya Devleti",
+    "Japan"
+   ],
+   "year": 1956,
+   "approx": false,
+   "src": "Q17",
+   "sl": 419
+  },
+  {
+   "label": "Avustralya",
+   "aliases": [
+    "Australia"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q408",
+   "sl": 400
+  },
+  {
+   "label": "Kanada",
+   "aliases": [
+    "Canada"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q16",
+   "sl": 398
+  },
+  {
+   "label": "İspanya",
+   "aliases": [
+    "İspanya Krallığı",
+    "Spain",
+    "Espana"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q29",
+   "sl": 397
+  },
+  {
+   "label": "Birleşik Krallık",
+   "aliases": [
+    "İngiltere",
+    "United Kingdom",
+    "Büyük Britanya",
+    "Britanya",
+    "England"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q145",
+   "sl": 396
+  },
+  {
+   "label": "Norveç",
+   "aliases": [
+    "Norveç Krallığı",
+    "Norway"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q20",
+   "sl": 394
+  },
+  {
+   "label": "Belçika",
+   "aliases": [
+    "Belçika Krallığı",
+    "Belgium"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q31",
+   "sl": 385
+  },
+  {
+   "label": "İsveç",
+   "aliases": [
+    "İsveç Krallığı",
+    "Konungariket Sverige",
+    "Sverige",
+    "Sweden"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q34",
+   "sl": 370
+  },
+  {
+   "label": "Tayland",
+   "aliases": [
+    "Thailand"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q869",
+   "sl": 356
+  },
+  {
+   "label": "Yeni Zelanda",
+   "aliases": [
+    "New Zealand"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q664",
+   "sl": 352
+  },
+  {
+   "label": "Suudi Arabistan",
+   "aliases": [
+    "Suudi Arabistan Krallığı",
+    "Suudistan",
+    "Arabistan",
+    "Saudi Arabia"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q851",
+   "sl": 351
+  },
+  {
+   "label": "Malezya",
+   "aliases": [
+    "Malezya Federasyonu",
+    "Malaysia"
+   ],
+   "year": 1957,
+   "approx": false,
+   "src": "Q833",
+   "sl": 342
+  },
+  {
+   "label": "Lüksemburg",
+   "aliases": [
+    "Lüksemburg Büyük Dükalığı",
+    "Luxembourg"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q32",
+   "sl": 335
+  },
+  {
+   "label": "Fas",
+   "aliases": [
+    "Fas Krallığı",
+    "Morocco"
+   ],
+   "year": 1956,
+   "approx": false,
+   "src": "Q1028",
+   "sl": 335
+  },
+  {
+   "label": "Andorra",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q228",
+   "sl": 333
+  },
+  {
+   "label": "Kamboçya",
+   "aliases": [
+    "Cambodia"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q424",
+   "sl": 332
+  },
+  {
+   "label": "Monako",
+   "aliases": [
+    "Monako Prensliği",
+    "Monaco"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q235",
+   "sl": 322
+  },
+  {
+   "label": "Birleşik Arap Emirlikleri",
+   "aliases": [
+    "BAE",
+    "UAE",
+    "United Arab Emirates"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q878",
+   "sl": 320
+  },
+  {
+   "label": "Lihtenştayn",
+   "aliases": [
+    "Lihtenştayn Prensliği",
+    "Liechtenstein"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q347",
+   "sl": 316
+  },
+  {
+   "label": "Ürdün",
+   "aliases": [
+    "Jordan"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q810",
+   "sl": 314
+  },
+  {
+   "label": "Bahreyn",
+   "aliases": [
+    "Bahreyn Krallığı",
+    "Bahrain"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q398",
+   "sl": 307
+  },
+  {
+   "label": "Butan",
+   "aliases": [
+    "Bhutan"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q917",
+   "sl": 306
+  },
+  {
+   "label": "Kuveyt",
+   "aliases": [
+    "Kuwait"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q817",
+   "sl": 306
+  },
+  {
+   "label": "Brunei",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q921",
+   "sl": 298
+  },
+  {
+   "label": "Umman",
+   "aliases": [
+    "Oman"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q842",
+   "sl": 298
+  },
+  {
+   "label": "Katar",
+   "aliases": [
+    "Qatar"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q846",
+   "sl": 291
+  },
+  {
+   "label": "Papua Yeni Gine",
+   "aliases": [
+    "Papua New Guinea"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q691",
+   "sl": 289
+  },
+  {
+   "label": "Esvatini",
+   "aliases": [
+    "Svaziland",
+    "Swaziland",
+    "Eswatini"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q1050",
+   "sl": 287
+  },
+  {
+   "label": "Jamaika",
+   "aliases": [
+    "Jamaica"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q766",
+   "sl": 283
+  },
+  {
+   "label": "Belize",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q242",
+   "sl": 282
+  },
+  {
+   "label": "Lesotho",
+   "aliases": [
+    "Lesotho Krallığı"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q1013",
+   "sl": 282
+  },
+  {
+   "label": "Bahamalar",
+   "aliases": [
+    "Bahama Adaları",
+    "Bahama Milletler Topluluğu",
+    "Bahamas"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q778",
+   "sl": 281
+  },
+  {
+   "label": "Antigua ve Barbuda",
+   "aliases": [
+    "Antigua",
+    "Antigua and Barbuda"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q781",
+   "sl": 266
+  },
+  {
+   "label": "Tonga",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q678",
+   "sl": 263
+  },
+  {
+   "label": "Tuvalu",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q672",
+   "sl": 255
+  },
+  {
+   "label": "Grenada",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q769",
+   "sl": 253
+  },
+  {
+   "label": "Solomon Adaları",
+   "aliases": [
+    "Solomon Islands"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q685",
+   "sl": 245
+  },
+  {
+   "label": "Saint Kitts ve Nevis",
+   "aliases": [
+    "St. Kitts ve Nevis",
+    "St Kitts and Nevis"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q763",
+   "sl": 239
+  },
+  {
+   "label": "Saint Vincent ve Grenadinler",
+   "aliases": [
+    "St. Vincent ve Grenadinler",
+    "Saint Vincent"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q757",
+   "sl": 238
+  },
+  {
+   "label": "Saint Lucia",
+   "aliases": [
+    "St. Lucia"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q760",
+   "sl": 236
+  },
+  {
+   "label": "Hollanda",
+   "aliases": [
+    "Netherlands",
+    "Holland",
+    "Hollanda Krallığı"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q29999",
+   "sl": 108
+  },
+  {
+   "label": "Danimarka",
+   "aliases": [
+    "Danimarka Krallığı",
+    "Denmark"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q756617",
+   "sl": 56
+  }
+ ]
+}

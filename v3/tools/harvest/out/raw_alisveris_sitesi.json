@@ -1,0 +1,436 @@
+{
+ "pool": "alisveris_sitesi",
+ "mode": "a",
+ "yearKind": "kurulus",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Amazon",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q3884",
+   "sl": 125
+  },
+  {
+   "label": "eBay",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q58024",
+   "sl": 91
+  },
+  {
+   "label": "Alibaba",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1359568",
+   "sl": 70
+  },
+  {
+   "label": "AliExpress",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q29904317",
+   "sl": 50
+  },
+  {
+   "label": "Temu",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q114258161",
+   "sl": 50
+  },
+  {
+   "label": "Shein",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q107377209",
+   "sl": 41
+  },
+  {
+   "label": "Rakuten",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q973054",
+   "sl": 38
+  },
+  {
+   "label": "Flipkart",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1381966",
+   "sl": 36
+  },
+  {
+   "label": "Taobao",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2117484",
+   "sl": 34
+  },
+  {
+   "label": "Craigslist",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q788500",
+   "sl": 31
+  },
+  {
+   "label": "Wildberries",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q24933714",
+   "sl": 31
+  },
+  {
+   "label": "OLX",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1948478",
+   "sl": 28
+  },
+  {
+   "label": "Etsy",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1353939",
+   "sl": 27
+  },
+  {
+   "label": "Zalando",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q136570",
+   "sl": 25
+  },
+  {
+   "label": "Fiverr",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q5410132",
+   "sl": 22
+  },
+  {
+   "label": "Vinted",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q11935495",
+   "sl": 21
+  },
+  {
+   "label": "Shopee",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q54863641",
+   "sl": 21
+  },
+  {
+   "label": "Ozon",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q2365235",
+   "sl": 21
+  },
+  {
+   "label": "Lazada",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q18712406",
+   "sl": 20
+  },
+  {
+   "label": "Wish",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q47796826",
+   "sl": 18
+  },
+  {
+   "label": "ASOS",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q211951",
+   "sl": 18
+  },
+  {
+   "label": "Allegro",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q58014",
+   "sl": 15
+  },
+  {
+   "label": "Zappos",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q147505",
+   "sl": 14
+  },
+  {
+   "label": "Joom",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q60851537",
+   "sl": 13
+  },
+  {
+   "label": "Farfetch",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q18712957",
+   "sl": 12
+  },
+  {
+   "label": "Trendyol",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q20473304",
+   "sl": 11
+  },
+  {
+   "label": "Mercari",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q21019721",
+   "sl": 8
+  },
+  {
+   "label": "Cdiscount",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2943530",
+   "sl": 5
+  },
+  {
+   "label": "Hepsiburada",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "tr:Hepsiburada",
+   "sl": 3
+  },
+  {
+   "label": "n11",
+   "aliases": [
+    "n11.com",
+    "n on bir"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q19612080",
+   "sl": 3
+  },
+  {
+   "label": "Sahibinden",
+   "aliases": [
+    "sahibinden.com"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q7399617",
+   "sl": 3
+  },
+  {
+   "label": "Letgo",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q24204315",
+   "sl": 3
+  },
+  {
+   "label": "Dolap",
+   "aliases": [
+    "Dolap.com"
+   ],
+   "year": 2016,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "GittiGidiyor",
+   "aliases": [
+    "gittigidiyor.com"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q6055267",
+   "sl": 3
+  },
+  {
+   "label": "Çiçeksepeti",
+   "aliases": [
+    "Çiçek Sepeti"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q6084252",
+   "sl": 3
+  },
+  {
+   "label": "Arabam.com",
+   "aliases": [
+    "arabam"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "tr:Arabam.com",
+   "sl": 3
+  },
+  {
+   "label": "Hürriyet Emlak",
+   "aliases": [],
+   "year": 2006,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Emlakjet",
+   "aliases": [],
+   "year": 2006,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "PttAVM",
+   "aliases": [
+    "ptt avm"
+   ],
+   "year": 2012,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Morhipo",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q6068396",
+   "sl": 3
+  },
+  {
+   "label": "Markafoni",
+   "aliases": [],
+   "year": 2008,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Limango",
+   "aliases": [],
+   "year": 2007,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Modanisa",
+   "aliases": [],
+   "year": 2011,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Kitapyurdu",
+   "aliases": [],
+   "year": 2000,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "idefix",
+   "aliases": [],
+   "year": 1999,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Cimri",
+   "aliases": [],
+   "year": 2008,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Akakçe",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "tr:Akakçe",
+   "sl": 3
+  },
+  {
+   "label": "Gardrops",
+   "aliases": [],
+   "year": 2014,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "JD.com",
+   "aliases": [
+    "Jingdong"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "tr:JD.com",
+   "sl": 3
+  },
+  {
+   "label": "MercadoLibre",
+   "aliases": [
+    "Mercado Libre"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "tr:Mercado Libre",
+   "sl": 3
+  },
+  {
+   "label": "Noon",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q60914457",
+   "sl": 3
+  }
+ ],
+ "onay": true
+}

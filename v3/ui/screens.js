@@ -149,7 +149,6 @@
     var table = rowsTable(rows, tx('s.roundTable'));
     if (rows.length) box.appendChild(table);
     var acts = [btn('btn-primary', tx('btn.menu'), '↵', function () { U.act('toMenu'); })];
-    if (!cur.daily && id && id !== 'rota') acts.push(btn('btn-ghost', tx('s.again'), null, function () { U.act('selectMode', id); }));
     box.appendChild(h('div', { class: 'acts' }, acts));
     startIntro(eraTitle() || modeLabel(id), d.score || 0, d.max || 500);
   }
@@ -240,6 +239,7 @@
       ]),
       grid
     ]);
+    if (ui.parts.leader) box.appendChild(ui.parts.leader.dayLine());
     // yeni güne geri sayım: sorular her gece 00:00'da yenilenir
     var CD = ui.parts.countdown;
     if (CD) box.appendChild(h('div', { class: 'ds-next' }, [
@@ -331,7 +331,7 @@
       els.center = h('main', { class: 'center' }, [els.sumBody]);
       U.append(sec, [header(tx('s.header')), els.center, foot([['↵', tx('key.selected')], ['Esc', tx('key.menu')]])]);
     },
-    onShow: function () { focusFirst(els.sumBody); },
+    onShow: function () { focusFirst(els.sumBody.querySelector('.acts') || els.sumBody); },
     onHide: function () { endIntro(); },
     onKey: function (e) {
       // açılış kartı sürerken tuş yalnız kartı atlar

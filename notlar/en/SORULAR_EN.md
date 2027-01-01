@@ -19,7 +19,7 @@ COMMON, RARE and the four combined modes are off for these.
 - ELECTRONICS BRAND: Nvidia alone has 37%: stock market news
 - SUMMER OLYMPICS HOST CITY: city page views say nothing about the Olympics
 
-## Year conflicts to decide (110 rows, not changed)
+## Year conflicts (110 rows; 2027-01-02: all corrected by `year_fixes.json` except early access games and a few correct ones)
 The year is copied from the Turkish pool; the second year is the one in the Wikipedia title or Wikidata description of the same item. Most movies look like the year of an older work with the same name. The same years are in the Turkish edition. Rows with a share matter most: in the combined modes they pair the views of one work with the year of another. This is a lower bound: it only finds rows whose title or description states a year, more than 2 years apart. Not all are errors: early access games (Factorio, Subnautica, Valheim) and rebuilt stadiums can have two valid years.
 | subject | row | year in pool | year of the item | QID | share % |
 |---|---|---|---|---|---|

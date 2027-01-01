@@ -10,7 +10,7 @@ const METIN = {
     b1: 'Üç adımda oyun', adim: ['Oyna düğmesine bas. Pusula seni sırayla 8 yöne götürür, her yönde 3 soru var.', 'Soruyu oku, yönün ne istediğini düşün ve 30 saniye içinde tek bir cevap yaz.', 'Puanını gör, gün sonunda sonucunu cevapları belli etmeden paylaş.'],
     b2: 'Sekiz yön, sekiz mod', mod: [['Yaygın', 'En çok yazılan cevabı söyle.'], ['Nadir', 'En az yazılan ama geçerli cevabı söyle.'], ['En eski', 'En erken tarihli cevabı söyle.'], ['En yeni', 'En geç tarihli cevabı söyle.'], ['Klasik', 'Hem eski hem yaygın cevabı söyle.'], ['Gündem', 'Hem yeni hem yaygın cevabı söyle.'], ['Antika', 'Hem eski hem nadir cevabı söyle.'], ['Keşif', 'Hem yeni hem nadir cevabı söyle.']],
     b3: 'Puanlar', puan: 'Tam isabet 100, çok yakın 70, yakın 50, uzak 30, zayıf 10 puan. Geçersiz ya da boş cevap puan getirmez. Bir günde en çok 2400 puan toplanır.',
-    b4: 'Sık sorulanlar', sss: [['Pusulla ücretsiz mi?', 'Evet. Tarayıcıda ücretsiz oynanır; üyelik ve reklam yoktur.'], ['Yeni sorular ne zaman gelir?', 'Her gece 00.00’da, cihazının saatine göre.'], ['Yarıda bırakırsam ne olur?', 'İlerlemen cihazında saklanır, aynı gün içinde kaldığın yerden devam edersin.'], ['Telefonda oynanır mı?', 'Evet, telefon ve bilgisayar tarayıcısında çalışır. Android ve iPhone uygulamaları hazırlanıyor.'], ['Verilerim toplanıyor mu?', 'Hayır. İlerlemen ve cevapların yalnız kendi cihazında durur.']],
+    b4: 'Sık sorulanlar', sss: [['Pusulla ücretsiz mi?', 'Evet. Tarayıcıda ücretsiz oynanır; üyelik ve reklam yoktur.'], ['Yeni sorular ne zaman gelir?', 'Her gece Türkiye saatiyle 00.00’da.'], ['Yarıda bırakırsam ne olur?', 'İlerlemen cihazında saklanır, aynı gün içinde kaldığın yerden devam edersin.'], ['Telefonda oynanır mı?', 'Evet, telefon ve bilgisayar tarayıcısında çalışır. Android ve iPhone uygulamaları hazırlanıyor.'], ['Verilerim toplanıyor mu?', 'Hayır. İlerlemen ve cevapların yalnız kendi cihazında durur.']],
     diger: 'English', giz: 'Gizlilik politikası', ana: 'Pusulla' },
   en: {
     title: 'Pusulla: a free daily trivia game with a compass', desc: 'Pusulla is a free daily trivia game. 24 questions from 8 compass directions, one answer in 30 seconds. Playable in Turkish now, English edition in development.',
@@ -24,7 +24,7 @@ const METIN = {
     diger: 'Türkçe', giz: 'Privacy policy (Turkish)', ana: 'Pusulla' } };
 
 // İngilizce oyun yayındayken (v3/config.js EN_READY: true) İngilizce sayfanın değişen metinleri
-const EN_HAZIR = { ...METIN.en, desc: 'Pusulla is a free daily trivia game. 24 questions from 8 compass directions, one answer in 30 seconds. No sign-up, no ads.', not: '', oyna: 'Play now', giz: 'Privacy policy',
+const EN_HAZIR = { ...METIN.en, desc: 'Pusulla is a free daily trivia game. 24 questions from 8 compass directions, one answer in 30 seconds. No sign-up, no ads.', not: '', oyna: 'Play now', alt: [METIN.en.alt[0], METIN.en.alt[1], 'Pusulla result card: the score and one example answer from each tier'], giz: 'Privacy policy',
   giris: 'Pusulla is a free daily trivia game that asks everyone the same 24 questions each day. A question such as “Name a country” has many correct answers. The compass decides which one scores: the most popular, the rarest, the oldest or the newest.',
   mod: [['Common', 'Name the most popular answer.'], ['Rare', 'Name a valid answer that few people look up.'], ['Oldest', 'Name the answer with the earliest date.'], ['Newest', 'Name the answer with the latest date.'], ['Classic', 'Name an answer that is both old and popular.'], ['Trending', 'Name an answer that is both new and popular.'], ['Antique', 'Name an answer that is both old and rare.'], ['Discovery', 'Name an answer that is both new and rare.']],
   sss: METIN.en.sss.map(([s, c]) => s === 'Can I play in English?' ? [s, 'Yes. The English edition has its own questions and its own daily game. A Turkish edition is available too.'] : [s, c]).concat([['How is popularity measured?', 'By how often each answer is looked up on English Wikipedia, not by what other players type.']]) };
@@ -90,7 +90,7 @@ footer { padding: 20px 20px calc(32px + env(safe-area-inset-bottom, 0px)); borde
 <a class="oyna" href="${oyun}">${m.oyna}</a>
 </div></header>
 <main><div class="ic">
-<div class="kare">${KARE.map(([f, w, h], i) => `<img src="${kok}tanitim/${f}.webp" width="${w}" height="${h}" alt="${esc(m.alt[i])}"${i ? ' loading="lazy"' : ''}>`).join('')}</div>
+<div class="kare">${KARE.map(([f, w, h], i) => `<img src="${kok}tanitim/${ing ? 'en-' : ''}${f}.webp" width="${w}" height="${h}" alt="${esc(m.alt[i])}"${i ? ' loading="lazy"' : ''}>`).join('')}</div>
 <h2>${m.b1}</h2>
 <ol>${m.adim.map((x) => `<li>${x}</li>`).join('')}</ol>
 <h2>${m.b2}</h2>

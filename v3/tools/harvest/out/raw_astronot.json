@@ -1,0 +1,870 @@
+{
+ "pool": "astronot",
+ "mode": "a",
+ "yearKind": "dogum",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Neil Armstrong",
+   "aliases": [
+    "Armstrong"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q1615",
+   "sl": 399
+  },
+  {
+   "label": "Buzz Aldrin",
+   "aliases": [
+    "Aldrin"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q2252",
+   "sl": 398
+  },
+  {
+   "label": "Michael Collins",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q104859",
+   "sl": 397
+  },
+  {
+   "label": "Yuri Gagarin",
+   "aliases": [
+    "Gagarin"
+   ],
+   "year": 1934,
+   "approx": false,
+   "src": "Q7327",
+   "sl": 396
+  },
+  {
+   "label": "Valentina Tereşkova",
+   "aliases": [
+    "Tereshkova",
+    "Tereşkova"
+   ],
+   "year": 1937,
+   "approx": false,
+   "src": "Q44371",
+   "sl": 395
+  },
+  {
+   "label": "Alper Gezeravcı",
+   "aliases": [
+    "Gezeravcı"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q118093594",
+   "sl": 394
+  },
+  {
+   "label": "Tuva Cihangir Atasever",
+   "aliases": [
+    "Cihangir Atasever",
+    "Atasever"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q118096833",
+   "sl": 393
+  },
+  {
+   "label": "Aleksey Leonov",
+   "aliases": [
+    "Leonov"
+   ],
+   "year": 1934,
+   "approx": false,
+   "src": "m",
+   "sl": 392
+  },
+  {
+   "label": "John Glenn",
+   "aliases": [
+    "Glenn"
+   ],
+   "year": 1921,
+   "approx": false,
+   "src": "Q182642",
+   "sl": 391
+  },
+  {
+   "label": "Alan Shepard",
+   "aliases": [
+    "Shepard"
+   ],
+   "year": 1923,
+   "approx": false,
+   "src": "Q174979",
+   "sl": 390
+  },
+  {
+   "label": "Sally Ride",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "Q49285",
+   "sl": 389
+  },
+  {
+   "label": "Chris Hadfield",
+   "aliases": [
+    "Hadfield"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "Q1076962",
+   "sl": 388
+  },
+  {
+   "label": "Scott Kelly",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q362190",
+   "sl": 387
+  },
+  {
+   "label": "Mark Kelly",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q357510",
+   "sl": 386
+  },
+  {
+   "label": "Jim Lovell",
+   "aliases": [
+    "Lovell"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "Q111240",
+   "sl": 385
+  },
+  {
+   "label": "Gus Grissom",
+   "aliases": [
+    "Grissom"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q110879",
+   "sl": 384
+  },
+  {
+   "label": "Pete Conrad",
+   "aliases": [
+    "Conrad"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q213076",
+   "sl": 383
+  },
+  {
+   "label": "Gene Cernan",
+   "aliases": [
+    "Cernan"
+   ],
+   "year": 1934,
+   "approx": false,
+   "src": "Q158486",
+   "sl": 382
+  },
+  {
+   "label": "John Young",
+   "aliases": [
+    "Young"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q107667",
+   "sl": 381
+  },
+  {
+   "label": "Peggy Whitson",
+   "aliases": [
+    "Whitson"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q235523",
+   "sl": 380
+  },
+  {
+   "label": "Christina Koch",
+   "aliases": [
+    "Koch"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q13500192",
+   "sl": 379
+  },
+  {
+   "label": "Jessica Meir",
+   "aliases": [
+    "Meir"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "Q4795114",
+   "sl": 378
+  },
+  {
+   "label": "Tim Peake",
+   "aliases": [
+    "Peake"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q518012",
+   "sl": 377
+  },
+  {
+   "label": "Samantha Cristoforetti",
+   "aliases": [
+    "Cristoforetti"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "Q379039",
+   "sl": 376
+  },
+  {
+   "label": "Luca Parmitano",
+   "aliases": [
+    "Parmitano"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q1394857",
+   "sl": 375
+  },
+  {
+   "label": "Thomas Pesquet",
+   "aliases": [
+    "Pesquet"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q512266",
+   "sl": 374
+  },
+  {
+   "label": "Mae Jemison",
+   "aliases": [
+    "Jemison"
+   ],
+   "year": 1956,
+   "approx": false,
+   "src": "Q34091",
+   "sl": 373
+  },
+  {
+   "label": "Christa McAuliffe",
+   "aliases": [
+    "McAuliffe"
+   ],
+   "year": 1948,
+   "approx": false,
+   "src": "Q229674",
+   "sl": 372
+  },
+  {
+   "label": "Judith Resnik",
+   "aliases": [
+    "Resnik"
+   ],
+   "year": 1949,
+   "approx": false,
+   "src": "Q49284",
+   "sl": 371
+  },
+  {
+   "label": "Kalpana Chawla",
+   "aliases": [
+    "Chawla"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q237879",
+   "sl": 370
+  },
+  {
+   "label": "Yang Liwei",
+   "aliases": [
+    "Liwei"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q147581",
+   "sl": 369
+  },
+  {
+   "label": "Rakesh Sharma",
+   "aliases": [
+    "Sharma"
+   ],
+   "year": 1949,
+   "approx": false,
+   "src": "Q325205",
+   "sl": 368
+  },
+  {
+   "label": "Dennis Tito",
+   "aliases": [
+    "Tito"
+   ],
+   "year": 1940,
+   "approx": false,
+   "src": "Q210184",
+   "sl": 367
+  },
+  {
+   "label": "Gherman Titov",
+   "aliases": [
+    "Titov"
+   ],
+   "year": 1935,
+   "approx": false,
+   "src": "Q152298",
+   "sl": 366
+  },
+  {
+   "label": "Svetlana Savitskaya",
+   "aliases": [
+    "Savitskaya"
+   ],
+   "year": 1948,
+   "approx": false,
+   "src": "Q152318",
+   "sl": 365
+  },
+  {
+   "label": "Sergey Krikalyov",
+   "aliases": [
+    "Krikalyov"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q313815",
+   "sl": 364
+  },
+  {
+   "label": "Valeri Polyakov",
+   "aliases": [
+    "Polyakov"
+   ],
+   "year": 1942,
+   "approx": false,
+   "src": "Q317792",
+   "sl": 363
+  },
+  {
+   "label": "Oleg Kononenko",
+   "aliases": [
+    "Kononenko"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q375659",
+   "sl": 362
+  },
+  {
+   "label": "Vladimir Komarov",
+   "aliases": [
+    "Komarov"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "Q104865",
+   "sl": 361
+  },
+  {
+   "label": "Eileen Collins",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q229635",
+   "sl": 360
+  },
+  {
+   "label": "Sunita Williams",
+   "aliases": [
+    "Suni Williams",
+    "Williams"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q55177",
+   "sl": 359
+  },
+  {
+   "label": "Butch Wilmore",
+   "aliases": [
+    "Wilmore"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q554409",
+   "sl": 358
+  },
+  {
+   "label": "Victor Glover",
+   "aliases": [
+    "Glover"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q13499227",
+   "sl": 357
+  },
+  {
+   "label": "Reid Wiseman",
+   "aliases": [
+    "Wiseman"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q3116390",
+   "sl": 356
+  },
+  {
+   "label": "Jeremy Hansen",
+   "aliases": [
+    "Hansen"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q1687593",
+   "sl": 355
+  },
+  {
+   "label": "Michael López-Alegría",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q375202",
+   "sl": 354
+  },
+  {
+   "label": "Walter Villadei",
+   "aliases": [
+    "Villadei"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q108392200",
+   "sl": 353
+  },
+  {
+   "label": "Marcus Wandt",
+   "aliases": [
+    "Wandt"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q115388065",
+   "sl": 352
+  },
+  {
+   "label": "Anousheh Ansari",
+   "aliases": [
+    "Ansari"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q17519",
+   "sl": 351
+  },
+  {
+   "label": "Jared Isaacman",
+   "aliases": [
+    "Isaacman"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q6160001",
+   "sl": 350
+  },
+  {
+   "label": "Ulf Merbold",
+   "aliases": [
+    "Merbold"
+   ],
+   "year": 1941,
+   "approx": false,
+   "src": "Q215124",
+   "sl": 349
+  },
+  {
+   "label": "Alexander Gerst",
+   "aliases": [
+    "Gerst"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q71248",
+   "sl": 348
+  },
+  {
+   "label": "Helen Sharman",
+   "aliases": [
+    "Sharman"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q237473",
+   "sl": 347
+  },
+  {
+   "label": "Jean-Loup Chrétien",
+   "aliases": [
+    "Chrétien"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "Q434205",
+   "sl": 346
+  },
+  {
+   "label": "Koichi Wakata",
+   "aliases": [
+    "Wakata"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q375566",
+   "sl": 345
+  },
+  {
+   "label": "Sultan Al Neyadi",
+   "aliases": [
+    "Neyadi"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q56486505",
+   "sl": 344
+  },
+  {
+   "label": "Carl Sagan",
+   "aliases": [
+    "Sagan"
+   ],
+   "year": 1934,
+   "approx": false,
+   "src": "Q410",
+   "sl": 343
+  },
+  {
+   "label": "Stephen Hawking",
+   "aliases": [
+    "Hawking"
+   ],
+   "year": 1942,
+   "approx": false,
+   "src": "Q17714",
+   "sl": 342
+  },
+  {
+   "label": "Wernher von Braun",
+   "aliases": [
+    "Braun"
+   ],
+   "year": 1912,
+   "approx": false,
+   "src": "Q57384",
+   "sl": 341
+  },
+  {
+   "label": "Sergey Korolyov",
+   "aliases": [
+    "Korolev",
+    "Korolyov"
+   ],
+   "year": 1907,
+   "approx": false,
+   "src": "Q170842",
+   "sl": 340
+  },
+  {
+   "label": "Konstantin Tsiolkovski",
+   "aliases": [
+    "Tsiolkovski"
+   ],
+   "year": 1857,
+   "approx": false,
+   "src": "Q41239",
+   "sl": 339
+  },
+  {
+   "label": "Robert Goddard",
+   "aliases": [
+    "Goddard"
+   ],
+   "year": 1882,
+   "approx": false,
+   "src": "Q182546",
+   "sl": 338
+  },
+  {
+   "label": "Edwin Hubble",
+   "aliases": [
+    "Hubble"
+   ],
+   "year": 1889,
+   "approx": false,
+   "src": "Q43027",
+   "sl": 337
+  },
+  {
+   "label": "Galileo Galilei",
+   "aliases": [
+    "Galileo",
+    "Galilei"
+   ],
+   "year": 1564,
+   "approx": false,
+   "src": "Q307",
+   "sl": 336
+  },
+  {
+   "label": "Johannes Kepler",
+   "aliases": [
+    "Kepler"
+   ],
+   "year": 1571,
+   "approx": false,
+   "src": "Q8963",
+   "sl": 335
+  },
+  {
+   "label": "Nikolas Kopernik",
+   "aliases": [
+    "Kopernik"
+   ],
+   "year": 1473,
+   "approx": false,
+   "src": "m",
+   "sl": 334
+  },
+  {
+   "label": "Isaac Newton",
+   "aliases": [
+    "Newton"
+   ],
+   "year": 1643,
+   "approx": false,
+   "src": "Q935",
+   "sl": 333
+  },
+  {
+   "label": "Ali Kuşçu",
+   "aliases": [
+    "Kuşçu"
+   ],
+   "year": 1403,
+   "approx": false,
+   "src": "Q423644",
+   "sl": 332
+  },
+  {
+   "label": "Uluğ Bey",
+   "aliases": [],
+   "year": 1394,
+   "approx": false,
+   "src": "Q486088",
+   "sl": 331
+  },
+  {
+   "label": "Takiyüddin",
+   "aliases": [],
+   "year": 1526,
+   "approx": false,
+   "src": "Q1379164",
+   "sl": 330
+  },
+  {
+   "label": "El-Battani",
+   "aliases": [
+    "Battani"
+   ],
+   "year": 858,
+   "approx": true,
+   "src": "m",
+   "sl": 329
+  },
+  {
+   "label": "Batlamyus",
+   "aliases": [
+    "Ptolemy"
+   ],
+   "year": 100,
+   "approx": true,
+   "src": "Q34943",
+   "sl": 328
+  },
+  {
+   "label": "Neil deGrasse Tyson",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q310903",
+   "sl": 327
+  },
+  {
+   "label": "Katherine Johnson",
+   "aliases": [
+    "Johnson"
+   ],
+   "year": 1918,
+   "approx": false,
+   "src": "Q11740",
+   "sl": 326
+  },
+  {
+   "label": "Margaret Hamilton",
+   "aliases": [
+    "Hamilton"
+   ],
+   "year": 1936,
+   "approx": false,
+   "src": "Q11628",
+   "sl": 325
+  },
+  {
+   "label": "Elon Musk",
+   "aliases": [
+    "Musk"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q317521",
+   "sl": 324
+  },
+  {
+   "label": "Edmond Halley",
+   "aliases": [
+    "Halley"
+   ],
+   "year": 1656,
+   "approx": false,
+   "src": "Q47434",
+   "sl": 323
+  },
+  {
+   "label": "William Herschel",
+   "aliases": [
+    "Herschel"
+   ],
+   "year": 1738,
+   "approx": false,
+   "src": "Q14277",
+   "sl": 322
+  },
+  {
+   "label": "Vera Rubin",
+   "aliases": [
+    "Rubin"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "Q234888",
+   "sl": 321
+  },
+  {
+   "label": "Michio Kaku",
+   "aliases": [
+    "Kaku"
+   ],
+   "year": 1947,
+   "approx": false,
+   "src": "Q486882",
+   "sl": 320
+  },
+  {
+   "label": "Brian May",
+   "aliases": [],
+   "year": 1947,
+   "approx": false,
+   "src": "Q15873",
+   "sl": 319
+  },
+  {
+   "label": "Umut Yıldız",
+   "aliases": [],
+   "year": null,
+   "approx": false,
+   "src": "m",
+   "sl": 318
+  },
+  {
+   "label": "Feryal Özel",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q5445619",
+   "sl": 317
+  },
+  {
+   "label": "Dilhan Eryurt",
+   "aliases": [
+    "Eryurt"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q6096461",
+   "sl": 316
+  },
+  {
+   "label": "Tycho Brahe",
+   "aliases": [
+    "Brahe"
+   ],
+   "year": 1546,
+   "approx": false,
+   "src": "Q36620",
+   "sl": 315
+  },
+  {
+   "label": "Charles Messier",
+   "aliases": [
+    "Messier"
+   ],
+   "year": 1730,
+   "approx": false,
+   "src": "Q14524",
+   "sl": 314
+  },
+  {
+   "label": "Jeff Bezos",
+   "aliases": [
+    "Bezos"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q312556",
+   "sl": 313
+  },
+  {
+   "label": "William Shatner",
+   "aliases": [
+    "Shatner"
+   ],
+   "year": 1931,
+   "approx": false,
+   "src": "Q16297",
+   "sl": 312
+  }
+ ]
+}

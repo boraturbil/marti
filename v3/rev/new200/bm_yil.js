@@ -1,0 +1,3 @@
+// BM'ye katılış yılları (Vikiveri P463=Q1065, başlangıç tarihi) -> work_N/bm.json
+const {querySparql,val}=require('../../tools/harvest/lib/sparql');const fs=require('fs');
+(async()=>{const R=await querySparql(`SELECT ?c ?l ?y WHERE { ?c p:P463 ?s . ?s ps:P463 wd:Q1065 ; pq:P580 ?t . ?c wdt:P31/wdt:P279* wd:Q3624078 . BIND(YEAR(?t) AS ?y) ?c rdfs:label ?l FILTER(LANG(?l)="tr") }`);const m={};for(const r of R){const q=val(r,'c').split('/').pop();(m[q]=m[q]||{l:val(r,'l'),y:[]}).y.push(+val(r,'y'))}for(const q in m)m[q].y=[...new Set(m[q].y)].sort();fs.writeFileSync(__dirname+'/work_N/bm.json',JSON.stringify(m));console.log(Object.keys(m).length,Object.values(m).map(x=>x.l+' '+x.y.join('/')).join('; '))})()

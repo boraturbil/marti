@@ -1,0 +1,333 @@
+{
+ "pool": "atletizm_bransi",
+ "mode": "a",
+ "yearKind": "olimpiyat-ilk",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "100 Metre",
+   "aliases": [
+    "100 metre koşusu"
+   ],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 399
+  },
+  {
+   "label": "400 Metre",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 398
+  },
+  {
+   "label": "800 Metre",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 397
+  },
+  {
+   "label": "1500 Metre",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 396
+  },
+  {
+   "label": "Maraton",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 395
+  },
+  {
+   "label": "110 Metre Engelli",
+   "aliases": [
+    "Engelli Koşu",
+    "Engelli"
+   ],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 394
+  },
+  {
+   "label": "Uzun Atlama",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 393
+  },
+  {
+   "label": "Yüksek Atlama",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 392
+  },
+  {
+   "label": "Sırıkla Atlama",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 391
+  },
+  {
+   "label": "Üç Adım Atlama",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 390
+  },
+  {
+   "label": "Gülle Atma",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 389
+  },
+  {
+   "label": "Disk Atma",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "m",
+   "sl": 388
+  },
+  {
+   "label": "200 Metre",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 387
+  },
+  {
+   "label": "400 Metre Engelli",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 386
+  },
+  {
+   "label": "3000 Metre Engelli",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "m",
+   "sl": 385
+  },
+  {
+   "label": "Çekiç Atma",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Cirit Atma",
+   "aliases": [],
+   "year": 1908,
+   "approx": false,
+   "src": "m",
+   "sl": 383
+  },
+  {
+   "label": "Dekatlon",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "5000 Metre",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "m",
+   "sl": 381
+  },
+  {
+   "label": "10.000 Metre",
+   "aliases": [
+    "10 bin metre"
+   ],
+   "year": 1912,
+   "approx": false,
+   "src": "m",
+   "sl": 380
+  },
+  {
+   "label": "4x100 Bayrak",
+   "aliases": [
+    "4x100 metre bayrak yarışı",
+    "Bayrak Yarışı",
+    "Bayrak Koşusu",
+    "Bayrak"
+   ],
+   "year": 1912,
+   "approx": false,
+   "src": "m",
+   "sl": 379
+  },
+  {
+   "label": "4x400 Bayrak",
+   "aliases": [
+    "4x400 metre bayrak yarışı"
+   ],
+   "year": 1912,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Pentatlon",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "m",
+   "sl": 377
+  },
+  {
+   "label": "100 Metre Engelli",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "m",
+   "sl": 376
+  },
+  {
+   "label": "80 Metre Engelli",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "m",
+   "sl": 375
+  },
+  {
+   "label": "Heptatlon",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "20 Kilometre Yürüyüş",
+   "aliases": [
+    "Yürüyüş"
+   ],
+   "year": 1956,
+   "approx": false,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "50 Kilometre Yürüyüş",
+   "aliases": [],
+   "year": 1932,
+   "approx": false,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "Karışık 4x400 Bayrak",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "Halat Çekme",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "Kros Koşusu",
+   "aliases": [
+    "Kros"
+   ],
+   "year": 1912,
+   "approx": false,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "60 Metre",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 368
+  },
+  {
+   "label": "Taş Atma",
+   "aliases": [],
+   "year": 1906,
+   "approx": false,
+   "src": "m",
+   "sl": 367
+  },
+  {
+   "label": "Durarak Uzun Atlama",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Durarak Yüksek Atlama",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Maraton Yürüyüşü Karışık Takım",
+   "aliases": [
+    "Yürüyüş Karışık Takım"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "10 Kilometre Yürüyüş",
+   "aliases": [],
+   "year": 1912,
+   "approx": false,
+   "src": "m",
+   "sl": 363
+  },
+  {
+   "label": "3000 Metre",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "m",
+   "sl": 362
+  }
+ ]
+}

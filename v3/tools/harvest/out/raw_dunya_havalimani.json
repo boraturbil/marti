@@ -1,0 +1,870 @@
+{
+ "pool": "dunya_havalimani",
+ "mode": "a",
+ "yearKind": "acilis",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "İstanbul Havalimanı",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q3661908",
+   "sl": 399
+  },
+  {
+   "label": "Atatürk Havalimanı",
+   "aliases": [
+    "Yeşilköy"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "m",
+   "sl": 398
+  },
+  {
+   "label": "Sabiha Gökçen Havalimanı",
+   "aliases": [
+    "Sabiha Gökçen"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q723622",
+   "sl": 397
+  },
+  {
+   "label": "Esenboğa Havalimanı",
+   "aliases": [
+    "Esenboğa"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q430490",
+   "sl": 396
+  },
+  {
+   "label": "Antalya Havalimanı",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q827480",
+   "sl": 395
+  },
+  {
+   "label": "Adnan Menderes Havalimanı",
+   "aliases": [
+    "Adnan Menderes"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q504382",
+   "sl": 394
+  },
+  {
+   "label": "Heathrow",
+   "aliases": [
+    "Londra Heathrow"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q8691",
+   "sl": 393
+  },
+  {
+   "label": "Gatwick",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q8703",
+   "sl": 392
+  },
+  {
+   "label": "Stansted",
+   "aliases": [],
+   "year": 1943,
+   "approx": false,
+   "src": "Q8709",
+   "sl": 391
+  },
+  {
+   "label": "Luton",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "Q8712",
+   "sl": 390
+  },
+  {
+   "label": "Charles de Gaulle",
+   "aliases": [
+    "Paris Charles de Gaulle"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q16045941",
+   "sl": 389
+  },
+  {
+   "label": "Orly",
+   "aliases": [
+    "Paris Orly"
+   ],
+   "year": 1932,
+   "approx": false,
+   "src": "m",
+   "sl": 388
+  },
+  {
+   "label": "Frankfurt Havalimanı",
+   "aliases": [
+    "Frankfurt"
+   ],
+   "year": 1936,
+   "approx": false,
+   "src": "Q46033",
+   "sl": 387
+  },
+  {
+   "label": "Münih Havalimanı",
+   "aliases": [
+    "Münih"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q131402",
+   "sl": 386
+  },
+  {
+   "label": "Berlin Brandenburg",
+   "aliases": [
+    "Berlin Havalimanı"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q160556",
+   "sl": 385
+  },
+  {
+   "label": "Berlin Tegel",
+   "aliases": [
+    "Tegel"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "m",
+   "sl": 384
+  },
+  {
+   "label": "Tempelhof",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "m",
+   "sl": 383
+  },
+  {
+   "label": "Schiphol",
+   "aliases": [
+    "Amsterdam Schiphol"
+   ],
+   "year": 1916,
+   "approx": false,
+   "src": "Q9694",
+   "sl": 382
+  },
+  {
+   "label": "JFK",
+   "aliases": [
+    "John F. Kennedy"
+   ],
+   "year": 1948,
+   "approx": false,
+   "src": "Q8685",
+   "sl": 381
+  },
+  {
+   "label": "LaGuardia",
+   "aliases": [],
+   "year": 1939,
+   "approx": false,
+   "src": "Q319654",
+   "sl": 380
+  },
+  {
+   "label": "Newark",
+   "aliases": [],
+   "year": 1928,
+   "approx": false,
+   "src": "m",
+   "sl": 379
+  },
+  {
+   "label": "O'Hare",
+   "aliases": [
+    "Chicago O'Hare"
+   ],
+   "year": 1944,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "LAX",
+   "aliases": [
+    "Los Angeles Havalimanı"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "m",
+   "sl": 377
+  },
+  {
+   "label": "Atlanta",
+   "aliases": [
+    "Hartsfield-Jackson"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q214861",
+   "sl": 376
+  },
+  {
+   "label": "Dallas Fort Worth",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "m",
+   "sl": 375
+  },
+  {
+   "label": "San Francisco Havalimanı",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "m",
+   "sl": 374
+  },
+  {
+   "label": "Denver",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q3705561",
+   "sl": 373
+  },
+  {
+   "label": "Miami Havalimanı",
+   "aliases": [],
+   "year": 1928,
+   "approx": false,
+   "src": "m",
+   "sl": 372
+  },
+  {
+   "label": "Dubai Havalimanı",
+   "aliases": [
+    "Dubai"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "m",
+   "sl": 371
+  },
+  {
+   "label": "Al Maktum",
+   "aliases": [
+    "Al Maktoum"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "m",
+   "sl": 370
+  },
+  {
+   "label": "Hamad",
+   "aliases": [
+    "Doha Hamad"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "m",
+   "sl": 369
+  },
+  {
+   "label": "Abu Dabi Havalimanı",
+   "aliases": [
+    "Zayed"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q643562",
+   "sl": 368
+  },
+  {
+   "label": "Changi",
+   "aliases": [
+    "Singapur Changi"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "m",
+   "sl": 367
+  },
+  {
+   "label": "Hong Kong Havalimanı",
+   "aliases": [
+    "Chek Lap Kok"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 366
+  },
+  {
+   "label": "Kai Tak",
+   "aliases": [],
+   "year": 1925,
+   "approx": false,
+   "src": "m",
+   "sl": 365
+  },
+  {
+   "label": "Narita",
+   "aliases": [
+    "Tokyo Narita"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q3870432",
+   "sl": 364
+  },
+  {
+   "label": "Haneda",
+   "aliases": [
+    "Tokyo Haneda"
+   ],
+   "year": 1931,
+   "approx": false,
+   "src": "m",
+   "sl": 363
+  },
+  {
+   "label": "Kansai",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "m",
+   "sl": 362
+  },
+  {
+   "label": "Incheon",
+   "aliases": [
+    "Seul Incheon"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "Gimpo",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "m",
+   "sl": 360
+  },
+  {
+   "label": "Pekin Başkent",
+   "aliases": [
+    "Pekin Havalimanı"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "m",
+   "sl": 359
+  },
+  {
+   "label": "Pekin Daxing",
+   "aliases": [
+    "Daxing"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "m",
+   "sl": 358
+  },
+  {
+   "label": "Şanghay Pudong",
+   "aliases": [
+    "Pudong"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "m",
+   "sl": 357
+  },
+  {
+   "label": "Bangkok Suvarnabhumi",
+   "aliases": [
+    "Suvarnabhumi"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "m",
+   "sl": 356
+  },
+  {
+   "label": "Don Mueang",
+   "aliases": [],
+   "year": 1914,
+   "approx": false,
+   "src": "m",
+   "sl": 355
+  },
+  {
+   "label": "Kuala Lumpur Havalimanı",
+   "aliases": [
+    "KLIA"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q500253",
+   "sl": 354
+  },
+  {
+   "label": "Indira Gandhi",
+   "aliases": [
+    "Delhi Havalimanı"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "m",
+   "sl": 353
+  },
+  {
+   "label": "Fiumicino",
+   "aliases": [
+    "Roma Fiumicino",
+    "Leonardo da Vinci"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q19101",
+   "sl": 352
+  },
+  {
+   "label": "Ciampino",
+   "aliases": [],
+   "year": 1916,
+   "approx": false,
+   "src": "m",
+   "sl": 351
+  },
+  {
+   "label": "Malpensa",
+   "aliases": [
+    "Milano Malpensa"
+   ],
+   "year": 1948,
+   "approx": false,
+   "src": "m",
+   "sl": 350
+  },
+  {
+   "label": "Barselona El Prat",
+   "aliases": [
+    "El Prat"
+   ],
+   "year": 1918,
+   "approx": false,
+   "src": "m",
+   "sl": 349
+  },
+  {
+   "label": "Madrid Barajas",
+   "aliases": [
+    "Barajas"
+   ],
+   "year": 1931,
+   "approx": false,
+   "src": "Q166276",
+   "sl": 348
+  },
+  {
+   "label": "Lizbon Havalimanı",
+   "aliases": [],
+   "year": 1942,
+   "approx": false,
+   "src": "Q403671",
+   "sl": 347
+  },
+  {
+   "label": "Zürih Havalimanı",
+   "aliases": [
+    "Zürih"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q15114",
+   "sl": 346
+  },
+  {
+   "label": "Cenevre Havalimanı",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "Q289972",
+   "sl": 345
+  },
+  {
+   "label": "Viyana Havalimanı",
+   "aliases": [
+    "Schwechat"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "m",
+   "sl": 344
+  },
+  {
+   "label": "Brüksel Havalimanı",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q28934",
+   "sl": 343
+  },
+  {
+   "label": "Kopenhag Kastrup",
+   "aliases": [
+    "Kastrup"
+   ],
+   "year": 1925,
+   "approx": false,
+   "src": "m",
+   "sl": 342
+  },
+  {
+   "label": "Stockholm Arlanda",
+   "aliases": [
+    "Arlanda"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "m",
+   "sl": 341
+  },
+  {
+   "label": "Oslo Gardermoen",
+   "aliases": [
+    "Gardermoen"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 340
+  },
+  {
+   "label": "Helsinki Vantaa",
+   "aliases": [
+    "Helsinki"
+   ],
+   "year": 1952,
+   "approx": false,
+   "src": "Q1757",
+   "sl": 339
+  },
+  {
+   "label": "Atina Havalimanı",
+   "aliases": [
+    "Eleftherios Venizelos"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q211734",
+   "sl": 338
+  },
+  {
+   "label": "Selanik Havalimanı",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "m",
+   "sl": 337
+  },
+  {
+   "label": "Sofya Havalimanı",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "m",
+   "sl": 336
+  },
+  {
+   "label": "Şeremetyevo",
+   "aliases": [
+    "Sheremetyevo"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "m",
+   "sl": 335
+  },
+  {
+   "label": "Domodedovo",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "m",
+   "sl": 334
+  },
+  {
+   "label": "Vnukovo",
+   "aliases": [],
+   "year": 1941,
+   "approx": false,
+   "src": "m",
+   "sl": 333
+  },
+  {
+   "label": "Kahire Havalimanı",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "m",
+   "sl": 332
+  },
+  {
+   "label": "Ben Gurion",
+   "aliases": [],
+   "year": 1936,
+   "approx": false,
+   "src": "m",
+   "sl": 331
+  },
+  {
+   "label": "Kral Halid",
+   "aliases": [
+    "King Khalid"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "m",
+   "sl": 330
+  },
+  {
+   "label": "Cidde Kral Abdülaziz",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "m",
+   "sl": 329
+  },
+  {
+   "label": "Haydar Aliyev",
+   "aliases": [
+    "Bakü Havalimanı"
+   ],
+   "year": 1933,
+   "approx": false,
+   "src": "Q386864",
+   "sl": 328
+  },
+  {
+   "label": "Ercan",
+   "aliases": [
+    "Ercan Havalimanı"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "m",
+   "sl": 327
+  },
+  {
+   "label": "Sidney Havalimanı",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "m",
+   "sl": 326
+  },
+  {
+   "label": "Melbourne Havalimanı",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q733738",
+   "sl": 325
+  },
+  {
+   "label": "Toronto Pearson",
+   "aliases": [
+    "Pearson"
+   ],
+   "year": 1939,
+   "approx": false,
+   "src": "m",
+   "sl": 324
+  },
+  {
+   "label": "Guarulhos",
+   "aliases": [
+    "Sao Paulo Guarulhos"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "m",
+   "sl": 323
+  },
+  {
+   "label": "Ezeiza",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "m",
+   "sl": 322
+  },
+  {
+   "label": "Madeira",
+   "aliases": [
+    "Cristiano Ronaldo Havalimanı"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "m",
+   "sl": 321
+  },
+  {
+   "label": "Prag Havalimanı",
+   "aliases": [
+    "Vaclav Havel"
+   ],
+   "year": 1937,
+   "approx": false,
+   "src": "Q36233",
+   "sl": 320
+  },
+  {
+   "label": "Varşova Chopin",
+   "aliases": [
+    "Chopin"
+   ],
+   "year": 1934,
+   "approx": false,
+   "src": "m",
+   "sl": 319
+  },
+  {
+   "label": "Budapeşte Havalimanı",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "m",
+   "sl": 318
+  },
+  {
+   "label": "Bodrum Milas",
+   "aliases": [
+    "Milas Bodrum"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q766860",
+   "sl": 317
+  },
+  {
+   "label": "Dalaman",
+   "aliases": [
+    "Dalaman Havalimanı"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q1431180",
+   "sl": 316
+  },
+  {
+   "label": "Trabzon Havalimanı",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "Q1169859",
+   "sl": 315
+  },
+  {
+   "label": "Ordu Giresun Havalimanı",
+   "aliases": [
+    "Ordu-Giresun"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q15264265",
+   "sl": 314
+  },
+  {
+   "label": "Rize Artvin Havalimanı",
+   "aliases": [
+    "Rize-Artvin"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q25477794",
+   "sl": 313
+  },
+  {
+   "label": "Çukurova Havalimanı",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q8077814",
+   "sl": 312
+  },
+  {
+   "label": "Adana Şakirpaşa",
+   "aliases": [
+    "Şakirpaşa"
+   ],
+   "year": 1937,
+   "approx": false,
+   "src": "m",
+   "sl": 311
+  },
+  {
+   "label": "Kapadokya Havalimanı",
+   "aliases": [
+    "Nevşehir Kapadokya"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1432167",
+   "sl": 310
+  },
+  {
+   "label": "Mexico City Felipe Ángeles",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "m",
+   "sl": 309
+  },
+  {
+   "label": "Changshui",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 308
+  },
+  {
+   "label": "Nice Côte d'Azur",
+   "aliases": [
+    "Nice Havalimanı"
+   ],
+   "year": 1910,
+   "approx": false,
+   "src": "m",
+   "sl": 307
+  }
+ ]
+}

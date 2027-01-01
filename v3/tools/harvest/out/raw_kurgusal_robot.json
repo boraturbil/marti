@@ -1,0 +1,707 @@
+{
+ "pool": "kurgusal_robot",
+ "mode": "a",
+ "yearKind": "ilk-gorunus",
+ "source": "curated+wikidata+wikipedia",
+ "onay": true,
+ "rows": [
+  {
+   "label": "R2-D2",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q51788",
+   "sl": 399
+  },
+  {
+   "label": "C-3PO",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q51787",
+   "sl": 398
+  },
+  {
+   "label": "BB-8",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q21541731",
+   "sl": 397
+  },
+  {
+   "label": "WALL-E",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q104905",
+   "sl": 396
+  },
+  {
+   "label": "EVE",
+   "aliases": [
+    "Eva"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q25095651",
+   "sl": 395
+  },
+  {
+   "label": "Terminatör",
+   "aliases": [
+    "T-800"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q162255",
+   "sl": 394
+  },
+  {
+   "label": "T-1000",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q2327890",
+   "sl": 393
+  },
+  {
+   "label": "RoboCop",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q372514",
+   "sl": 392
+  },
+  {
+   "label": "Optimus Prime",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q151583",
+   "sl": 391
+  },
+  {
+   "label": "Bumblebee",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q305245",
+   "sl": 390
+  },
+  {
+   "label": "Megatron",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q828473",
+   "sl": 389
+  },
+  {
+   "label": "Starscream",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q909028",
+   "sl": 388
+  },
+  {
+   "label": "HAL 9000",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q833933",
+   "sl": 387
+  },
+  {
+   "label": "Bender",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q750023",
+   "sl": 386
+  },
+  {
+   "label": "Rosie",
+   "aliases": [
+    "Rosey"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "m",
+   "sl": 385
+  },
+  {
+   "label": "Astro Boy",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q673036",
+   "sl": 384
+  },
+  {
+   "label": "Jarvis",
+   "aliases": [
+    "J.A.R.V.I.S."
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "m",
+   "sl": 383
+  },
+  {
+   "label": "Ultron",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "m",
+   "sl": 382
+  },
+  {
+   "label": "Vision",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q2307071",
+   "sl": 381
+  },
+  {
+   "label": "FRIDAY",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q28173125",
+   "sl": 380
+  },
+  {
+   "label": "Ava",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q48458391",
+   "sl": 379
+  },
+  {
+   "label": "Samantha",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "m",
+   "sl": 378
+  },
+  {
+   "label": "Sonny",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q19004",
+   "sl": 377
+  },
+  {
+   "label": "Marvin",
+   "aliases": [
+    "Paranoyak Android Marvin"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q153489",
+   "sl": 376
+  },
+  {
+   "label": "Data",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q22983",
+   "sl": 375
+  },
+  {
+   "label": "David",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q1661834",
+   "sl": 374
+  },
+  {
+   "label": "Baymax",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 373
+  },
+  {
+   "label": "Demir Dev",
+   "aliases": [
+    "Iron Giant"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q867283",
+   "sl": 372
+  },
+  {
+   "label": "Johnny 5",
+   "aliases": [
+    "Number 5"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q3182850",
+   "sl": 371
+  },
+  {
+   "label": "GLaDOS",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q605125",
+   "sl": 370
+  },
+  {
+   "label": "Cortana",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2744250",
+   "sl": 369
+  },
+  {
+   "label": "KITT",
+   "aliases": [
+    "Kara Şimşek"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q464009",
+   "sl": 368
+  },
+  {
+   "label": "Ajan Smith",
+   "aliases": [
+    "Agent Smith"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2085488",
+   "sl": 367
+  },
+  {
+   "label": "Skynet",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q478507",
+   "sl": 366
+  },
+  {
+   "label": "Kırmızı Kraliçe",
+   "aliases": [
+    "Red Queen"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q111750156",
+   "sl": 365
+  },
+  {
+   "label": "Robby",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "m",
+   "sl": 364
+  },
+  {
+   "label": "Gort",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "Q3267424",
+   "sl": 363
+  },
+  {
+   "label": "Maria",
+   "aliases": [],
+   "year": 1925,
+   "approx": false,
+   "src": "m",
+   "sl": 362
+  },
+  {
+   "label": "TARS",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "m",
+   "sl": 361
+  },
+  {
+   "label": "K-2SO",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q28039487",
+   "sl": 360
+  },
+  {
+   "label": "Chappie",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q15209986",
+   "sl": 359
+  },
+  {
+   "label": "M3GAN",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q110661062",
+   "sl": 358
+  },
+  {
+   "label": "Roz",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 357
+  },
+  {
+   "label": "Dolores",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q4579571",
+   "sl": 356
+  },
+  {
+   "label": "Teneke Adam",
+   "aliases": [
+    "Tin Man"
+   ],
+   "year": 1900,
+   "approx": false,
+   "src": "Q1168555",
+   "sl": 355
+  },
+  {
+   "label": "Mega Man",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q6586317",
+   "sl": 354
+  },
+  {
+   "label": "Gundam",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q1141551",
+   "sl": 353
+  },
+  {
+   "label": "Mazinger Z",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "m",
+   "sl": 352
+  },
+  {
+   "label": "Voltran",
+   "aliases": [
+    "Voltron"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q60768356",
+   "sl": 351
+  },
+  {
+   "label": "Doraemon",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q235311",
+   "sl": 350
+  },
+  {
+   "label": "Gizmo",
+   "aliases": [
+    "Cyborg"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q2466726",
+   "sl": 349
+  },
+  {
+   "label": "Clank",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q2552343",
+   "sl": 348
+  },
+  {
+   "label": "Claptrap",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 347
+  },
+  {
+   "label": "2B",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q102349530",
+   "sl": 346
+  },
+  {
+   "label": "Andrew",
+   "aliases": [
+    "Bicentennial Man"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "m",
+   "sl": 345
+  },
+  {
+   "label": "Talos",
+   "aliases": [],
+   "year": -300,
+   "approx": true,
+   "src": "m",
+   "sl": 344
+  },
+  {
+   "label": "Dalek",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q853715",
+   "sl": 343
+  },
+  {
+   "label": "K-9",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q2985575",
+   "sl": 342
+  },
+  {
+   "label": "Cylon",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q582567",
+   "sl": 341
+  },
+  {
+   "label": "Bishop",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q2037770",
+   "sl": 340
+  },
+  {
+   "label": "Ash",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q109973927",
+   "sl": 339
+  },
+  {
+   "label": "Roy Batty",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q65929400",
+   "sl": 338
+  },
+  {
+   "label": "Gerty",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 337
+  },
+  {
+   "label": "Plankton'ın Karen'i",
+   "aliases": [
+    "Karen"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q433623",
+   "sl": 336
+  },
+  {
+   "label": "Otomat",
+   "aliases": [
+    "XANA"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q507573",
+   "sl": 335
+  },
+  {
+   "label": "Zordon",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q80431",
+   "sl": 334
+  },
+  {
+   "label": "Alpha 5",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q128495",
+   "sl": 333
+  },
+  {
+   "label": "Goddard",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "m",
+   "sl": 332
+  },
+  {
+   "label": "Brainiac",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "m",
+   "sl": 330
+  },
+  {
+   "label": "Nebula",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "m",
+   "sl": 329
+  },
+  {
+   "label": "Metallo",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "m",
+   "sl": 328
+  },
+  {
+   "label": "Bastion",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q116240800",
+   "sl": 326
+  },
+  {
+   "label": "Zenyatta",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q116240882",
+   "sl": 325
+  },
+  {
+   "label": "Blitzcrank",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "m",
+   "sl": 324
+  },
+  {
+   "label": "Orianna",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "m",
+   "sl": 323
+  },
+  {
+   "label": "Megas XLR",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "m",
+   "sl": 322
+  },
+  {
+   "label": "AM",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "m",
+   "sl": 321
+  },
+  {
+   "label": "Cyberman",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "m",
+   "sl": 320
+  },
+  {
+   "label": "Robot B-9",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q4540179",
+   "sl": 319
+  },
+  {
+   "label": "VIKI",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "m",
+   "sl": 317
+  },
+  {
+   "label": "Holly",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q5881887",
+   "sl": 315
+  },
+  {
+   "label": "Kryten",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q6439848",
+   "sl": 314
+  },
+  {
+   "label": "Mother",
+   "aliases": [
+    "MU-TH-UR"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q2453999",
+   "sl": 313
+  }
+ ]
+}

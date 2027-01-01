@@ -1,0 +1,1160 @@
+{
+ "pool": "film_serisi",
+ "mode": "a",
+ "yearKind": "vizyon",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Harry Potter",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q102438",
+   "sl": 399
+  },
+  {
+   "label": "Yüzüklerin Efendisi",
+   "aliases": [
+    "The Lord of the Rings"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q127367",
+   "sl": 398
+  },
+  {
+   "label": "Hobbit",
+   "aliases": [
+    "The Hobbit"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q74331",
+   "sl": 397
+  },
+  {
+   "label": "Yıldız Savaşları",
+   "aliases": [
+    "Star Wars"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "Q462",
+   "sl": 396
+  },
+  {
+   "label": "Hızlı ve Öfkeli",
+   "aliases": [
+    "Fast and Furious",
+    "Fast & Furious"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q155476",
+   "sl": 395
+  },
+  {
+   "label": "James Bond",
+   "aliases": [
+    "007"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "m",
+   "sl": 394
+  },
+  {
+   "label": "Karayip Korsanları",
+   "aliases": [
+    "Pirates of the Caribbean"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q167330",
+   "sl": 393
+  },
+  {
+   "label": "Recep İvedik",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1518391",
+   "sl": 392
+  },
+  {
+   "label": "Hababam Sınıfı",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q1218009",
+   "sl": 391
+  },
+  {
+   "label": "Matrix",
+   "aliases": [
+    "The Matrix"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q83495",
+   "sl": 390
+  },
+  {
+   "label": "Terminatör",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q162255",
+   "sl": 389
+  },
+  {
+   "label": "Rocky",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q188652",
+   "sl": 388
+  },
+  {
+   "label": "Rambo",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q244963",
+   "sl": 387
+  },
+  {
+   "label": "Baba",
+   "aliases": [
+    "The Godfather",
+    "Godfather"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q47703",
+   "sl": 386
+  },
+  {
+   "label": "Indiana Jones",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q148659",
+   "sl": 385
+  },
+  {
+   "label": "Geleceğe Dönüş",
+   "aliases": [
+    "Back to the Future"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q91540",
+   "sl": 384
+  },
+  {
+   "label": "Jurassic Park",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q167726",
+   "sl": 383
+  },
+  {
+   "label": "Transformers",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q171453",
+   "sl": 382
+  },
+  {
+   "label": "Testere",
+   "aliases": [
+    "Saw"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q486239",
+   "sl": 381
+  },
+  {
+   "label": "Çığlık",
+   "aliases": [
+    "Scream"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q27411",
+   "sl": 380
+  },
+  {
+   "label": "Alacakaranlık",
+   "aliases": [
+    "Twilight",
+    "Alacakaranlık Efsanesi"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q160071",
+   "sl": 379
+  },
+  {
+   "label": "Açlık Oyunları",
+   "aliases": [
+    "The Hunger Games"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q212965",
+   "sl": 378
+  },
+  {
+   "label": "X-Men",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q106182",
+   "sl": 377
+  },
+  {
+   "label": "Örümcek Adam",
+   "aliases": [
+    "Spider-Man",
+    "Spiderman"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q484442",
+   "sl": 376
+  },
+  {
+   "label": "Batman",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q245863",
+   "sl": 375
+  },
+  {
+   "label": "Kara Şövalye Üçlemesi",
+   "aliases": [
+    "The Dark Knight Trilogy"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2111133",
+   "sl": 374
+  },
+  {
+   "label": "Yenilmezler",
+   "aliases": [
+    "Avengers",
+    "The Avengers"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q182218",
+   "sl": 373
+  },
+  {
+   "label": "Demir Adam",
+   "aliases": [
+    "Iron Man"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q192724",
+   "sl": 372
+  },
+  {
+   "label": "Görevimiz Tehlike",
+   "aliases": [
+    "Mission: Impossible"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1741232",
+   "sl": 371
+  },
+  {
+   "label": "John Wick",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15732802",
+   "sl": 370
+  },
+  {
+   "label": "Zor Ölüm",
+   "aliases": [
+    "Die Hard"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q105598",
+   "sl": 369
+  },
+  {
+   "label": "Cehennem Melekleri",
+   "aliases": [
+    "The Expendables"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q206374",
+   "sl": 368
+  },
+  {
+   "label": "Evde Tek Başına",
+   "aliases": [
+    "Home Alone"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q105031",
+   "sl": 367
+  },
+  {
+   "label": "Shrek",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q483815",
+   "sl": 366
+  },
+  {
+   "label": "Buz Devri",
+   "aliases": [
+    "Ice Age"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q4116496",
+   "sl": 365
+  },
+  {
+   "label": "Oyuncak Hikâyesi",
+   "aliases": [
+    "Toy Story"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q171048",
+   "sl": 364
+  },
+  {
+   "label": "Madagaskar",
+   "aliases": [
+    "Madagascar"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q174555",
+   "sl": 363
+  },
+  {
+   "label": "Kung Fu Panda",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q4596628",
+   "sl": 362
+  },
+  {
+   "label": "Çılgın Hırsız",
+   "aliases": [
+    "Despicable Me"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q4447",
+   "sl": 361
+  },
+  {
+   "label": "Arabalar",
+   "aliases": [
+    "Cars"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q182153",
+   "sl": 360
+  },
+  {
+   "label": "Alien",
+   "aliases": [
+    "Yaratık"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q103569",
+   "sl": 359
+  },
+  {
+   "label": "Predator",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q200804",
+   "sl": 358
+  },
+  {
+   "label": "Mad Max",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q248775",
+   "sl": 357
+  },
+  {
+   "label": "Narnia Günlükleri",
+   "aliases": [
+    "The Chronicles of Narnia",
+    "Narnia"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1211909",
+   "sl": 356
+  },
+  {
+   "label": "Mumya",
+   "aliases": [
+    "The Mummy"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q202508",
+   "sl": 355
+  },
+  {
+   "label": "Siyah Giyen Adamlar",
+   "aliases": [
+    "Men in Black"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q51416",
+   "sl": 354
+  },
+  {
+   "label": "Ocean's",
+   "aliases": [
+    "Ocean's Üçlemesi"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q4463076",
+   "sl": 353
+  },
+  {
+   "label": "Bourne",
+   "aliases": [
+    "The Bourne",
+    "Geçmişi Olmayan Adam"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q105624",
+   "sl": 352
+  },
+  {
+   "label": "Maymunlar Cehennemi",
+   "aliases": [
+    "Planet of the Apes"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q469624",
+   "sl": 351
+  },
+  {
+   "label": "Star Trek",
+   "aliases": [
+    "Uzay Yolu"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q213081",
+   "sl": 350
+  },
+  {
+   "label": "Halloween",
+   "aliases": [
+    "Cadılar Bayramı"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q221103",
+   "sl": 349
+  },
+  {
+   "label": "13. Cuma",
+   "aliases": [
+    "Friday the 13th"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q1243029",
+   "sl": 348
+  },
+  {
+   "label": "Elm Sokağı Kâbusu",
+   "aliases": [
+    "A Nightmare on Elm Street"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q329434",
+   "sl": 347
+  },
+  {
+   "label": "Son Durak",
+   "aliases": [
+    "Final Destination"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q7561043",
+   "sl": 346
+  },
+  {
+   "label": "Korku Seansı",
+   "aliases": [
+    "The Conjuring"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q5540479",
+   "sl": 345
+  },
+  {
+   "label": "Ruhlar Bölgesi",
+   "aliases": [
+    "Insidious"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q122713",
+   "sl": 344
+  },
+  {
+   "label": "Paranormal Activity",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q381028",
+   "sl": 343
+  },
+  {
+   "label": "Dabbe",
+   "aliases": [
+    "D@bbe"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q5204181",
+   "sl": 342
+  },
+  {
+   "label": "Siccin",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18145735",
+   "sl": 341
+  },
+  {
+   "label": "Resident Evil",
+   "aliases": [
+    "Ölümcül Deney"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q153484",
+   "sl": 340
+  },
+  {
+   "label": "Karanlıklar Ülkesi",
+   "aliases": [
+    "Underworld"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q164804",
+   "sl": 339
+  },
+  {
+   "label": "Korkunç Bir Film",
+   "aliases": [
+    "Scary Movie"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q219424",
+   "sl": 338
+  },
+  {
+   "label": "Amerikan Pastası",
+   "aliases": [
+    "American Pie"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q220713",
+   "sl": 337
+  },
+  {
+   "label": "Felekten Bir Gece",
+   "aliases": [
+    "The Hangover"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q219315",
+   "sl": 336
+  },
+  {
+   "label": "Polis Akademisi",
+   "aliases": [
+    "Police Academy"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q1248429",
+   "sl": 335
+  },
+  {
+   "label": "Cehennem Silahı",
+   "aliases": [
+    "Lethal Weapon"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q462447",
+   "sl": 334
+  },
+  {
+   "label": "Rush Hour",
+   "aliases": [
+    "Bitirim İkili"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q255342",
+   "sl": 333
+  },
+  {
+   "label": "Taken",
+   "aliases": [
+    "96 Saat"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q277080",
+   "sl": 332
+  },
+  {
+   "label": "Taşıyıcı",
+   "aliases": [
+    "The Transporter"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q819972",
+   "sl": 331
+  },
+  {
+   "label": "Avatar",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q24871",
+   "sl": 330
+  },
+  {
+   "label": "Labirent",
+   "aliases": [
+    "The Maze Runner"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q13099455",
+   "sl": 329
+  },
+  {
+   "label": "Sherlock Holmes",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q200396",
+   "sl": 328
+  },
+  {
+   "label": "Sihirbazlar Çetesi",
+   "aliases": [
+    "Now You See Me"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q499851",
+   "sl": 327
+  },
+  {
+   "label": "Superman",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q213053",
+   "sl": 326
+  },
+  {
+   "label": "Blade",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q3429263",
+   "sl": 325
+  },
+  {
+   "label": "Thor",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q217020",
+   "sl": 324
+  },
+  {
+   "label": "Kaptan Amerika",
+   "aliases": [
+    "Captain America"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q17385223",
+   "sl": 323
+  },
+  {
+   "label": "Galaksinin Koruyucuları",
+   "aliases": [
+    "Guardians of the Galaxy"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q5887360",
+   "sl": 322
+  },
+  {
+   "label": "Deadpool",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q19347291",
+   "sl": 321
+  },
+  {
+   "label": "Düğün Dernek",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q17450797",
+   "sl": 320
+  },
+  {
+   "label": "Eyyvah Eyvah",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q5423075",
+   "sl": 319
+  },
+  {
+   "label": "Kolpaçino",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q6427858",
+   "sl": 318
+  },
+  {
+   "label": "Maskeli Beşler",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "m",
+   "sl": 317
+  },
+  {
+   "label": "Çakallarla Dans",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q6052071",
+   "sl": 316
+  },
+  {
+   "label": "Çılgın Dersane",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q5167336",
+   "sl": 315
+  },
+  {
+   "label": "Kutsal Damacana",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q12810477",
+   "sl": 314
+  },
+  {
+   "label": "Rafadan Tayfa",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q61077072",
+   "sl": 312
+  },
+  {
+   "label": "Turist Ömer",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q6093445",
+   "sl": 311
+  },
+  {
+   "label": "Battal Gazi",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "m",
+   "sl": 310
+  },
+  {
+   "label": "Tarkan",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q6102922",
+   "sl": 309
+  },
+  {
+   "label": "Kara Murat",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q6050051",
+   "sl": 308
+  },
+  {
+   "label": "Malkoçoğlu",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q74797989",
+   "sl": 307
+  },
+  {
+   "label": "Ölümlü Dünya",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q47520467",
+   "sl": 306
+  },
+  {
+   "label": "Organize İşler",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q639070",
+   "sl": 305
+  },
+  {
+   "label": "Hep Yek",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q23755139",
+   "sl": 304
+  },
+  {
+   "label": "Sümela'nın Şifresi",
+   "aliases": [
+    "Sümela'nın Şifresi: Temel"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q17450901",
+   "sl": 303
+  },
+  {
+   "label": "Creed",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18822138",
+   "sl": 302
+  },
+  {
+   "label": "Grinin Elli Tonu",
+   "aliases": [
+    "Fifty Shades"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q14566553",
+   "sl": 301
+  },
+  {
+   "label": "Ayı Paddington",
+   "aliases": [
+    "Paddington"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15055478",
+   "sl": 300
+  },
+  {
+   "label": "Alvin ve Sincaplar",
+   "aliases": [
+    "Alvin and the Chipmunks"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q387348",
+   "sl": 299
+  },
+  {
+   "label": "Müzede Bir Gece",
+   "aliases": [
+    "Night at the Museum"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q387601",
+   "sl": 298
+  },
+  {
+   "label": "Ejderhanı Nasıl Eğitirsin",
+   "aliases": [
+    "How to Train Your Dragon"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q373096",
+   "sl": 297
+  },
+  {
+   "label": "Otel Transilvanya",
+   "aliases": [
+    "Hotel Transylvania"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q249967",
+   "sl": 296
+  },
+  {
+   "label": "Kirpi Sonic",
+   "aliases": [
+    "Sonic the Hedgehog",
+    "Sonic"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "Q29906232",
+   "sl": 295
+  },
+  {
+   "label": "Dune",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q60834962",
+   "sl": 294
+  },
+  {
+   "label": "King Kong",
+   "aliases": [],
+   "year": 1933,
+   "approx": false,
+   "src": "Q309048",
+   "sl": 293
+  },
+  {
+   "label": "Godzilla",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q7731172",
+   "sl": 292
+  },
+  {
+   "label": "Karate Kid",
+   "aliases": [
+    "The Karate Kid"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q327685",
+   "sl": 291
+  },
+  {
+   "label": "Chucky",
+   "aliases": [
+    "Child's Play",
+    "Çocuk Oyunu"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q935945",
+   "sl": 290
+  },
+  {
+   "label": "Ters Yüz",
+   "aliases": [
+    "Inside Out"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q6144664",
+   "sl": 289
+  },
+  {
+   "label": "Venom",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q23006268",
+   "sl": 288
+  },
+  {
+   "label": "After",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q55815471",
+   "sl": 287
+  },
+  {
+   "label": "Dolar Üçlemesi",
+   "aliases": [
+    "Dollars Trilogy"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q370180",
+   "sl": 285
+  },
+  {
+   "label": "Pembe Panter",
+   "aliases": [
+    "The Pink Panther"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q1131556",
+   "sl": 284
+  },
+  {
+   "label": "Hayalet Avcıları",
+   "aliases": [
+    "Ghostbusters"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q108745",
+   "sl": 283
+  },
+  {
+   "label": "Robocop",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q372514",
+   "sl": 282
+  },
+  {
+   "label": "Kingsman",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17018738",
+   "sl": 281
+  },
+  {
+   "label": "Equalizer",
+   "aliases": [
+    "The Equalizer",
+    "Adalet"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q13562643",
+   "sl": 280
+  },
+  {
+   "label": "Knives Out",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q57982486",
+   "sl": 279
+  },
+  {
+   "label": "Annabelle",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15733440",
+   "sl": 278
+  },
+  {
+   "label": "Dehşet Treni",
+   "aliases": [
+    "Train to Busan",
+    "Zombi Ekspresi"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20948236",
+   "sl": 277
+  },
+  {
+   "label": "Marvel Sinematik Evreni",
+   "aliases": [
+    "MCU",
+    "Marvel Filmleri",
+    "Marvel"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "m",
+   "sl": 260
+  },
+  {
+   "label": "Fantastik Canavarlar",
+   "aliases": [
+    "Fantastic Beasts"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "m",
+   "sl": 200
+  },
+  {
+   "label": "xXx",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "m",
+   "sl": 120
+  }
+ ],
+ "onay": true
+}

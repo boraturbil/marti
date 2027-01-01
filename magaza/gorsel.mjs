@@ -25,11 +25,15 @@ for (const [ad, [W, H, cw]] of Object.entries(HEDEF)) {
   await s.evaluate(() => PUSULLA.actions.startDaily());
   const git = async (f, ms = 60000) => { const t = Date.now(); while (Date.now() - t < ms) { if (await s.evaluate((f) => document.body.dataset.phase === f && (f !== 'question' || (!!document.querySelector('.scr:not([hidden]) input')?.offsetParent && !document.querySelector('.q-intro'))), f)) return true; await bekle(150); } throw new Error(ad + ' faz gelmedi: ' + f + ' / ' + await s.evaluate(() => document.body.dataset.phase)); };
   const cevap = () => s.evaluate(() => { const id = PUSULLA.state.get().question.id, q = (PUSULLA.questions || PUSULLA_QUESTIONS).find((x) => x.id === id) || {}, p = (window.PUSULLA_POOLS || {})[q.pool] || ((PUSULLA.data || {}).pools || {})[q.pool] || [], r = p.rows || p; const e = (x) => x.label || x.t || x.a || x.n || x[0]; for (const x of r) { const y = e(x); if (typeof y === 'string') return y; } return ''; });
-  await git('question'); await bekle(1500); await s.evaluate(() => { const i = document.querySelector('.scr:not([hidden]) input'); i.focus(); }); await s.keyboard.type('Nazım Hik'); await bekle(300); await al('soru');
-  await s.evaluate(() => { document.querySelector('.scr:not([hidden]) input').value = ''; }); await s.evaluate((c) => c ? PUSULLA.actions.submit(c) : PUSULLA.actions.pass(), await cevap()); await bekle(300);
-  if (await s.evaluate(() => document.body.dataset.phase) === 'question') await s.evaluate(() => PUSULLA.actions.submit('Nazım Hikmet'));
+  await git('question'); await bekle(1500); await s.evaluate(() => { const i = document.querySelector('.scr:not([hidden]) input'); i.focus(); }); const ilk = await cevap(); if (!ilk) throw new Error('ilk sorunun cevabı bulunamadı'); await s.keyboard.type(ilk.slice(0, Math.ceil(ilk.length * .6)).trim()); // o günün sorusuna uyan, yarım yazılmış cevap
+  await bekle(300); await al('soru');
+  await s.evaluate(() => { document.querySelector('.scr:not([hidden]) input').value = ''; }); await s.evaluate((c) => PUSULLA.actions.submit(c), ilk); await bekle(300);
+  if (await s.evaluate(() => document.body.dataset.phase) === 'question') await s.evaluate(() => PUSULLA.actions.pass());
   await git('result'); await bekle(600);
-  await s.evaluate(() => PUSULLA.actions.next()); await git('question'); await bekle(3500); await al('sahne');
+  await s.evaluate(() => PUSULLA.actions.next()); await git('question');
+  // ATLA=1: ikinci soruda başkasının markası/karakteri varsa (mağaza görselinde olmasın) üçüncüye geç
+  if (process.env.ATLA === '1') { await bekle(1500); await s.evaluate((c) => PUSULLA.actions.submit(c), await cevap()); await git('result'); await s.evaluate(() => PUSULLA.actions.next()); await git('question'); }
+  await bekle(3500); await al('sahne');
   await s.evaluate((c) => c ? PUSULLA.actions.submit(c) : PUSULLA.actions.pass(), await cevap()); await git('result'); await bekle(4500); await al('sonuc');
   for (let i = 0; i < 400; i++) {
     const f = await s.evaluate(() => document.querySelector('.ds-title')?.offsetParent ? 'bitti' : document.body.dataset.phase);

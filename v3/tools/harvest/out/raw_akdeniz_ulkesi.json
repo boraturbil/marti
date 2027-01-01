@@ -1,0 +1,240 @@
+{
+ "pool": "akdeniz_ulkesi",
+ "mode": "a",
+ "yearKind": "bm-uyelik",
+ "source": "curated+wikidata",
+ "onay": true,
+ "rows": [
+  {
+   "label": "Türkiye",
+   "aliases": [
+    "Türkiye Cumhuriyeti",
+    "Turkey",
+    "TC"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q43",
+   "sl": 430
+  },
+  {
+   "label": "Fransa",
+   "aliases": [
+    "Fransa Cumhuriyeti",
+    "Fransız Cumhuriyeti",
+    "France"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q142",
+   "sl": 428
+  },
+  {
+   "label": "İtalya",
+   "aliases": [
+    "İtalya Cumhuriyeti",
+    "İtalyan Cumhuriyeti",
+    "Italy"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q38",
+   "sl": 409
+  },
+  {
+   "label": "İspanya",
+   "aliases": [
+    "İspanya Krallığı",
+    "Spain",
+    "Espana"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q29",
+   "sl": 397
+  },
+  {
+   "label": "Mısır",
+   "aliases": [
+    "Egypt"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q79",
+   "sl": 392
+  },
+  {
+   "label": "Arnavutluk",
+   "aliases": [
+    "Arnavutluk Cumhuriyeti",
+    "Albania"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q222",
+   "sl": 387
+  },
+  {
+   "label": "İsrail",
+   "aliases": [
+    "İbrani devleti",
+    "ISR",
+    "İsrail Devleti",
+    "Siyonist devlet",
+    "Israel"
+   ],
+   "year": 1949,
+   "approx": false,
+   "src": "Q801",
+   "sl": 380
+  },
+  {
+   "label": "Yunanistan",
+   "aliases": [
+    "Yunanistan Cumhuriyeti",
+    "Helen Cumhuriyeti",
+    "Greece"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q41",
+   "sl": 378
+  },
+  {
+   "label": "Cezayir",
+   "aliases": [
+    "Algeria"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q262",
+   "sl": 374
+  },
+  {
+   "label": "Hırvatistan",
+   "aliases": [
+    "Croatia"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q224",
+   "sl": 356
+  },
+  {
+   "label": "Bosna Hersek",
+   "aliases": [
+    "Bosna",
+    "Bosnia",
+    "Bosnia and Herzegovina"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q225",
+   "sl": 342
+  },
+  {
+   "label": "Suriye",
+   "aliases": [
+    "Suriye Arap Cumhuriyeti",
+    "Syria"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q858",
+   "sl": 338
+  },
+  {
+   "label": "Fas",
+   "aliases": [
+    "Fas Krallığı",
+    "Morocco"
+   ],
+   "year": 1956,
+   "approx": false,
+   "src": "Q1028",
+   "sl": 335
+  },
+  {
+   "label": "Libya",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q1016",
+   "sl": 334
+  },
+  {
+   "label": "Slovenya",
+   "aliases": [
+    "Slovenia"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q215",
+   "sl": 332
+  },
+  {
+   "label": "Lübnan",
+   "aliases": [
+    "Lübnan Cumhuriyeti",
+    "Lebanon"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q822",
+   "sl": 330
+  },
+  {
+   "label": "Tunus",
+   "aliases": [
+    "Tunisia"
+   ],
+   "year": 1956,
+   "approx": false,
+   "src": "Q948",
+   "sl": 329
+  },
+  {
+   "label": "Kıbrıs Cumhuriyeti",
+   "aliases": [
+    "Güney Kıbrıs",
+    "Kıbrıs Rum Kesimi",
+    "Cyprus",
+    "Kıbrıs"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q229",
+   "sl": 327
+  },
+  {
+   "label": "Malta",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q233",
+   "sl": 327
+  },
+  {
+   "label": "Karadağ",
+   "aliases": [
+    "Çernogorya",
+    "Montenegro"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q236",
+   "sl": 323
+  },
+  {
+   "label": "Monako",
+   "aliases": [
+    "Monako Prensliği",
+    "Monaco"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q235",
+   "sl": 322
+  }
+ ]
+}
