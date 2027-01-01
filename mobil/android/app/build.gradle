@@ -11,10 +11,10 @@ def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 def ayar = new groovy.json.JsonSlurper().parse(file('../../../yayin/ayar.json'), 'UTF-8')
 
 android {
-    namespace = "io.pusulla.app"
+    namespace = "com.pusulla.app"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "io.pusulla.app"
+        applicationId "com.pusulla.app"
         minSdkVersion rootProject.ext.minSdkVersion
         versionCode ayar.yapi
         versionName ayar.surum

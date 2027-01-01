@@ -43,7 +43,7 @@ jobs:
           PY
           )
             xcrun simctl boot "$ID"; xcrun simctl bootstatus "$ID" -b >/dev/null
-            xcrun simctl install "$ID" "$APP" && xcrun simctl launch "$ID" io.pusulla.app
+            xcrun simctl install "$ID" "$APP" && xcrun simctl launch "$ID" com.pusulla.app
             for n in 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16; do sleep 9; xcrun simctl io "$ID" screenshot "/tmp/kare/${AD}_$n.png"; done
             xcrun simctl shutdown "$ID"
           done

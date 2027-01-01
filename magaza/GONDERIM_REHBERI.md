@@ -1,7 +1,7 @@
 # Pusulla: yayına alma adımları
 
 Sürüm, ad, site ve iletişim tek yerde: `yayin/ayar.json`. Her yeni yüklemede `yapi` bir artmalı.
-Uygulama kimliği `io.pusulla.app`: ilk yüklemeden sonra DEĞİŞTİRİLEMEZ.
+Uygulama kimliği `com.pusulla.app`: ilk yüklemeden sonra DEĞİŞTİRİLEMEZ.
 
 ## 0. Önce (sahibinin yapması gerekenler)
 1. Alan adı `pusulla.com` (alındı, `ayar.json` içinde yazılı). DNS: `@` için tek A kaydı sunucunun IP adresine, `www` için CNAME `@`; eski park kayıtları ve yönlendirme silinir, ad sunucuları değişmez.
@@ -25,7 +25,7 @@ Uygulama kimliği `io.pusulla.app`: ilk yüklemeden sonra DEĞİŞTİRİLEMEZ.
 
 ## 3. App Store
 1. Apple Developer Program üyeliği (yıllık ücretli).
-2. App Store Connect: yeni uygulama, paket kimliği `io.pusulla.app`, dil Türkçe. Metinler `metin/app-store.md`, görseller `gorsel/app-store`.
+2. App Store Connect: yeni uygulama, paket kimliği `com.pusulla.app`, dil Türkçe. Metinler `metin/app-store.md`, görseller `gorsel/app-store`.
 3. Users and Access > Integrations içinden Admin yetkili API anahtarı oluştur. Depo sırları (depo sahibi ekler): `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_KEY_P8`, `APPLE_TEAM_ID`.
 4. Dal `main`'e alındıktan sonra Actions > iOS > Run workflow > "yukle" işaretli. Derleme numarası kendiliğinden artar. Mac gerekmez.
 5. TestFlight'ta gerçek iPhone'da dene (ses düzeyi, klavye, paylaşım), sonra incelemeye gönder.

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Sahte telefonda: aç, oyunu başlat, klavyeyle yaz, geri tuşu, arkaya alma. Uçak modunda (internetsiz) çalışır.
 set -u
-K=/tmp/kare; mkdir -p $K; P=io.pusulla.app
+K=/tmp/kare; mkdir -p $K; P=com.pusulla.app
 kare() { adb exec-out screencap -p > $K/$1.png; }
 adb install -r mobil/android/app/build/outputs/apk/release/app-release.apk || exit 1
 adb shell cmd connectivity airplane-mode enable
