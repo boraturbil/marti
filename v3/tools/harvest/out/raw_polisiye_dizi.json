@@ -1,0 +1,545 @@
+{
+ "pool": "polisiye_dizi",
+ "mode": "a",
+ "yearKind": "ilk-yayin",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Sherlock",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q192837",
+   "sl": 76
+  },
+  {
+   "label": "24",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q56194",
+   "sl": 69
+  },
+  {
+   "label": "Dexter",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q23577",
+   "sl": 68
+  },
+  {
+   "label": "Criminal Minds",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q202141",
+   "sl": 63
+  },
+  {
+   "label": "Kanıt Peşinde",
+   "aliases": [
+    "CSI",
+    "CSI: Crime Scene Investigation"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q117396",
+   "sl": 61
+  },
+  {
+   "label": "The Mentalist",
+   "aliases": [
+    "Mentalist"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q204228",
+   "sl": 59
+  },
+  {
+   "label": "NCIS",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q4525",
+   "sl": 59
+  },
+  {
+   "label": "Monk",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q189068",
+   "sl": 57
+  },
+  {
+   "label": "Brooklyn Nine-Nine",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q13417244",
+   "sl": 57
+  },
+  {
+   "label": "Castle",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q386880",
+   "sl": 54
+  },
+  {
+   "label": "Bones",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q207803",
+   "sl": 53
+  },
+  {
+   "label": "Narcos",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20642206",
+   "sl": 52
+  },
+  {
+   "label": "CSI: NY",
+   "aliases": [
+    "CSI New York"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q192259",
+   "sl": 50
+  },
+  {
+   "label": "True Detective",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q7847400",
+   "sl": 49
+  },
+  {
+   "label": "The Wire",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q478360",
+   "sl": 49
+  },
+  {
+   "label": "Columbo",
+   "aliases": [
+    "Komiser Kolombo",
+    "Kolombo"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q371207",
+   "sl": 48
+  },
+  {
+   "label": "CSI: Miami",
+   "aliases": [
+    "CSI Miami"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q189411",
+   "sl": 48
+  },
+  {
+   "label": "The Blacklist",
+   "aliases": [
+    "Blacklist"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q13148212",
+   "sl": 48
+  },
+  {
+   "label": "NCIS: Los Angeles",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q6084",
+   "sl": 44
+  },
+  {
+   "label": "Law & Order",
+   "aliases": [
+    "Kanun ve Düzen"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q321423",
+   "sl": 43
+  },
+  {
+   "label": "Agatha Christie's Poirot",
+   "aliases": [
+    "Poirot"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q391101",
+   "sl": 43
+  },
+  {
+   "label": "Person of Interest",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q564345",
+   "sl": 43
+  },
+  {
+   "label": "Lie to Me",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q25182",
+   "sl": 42
+  },
+  {
+   "label": "Hawaii Five-0",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q728443",
+   "sl": 42
+  },
+  {
+   "label": "Elementary",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q247643",
+   "sl": 41
+  },
+  {
+   "label": "Miami Vice",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q559321",
+   "sl": 40
+  },
+  {
+   "label": "Hannibal",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q888841",
+   "sl": 40
+  },
+  {
+   "label": "Mindhunter",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q25340152",
+   "sl": 39
+  },
+  {
+   "label": "White Collar",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q31915",
+   "sl": 38
+  },
+  {
+   "label": "Cold Case",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q733960",
+   "sl": 38
+  },
+  {
+   "label": "Cinayet Dosyası",
+   "aliases": [
+    "Murder, She Wrote"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q833322",
+   "sl": 37
+  },
+  {
+   "label": "Only Murders in the Building",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q104007235",
+   "sl": 36
+  },
+  {
+   "label": "Kobra Takibi",
+   "aliases": [
+    "Alarm für Cobra 11",
+    "Cobra 11"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q156155",
+   "sl": 35
+  },
+  {
+   "label": "Magnum, P.I.",
+   "aliases": [
+    "Magnum"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q254689",
+   "sl": 32
+  },
+  {
+   "label": "The Shield",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q265152",
+   "sl": 32
+  },
+  {
+   "label": "The Rookie",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q48744320",
+   "sl": 32
+  },
+  {
+   "label": "Lupin",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q104082429",
+   "sl": 30
+  },
+  {
+   "label": "Broadchurch",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q4972159",
+   "sl": 29
+  },
+  {
+   "label": "Starsky & Hutch",
+   "aliases": [
+    "Starsky ve Hutch"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q196226",
+   "sl": 29
+  },
+  {
+   "label": "Luther",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q734629",
+   "sl": 28
+  },
+  {
+   "label": "Hill Street Blues",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q1247241",
+   "sl": 26
+  },
+  {
+   "label": "Mare of Easttown",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q61040213",
+   "sl": 25
+  },
+  {
+   "label": "Forbrydelsen",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q956446",
+   "sl": 24
+  },
+  {
+   "label": "The Killing",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q28214",
+   "sl": 23
+  },
+  {
+   "label": "Derrick",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q511224",
+   "sl": 23
+  },
+  {
+   "label": "Tatort",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q689438",
+   "sl": 23
+  },
+  {
+   "label": "Bosch",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q16844915",
+   "sl": 21
+  },
+  {
+   "label": "Yargı",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q107314167",
+   "sl": 17
+  },
+  {
+   "label": "Homicide: Life on the Street",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1247158",
+   "sl": 16
+  },
+  {
+   "label": "Cagney & Lacey",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q527916",
+   "sl": 16
+  },
+  {
+   "label": "Arka Sokaklar",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q3234619",
+   "sl": 15
+  },
+  {
+   "label": "Şahsiyet",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q52152174",
+   "sl": 10
+  },
+  {
+   "label": "Behzat Ç. Bir Ankara Polisiyesi",
+   "aliases": [
+    "Behzat Ç",
+    "Behzat Ç."
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q4881030",
+   "sl": 8
+  },
+  {
+   "label": "Komiser Rex",
+   "aliases": [
+    "Rex",
+    "Kommissar Rex"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1405721",
+   "sl": 6
+  },
+  {
+   "label": "Kanıt",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q6096748",
+   "sl": 3
+  },
+  {
+   "label": "Alacakaranlık",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "tr:Alacakaranlık (dizi)",
+   "sl": 3
+  },
+  {
+   "label": "Cinayet",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q20474177",
+   "sl": 3
+  },
+  {
+   "label": "Galip Derviş",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "tr:Galip Derviş",
+   "sl": 3
+  },
+  {
+   "label": "Masum",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28823181",
+   "sl": 3
+  },
+  {
+   "label": "Kod Adı",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "tr:Kod Adı",
+   "sl": 3
+  },
+  {
+   "label": "Komiser Nevzat",
+   "aliases": [],
+   "year": 2007,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Saygı",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q28510",
+   "sl": 3
+  },
+  {
+   "label": "Alef",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "tr:Alef (dizi)",
+   "sl": 3
+  }
+ ]
+}

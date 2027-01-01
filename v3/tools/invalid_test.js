@@ -132,6 +132,7 @@ check('no curated invalid alias matches a VALID answer of the same question', fu
 check('sibling_map references valid question IDs with no self-links', function () {
   var idSet = Object.create(null);
   ALL_Q.forEach(function (q) { idSet[q.id] = true; });
+  (fs.readFileSync(path.join(V3, 'data', 'q_new100.js'), 'utf8').match(/"id":"[a-z0-9_]+_01"/g) || []).forEach(function (x) { idSet[x.slice(6, -1)] = true; });
   var keys = Object.keys(SIBLINGS);
   assert.ok(keys.length > 0, 'PUSULLA_SIBLINGS bos olmamali');
   keys.forEach(function (k) {

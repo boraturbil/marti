@@ -1,0 +1,2006 @@
+{
+ "pool": "spor_oyunu",
+ "mode": "a",
+ "yearKind": "piyasa-cikisi",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Pong",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q216293",
+   "sl": 60
+  },
+  {
+   "label": "Need for Speed: Most Wanted",
+   "aliases": [
+    "NFS Most Wanted"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q220365",
+   "sl": 47
+  },
+  {
+   "label": "Wii Sports",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q71936",
+   "sl": 45
+  },
+  {
+   "label": "Need for Speed: Carbon",
+   "aliases": [
+    "Carbon"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q219795",
+   "sl": 44
+  },
+  {
+   "label": "Mario Kart Wii",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q838707",
+   "sl": 43
+  },
+  {
+   "label": "Mario Kart 8",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q13427106",
+   "sl": 42
+  },
+  {
+   "label": "Need for Speed: Underground",
+   "aliases": [
+    "Underground"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q247210",
+   "sl": 41
+  },
+  {
+   "label": "Need for Speed: Underground 2",
+   "aliases": [
+    "Underground 2"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q726190",
+   "sl": 39
+  },
+  {
+   "label": "Mario Kart 64",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1046604",
+   "sl": 39
+  },
+  {
+   "label": "FIFA 18",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q30138107",
+   "sl": 38
+  },
+  {
+   "label": "Rocket League",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20031743",
+   "sl": 38
+  },
+  {
+   "label": "FIFA 20",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q64157198",
+   "sl": 37
+  },
+  {
+   "label": "Need for Speed: ProStreet",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q663665",
+   "sl": 37
+  },
+  {
+   "label": "Gran Turismo 4",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q845695",
+   "sl": 36
+  },
+  {
+   "label": "Super Mario Kart",
+   "aliases": [
+    "Mario Kart"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1061560",
+   "sl": 36
+  },
+  {
+   "label": "Need for Speed: The Run",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q281246",
+   "sl": 36
+  },
+  {
+   "label": "FIFA 23",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q107486489",
+   "sl": 35
+  },
+  {
+   "label": "Need for Speed: Undercover",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q471974",
+   "sl": 35
+  },
+  {
+   "label": "FIFA 22",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q96482598",
+   "sl": 34
+  },
+  {
+   "label": "FIFA 16",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20007251",
+   "sl": 34
+  },
+  {
+   "label": "Need for Speed: Shift",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q4104",
+   "sl": 34
+  },
+  {
+   "label": "FIFA 17",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24442399",
+   "sl": 33
+  },
+  {
+   "label": "The Need for Speed",
+   "aliases": [
+    "Need for Speed",
+    "NFS"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q429246",
+   "sl": 33
+  },
+  {
+   "label": "FIFA 19",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q54153179",
+   "sl": 32
+  },
+  {
+   "label": "FIFA 14",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q11256854",
+   "sl": 32
+  },
+  {
+   "label": "Gran Turismo",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q944320",
+   "sl": 32
+  },
+  {
+   "label": "Need For Speed: Porsche Unleashed",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1341049",
+   "sl": 32
+  },
+  {
+   "label": "Need for Speed Payback",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q30141529",
+   "sl": 32
+  },
+  {
+   "label": "Need for Speed: Hot Pursuit 2",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q866397",
+   "sl": 32
+  },
+  {
+   "label": "FIFA 21",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q96416457",
+   "sl": 31
+  },
+  {
+   "label": "Need for Speed Heat",
+   "aliases": [
+    "NFS Heat"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q66439292",
+   "sl": 31
+  },
+  {
+   "label": "Need for Speed III: Hot Pursuit",
+   "aliases": [
+    "NFS 3"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1139007",
+   "sl": 31
+  },
+  {
+   "label": "Need for Speed II",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1139035",
+   "sl": 31
+  },
+  {
+   "label": "Need for Speed: Rivals",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q13375520",
+   "sl": 31
+  },
+  {
+   "label": "Need for Speed: Hot Pursuit",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q837931",
+   "sl": 31
+  },
+  {
+   "label": "EA Sports FC 24",
+   "aliases": [
+    "FC 24"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q113835296",
+   "sl": 30
+  },
+  {
+   "label": "Wii Sports Resort",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1135241",
+   "sl": 30
+  },
+  {
+   "label": "FIFA 15",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17156010",
+   "sl": 29
+  },
+  {
+   "label": "Pro Evolution Soccer 2013",
+   "aliases": [
+    "PES 2013"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q1987250",
+   "sl": 29
+  },
+  {
+   "label": "Crazy Taxi",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1139272",
+   "sl": 29
+  },
+  {
+   "label": "Pro Evolution Soccer 6",
+   "aliases": [
+    "PES 6"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q739125",
+   "sl": 28
+  },
+  {
+   "label": "Asphalt 8: Airborne",
+   "aliases": [
+    "Asphalt 8"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q14916183",
+   "sl": 28
+  },
+  {
+   "label": "Excitebike",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q146124",
+   "sl": 28
+  },
+  {
+   "label": "Gran Turismo 2",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q980535",
+   "sl": 28
+  },
+  {
+   "label": "FIFA International Soccer",
+   "aliases": [
+    "FIFA"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q2273067",
+   "sl": 27
+  },
+  {
+   "label": "Need for Speed: High Stakes",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1309459",
+   "sl": 27
+  },
+  {
+   "label": "Need for Speed: No Limits",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18753801",
+   "sl": 27
+  },
+  {
+   "label": "Forza Horizon 4",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q54893555",
+   "sl": 26
+  },
+  {
+   "label": "TrackMania",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q813266",
+   "sl": 26
+  },
+  {
+   "label": "Gran Turismo 3: A-Spec",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q975773",
+   "sl": 26
+  },
+  {
+   "label": "FIFA 98: Road to World Cup",
+   "aliases": [
+    "FIFA 98"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q913223",
+   "sl": 25
+  },
+  {
+   "label": "Need for Speed Unbound",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q114438019",
+   "sl": 25
+  },
+  {
+   "label": "Gran Turismo 7",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q18345763",
+   "sl": 25
+  },
+  {
+   "label": "Forza Motorsport",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1439326",
+   "sl": 25
+  },
+  {
+   "label": "Forza Horizon",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q83843",
+   "sl": 25
+  },
+  {
+   "label": "Asphalt 9: Legends",
+   "aliases": [
+    "Asphalt 9"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q51594682",
+   "sl": 25
+  },
+  {
+   "label": "Burnout Paradise",
+   "aliases": [
+    "Burnout"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1016838",
+   "sl": 25
+  },
+  {
+   "label": "Re-Volt",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1065861",
+   "sl": 25
+  },
+  {
+   "label": "Forza",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q128766",
+   "sl": 25
+  },
+  {
+   "label": "Mario Kart World",
+   "aliases": [
+    "MK World",
+    "Mario Kart 9",
+    "MKW"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q131767872",
+   "sl": 25
+  },
+  {
+   "label": "The Crew",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q13427836",
+   "sl": 25
+  },
+  {
+   "label": "BeamNG.drive",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q16987803",
+   "sl": 25
+  },
+  {
+   "label": "Pro Evolution Soccer 2017",
+   "aliases": [
+    "PES 2017"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24326087",
+   "sl": 24
+  },
+  {
+   "label": "Forza Horizon 5",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q107214683",
+   "sl": 24
+  },
+  {
+   "label": "Mario & Sonic at the Olympic Games",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1141627",
+   "sl": 24
+  },
+  {
+   "label": "Need for Speed: Nitro",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1313322",
+   "sl": 24
+  },
+  {
+   "label": "Forza Horizon 2",
+   "aliases": [
+    "FH 2",
+    "FH2"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17156024",
+   "sl": 24
+  },
+  {
+   "label": "eFootball",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q97388790",
+   "sl": 23
+  },
+  {
+   "label": "Mario & Sonic at the Olympic Winter Games",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1202544",
+   "sl": 23
+  },
+  {
+   "label": "Sonic & Sega All-Stars Racing",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q162707",
+   "sl": 23
+  },
+  {
+   "label": "Forza Horizon 3",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24646839",
+   "sl": 23
+  },
+  {
+   "label": "Forza Motorsport 7",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q30339213",
+   "sl": 23
+  },
+  {
+   "label": "Diddy Kong Racing",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q545072",
+   "sl": 23
+  },
+  {
+   "label": "Gran Turismo 6",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q5884557",
+   "sl": 23
+  },
+  {
+   "label": "Sonic Riders",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q683373",
+   "sl": 23
+  },
+  {
+   "label": "EA Sports FC 25",
+   "aliases": [
+    "FC 25"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q127162066",
+   "sl": 22
+  },
+  {
+   "label": "Pro Evolution Soccer",
+   "aliases": [
+    "PES"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2020857",
+   "sl": 22
+  },
+  {
+   "label": "Sonic Riders: Zero Gravity",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1150685",
+   "sl": 22
+  },
+  {
+   "label": "Mario & Sonic at the Sochi 2014 Olympic Winter Games",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q13233160",
+   "sl": 22
+  },
+  {
+   "label": "F1 2010",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q918061",
+   "sl": 22
+  },
+  {
+   "label": "FIFA 99",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q2420155",
+   "sl": 21
+  },
+  {
+   "label": "Test Drive Unlimited",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q853941",
+   "sl": 21
+  },
+  {
+   "label": "Mario & Sonic at the London 2012 Olympic Games",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1139375",
+   "sl": 21
+  },
+  {
+   "label": "Forza Motorsport 5",
+   "aliases": [
+    "FM5"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q13361633",
+   "sl": 21
+  },
+  {
+   "label": "Live for Speed",
+   "aliases": [
+    "LFS"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1360565",
+   "sl": 21
+  },
+  {
+   "label": "Forza Horizon 6",
+   "aliases": [
+    "FH 6",
+    "FH6"
+   ],
+   "year": 2026,
+   "approx": false,
+   "src": "Q136148940",
+   "sl": 21
+  },
+  {
+   "label": "Forza Motorsport 6",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18811551",
+   "sl": 21
+  },
+  {
+   "label": "Pro Evolution Soccer 2",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1988611",
+   "sl": 21
+  },
+  {
+   "label": "Project CARS",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q2069428",
+   "sl": 21
+  },
+  {
+   "label": "Steep",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24705346",
+   "sl": 21
+  },
+  {
+   "label": "Sonic R",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q282945",
+   "sl": 21
+  },
+  {
+   "label": "Driver: Parallel Lines",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q376217",
+   "sl": 21
+  },
+  {
+   "label": "Carmageddon",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q379169",
+   "sl": 21
+  },
+  {
+   "label": "Mario Kart Tour",
+   "aliases": [
+    "MK Tour",
+    "MKT",
+    "MKTour"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q47530747",
+   "sl": 21
+  },
+  {
+   "label": "Midnight Club 3: DUB Edition",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q783839",
+   "sl": 21
+  },
+  {
+   "label": "Tony Hawk's Pro Skater",
+   "aliases": [
+    "Tony Hawk"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2264782",
+   "sl": 20
+  },
+  {
+   "label": "Midnight Club: Los Angeles",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1514674",
+   "sl": 20
+  },
+  {
+   "label": "Burnout 3: Takedown",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q2079604",
+   "sl": 20
+  },
+  {
+   "label": "Crash Nitro Kart",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2291321",
+   "sl": 20
+  },
+  {
+   "label": "Dirt 3",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q906070",
+   "sl": 20
+  },
+  {
+   "label": "Dirt Rally",
+   "aliases": [
+    "DiRT Rally"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q19842547",
+   "sl": 19
+  },
+  {
+   "label": "Hill Climb Racing",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q18073329",
+   "sl": 19
+  },
+  {
+   "label": "Madden NFL",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q1883234",
+   "sl": 19
+  },
+  {
+   "label": "Out Run",
+   "aliases": [
+    "OutRun"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q1142287",
+   "sl": 19
+  },
+  {
+   "label": "FlatOut 2",
+   "aliases": [
+    "Flat out 2",
+    "Flatout2"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1355158",
+   "sl": 19
+  },
+  {
+   "label": "Tony Hawk's Pro Skater 3",
+   "aliases": [
+    "THPS3"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1463730",
+   "sl": 19
+  },
+  {
+   "label": "Midnight Club II",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2314853",
+   "sl": 19
+  },
+  {
+   "label": "Sonic & All-Stars Racing Transformed",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q2614466",
+   "sl": 19
+  },
+  {
+   "label": "The Crew 2",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q30715994",
+   "sl": 19
+  },
+  {
+   "label": "Colin McRae: Dirt",
+   "aliases": [
+    "Dirt"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q532178",
+   "sl": 19
+  },
+  {
+   "label": "V-Rally",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q635706",
+   "sl": 19
+  },
+  {
+   "label": "F1 2020",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q91441450",
+   "sl": 19
+  },
+  {
+   "label": "Mario Kart Live: Home Circuit",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q98844808",
+   "sl": 19
+  },
+  {
+   "label": "Forza Motorsport 8",
+   "aliases": [
+    "Forza Motorsport 2023"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q107611729",
+   "sl": 18
+  },
+  {
+   "label": "Pole Position",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q1337036",
+   "sl": 18
+  },
+  {
+   "label": "Ridge Racer",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q15087581",
+   "sl": 18
+  },
+  {
+   "label": "Hang-On",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q1575476",
+   "sl": 18
+  },
+  {
+   "label": "Road Fighter",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q1980593",
+   "sl": 18
+  },
+  {
+   "label": "Colin McRae: Dirt 2",
+   "aliases": [
+    "Dirt 2"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q2269831",
+   "sl": 18
+  },
+  {
+   "label": "Test Drive Unlimited 2",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q428297",
+   "sl": 18
+  },
+  {
+   "label": "Mario Tennis Aces",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q47208788",
+   "sl": 18
+  },
+  {
+   "label": "FIFA Street 2",
+   "aliases": [
+    "FS 2",
+    "FS2"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q592758",
+   "sl": 18
+  },
+  {
+   "label": "EA Sports FC 26",
+   "aliases": [
+    "FC 26"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q135144851",
+   "sl": 17
+  },
+  {
+   "label": "F1 2021",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q106510749",
+   "sl": 17
+  },
+  {
+   "label": "F1 22",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q111676993",
+   "sl": 17
+  },
+  {
+   "label": "Lego Racers",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1128672",
+   "sl": 17
+  },
+  {
+   "label": "Real Racing 3",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q13361405",
+   "sl": 17
+  },
+  {
+   "label": "Gran Turismo Concept",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1369501",
+   "sl": 17
+  },
+  {
+   "label": "F1 2013",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q14350274",
+   "sl": 17
+  },
+  {
+   "label": "Grid Autosport",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q16982737",
+   "sl": 17
+  },
+  {
+   "label": "Mario Golf",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1758447",
+   "sl": 17
+  },
+  {
+   "label": "Burnout Legends",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1872579",
+   "sl": 17
+  },
+  {
+   "label": "Mario & Sonic at the Rio 2016 Olympic Games",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20730405",
+   "sl": 17
+  },
+  {
+   "label": "Burnout Revenge",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2207176",
+   "sl": 17
+  },
+  {
+   "label": "V-Rally 2",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2333604",
+   "sl": 17
+  },
+  {
+   "label": "F1 2012",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q2362506",
+   "sl": 17
+  },
+  {
+   "label": "F1 2009",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q2538744",
+   "sl": 17
+  },
+  {
+   "label": "F1 2011",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q254090",
+   "sl": 17
+  },
+  {
+   "label": "Crash Team Racing Nitro Fueled",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q59594323",
+   "sl": 17
+  },
+  {
+   "label": "Dirt 5",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q93641348",
+   "sl": 17
+  },
+  {
+   "label": "Grid 2",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q968138",
+   "sl": 17
+  },
+  {
+   "label": "Colin McRae Rally",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1062256",
+   "sl": 16
+  },
+  {
+   "label": "Assetto Corsa",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q10896671",
+   "sl": 16
+  },
+  {
+   "label": "Nintendo Switch Sports",
+   "aliases": [
+    "NSS",
+    "Switch Sports"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q110875040",
+   "sl": 16
+  },
+  {
+   "label": "Test Drive",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1339152",
+   "sl": 16
+  },
+  {
+   "label": "Tony Hawk's Pro Skater 4",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1512956",
+   "sl": 16
+  },
+  {
+   "label": "Tony Hawk's American Wasteland",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2005546",
+   "sl": 16
+  },
+  {
+   "label": "Midnight Club: Street Racing",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q2401564",
+   "sl": 16
+  },
+  {
+   "label": "Gran Turismo HD Concept",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2472234",
+   "sl": 16
+  },
+  {
+   "label": "Mario Golf: Toadstool Tour",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2746192",
+   "sl": 16
+  },
+  {
+   "label": "Dirt 4",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28532756",
+   "sl": 16
+  },
+  {
+   "label": "Asphalt 7: Heat",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q4807956",
+   "sl": 16
+  },
+  {
+   "label": "Burnout Dominator",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q578147",
+   "sl": 16
+  },
+  {
+   "label": "FIFA Street",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q612273",
+   "sl": 16
+  },
+  {
+   "label": "Mario & Sonic at the Tokyo 2020 Olympic Games",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q64300457",
+   "sl": 16
+  },
+  {
+   "label": "NBA Jam",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q1959943",
+   "sl": 15
+  },
+  {
+   "label": "FlatOut: Ultimate Carnage",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1427314",
+   "sl": 15
+  },
+  {
+   "label": "Burnout 2: Point of Impact",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1923111",
+   "sl": 15
+  },
+  {
+   "label": "Tony Hawk's Project 8",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2287952",
+   "sl": 15
+  },
+  {
+   "label": "Gran Turismo 5 Prologue",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q2324928",
+   "sl": 15
+  },
+  {
+   "label": "Tony Hawk's Underground 2",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q2378963",
+   "sl": 15
+  },
+  {
+   "label": "Asphalt 3D",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q2408104",
+   "sl": 15
+  },
+  {
+   "label": "F1 2016",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24255335",
+   "sl": 15
+  },
+  {
+   "label": "Burnout Crash!",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q2611392",
+   "sl": 15
+  },
+  {
+   "label": "Dirt: Showdown",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q2615485",
+   "sl": 15
+  },
+  {
+   "label": "F1 Challenge '99-'02",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q3062973",
+   "sl": 15
+  },
+  {
+   "label": "Ridge Racer 64",
+   "aliases": [
+    "Ridge Racer DS",
+    "RR 64",
+    "RR64",
+    "RR DS"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q3109941",
+   "sl": 15
+  },
+  {
+   "label": "Asphalt 5",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q339814",
+   "sl": 15
+  },
+  {
+   "label": "Skate",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1517141",
+   "sl": 15
+  },
+  {
+   "label": "EA Sports UFC",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q14391653",
+   "sl": 15
+  },
+  {
+   "label": "Skate 3",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1653694",
+   "sl": 14
+  },
+  {
+   "label": "FlatOut",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1148043",
+   "sl": 14
+  },
+  {
+   "label": "The Crew Motorfest",
+   "aliases": [
+    "TCM",
+    "Crew Motorfest"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q116547490",
+   "sl": 14
+  },
+  {
+   "label": "Wreckfest",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q15916270",
+   "sl": 14
+  },
+  {
+   "label": "F1 2014",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17457242",
+   "sl": 14
+  },
+  {
+   "label": "Tony Hawk's Underground",
+   "aliases": [
+    "THUG",
+    "THUG1"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2334495",
+   "sl": 14
+  },
+  {
+   "label": "Ridge Racer 7",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2708202",
+   "sl": 14
+  },
+  {
+   "label": "Asphalt 6: Adrenaline",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q3065585",
+   "sl": 14
+  },
+  {
+   "label": "Trials Rising",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q54935541",
+   "sl": 14
+  },
+  {
+   "label": "Dirt Rally 2.0",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q59627588",
+   "sl": 14
+  },
+  {
+   "label": "F1 2019",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q63113436",
+   "sl": 14
+  },
+  {
+   "label": "SkiFree",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q645427",
+   "sl": 14
+  },
+  {
+   "label": "Dream League Soccer",
+   "aliases": [
+    "DLS"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18215877",
+   "sl": 13
+  },
+  {
+   "label": "F1 23",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q118136346",
+   "sl": 13
+  },
+  {
+   "label": "Fight Night Round 4",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q2420968",
+   "sl": 13
+  },
+  {
+   "label": "International Superstar Soccer",
+   "aliases": [
+    "ISS"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q1851017",
+   "sl": 13
+  },
+  {
+   "label": "Sensible Soccer",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1415817",
+   "sl": 13
+  },
+  {
+   "label": "Wii Sports Club",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q15138161",
+   "sl": 13
+  },
+  {
+   "label": "Tony Hawk's Proving Ground",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q2539807",
+   "sl": 13
+  },
+  {
+   "label": "Mario Kart Arcade GP",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2575214",
+   "sl": 13
+  },
+  {
+   "label": "Colin McRae Rally 2.0",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q2630066",
+   "sl": 13
+  },
+  {
+   "label": "Asphalt Xtreme",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q27088973",
+   "sl": 13
+  },
+  {
+   "label": "Excitebike 64",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q3046150",
+   "sl": 13
+  },
+  {
+   "label": "Mario Golf: World Tour",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q5998711",
+   "sl": 13
+  },
+  {
+   "label": "Ridge Racer Unbounded",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q610676",
+   "sl": 13
+  },
+  {
+   "label": "Driver 76",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q780045",
+   "sl": 13
+  },
+  {
+   "label": "Test Drive Unlimited Solar Crown",
+   "aliases": [
+    "TDUSC",
+    "TDU3"
+   ],
+   "year": 2024,
+   "approx": false,
+   "src": "Q97095938",
+   "sl": 13
+  },
+  {
+   "label": "NBA 2K",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2073660",
+   "sl": 12
+  },
+  {
+   "label": "F1 Manager 2022",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q111161847",
+   "sl": 12
+  },
+  {
+   "label": "Test Drive Le Mans",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1464617",
+   "sl": 12
+  },
+  {
+   "label": "Tony Hawk's Downhill Jam",
+   "aliases": [
+    "THDJ"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1565986",
+   "sl": 12
+  },
+  {
+   "label": "Test Drive: Eve of Destruction",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1984059",
+   "sl": 12
+  },
+  {
+   "label": "Test Drive 6",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q2326799",
+   "sl": 12
+  },
+  {
+   "label": "Ridge Racer Revolution",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q2698346",
+   "sl": 12
+  },
+  {
+   "label": "F1 2018",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q53594320",
+   "sl": 12
+  },
+  {
+   "label": "Grid",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q64149229",
+   "sl": 12
+  },
+  {
+   "label": "Carmageddon II: Carpocalypse Now",
+   "aliases": [
+    "Carmageddon 2",
+    "Carmageddon 64",
+    "Carmageddon II"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q660034",
+   "sl": 12
+  },
+  {
+   "label": "Asphalt: Urban GT",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q736939",
+   "sl": 12
+  },
+  {
+   "label": "Mario Kart Arcade GP 2",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q9029138",
+   "sl": 12
+  },
+  {
+   "label": "Ridge Racer 6",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q909812",
+   "sl": 12
+  },
+  {
+   "label": "SSX",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1852226",
+   "sl": 11
+  },
+  {
+   "label": "Road Rash",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q20712563",
+   "sl": 11
+  },
+  {
+   "label": "Championship Manager",
+   "aliases": [
+    "CM"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1083317",
+   "sl": 10
+  },
+  {
+   "label": "WWE 2K24",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q124313307",
+   "sl": 10
+  },
+  {
+   "label": "Football Manager 2005",
+   "aliases": [
+    "Football Manager"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q2713372",
+   "sl": 9
+  },
+  {
+   "label": "Virtua Tennis",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1853367",
+   "sl": 9
+  },
+  {
+   "label": "Top Spin",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1861162",
+   "sl": 9
+  },
+  {
+   "label": "Football Manager 2024",
+   "aliases": [
+    "FM 24"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q123050989",
+   "sl": 8
+  },
+  {
+   "label": "NBA Live 95",
+   "aliases": [
+    "NBA Live"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q3292201",
+   "sl": 8
+  },
+  {
+   "label": "UFC 4",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q98392863",
+   "sl": 6
+  },
+  {
+   "label": "NBA 2K24",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q120462057",
+   "sl": 4
+  },
+  {
+   "label": "Championship Manager 01/02",
+   "aliases": [
+    "CM 01/02"
+   ],
+   "year": 2001,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Top Eleven",
+   "aliases": [
+    "Top Eleven Futbol Menajeri"
+   ],
+   "year": 2010,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Online Soccer Manager",
+   "aliases": [
+    "OSM"
+   ],
+   "year": 2001,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Head Ball 2",
+   "aliases": [
+    "Kafa Topu 2"
+   ],
+   "year": 2017,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Score! Hero",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20914965",
+   "sl": 3
+  },
+  {
+   "label": "NBA 2K25",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q127328619",
+   "sl": 3
+  },
+  {
+   "label": "8 Ball Pool",
+   "aliases": [
+    "Bilardo"
+   ],
+   "year": 2010,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Traffic Racer",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q118720222",
+   "sl": 3
+  },
+  {
+   "label": "Winning Eleven",
+   "aliases": [
+    "World Soccer Winning Eleven"
+   ],
+   "year": 1995,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Haxball",
+   "aliases": [],
+   "year": 2010,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "NHL 94",
+   "aliases": [],
+   "year": 1993,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "MotoGP 23",
+   "aliases": [],
+   "year": 2023,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Football Strike",
+   "aliases": [],
+   "year": 2017,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  }
+ ]
+}

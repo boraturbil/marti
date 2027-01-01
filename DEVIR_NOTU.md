@@ -1,4 +1,11 @@
-## UPDATE 2027-01-01 (branch `claude/magaza-yayin`; read first) — store and web release package
+## UPDATE 2027-01-01 (later; branch `claude/rakip-sorular`, on top of `claude/magaza-yayin`; read first)
+- 19 new questions from the competitor tracking wired on the year axis (EN ESKİ/EN YENİ); 9 too-hard ones removed (US/Canadian/German/Italian regions, US presidents, pharaohs, chess champions, Nobel literature, constellations). 179 questions. Full note: `notlar/2027-01-01_rakip_sorular_siralama.md`.
+- Pool rebuild order is now 50_merge -> 60_emit -> `61_bilinirlik.js` (familiarity order for 10 pools whose `sl` was empty; not a share).
+- Shares: wrong Trends topics are listed in `tools/harvest/share_drop.json`. Measure with `TRENDS_PAUSE=9000 node tools/harvest/92_trends_v2.js --only <id>`, then 97, then `96 --apply --only`, then `gen_pool_registry.js`; add yaygin/nadir (and cross modes) to MODE_FIT only when the share is applied. check.js "gecerli eksen yok" = still waiting for Trends; such questions are not shown.
+- Leaderboard: `sunucu/` (server, test, install guide) + `v3/ui/leader.js`. OFF in release packages until the server runs; then set `siralama: true` in `yayin/ayar.json` and keep `magaza/BEYANLAR.md` in step.
+- Drafts without years wait in `v3/rev/new200/bekleyen/`.
+
+## UPDATE 2027-01-01 (branch `claude/magaza-yayin`; read second) — store and web release package
 - Goal (user): ship to Play Store, App Store and browser. Steps for a human: `magaza/GONDERIM_REHBERI.md`; form answers `magaza/BEYANLAR.md`; rights questions `magaza/HAK_KONTROLU.md`; texts `magaza/metin/`.
 - `yayin/ayar.json` = single source for version, build number, site, contact e-mail. `yapi` must grow with every upload. App id `io.pusulla.app` (permanent after the first upload).
 - `node yayin/paketle.mjs` copies only runtime files of v3 -> `yayin/dist/web` and `mobil/www` (both ignored by git) and stops on a missing file. Release flag `PUSULLA_RELEASE` turns dev mode and query flags off (the app runs on localhost, so dev mode would have been ON).
@@ -239,6 +246,7 @@ klasik script (file:// açılır), harici kütüphane/API yok (tarandı: http/fe
 Opus kontrol/plan (alt ajan) → agy hydrogen/argon uygular (dosya sahipliğine göre en çok 3 paralel işçi) → Opus kontrol. DERS: paralel agy işçileri birbirinin dosyasını yedekten geri yüklememeli; brief'te dosya sahipliği ve "geri yükleme yok" yazılmalı, brief dosyaları benzersiz adlı olmalı.
 
 ## Kim ne yapıyor
+- 2027-01-01 Claude (dal `claude/rakip-sorular`): bitti; `v3/data`, `config.js`, `v3/ui/leader.js`, `overlay.js`, `menu.js`, `screens.js`, `paper.css`, `sunucu/`, `yayin/`, `magaza/`.
 - 2026-12-05 Claude (dal `claude/geri-sayim`, entegrasyon'a gönderildi): bitti; düzenlediği `v3/game.js`, `engine.js`, `ui/question.js`, `paper.css`, `index.html`, `scenes/core.js`, `scenes/diorama.js`, `data/q_demo*.js`, `data/share/*`, `tools/harvest/96_share_v2.js`, yeni `tools/harvest/97_entity_check.js`.
 - 2026-12-02 Claude (dal `claude/geri-sayim`, entegrasyon'a gönderildi): bitti; düzenlediği `v3/ui/countdown.js`, `ui/menu.js`, `ui/screens.js`, `ui/tiers.js`, `ui/story.js`, `game.js`, `config.js`, `engine.js`, `paper.css`, `style.css`, `index.html`, `tools/game_smoke.js`, `tools/countdown_test.js`.
 - 2026-11-29 Claude (bitiş ekranı + arka plan oturumu, dal `claude/bitis-ekrani`, PR ile entegrasyon'a): bitti, düzenlediği: `v3/ui/screens.js`, yeni `v3/ui/story.js`, `v3/style.css` + `v3/paper.css` (yalnız özet/mod sonucu blokları), `v3/game.js` (günlük skor tutarlılığı), `v3/index.html` (script etiketi), `v3/tools/tier_full_test.js`; `v3/scenes/diorama.js`, `v3/tools/paper/lib_sprites*.js`, `v3/assets/paper/props/lib/`, `v3/tools/plates72_test.js`.

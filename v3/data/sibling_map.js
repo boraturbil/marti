@@ -67,8 +67,15 @@
     klasik_besteci_01: ['bilim_insani_01', 'turk_muzik_grubu_01', 'muzik_aleti_01', 'muzik_turu_01'],
 
     // Bilim, doğa & uzay
-    gezegen_01: ['takimyildiz_01', 'element_01', 'degerli_tas_01'],
-    takimyildiz_01: ['gezegen_01', 'element_01'],
+    oto_modeli_01: ['otomobil_markasi_01'],
+    nisanci_oyunu_01: ['strateji_oyunu_01', 'spor_oyunu_01'],
+    strateji_oyunu_01: ['nisanci_oyunu_01', 'spor_oyunu_01'],
+    spor_oyunu_01: ['nisanci_oyunu_01', 'strateji_oyunu_01'],
+    polisiye_dizi_01: ['komedi_dizisi_01'],
+    komedi_dizisi_01: ['polisiye_dizi_01'],
+    spor_turnuvasi_01: ['super_lig_01', 'avrupa_kulubu_01'],
+    kahve_zinciri_01: ['kahve_cesidi_01'],
+    gezegen_01: ['element_01', 'degerli_tas_01'],
     element_01: ['degerli_tas_01', 'gezegen_01', 'icat_01'],
     degerli_tas_01: ['element_01', 'gezegen_01'],
     hayvan_01: ['meyve_01', 'sebze_01', 'insan_organi_01'],

@@ -1,0 +1,2706 @@
+{
+ "pool": "spor_turnuvasi",
+ "mode": "a",
+ "yearKind": "ilk-duzenleme",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Yaz Olimpiyatları",
+   "aliases": [
+    "Olimpiyat Oyunları",
+    "Olimpiyatlar"
+   ],
+   "year": 1896,
+   "approx": false,
+   "src": "Q5389",
+   "sl": 206
+  },
+  {
+   "label": "FIFA Dünya Kupası",
+   "aliases": [
+    "Dünya Kupası"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q19317",
+   "sl": 176
+  },
+  {
+   "label": "Formula 1",
+   "aliases": [
+    "F1"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q1968",
+   "sl": 146
+  },
+  {
+   "label": "UEFA Şampiyonlar Ligi",
+   "aliases": [
+    "Şampiyonlar Ligi"
+   ],
+   "year": 1955,
+   "approx": false,
+   "src": "Q18756",
+   "sl": 126
+  },
+  {
+   "label": "Premier Lig",
+   "aliases": [
+    "Premier League",
+    "İngiltere Premier Ligi"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q9448",
+   "sl": 115
+  },
+  {
+   "label": "Fransa Bisiklet Turu",
+   "aliases": [
+    "Tour de France"
+   ],
+   "year": 1903,
+   "approx": false,
+   "src": "Q33881",
+   "sl": 115
+  },
+  {
+   "label": "NBA",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q155223",
+   "sl": 114
+  },
+  {
+   "label": "Avrupa Futbol Şampiyonası",
+   "aliases": [
+    "EURO",
+    "Euro 2024"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q260858",
+   "sl": 108
+  },
+  {
+   "label": "La Liga",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "Q324867",
+   "sl": 107
+  },
+  {
+   "label": "Serie A",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "Q15804",
+   "sl": 107
+  },
+  {
+   "label": "UEFA Avrupa Ligi",
+   "aliases": [
+    "Avrupa Ligi",
+    "UEFA Kupası"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "Q18760",
+   "sl": 102
+  },
+  {
+   "label": "Bundesliga",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q82595",
+   "sl": 102
+  },
+  {
+   "label": "Hindistan Premier Ligi",
+   "aliases": [
+    "Indian Premier League"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q396412",
+   "sl": 102
+  },
+  {
+   "label": "Kış Olimpiyatları",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q82414",
+   "sl": 100
+  },
+  {
+   "label": "Paralimpik Oyunları",
+   "aliases": [
+    "Paralimpik"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q73633",
+   "sl": 98
+  },
+  {
+   "label": "Wimbledon",
+   "aliases": [],
+   "year": 1877,
+   "approx": false,
+   "src": "Q41520",
+   "sl": 94
+  },
+  {
+   "label": "Roland Garros",
+   "aliases": [
+    "Fransa Açık"
+   ],
+   "year": 1891,
+   "approx": false,
+   "src": "Q43605",
+   "sl": 89
+  },
+  {
+   "label": "Ligue 1",
+   "aliases": [
+    "Fransa Ligue 1"
+   ],
+   "year": 1932,
+   "approx": false,
+   "src": "Q13394",
+   "sl": 86
+  },
+  {
+   "label": "Avustralya Açık",
+   "aliases": [],
+   "year": 1905,
+   "approx": false,
+   "src": "Q60874",
+   "sl": 84
+  },
+  {
+   "label": "Asya Oyunları",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "Q483463",
+   "sl": 84
+  },
+  {
+   "label": "US Open",
+   "aliases": [
+    "Amerika Açık"
+   ],
+   "year": 1881,
+   "approx": false,
+   "src": "Q123577",
+   "sl": 83
+  },
+  {
+   "label": "FA Cup",
+   "aliases": [
+    "FA Kupası"
+   ],
+   "year": 1871,
+   "approx": false,
+   "src": "Q11151",
+   "sl": 81
+  },
+  {
+   "label": "Copa América",
+   "aliases": [
+    "Copa Amerika",
+    "Kupa Amerika"
+   ],
+   "year": 1916,
+   "approx": false,
+   "src": "Q178750",
+   "sl": 78
+  },
+  {
+   "label": "Afrika Uluslar Kupası",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "Q83145",
+   "sl": 75
+  },
+  {
+   "label": "UEFA Uluslar Ligi",
+   "aliases": [
+    "Uluslar Ligi"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q15980635",
+   "sl": 74
+  },
+  {
+   "label": "Eredivisie",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q167541",
+   "sl": 74
+  },
+  {
+   "label": "İtalya Bisiklet Turu",
+   "aliases": [
+    "Giro d'Italia"
+   ],
+   "year": 1909,
+   "approx": false,
+   "src": "Q33861",
+   "sl": 74
+  },
+  {
+   "label": "UEFA Süper Kupa",
+   "aliases": [
+    "Süper Kupa"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q484028",
+   "sl": 73
+  },
+  {
+   "label": "FIFA Kadınlar Dünya Kupası",
+   "aliases": [
+    "Kadınlar Dünya Kupası"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q19323",
+   "sl": 73
+  },
+  {
+   "label": "İngiliz Milletler Topluluğu Oyunları",
+   "aliases": [
+    "Commonwealth Games",
+    "Uluslar Topluluğu Oyunları"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q178340",
+   "sl": 73
+  },
+  {
+   "label": "Rossiyskaya Premyer-Liga",
+   "aliases": [
+    "Rusya Ligi",
+    "Russian Premier League"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q182165",
+   "sl": 73
+  },
+  {
+   "label": "Kral Kupası",
+   "aliases": [
+    "Copa del Rey"
+   ],
+   "year": 1903,
+   "approx": false,
+   "src": "Q483794",
+   "sl": 72
+  },
+  {
+   "label": "Davis Kupası",
+   "aliases": [
+    "Davis Cup"
+   ],
+   "year": 1900,
+   "approx": false,
+   "src": "Q132377",
+   "sl": 72
+  },
+  {
+   "label": "AFC Asya Kupası",
+   "aliases": [
+    "Asya Kupası"
+   ],
+   "year": 1956,
+   "approx": false,
+   "src": "Q157894",
+   "sl": 71
+  },
+  {
+   "label": "Major League Soccer",
+   "aliases": [
+    "MLS"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q18543",
+   "sl": 71
+  },
+  {
+   "label": "UEFA Konferans Ligi",
+   "aliases": [
+    "Konferans Ligi"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q59365764",
+   "sl": 69
+  },
+  {
+   "label": "Antik Olimpiyat Oyunları",
+   "aliases": [],
+   "year": -776,
+   "approx": true,
+   "src": "Q188468",
+   "sl": 69
+  },
+  {
+   "label": "FIFA Konfederasyonlar Kupası",
+   "aliases": [
+    "FIFA Konfedasyonlar Kupası",
+    "Fifa konfederasyon kupası",
+    "Konfederasyon Kupası",
+    "Konfederasyonlar Kupası"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q171789",
+   "sl": 69
+  },
+  {
+   "label": "Dünya Atletizm Şampiyonası",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q182653",
+   "sl": 68
+  },
+  {
+   "label": "Football League Championship",
+   "aliases": [
+    "EFL Championship"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q19510",
+   "sl": 67
+  },
+  {
+   "label": "Primeira Liga",
+   "aliases": [],
+   "year": 1934,
+   "approx": false,
+   "src": "Q182994",
+   "sl": 66
+  },
+  {
+   "label": "Gençlik Olimpiyatları",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q186196",
+   "sl": 66
+  },
+  {
+   "label": "Copa Libertadores",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q184795",
+   "sl": 65
+  },
+  {
+   "label": "Super Bowl",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q32096",
+   "sl": 65
+  },
+  {
+   "label": "Satranç Olimpiyatı",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "Q428303",
+   "sl": 65
+  },
+  {
+   "label": "CONCACAF Altın Kupa",
+   "aliases": [
+    "Altın Kupa"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q189327",
+   "sl": 64
+  },
+  {
+   "label": "AFC Şampiyonlar Ligi",
+   "aliases": [
+    "Asya Şampiyonlar Ligi"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q193041",
+   "sl": 64
+  },
+  {
+   "label": "İspanya Bisiklet Turu",
+   "aliases": [
+    "Vuelta"
+   ],
+   "year": 1935,
+   "approx": false,
+   "src": "Q33937",
+   "sl": 63
+  },
+  {
+   "label": "UFC",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q186471",
+   "sl": 63
+  },
+  {
+   "label": "Serie B",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "Q194052",
+   "sl": 62
+  },
+  {
+   "label": "NASCAR",
+   "aliases": [],
+   "year": 1948,
+   "approx": false,
+   "src": "Q233929",
+   "sl": 61
+  },
+  {
+   "label": "Kriket Dünya Kupası",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q192202",
+   "sl": 60
+  },
+  {
+   "label": "FA Community Shield",
+   "aliases": [
+    "Community Shield"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "Q189188",
+   "sl": 60
+  },
+  {
+   "label": "Dakar Rallisi",
+   "aliases": [
+    "Dakar"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q181336",
+   "sl": 59
+  },
+  {
+   "label": "Avrupa Oyunları",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q641572",
+   "sl": 58
+  },
+  {
+   "label": "Dünya Satranç Şampiyonası",
+   "aliases": [],
+   "year": 1886,
+   "approx": false,
+   "src": "Q190042",
+   "sl": 58
+  },
+  {
+   "label": "Ekstraklasa",
+   "aliases": [
+    "Orange Ekstraklasa"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q44763",
+   "sl": 58
+  },
+  {
+   "label": "Dünya Üniversite Oyunları",
+   "aliases": [
+    "Universiade",
+    "Üniversite Oyunları",
+    "World University Games"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "Q188158",
+   "sl": 57
+  },
+  {
+   "label": "EuroLeague",
+   "aliases": [
+    "Euroleague",
+    "THY EuroLeague"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q185982",
+   "sl": 56
+  },
+  {
+   "label": "Monaco Grand Prix",
+   "aliases": [
+    "Monako GP"
+   ],
+   "year": 1929,
+   "approx": false,
+   "src": "Q9102",
+   "sl": 56
+  },
+  {
+   "label": "Le Mans 24 Saat",
+   "aliases": [
+    "24 Saat Le Mans"
+   ],
+   "year": 1923,
+   "approx": false,
+   "src": "Q187579",
+   "sl": 56
+  },
+  {
+   "label": "Litvanya A Ligi",
+   "aliases": [
+    "A Lyga",
+    "TOPLYGA"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q275665",
+   "sl": 55
+  },
+  {
+   "label": "Segunda División",
+   "aliases": [
+    "İspanya 2. Ligi",
+    "İspanya İkinci Ligi",
+    "LaLiga 2",
+    "LaLiga2"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "Q35615",
+   "sl": 55
+  },
+  {
+   "label": "FIBA Dünya Kupası",
+   "aliases": [
+    "Dünya Basketbol Şampiyonası"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q26001",
+   "sl": 54
+  },
+  {
+   "label": "Ukrayna Premier Ligi",
+   "aliases": [
+    "Premier-liha",
+    "Ukrainian Premier League",
+    "Ukrayna Birinci Ligi",
+    "Ukrayna Ligi"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q206073",
+   "sl": 53
+  },
+  {
+   "label": "Azerbaycan Premyer Ligası",
+   "aliases": [
+    "Yüksek Deste",
+    "Azerbaijan Premier League"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q326859",
+   "sl": 53
+  },
+  {
+   "label": "İsviçre Süper Ligi",
+   "aliases": [
+    "Nationalliga A",
+    "Swiss Super League"
+   ],
+   "year": 1897,
+   "approx": false,
+   "src": "Q202699",
+   "sl": 52
+  },
+  {
+   "label": "Campeonato Brasileiro Série A",
+   "aliases": [
+    "Brasileirão Série A",
+    "Brezilya Ligi",
+    "Brezilya Série A",
+    "Campeonato Brasileiro"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "Q206813",
+   "sl": 52
+  },
+  {
+   "label": "Avusturya Bundesliga",
+   "aliases": [
+    "Austrian Bundesliga",
+    "Avusturya T-Mobile Bundesliga",
+    "Österreichische Fußball-Bundesliga",
+    "T-Mobile Bundesliga"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q219592",
+   "sl": 52
+  },
+  {
+   "label": "Primera División Argentina",
+   "aliases": [
+    "Argentine Primera División",
+    "Arjantin Birinci Ligi"
+   ],
+   "year": 1891,
+   "approx": false,
+   "src": "Q223170",
+   "sl": 52
+  },
+  {
+   "label": "Avustralya Grand Prix",
+   "aliases": [
+    "Australian Grand Prix"
+   ],
+   "year": 1928,
+   "approx": false,
+   "src": "Q7870",
+   "sl": 52
+  },
+  {
+   "label": "Bahreyn Grand Prix",
+   "aliases": [
+    "Bahrain Grand Prix"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q7885",
+   "sl": 52
+  },
+  {
+   "label": "Altı Uluslar",
+   "aliases": [
+    "Six Nations"
+   ],
+   "year": 1883,
+   "approx": false,
+   "src": "Q16642",
+   "sl": 51
+  },
+  {
+   "label": "Arnavutluk Süper Ligi",
+   "aliases": [
+    "Kategoria Superiore",
+    "Albanian Superliga"
+   ],
+   "year": 1930,
+   "approx": false,
+   "src": "Q210183",
+   "sl": 51
+  },
+  {
+   "label": "2. Bundesliga",
+   "aliases": [
+    "Alman 2. Ligi",
+    "Alman İkinci Ligi",
+    "Almanya 2. Ligi",
+    "Almanya İkinci Ligi"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q152665",
+   "sl": 50
+  },
+  {
+   "label": "Kontinental Hokey Ligi",
+   "aliases": [
+    "Kontinental Hockey League"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q190001",
+   "sl": 50
+  },
+  {
+   "label": "İspanya Grand Prix",
+   "aliases": [
+    "Spanish Grand Prix"
+   ],
+   "year": 1913,
+   "approx": false,
+   "src": "Q9208",
+   "sl": 50
+  },
+  {
+   "label": "Boston Maratonu",
+   "aliases": [],
+   "year": 1897,
+   "approx": false,
+   "src": "Q826038",
+   "sl": 49
+  },
+  {
+   "label": "Yunanistan Süper Ligi",
+   "aliases": [
+    "Alfa Ethniki",
+    "Alpha Ethniki",
+    "Super League Greece",
+    "Superleague Greece"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "Q235114",
+   "sl": 49
+  },
+  {
+   "label": "Çin Grand Prix",
+   "aliases": [
+    "Chinese Grand Prix"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q7980",
+   "sl": 49
+  },
+  {
+   "label": "Akdeniz Oyunları",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "Q272090",
+   "sl": 48
+  },
+  {
+   "label": "Stanley Kupası",
+   "aliases": [
+    "Stanley Cup"
+   ],
+   "year": 1893,
+   "approx": false,
+   "src": "Q211872",
+   "sl": 48
+  },
+  {
+   "label": "Scottish Premiership",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q14377162",
+   "sl": 48
+  },
+  {
+   "label": "Fed Kupası",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q206984",
+   "sl": 48
+  },
+  {
+   "label": "Fransa Kupası",
+   "aliases": [
+    "Copue de France",
+    "Coupe de France"
+   ],
+   "year": 1917,
+   "approx": false,
+   "src": "Q212412",
+   "sl": 48
+  },
+  {
+   "label": "J. Ligi",
+   "aliases": [
+    "J-League",
+    "Japonya 1. Ligi",
+    "J1 League"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q276445",
+   "sl": 48
+  },
+  {
+   "label": "UEFA Kadınlar Şampiyonlar Ligi",
+   "aliases": [
+    "Avrupa Bayanlar Kupası",
+    "UEFA Bayanlar Kupası",
+    "UEFA Kadınlar Kupası",
+    "UEFA Women's Cup"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q748389",
+   "sl": 48
+  },
+  {
+   "label": "Belçika Grand Prix",
+   "aliases": [
+    "Belgian Grand Prix"
+   ],
+   "year": 1925,
+   "approx": false,
+   "src": "Q7954",
+   "sl": 48
+  },
+  {
+   "label": "EuroBasket",
+   "aliases": [
+    "Avrupa Basketbol Şampiyonası"
+   ],
+   "year": 1935,
+   "approx": false,
+   "src": "Q193141",
+   "sl": 47
+  },
+  {
+   "label": "Dünya Erkekler Hentbol Şampiyonası",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "Q205570",
+   "sl": 47
+  },
+  {
+   "label": "Chinese Super League",
+   "aliases": [
+    "CSL"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q209318",
+   "sl": 47
+  },
+  {
+   "label": "Ermenistan Süper Ligi",
+   "aliases": [
+    "Ermenistan Ligi",
+    "Ermenistan Prömiyer Ligi",
+    "Armenian Premier League"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q237181",
+   "sl": 47
+  },
+  {
+   "label": "Beyaz Rusya Süper Ligi",
+   "aliases": [
+    "Belarusian Premier League"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q244464",
+   "sl": 47
+  },
+  {
+   "label": "Dünya Snooker Şampiyonası",
+   "aliases": [
+    "World Snooker Championship"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "Q502948",
+   "sl": 47
+  },
+  {
+   "label": "Abu Dabi Grand Prix",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q7849",
+   "sl": 47
+  },
+  {
+   "label": "İtalya Grand Prix",
+   "aliases": [
+    "Italian Grand Prix"
+   ],
+   "year": 1921,
+   "approx": false,
+   "src": "Q8036",
+   "sl": 47
+  },
+  {
+   "label": "Singapur Grand Prix",
+   "aliases": [
+    "Singapore Grand Prix"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q9137",
+   "sl": 47
+  },
+  {
+   "label": "İran Pro Ligi",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q194641",
+   "sl": 46
+  },
+  {
+   "label": "Ligue 2",
+   "aliases": [],
+   "year": 1933,
+   "approx": false,
+   "src": "Q217374",
+   "sl": 46
+  },
+  {
+   "label": "Sırbistan Süper Ligi",
+   "aliases": [
+    "Serbian Superliga"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q235307",
+   "sl": 46
+  },
+  {
+   "label": "Dünya Su Sporları Şampiyonası",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q273469",
+   "sl": 46
+  },
+  {
+   "label": "Avusturya Grand Prix",
+   "aliases": [
+    "Austrian Grand Prix"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q7876",
+   "sl": 46
+  },
+  {
+   "label": "Brezilya Grand Prix",
+   "aliases": [
+    "Brazilian Grand Prix"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q7961",
+   "sl": 46
+  },
+  {
+   "label": "Kanada Grand Prix",
+   "aliases": [
+    "Canadian Grand Prix"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q7965",
+   "sl": 46
+  },
+  {
+   "label": "Japonya Grand Prix",
+   "aliases": [
+    "Japanese Grand Prix"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q8000",
+   "sl": 46
+  },
+  {
+   "label": "Indianapolis 500",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "Q8032",
+   "sl": 46
+  },
+  {
+   "label": "Malezya Grand Prix",
+   "aliases": [
+    "Malaysian Grand Prix"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q8082",
+   "sl": 46
+  },
+  {
+   "label": "Dünya Ralli Şampiyonası",
+   "aliases": [
+    "WRC"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q7852",
+   "sl": 45
+  },
+  {
+   "label": "FIFA 20 Yaş Altı Dünya Kupası",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q201891",
+   "sl": 45
+  },
+  {
+   "label": "Azerbaycan Grand Prix",
+   "aliases": [
+    "Formula 1 Bakü",
+    "Azerbaijan Grand Prix"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q27940843",
+   "sl": 45
+  },
+  {
+   "label": "Primera División de México",
+   "aliases": [
+    "Liga BBVA MX",
+    "Liga MX",
+    "Meksika Birinci Ligi"
+   ],
+   "year": 1943,
+   "approx": false,
+   "src": "Q764690",
+   "sl": 45
+  },
+  {
+   "label": "Avrupa Grand Prix",
+   "aliases": [
+    "European Grand Prix"
+   ],
+   "year": 1923,
+   "approx": false,
+   "src": "Q7994",
+   "sl": 45
+  },
+  {
+   "label": "Britanya Grand Prix",
+   "aliases": [
+    "British Grand Prix"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q8019",
+   "sl": 45
+  },
+  {
+   "label": "Macaristan Grand Prix",
+   "aliases": [
+    "Hungarian Grand Prix"
+   ],
+   "year": 1936,
+   "approx": false,
+   "src": "Q9233",
+   "sl": 45
+  },
+  {
+   "label": "Bulgaristan Birinci Profesyonel Futbol Ligi",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q12837728",
+   "sl": 44
+  },
+  {
+   "label": "Avrupa Atletizm Şampiyonası",
+   "aliases": [
+    "European Athletics Championships"
+   ],
+   "year": 1934,
+   "approx": false,
+   "src": "Q210707",
+   "sl": 44
+  },
+  {
+   "label": "Galler Premier Ligi",
+   "aliases": [
+    "Galler 1. ligi",
+    "Welsh Premier League",
+    "Cymru Premier"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q218555",
+   "sl": 44
+  },
+  {
+   "label": "Slovakya Süper Ligi",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q238113",
+   "sl": 44
+  },
+  {
+   "label": "World Series",
+   "aliases": [],
+   "year": 1903,
+   "approx": false,
+   "src": "Q265538",
+   "sl": 44
+  },
+  {
+   "label": "Moldova Süper Ligi",
+   "aliases": [
+    "Divizia Naţională",
+    "Moldovan National Division"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q384531",
+   "sl": 44
+  },
+  {
+   "label": "Avrupa 21 Yaş Altı Futbol Şampiyonası",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q478770",
+   "sl": 44
+  },
+  {
+   "label": "Serie C",
+   "aliases": [],
+   "year": 1935,
+   "approx": false,
+   "src": "Q607965",
+   "sl": 44
+  },
+  {
+   "label": "Hollanda Grand Prix",
+   "aliases": [
+    "Dutch Grand Prix"
+   ],
+   "year": 1952,
+   "approx": false,
+   "src": "Q9109",
+   "sl": 44
+  },
+  {
+   "label": "Birleşik Devletler Grand Prix",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q9209",
+   "sl": 44
+  },
+  {
+   "label": "MotoGP",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q850292",
+   "sl": 43
+  },
+  {
+   "label": "Emilia Romagna Grand Prix",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q100953125",
+   "sl": 43
+  },
+  {
+   "label": "Indian Super League",
+   "aliases": [
+    "ISL"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q16056350",
+   "sl": 43
+  },
+  {
+   "label": "Rusya Grand Prix",
+   "aliases": [
+    "Rusya GP",
+    "Russian Grand Prix"
+   ],
+   "year": 1913,
+   "approx": false,
+   "src": "Q173271",
+   "sl": 43
+  },
+  {
+   "label": "A-League",
+   "aliases": [
+    "A-Ligi",
+    "Hyundai A-Ligi",
+    "A-League Men"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q219586",
+   "sl": 43
+  },
+  {
+   "label": "AFC Şampiyonlar Ligi 2",
+   "aliases": [
+    "AFC Kupası"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q291808",
+   "sl": 43
+  },
+  {
+   "label": "Avrupa Erkekler Hentbol Şampiyonası",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q3118005",
+   "sl": 43
+  },
+  {
+   "label": "Malta Süper Ligi",
+   "aliases": [
+    "Maltese Premier League"
+   ],
+   "year": 1909,
+   "approx": false,
+   "src": "Q318480",
+   "sl": 43
+  },
+  {
+   "label": "Londra Maratonu",
+   "aliases": [
+    "London Marathon"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q578794",
+   "sl": 43
+  },
+  {
+   "label": "Fransa Grand Prix",
+   "aliases": [
+    "French Grand Prix"
+   ],
+   "year": 1906,
+   "approx": false,
+   "src": "Q7997",
+   "sl": 43
+  },
+  {
+   "label": "3. Liga",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q154069",
+   "sl": 42
+  },
+  {
+   "label": "Lüksemburg Ligi",
+   "aliases": [
+    "BGL Ligue",
+    "Luxembourg National Division"
+   ],
+   "year": 1910,
+   "approx": false,
+   "src": "Q245252",
+   "sl": 42
+  },
+  {
+   "label": "Makedonya 1. Ligi",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q275189",
+   "sl": 42
+  },
+  {
+   "label": "Macaristan Ligi",
+   "aliases": [
+    "Borsodi Liga",
+    "Nemzeti Bajnoksag I",
+    "Nemzeti Bajnokság I"
+   ],
+   "year": 1901,
+   "approx": false,
+   "src": "Q276085",
+   "sl": 42
+  },
+  {
+   "label": "Bosna-Hersek Premier Ligi",
+   "aliases": [
+    "Premijer liga BiH"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q391006",
+   "sl": 42
+  },
+  {
+   "label": "BNP Paribas Open",
+   "aliases": [
+    "Indian Wells Open"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q974505",
+   "sl": 42
+  },
+  {
+   "label": "Copa Sudamericana",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q60585",
+   "sl": 42
+  },
+  {
+   "label": "Almanya Grand Prix",
+   "aliases": [
+    "German Grand Prix"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q7998",
+   "sl": 42
+  },
+  {
+   "label": "Meksika Grand Prix",
+   "aliases": [
+    "Mexican Grand Prix"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q8109",
+   "sl": 42
+  },
+  {
+   "label": "America's Cup",
+   "aliases": [
+    "Amerika Kupası"
+   ],
+   "year": 1851,
+   "approx": false,
+   "src": "Q467557",
+   "sl": 41
+  },
+  {
+   "label": "Kazakistan Süper Ligi",
+   "aliases": [
+    "Kazakhstan Premier League"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q326422",
+   "sl": 41
+  },
+  {
+   "label": "San Marino Grand Prix",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q9122",
+   "sl": 41
+  },
+  {
+   "label": "NBA All-Star Maçı",
+   "aliases": [
+    "NBA All-Star"
+   ],
+   "year": 1951,
+   "approx": false,
+   "src": "Q137341",
+   "sl": 40
+  },
+  {
+   "label": "Suudi Arabistan Grand Prix",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q101206065",
+   "sl": 40
+  },
+  {
+   "label": "K League 1",
+   "aliases": [
+    "K League Classic"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q2386334",
+   "sl": 40
+  },
+  {
+   "label": "Dünya Artistik Patinaj Şampiyonaları",
+   "aliases": [],
+   "year": 1896,
+   "approx": false,
+   "src": "Q285389",
+   "sl": 40
+  },
+  {
+   "label": "OFC Şampiyonlar Ligi",
+   "aliases": [
+    "OFC Champions League"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q648474",
+   "sl": 40
+  },
+  {
+   "label": "New York Maratonu",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q752138",
+   "sl": 40
+  },
+  {
+   "label": "FA Women's Super League",
+   "aliases": [
+    "Women's Super League"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q950844",
+   "sl": 40
+  },
+  {
+   "label": "Portekiz Grand Prix",
+   "aliases": [
+    "Portuguese Grand Prix"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q9117",
+   "sl": 40
+  },
+  {
+   "label": "Türkiye Kupası",
+   "aliases": [
+    "Ziraat Türkiye Kupası"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q752145",
+   "sl": 39
+  },
+  {
+   "label": "Katar Grand Prix",
+   "aliases": [
+    "Qatar Grand Prix"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q108750321",
+   "sl": 39
+  },
+  {
+   "label": "Diamond League",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q301839",
+   "sl": 39
+  },
+  {
+   "label": "Sovyet Premier Ligi",
+   "aliases": [
+    "Soviet Top League",
+    "Sovyet Ligi"
+   ],
+   "year": 1936,
+   "approx": false,
+   "src": "Q490700",
+   "sl": 39
+  },
+  {
+   "label": "FIBA Kadınlar Basketbol Dünya Kupası",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q684138",
+   "sl": 39
+  },
+  {
+   "label": "Monte Carlo Rallisi",
+   "aliases": [
+    "Monte Carlo Rally"
+   ],
+   "year": 1911,
+   "approx": false,
+   "src": "Q725531",
+   "sl": 39
+  },
+  {
+   "label": "Kore Grand Prix",
+   "aliases": [
+    "Korean Grand Prix"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q7993",
+   "sl": 39
+  },
+  {
+   "label": "EuroCup",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q456092",
+   "sl": 38
+  },
+  {
+   "label": "Berlin Maratonu",
+   "aliases": [
+    "Berlin Marathon"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q161222",
+   "sl": 38
+  },
+  {
+   "label": "Avrupa Kadınlar Hentbol Şampiyonası",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q309168",
+   "sl": 38
+  },
+  {
+   "label": "Mitropa Kupası",
+   "aliases": [
+    "Mitropa Cup"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "Q330558",
+   "sl": 38
+  },
+  {
+   "label": "Miami Açık Tenis Turnuvası",
+   "aliases": [
+    "Ericsson Açık",
+    "Lipton Uluslararası Oyuncular",
+    "Miami Masters",
+    "Şampiyonluklar"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q431360",
+   "sl": 38
+  },
+  {
+   "label": "Primera División Uruguaya",
+   "aliases": [
+    "Uruguayan Primera División"
+   ],
+   "year": 1900,
+   "approx": false,
+   "src": "Q287453",
+   "sl": 37
+  },
+  {
+   "label": "Finalissima",
+   "aliases": [
+    "Artemio Franchi Kupası",
+    "CONMEBOL-UEFA Şampiyonlar Kupası"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q595275",
+   "sl": 37
+  },
+  {
+   "label": "UCI Dünya Turu",
+   "aliases": [
+    "UCI World Tour"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q635366",
+   "sl": 37
+  },
+  {
+   "label": "The Boat Race",
+   "aliases": [],
+   "year": 1829,
+   "approx": false,
+   "src": "Q887604",
+   "sl": 37
+  },
+  {
+   "label": "National League",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q58916",
+   "sl": 37
+  },
+  {
+   "label": "Güney Afrika Grand Prix",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q9227",
+   "sl": 37
+  },
+  {
+   "label": "FIS Alpine Ski World Cup",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q982",
+   "sl": 37
+  },
+  {
+   "label": "Dört Tepe Turnuvası",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q157087",
+   "sl": 36
+  },
+  {
+   "label": "Avrupa Futsal Şampiyonası",
+   "aliases": [
+    "UEFA Futsal Şampiyonası",
+    "UEFA Futsal Championship"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q116609",
+   "sl": 36
+  },
+  {
+   "label": "Biatlon Dünya Şampiyonası",
+   "aliases": [
+    "Biathlon World Championships"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q646317",
+   "sl": 36
+  },
+  {
+   "label": "Avrupa 19 Yaş Altı Futbol Şampiyonası",
+   "aliases": [],
+   "year": 1948,
+   "approx": false,
+   "src": "Q677053",
+   "sl": 36
+  },
+  {
+   "label": "Dünya Salon Atletizm Şampiyonası",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q725169",
+   "sl": 36
+  },
+  {
+   "label": "EHF Şampiyonlar Ligi",
+   "aliases": [
+    "EHF Champions League"
+   ],
+   "year": 1956,
+   "approx": false,
+   "src": "Q330395",
+   "sl": 35
+  },
+  {
+   "label": "LEN Avrupa Su Sporları Şampiyonası",
+   "aliases": [
+    "European Aquatics Championships"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q512129",
+   "sl": 35
+  },
+  {
+   "label": "The Ashes",
+   "aliases": [],
+   "year": 1882,
+   "approx": false,
+   "src": "Q725151",
+   "sl": 35
+  },
+  {
+   "label": "Recopa Sudamericana",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q734296",
+   "sl": 35
+  },
+  {
+   "label": "Avrupa Salon Atletizm Şampiyonası",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q772787",
+   "sl": 35
+  },
+  {
+   "label": "Güneydoğu Asya Oyunları",
+   "aliases": [
+    "SEA Games"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q877484",
+   "sl": 35
+  },
+  {
+   "label": "World Baseball Classic",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q26457",
+   "sl": 35
+  },
+  {
+   "label": "Arjantin Grand Prix",
+   "aliases": [
+    "Argentine Grand Prix"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q7854",
+   "sl": 35
+  },
+  {
+   "label": "Pasifik Grand Prix",
+   "aliases": [
+    "Pacific Grand Prix"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q9113",
+   "sl": 35
+  },
+  {
+   "label": "İsviçre Grand Prix",
+   "aliases": [
+    "Swiss Grand Prix"
+   ],
+   "year": 1934,
+   "approx": false,
+   "src": "Q9225",
+   "sl": 35
+  },
+  {
+   "label": "Dünya Güreş Şampiyonası",
+   "aliases": [
+    "Wrestling World Championships"
+   ],
+   "year": 1904,
+   "approx": false,
+   "src": "Q1349088",
+   "sl": 34
+  },
+  {
+   "label": "Champions Hockey League",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15388803",
+   "sl": 34
+  },
+  {
+   "label": "Rusya Birinci Futbol Ligi",
+   "aliases": [
+    "Russian First League"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q162533",
+   "sl": 34
+  },
+  {
+   "label": "İskoçya Premier Ligi",
+   "aliases": [
+    "İskoçya Premier League",
+    "Scottish Premier League"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q187304",
+   "sl": 34
+  },
+  {
+   "label": "Dünya Halter Şampiyonası",
+   "aliases": [
+    "World Weightlifting Championships"
+   ],
+   "year": 1891,
+   "approx": false,
+   "src": "Q46326",
+   "sl": 34
+  },
+  {
+   "label": "The Rugby Championship",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q58344",
+   "sl": 34
+  },
+  {
+   "label": "Endonezya Süper Ligi",
+   "aliases": [
+    "Liga 1",
+    "Super League"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q2683718",
+   "sl": 33
+  },
+  {
+   "label": "Pride Fighting Championships",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q521096",
+   "sl": 33
+  },
+  {
+   "label": "UEFA Futsal Kupası",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q648257",
+   "sl": 33
+  },
+  {
+   "label": "Doğu Konferansı",
+   "aliases": [
+    "Eastern Conference"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q834536",
+   "sl": 33
+  },
+  {
+   "label": "British Home Championship",
+   "aliases": [],
+   "year": 1884,
+   "approx": false,
+   "src": "Q919472",
+   "sl": 33
+  },
+  {
+   "label": "FIS Alpine World Ski Championships",
+   "aliases": [],
+   "year": 1931,
+   "approx": false,
+   "src": "Q943691",
+   "sl": 33
+  },
+  {
+   "label": "Primera División de Paraguay",
+   "aliases": [
+    "Paraguayan Primera División"
+   ],
+   "year": 1906,
+   "approx": false,
+   "src": "Q954911",
+   "sl": 33
+  },
+  {
+   "label": "Uluslararası Kriket Kurulu Twenty20 Şampiyonası",
+   "aliases": [
+    "Twenty20 Şampiyonası"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q979298",
+   "sl": 33
+  },
+  {
+   "label": "Liga F",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q40068",
+   "sl": 33
+  },
+  {
+   "label": "Latin Kupası",
+   "aliases": [
+    "Latin Cup"
+   ],
+   "year": 1949,
+   "approx": false,
+   "src": "Q4216",
+   "sl": 33
+  },
+  {
+   "label": "Fas Grand Prix",
+   "aliases": [
+    "Moroccan Grand Prix"
+   ],
+   "year": 1925,
+   "approx": false,
+   "src": "Q8100",
+   "sl": 33
+  },
+  {
+   "label": "Detroit Grand Prix",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q9214",
+   "sl": 33
+  },
+  {
+   "label": "Primera Federación",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q100146559",
+   "sl": 32
+  },
+  {
+   "label": "Chicago Marathon",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q1071822",
+   "sl": 32
+  },
+  {
+   "label": "Türkmenistan Ligi",
+   "aliases": [
+    "Ýokary Liga"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q1090867",
+   "sl": 32
+  },
+  {
+   "label": "National Women's Soccer League",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q1101443",
+   "sl": 32
+  },
+  {
+   "label": "V-Ligi",
+   "aliases": [
+    "V-League",
+    "Vietnam Ligi",
+    "V.League 1"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q209080",
+   "sl": 32
+  },
+  {
+   "label": "Birleşik Krallık Şampiyonası",
+   "aliases": [
+    "UK Championship"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "Q289543",
+   "sl": 32
+  },
+  {
+   "label": "Winter Paralympic Games",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q3317976",
+   "sl": 32
+  },
+  {
+   "label": "Râbitatu'l-Muhtarifîn el-İmârâtiyye",
+   "aliases": [
+    "UAE Pro League"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q5334350",
+   "sl": 32
+  },
+  {
+   "label": "Copa América Femenina",
+   "aliases": [
+    "Kadınlar Copa América"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q568793",
+   "sl": 32
+  },
+  {
+   "label": "Cezayir 1. Ligi",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q647746",
+   "sl": 32
+  },
+  {
+   "label": "FIFA 20 Yaş Altı Kadınlar Dünya Kupası",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q719523",
+   "sl": 32
+  },
+  {
+   "label": "Avrupa 17 Yaş Altı Futbol Şampiyonası",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q725960",
+   "sl": 32
+  },
+  {
+   "label": "speed skating at the Winter Olympics",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q751518",
+   "sl": 32
+  },
+  {
+   "label": "Özbekistan Oliy Ligi",
+   "aliases": [
+    "Özbek Ligi",
+    "Uzbekistan Super League"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q856855",
+   "sl": 32
+  },
+  {
+   "label": "ASEAN Championship",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q862567",
+   "sl": 32
+  },
+  {
+   "label": "Luxembourg Grand Prix",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q8069",
+   "sl": 32
+  },
+  {
+   "label": "Ryder Kupası",
+   "aliases": [
+    "Ryder Cup"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "Q854376",
+   "sl": 31
+  },
+  {
+   "label": "Jeux de la Francophonie",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1060449",
+   "sl": 31
+  },
+  {
+   "label": "Avrupa Gençlik Olimpik Festivali",
+   "aliases": [
+    "EYOF"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q1134131",
+   "sl": 31
+  },
+  {
+   "label": "Tata Steel Satranç Turnuvası",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "Q161981",
+   "sl": 31
+  },
+  {
+   "label": "Liga de Fútbol Profesional Boliviano",
+   "aliases": [
+    "Bolivya 1.ligi"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q1622667",
+   "sl": 31
+  },
+  {
+   "label": "Adaylar Turnuvası",
+   "aliases": [
+    "Candidates Tournament"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q1723677",
+   "sl": 31
+  },
+  {
+   "label": "Tayland Ligi",
+   "aliases": [
+    "Tayland Premier Ligi",
+    "Thai League 1"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1874074",
+   "sl": 31
+  },
+  {
+   "label": "FIFA Bayanlar 17 Yaş Altı Dünya Kupası",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q241618",
+   "sl": 31
+  },
+  {
+   "label": "Kadınlar Dünya Voleybol Şampiyonası",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q2468836",
+   "sl": 31
+  },
+  {
+   "label": "Spartathlon",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q277358",
+   "sl": 31
+  },
+  {
+   "label": "AFC Challenge Ligi",
+   "aliases": [
+    "ACGL",
+    "AFC Challenge League"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q291863",
+   "sl": 31
+  },
+  {
+   "label": "American League",
+   "aliases": [],
+   "year": 1901,
+   "approx": false,
+   "src": "Q465469",
+   "sl": 31
+  },
+  {
+   "label": "Tunus Profesyonel 1. Futbol Ligi",
+   "aliases": [],
+   "year": 1907,
+   "approx": false,
+   "src": "Q794235",
+   "sl": 31
+  },
+  {
+   "label": "Ghana Premier League",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q794251",
+   "sl": 31
+  },
+  {
+   "label": "Biathlon World Cup",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q794564",
+   "sl": 31
+  },
+  {
+   "label": "İsveç Rallisi",
+   "aliases": [
+    "Swedish Rally",
+    "Uddeholm Swedish Rally",
+    "Rally Sweden"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q819955",
+   "sl": 31
+  },
+  {
+   "label": "Superbike Dünya Şampiyonası",
+   "aliases": [
+    "WorldSBK",
+    "WSBK",
+    "Superbike World Championship"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q845098",
+   "sl": 31
+  },
+  {
+   "label": "Super Rugby",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q855988",
+   "sl": 31
+  },
+  {
+   "label": "Championnat National",
+   "aliases": [
+    "Ligue 3"
+   ],
+   "year": 1936,
+   "approx": false,
+   "src": "Q864298",
+   "sl": 31
+  },
+  {
+   "label": "Avrupa Artistik Patinaj Şampiyonası",
+   "aliases": [],
+   "year": 1891,
+   "approx": false,
+   "src": "Q869121",
+   "sl": 31
+  },
+  {
+   "label": "Kuzey Disiplini Kayak Dünya Şampiyonası",
+   "aliases": [],
+   "year": 1924,
+   "approx": false,
+   "src": "Q937571",
+   "sl": 31
+  },
+  {
+   "label": "Caesars Palace Grand Prix",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q8039",
+   "sl": 31
+  },
+  {
+   "label": "Gey Oyunları",
+   "aliases": [
+    "Gay oyunları",
+    "Gay Games"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q1130199",
+   "sl": 30
+  },
+  {
+   "label": "Bahreyn 1. Ligi",
+   "aliases": [
+    "Bahraini Premier League"
+   ],
+   "year": 1957,
+   "approx": false,
+   "src": "Q115821",
+   "sl": 30
+  },
+  {
+   "label": "Première Ligue",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q1231102",
+   "sl": 30
+  },
+  {
+   "label": "Dünya Kürek Şampiyonası",
+   "aliases": [
+    "World Rowing Championships"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q1413606",
+   "sl": 30
+  },
+  {
+   "label": "VTB Birleşik Ligi",
+   "aliases": [
+    "VTB United League"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1414995",
+   "sl": 30
+  },
+  {
+   "label": "Scottish Championship",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q14468438",
+   "sl": 30
+  },
+  {
+   "label": "Dünya Göçebe Oyunları",
+   "aliases": [
+    "World Nomad Games"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18071032",
+   "sl": 30
+  },
+  {
+   "label": "Mille Miglia",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "Q1935482",
+   "sl": 30
+  },
+  {
+   "label": "Fußball-Regionalliga",
+   "aliases": [
+    "Regionalliga"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q2188121",
+   "sl": 30
+  },
+  {
+   "label": "Irak Yıldızlar Ligi",
+   "aliases": [
+    "Iraq Stars League"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "Q248512",
+   "sl": 30
+  },
+  {
+   "label": "Elfstedentocht",
+   "aliases": [],
+   "year": 1909,
+   "approx": false,
+   "src": "Q448936",
+   "sl": 30
+  },
+  {
+   "label": "Caribbean Cup",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q528449",
+   "sl": 30
+  },
+  {
+   "label": "Basketball Bundesliga",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q540636",
+   "sl": 30
+  },
+  {
+   "label": "Japonya İmparatorluk Kupası",
+   "aliases": [
+    "Emperor's Cup"
+   ],
+   "year": 1921,
+   "approx": false,
+   "src": "Q609289",
+   "sl": 30
+  },
+  {
+   "label": "İsviçre Challenge Ligi",
+   "aliases": [
+    "Challenge League"
+   ],
+   "year": 1897,
+   "approx": false,
+   "src": "Q669073",
+   "sl": 30
+  },
+  {
+   "label": "Nijerya Premier Ligi",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q830826",
+   "sl": 30
+  },
+  {
+   "label": "EHF Kupası",
+   "aliases": [
+    "EHF European League"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "Q834840",
+   "sl": 30
+  },
+  {
+   "label": "National League South",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q58915",
+   "sl": 30
+  },
+  {
+   "label": "National League North",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q59041",
+   "sl": 30
+  },
+  {
+   "label": "İslami Dayanışma Oyunları",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2665176",
+   "sl": 28
+  },
+  {
+   "label": "Türkiye Süper Kupası",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "Q718298",
+   "sl": 27
+  },
+  {
+   "label": "Basketbol Süper Ligi",
+   "aliases": [
+    "BSL"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q1324416",
+   "sl": 24
+  },
+  {
+   "label": "League of Legends Dünya Şampiyonası",
+   "aliases": [
+    "Worlds"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q12594341",
+   "sl": 22
+  },
+  {
+   "label": "Sultanlar Ligi",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q497386",
+   "sl": 20
+  },
+  {
+   "label": "Kings League",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q115921506",
+   "sl": 18
+  },
+  {
+   "label": "Kırkpınar Yağlı Güreşleri",
+   "aliases": [
+    "Kırkpınar"
+   ],
+   "year": 1346,
+   "approx": false,
+   "src": "Q4794504",
+   "sl": 16
+  },
+  {
+   "label": "Efeler Ligi",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q2735889",
+   "sl": 10
+  },
+  {
+   "label": "İstanbul Maratonu",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q1674834",
+   "sl": 9
+  },
+  {
+   "label": "FIFA Kulüpler Dünya Kupası",
+   "aliases": [
+    "Kulüpler Dünya Kupası"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "tr:FIFA Kulüpler Dünya Kupası",
+   "sl": 3
+  },
+  {
+   "label": "Süper Lig",
+   "aliases": [
+    "Trendyol Süper Lig"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "tr:Süper Lig",
+   "sl": 3
+  },
+  {
+   "label": "TFF 1. Lig",
+   "aliases": [
+    "1. Lig"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "tr:1. Lig",
+   "sl": 3
+  },
+  {
+   "label": "ATP Finalleri",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "tr:ATP Finalleri",
+   "sl": 3
+  },
+  {
+   "label": "Türkiye Grand Prix'si",
+   "aliases": [
+    "İstanbul Grand Prix"
+   ],
+   "year": 2005,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Cumhurbaşkanlığı Türkiye Bisiklet Turu",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "tr:Cumhurbaşkanlığı Türkiye Bisiklet Turu",
+   "sl": 3
+  },
+  {
+   "label": "Masters",
+   "aliases": [],
+   "year": 1934,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Milletler Ligi",
+   "aliases": [
+    "Voleybol Milletler Ligi",
+    "FIVB Milletler Ligi",
+    "VNL"
+   ],
+   "year": 2018,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "CEV Şampiyonlar Ligi",
+   "aliases": [
+    "Voleybol Şampiyonlar Ligi"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "tr:CEV Şampiyonlar Ligi",
+   "sl": 3
+  },
+  {
+   "label": "Avrupa Voleybol Şampiyonası",
+   "aliases": [],
+   "year": 1948,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Gazi Koşusu",
+   "aliases": [],
+   "year": 1927,
+   "approx": false,
+   "src": "tr:Gazi Koşusu",
+   "sl": 3
+  },
+  {
+   "label": "Rugby Dünya Kupası",
+   "aliases": [],
+   "year": 1987,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Balkan Oyunları",
+   "aliases": [],
+   "year": 1929,
+   "approx": false,
+   "src": "tr:Balkan Atletizm Şampiyonası",
+   "sl": 3
+  },
+  {
+   "label": "Dünya Dart Şampiyonası",
+   "aliases": [],
+   "year": 1978,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  }
+ ]
+}

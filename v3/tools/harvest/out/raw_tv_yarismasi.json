@@ -1,0 +1,411 @@
+{
+ "pool": "tv_yarismasi",
+ "mode": "a",
+ "yearKind": "ilk-yayin",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "American Idol",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q201052",
+   "sl": 50
+  },
+  {
+   "label": "Big Brother",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q127173",
+   "sl": 42
+  },
+  {
+   "label": "RuPaul's Drag Race",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q169844",
+   "sl": 37
+  },
+  {
+   "label": "X Factor",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q4431988",
+   "sl": 34
+  },
+  {
+   "label": "Jeopardy!",
+   "aliases": [
+    "Riziko",
+    "Riziko!"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q499767",
+   "sl": 31
+  },
+  {
+   "label": "America's Got Talent",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q467561",
+   "sl": 30
+  },
+  {
+   "label": "The Amazing Race",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q641613",
+   "sl": 29
+  },
+  {
+   "label": "Takeshi's Castle",
+   "aliases": [
+    "Takeşi'nin Kalesi"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q1124647",
+   "sl": 26
+  },
+  {
+   "label": "En Zayıf Halka",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q327762",
+   "sl": 22
+  },
+  {
+   "label": "Hell's Kitchen",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1012139",
+   "sl": 22
+  },
+  {
+   "label": "Got Talent",
+   "aliases": [
+    "Britain's Got Talent"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q8327345",
+   "sl": 19
+  },
+  {
+   "label": "Wipeout",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q52497",
+   "sl": 17
+  },
+  {
+   "label": "O Ses Türkiye",
+   "aliases": [
+    "O Ses"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1279825",
+   "sl": 10
+  },
+  {
+   "label": "Survivor",
+   "aliases": [
+    "Survivor Türkiye"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q6333769",
+   "sl": 8
+  },
+  {
+   "label": "Rising Star Türkiye",
+   "aliases": [
+    "Rising Star"
+   ],
+   "year": 2014,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "The Voice",
+   "aliases": [],
+   "year": 2010,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Yetenek Sizsiniz Türkiye",
+   "aliases": [
+    "Yetenek Sizsiniz"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q6095898",
+   "sl": 4
+  },
+  {
+   "label": "Kim Milyoner Olmak İster?",
+   "aliases": [
+    "Kim Milyoner Olmak İster",
+    "Milyoner",
+    "Kim 500 Milyar İster",
+    "Kim 500 Bin İster"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q16958801",
+   "sl": 3
+  },
+  {
+   "label": "MasterChef Türkiye",
+   "aliases": [
+    "Masterchef"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "tr:MasterChef Türkiye",
+   "sl": 3
+  },
+  {
+   "label": "Çarkıfelek",
+   "aliases": [
+    "Çarkı Felek",
+    "Wheel of Fortune"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Kelime Oyunu",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "tr:Kelime Oyunu",
+   "sl": 3
+  },
+  {
+   "label": "Passaparola",
+   "aliases": [],
+   "year": 1999,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Var mısın Yok musun",
+   "aliases": [
+    "Var mısın"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "tr:Var Mısın Yok Musun",
+   "sl": 3
+  },
+  {
+   "label": "Yemekteyiz",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q52162270",
+   "sl": 3
+  },
+  {
+   "label": "Popstar",
+   "aliases": [
+    "Popstar Türkiye"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "tr:Popstar Türkiye",
+   "sl": 3
+  },
+  {
+   "label": "Biri Bizi Gözetliyor",
+   "aliases": [
+    "BBG"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "tr:Biri Bizi Gözetliyor",
+   "sl": 3
+  },
+  {
+   "label": "Akademi Türkiye",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "tr:Akademi Türkiye",
+   "sl": 3
+  },
+  {
+   "label": "Bir Kelime Bir İşlem",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Aileler Yarışıyor",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "tr:Aileler Yarışıyor",
+   "sl": 3
+  },
+  {
+   "label": "Ben Bilmem Eşim Bilir",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Süper Aile",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Gelinim Mutfakta",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "tr:Gelinim Mutfakta",
+   "sl": 3
+  },
+  {
+   "label": "Zuhal Topal'la Sofrada",
+   "aliases": [
+    "Zuhal Topal"
+   ],
+   "year": 2018,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "İşte Benim Stilim",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18921235",
+   "sl": 3
+  },
+  {
+   "label": "Bu Tarz Benim",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "tr:Bu Tarz Benim",
+   "sl": 3
+  },
+  {
+   "label": "Doya Doya Moda",
+   "aliases": [],
+   "year": 2019,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Yok Böyle Dans",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "tr:Yok Böyle Dans",
+   "sl": 3
+  },
+  {
+   "label": "Buzda Dans",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "tr:Buzda Dans",
+   "sl": 3
+  },
+  {
+   "label": "Benzemez Kimse Sana",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Fear Factor Aksiyon",
+   "aliases": [
+    "Fear Factor"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "tr:Fear Factor (Türkiye)",
+   "sl": 3
+  },
+  {
+   "label": "Exatlon Türkiye",
+   "aliases": [
+    "Exatlon"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "tr:Exatlon",
+   "sl": 3
+  },
+  {
+   "label": "Ninja Warrior Türkiye",
+   "aliases": [
+    "Ninja Warrior"
+   ],
+   "year": 2014,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "The Price Is Right",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q5483109",
+   "sl": 3
+  },
+  {
+   "label": "1'e Karşı 100",
+   "aliases": [
+    "Bire Karşı Yüz"
+   ],
+   "year": 2006,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Maske Kimsin Sen?",
+   "aliases": [
+    "Maske Kimsin Sen"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "tr:Maske Kimsin Sen?",
+   "sl": 3
+  }
+ ]
+}

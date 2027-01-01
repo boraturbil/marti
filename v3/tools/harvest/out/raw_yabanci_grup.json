@@ -1,0 +1,868 @@
+{
+ "pool": "yabanci_grup",
+ "mode": "a",
+ "yearKind": "kurulus",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "The Beatles",
+   "aliases": [
+    "Beatles"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q1299",
+   "sl": 247
+  },
+  {
+   "label": "Queen",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q15862",
+   "sl": 190
+  },
+  {
+   "label": "The Doors",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q45354",
+   "sl": 187
+  },
+  {
+   "label": "ABBA",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q18233",
+   "sl": 162
+  },
+  {
+   "label": "The Rolling Stones",
+   "aliases": [
+    "Rolling Stones"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q11036",
+   "sl": 140
+  },
+  {
+   "label": "Metallica",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q15920",
+   "sl": 130
+  },
+  {
+   "label": "Pink Floyd",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q2306",
+   "sl": 127
+  },
+  {
+   "label": "BTS",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q13580495",
+   "sl": 126
+  },
+  {
+   "label": "Led Zeppelin",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q2331",
+   "sl": 120
+  },
+  {
+   "label": "Linkin Park",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q261",
+   "sl": 117
+  },
+  {
+   "label": "Nirvana",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q11649",
+   "sl": 115
+  },
+  {
+   "label": "Blackpink",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q25056945",
+   "sl": 113
+  },
+  {
+   "label": "Iron Maiden",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q42482",
+   "sl": 107
+  },
+  {
+   "label": "Nightwish",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q43510",
+   "sl": 107
+  },
+  {
+   "label": "Coldplay",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q45188",
+   "sl": 104
+  },
+  {
+   "label": "Red Hot Chili Peppers",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q10708",
+   "sl": 104
+  },
+  {
+   "label": "AC/DC",
+   "aliases": [
+    "ACDC"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q27593",
+   "sl": 103
+  },
+  {
+   "label": "One Direction",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q146027",
+   "sl": 102
+  },
+  {
+   "label": "Twice",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20645861",
+   "sl": 95
+  },
+  {
+   "label": "Guns N' Roses",
+   "aliases": [
+    "Guns and Roses"
+   ],
+   "year": 1985,
+   "approx": false,
+   "src": "Q11895",
+   "sl": 94
+  },
+  {
+   "label": "Black Sabbath",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q47670",
+   "sl": 94
+  },
+  {
+   "label": "Duran Duran",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q58381",
+   "sl": 93
+  },
+  {
+   "label": "Rammstein",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q25177",
+   "sl": 92
+  },
+  {
+   "label": "Radiohead",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q44190",
+   "sl": 90
+  },
+  {
+   "label": "Deep Purple",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q101505",
+   "sl": 88
+  },
+  {
+   "label": "Bon Jovi",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q259254",
+   "sl": 87
+  },
+  {
+   "label": "Kiss",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q124179",
+   "sl": 86
+  },
+  {
+   "label": "Aerosmith",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "Q126826",
+   "sl": 84
+  },
+  {
+   "label": "Sex Pistols",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q82545",
+   "sl": 83
+  },
+  {
+   "label": "Muse",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q22151",
+   "sl": 82
+  },
+  {
+   "label": "Dire Straits",
+   "aliases": [],
+   "year": 1977,
+   "approx": false,
+   "src": "Q50040",
+   "sl": 82
+  },
+  {
+   "label": "Megadeth",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q83431",
+   "sl": 81
+  },
+  {
+   "label": "Eagles",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q189635",
+   "sl": 81
+  },
+  {
+   "label": "Depeche Mode",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q482964",
+   "sl": 81
+  },
+  {
+   "label": "Spice Girls",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q55641",
+   "sl": 80
+  },
+  {
+   "label": "Scorpions",
+   "aliases": [],
+   "year": 1965,
+   "approx": false,
+   "src": "Q124147",
+   "sl": 79
+  },
+  {
+   "label": "System of a Down",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q45165",
+   "sl": 79
+  },
+  {
+   "label": "Oasis",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q382890",
+   "sl": 79
+  },
+  {
+   "label": "Modern Talking",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q27417",
+   "sl": 78
+  },
+  {
+   "label": "Maroon 5",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q182223",
+   "sl": 76
+  },
+  {
+   "label": "Måneskin",
+   "aliases": [
+    "Maneskin"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q56884561",
+   "sl": 76
+  },
+  {
+   "label": "The Clash",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "Q125603",
+   "sl": 76
+  },
+  {
+   "label": "Pearl Jam",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q142701",
+   "sl": 76
+  },
+  {
+   "label": "Backstreet Boys",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q17140",
+   "sl": 75
+  },
+  {
+   "label": "Slipknot",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q254138",
+   "sl": 74
+  },
+  {
+   "label": "The Black Eyed Peas",
+   "aliases": [
+    "Black Eyed Peas"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q134541",
+   "sl": 74
+  },
+  {
+   "label": "Ramones",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q483407",
+   "sl": 74
+  },
+  {
+   "label": "Evanescence",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1777698",
+   "sl": 73
+  },
+  {
+   "label": "The Cure",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q484427",
+   "sl": 73
+  },
+  {
+   "label": "The Cranberries",
+   "aliases": [
+    "Cranberries"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q483810",
+   "sl": 72
+  },
+  {
+   "label": "Bee Gees",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q133405",
+   "sl": 72
+  },
+  {
+   "label": "Korn",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q80304",
+   "sl": 72
+  },
+  {
+   "label": "Slayer",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q131231",
+   "sl": 71
+  },
+  {
+   "label": "Blink-182",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q482477",
+   "sl": 71
+  },
+  {
+   "label": "Arctic Monkeys",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q170599",
+   "sl": 70
+  },
+  {
+   "label": "Daft Punk",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q185828",
+   "sl": 70
+  },
+  {
+   "label": "R.E.M.",
+   "aliases": [
+    "REM"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q134969",
+   "sl": 70
+  },
+  {
+   "label": "EXO",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q494717",
+   "sl": 68
+  },
+  {
+   "label": "Girls' Generation",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q20153",
+   "sl": 68
+  },
+  {
+   "label": "Tokio Hotel",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q386216",
+   "sl": 68
+  },
+  {
+   "label": "Genesis",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q151012",
+   "sl": 67
+  },
+  {
+   "label": "Fleetwood Mac",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q106648",
+   "sl": 67
+  },
+  {
+   "label": "Foo Fighters",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q483718",
+   "sl": 66
+  },
+  {
+   "label": "Limp Bizkit",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q240767",
+   "sl": 66
+  },
+  {
+   "label": "The Police",
+   "aliases": [
+    "Police"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "Q178095",
+   "sl": 64
+  },
+  {
+   "label": "Boney M.",
+   "aliases": [
+    "Boney M"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q156298",
+   "sl": 64
+  },
+  {
+   "label": "BigBang",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q282104",
+   "sl": 64
+  },
+  {
+   "label": "OneRepublic",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1438730",
+   "sl": 64
+  },
+  {
+   "label": "Roxette",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q173790",
+   "sl": 63
+  },
+  {
+   "label": "Red Velvet",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17466114",
+   "sl": 62
+  },
+  {
+   "label": "Blur",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q485820",
+   "sl": 62
+  },
+  {
+   "label": "Imagine Dragons",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q391348",
+   "sl": 61
+  },
+  {
+   "label": "Twenty One Pilots",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q7857806",
+   "sl": 61
+  },
+  {
+   "label": "Europe",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q185144",
+   "sl": 60
+  },
+  {
+   "label": "Pet Shop Boys",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q485625",
+   "sl": 59
+  },
+  {
+   "label": "Gorillaz",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q189991",
+   "sl": 59
+  },
+  {
+   "label": "Destiny's Child",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q153056",
+   "sl": 59
+  },
+  {
+   "label": "Jackson 5",
+   "aliases": [
+    "The Jackson 5"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q43267",
+   "sl": 58
+  },
+  {
+   "label": "Placebo",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q484839",
+   "sl": 58
+  },
+  {
+   "label": "Stray Kids",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q46134670",
+   "sl": 56
+  },
+  {
+   "label": "A-ha",
+   "aliases": [
+    "aha"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q156305",
+   "sl": 53
+  },
+  {
+   "label": "Aespa",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q100877982",
+   "sl": 53
+  },
+  {
+   "label": "Simple Plan",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q485825",
+   "sl": 51
+  },
+  {
+   "label": "Opeth",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q18557",
+   "sl": 50
+  },
+  {
+   "label": "Seventeen",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q14524548",
+   "sl": 47
+  },
+  {
+   "label": "Massive Attack",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q357418",
+   "sl": 47
+  },
+  {
+   "label": "Portishead",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q191352",
+   "sl": 47
+  },
+  {
+   "label": "Gipsy Kings",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q40586",
+   "sl": 46
+  },
+  {
+   "label": "Enhypen",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q99479445",
+   "sl": 45
+  },
+  {
+   "label": "Journey",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q464749",
+   "sl": 45
+  },
+  {
+   "label": "Cardigans",
+   "aliases": [
+    "The Cardigans"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q106379",
+   "sl": 45
+  },
+  {
+   "label": "Gojira",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1011412",
+   "sl": 45
+  },
+  {
+   "label": "Le Sserafim",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q111381707",
+   "sl": 44
+  },
+  {
+   "label": "Aqua",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q213388",
+   "sl": 43
+  },
+  {
+   "label": "NewJeans",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q113189277",
+   "sl": 43
+  },
+  {
+   "label": "Anathema",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q487396",
+   "sl": 41
+  },
+  {
+   "label": "Tomorrow X Together",
+   "aliases": [
+    "TXT"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q60550265",
+   "sl": 41
+  },
+  {
+   "label": "Simply Red",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q339430",
+   "sl": 38
+  },
+  {
+   "label": "Vengaboys",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q936010",
+   "sl": 35
+  },
+  {
+   "label": "Katseye",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q123480242",
+   "sl": 35
+  },
+  {
+   "label": "U2",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "tr:U2",
+   "sl": 3
+  },
+  {
+   "label": "Green Day",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "tr:Green Day",
+   "sl": 3
+  },
+  {
+   "label": "Pussycat Dolls",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "tr:The Pussycat Dolls",
+   "sl": 3
+  },
+  {
+   "label": "Ace of Base",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "tr:Ace of Base",
+   "sl": 3
+  }
+ ]
+}

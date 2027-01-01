@@ -1,0 +1,242 @@
+{
+ "pool": "yemek_uygulamasi",
+ "mode": "a",
+ "yearKind": "kurulus",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Uber Eats",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q21462723",
+   "sl": 30
+  },
+  {
+   "label": "Wolt",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q30024526",
+   "sl": 27
+  },
+  {
+   "label": "DoorDash",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q20714323",
+   "sl": 23
+  },
+  {
+   "label": "Foodpanda",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q16981132",
+   "sl": 22
+  },
+  {
+   "label": "Zomato",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q8073715",
+   "sl": 21
+  },
+  {
+   "label": "Glovo",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q30899488",
+   "sl": 20
+  },
+  {
+   "label": "Meituan",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q15907772",
+   "sl": 20
+  },
+  {
+   "label": "Swiggy",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q65944364",
+   "sl": 17
+  },
+  {
+   "label": "Delivery Hero",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q23384493",
+   "sl": 16
+  },
+  {
+   "label": "Deliveroo",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q22000919",
+   "sl": 15
+  },
+  {
+   "label": "Grubhub",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q17019647",
+   "sl": 14
+  },
+  {
+   "label": "Ele.me",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q24838019",
+   "sl": 13
+  },
+  {
+   "label": "Instacart",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q22909236",
+   "sl": 12
+  },
+  {
+   "label": "Getir",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q85970774",
+   "sl": 11
+  },
+  {
+   "label": "Bolt Food",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q89038979",
+   "sl": 9
+  },
+  {
+   "label": "Postmates",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q18712494",
+   "sl": 8
+  },
+  {
+   "label": "Rappi",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q36879490",
+   "sl": 7
+  },
+  {
+   "label": "Gorillas",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q106866916",
+   "sl": 6
+  },
+  {
+   "label": "Talabat",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q39058477",
+   "sl": 5
+  },
+  {
+   "label": "iFood",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q56346600",
+   "sl": 5
+  },
+  {
+   "label": "Careem",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q25112257",
+   "sl": 5
+  },
+  {
+   "label": "Yemeksepeti",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q6090601",
+   "sl": 4
+  },
+  {
+   "label": "GetirYemek",
+   "aliases": [
+    "Getir Yemek"
+   ],
+   "year": 2019,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Trendyol Yemek",
+   "aliases": [],
+   "year": 2020,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Migros Yemek",
+   "aliases": [],
+   "year": 2021,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Banabi",
+   "aliases": [],
+   "year": 2019,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Just Eat",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "tr:Just Eat",
+   "sl": 3
+  },
+  {
+   "label": "Lieferando",
+   "aliases": [],
+   "year": 2009,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Takeaway.com",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q1359435",
+   "sl": 3
+  }
+ ]
+}

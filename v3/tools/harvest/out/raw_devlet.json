@@ -1,0 +1,3610 @@
+{
+ "pool": "devlet",
+ "mode": "a",
+ "yearKind": "kurulus",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Sovyetler Birliği",
+   "aliases": [
+    "SSCB",
+    "Sovyet Rusya"
+   ],
+   "year": 1922,
+   "approx": false,
+   "src": "Q15180",
+   "sl": 286
+  },
+  {
+   "label": "Osmanlı İmparatorluğu",
+   "aliases": [
+    "Osmanlı",
+    "Osmanlı Devleti"
+   ],
+   "year": 1299,
+   "approx": false,
+   "src": "Q12560",
+   "sl": 214
+  },
+  {
+   "label": "Roma İmparatorluğu",
+   "aliases": [
+    "Roma"
+   ],
+   "year": -27,
+   "approx": true,
+   "src": "Q2277",
+   "sl": 210
+  },
+  {
+   "label": "Bizans İmparatorluğu",
+   "aliases": [
+    "Bizans",
+    "Doğu Roma"
+   ],
+   "year": 395,
+   "approx": true,
+   "src": "Q12544",
+   "sl": 192
+  },
+  {
+   "label": "Yugoslavya",
+   "aliases": [],
+   "year": 1918,
+   "approx": false,
+   "src": "Q36704",
+   "sl": 184
+  },
+  {
+   "label": "Nazi Almanyası",
+   "aliases": [
+    "Nazi Almanya"
+   ],
+   "year": 1933,
+   "approx": false,
+   "src": "Q7318",
+   "sl": 183
+  },
+  {
+   "label": "Kutsal Roma Cermen İmparatorluğu",
+   "aliases": [
+    "Kutsal Roma"
+   ],
+   "year": 962,
+   "approx": false,
+   "src": "Q12548",
+   "sl": 182
+  },
+  {
+   "label": "Britanya İmparatorluğu",
+   "aliases": [
+    "İngiliz İmparatorluğu"
+   ],
+   "year": 1583,
+   "approx": false,
+   "src": "Q8680",
+   "sl": 172
+  },
+  {
+   "label": "Çekoslovakya",
+   "aliases": [],
+   "year": 1918,
+   "approx": false,
+   "src": "Q33946",
+   "sl": 169
+  },
+  {
+   "label": "Doğu Almanya",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q16957",
+   "sl": 159
+  },
+  {
+   "label": "Rus İmparatorluğu",
+   "aliases": [
+    "Rus Çarlığı",
+    "Çarlık Rusyası"
+   ],
+   "year": 1721,
+   "approx": false,
+   "src": "Q34266",
+   "sl": 159
+  },
+  {
+   "label": "Qing Hanedanı",
+   "aliases": [],
+   "year": 1636,
+   "approx": false,
+   "src": "Q8733",
+   "sl": 156
+  },
+  {
+   "label": "Avusturya-Macaristan İmparatorluğu",
+   "aliases": [
+    "Avusturya Macaristan"
+   ],
+   "year": 1867,
+   "approx": false,
+   "src": "Q28513",
+   "sl": 150
+  },
+  {
+   "label": "Moğol İmparatorluğu",
+   "aliases": [
+    "Moğollar"
+   ],
+   "year": 1206,
+   "approx": false,
+   "src": "Q12557",
+   "sl": 145
+  },
+  {
+   "label": "Ming Hanedanı",
+   "aliases": [],
+   "year": 1368,
+   "approx": false,
+   "src": "Q9903",
+   "sl": 139
+  },
+  {
+   "label": "İnka İmparatorluğu",
+   "aliases": [
+    "İnkalar"
+   ],
+   "year": 1438,
+   "approx": false,
+   "src": "Q28573",
+   "sl": 137
+  },
+  {
+   "label": "Hollanda Antilleri",
+   "aliases": [
+    "Netherlands Antilles"
+   ],
+   "year": 1954,
+   "approx": false,
+   "src": "Q25227",
+   "sl": 133
+  },
+  {
+   "label": "Alman İmparatorluğu",
+   "aliases": [],
+   "year": 1871,
+   "approx": false,
+   "src": "Q43287",
+   "sl": 129
+  },
+  {
+   "label": "Abbâsîler",
+   "aliases": [
+    "Abbasi Devleti",
+    "Abbasiler"
+   ],
+   "year": 750,
+   "approx": false,
+   "src": "Q12536",
+   "sl": 128
+  },
+  {
+   "label": "Babür İmparatorluğu",
+   "aliases": [
+    "Babürlüler",
+    "Babür"
+   ],
+   "year": 1526,
+   "approx": false,
+   "src": "Q33296",
+   "sl": 125
+  },
+  {
+   "label": "Roma Cumhuriyeti",
+   "aliases": [
+    "Roman Republic"
+   ],
+   "year": -509,
+   "approx": true,
+   "src": "Q17167",
+   "sl": 125
+  },
+  {
+   "label": "Sırbistan-Karadağ",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q37024",
+   "sl": 121
+  },
+  {
+   "label": "Gupta İmparatorluğu",
+   "aliases": [
+    "Gupta Empire"
+   ],
+   "year": 320,
+   "approx": true,
+   "src": "Q11774",
+   "sl": 120
+  },
+  {
+   "label": "Batı Almanya",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q713750",
+   "sl": 119
+  },
+  {
+   "label": "Asur İmparatorluğu",
+   "aliases": [
+    "Asurlular",
+    "Asur"
+   ],
+   "year": -2025,
+   "approx": true,
+   "src": "Q41137",
+   "sl": 118
+  },
+  {
+   "label": "Ahameniş İmparatorluğu",
+   "aliases": [
+    "Persler",
+    "Pers İmparatorluğu"
+   ],
+   "year": -550,
+   "approx": true,
+   "src": "Q389688",
+   "sl": 114
+  },
+  {
+   "label": "Weimar Cumhuriyeti",
+   "aliases": [
+    "Weimar Almanyası",
+    "Weimar demokrasisi",
+    "Weimar dönemi"
+   ],
+   "year": 1918,
+   "approx": false,
+   "src": "Q41304",
+   "sl": 114
+  },
+  {
+   "label": "Rusya Sovyet Federatif Sosyalist Cumhuriyeti",
+   "aliases": [
+    "RSFSR"
+   ],
+   "year": 1917,
+   "approx": false,
+   "src": "Q2184",
+   "sl": 110
+  },
+  {
+   "label": "Britanya Hindistanı",
+   "aliases": [
+    "Britanik Raj",
+    "Hindistan İmparatorluğu",
+    "İngiliz Hindistanı",
+    "British India"
+   ],
+   "year": 1858,
+   "approx": false,
+   "src": "Q129286",
+   "sl": 109
+  },
+  {
+   "label": "Sasani İmparatorluğu",
+   "aliases": [
+    "Sasaniler",
+    "Sasani"
+   ],
+   "year": 224,
+   "approx": true,
+   "src": "Q83891",
+   "sl": 108
+  },
+  {
+   "label": "Fenike",
+   "aliases": [
+    "Fenike Uygarlığı",
+    "Phoenicia"
+   ],
+   "year": -2500,
+   "approx": true,
+   "src": "Q41642",
+   "sl": 106
+  },
+  {
+   "label": "Mali İmparatorluğu",
+   "aliases": [],
+   "year": 1235,
+   "approx": false,
+   "src": "Q184536",
+   "sl": 105
+  },
+  {
+   "label": "Polonya-Litvanya Birliği",
+   "aliases": [
+    "Lehistan"
+   ],
+   "year": 1569,
+   "approx": false,
+   "src": "Q172107",
+   "sl": 105
+  },
+  {
+   "label": "Avusturya İmparatorluğu",
+   "aliases": [
+    "Avusturya İmparatoru",
+    "Avusturya Krallığı",
+    "Kaisertum Osterreich",
+    "Kaiserthum Österreich"
+   ],
+   "year": 1804,
+   "approx": false,
+   "src": "Q131964",
+   "sl": 105
+  },
+  {
+   "label": "Makedonya İmparatorluğu",
+   "aliases": [
+    "Makedonya Krallığı",
+    "İskender İmparatorluğu"
+   ],
+   "year": -808,
+   "approx": true,
+   "src": "Q83958",
+   "sl": 104
+  },
+  {
+   "label": "Nahçıvan Özerk Cumhuriyeti",
+   "aliases": [
+    "Nakhchivan Autonomous Republic"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q131083",
+   "sl": 102
+  },
+  {
+   "label": "Part İmparatorluğu",
+   "aliases": [
+    "Partlar"
+   ],
+   "year": -247,
+   "approx": true,
+   "src": "Q1986139",
+   "sl": 99
+  },
+  {
+   "label": "Güney Vietnam",
+   "aliases": [],
+   "year": 1955,
+   "approx": false,
+   "src": "Q180573",
+   "sl": 99
+  },
+  {
+   "label": "Batı Roma İmparatorluğu",
+   "aliases": [
+    "Batı Roma"
+   ],
+   "year": 395,
+   "approx": true,
+   "src": "Q42834",
+   "sl": 98
+  },
+  {
+   "label": "Altın Orda Devleti",
+   "aliases": [
+    "Altın Orda",
+    "Altınordu"
+   ],
+   "year": 1243,
+   "approx": false,
+   "src": "Q79965",
+   "sl": 98
+  },
+  {
+   "label": "Kiev Knezliği",
+   "aliases": [],
+   "year": 882,
+   "approx": false,
+   "src": "Q1108445",
+   "sl": 98
+  },
+  {
+   "label": "Venedik Cumhuriyeti",
+   "aliases": [
+    "Venedik"
+   ],
+   "year": 697,
+   "approx": true,
+   "src": "Q4948",
+   "sl": 97
+  },
+  {
+   "label": "Amerika Konfedere Devletleri",
+   "aliases": [],
+   "year": 1861,
+   "approx": false,
+   "src": "Q81931",
+   "sl": 97
+  },
+  {
+   "label": "Azerbaycan Sovyet Sosyalist Cumhuriyeti",
+   "aliases": [
+    "ASSC",
+    "Azerbaycan ASSC",
+    "Azerbaycan Sovyet Cumhuriyeti",
+    "Azeri Sovyet Cumhuriyeti"
+   ],
+   "year": 1920,
+   "approx": false,
+   "src": "Q131337",
+   "sl": 97
+  },
+  {
+   "label": "Japon İmparatorluğu",
+   "aliases": [
+    "Dai-Nippon Teikoku",
+    "Empire of Japan"
+   ],
+   "year": 1868,
+   "approx": false,
+   "src": "Q188712",
+   "sl": 97
+  },
+  {
+   "label": "Maurya İmparatorluğu",
+   "aliases": [],
+   "year": -321,
+   "approx": true,
+   "src": "Q62943",
+   "sl": 96
+  },
+  {
+   "label": "Selevkos İmparatorluğu",
+   "aliases": [
+    "Selevkoslar"
+   ],
+   "year": -312,
+   "approx": true,
+   "src": "Q93180",
+   "sl": 96
+  },
+  {
+   "label": "İtalya Krallığı",
+   "aliases": [
+    "Regno d’Italia",
+    "Kingdom of Italy"
+   ],
+   "year": 1861,
+   "approx": false,
+   "src": "Q172579",
+   "sl": 96
+  },
+  {
+   "label": "Ukrayna Sovyet Sosyalist Cumhuriyeti",
+   "aliases": [
+    "Ukrayna SSC",
+    "USSC"
+   ],
+   "year": 1919,
+   "approx": false,
+   "src": "Q133356",
+   "sl": 95
+  },
+  {
+   "label": "Prusya",
+   "aliases": [
+    "Prusya Krallığı"
+   ],
+   "year": 1701,
+   "approx": false,
+   "src": "Q27306",
+   "sl": 92
+  },
+  {
+   "label": "Portekiz İmparatorluğu",
+   "aliases": [],
+   "year": 1415,
+   "approx": false,
+   "src": "Q200464",
+   "sl": 92
+  },
+  {
+   "label": "İngiltere Krallığı",
+   "aliases": [
+    "Kingdom of England"
+   ],
+   "year": 927,
+   "approx": false,
+   "src": "Q179876",
+   "sl": 92
+  },
+  {
+   "label": "Yugoslavya Sosyalist Federal Cumhuriyeti",
+   "aliases": [
+    "Demokratik Federal Yugoslavya",
+    "SFR Yugoslavia",
+    "YSFC",
+    "Yugoslavya SFC"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q83286",
+   "sl": 92
+  },
+  {
+   "label": "Emevîler",
+   "aliases": [
+    "Emevi Devleti",
+    "Emeviler"
+   ],
+   "year": 661,
+   "approx": true,
+   "src": "Q8575586",
+   "sl": 91
+  },
+  {
+   "label": "Papalık Devleti",
+   "aliases": [
+    "Papalık",
+    "Papalık Devletleri",
+    "Patrimonium Petri",
+    "Patrimonium Sancti Petri"
+   ],
+   "year": 754,
+   "approx": false,
+   "src": "Q170174",
+   "sl": 91
+  },
+  {
+   "label": "Akad İmparatorluğu",
+   "aliases": [
+    "Akkadian Empire"
+   ],
+   "year": -2334,
+   "approx": true,
+   "src": "Q4461035",
+   "sl": 91
+  },
+  {
+   "label": "Büyük Britanya Krallığı",
+   "aliases": [],
+   "year": 1707,
+   "approx": false,
+   "src": "Q161885",
+   "sl": 90
+  },
+  {
+   "label": "Birinci Fransız İmparatorluğu",
+   "aliases": [
+    "Birinci Fransa İmparatorluğu",
+    "Birinci İmparatorluk",
+    "Birinci İmparatorluk Dönemi",
+    "Premier Empire"
+   ],
+   "year": 1804,
+   "approx": false,
+   "src": "Q71084",
+   "sl": 90
+  },
+  {
+   "label": "Kuşan İmparatorluğu",
+   "aliases": [
+    "Kuşanlar",
+    "Kushan Empire"
+   ],
+   "year": 30,
+   "approx": true,
+   "src": "Q25979",
+   "sl": 90
+  },
+  {
+   "label": "Ermenistan Sovyet Sosyalist Cumhuriyeti",
+   "aliases": [
+    "Ermenistan Sovyet Cumhuriyeti",
+    "Ermenistan SSC",
+    "ESSC"
+   ],
+   "year": 1920,
+   "approx": false,
+   "src": "Q132856",
+   "sl": 89
+  },
+  {
+   "label": "Vichy Fransası",
+   "aliases": [
+    "Vichy Fransa'sı",
+    "Vichy Hükümeti",
+    "Vichy France"
+   ],
+   "year": 1940,
+   "approx": false,
+   "src": "Q69808",
+   "sl": 88
+  },
+  {
+   "label": "Fransa Krallığı",
+   "aliases": [
+    "Kingdom of France"
+   ],
+   "year": 987,
+   "approx": false,
+   "src": "Q70972",
+   "sl": 88
+  },
+  {
+   "label": "Kırım Hanlığı",
+   "aliases": [],
+   "year": 1441,
+   "approx": false,
+   "src": "Q160440",
+   "sl": 87
+  },
+  {
+   "label": "Lidya Krallığı",
+   "aliases": [
+    "Lidyalılar",
+    "Lidya"
+   ],
+   "year": -1200,
+   "approx": true,
+   "src": "Q620765",
+   "sl": 86
+  },
+  {
+   "label": "Yehuda Krallığı",
+   "aliases": [
+    "Juda",
+    "Güney Krallığı",
+    "Juda krallığı",
+    "Yahudi Krallığı"
+   ],
+   "year": -930,
+   "approx": true,
+   "src": "Q48685",
+   "sl": 86
+  },
+  {
+   "label": "Elam",
+   "aliases": [
+    "Elam imparatorluğu",
+    "Elamite İmparatorluğu"
+   ],
+   "year": -2700,
+   "approx": true,
+   "src": "Q128904",
+   "sl": 85
+  },
+  {
+   "label": "Kazakistan Sovyet Sosyalist Cumhuriyeti",
+   "aliases": [
+    "Kazak SSC",
+    "Kazakistan SSC"
+   ],
+   "year": 1936,
+   "approx": false,
+   "src": "Q168811",
+   "sl": 85
+  },
+  {
+   "label": "Joseon Krallığı",
+   "aliases": [
+    "Joseon"
+   ],
+   "year": 1392,
+   "approx": false,
+   "src": "Q28179",
+   "sl": 85
+  },
+  {
+   "label": "Beyaz Rusya Sovyet Sosyalist Cumhuriyeti",
+   "aliases": [
+    "Bielaruskaja SSR",
+    "BSSR",
+    "Savieckaja Bielaruś"
+   ],
+   "year": 1919,
+   "approx": false,
+   "src": "Q2895",
+   "sl": 84
+  },
+  {
+   "label": "Timur İmparatorluğu",
+   "aliases": [
+    "Timurlular",
+    "Timur Devleti"
+   ],
+   "year": 1370,
+   "approx": false,
+   "src": "Q484195",
+   "sl": 83
+  },
+  {
+   "label": "Fâtımîler",
+   "aliases": [
+    "Fatımiler"
+   ],
+   "year": 909,
+   "approx": false,
+   "src": "Q160307",
+   "sl": 83
+  },
+  {
+   "label": "Kuzey Vietnam",
+   "aliases": [
+    "Vietnam Demokratik Cumhuriyeti",
+    "DRV",
+    "North Vietnam"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q172640",
+   "sl": 83
+  },
+  {
+   "label": "Hollanda Doğu Hint Adaları",
+   "aliases": [
+    "Hollanda Doğu Hindistanı",
+    "Dutch East Indies"
+   ],
+   "year": 1800,
+   "approx": false,
+   "src": "Q188161",
+   "sl": 83
+  },
+  {
+   "label": "Kmer İmparatorluğu",
+   "aliases": [
+    "Khmer İmparatorluğu",
+    "Khmer Empire"
+   ],
+   "year": 802,
+   "approx": false,
+   "src": "Q201705",
+   "sl": 83
+  },
+  {
+   "label": "Üçüncü Fransız Cumhuriyeti",
+   "aliases": [
+    "Üçüncü Cumhuriyet",
+    "Üçüncü Fransa Cumhuriyeti",
+    "French Third Republic"
+   ],
+   "year": 1870,
+   "approx": false,
+   "src": "Q70802",
+   "sl": 83
+  },
+  {
+   "label": "Büyük Selçuklu Devleti",
+   "aliases": [
+    "Selçuklu",
+    "Büyük Selçuklu"
+   ],
+   "year": 1037,
+   "approx": false,
+   "src": "Q3708094",
+   "sl": 82
+  },
+  {
+   "label": "Frank İmparatorluğu",
+   "aliases": [
+    "Franklar",
+    "Frank Krallığı"
+   ],
+   "year": 481,
+   "approx": true,
+   "src": "Q146246",
+   "sl": 82
+  },
+  {
+   "label": "Birleşik Hollanda Cumhuriyeti",
+   "aliases": [
+    "Hollanda Cumhuriyeti",
+    "Dutch Republic"
+   ],
+   "year": 1581,
+   "approx": false,
+   "src": "Q170072",
+   "sl": 82
+  },
+  {
+   "label": "Fransız Sömürge İmparatorluğu",
+   "aliases": [
+    "French colonial empire"
+   ],
+   "year": 1534,
+   "approx": false,
+   "src": "Q179023",
+   "sl": 82
+  },
+  {
+   "label": "Birleşik Arap Cumhuriyeti",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q170468",
+   "sl": 81
+  },
+  {
+   "label": "Gürcistan Sovyet Sosyalist Cumhuriyeti",
+   "aliases": [
+    "GSSC",
+    "Gürcistan SSC",
+    "Georgian SSR"
+   ],
+   "year": 1921,
+   "approx": false,
+   "src": "Q130229",
+   "sl": 81
+  },
+  {
+   "label": "Urartu Krallığı",
+   "aliases": [
+    "Urartular",
+    "Urartu"
+   ],
+   "year": -860,
+   "approx": true,
+   "src": "Q185068",
+   "sl": 80
+  },
+  {
+   "label": "Latin İmparatorluğu",
+   "aliases": [],
+   "year": 1204,
+   "approx": false,
+   "src": "Q178897",
+   "sl": 80
+  },
+  {
+   "label": "Kalmar Birliği",
+   "aliases": [],
+   "year": 1397,
+   "approx": false,
+   "src": "Q62623",
+   "sl": 80
+  },
+  {
+   "label": "Delhi Sultanlığı",
+   "aliases": [
+    "Delhi Türk Sultanlığı"
+   ],
+   "year": 1206,
+   "approx": false,
+   "src": "Q229411",
+   "sl": 80
+  },
+  {
+   "label": "Estonya Sovyet Sosyalist Cumhuriyeti",
+   "aliases": [
+    "Estonya SSC"
+   ],
+   "year": 1940,
+   "approx": false,
+   "src": "Q130280",
+   "sl": 80
+  },
+  {
+   "label": "Büyük Britanya ve İrlanda Birleşik Krallığı",
+   "aliases": [],
+   "year": 1801,
+   "approx": false,
+   "src": "Q174193",
+   "sl": 80
+  },
+  {
+   "label": "Rusya Çarlığı",
+   "aliases": [
+    "Tsardom of Russia"
+   ],
+   "year": 1547,
+   "approx": false,
+   "src": "Q186096",
+   "sl": 80
+  },
+  {
+   "label": "Roma Krallığı",
+   "aliases": [
+    "Roman Kingdom"
+   ],
+   "year": -753,
+   "approx": true,
+   "src": "Q201038",
+   "sl": 80
+  },
+  {
+   "label": "Mançukuo",
+   "aliases": [
+    "Büyük Mançurya İmparatorluğu",
+    "Mançurya Devleti",
+    "Mançurya İmparatorluğu",
+    "Manzhu Guo"
+   ],
+   "year": 1932,
+   "approx": false,
+   "src": "Q30623",
+   "sl": 80
+  },
+  {
+   "label": "Litvanya Büyük Dükalığı",
+   "aliases": [],
+   "year": 1236,
+   "approx": false,
+   "src": "Q49683",
+   "sl": 80
+  },
+  {
+   "label": "Napoli Krallığı",
+   "aliases": [
+    "Regno 'e Napule",
+    "Kingdom of Naples"
+   ],
+   "year": 1282,
+   "approx": false,
+   "src": "Q173065",
+   "sl": 79
+  },
+  {
+   "label": "Mitanni",
+   "aliases": [
+    "Mitanniler",
+    "Mittani",
+    "Mittaniler"
+   ],
+   "year": -1650,
+   "approx": true,
+   "src": "Q178665",
+   "sl": 79
+  },
+  {
+   "label": "Kudüs Krallığı",
+   "aliases": [
+    "Kudüs Haçlı Krallığı"
+   ],
+   "year": 1099,
+   "approx": false,
+   "src": "Q55502",
+   "sl": 78
+  },
+  {
+   "label": "Ceneviz Cumhuriyeti",
+   "aliases": [
+    "Ceneviz",
+    "Cenevizliler"
+   ],
+   "year": 1005,
+   "approx": false,
+   "src": "Q174306",
+   "sl": 78
+  },
+  {
+   "label": "Sardinya Krallığı",
+   "aliases": [
+    "Sardinya-Piemonte Krallığı",
+    "Sardunya Krallığı",
+    "Kingdom of Sardinia"
+   ],
+   "year": 1324,
+   "approx": false,
+   "src": "Q165154",
+   "sl": 78
+  },
+  {
+   "label": "Yugoslavya Krallığı",
+   "aliases": [
+    "Yugoslavya Kralı",
+    "Jugoslavija",
+    "Yugoslavia",
+    "Kraljevina Jugoslavija"
+   ],
+   "year": 1929,
+   "approx": false,
+   "src": "Q191077",
+   "sl": 78
+  },
+  {
+   "label": "Maratha Konfederasyonu",
+   "aliases": [
+    "Maratha Empire"
+   ],
+   "year": 1674,
+   "approx": false,
+   "src": "Q83618",
+   "sl": 78
+  },
+  {
+   "label": "Râşidîn Halifeliği",
+   "aliases": [
+    "Hulefa-yi Raşidin",
+    "Rashidun Caliphate"
+   ],
+   "year": 632,
+   "approx": true,
+   "src": "Q12490507",
+   "sl": 77
+  },
+  {
+   "label": "Aksum Krallığı",
+   "aliases": [
+    "Kingdom of Aksum"
+   ],
+   "year": -401,
+   "approx": true,
+   "src": "Q139377",
+   "sl": 77
+  },
+  {
+   "label": "Murabıtlar",
+   "aliases": [
+    "Murabıt",
+    "Murabıtlar devleti",
+    "Almoravid dynasty"
+   ],
+   "year": 1040,
+   "approx": false,
+   "src": "Q75613",
+   "sl": 77
+  },
+  {
+   "label": "Rodezya",
+   "aliases": [
+    "Rhodesia"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q217169",
+   "sl": 77
+  },
+  {
+   "label": "İlhanlılar",
+   "aliases": [
+    "İlhanlı Devleti"
+   ],
+   "year": 1256,
+   "approx": false,
+   "src": "Q178084",
+   "sl": 76
+  },
+  {
+   "label": "Habsburg Monarşisi",
+   "aliases": [
+    "Habsburg monarchy"
+   ],
+   "year": 1526,
+   "approx": false,
+   "src": "Q153136",
+   "sl": 76
+  },
+  {
+   "label": "Moskova Knezliği",
+   "aliases": [
+    "Moskova Büyük Prensliği",
+    "Moskova Dükalığı"
+   ],
+   "year": 1263,
+   "approx": false,
+   "src": "Q170770",
+   "sl": 76
+  },
+  {
+   "label": "Özbekistan Sovyet Sosyalist Cumhuriyeti",
+   "aliases": [
+    "ÖSSC",
+    "Özbek SSC",
+    "Özbekistan SSC"
+   ],
+   "year": 1924,
+   "approx": false,
+   "src": "Q484578",
+   "sl": 76
+  },
+  {
+   "label": "Anadolu Selçuklu Devleti",
+   "aliases": [
+    "Anadolu Selçuklu"
+   ],
+   "year": 1077,
+   "approx": false,
+   "src": "Q975405",
+   "sl": 75
+  },
+  {
+   "label": "Büyük Kolombiya",
+   "aliases": [
+    "Büyük Kolombiya Cumhuriyeti",
+    "Gran Colombia"
+   ],
+   "year": 1819,
+   "approx": false,
+   "src": "Q199821",
+   "sl": 75
+  },
+  {
+   "label": "İskoçya Krallığı",
+   "aliases": [
+    "Kingdom of Scotland"
+   ],
+   "year": 843,
+   "approx": false,
+   "src": "Q230791",
+   "sl": 75
+  },
+  {
+   "label": "İkinci Fransız İmparatorluğu",
+   "aliases": [
+    "İkinci Fransa İmparatorluğu",
+    "İkinci imparatorluk",
+    "İkinci İmparatorluk Dönemi",
+    "Second Empire"
+   ],
+   "year": 1852,
+   "approx": false,
+   "src": "Q71092",
+   "sl": 75
+  },
+  {
+   "label": "Eyyubiler",
+   "aliases": [
+    "Eyyûbîler",
+    "Eyyubi"
+   ],
+   "year": 1171,
+   "approx": false,
+   "src": "Q180114",
+   "sl": 74
+  },
+  {
+   "label": "Numidya",
+   "aliases": [
+    "Kingdom of Numidia"
+   ],
+   "year": -202,
+   "approx": true,
+   "src": "Q102679",
+   "sl": 74
+  },
+  {
+   "label": "Wessex Krallığı",
+   "aliases": [
+    "Kingdom of Wessex"
+   ],
+   "year": 519,
+   "approx": true,
+   "src": "Q105313",
+   "sl": 74
+  },
+  {
+   "label": "Çin Cumhuriyeti",
+   "aliases": [
+    "Republic of China"
+   ],
+   "year": 1912,
+   "approx": false,
+   "src": "Q13426199",
+   "sl": 74
+  },
+  {
+   "label": "Macaristan Krallığı",
+   "aliases": [
+    "Macar Krallığı",
+    "Kingdom of Hungary"
+   ],
+   "year": 1000,
+   "approx": false,
+   "src": "Q171150",
+   "sl": 74
+  },
+  {
+   "label": "İkinci İspanya Cumhuriyeti",
+   "aliases": [
+    "Second Spanish Republic"
+   ],
+   "year": 1931,
+   "approx": false,
+   "src": "Q178038",
+   "sl": 74
+  },
+  {
+   "label": "İdil Bulgarları",
+   "aliases": [
+    "Ak Bulgarlar",
+    "Akbulgarlar",
+    "İdil Bulgar Hanlığı",
+    "İdilbulgarları"
+   ],
+   "year": 601,
+   "approx": true,
+   "src": "Q185488",
+   "sl": 74
+  },
+  {
+   "label": "Sicilya Krallığı",
+   "aliases": [
+    "Kingdom of Sicily"
+   ],
+   "year": 1130,
+   "approx": false,
+   "src": "Q188586",
+   "sl": 74
+  },
+  {
+   "label": "Eski Krallık",
+   "aliases": [],
+   "year": -2707,
+   "approx": true,
+   "src": "Q177819",
+   "sl": 73
+  },
+  {
+   "label": "Tokugawa şogunluğu",
+   "aliases": [
+    "Edo Bakufu",
+    "Tokugawa Bakufu",
+    "Tokugawa",
+    "Tokugawa shogunate"
+   ],
+   "year": 1603,
+   "approx": false,
+   "src": "Q205662",
+   "sl": 73
+  },
+  {
+   "label": "Memlükler",
+   "aliases": [
+    "Memlük Devleti",
+    "Memluk",
+    "Memlükler Devleti"
+   ],
+   "year": 1250,
+   "approx": false,
+   "src": "Q282428",
+   "sl": 72
+  },
+  {
+   "label": "Majapahit",
+   "aliases": [],
+   "year": 1293,
+   "approx": false,
+   "src": "Q49326",
+   "sl": 72
+  },
+  {
+   "label": "Birinci Fransız Cumhuriyeti",
+   "aliases": [
+    "Birinci Cumhuriyet",
+    "Birinci Fransa Cumhuriyeti",
+    "Fransa'nın Birinci Cumhuriyeti",
+    "French First Republic"
+   ],
+   "year": 1792,
+   "approx": false,
+   "src": "Q58296",
+   "sl": 72
+  },
+  {
+   "label": "Jin Hanedanı",
+   "aliases": [
+    "Jin dynasty"
+   ],
+   "year": 266,
+   "approx": true,
+   "src": "Q7352",
+   "sl": 72
+  },
+  {
+   "label": "Etiyopya İmparatorluğu",
+   "aliases": [
+    "Habeşistan"
+   ],
+   "year": 1270,
+   "approx": false,
+   "src": "Q207521",
+   "sl": 71
+  },
+  {
+   "label": "Çola Hanedanı",
+   "aliases": [
+    "Chola dynasty"
+   ],
+   "year": -300,
+   "approx": true,
+   "src": "Q151148",
+   "sl": 71
+  },
+  {
+   "label": "Aragón Krallığı",
+   "aliases": [
+    "Regne d'Aragó",
+    "Reino d'Aragón",
+    "Kingdom of Aragon"
+   ],
+   "year": 1035,
+   "approx": false,
+   "src": "Q199442",
+   "sl": 71
+  },
+  {
+   "label": "Magadha Krallığı",
+   "aliases": [
+    "Magadha"
+   ],
+   "year": -1201,
+   "approx": true,
+   "src": "Q234009",
+   "sl": 71
+  },
+  {
+   "label": "Zaire",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q6500954",
+   "sl": 71
+  },
+  {
+   "label": "Kazan Hanlığı",
+   "aliases": [],
+   "year": 1438,
+   "approx": false,
+   "src": "Q186537",
+   "sl": 70
+  },
+  {
+   "label": "Vijayanagar İmparatorluğu",
+   "aliases": [
+    "Vijayanagara Empire"
+   ],
+   "year": 1336,
+   "approx": false,
+   "src": "Q167639",
+   "sl": 70
+  },
+  {
+   "label": "Birinci Bulgar İmparatorluğu",
+   "aliases": [
+    "Birinci bulgar devleti",
+    "Birinci Bulgar Krallığı",
+    "Birinci Bulgaristan İmparatorluğu",
+    "Tuna Bulgar Devleti"
+   ],
+   "year": 681,
+   "approx": true,
+   "src": "Q203817",
+   "sl": 70
+  },
+  {
+   "label": "Srivijaya",
+   "aliases": [],
+   "year": 650,
+   "approx": true,
+   "src": "Q234197",
+   "sl": 70
+  },
+  {
+   "label": "Bitinya",
+   "aliases": [
+    "Bithynia"
+   ],
+   "year": -322,
+   "approx": true,
+   "src": "Q373189",
+   "sl": 70
+  },
+  {
+   "label": "Silla Krallığı",
+   "aliases": [
+    "Silla"
+   ],
+   "year": -57,
+   "approx": true,
+   "src": "Q28456",
+   "sl": 70
+  },
+  {
+   "label": "Mercia",
+   "aliases": [
+    "Kingdom of Mercia"
+   ],
+   "year": 527,
+   "approx": true,
+   "src": "Q105092",
+   "sl": 69
+  },
+  {
+   "label": "İznik İmparatorluğu",
+   "aliases": [
+    "İznik Krallığı",
+    "İznik Rum İmparatorluğu",
+    "Empire of Nicaea"
+   ],
+   "year": 1204,
+   "approx": false,
+   "src": "Q181254",
+   "sl": 69
+  },
+  {
+   "label": "Güney Yemen",
+   "aliases": [
+    "South Yemen"
+   ],
+   "year": 1967,
+   "approx": false,
+   "src": "Q199841",
+   "sl": 69
+  },
+  {
+   "label": "İrlanda Krallığı",
+   "aliases": [
+    "Kingdom of Ireland"
+   ],
+   "year": 1542,
+   "approx": false,
+   "src": "Q215530",
+   "sl": 69
+  },
+  {
+   "label": "Pontus Rum İmparatorluğu",
+   "aliases": [
+    "Trabzon Rum İmparatorluğu",
+    "Trabzon İmparatorluğu"
+   ],
+   "year": 1204,
+   "approx": false,
+   "src": "Q178913",
+   "sl": 68
+  },
+  {
+   "label": "Azerbaycan Demokratik Cumhuriyeti",
+   "aliases": [],
+   "year": 1918,
+   "approx": false,
+   "src": "Q206411",
+   "sl": 68
+  },
+  {
+   "label": "Gana İmparatorluğu",
+   "aliases": [
+    "Ghana Empire"
+   ],
+   "year": 100,
+   "approx": true,
+   "src": "Q206789",
+   "sl": 68
+  },
+  {
+   "label": "Brezilya İmparatorluğu",
+   "aliases": [
+    "Imperio do Brasil",
+    "Império do Brasil",
+    "Empire of Brazil"
+   ],
+   "year": 1822,
+   "approx": false,
+   "src": "Q217230",
+   "sl": 68
+  },
+  {
+   "label": "Tanganika Cumhuriyeti",
+   "aliases": [
+    "Tanganyika"
+   ],
+   "year": 1961,
+   "approx": false,
+   "src": "Q431731",
+   "sl": 68
+  },
+  {
+   "label": "Kafkasötesi Sovyet Federatif Sosyalist Cumhuriyeti",
+   "aliases": [],
+   "year": 1922,
+   "approx": false,
+   "src": "Q545205",
+   "sl": 68
+  },
+  {
+   "label": "Hollanda İmparatorluğu",
+   "aliases": [
+    "Dutch Empire"
+   ],
+   "year": 1624,
+   "approx": false,
+   "src": "Q130654",
+   "sl": 67
+  },
+  {
+   "label": "Teksas Cumhuriyeti",
+   "aliases": [
+    "Texas Cumhuriyeti",
+    "Republic of Texas"
+   ],
+   "year": 1836,
+   "approx": false,
+   "src": "Q170588",
+   "sl": 67
+  },
+  {
+   "label": "Kastilya Krallığı",
+   "aliases": [
+    "Kingdom of Castile"
+   ],
+   "year": 1065,
+   "approx": false,
+   "src": "Q179293",
+   "sl": 67
+  },
+  {
+   "label": "Aragon Tacı",
+   "aliases": [
+    "Crown of Aragon"
+   ],
+   "year": 1137,
+   "approx": false,
+   "src": "Q204920",
+   "sl": 67
+  },
+  {
+   "label": "İkinci Polonya Cumhuriyeti",
+   "aliases": [
+    "Second Polish Republic"
+   ],
+   "year": 1918,
+   "approx": false,
+   "src": "Q207272",
+   "sl": 67
+  },
+  {
+   "label": "Asturias Krallığı",
+   "aliases": [
+    "Kingdom of Asturias"
+   ],
+   "year": 718,
+   "approx": false,
+   "src": "Q231392",
+   "sl": 67
+  },
+  {
+   "label": "Koguryo",
+   "aliases": [
+    "Goguryeo"
+   ],
+   "year": -37,
+   "approx": true,
+   "src": "Q28370",
+   "sl": 67
+  },
+  {
+   "label": "Karolenj İmparatorluğu",
+   "aliases": [
+    "Charlemagne İmparatorluğu",
+    "Karolenj",
+    "Şarlman İmparatorluğu",
+    "Carolingian Empire"
+   ],
+   "year": 800,
+   "approx": false,
+   "src": "Q31929",
+   "sl": 67
+  },
+  {
+   "label": "Novgorod Cumhuriyeti",
+   "aliases": [
+    "Novgorod Republic"
+   ],
+   "year": 1136,
+   "approx": false,
+   "src": "Q151536",
+   "sl": 66
+  },
+  {
+   "label": "İtalyan Sosyal Cumhuriyeti",
+   "aliases": [
+    "Faşist İtalya",
+    "İtalya Sosyal Cumhuriyeti",
+    "Salo Cumhuriyeti",
+    "Italian Social Republic"
+   ],
+   "year": 1943,
+   "approx": false,
+   "src": "Q153660",
+   "sl": 66
+  },
+  {
+   "label": "León Krallığı",
+   "aliases": [
+    "Reino de Leon",
+    "Reino de León",
+    "Kingdom of Leon"
+   ],
+   "year": 910,
+   "approx": false,
+   "src": "Q175276",
+   "sl": 66
+  },
+  {
+   "label": "Gırnata Emirliği",
+   "aliases": [
+    "Ben-i Ahmer Devleti",
+    "Beni Ahmer Devleti",
+    "Beni Ahmer Emirliği",
+    "Gırnata Sultanlığı"
+   ],
+   "year": 1238,
+   "approx": false,
+   "src": "Q238445",
+   "sl": 66
+  },
+  {
+   "label": "Kongo Bağımsız Devleti",
+   "aliases": [
+    "Congo Free State"
+   ],
+   "year": 1885,
+   "approx": false,
+   "src": "Q76048",
+   "sl": 66
+  },
+  {
+   "label": "Meroe",
+   "aliases": [
+    "Ahramat Bagrawiya"
+   ],
+   "year": -2501,
+   "approx": true,
+   "src": "Q5780",
+   "sl": 66
+  },
+  {
+   "label": "Batavya Cumhuriyeti",
+   "aliases": [
+    "Batavia Cumhuriyeti",
+    "Batavian Cumhuriyeti",
+    "Batavian Republic"
+   ],
+   "year": 1795,
+   "approx": false,
+   "src": "Q188553",
+   "sl": 65
+  },
+  {
+   "label": "Navarra Krallığı",
+   "aliases": [
+    "Kingdom of Navarre"
+   ],
+   "year": 1162,
+   "approx": false,
+   "src": "Q200262",
+   "sl": 65
+  },
+  {
+   "label": "Romanya Krallığı",
+   "aliases": [
+    "Regatul Romaniei",
+    "Kingdom of Romania"
+   ],
+   "year": 1881,
+   "approx": false,
+   "src": "Q203493",
+   "sl": 65
+  },
+  {
+   "label": "Polonya Halk Cumhuriyeti",
+   "aliases": [
+    "Polonya HC",
+    "PRL",
+    "Polska Rzeczpospolita Ludowa",
+    "Polish People's Republic"
+   ],
+   "year": 1944,
+   "approx": false,
+   "src": "Q211274",
+   "sl": 65
+  },
+  {
+   "label": "Ukrayna Halk Cumhuriyeti",
+   "aliases": [
+    "Ukrainian People's Republic"
+   ],
+   "year": 1917,
+   "approx": false,
+   "src": "Q243610",
+   "sl": 65
+  },
+  {
+   "label": "Kore İmparatorluğu",
+   "aliases": [
+    "Korean Empire"
+   ],
+   "year": 1897,
+   "approx": false,
+   "src": "Q28233",
+   "sl": 65
+  },
+  {
+   "label": "Bohemya Krallığı",
+   "aliases": [
+    "Kingdom of Bohemia"
+   ],
+   "year": 1198,
+   "approx": false,
+   "src": "Q42585",
+   "sl": 65
+  },
+  {
+   "label": "Varşova Düklüğü",
+   "aliases": [
+    "Varşova Grandüklüğü",
+    "Duchy of Warsaw"
+   ],
+   "year": 1807,
+   "approx": false,
+   "src": "Q152115",
+   "sl": 64
+  },
+  {
+   "label": "Bavyera Krallığı",
+   "aliases": [
+    "Bavaria Krallığı",
+    "Bavarya Krallığı",
+    "Bayern Krallığı",
+    "Kingdom of Bavaria"
+   ],
+   "year": 1806,
+   "approx": false,
+   "src": "Q154195",
+   "sl": 64
+  },
+  {
+   "label": "Kolhis",
+   "aliases": [
+    "DİAOHİ ve KOLHA",
+    "KOLHA",
+    "Kolheti",
+    "Kolhida"
+   ],
+   "year": -1701,
+   "approx": true,
+   "src": "Q183150",
+   "sl": 64
+  },
+  {
+   "label": "Sibir Hanlığı",
+   "aliases": [
+    "Küçüm Sibir Hanlığı",
+    "Sabar Devleti",
+    "Sibir Devleti",
+    "Sibirler"
+   ],
+   "year": 1490,
+   "approx": false,
+   "src": "Q190513",
+   "sl": 64
+  },
+  {
+   "label": "Güney Afrika Birliği",
+   "aliases": [],
+   "year": 1910,
+   "approx": false,
+   "src": "Q193619",
+   "sl": 64
+  },
+  {
+   "label": "Songhay İmparatorluğu",
+   "aliases": [
+    "Gao Krallığı",
+    "Songay İmparatorluğu",
+    "Songhai Empire"
+   ],
+   "year": 1464,
+   "approx": false,
+   "src": "Q202687",
+   "sl": 64
+  },
+  {
+   "label": "Moğolistan Halk Cumhuriyeti",
+   "aliases": [
+    "Mongolian People's Republic"
+   ],
+   "year": 1924,
+   "approx": false,
+   "src": "Q212056",
+   "sl": 64
+  },
+  {
+   "label": "İberya Krallığı",
+   "aliases": [
+    "Kingdom of Iberia"
+   ],
+   "year": -299,
+   "approx": true,
+   "src": "Q19083",
+   "sl": 64
+  },
+  {
+   "label": "İkinci Fransız Cumhuriyeti",
+   "aliases": [
+    "İkinci Cumhuriyet",
+    "İkinci Fransa Cumhuriyeti",
+    "French Second Republic"
+   ],
+   "year": 1848,
+   "approx": false,
+   "src": "Q58326",
+   "sl": 64
+  },
+  {
+   "label": "Safevîler",
+   "aliases": [
+    "Safevi Devleti",
+    "Safeviler"
+   ],
+   "year": 1501,
+   "approx": false,
+   "src": "Q18234383",
+   "sl": 63
+  },
+  {
+   "label": "Polonya Kongre Krallığı",
+   "aliases": [
+    "Congress Poland"
+   ],
+   "year": 1815,
+   "approx": false,
+   "src": "Q221457",
+   "sl": 63
+  },
+  {
+   "label": "Sırbistan Krallığı",
+   "aliases": [
+    "Kingdom of Serbia"
+   ],
+   "year": 1882,
+   "approx": false,
+   "src": "Q241748",
+   "sl": 63
+  },
+  {
+   "label": "Kuş Krallığı",
+   "aliases": [
+    "Kingdom of Kush"
+   ],
+   "year": -2180,
+   "approx": true,
+   "src": "Q241790",
+   "sl": 63
+  },
+  {
+   "label": "Vladimir-Suzdal Knezliği",
+   "aliases": [],
+   "year": 1125,
+   "approx": false,
+   "src": "Q83546",
+   "sl": 63
+  },
+  {
+   "label": "Ak Hun İmparatorluğu",
+   "aliases": [
+    "Ak Hunlar",
+    "Akhun",
+    "Akhunlar",
+    "Akhunlular"
+   ],
+   "year": 408,
+   "approx": true,
+   "src": "Q26576",
+   "sl": 63
+  },
+  {
+   "label": "Baekje Krallığı",
+   "aliases": [
+    "Baekje"
+   ],
+   "year": -18,
+   "approx": true,
+   "src": "Q28428",
+   "sl": 63
+  },
+  {
+   "label": "Kartaca",
+   "aliases": [
+    "Kartacalılar"
+   ],
+   "year": -814,
+   "approx": true,
+   "src": "Q2429397",
+   "sl": 62
+  },
+  {
+   "label": "Yeni Asur İmparatorluğu",
+   "aliases": [
+    "Neo-Assyrian Empire"
+   ],
+   "year": -911,
+   "approx": true,
+   "src": "Q10914393",
+   "sl": 62
+  },
+  {
+   "label": "Kuzey Almanya Konfederasyonu",
+   "aliases": [
+    "Norddeutscher Bund",
+    "North German Confederation"
+   ],
+   "year": 1867,
+   "approx": false,
+   "src": "Q150981",
+   "sl": 62
+  },
+  {
+   "label": "Toskana Büyük Dükalığı",
+   "aliases": [],
+   "year": 1569,
+   "approx": false,
+   "src": "Q154849",
+   "sl": 62
+  },
+  {
+   "label": "Orta Krallık",
+   "aliases": [],
+   "year": -2040,
+   "approx": true,
+   "src": "Q191324",
+   "sl": 62
+  },
+  {
+   "label": "Yunanistan Krallığı",
+   "aliases": [
+    "Yunan Krallığı",
+    "Kingdom of Greece"
+   ],
+   "year": 1832,
+   "approx": false,
+   "src": "Q209065",
+   "sl": 62
+  },
+  {
+   "label": "Dördüncü Fransız Cumhuriyeti",
+   "aliases": [
+    "Dördüncü Cumhuriyet",
+    "Dördüncü Fransa Cumhuriyeti",
+    "French Fourth Republic"
+   ],
+   "year": 1946,
+   "approx": false,
+   "src": "Q69829",
+   "sl": 62
+  },
+  {
+   "label": "Goryeo",
+   "aliases": [],
+   "year": 918,
+   "approx": false,
+   "src": "Q28208",
+   "sl": 62
+  },
+  {
+   "label": "Batı Fransa Krallığı",
+   "aliases": [
+    "West Francia"
+   ],
+   "year": 843,
+   "approx": false,
+   "src": "Q46370",
+   "sl": 62
+  },
+  {
+   "label": "Finlandiya Grandüklüğü",
+   "aliases": [
+    "Suomen suuriruhtinaskunta"
+   ],
+   "year": 1809,
+   "approx": false,
+   "src": "Q62633",
+   "sl": 62
+  },
+  {
+   "label": "Danimarka-Norveç",
+   "aliases": [
+    "Danmark-Norge"
+   ],
+   "year": 1536,
+   "approx": false,
+   "src": "Q62651",
+   "sl": 62
+  },
+  {
+   "label": "Northumbria",
+   "aliases": [
+    "Kingdom of Northumbria"
+   ],
+   "year": 653,
+   "approx": true,
+   "src": "Q107299",
+   "sl": 61
+  },
+  {
+   "label": "Milano Dükalığı",
+   "aliases": [
+    "Ducato di Milano",
+    "Duchy of Milan"
+   ],
+   "year": 1395,
+   "approx": false,
+   "src": "Q153529",
+   "sl": 61
+  },
+  {
+   "label": "Lagaş",
+   "aliases": [
+    "Lagash"
+   ],
+   "year": -2501,
+   "approx": true,
+   "src": "Q207330",
+   "sl": 61
+  },
+  {
+   "label": "Özgür Orange Devleti",
+   "aliases": [
+    "Orange Free State"
+   ],
+   "year": 1854,
+   "approx": false,
+   "src": "Q218023",
+   "sl": 61
+  },
+  {
+   "label": "Alman Sömürge İmparatorluğu",
+   "aliases": [
+    "German colonial empire"
+   ],
+   "year": 1884,
+   "approx": false,
+   "src": "Q329618",
+   "sl": 61
+  },
+  {
+   "label": "Dahomey Krallığı",
+   "aliases": [
+    "Dahomey"
+   ],
+   "year": 1600,
+   "approx": false,
+   "src": "Q468814",
+   "sl": 61
+  },
+  {
+   "label": "Romanya Sosyalist Cumhuriyeti",
+   "aliases": [
+    "Romanya Halk Cumhuriyeti"
+   ],
+   "year": 1965,
+   "approx": false,
+   "src": "Q842794",
+   "sl": 61
+  },
+  {
+   "label": "Serbest İrlanda Devleti",
+   "aliases": [
+    "Özgür İrlanda Devleti",
+    "Irish Free State"
+   ],
+   "year": 1922,
+   "approx": false,
+   "src": "Q31747",
+   "sl": 61
+  },
+  {
+   "label": "Portekiz Krallığı",
+   "aliases": [
+    "Reino de Portugal",
+    "Kingdom of Portugal"
+   ],
+   "year": 1139,
+   "approx": false,
+   "src": "Q45670",
+   "sl": 61
+  },
+  {
+   "label": "Karakoyunlular",
+   "aliases": [
+    "Karakoyunlu Devleti"
+   ],
+   "year": 1374,
+   "approx": false,
+   "src": "Q324470",
+   "sl": 60
+  },
+  {
+   "label": "Austrasia",
+   "aliases": [],
+   "year": 511,
+   "approx": true,
+   "src": "Q105098",
+   "sl": 60
+  },
+  {
+   "label": "Boğdan Prensliği",
+   "aliases": [
+    "Principality of Moldavia"
+   ],
+   "year": 1346,
+   "approx": false,
+   "src": "Q10957559",
+   "sl": 60
+  },
+  {
+   "label": "Floransa Cumhuriyeti",
+   "aliases": [
+    "Republic of Florence"
+   ],
+   "year": 1115,
+   "approx": false,
+   "src": "Q148540",
+   "sl": 60
+  },
+  {
+   "label": "Büyük Moravya",
+   "aliases": [
+    "Great Moravia"
+   ],
+   "year": 833,
+   "approx": false,
+   "src": "Q193152",
+   "sl": 60
+  },
+  {
+   "label": "keldaniler",
+   "aliases": [
+    "Keldani",
+    "Chaldea"
+   ],
+   "year": -1001,
+   "approx": true,
+   "src": "Q200969",
+   "sl": 60
+  },
+  {
+   "label": "İkinci Bulgar İmparatorluğu",
+   "aliases": [
+    "İkinci Bulgar Devleti",
+    "Second Bulgarian Empire"
+   ],
+   "year": 1185,
+   "approx": false,
+   "src": "Q420759",
+   "sl": 60
+  },
+  {
+   "label": "Batı Xia Hanedanı",
+   "aliases": [
+    "Batı Şia Hanedanı",
+    "Western Xia"
+   ],
+   "year": 1038,
+   "approx": false,
+   "src": "Q7427",
+   "sl": 60
+  },
+  {
+   "label": "Göktürk Kağanlığı",
+   "aliases": [
+    "Göktürkler",
+    "Göktürk"
+   ],
+   "year": 552,
+   "approx": true,
+   "src": "Q205466",
+   "sl": 59
+  },
+  {
+   "label": "Neustrasya",
+   "aliases": [
+    "Neustria"
+   ],
+   "year": 511,
+   "approx": true,
+   "src": "Q106577",
+   "sl": 59
+  },
+  {
+   "label": "Rusya Cumhuriyeti",
+   "aliases": [
+    "Russian Republic"
+   ],
+   "year": 1917,
+   "approx": false,
+   "src": "Q139319",
+   "sl": 59
+  },
+  {
+   "label": "Hırvatistan Bağımsız Devleti",
+   "aliases": [
+    "Bağımsız Hırvatistan Devleti"
+   ],
+   "year": 1941,
+   "approx": false,
+   "src": "Q153128",
+   "sl": 59
+  },
+  {
+   "label": "Daçya",
+   "aliases": [
+    "Dacia"
+   ],
+   "year": -60,
+   "approx": true,
+   "src": "Q173082",
+   "sl": 59
+  },
+  {
+   "label": "Ragusa Cumhuriyeti",
+   "aliases": [
+    "Republic of Ragusa"
+   ],
+   "year": 1358,
+   "approx": false,
+   "src": "Q208169",
+   "sl": 59
+  },
+  {
+   "label": "Edom",
+   "aliases": [
+    "Idumea"
+   ],
+   "year": -1301,
+   "approx": true,
+   "src": "Q208475",
+   "sl": 59
+  },
+  {
+   "label": "Moab",
+   "aliases": [],
+   "year": -1301,
+   "approx": true,
+   "src": "Q326304",
+   "sl": 59
+  },
+  {
+   "label": "Karadağ Krallığı",
+   "aliases": [
+    "Kingdom of Montenegro"
+   ],
+   "year": 1910,
+   "approx": false,
+   "src": "Q386496",
+   "sl": 59
+  },
+  {
+   "label": "Yeni Babil İmparatorluğu",
+   "aliases": [
+    "Neo-Babylonian Empire"
+   ],
+   "year": -626,
+   "approx": true,
+   "src": "Q624887",
+   "sl": 59
+  },
+  {
+   "label": "Sih İmparatorluğu",
+   "aliases": [
+    "Sikh Empire"
+   ],
+   "year": 1733,
+   "approx": false,
+   "src": "Q83572",
+   "sl": 59
+  },
+  {
+   "label": "Akkoyunlular",
+   "aliases": [
+    "Akkoyunlu Devleti"
+   ],
+   "year": 1378,
+   "approx": false,
+   "src": "Q555994",
+   "sl": 58
+  },
+  {
+   "label": "Alman Doğu Afrikası",
+   "aliases": [
+    "German East Africa"
+   ],
+   "year": 1885,
+   "approx": false,
+   "src": "Q153963",
+   "sl": 58
+  },
+  {
+   "label": "Özgür Danzig Şehri",
+   "aliases": [],
+   "year": 1920,
+   "approx": false,
+   "src": "Q216173",
+   "sl": 58
+  },
+  {
+   "label": "Afganistan İslam Emirliği",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q427941",
+   "sl": 58
+  },
+  {
+   "label": "Dürraniler",
+   "aliases": [
+    "Durranî İmparatorluğu",
+    "Durrani Empire"
+   ],
+   "year": 1747,
+   "approx": false,
+   "src": "Q467627",
+   "sl": 58
+  },
+  {
+   "label": "Burgundiya Düklüğü",
+   "aliases": [
+    "Duchy of Burgundy"
+   ],
+   "year": 880,
+   "approx": false,
+   "src": "Q4712",
+   "sl": 58
+  },
+  {
+   "label": "Uygur Kağanlığı",
+   "aliases": [
+    "Uygurlar",
+    "Uygur"
+   ],
+   "year": 744,
+   "approx": false,
+   "src": "Q831218",
+   "sl": 57
+  },
+  {
+   "label": "Franco İspanyası",
+   "aliases": [
+    "Francoist Spain"
+   ],
+   "year": 1939,
+   "approx": false,
+   "src": "Q13474305",
+   "sl": 57
+  },
+  {
+   "label": "Çerkesya",
+   "aliases": [
+    "Çerkezya",
+    "Circassia"
+   ],
+   "year": 1427,
+   "approx": false,
+   "src": "Q1408764",
+   "sl": 57
+  },
+  {
+   "label": "Bulgaristan Krallığı",
+   "aliases": [
+    "Kingdom of Bulgaria"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "Q147909",
+   "sl": 57
+  },
+  {
+   "label": "Doğu Frank Krallığı",
+   "aliases": [
+    "East Francia"
+   ],
+   "year": 843,
+   "approx": false,
+   "src": "Q153080",
+   "sl": 57
+  },
+  {
+   "label": "Hannover Krallığı",
+   "aliases": [
+    "Hanover Krallığı",
+    "Königreich Hannover",
+    "Kingdom of Hanover"
+   ],
+   "year": 1814,
+   "approx": false,
+   "src": "Q164079",
+   "sl": 57
+  },
+  {
+   "label": "Batı Ukrayna Halk Cumhuriyeti",
+   "aliases": [],
+   "year": 1918,
+   "approx": false,
+   "src": "Q457167",
+   "sl": 57
+  },
+  {
+   "label": "Arnavutluk Sosyalist Halk Cumhuriyeti",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q467864",
+   "sl": 57
+  },
+  {
+   "label": "Afganistan Demokratik Cumhuriyeti",
+   "aliases": [],
+   "year": 1978,
+   "approx": false,
+   "src": "Q476757",
+   "sl": 57
+  },
+  {
+   "label": "Buhara Hanlığı",
+   "aliases": [
+    "Khanate of Bukhara"
+   ],
+   "year": 1500,
+   "approx": false,
+   "src": "Q577668",
+   "sl": 57
+  },
+  {
+   "label": "Avusturya Arşidüklüğü",
+   "aliases": [
+    "Avusturya Arşidükalığı",
+    "Avusturya Arşidükü",
+    "Archduchy of Austria"
+   ],
+   "year": 1358,
+   "approx": false,
+   "src": "Q699964",
+   "sl": 57
+  },
+  {
+   "label": "Ebla",
+   "aliases": [],
+   "year": -3000,
+   "approx": true,
+   "src": "Q5743",
+   "sl": 57
+  },
+  {
+   "label": "Xin Hanedanı",
+   "aliases": [
+    "Xin dynasty"
+   ],
+   "year": 9,
+   "approx": true,
+   "src": "Q504769",
+   "sl": 57
+  },
+  {
+   "label": "Bulgaristan Halk Cumhuriyeti",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q121932",
+   "sl": 56
+  },
+  {
+   "label": "Saksonya Krallığı",
+   "aliases": [
+    "Kingdom of Saxony"
+   ],
+   "year": 1806,
+   "approx": false,
+   "src": "Q153015",
+   "sl": 56
+  },
+  {
+   "label": "Slovakya Cumhuriyeti",
+   "aliases": [
+    "Slovak Republic"
+   ],
+   "year": 1939,
+   "approx": false,
+   "src": "Q154401",
+   "sl": 56
+  },
+  {
+   "label": "Ağlebiler",
+   "aliases": [
+    "Aglabiler",
+    "Aghlabids"
+   ],
+   "year": 800,
+   "approx": false,
+   "src": "Q207600",
+   "sl": 56
+  },
+  {
+   "label": "Transvaal Cumhuriyeti",
+   "aliases": [
+    "South African Republic"
+   ],
+   "year": 1852,
+   "approx": false,
+   "src": "Q550374",
+   "sl": 56
+  },
+  {
+   "label": "Tuva Halk Cumhuriyeti",
+   "aliases": [
+    "Tannu Tuva",
+    "Tuvan People's Republic"
+   ],
+   "year": 1921,
+   "approx": false,
+   "src": "Q816709",
+   "sl": 56
+  },
+  {
+   "label": "Ayutthaya Krallığı",
+   "aliases": [
+    "Ayutthaya Kingdom"
+   ],
+   "year": 1350,
+   "approx": false,
+   "src": "Q841364",
+   "sl": 56
+  },
+  {
+   "label": "İtalyan İmparatorluğu",
+   "aliases": [
+    "Italian Empire"
+   ],
+   "year": 1882,
+   "approx": false,
+   "src": "Q926295",
+   "sl": 56
+  },
+  {
+   "label": "Ryukyu Krallığı",
+   "aliases": [
+    "Ryukyu Kingdom"
+   ],
+   "year": 1429,
+   "approx": false,
+   "src": "Q28025",
+   "sl": 56
+  },
+  {
+   "label": "Harezmşahlar",
+   "aliases": [
+    "Harzemşahlar"
+   ],
+   "year": 1077,
+   "approx": false,
+   "src": "Q63134381",
+   "sl": 55
+  },
+  {
+   "label": "Kazak Hanlığı",
+   "aliases": [
+    "Kazak Kırgızları Hanlığı",
+    "Kazakh Khanate"
+   ],
+   "year": 1465,
+   "approx": false,
+   "src": "Q1433867",
+   "sl": 55
+  },
+  {
+   "label": "Hawaii Krallığı",
+   "aliases": [],
+   "year": 1795,
+   "approx": false,
+   "src": "Q156418",
+   "sl": 55
+  },
+  {
+   "label": "Württemberg Krallığı",
+   "aliases": [
+    "Königreich Württemberg",
+    "Kingdom of Württemberg"
+   ],
+   "year": 1806,
+   "approx": false,
+   "src": "Q159631",
+   "sl": 55
+  },
+  {
+   "label": "Orta Amerika Federal Cumhuriyeti",
+   "aliases": [
+    "Orta Amerika Federasyonu"
+   ],
+   "year": 1823,
+   "approx": false,
+   "src": "Q190025",
+   "sl": 55
+  },
+  {
+   "label": "Gürcistan Demokratik Cumhuriyeti",
+   "aliases": [
+    "Demokratik Gürcistan Cumhuriyeti"
+   ],
+   "year": 1918,
+   "approx": false,
+   "src": "Q245160",
+   "sl": 55
+  },
+  {
+   "label": "Birinci Meksika İmparatorluğu",
+   "aliases": [
+    "First Mexican Empire"
+   ],
+   "year": 1822,
+   "approx": false,
+   "src": "Q285658",
+   "sl": 55
+  },
+  {
+   "label": "Hive Hanlığı",
+   "aliases": [
+    "Hiva Hanlığı",
+    "Türkmenistan Hanlığı",
+    "Khanate of Khiva"
+   ],
+   "year": 1511,
+   "approx": false,
+   "src": "Q491106",
+   "sl": 55
+  },
+  {
+   "label": "Temmuz Monarşisi",
+   "aliases": [
+    "July Monarchy"
+   ],
+   "year": 1830,
+   "approx": false,
+   "src": "Q58202",
+   "sl": 55
+  },
+  {
+   "label": "Brandenburg Margravlığı",
+   "aliases": [
+    "Kurfurstentum Brandenburg",
+    "Mark Brandenburg",
+    "Margraviate of Brandenburg"
+   ],
+   "year": 1157,
+   "approx": false,
+   "src": "Q148499",
+   "sl": 54
+  },
+  {
+   "label": "Gürcü Krallığı",
+   "aliases": [
+    "Gürcistan Krallığı",
+    "Kingdom of Georgia"
+   ],
+   "year": 1008,
+   "approx": false,
+   "src": "Q154667",
+   "sl": 54
+  },
+  {
+   "label": "Helvetia Cumhuriyeti",
+   "aliases": [
+    "Helvetic Republic"
+   ],
+   "year": 1798,
+   "approx": false,
+   "src": "Q206696",
+   "sl": 54
+  },
+  {
+   "label": "Lombardiya-Venedik Krallığı",
+   "aliases": [],
+   "year": 1815,
+   "approx": false,
+   "src": "Q209857",
+   "sl": 54
+  },
+  {
+   "label": "Tibet İmparatorluğu",
+   "aliases": [
+    "Tibetan Empire"
+   ],
+   "year": 618,
+   "approx": true,
+   "src": "Q2431480",
+   "sl": 54
+  },
+  {
+   "label": "Macaristan Sovyet Cumhuriyeti",
+   "aliases": [
+    "Macar Sovyet Cumhuriyeti",
+    "Hungarian Soviet Republic"
+   ],
+   "year": 1919,
+   "approx": false,
+   "src": "Q243652",
+   "sl": 54
+  },
+  {
+   "label": "Meysur Krallığı",
+   "aliases": [
+    "Kingdom of Mysore"
+   ],
+   "year": 1399,
+   "approx": false,
+   "src": "Q266923",
+   "sl": 54
+  },
+  {
+   "label": "İngiltere Topluluğu",
+   "aliases": [
+    "Commonwealth of England"
+   ],
+   "year": 1649,
+   "approx": false,
+   "src": "Q330362",
+   "sl": 54
+  },
+  {
+   "label": "Eski İsviçre Federasyonu",
+   "aliases": [
+    "Old Swiss Confederacy"
+   ],
+   "year": 1291,
+   "approx": false,
+   "src": "Q435583",
+   "sl": 54
+  },
+  {
+   "label": "Kongo Krallığı",
+   "aliases": [
+    "Kingdom of Kongo"
+   ],
+   "year": 1395,
+   "approx": false,
+   "src": "Q796583",
+   "sl": 54
+  },
+  {
+   "label": "İskitya",
+   "aliases": [
+    "Scythia"
+   ],
+   "year": -801,
+   "approx": true,
+   "src": "Q845909",
+   "sl": 54
+  },
+  {
+   "label": "Hollanda Birleşik Krallığı",
+   "aliases": [],
+   "year": 1815,
+   "approx": false,
+   "src": "Q15864",
+   "sl": 54
+  },
+  {
+   "label": "Ermenistan Demokratik Cumhuriyeti",
+   "aliases": [
+    "Demokratik Ermeni Cumhuriyeti",
+    "Demokratik Ermenistan Cumhuriyeti"
+   ],
+   "year": 1918,
+   "approx": false,
+   "src": "Q139670",
+   "sl": 53
+  },
+  {
+   "label": "Bohemya ve Moravya Protektorası",
+   "aliases": [
+    "Bohemya ve Moravya"
+   ],
+   "year": 1939,
+   "approx": false,
+   "src": "Q152750",
+   "sl": 53
+  },
+  {
+   "label": "Restorasyon",
+   "aliases": [
+    "Bourbon Restorasyonu",
+    "Restorasyon Dönemi"
+   ],
+   "year": 1815,
+   "approx": false,
+   "src": "Q207162",
+   "sl": 53
+  },
+  {
+   "label": "Astrahan Hanlığı",
+   "aliases": [
+    "Astrakhan Khanate"
+   ],
+   "year": 1466,
+   "approx": false,
+   "src": "Q210163",
+   "sl": 53
+  },
+  {
+   "label": "Atropatena",
+   "aliases": [
+    "Atropatene"
+   ],
+   "year": -323,
+   "approx": true,
+   "src": "Q260437",
+   "sl": 53
+  },
+  {
+   "label": "İdrisiler",
+   "aliases": [
+    "Idrisid dynasty"
+   ],
+   "year": 788,
+   "approx": false,
+   "src": "Q431575",
+   "sl": 53
+  },
+  {
+   "label": "Meriniler",
+   "aliases": [
+    "Merini Hanedanı",
+    "Merini Sultanlığı",
+    "Marinid dynasty"
+   ],
+   "year": 1215,
+   "approx": false,
+   "src": "Q582861",
+   "sl": 53
+  },
+  {
+   "label": "Hokand Hanlığı",
+   "aliases": [
+    "Khanate of Kokand"
+   ],
+   "year": 1709,
+   "approx": false,
+   "src": "Q696241",
+   "sl": 53
+  },
+  {
+   "label": "Mahajanapadalar",
+   "aliases": [
+    "Mahajanapada"
+   ],
+   "year": -600,
+   "approx": true,
+   "src": "Q846025",
+   "sl": 53
+  },
+  {
+   "label": "Macaristan Halk Cumhuriyeti",
+   "aliases": [
+    "Magyar Nepkoztarsasag",
+    "Magyar Népköztársaság",
+    "Hungarian People's Republic"
+   ],
+   "year": 1949,
+   "approx": false,
+   "src": "Q16410",
+   "sl": 53
+  },
+  {
+   "label": "Gojoseon",
+   "aliases": [],
+   "year": -2333,
+   "approx": true,
+   "src": "Q28405",
+   "sl": 53
+  },
+  {
+   "label": "Wu Hanedanı",
+   "aliases": [
+    "Eastern Wu"
+   ],
+   "year": 198,
+   "approx": true,
+   "src": "Q274488",
+   "sl": 53
+  },
+  {
+   "label": "Karahanlılar",
+   "aliases": [
+    "Karahanlı Devleti",
+    "Karahanlı"
+   ],
+   "year": 840,
+   "approx": false,
+   "src": "Q494354",
+   "sl": 52
+  },
+  {
+   "label": "Büveyhîler",
+   "aliases": [
+    "Büveyhiler"
+   ],
+   "year": 934,
+   "approx": false,
+   "src": "Q273874",
+   "sl": 52
+  },
+  {
+   "label": "Cücenler",
+   "aliases": [
+    "Asya Avar Devleti",
+    "Asya Avar İmparatorluğu",
+    "Cücen",
+    "Juan Juan"
+   ],
+   "year": 330,
+   "approx": true,
+   "src": "Q155361",
+   "sl": 52
+  },
+  {
+   "label": "Zanzibar Sultanlığı",
+   "aliases": [
+    "Sultanate of Zanzibar"
+   ],
+   "year": 1856,
+   "approx": false,
+   "src": "Q157904",
+   "sl": 52
+  },
+  {
+   "label": "Brabant Düklüğü",
+   "aliases": [
+    "Duchy of Brabant"
+   ],
+   "year": 1183,
+   "approx": false,
+   "src": "Q159856",
+   "sl": 52
+  },
+  {
+   "label": "Epir Despotluğu",
+   "aliases": [
+    "Epeiros Despotluğu",
+    "Despotate of Epirus"
+   ],
+   "year": 1205,
+   "approx": false,
+   "src": "Q187684",
+   "sl": 52
+  },
+  {
+   "label": "Kıbrıs Krallığı",
+   "aliases": [
+    "Kingdom of Cyprus"
+   ],
+   "year": 1192,
+   "approx": false,
+   "src": "Q213638",
+   "sl": 52
+  },
+  {
+   "label": "Urfa Kontluğu",
+   "aliases": [
+    "Edessa Kontluğu",
+    "Urfa Haçlı Kontluğu",
+    "County of Edessa"
+   ],
+   "year": 1098,
+   "approx": false,
+   "src": "Q232806",
+   "sl": 52
+  },
+  {
+   "label": "Yemen Arap Cumhuriyeti",
+   "aliases": [
+    "Kuzey Yemen",
+    "Yemen Arab Republic"
+   ],
+   "year": 1962,
+   "approx": false,
+   "src": "Q267584",
+   "sl": 52
+  },
+  {
+   "label": "Galya İmparatorluğu",
+   "aliases": [
+    "Gallic Empire"
+   ],
+   "year": 260,
+   "approx": true,
+   "src": "Q273025",
+   "sl": 52
+  },
+  {
+   "label": "Punt Ülkesi",
+   "aliases": [
+    "Land of Punt"
+   ],
+   "year": -2401,
+   "approx": true,
+   "src": "Q282350",
+   "sl": 52
+  },
+  {
+   "label": "Wei Hanedanı",
+   "aliases": [
+    "Cao Wei"
+   ],
+   "year": 220,
+   "approx": true,
+   "src": "Q320930",
+   "sl": 52
+  },
+  {
+   "label": "Kilikya Ermeni Krallığı",
+   "aliases": [
+    "Ermeni Kilikya Krallığı",
+    "Klikya Ermeni Krallığı"
+   ],
+   "year": 1080,
+   "approx": false,
+   "src": "Q335088",
+   "sl": 52
+  },
+  {
+   "label": "Buhara Emirliği",
+   "aliases": [
+    "Emirate of Bukhara"
+   ],
+   "year": 1785,
+   "approx": false,
+   "src": "Q746558",
+   "sl": 52
+  },
+  {
+   "label": "Pfalz Elektörlüğü",
+   "aliases": [
+    "Palatinate Elektörlüğü",
+    "Churpfalz",
+    "Kurpfalz",
+    "Pfalzgrafschaft bei Rhein"
+   ],
+   "year": 1085,
+   "approx": false,
+   "src": "Q22880",
+   "sl": 52
+  },
+  {
+   "label": "İsveç ve Norveç Birliği",
+   "aliases": [
+    "İsveç Norveç Birliği",
+    "İsveç ve Norveç",
+    "Norveç İsveç Birliği",
+    "Svensk-norska unionen"
+   ],
+   "year": 1814,
+   "approx": false,
+   "src": "Q62589",
+   "sl": 52
+  },
+  {
+   "label": "Alman Reich",
+   "aliases": [
+    "Alman Diyarı",
+    "Almanya İmparatorluğu",
+    "Almanya Reich'i"
+   ],
+   "year": 1871,
+   "approx": false,
+   "src": "Q1206012",
+   "sl": 51
+  },
+  {
+   "label": "Alman Güneybatı Afrikası",
+   "aliases": [
+    "German South-West Africa"
+   ],
+   "year": 1884,
+   "approx": false,
+   "src": "Q153665",
+   "sl": 51
+  },
+  {
+   "label": "Antakya Prensliği",
+   "aliases": [
+    "Principality of Antioch"
+   ],
+   "year": 1098,
+   "approx": false,
+   "src": "Q235030",
+   "sl": 51
+  },
+  {
+   "label": "Balhae Krallığı",
+   "aliases": [
+    "Balhae"
+   ],
+   "year": 698,
+   "approx": true,
+   "src": "Q28322",
+   "sl": 51
+  },
+  {
+   "label": "Sicilya Emirliği",
+   "aliases": [
+    "Muslim Sicily"
+   ],
+   "year": 831,
+   "approx": false,
+   "src": "Q1250763",
+   "sl": 50
+  },
+  {
+   "label": "Prusya Dükalığı",
+   "aliases": [
+    "Herzogtum Preussen",
+    "Herzogtum Preußen",
+    "Duchy of Prussia"
+   ],
+   "year": 1525,
+   "approx": false,
+   "src": "Q153091",
+   "sl": 50
+  },
+  {
+   "label": "Vestfalya Krallığı",
+   "aliases": [
+    "Westfalen Krallığı",
+    "Westphalen Krallığı",
+    "Westphalia Krallığı",
+    "Kingdom of Westphalia"
+   ],
+   "year": 1807,
+   "approx": false,
+   "src": "Q153943",
+   "sl": 50
+  },
+  {
+   "label": "Çungar Hanlığı",
+   "aliases": [
+    "Dzungar Khanate"
+   ],
+   "year": 1634,
+   "approx": false,
+   "src": "Q1923401",
+   "sl": 50
+  },
+  {
+   "label": "Slovenya Sosyalist Cumhuriyeti",
+   "aliases": [],
+   "year": 1945,
+   "approx": false,
+   "src": "Q211092",
+   "sl": 50
+  },
+  {
+   "label": "Trablus Kontluğu",
+   "aliases": [
+    "County of Tripoli"
+   ],
+   "year": 1102,
+   "approx": false,
+   "src": "Q272033",
+   "sl": 50
+  },
+  {
+   "label": "Himyeriler",
+   "aliases": [
+    "Himyeriye",
+    "Himyarite kingdom"
+   ],
+   "year": -110,
+   "approx": true,
+   "src": "Q289577",
+   "sl": 50
+  },
+  {
+   "label": "Yeni Hollanda",
+   "aliases": [
+    "Nieuw-Nederland",
+    "New Netherland"
+   ],
+   "year": 1609,
+   "approx": false,
+   "src": "Q382593",
+   "sl": 50
+  },
+  {
+   "label": "Trieste Serbest Bölgesi",
+   "aliases": [],
+   "year": 1947,
+   "approx": false,
+   "src": "Q391980",
+   "sl": 50
+  },
+  {
+   "label": "Yukarı Volta",
+   "aliases": [],
+   "year": 1958,
+   "approx": false,
+   "src": "Q797422",
+   "sl": 50
+  },
+  {
+   "label": "Karadağ Sosyalist Cumhuriyeti",
+   "aliases": [],
+   "year": 1945,
+   "approx": false,
+   "src": "Q838291",
+   "sl": 50
+  },
+  {
+   "label": "Çekoslovakya Sosyalist Cumhuriyeti",
+   "aliases": [
+    "Czechoslovak Socialist Republic"
+   ],
+   "year": 1948,
+   "approx": false,
+   "src": "Q853348",
+   "sl": 50
+  },
+  {
+   "label": "French Consulate",
+   "aliases": [],
+   "year": 1799,
+   "approx": false,
+   "src": "Q877619",
+   "sl": 50
+  },
+  {
+   "label": "Uzak Doğu Cumhuriyeti",
+   "aliases": [
+    "Far Eastern Republic"
+   ],
+   "year": 1920,
+   "approx": false,
+   "src": "Q61292",
+   "sl": 50
+  },
+  {
+   "label": "Dál Riata",
+   "aliases": [],
+   "year": 498,
+   "approx": true,
+   "src": "Q111471",
+   "sl": 49
+  },
+  {
+   "label": "Hyderabad Devleti",
+   "aliases": [
+    "Hyderabad State"
+   ],
+   "year": 1724,
+   "approx": false,
+   "src": "Q1240096",
+   "sl": 49
+  },
+  {
+   "label": "Zendler",
+   "aliases": [
+    "Zand Iran"
+   ],
+   "year": 1751,
+   "approx": false,
+   "src": "Q146597",
+   "sl": 49
+  },
+  {
+   "label": "Saksonya Elektörlüğü",
+   "aliases": [
+    "Electorate of Saxony"
+   ],
+   "year": 1356,
+   "approx": false,
+   "src": "Q156199",
+   "sl": 49
+  },
+  {
+   "label": "Baden Büyük Dukalığı",
+   "aliases": [
+    "Baden",
+    "Großherzogtum Baden"
+   ],
+   "year": 1806,
+   "approx": false,
+   "src": "Q186320",
+   "sl": 49
+  },
+  {
+   "label": "Zengîler",
+   "aliases": [
+    "Zengiler",
+    "Zengi Devleti"
+   ],
+   "year": 1127,
+   "approx": false,
+   "src": "Q189545",
+   "sl": 47
+  },
+  {
+   "label": "Pontus Krallığı",
+   "aliases": [
+    "Pontus"
+   ],
+   "year": -281,
+   "approx": true,
+   "src": "Q7380487",
+   "sl": 45
+  },
+  {
+   "label": "Sâmânîler",
+   "aliases": [
+    "Samaniler"
+   ],
+   "year": 819,
+   "approx": false,
+   "src": "Q486181",
+   "sl": 45
+  },
+  {
+   "label": "Hazar Kağanlığı",
+   "aliases": [
+    "Hazarlar"
+   ],
+   "year": 650,
+   "approx": true,
+   "src": "Q2090473",
+   "sl": 41
+  },
+  {
+   "label": "İhşidîler",
+   "aliases": [
+    "Ihşidiler",
+    "İhşidiler"
+   ],
+   "year": 935,
+   "approx": false,
+   "src": "Q828665",
+   "sl": 41
+  },
+  {
+   "label": "Tolunoğulları",
+   "aliases": [],
+   "year": 868,
+   "approx": false,
+   "src": "Q726798",
+   "sl": 40
+  },
+  {
+   "label": "Hatay Devleti",
+   "aliases": [],
+   "year": 1938,
+   "approx": false,
+   "src": "Q146761",
+   "sl": 35
+  },
+  {
+   "label": "Artuklular",
+   "aliases": [
+    "Artuklu"
+   ],
+   "year": 1102,
+   "approx": false,
+   "src": "Q1133431",
+   "sl": 33
+  },
+  {
+   "label": "Saltuklular",
+   "aliases": [],
+   "year": 1071,
+   "approx": false,
+   "src": "Q2031186",
+   "sl": 20
+  },
+  {
+   "label": "Hitit İmparatorluğu",
+   "aliases": [
+    "Hititler",
+    "Hitit"
+   ],
+   "year": -1650,
+   "approx": true,
+   "src": "Q4496560",
+   "sl": 20
+  },
+  {
+   "label": "Batı Trakya Türk Cumhuriyeti",
+   "aliases": [
+    "Batı Trakya Bağımsız Hükûmeti"
+   ],
+   "year": 1913,
+   "approx": false,
+   "src": "Q1852814",
+   "sl": 20
+  },
+  {
+   "label": "Mengücekliler",
+   "aliases": [],
+   "year": 1072,
+   "approx": false,
+   "src": "Q1920525",
+   "sl": 15
+  },
+  {
+   "label": "Büyük Hun İmparatorluğu",
+   "aliases": [
+    "Hun İmparatorluğu",
+    "Büyük Hun",
+    "Asya Hun"
+   ],
+   "year": -220,
+   "approx": true,
+   "src": "tr:Şyung-nu",
+   "sl": 3
+  },
+  {
+   "label": "Avrupa Hun İmparatorluğu",
+   "aliases": [
+    "Avrupa Hun"
+   ],
+   "year": 370,
+   "approx": true,
+   "src": "tr:Hun İmparatorluğu",
+   "sl": 3
+  },
+  {
+   "label": "Avar Kağanlığı",
+   "aliases": [
+    "Avarlar"
+   ],
+   "year": 567,
+   "approx": true,
+   "src": "tr:Avar Kağanlığı",
+   "sl": 3
+  },
+  {
+   "label": "Gazneliler",
+   "aliases": [
+    "Gazneli Devleti",
+    "Gazne"
+   ],
+   "year": 977,
+   "approx": false,
+   "src": "tr:Gazneliler",
+   "sl": 3
+  },
+  {
+   "label": "Endülüs Emevi Devleti",
+   "aliases": [
+    "Endülüs Emevileri",
+    "Endülüs"
+   ],
+   "year": 756,
+   "approx": false,
+   "src": "tr:Endülüs Emevî Devleti",
+   "sl": 3
+  },
+  {
+   "label": "Karamanoğulları",
+   "aliases": [
+    "Karamanoğulları Beyliği"
+   ],
+   "year": 1250,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Danişmentliler",
+   "aliases": [
+    "Danişmentliler Beyliği"
+   ],
+   "year": 1071,
+   "approx": false,
+   "src": "tr:Dânişmendliler Beyliği",
+   "sl": 3
+  },
+  {
+   "label": "İspanyol İmparatorluğu",
+   "aliases": [],
+   "year": 1492,
+   "approx": false,
+   "src": "tr:İspanyol İmparatorluğu",
+   "sl": 3
+  },
+  {
+   "label": "Aztek İmparatorluğu",
+   "aliases": [
+    "Aztekler"
+   ],
+   "year": 1428,
+   "approx": false,
+   "src": "tr:Aztek İmparatorluğu",
+   "sl": 3
+  },
+  {
+   "label": "Babil İmparatorluğu",
+   "aliases": [
+    "Babil",
+    "Babilliler"
+   ],
+   "year": -1894,
+   "approx": true,
+   "src": "tr:Babil",
+   "sl": 3
+  },
+  {
+   "label": "Frigya Krallığı",
+   "aliases": [
+    "Frigler",
+    "Frigya"
+   ],
+   "year": -1200,
+   "approx": true,
+   "src": "tr:Frigler",
+   "sl": 3
+  },
+  {
+   "label": "Antik Mısır",
+   "aliases": [
+    "Eski Mısır"
+   ],
+   "year": -3100,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "İki Sicilya Krallığı",
+   "aliases": [],
+   "year": 1816,
+   "approx": false,
+   "src": "tr:Sicilyateyn Kraliyeti",
+   "sl": 3
+  },
+  {
+   "label": "Han Hanedanı",
+   "aliases": [],
+   "year": -202,
+   "approx": true,
+   "src": "tr:Han Hanedanı",
+   "sl": 3
+  },
+  {
+   "label": "Vizigot Krallığı",
+   "aliases": [
+    "Vizigotlar"
+   ],
+   "year": 418,
+   "approx": true,
+   "src": "tr:Vizigot Krallığı",
+   "sl": 3
+  },
+  {
+   "label": "Çağatay Hanlığı",
+   "aliases": [],
+   "year": 1227,
+   "approx": false,
+   "src": "tr:Çağatay Hanlığı",
+   "sl": 3
+  },
+  {
+   "label": "Kaçar Hanedanı",
+   "aliases": [
+    "Kaçarlar"
+   ],
+   "year": 1789,
+   "approx": false,
+   "src": "tr:Kaçar Hanedanı",
+   "sl": 3
+  },
+  {
+   "label": "Afşar Hanedanı",
+   "aliases": [
+    "Afşarlar",
+    "Nadir Şah Devleti"
+   ],
+   "year": 1736,
+   "approx": false,
+   "src": "tr:Afşar Hanedanı",
+   "sl": 3
+  }
+ ]
+}

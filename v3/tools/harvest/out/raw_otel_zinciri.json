@@ -1,0 +1,484 @@
+{
+ "pool": "otel_zinciri",
+ "mode": "a",
+ "yearKind": "kurulus",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Sheraton",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "Q634831",
+   "sl": 32
+  },
+  {
+   "label": "Holiday Inn",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q2717882",
+   "sl": 31
+  },
+  {
+   "label": "Hilton",
+   "aliases": [],
+   "year": 1919,
+   "approx": false,
+   "src": "Q1057464",
+   "sl": 28
+  },
+  {
+   "label": "Four Seasons",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q1424786",
+   "sl": 28
+  },
+  {
+   "label": "Best Western",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q830334",
+   "sl": 28
+  },
+  {
+   "label": "Hyatt",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "Q1425063",
+   "sl": 27
+  },
+  {
+   "label": "Novotel",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "Q420545",
+   "sl": 23
+  },
+  {
+   "label": "Club Med",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q1076645",
+   "sl": 23
+  },
+  {
+   "label": "ibis",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q920166",
+   "sl": 22
+  },
+  {
+   "label": "Le Méridien",
+   "aliases": [],
+   "year": 1972,
+   "approx": false,
+   "src": "Q261077",
+   "sl": 22
+  },
+  {
+   "label": "Ritz-Carlton",
+   "aliases": [
+    "The Ritz-Carlton"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q782200",
+   "sl": 21
+  },
+  {
+   "label": "Jumeirah",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1331200",
+   "sl": 20
+  },
+  {
+   "label": "Ramada",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q1502859",
+   "sl": 18
+  },
+  {
+   "label": "Sofitel",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "Q749431",
+   "sl": 18
+  },
+  {
+   "label": "Mercure",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q1709809",
+   "sl": 17
+  },
+  {
+   "label": "Fairmont",
+   "aliases": [],
+   "year": 1907,
+   "approx": false,
+   "src": "Q1393345",
+   "sl": 17
+  },
+  {
+   "label": "Kempinski",
+   "aliases": [],
+   "year": 1897,
+   "approx": false,
+   "src": "Q671990",
+   "sl": 17
+  },
+  {
+   "label": "Mandarin Oriental",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q1236521",
+   "sl": 17
+  },
+  {
+   "label": "Swissôtel",
+   "aliases": [
+    "Swissotel"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q1635974",
+   "sl": 16
+  },
+  {
+   "label": "InterContinental",
+   "aliases": [],
+   "year": 1946,
+   "approx": false,
+   "src": "Q1825730",
+   "sl": 16
+  },
+  {
+   "label": "DoubleTree",
+   "aliases": [
+    "DoubleTree by Hilton"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "Q2504643",
+   "sl": 16
+  },
+  {
+   "label": "RIU",
+   "aliases": [
+    "Riu"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "Q2005557",
+   "sl": 15
+  },
+  {
+   "label": "Hilton Garden Inn",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1162859",
+   "sl": 14
+  },
+  {
+   "label": "Crowne Plaza",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "Q2746220",
+   "sl": 14
+  },
+  {
+   "label": "Hampton",
+   "aliases": [
+    "Hampton by Hilton"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q5646230",
+   "sl": 11
+  },
+  {
+   "label": "Courtyard",
+   "aliases": [
+    "Courtyard by Marriott"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q1053170",
+   "sl": 11
+  },
+  {
+   "label": "Four Points by Sheraton",
+   "aliases": [
+    "Four Points"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q1439966",
+   "sl": 11
+  },
+  {
+   "label": "W Hotels",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q7958488",
+   "sl": 10
+  },
+  {
+   "label": "Pullman",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q3410757",
+   "sl": 10
+  },
+  {
+   "label": "Premier Inn",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q2108626",
+   "sl": 8
+  },
+  {
+   "label": "Aman",
+   "aliases": [
+    "Aman Resorts"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q4739486",
+   "sl": 8
+  },
+  {
+   "label": "Motel 6",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q2188884",
+   "sl": 7
+  },
+  {
+   "label": "Rixos",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q6075716",
+   "sl": 6
+  },
+  {
+   "label": "Mövenpick",
+   "aliases": [
+    "Movenpick"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q691162",
+   "sl": 6
+  },
+  {
+   "label": "Travelodge",
+   "aliases": [],
+   "year": 1985,
+   "approx": false,
+   "src": "Q7836087",
+   "sl": 6
+  },
+  {
+   "label": "Super 8",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q5364003",
+   "sl": 6
+  },
+  {
+   "label": "Barceló",
+   "aliases": [
+    "Barcelo"
+   ],
+   "year": 1931,
+   "approx": false,
+   "src": "Q642721",
+   "sl": 6
+  },
+  {
+   "label": "Iberostar",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q2035939",
+   "sl": 6
+  },
+  {
+   "label": "Renaissance",
+   "aliases": [],
+   "year": 1982,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Divan",
+   "aliases": [],
+   "year": 1956,
+   "approx": false,
+   "src": "Q6049029",
+   "sl": 4
+  },
+  {
+   "label": "Dedeman",
+   "aliases": [],
+   "year": 1966,
+   "approx": false,
+   "src": "tr:Dedeman",
+   "sl": 3
+  },
+  {
+   "label": "Marriott",
+   "aliases": [
+    "Marriott International"
+   ],
+   "year": 1927,
+   "approx": false,
+   "src": "tr:Marriott International",
+   "sl": 3
+  },
+  {
+   "label": "Radisson",
+   "aliases": [],
+   "year": 1909,
+   "approx": false,
+   "src": "Q1751979",
+   "sl": 3
+  },
+  {
+   "label": "Radisson Blu",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q7281341",
+   "sl": 3
+  },
+  {
+   "label": "Conrad",
+   "aliases": [],
+   "year": 1985,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Waldorf Astoria",
+   "aliases": [],
+   "year": 1931,
+   "approx": false,
+   "src": "Q1123997",
+   "sl": 3
+  },
+  {
+   "label": "Wyndham",
+   "aliases": [],
+   "year": 1981,
+   "approx": false,
+   "src": "Q8040120",
+   "sl": 3
+  },
+  {
+   "label": "Park Inn",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "Q60711675",
+   "sl": 3
+  },
+  {
+   "label": "St. Regis",
+   "aliases": [],
+   "year": 1904,
+   "approx": false,
+   "src": "Q30715430",
+   "sl": 3
+  },
+  {
+   "label": "Westin",
+   "aliases": [],
+   "year": 1930,
+   "approx": false,
+   "src": "Q1969162",
+   "sl": 3
+  },
+  {
+   "label": "Shangri-La",
+   "aliases": [],
+   "year": 1971,
+   "approx": false,
+   "src": "Q837244",
+   "sl": 3
+  },
+  {
+   "label": "Raffles",
+   "aliases": [],
+   "year": 1887,
+   "approx": false,
+   "src": "Q4306661",
+   "sl": 3
+  },
+  {
+   "label": "Meliá",
+   "aliases": [
+    "Melia"
+   ],
+   "year": 1956,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "The Peninsula",
+   "aliases": [
+    "Peninsula"
+   ],
+   "year": 1928,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "The Marmara",
+   "aliases": [
+    "Marmara"
+   ],
+   "year": 1975,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Bulgari",
+   "aliases": [],
+   "year": 2004,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  }
+ ]
+}

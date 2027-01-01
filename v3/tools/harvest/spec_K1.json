@@ -1,0 +1,96 @@
+[
+  {
+    "id": "alisveris_sitesi",
+    "wd": "{ ?i wdt:P31 wd:Q3390477 } UNION { ?i wdt:P31 wd:Q4382945 } UNION { ?i wdt:P31 wd:Q212930 }",
+    "yearProps": ["P571", "P577"],
+    "yearKind": "kurulus",
+    "minSl": 3,
+    "max": 300,
+    "latin": true
+  },
+  {
+    "id": "mesajlasma",
+    "wd": "?i wdt:P31 wd:Q2462003 .",
+    "yearProps": ["P571", "P577"],
+    "yearKind": "ilk-yayin",
+    "minSl": 5,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "bulut_depolama",
+    "wd": "{ ?i wdt:P31 wd:Q914359 } UNION { ?i wdt:P31 wd:Q1343205 }",
+    "cats": ["Bulut depolama", "Dosya barındırma siteleri"],
+    "depth": 0,
+    "yearProps": ["P571", "P577"],
+    "yearKind": "ilk-yayin",
+    "minSl": 3,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "kahve_zinciri",
+    "wd": "?i wdt:P31/wdt:P279* wd:Q76212517 .",
+    "cats": ["Kahve markaları", "Kahve kuruluşları"],
+    "depth": 0,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 2,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "otel_zinciri",
+    "wd": "?i wdt:P31/wdt:P279* wd:Q1631129 .",
+    "cats": ["Otel zincirleri"],
+    "depth": 1,
+    "yearProps": ["P571"],
+    "yearKind": "kurulus",
+    "minSl": 3,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "animasyon_filmi",
+    "wd": "?i wdt:P31 wd:Q202866 ; wikibase:sitelinks ?x . FILTER(?x >= 45)",
+    "cats": ["Türk animasyon filmleri"],
+    "depth": 0,
+    "yearProps": ["P577"],
+    "yearKind": "vizyon",
+    "minSl": 1,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "korku_filmi",
+    "wd": "?i wdt:P31 wd:Q11424 ; wdt:P136 wd:Q200092 ; wikibase:sitelinks ?x . FILTER(?x >= 45)",
+    "cats": ["Türk korku filmleri", "Türk korku gerilim filmleri"],
+    "depth": 0,
+    "yearProps": ["P577"],
+    "yearKind": "vizyon",
+    "minSl": 1,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "film_serisi",
+    "cats": ["Film serileri"],
+    "depth": 1,
+    "yearProps": ["P571", "P577", "P580"],
+    "yearKind": "vizyon",
+    "minSl": 3,
+    "max": 250,
+    "latin": true
+  },
+  {
+    "id": "biyografi_filmi",
+    "wd": "?i wdt:P31 wd:Q11424 ; wdt:P136 wd:Q645928 ; wikibase:sitelinks ?x . FILTER(?x >= 40)",
+    "cats": ["Türk biyografik filmleri", "Türk biyografik dram filmleri"],
+    "depth": 0,
+    "yearProps": ["P577"],
+    "yearKind": "vizyon",
+    "minSl": 1,
+    "max": 250,
+    "latin": true
+  }
+]

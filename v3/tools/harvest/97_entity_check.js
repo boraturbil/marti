@@ -26,6 +26,9 @@ const TR_RE = /turkey|turkiye|türkiye|istanbul|İstanbul|ankara|anatolia|anadol
 const WORK = /\b(film|movie|series|drama|sitcom|show|song|single|album|video game|game)\b/i;
 
 const T2 = JSON.parse(fs.readFileSync(path.join(__dirname, 'out', 'trends_v2.json'), 'utf8')).questions;
+// share_drop.json'daki cevaplar zaten paysız kalır, denetime girmez
+const DROP = JSON.parse(fs.readFileSync(path.join(__dirname, 'share_drop.json'), 'utf8'));
+T2.forEach(t => { const s = new Set((DROP[t.id] || []).map(x => x.toLocaleLowerCase('tr'))); if (s.size) Object.values(t.runs || {}).forEach(r => { r.candidates = r.candidates.filter(c => !s.has(c.label.toLocaleLowerCase('tr'))); }); });
 const QS = {};
 ['q_demo.js', 'q_demo2.js', 'q_new100.js'].forEach(f => (loadGlobal(path.join(V3, 'data', f)).PUSULLA_QUESTIONS || []).forEach(q => { QS[q.id] = q; }));
 const poolCache = {};

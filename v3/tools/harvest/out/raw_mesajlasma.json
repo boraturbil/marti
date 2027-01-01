@@ -1,0 +1,412 @@
+{
+ "pool": "mesajlasma",
+ "mode": "a",
+ "yearKind": "ilk-yayin",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "WhatsApp",
+   "aliases": [
+    "vatsap",
+    "wp"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1049511",
+   "sl": 137
+  },
+  {
+   "label": "Telegram",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q15616276",
+   "sl": 122
+  },
+  {
+   "label": "Skype",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q40984",
+   "sl": 112
+  },
+  {
+   "label": "Snapchat",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q333618",
+   "sl": 83
+  },
+  {
+   "label": "Discord",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q22907849",
+   "sl": 81
+  },
+  {
+   "label": "Viber",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q332707",
+   "sl": 67
+  },
+  {
+   "label": "WeChat",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q283233",
+   "sl": 65
+  },
+  {
+   "label": "Facebook Messenger",
+   "aliases": [
+    "Messenger"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q116947",
+   "sl": 61
+  },
+  {
+   "label": "Signal",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q19718090",
+   "sl": 59
+  },
+  {
+   "label": "MSN Messenger",
+   "aliases": [
+    "msn",
+    "Windows Live Messenger"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q71493",
+   "sl": 54
+  },
+  {
+   "label": "ICQ",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q58166",
+   "sl": 53
+  },
+  {
+   "label": "Microsoft Teams",
+   "aliases": [
+    "Teams"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q28406404",
+   "sl": 53
+  },
+  {
+   "label": "Google Talk",
+   "aliases": [
+    "gtalk"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q51713",
+   "sl": 50
+  },
+  {
+   "label": "Pidgin",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q71380",
+   "sl": 50
+  },
+  {
+   "label": "Zoom",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q17460900",
+   "sl": 46
+  },
+  {
+   "label": "Google Meet",
+   "aliases": [
+    "Meet"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q56669074",
+   "sl": 46
+  },
+  {
+   "label": "Google Hangouts",
+   "aliases": [
+    "Hangouts"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q13231451",
+   "sl": 42
+  },
+  {
+   "label": "Line",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q602471",
+   "sl": 40
+  },
+  {
+   "label": "Slack",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q17130715",
+   "sl": 36
+  },
+  {
+   "label": "QQ",
+   "aliases": [
+    "Tencent QQ"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q857640",
+   "sl": 35
+  },
+  {
+   "label": "FaceTime",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q648357",
+   "sl": 35
+  },
+  {
+   "label": "Google Allo",
+   "aliases": [
+    "Allo"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24090743",
+   "sl": 34
+  },
+  {
+   "label": "AOL Instant Messenger",
+   "aliases": [
+    "AIM"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q58066",
+   "sl": 31
+  },
+  {
+   "label": "Yahoo! Messenger",
+   "aliases": [
+    "Yahoo Messenger"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q71694",
+   "sl": 30
+  },
+  {
+   "label": "Trillian",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q71483",
+   "sl": 29
+  },
+  {
+   "label": "Google Messages",
+   "aliases": [
+    "Google Mesajlar"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q85785022",
+   "sl": 28
+  },
+  {
+   "label": "KakaoTalk",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q127293",
+   "sl": 27
+  },
+  {
+   "label": "Google Chat",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q89804122",
+   "sl": 23
+  },
+  {
+   "label": "Gadu-Gadu",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q58034",
+   "sl": 21
+  },
+  {
+   "label": "Kik",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q874394",
+   "sl": 20
+  },
+  {
+   "label": "Threema",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q13512316",
+   "sl": 19
+  },
+  {
+   "label": "Wire",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q26934461",
+   "sl": 15
+  },
+  {
+   "label": "imo",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q4041310",
+   "sl": 14
+  },
+  {
+   "label": "Guilded",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q107271495",
+   "sl": 14
+  },
+  {
+   "label": "eBuddy",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q286317",
+   "sl": 13
+  },
+  {
+   "label": "ChatON",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q497230",
+   "sl": 12
+  },
+  {
+   "label": "Nimbuzz",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q1992595",
+   "sl": 12
+  },
+  {
+   "label": "Houseparty",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q55639916",
+   "sl": 8
+  },
+  {
+   "label": "mIRC",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q300841",
+   "sl": 8
+  },
+  {
+   "label": "Tango",
+   "aliases": [],
+   "year": 2009,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Element",
+   "aliases": [],
+   "year": 2016,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "BiP",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "tr:BiP",
+   "sl": 3
+  },
+  {
+   "label": "iMessage",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "tr:İMessage",
+   "sl": 3
+  },
+  {
+   "label": "BlackBerry Messenger",
+   "aliases": [
+    "BBM"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "tr:BBM",
+   "sl": 3
+  },
+  {
+   "label": "Zalo",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q16481045",
+   "sl": 3
+  },
+  {
+   "label": "Paltalk",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "tr:Paltalk",
+   "sl": 3
+  },
+  {
+   "label": "TeamSpeak",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "tr:TeamSpeak",
+   "sl": 3
+  }
+ ]
+}

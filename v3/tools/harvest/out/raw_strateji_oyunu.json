@@ -1,0 +1,1412 @@
+{
+ "pool": "strateji_oyunu",
+ "mode": "a",
+ "yearKind": "piyasa-cikisi",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "StarCraft",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q165929",
+   "sl": 71
+  },
+  {
+   "label": "League of Legends",
+   "aliases": [
+    "LoL"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q223341",
+   "sl": 69
+  },
+  {
+   "label": "Clash of Clans",
+   "aliases": [
+    "CoC"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q13399098",
+   "sl": 68
+  },
+  {
+   "label": "Dota 2",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q771541",
+   "sl": 60
+  },
+  {
+   "label": "Age of Empires II: The Age of Kings",
+   "aliases": [
+    "Age of Empires 2"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q34852",
+   "sl": 54
+  },
+  {
+   "label": "Travian",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q170331",
+   "sl": 53
+  },
+  {
+   "label": "Clash Royale",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q22095476",
+   "sl": 52
+  },
+  {
+   "label": "Warcraft III: Reign of Chaos",
+   "aliases": [
+    "Warcraft 3"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q207948",
+   "sl": 51
+  },
+  {
+   "label": "Spore",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q210844",
+   "sl": 50
+  },
+  {
+   "label": "Age of Empires",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q220767",
+   "sl": 49
+  },
+  {
+   "label": "Plants vs. Zombies",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q379128",
+   "sl": 49
+  },
+  {
+   "label": "Hearts of Iron IV",
+   "aliases": [
+    "HOI4"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q15712701",
+   "sl": 47
+  },
+  {
+   "label": "Civilization IV",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2377",
+   "sl": 45
+  },
+  {
+   "label": "Age of Mythology",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q271062",
+   "sl": 44
+  },
+  {
+   "label": "Age of Empires III",
+   "aliases": [
+    "Age of Empires 3"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q34869",
+   "sl": 43
+  },
+  {
+   "label": "Civilization",
+   "aliases": [
+    "Sid Meier's Civilization"
+   ],
+   "year": 1991,
+   "approx": false,
+   "src": "Q368286",
+   "sl": 43
+  },
+  {
+   "label": "Civilization V",
+   "aliases": [
+    "Civilization 5"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q2385",
+   "sl": 42
+  },
+  {
+   "label": "Cities: Skylines",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18149274",
+   "sl": 42
+  },
+  {
+   "label": "The Battle for Wesnoth",
+   "aliases": [
+    "Battle for Westnoth",
+    "Wesnoth"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q214142",
+   "sl": 42
+  },
+  {
+   "label": "Rome: Total War",
+   "aliases": [
+    "Total War"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q471803",
+   "sl": 41
+  },
+  {
+   "label": "Hearthstone",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q8262784",
+   "sl": 41
+  },
+  {
+   "label": "Civilization VI",
+   "aliases": [
+    "Civilization 6"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q24050047",
+   "sl": 40
+  },
+  {
+   "label": "Europa Universalis IV",
+   "aliases": [
+    "EU4"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q2625075",
+   "sl": 40
+  },
+  {
+   "label": "Warcraft: Orcs & Humans",
+   "aliases": [
+    "Warcraft"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q207885",
+   "sl": 38
+  },
+  {
+   "label": "Medieval II: Total War",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q629626",
+   "sl": 38
+  },
+  {
+   "label": "Hay Day",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q15984270",
+   "sl": 38
+  },
+  {
+   "label": "Crusader Kings II",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q677869",
+   "sl": 37
+  },
+  {
+   "label": "Warcraft III: The Frozen Throne",
+   "aliases": [
+    "Frozen Throne",
+    "The Frozen Throne"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q741244",
+   "sl": 37
+  },
+  {
+   "label": "Stellaris",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20829312",
+   "sl": 36
+  },
+  {
+   "label": "Factorio",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q16972008",
+   "sl": 36
+  },
+  {
+   "label": "Command & Conquer: Red Alert 2",
+   "aliases": [
+    "Red Alert 2"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q684904",
+   "sl": 35
+  },
+  {
+   "label": "Empire Earth",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q20420",
+   "sl": 35
+  },
+  {
+   "label": "StarCraft II: Wings of Liberty",
+   "aliases": [
+    "StarCraft 2"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q239288",
+   "sl": 34
+  },
+  {
+   "label": "OGame",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q219743",
+   "sl": 34
+  },
+  {
+   "label": "Rise of Nations",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q454621",
+   "sl": 34
+  },
+  {
+   "label": "Company of Heroes",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q500851",
+   "sl": 34
+  },
+  {
+   "label": "Heroes of Might and Magic III",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q220965",
+   "sl": 34
+  },
+  {
+   "label": "Boom Beach",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q16246617",
+   "sl": 34
+  },
+  {
+   "label": "FarmVille",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q719337",
+   "sl": 34
+  },
+  {
+   "label": "Hearts of Iron",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q739918",
+   "sl": 34
+  },
+  {
+   "label": "Warcraft II: Tides of Darkness",
+   "aliases": [
+    "Warcraft 2"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q741716",
+   "sl": 33
+  },
+  {
+   "label": "Command & Conquer: Red Alert",
+   "aliases": [
+    "Red Alert"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q388225",
+   "sl": 33
+  },
+  {
+   "label": "Civilization III",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2374",
+   "sl": 33
+  },
+  {
+   "label": "Command & Conquer",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q868523",
+   "sl": 32
+  },
+  {
+   "label": "Ikariam",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q327602",
+   "sl": 32
+  },
+  {
+   "label": "SimCity",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q7798922",
+   "sl": 32
+  },
+  {
+   "label": "Victoria 3",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q106928099",
+   "sl": 31
+  },
+  {
+   "label": "Victoria II",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1366277",
+   "sl": 31
+  },
+  {
+   "label": "Hearts of Iron III",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q222473",
+   "sl": 31
+  },
+  {
+   "label": "Europa Universalis III",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q636012",
+   "sl": 31
+  },
+  {
+   "label": "Command & Conquer: Generals",
+   "aliases": [
+    "Generals"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q820217",
+   "sl": 30
+  },
+  {
+   "label": "Crusader Kings III",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q71701894",
+   "sl": 30
+  },
+  {
+   "label": "Total War: Shogun 2",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q754403",
+   "sl": 30
+  },
+  {
+   "label": "Command & Conquer 3: Tiberium Wars",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q633046",
+   "sl": 30
+  },
+  {
+   "label": "Command & Conquer: Red Alert 3",
+   "aliases": [
+    "Red Alert 3"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q746351",
+   "sl": 30
+  },
+  {
+   "label": "Age of Empires II: The Conquerors",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q615499",
+   "sl": 30
+  },
+  {
+   "label": "Klanlar",
+   "aliases": [
+    "Tribal Wars"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q264257",
+   "sl": 29
+  },
+  {
+   "label": "Empire: Total War",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q839088",
+   "sl": 29
+  },
+  {
+   "label": "Cossacks: European Wars",
+   "aliases": [
+    "Cossacks"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q28418",
+   "sl": 29
+  },
+  {
+   "label": "Plague Inc.",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q7200554",
+   "sl": 29
+  },
+  {
+   "label": "Napoleon: Total War",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q906260",
+   "sl": 29
+  },
+  {
+   "label": "Mobile Legends: Bang Bang",
+   "aliases": [
+    "Mobile Legends"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q29564198",
+   "sl": 28
+  },
+  {
+   "label": "Supreme Commander",
+   "aliases": [
+    "SupCom"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q728983",
+   "sl": 28
+  },
+  {
+   "label": "Halo Wars",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q747836",
+   "sl": 28
+  },
+  {
+   "label": "Europa Universalis",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q837581",
+   "sl": 28
+  },
+  {
+   "label": "Age of Empires IV",
+   "aliases": [
+    "Age of Empires 4"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q55154676",
+   "sl": 27
+  },
+  {
+   "label": "Stronghold",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q846549",
+   "sl": 27
+  },
+  {
+   "label": "Stronghold: Crusader",
+   "aliases": [
+    "Stronghold Crusader"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q750086",
+   "sl": 27
+  },
+  {
+   "label": "Dune II",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q596631",
+   "sl": 27
+  },
+  {
+   "label": "Medieval: Total War",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q1415062",
+   "sl": 27
+  },
+  {
+   "label": "Freeciv",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q424271",
+   "sl": 27
+  },
+  {
+   "label": "Age of Empires: The Rise of Rome",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q515876",
+   "sl": 27
+  },
+  {
+   "label": "Shogun: Total War",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q528310",
+   "sl": 26
+  },
+  {
+   "label": "Theme Hospital",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q588710",
+   "sl": 26
+  },
+  {
+   "label": "Hearts of Iron II",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1061361",
+   "sl": 26
+  },
+  {
+   "label": "Crusader Kings",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1070633",
+   "sl": 26
+  },
+  {
+   "label": "Europa Universalis II",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q765103",
+   "sl": 26
+  },
+  {
+   "label": "Victoria: An Empire Under the Sun",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q876975",
+   "sl": 26
+  },
+  {
+   "label": "Tropico",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1050924",
+   "sl": 25
+  },
+  {
+   "label": "Frostpunk",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q50356175",
+   "sl": 25
+  },
+  {
+   "label": "Command & Conquer: Tiberian Sun",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q754335",
+   "sl": 25
+  },
+  {
+   "label": "Total War: Rome II",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q863643",
+   "sl": 25
+  },
+  {
+   "label": "The Lord of the Rings: The Battle for Middle-earth II",
+   "aliases": [
+    "BFME 2",
+    "BFME II",
+    "BFMEII"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1996197",
+   "sl": 24
+  },
+  {
+   "label": "World in Conflict",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q664538",
+   "sl": 24
+  },
+  {
+   "label": "Pharaoh",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q717202",
+   "sl": 23
+  },
+  {
+   "label": "Warhammer 40,000: Dawn of War",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1061708",
+   "sl": 23
+  },
+  {
+   "label": "Pikmin",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1198484",
+   "sl": 23
+  },
+  {
+   "label": "Total War: Attila",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18579047",
+   "sl": 23
+  },
+  {
+   "label": "Halo Wars 2",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q20831013",
+   "sl": 23
+  },
+  {
+   "label": "Empire Earth II",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q304258",
+   "sl": 23
+  },
+  {
+   "label": "Age of Empires III: The WarChiefs",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q853074",
+   "sl": 23
+  },
+  {
+   "label": "Anno 2070",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q128291",
+   "sl": 22
+  },
+  {
+   "label": "Empire Earth III",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q907374",
+   "sl": 22
+  },
+  {
+   "label": "Command & Conquer: Yuri's Revenge",
+   "aliases": [
+    "Yuri's Revenge"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2014743",
+   "sl": 22
+  },
+  {
+   "label": "Age of Mythology: The Titans",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1044761",
+   "sl": 22
+  },
+  {
+   "label": "Caesar III",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q908008",
+   "sl": 21
+  },
+  {
+   "label": "Total Annihilation",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q951384",
+   "sl": 21
+  },
+  {
+   "label": "R.U.S.E",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1076519",
+   "sl": 21
+  },
+  {
+   "label": "Dungeon Keeper",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q1265742",
+   "sl": 21
+  },
+  {
+   "label": "Pikmin 3",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q2662707",
+   "sl": 21
+  },
+  {
+   "label": "Surviving Mars",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q30639185",
+   "sl": 21
+  },
+  {
+   "label": "The Lord of the Rings: The Battle for Middle-earth",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q440060",
+   "sl": 21
+  },
+  {
+   "label": "Anno 1404",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q567246",
+   "sl": 21
+  },
+  {
+   "label": "Cossacks II: Napoleonic Wars",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q28362",
+   "sl": 21
+  },
+  {
+   "label": "Age of Empires III: The Asian Dynasties",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q862462",
+   "sl": 21
+  },
+  {
+   "label": "Command & Conquer: Generals – Zero Hour",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1069497",
+   "sl": 21
+  },
+  {
+   "label": "Populous: The Beginning",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1070478",
+   "sl": 21
+  },
+  {
+   "label": "Civilization VII",
+   "aliases": [
+    "Civilization 7"
+   ],
+   "year": 2025,
+   "approx": false,
+   "src": "Q126405953",
+   "sl": 20
+  },
+  {
+   "label": "XCOM: Enemy Unknown",
+   "aliases": [
+    "XCOM"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q26097",
+   "sl": 20
+  },
+  {
+   "label": "Anno 1800",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q52432849",
+   "sl": 20
+  },
+  {
+   "label": "Teamfight Tactics",
+   "aliases": [
+    "TFT"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q67650639",
+   "sl": 20
+  },
+  {
+   "label": "Populous",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q1239244",
+   "sl": 20
+  },
+  {
+   "label": "Dune 2000",
+   "aliases": [
+    "Dune2000"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q1153468",
+   "sl": 20
+  },
+  {
+   "label": "The Settlers II",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q1995487",
+   "sl": 20
+  },
+  {
+   "label": "Knights of Honor",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q258530",
+   "sl": 20
+  },
+  {
+   "label": "Age of Empires II: Definitive Edition",
+   "aliases": [
+    "AoE2DE"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q63463133",
+   "sl": 20
+  },
+  {
+   "label": "Black & White",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q880022",
+   "sl": 20
+  },
+  {
+   "label": "Star Wars: Empire at War",
+   "aliases": [
+    "Empire at War"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q55315",
+   "sl": 20
+  },
+  {
+   "label": "Worms Armageddon",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q953922",
+   "sl": 20
+  },
+  {
+   "label": "Worms World Party",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q680816",
+   "sl": 20
+  },
+  {
+   "label": "Total War: Warhammer",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20712541",
+   "sl": 19
+  },
+  {
+   "label": "Pikmin 2",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1196801",
+   "sl": 19
+  },
+  {
+   "label": "Stronghold 2",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q1414295",
+   "sl": 19
+  },
+  {
+   "label": "Company of Heroes 2",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q2096469",
+   "sl": 19
+  },
+  {
+   "label": "Anno 2205",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q20144161",
+   "sl": 18
+  },
+  {
+   "label": "Imperator: Rome",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q53776357",
+   "sl": 18
+  },
+  {
+   "label": "Commandos 2",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q2387",
+   "sl": 17
+  },
+  {
+   "label": "Manor Lords",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q97338068",
+   "sl": 17
+  },
+  {
+   "label": "Homeworld",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1116724",
+   "sl": 17
+  },
+  {
+   "label": "Cult of the Lamb",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q108273566",
+   "sl": 17
+  },
+  {
+   "label": "Impossible Creatures",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1315886",
+   "sl": 17
+  },
+  {
+   "label": "Stronghold Legends",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1572500",
+   "sl": 17
+  },
+  {
+   "label": "Cossacks 3",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20538667",
+   "sl": 17
+  },
+  {
+   "label": "Anno 1602",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q567250",
+   "sl": 17
+  },
+  {
+   "label": "Rise of Nations: Rise of Legends",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q967634",
+   "sl": 17
+  },
+  {
+   "label": "Worms 4: Mayhem",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2336957",
+   "sl": 17
+  },
+  {
+   "label": "Worms 3D",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q949730",
+   "sl": 17
+  },
+  {
+   "label": "The Lord of the Rings: The Battle for Middle-earth II: The Rise of the Witch-king",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q1754787",
+   "sl": 17
+  },
+  {
+   "label": "Commandos: Behind Enemy Lines",
+   "aliases": [
+    "Commandos"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q2278202",
+   "sl": 16
+  },
+  {
+   "label": "Supreme Commander 2",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q1138297",
+   "sl": 16
+  },
+  {
+   "label": "Star Wars: Galactic Battlegrounds",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q1194920",
+   "sl": 16
+  },
+  {
+   "label": "Black & White 2",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q2290882",
+   "sl": 16
+  },
+  {
+   "label": "Oxygen Not Included",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q28232693",
+   "sl": 16
+  },
+  {
+   "label": "Total War: Warhammer II",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q29061507",
+   "sl": 16
+  },
+  {
+   "label": "Stronghold Crusader 2",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q7624668",
+   "sl": 16
+  },
+  {
+   "label": "Emperor: Battle for Dune",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q989472",
+   "sl": 16
+  },
+  {
+   "label": "Humankind",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q74705108",
+   "sl": 16
+  },
+  {
+   "label": "Europa Universalis V",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "Q134397776",
+   "sl": 15
+  },
+  {
+   "label": "Dungeon Keeper 2",
+   "aliases": [
+    "Dungeon Keeper II"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q1077080",
+   "sl": 15
+  },
+  {
+   "label": "Pikmin 4",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q113956704",
+   "sl": 15
+  },
+  {
+   "label": "Homeworld 2",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q1331028",
+   "sl": 15
+  },
+  {
+   "label": "Stronghold 3",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q1729998",
+   "sl": 15
+  },
+  {
+   "label": "Praetorians",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q2052448",
+   "sl": 15
+  },
+  {
+   "label": "The Settlers: Heritage of Kings",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q2247335",
+   "sl": 15
+  },
+  {
+   "label": "Tzar: The Burden of the Crown",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q2452582",
+   "sl": 15
+  },
+  {
+   "label": "American Conquest",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q428715",
+   "sl": 15
+  },
+  {
+   "label": "Anno 1701",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q567252",
+   "sl": 15
+  },
+  {
+   "label": "Men of War",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q766313",
+   "sl": 15
+  },
+  {
+   "label": "Europa Universalis: Rome",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q766612",
+   "sl": 15
+  },
+  {
+   "label": "Bloons TD 6",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q65555252",
+   "sl": 11
+  },
+  {
+   "label": "Kingdom Rush",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q6412516",
+   "sl": 11
+  },
+  {
+   "label": "Supremacy 1914",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q1270247",
+   "sl": 10
+  },
+  {
+   "label": "Lords Mobile",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q34724503",
+   "sl": 8
+  },
+  {
+   "label": "Rise of Kingdoms",
+   "aliases": [],
+   "year": 2018,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "State of Survival",
+   "aliases": [],
+   "year": 2019,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Game of War",
+   "aliases": [],
+   "year": 2013,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  }
+ ]
+}

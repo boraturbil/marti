@@ -1,0 +1,698 @@
+{
+ "pool": "biyografi_filmi",
+ "mode": "a",
+ "yearKind": "vizyon",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Schindler'in Listesi",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q483941",
+   "sl": 102
+  },
+  {
+   "label": "Braveheart",
+   "aliases": [
+    "Cesur Yürek"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q162729",
+   "sl": 92
+  },
+  {
+   "label": "Akıl Oyunları",
+   "aliases": [
+    "A Beautiful Mind"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q164103",
+   "sl": 87
+  },
+  {
+   "label": "Zoraki Kral",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q160060",
+   "sl": 79
+  },
+  {
+   "label": "Piyanist",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q150804",
+   "sl": 78
+  },
+  {
+   "label": "Arabistanlı Lawrence",
+   "aliases": [],
+   "year": 1962,
+   "approx": false,
+   "src": "Q228186",
+   "sl": 78
+  },
+  {
+   "label": "12 Yıllık Esaret",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q3023357",
+   "sl": 78
+  },
+  {
+   "label": "Sıkıysa Yakala",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q208108",
+   "sl": 76
+  },
+  {
+   "label": "Para Avcısı",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q1392744",
+   "sl": 75
+  },
+  {
+   "label": "Sosyal Ağ",
+   "aliases": [
+    "The Social Network"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q185888",
+   "sl": 74
+  },
+  {
+   "label": "Oppenheimer",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q108839994",
+   "sl": 73
+  },
+  {
+   "label": "Spartaküs",
+   "aliases": [],
+   "year": 1960,
+   "approx": false,
+   "src": "Q108297",
+   "sl": 67
+  },
+  {
+   "label": "Son İmparator",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q212775",
+   "sl": 66
+  },
+  {
+   "label": "Enigma",
+   "aliases": [
+    "The Imitation Game"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q14918344",
+   "sl": 65
+  },
+  {
+   "label": "Her Şeyin Teorisi",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15079318",
+   "sl": 65
+  },
+  {
+   "label": "Amadeus",
+   "aliases": [],
+   "year": 1984,
+   "approx": false,
+   "src": "Q190956",
+   "sl": 64
+  },
+  {
+   "label": "Bohemian Rhapsody",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q27894574",
+   "sl": 63
+  },
+  {
+   "label": "Çöküş",
+   "aliases": [
+    "Der Untergang"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q152857",
+   "sl": 63
+  },
+  {
+   "label": "Gandhi",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q202211",
+   "sl": 62
+  },
+  {
+   "label": "Tutku: Hz. İsa'nın Çilesi",
+   "aliases": [
+    "The Passion of the Christ"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q51668",
+   "sl": 60
+  },
+  {
+   "label": "Kızgın Boğa",
+   "aliases": [
+    "Raging Bull"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q220780",
+   "sl": 60
+  },
+  {
+   "label": "Özgürlük Yolu",
+   "aliases": [
+    "Into the Wild"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q269912",
+   "sl": 60
+  },
+  {
+   "label": "Umudunu Kaybetme",
+   "aliases": [
+    "The Pursuit of Happyness"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q220515",
+   "sl": 59
+  },
+  {
+   "label": "Büyük İskender",
+   "aliases": [
+    "Alexander"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q162277",
+   "sl": 59
+  },
+  {
+   "label": "Lincoln",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q32433",
+   "sl": 58
+  },
+  {
+   "label": "127 Saat",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q174371",
+   "sl": 58
+  },
+  {
+   "label": "Fil Adam",
+   "aliases": [],
+   "year": 1980,
+   "approx": false,
+   "src": "Q272860",
+   "sl": 57
+  },
+  {
+   "label": "Keskin Nişancı",
+   "aliases": [
+    "American Sniper"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q16970789",
+   "sl": 57
+  },
+  {
+   "label": "Kaldırım Serçesi",
+   "aliases": [
+    "La Vie en Rose",
+    "Edith Piaf"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q236217",
+   "sl": 50
+  },
+  {
+   "label": "Frida",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q35738",
+   "sl": 48
+  },
+  {
+   "label": "Zafere Hücum",
+   "aliases": [
+    "Rush"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q1768437",
+   "sl": 48
+  },
+  {
+   "label": "Asfaltın Kralları",
+   "aliases": [
+    "Ford v Ferrari",
+    "Le Mans 66"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q55081822",
+   "sl": 48
+  },
+  {
+   "label": "Gizli Sayılar",
+   "aliases": [
+    "Hidden Figures"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q23755544",
+   "sl": 48
+  },
+  {
+   "label": "Ed Wood",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q639481",
+   "sl": 48
+  },
+  {
+   "label": "Walk the Line",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q154077",
+   "sl": 48
+  },
+  {
+   "label": "Kleopatra",
+   "aliases": [],
+   "year": 1963,
+   "approx": false,
+   "src": "Q4430",
+   "sl": 47
+  },
+  {
+   "label": "Sully",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q21062112",
+   "sl": 47
+  },
+  {
+   "label": "Steve Jobs",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q18754959",
+   "sl": 46
+  },
+  {
+   "label": "Elvis",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q84362533",
+   "sl": 46
+  },
+  {
+   "label": "Kraliçe",
+   "aliases": [
+    "The Queen"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q223367",
+   "sl": 46
+  },
+  {
+   "label": "Michael",
+   "aliases": [],
+   "year": 2026,
+   "approx": false,
+   "src": "Q116677364",
+   "sl": 46
+  },
+  {
+   "label": "Evita",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q245271",
+   "sl": 45
+  },
+  {
+   "label": "Motosiklet Günlüğü",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q309246",
+   "sl": 45
+  },
+  {
+   "label": "Capote",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q463615",
+   "sl": 44
+  },
+  {
+   "label": "Ray",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q797242",
+   "sl": 44
+  },
+  {
+   "label": "Ali",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q913545",
+   "sl": 40
+  },
+  {
+   "label": "Jobs",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q392825",
+   "sl": 40
+  },
+  {
+   "label": "Rocketman",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q55934795",
+   "sl": 39
+  },
+  {
+   "label": "Kurt Kapanı",
+   "aliases": [
+    "Foxcatcher"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q5477105",
+   "sl": 39
+  },
+  {
+   "label": "Diren: Gandhi",
+   "aliases": [
+    "Selma"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q17183770",
+   "sl": 39
+  },
+  {
+   "label": "House of Gucci",
+   "aliases": [
+    "Gucci Ailesi"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q105549749",
+   "sl": 39
+  },
+  {
+   "label": "Jackie",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q22350767",
+   "sl": 38
+  },
+  {
+   "label": "Çağrı",
+   "aliases": [
+    "The Message"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q588464",
+   "sl": 38
+  },
+  {
+   "label": "Malcolm X",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q923925",
+   "sl": 37
+  },
+  {
+   "label": "A Complete Unknown",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q118175825",
+   "sl": 37
+  },
+  {
+   "label": "The Doors",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q937087",
+   "sl": 35
+  },
+  {
+   "label": "Blonde",
+   "aliases": [
+    "Sarışın"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q66823622",
+   "sl": 35
+  },
+  {
+   "label": "King Richard",
+   "aliases": [
+    "Kral Richard"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q84203429",
+   "sl": 35
+  },
+  {
+   "label": "Blow",
+   "aliases": [
+    "Beyaz Şeytan"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q631515",
+   "sl": 34
+  },
+  {
+   "label": "Maestro",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q111907282",
+   "sl": 33
+  },
+  {
+   "label": "Spencer",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q105100020",
+   "sl": 31
+  },
+  {
+   "label": "Diana",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q1825585",
+   "sl": 30
+  },
+  {
+   "label": "Priscilla",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "Q115115152",
+   "sl": 30
+  },
+  {
+   "label": "Goodbye Bafana",
+   "aliases": [
+    "Mandela: Özgürlüğe Giden Uzun Yol",
+    "Mandela"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q12126034",
+   "sl": 28
+  },
+  {
+   "label": "Ayla",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q31193403",
+   "sl": 25
+  },
+  {
+   "label": "Maria",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q122203155",
+   "sl": 25
+  },
+  {
+   "label": "Che",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q28039175",
+   "sl": 23
+  },
+  {
+   "label": "Kelebeğin Rüyası",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q12208610",
+   "sl": 16
+  },
+  {
+   "label": "Hür Adam",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q4808154",
+   "sl": 8
+  },
+  {
+   "label": "Bergen",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q111190224",
+   "sl": 7
+  },
+  {
+   "label": "Atatürk 1881-1919",
+   "aliases": [
+    "Atatürk"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q111598306",
+   "sl": 7
+  },
+  {
+   "label": "Veda",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q4117773",
+   "sl": 6
+  },
+  {
+   "label": "Cep Herkülü: Naim Süleymanoğlu",
+   "aliases": [
+    "Cep Herkülü",
+    "Naim"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q78990311",
+   "sl": 6
+  },
+  {
+   "label": "Mustafa",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q6943203",
+   "sl": 6
+  },
+  {
+   "label": "Müslüm",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q57523772",
+   "sl": 3
+  },
+  {
+   "label": "Dilberay",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q117469197",
+   "sl": 3
+  },
+  {
+   "label": "Mahmut ile Meryem",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q21526536",
+   "sl": 3
+  },
+  {
+   "label": "Napolyon",
+   "aliases": [],
+   "year": 2023,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Ömer Muhtar: Çöl Aslanı",
+   "aliases": [
+    "Ömer Muhtar"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "tr:Ömer Muhtar",
+   "sl": 3
+  }
+ ]
+}

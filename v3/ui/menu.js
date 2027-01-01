@@ -172,6 +172,7 @@
         h('div', { class: 'brand' }, [brandGlyph(), h('span', { text: 'Pusulla' })]),
         h('nav', { class: 'nav' }, [
           h('button', { class: 'lnk', type: 'button', text: 'Nasıl oynanır', onclick: function () { if (ui.parts.overlay) ui.parts.overlay.open('help'); } }),
+          ui.parts.leader ? h('button', { class: 'lnk', type: 'button', text: 'Sıralama', onclick: function () { ui.parts.overlay.open('leader'); } }) : null,
           h('button', { class: 'lnk', type: 'button', text: 'İstatistik', onclick: function () { U.act('showStats'); } }),
           h('button', { class: 'lnk', type: 'button', text: 'Hakkında', onclick: function () { if (ui.parts.overlay) ui.parts.overlay.open('about'); } }),
           els.snd = h('button', { class: 'lnk lnk-snd', type: 'button', 'data-snd': '1', text: 'Ses', title: 'Sesi aç/kapat (M)', onclick: function () {

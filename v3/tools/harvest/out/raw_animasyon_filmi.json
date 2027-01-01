@@ -1,0 +1,702 @@
+{
+ "pool": "animasyon_filmi",
+ "mode": "a",
+ "yearKind": "vizyon",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Madagaskar",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q174555",
+   "sl": 169
+  },
+  {
+   "label": "Kötü Kedi Şerafettin",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q11252497",
+   "sl": 121
+  },
+  {
+   "label": "Oyuncak Hikâyesi",
+   "aliases": [
+    "Toy Story"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "Q171048",
+   "sl": 116
+  },
+  {
+   "label": "Aslan Kral",
+   "aliases": [
+    "Lion King"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q36479",
+   "sl": 114
+  },
+  {
+   "label": "Şrek",
+   "aliases": [
+    "Shrek"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q483815",
+   "sl": 113
+  },
+  {
+   "label": "Pamuk Prenses ve Yedi Cüceler",
+   "aliases": [
+    "Pamuk Prenses"
+   ],
+   "year": 1937,
+   "approx": false,
+   "src": "Q134430",
+   "sl": 113
+  },
+  {
+   "label": "Ruhların Kaçışı",
+   "aliases": [
+    "Spirited Away"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q155653",
+   "sl": 110
+  },
+  {
+   "label": "Küçük Deniz Kızı",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q190135",
+   "sl": 110
+  },
+  {
+   "label": "Bambi",
+   "aliases": [],
+   "year": 1942,
+   "approx": false,
+   "src": "Q43051",
+   "sl": 106
+  },
+  {
+   "label": "Dumbo",
+   "aliases": [],
+   "year": 1941,
+   "approx": false,
+   "src": "Q40895",
+   "sl": 103
+  },
+  {
+   "label": "Karlar Ülkesi",
+   "aliases": [
+    "Frozen"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q246283",
+   "sl": 101
+  },
+  {
+   "label": "VOL-İ",
+   "aliases": [
+    "Wall-E"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q104905",
+   "sl": 97
+  },
+  {
+   "label": "Külkedisi",
+   "aliases": [],
+   "year": 1950,
+   "approx": false,
+   "src": "Q191753",
+   "sl": 96
+  },
+  {
+   "label": "Alaaddin",
+   "aliases": [
+    "Alaattin"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q215518",
+   "sl": 95
+  },
+  {
+   "label": "Pinokyo",
+   "aliases": [],
+   "year": 1940,
+   "approx": false,
+   "src": "Q4341553",
+   "sl": 93
+  },
+  {
+   "label": "Encanto: Sihirli Dünya",
+   "aliases": [
+    "Encanto"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q103372692",
+   "sl": 93
+  },
+  {
+   "label": "Kayıp Balık Nemo",
+   "aliases": [
+    "Nemo"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q132863",
+   "sl": 92
+  },
+  {
+   "label": "Ratatuy",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q170035",
+   "sl": 90
+  },
+  {
+   "label": "Güzel ve Çirkin",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q179673",
+   "sl": 90
+  },
+  {
+   "label": "101 Dalmaçyalı",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "Q165512",
+   "sl": 89
+  },
+  {
+   "label": "Zootropolis: Hayvanlar Şehri",
+   "aliases": [
+    "Zootopia",
+    "Zootropolis"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q15270647",
+   "sl": 89
+  },
+  {
+   "label": "Sevimli Canavarlar",
+   "aliases": [
+    "Monsters Inc"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q187726",
+   "sl": 88
+  },
+  {
+   "label": "Ters Yüz",
+   "aliases": [
+    "Inside Out"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q6144664",
+   "sl": 86
+  },
+  {
+   "label": "Moana",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18647981",
+   "sl": 86
+  },
+  {
+   "label": "Yukarı Bak",
+   "aliases": [
+    "Up"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q174811",
+   "sl": 85
+  },
+  {
+   "label": "Uyuyan Güzel",
+   "aliases": [],
+   "year": 1959,
+   "approx": false,
+   "src": "Q215617",
+   "sl": 85
+  },
+  {
+   "label": "İnanılmaz Aile",
+   "aliases": [
+    "The Incredibles"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q213326",
+   "sl": 84
+  },
+  {
+   "label": "Karmakarışık",
+   "aliases": [
+    "Rapunzel",
+    "Tangled"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q188439",
+   "sl": 83
+  },
+  {
+   "label": "Arabalar",
+   "aliases": [
+    "Cars"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q182153",
+   "sl": 82
+  },
+  {
+   "label": "Mulan",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q537407",
+   "sl": 79
+  },
+  {
+   "label": "Altı Süper Kahraman",
+   "aliases": [
+    "Big Hero 6"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q13091172",
+   "sl": 75
+  },
+  {
+   "label": "Coco",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q5815826",
+   "sl": 74
+  },
+  {
+   "label": "Herkül",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q271189",
+   "sl": 74
+  },
+  {
+   "label": "Çılgın Hırsız",
+   "aliases": [
+    "Despicable Me"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q4447",
+   "sl": 73
+  },
+  {
+   "label": "Prenses Mononoke",
+   "aliases": [],
+   "year": 1997,
+   "approx": false,
+   "src": "Q186572",
+   "sl": 73
+  },
+  {
+   "label": "Karlar Ülkesi 2",
+   "aliases": [
+    "Frozen 2"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q24733929",
+   "sl": 72
+  },
+  {
+   "label": "Robotlar",
+   "aliases": [
+    "Robots"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q756238",
+   "sl": 72
+  },
+  {
+   "label": "Komşum Totoro",
+   "aliases": [
+    "Totoro"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q39571",
+   "sl": 71
+  },
+  {
+   "label": "Tarzan",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q208696",
+   "sl": 71
+  },
+  {
+   "label": "Rio",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q223359",
+   "sl": 71
+  },
+  {
+   "label": "Minyonlar",
+   "aliases": [
+    "Minions"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q13619743",
+   "sl": 70
+  },
+  {
+   "label": "Yürüyen Şato",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q29011",
+   "sl": 70
+  },
+  {
+   "label": "Pocahontas",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "Q218894",
+   "sl": 69
+  },
+  {
+   "label": "Oyunbozan Ralph",
+   "aliases": [
+    "Wreck-It Ralph"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q28891",
+   "sl": 68
+  },
+  {
+   "label": "Örümcek-Adam: Örümcek Evreninde",
+   "aliases": [
+    "Örümcek Evreni"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q29588607",
+   "sl": 68
+  },
+  {
+   "label": "Ejderhanı Nasıl Eğitirsin",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q373096",
+   "sl": 64
+  },
+  {
+   "label": "Karınca Z",
+   "aliases": [
+    "Antz"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q610502",
+   "sl": 64
+  },
+  {
+   "label": "Ölü Gelin",
+   "aliases": [
+    "Corpse Bride"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q164417",
+   "sl": 59
+  },
+  {
+   "label": "Koralin ve Gizli Dünya",
+   "aliases": [
+    "Coraline"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q632668",
+   "sl": 58
+  },
+  {
+   "label": "Otel Transilvanya",
+   "aliases": [
+    "Hotel Transylvania"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q249967",
+   "sl": 58
+  },
+  {
+   "label": "Soul",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q64744044",
+   "sl": 58
+  },
+  {
+   "label": "Şarkını Söyle",
+   "aliases": [
+    "Sing"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20762698",
+   "sl": 57
+  },
+  {
+   "label": "Süper Mario Kardeşler Filmi",
+   "aliases": [
+    "Süper Mario"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q108671102",
+   "sl": 57
+  },
+  {
+   "label": "Şirinler",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q454398",
+   "sl": 57
+  },
+  {
+   "label": "Patron Bebek",
+   "aliases": [
+    "Boss Baby"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q18619153",
+   "sl": 56
+  },
+  {
+   "label": "Evcil Hayvanların Gizli Yaşamı",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18844656",
+   "sl": 56
+  },
+  {
+   "label": "Happy Feet",
+   "aliases": [
+    "Neşeli Ayaklar"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q126800",
+   "sl": 56
+  },
+  {
+   "label": "Küçük Kahraman",
+   "aliases": [
+    "Ponyo"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q236728",
+   "sl": 56
+  },
+  {
+   "label": "Çizmeli Kedi",
+   "aliases": [
+    "Puss in Boots"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "Q324262",
+   "sl": 56
+  },
+  {
+   "label": "Angry Birds Filmi",
+   "aliases": [
+    "Angry Birds"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18703062",
+   "sl": 56
+  },
+  {
+   "label": "Wallace ve Gromit",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q318428",
+   "sl": 55
+  },
+  {
+   "label": "Yağmur Köfte",
+   "aliases": [
+    "Köfte Yağmuru"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "Q637169",
+   "sl": 53
+  },
+  {
+   "label": "Ters Yüz 2",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q113877606",
+   "sl": 52
+  },
+  {
+   "label": "Megazeka",
+   "aliases": [
+    "Megamind"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q81205",
+   "sl": 51
+  },
+  {
+   "label": "Lego Filmi",
+   "aliases": [
+    "The Lego Movie"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q2608065",
+   "sl": 51
+  },
+  {
+   "label": "Luca",
+   "aliases": [
+    "Luka"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "Q97925311",
+   "sl": 51
+  },
+  {
+   "label": "Köpek Balığı Hikâyesi",
+   "aliases": [
+    "Shark Tale"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q120367",
+   "sl": 48
+  },
+  {
+   "label": "Akira",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "Q1905968",
+   "sl": 42
+  },
+  {
+   "label": "Hoplayanlar",
+   "aliases": [],
+   "year": 2026,
+   "approx": false,
+   "src": "Q128798957",
+   "sl": 37
+  },
+  {
+   "label": "Kung Fu Panda",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q4596628",
+   "sl": 15
+  },
+  {
+   "label": "Buz Devri",
+   "aliases": [
+    "Ice Age"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q4116496",
+   "sl": 12
+  },
+  {
+   "label": "Tavuklar Firarda",
+   "aliases": [
+    "Chicken Run"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q2963395",
+   "sl": 10
+  },
+  {
+   "label": "Rafadan Tayfa: Dehliz Macerası",
+   "aliases": [
+    "Rafadan Tayfa"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q61077072",
+   "sl": 3
+  },
+  {
+   "label": "Rafadan Tayfa: Göbeklitepe",
+   "aliases": [
+    "Rafadan Tayfa Göbeklitepe"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q83639071",
+   "sl": 3
+  },
+  {
+   "label": "Kral Şakir: Oyun Zamanı",
+   "aliases": [
+    "Kral Şakir"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q52241047",
+   "sl": 3
+  }
+ ]
+}

@@ -240,6 +240,7 @@
       ]),
       grid
     ]);
+    if (ui.parts.leader) box.appendChild(ui.parts.leader.dayLine());
     // yeni güne geri sayım: sorular her gece 00:00'da yenilenir
     var CD = ui.parts.countdown;
     if (CD) box.appendChild(h('div', { class: 'ds-next' }, [
@@ -331,7 +332,7 @@
       els.center = h('main', { class: 'center' }, [els.sumBody]);
       U.append(sec, [header('ÖZET'), els.center, foot([['↵', 'seçili düğme'], ['Esc', 'menü']])]);
     },
-    onShow: function () { focusFirst(els.sumBody); },
+    onShow: function () { focusFirst(els.sumBody.querySelector('.acts') || els.sumBody); },
     onHide: function () { endIntro(); },
     onKey: function (e) {
       // açılış kartı sürerken tuş yalnız kartı atlar

@@ -1,0 +1,658 @@
+{
+ "pool": "komedi_dizisi",
+ "mode": "a",
+ "yearKind": "ilk-yayin",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "The Big Bang Theory",
+   "aliases": [
+    "Big Bang Theory"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q8539",
+   "sl": 113
+  },
+  {
+   "label": "Friends",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "Q79784",
+   "sl": 110
+  },
+  {
+   "label": "How I Met Your Mother",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q147235",
+   "sl": 89
+  },
+  {
+   "label": "The Office",
+   "aliases": [],
+   "year": 2005,
+   "approx": false,
+   "src": "Q23831",
+   "sl": 84
+  },
+  {
+   "label": "Mr. Bean",
+   "aliases": [],
+   "year": 1990,
+   "approx": false,
+   "src": "Q484020",
+   "sl": 83
+  },
+  {
+   "label": "Hannah Montana",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q126631",
+   "sl": 69
+  },
+  {
+   "label": "Sex and the City",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q35791",
+   "sl": 67
+  },
+  {
+   "label": "Two and a Half Men",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q189267",
+   "sl": 65
+  },
+  {
+   "label": "Modern Family",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q16756",
+   "sl": 63
+  },
+  {
+   "label": "iCarly",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q3013",
+   "sl": 63
+  },
+  {
+   "label": "Seinfeld",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q23733",
+   "sl": 57
+  },
+  {
+   "label": "Brooklyn Nine-Nine",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q13417244",
+   "sl": 57
+  },
+  {
+   "label": "Scrubs",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q485668",
+   "sl": 56
+  },
+  {
+   "label": "That '70s Show",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q208072",
+   "sl": 53
+  },
+  {
+   "label": "ALF",
+   "aliases": [
+    "Alf"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q264221",
+   "sl": 52
+  },
+  {
+   "label": "Young Sheldon",
+   "aliases": [],
+   "year": 2017,
+   "approx": false,
+   "src": "Q30014613",
+   "sl": 49
+  },
+  {
+   "label": "Evli ve Çocuklu",
+   "aliases": [
+    "Married with Children"
+   ],
+   "year": 1987,
+   "approx": false,
+   "src": "Q208647",
+   "sl": 48
+  },
+  {
+   "label": "Malcolm in the Middle",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q242596",
+   "sl": 48
+  },
+  {
+   "label": "Will & Grace",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q212135",
+   "sl": 48
+  },
+  {
+   "label": "Frasier",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "Q209282",
+   "sl": 46
+  },
+  {
+   "label": "New Girl",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q844059",
+   "sl": 44
+  },
+  {
+   "label": "2 Broke Girls",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q32488",
+   "sl": 43
+  },
+  {
+   "label": "Everybody Loves Raymond",
+   "aliases": [],
+   "year": 1996,
+   "approx": false,
+   "src": "Q208568",
+   "sl": 42
+  },
+  {
+   "label": "Cheers",
+   "aliases": [],
+   "year": 1982,
+   "approx": false,
+   "src": "Q732063",
+   "sl": 42
+  },
+  {
+   "label": "30 Rock",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q189350",
+   "sl": 41
+  },
+  {
+   "label": "Community",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q728553",
+   "sl": 41
+  },
+  {
+   "label": "Emily in Paris",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q64584978",
+   "sl": 41
+  },
+  {
+   "label": "Parks and Recreation",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q218035",
+   "sl": 40
+  },
+  {
+   "label": "Fawlty Towers",
+   "aliases": [],
+   "year": 1975,
+   "approx": false,
+   "src": "Q212731",
+   "sl": 40
+  },
+  {
+   "label": "Cosby Ailesi",
+   "aliases": [
+    "The Cosby Show"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "Q463999",
+   "sl": 38
+  },
+  {
+   "label": "The IT Crowd",
+   "aliases": [
+    "IT Crowd"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q239672",
+   "sl": 38
+  },
+  {
+   "label": "M*A*S*H",
+   "aliases": [
+    "MASH"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "Q494244",
+   "sl": 38
+  },
+  {
+   "label": "Dadı (ABD)",
+   "aliases": [
+    "The Nanny"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q464865",
+   "sl": 37
+  },
+  {
+   "label": "Curb Your Enthusiasm",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "Q23722",
+   "sl": 37
+  },
+  {
+   "label": "Full House",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "Q465472",
+   "sl": 37
+  },
+  {
+   "label": "The Fresh Prince of Bel-Air",
+   "aliases": [
+    "Bel-Air Prensi"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "Q309063",
+   "sl": 36
+  },
+  {
+   "label": "Fleabag",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q16868648",
+   "sl": 36
+  },
+  {
+   "label": "I Love Lucy",
+   "aliases": [],
+   "year": 1951,
+   "approx": false,
+   "src": "Q181943",
+   "sl": 36
+  },
+  {
+   "label": "Ted Lasso",
+   "aliases": [],
+   "year": 2020,
+   "approx": false,
+   "src": "Q96407897",
+   "sl": 34
+  },
+  {
+   "label": "Silicon Valley",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15956708",
+   "sl": 34
+  },
+  {
+   "label": "Arrested Development",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "Q11598",
+   "sl": 33
+  },
+  {
+   "label": "Tatlı Cadı",
+   "aliases": [
+    "Bewitched"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q1044635",
+   "sl": 32
+  },
+  {
+   "label": "What We Do in the Shadows",
+   "aliases": [],
+   "year": 2019,
+   "approx": false,
+   "src": "Q55637582",
+   "sl": 19
+  },
+  {
+   "label": "Avrupa Yakası",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q782999",
+   "sl": 10
+  },
+  {
+   "label": "Leyla ile Mecnun",
+   "aliases": [],
+   "year": 2011,
+   "approx": false,
+   "src": "Q3237434",
+   "sl": 8
+  },
+  {
+   "label": "Yahşi Cazibe",
+   "aliases": [],
+   "year": 2010,
+   "approx": false,
+   "src": "Q3067724",
+   "sl": 6
+  },
+  {
+   "label": "Yalan Dünya",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q1338756",
+   "sl": 5
+  },
+  {
+   "label": "Kardeş Payı",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15912478",
+   "sl": 5
+  },
+  {
+   "label": "Akasya Durağı",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q4700357",
+   "sl": 5
+  },
+  {
+   "label": "Geniş Aile",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q522873",
+   "sl": 4
+  },
+  {
+   "label": "Çocuklar Duymasın",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "tr:Çocuklar Duymasın",
+   "sl": 3
+  },
+  {
+   "label": "Gibi",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "tr:Gibi",
+   "sl": 3
+  },
+  {
+   "label": "Bizimkiler",
+   "aliases": [],
+   "year": 1989,
+   "approx": false,
+   "src": "Q6102834",
+   "sl": 3
+  },
+  {
+   "label": "Perihan Abla",
+   "aliases": [],
+   "year": 1986,
+   "approx": false,
+   "src": "tr:Perihan Abla",
+   "sl": 3
+  },
+  {
+   "label": "Mahallenin Muhtarları",
+   "aliases": [],
+   "year": 1992,
+   "approx": false,
+   "src": "Q6103813",
+   "sl": 3
+  },
+  {
+   "label": "Tatlı Hayat",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "Q6093404",
+   "sl": 3
+  },
+  {
+   "label": "Dadı",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "tr:Dadı (dizi)",
+   "sl": 3
+  },
+  {
+   "label": "Seksenler",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q6101572",
+   "sl": 3
+  },
+  {
+   "label": "İşler Güçler",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q12813032",
+   "sl": 3
+  },
+  {
+   "label": "Ulan İstanbul",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18814852",
+   "sl": 3
+  },
+  {
+   "label": "Cennet Mahallesi",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "tr:Cennet Mahallesi",
+   "sl": 3
+  },
+  {
+   "label": "En Son Babalar Duyar",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "tr:En Son Babalar Duyar",
+   "sl": 3
+  },
+  {
+   "label": "Sihirli Annem",
+   "aliases": [],
+   "year": 2003,
+   "approx": false,
+   "src": "tr:Sihirli Annem",
+   "sl": 3
+  },
+  {
+   "label": "Jet Sosyete",
+   "aliases": [],
+   "year": 2018,
+   "approx": false,
+   "src": "Q47393400",
+   "sl": 3
+  },
+  {
+   "label": "Ayrılsak da Beraberiz",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "tr:Ayrılsak da Beraberiz (dizi)",
+   "sl": 3
+  },
+  {
+   "label": "Ruhsar",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Kaygısızlar",
+   "aliases": [],
+   "year": 1994,
+   "approx": false,
+   "src": "tr:Kaygısızlar (dizi)",
+   "sl": 3
+  },
+  {
+   "label": "Olacak O Kadar",
+   "aliases": [],
+   "year": 1988,
+   "approx": false,
+   "src": "tr:Olacak O Kadar",
+   "sl": 3
+  },
+  {
+   "label": "Yedi Numara",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "tr:Yedi Numara",
+   "sl": 3
+  },
+  {
+   "label": "Türk Malı",
+   "aliases": [],
+   "year": 2010,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Beş Kardeş",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "tr:Beş Kardeş",
+   "sl": 3
+  },
+  {
+   "label": "Bez Bebek",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "tr:Bez Bebek (dizi)",
+   "sl": 3
+  },
+  {
+   "label": "Selena",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q4413542",
+   "sl": 3
+  },
+  {
+   "label": "Prens",
+   "aliases": [],
+   "year": 2023,
+   "approx": false,
+   "src": "tr:Prens (dizi)",
+   "sl": 3
+  },
+  {
+   "label": "Ayak İşleri",
+   "aliases": [],
+   "year": 2021,
+   "approx": false,
+   "src": "Q114391590",
+   "sl": 3
+  },
+  {
+   "label": "Kaynanalar",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q6084249",
+   "sl": 3
+  },
+  {
+   "label": "Süper Baba",
+   "aliases": [],
+   "year": 1993,
+   "approx": false,
+   "src": "tr:Süper Baba (dizi)",
+   "sl": 3
+  },
+  {
+   "label": "Bir Demet Tiyatro",
+   "aliases": [],
+   "year": 1995,
+   "approx": false,
+   "src": "tr:Bir Demet Tiyatro",
+   "sl": 3
+  },
+  {
+   "label": "Harem",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "tr:Harem (dizi)",
+   "sl": 3
+  }
+ ]
+}

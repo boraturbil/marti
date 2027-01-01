@@ -1,0 +1,667 @@
+{
+ "pool": "korku_filmi",
+ "mode": "a",
+ "yearKind": "vizyon",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Kuzuların Sessizliği",
+   "aliases": [],
+   "year": 1991,
+   "approx": false,
+   "src": "Q133654",
+   "sl": 103
+  },
+  {
+   "label": "Yaratık",
+   "aliases": [
+    "Alien"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "Q103569",
+   "sl": 83
+  },
+  {
+   "label": "Sapık",
+   "aliases": [
+    "Psycho"
+   ],
+   "year": 1960,
+   "approx": false,
+   "src": "Q163038",
+   "sl": 78
+  },
+  {
+   "label": "Cinnet",
+   "aliases": [
+    "The Shining",
+    "Shining"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q186341",
+   "sl": 75
+  },
+  {
+   "label": "Denizin Dişleri",
+   "aliases": [
+    "Jaws"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q189505",
+   "sl": 72
+  },
+  {
+   "label": "Mumya",
+   "aliases": [
+    "The Mummy"
+   ],
+   "year": 1932,
+   "approx": false,
+   "src": "Q202508",
+   "sl": 71
+  },
+  {
+   "label": "Altıncı His",
+   "aliases": [
+    "Sixth Sense"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "Q183063",
+   "sl": 68
+  },
+  {
+   "label": "Testere",
+   "aliases": [
+    "Saw"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q486239",
+   "sl": 67
+  },
+  {
+   "label": "Şeytan",
+   "aliases": [
+    "The Exorcist",
+    "Exorcist"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "Q274167",
+   "sl": 63
+  },
+  {
+   "label": "Çığlık",
+   "aliases": [
+    "Scream"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "Q27411",
+   "sl": 61
+  },
+  {
+   "label": "Cadılar Bayramı",
+   "aliases": [
+    "Halloween"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "Q221103",
+   "sl": 60
+  },
+  {
+   "label": "Nosferatu (1922)",
+   "aliases": [
+    "Nosferatu"
+   ],
+   "year": 1922,
+   "approx": false,
+   "src": "Q151895",
+   "sl": 60
+  },
+  {
+   "label": "Kuşlar",
+   "aliases": [
+    "The Birds"
+   ],
+   "year": 1963,
+   "approx": false,
+   "src": "Q110043",
+   "sl": 60
+  },
+  {
+   "label": "O",
+   "aliases": [
+    "It"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q25136484",
+   "sl": 59
+  },
+  {
+   "label": "Ölümcül Deney",
+   "aliases": [
+    "Resident Evil"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q153484",
+   "sl": 57
+  },
+  {
+   "label": "Korku Seansı",
+   "aliases": [
+    "The Conjuring",
+    "Conjuring"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "Q5540479",
+   "sl": 56
+  },
+  {
+   "label": "Kapan",
+   "aliases": [
+    "Get Out"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "Q25136235",
+   "sl": 56
+  },
+  {
+   "label": "Son Durak",
+   "aliases": [
+    "Final Destination"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "Q7561043",
+   "sl": 55
+  },
+  {
+   "label": "Yaşayan Ölülerin Gecesi",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q623051",
+   "sl": 54
+  },
+  {
+   "label": "Rosemary'nin Bebeği",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q607179",
+   "sl": 53
+  },
+  {
+   "label": "Zombi Ekspresi",
+   "aliases": [
+    "Train to Busan"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q20948236",
+   "sl": 52
+  },
+  {
+   "label": "Annabelle",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q15733440",
+   "sl": 51
+  },
+  {
+   "label": "Halka",
+   "aliases": [
+    "The Ring",
+    "Ring"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "Q212804",
+   "sl": 51
+  },
+  {
+   "label": "Frankenstein",
+   "aliases": [],
+   "year": 1931,
+   "approx": false,
+   "src": "Q546829",
+   "sl": 50
+  },
+  {
+   "label": "28 Gün Sonra",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q221075",
+   "sl": 50
+  },
+  {
+   "label": "Carrie",
+   "aliases": [
+    "Göz"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q162672",
+   "sl": 50
+  },
+  {
+   "label": "13. Cuma",
+   "aliases": [
+    "Friday the 13th"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "Q1243029",
+   "sl": 49
+  },
+  {
+   "label": "Drakula",
+   "aliases": [
+    "Dracula"
+   ],
+   "year": 1931,
+   "approx": false,
+   "src": "Q279378",
+   "sl": 48
+  },
+  {
+   "label": "Diğerleri",
+   "aliases": [
+    "The Others"
+   ],
+   "year": 2001,
+   "approx": false,
+   "src": "Q332515",
+   "sl": 48
+  },
+  {
+   "label": "Blair Cadısı",
+   "aliases": [],
+   "year": 1999,
+   "approx": false,
+   "src": "Q644554",
+   "sl": 47
+  },
+  {
+   "label": "Kehanet",
+   "aliases": [
+    "The Omen",
+    "Omen"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q244296",
+   "sl": 47
+  },
+  {
+   "label": "Sinek",
+   "aliases": [
+    "The Fly"
+   ],
+   "year": 1986,
+   "approx": false,
+   "src": "Q468700",
+   "sl": 47
+  },
+  {
+   "label": "Sessiz Bir Yer",
+   "aliases": [
+    "A Quiet Place"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q39070473",
+   "sl": 46
+  },
+  {
+   "label": "Ruhlar Bölgesi",
+   "aliases": [
+    "Insidious"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q122713",
+   "sl": 46
+  },
+  {
+   "label": "Dehşetin Yüzü",
+   "aliases": [
+    "The Nun",
+    "Nun"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q29841731",
+   "sl": 45
+  },
+  {
+   "label": "Paranormal Activity",
+   "aliases": [
+    "Paranormal Aktivite"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q381028",
+   "sl": 45
+  },
+  {
+   "label": "Çocuk Oyunu",
+   "aliases": [
+    "Chucky",
+    "Child's Play"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "Q935945",
+   "sl": 42
+  },
+  {
+   "label": "Poltergeist",
+   "aliases": [
+    "Kötü Ruhlar"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q497622",
+   "sl": 42
+  },
+  {
+   "label": "Korku Kapanı",
+   "aliases": [
+    "Wrong Turn"
+   ],
+   "year": 2003,
+   "approx": false,
+   "src": "Q388944",
+   "sl": 41
+  },
+  {
+   "label": "Ritüel",
+   "aliases": [
+    "Midsommar"
+   ],
+   "year": 2019,
+   "approx": false,
+   "src": "Q55907451",
+   "sl": 41
+  },
+  {
+   "label": "Otel",
+   "aliases": [
+    "Hostel"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "Q842720",
+   "sl": 40
+  },
+  {
+   "label": "Nosferatu (2024)",
+   "aliases": [],
+   "year": 2024,
+   "approx": false,
+   "src": "Q116361132",
+   "sl": 40
+  },
+  {
+   "label": "Ayin",
+   "aliases": [
+    "Hereditary"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "Q47524071",
+   "sl": 39
+  },
+  {
+   "label": "Garez",
+   "aliases": [
+    "The Grudge",
+    "Grudge"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q310204",
+   "sl": 38
+  },
+  {
+   "label": "Lanetli",
+   "aliases": [
+    "Sinister"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "Q761519",
+   "sl": 38
+  },
+  {
+   "label": "Hayvan Mezarlığı",
+   "aliases": [
+    "Pet Sematary"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "Q55102449",
+   "sl": 38
+  },
+  {
+   "label": "Cadı",
+   "aliases": [
+    "The Witch"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "Q19057481",
+   "sl": 37
+  },
+  {
+   "label": "Ringu",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "Q531328",
+   "sl": 36
+  },
+  {
+   "label": "M3GAN",
+   "aliases": [],
+   "year": 2022,
+   "approx": false,
+   "src": "Q110661062",
+   "sl": 36
+  },
+  {
+   "label": "Gülümse",
+   "aliases": [
+    "Smile"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "Q112623225",
+   "sl": 35
+  },
+  {
+   "label": "Terrifier",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q50650165",
+   "sl": 27
+  },
+  {
+   "label": "Baskın",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q23978441",
+   "sl": 10
+  },
+  {
+   "label": "Dabbe",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q5204181",
+   "sl": 9
+  },
+  {
+   "label": "Dabbe: Cin Çarpması",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "Q17450792",
+   "sl": 7
+  },
+  {
+   "label": "Musallat",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1649477",
+   "sl": 7
+  },
+  {
+   "label": "Drakula İstanbul'da",
+   "aliases": [],
+   "year": 1953,
+   "approx": false,
+   "src": "Q4809431",
+   "sl": 7
+  },
+  {
+   "label": "Magi",
+   "aliases": [],
+   "year": 2016,
+   "approx": false,
+   "src": "Q18170176",
+   "sl": 7
+  },
+  {
+   "label": "Siccin",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q18145735",
+   "sl": 6
+  },
+  {
+   "label": "Semum",
+   "aliases": [],
+   "year": 2008,
+   "approx": false,
+   "src": "Q12811780",
+   "sl": 6
+  },
+  {
+   "label": "Büyü",
+   "aliases": [],
+   "year": 2004,
+   "approx": false,
+   "src": "Q1193429",
+   "sl": 6
+  },
+  {
+   "label": "Araf",
+   "aliases": [],
+   "year": 2006,
+   "approx": false,
+   "src": "Q2859425",
+   "sl": 5
+  },
+  {
+   "label": "Şeytan (1974)",
+   "aliases": [
+    "Şeytan Türk filmi"
+   ],
+   "year": 1974,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Dabbe 2",
+   "aliases": [],
+   "year": 2009,
+   "approx": false,
+   "src": "Q6078941",
+   "sl": 5
+  },
+  {
+   "label": "Siccin 2",
+   "aliases": [],
+   "year": 2015,
+   "approx": false,
+   "src": "Q21526982",
+   "sl": 5
+  },
+  {
+   "label": "Dabbe: Bir Cin Vakası",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q6078871",
+   "sl": 4
+  },
+  {
+   "label": "Dabbe: Zehr-i Cin",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "Q19473361",
+   "sl": 4
+  },
+  {
+   "label": "Üç Harfliler: Marid",
+   "aliases": [
+    "Üç Harfliler"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "Q6073771",
+   "sl": 3
+  },
+  {
+   "label": "Azem: Cin Karası",
+   "aliases": [
+    "Azem"
+   ],
+   "year": 2014,
+   "approx": false,
+   "src": "Q19473336",
+   "sl": 3
+  },
+  {
+   "label": "Elm Sokağında Kâbus",
+   "aliases": [
+    "Elm Sokağı",
+    "Freddy"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "tr:Elm Sokağı Kâbusu",
+   "sl": 3
+  },
+  {
+   "label": "Teksas Katliamı",
+   "aliases": [
+    "Teksas Testere Katliamı"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "tr:Teksas Katliamı",
+   "sl": 3
+  }
+ ]
+}

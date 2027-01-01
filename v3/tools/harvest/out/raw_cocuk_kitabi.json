@@ -1,0 +1,553 @@
+{
+ "pool": "cocuk_kitabi",
+ "mode": "a",
+ "yearKind": "ilk-yayin",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Yüzüklerin Efendisi",
+   "aliases": [],
+   "year": 1954,
+   "approx": false,
+   "src": "Q15228",
+   "sl": 150
+  },
+  {
+   "label": "Alice Harikalar Diyarında",
+   "aliases": [
+    "Alis Harikalar Diyarında"
+   ],
+   "year": 1865,
+   "approx": false,
+   "src": "Q92640",
+   "sl": 124
+  },
+  {
+   "label": "Küçük Prens",
+   "aliases": [],
+   "year": 1943,
+   "approx": false,
+   "src": "Q25338",
+   "sl": 120
+  },
+  {
+   "label": "Hobbit",
+   "aliases": [],
+   "year": 1937,
+   "approx": false,
+   "src": "Q74287",
+   "sl": 117
+  },
+  {
+   "label": "Harry Potter ve Felsefe Taşı",
+   "aliases": [
+    "Harry Potter"
+   ],
+   "year": 1997,
+   "approx": false,
+   "src": "Q43361",
+   "sl": 105
+  },
+  {
+   "label": "Robinson Crusoe",
+   "aliases": [
+    "Robinson"
+   ],
+   "year": 1719,
+   "approx": false,
+   "src": "Q483034",
+   "sl": 99
+  },
+  {
+   "label": "Üç Silahşörler",
+   "aliases": [],
+   "year": 1844,
+   "approx": false,
+   "src": "Q140527",
+   "sl": 88
+  },
+  {
+   "label": "Define Adası",
+   "aliases": [],
+   "year": 1883,
+   "approx": false,
+   "src": "Q185118",
+   "sl": 85
+  },
+  {
+   "label": "Gulliver'in Gezileri",
+   "aliases": [
+    "Güliver'in Gezileri"
+   ],
+   "year": 1726,
+   "approx": false,
+   "src": "Q181488",
+   "sl": 85
+  },
+  {
+   "label": "Oliver Twist",
+   "aliases": [],
+   "year": 1838,
+   "approx": false,
+   "src": "Q164974",
+   "sl": 83
+  },
+  {
+   "label": "Yaşlı Adam ve Deniz",
+   "aliases": [],
+   "year": 1952,
+   "approx": false,
+   "src": "Q26505",
+   "sl": 82
+  },
+  {
+   "label": "Seksen Günde Devriâlem",
+   "aliases": [
+    "80 Günde Devrialem"
+   ],
+   "year": 1872,
+   "approx": false,
+   "src": "Q1219561",
+   "sl": 79
+  },
+  {
+   "label": "Tom Sawyer'ın Maceraları",
+   "aliases": [
+    "Tom Sawyer"
+   ],
+   "year": 1876,
+   "approx": false,
+   "src": "Q326914",
+   "sl": 77
+  },
+  {
+   "label": "Denizler Altında Yirmi Bin Fersah",
+   "aliases": [],
+   "year": 1870,
+   "approx": false,
+   "src": "Q183565",
+   "sl": 77
+  },
+  {
+   "label": "Pinokyo",
+   "aliases": [],
+   "year": 1883,
+   "approx": false,
+   "src": "Q8065468",
+   "sl": 75
+  },
+  {
+   "label": "Huckleberry Finn'in Maceraları",
+   "aliases": [],
+   "year": 1884,
+   "approx": false,
+   "src": "Q215410",
+   "sl": 73
+  },
+  {
+   "label": "Orman Kitabı",
+   "aliases": [],
+   "year": 1894,
+   "approx": false,
+   "src": "Q189509",
+   "sl": 69
+  },
+  {
+   "label": "Oz Büyücüsü",
+   "aliases": [],
+   "year": 1900,
+   "approx": false,
+   "src": "Q130295",
+   "sl": 67
+  },
+  {
+   "label": "Pippi Uzunçorap",
+   "aliases": [
+    "Uzun Çorap"
+   ],
+   "year": 1945,
+   "approx": false,
+   "src": "Q6668",
+   "sl": 61
+  },
+  {
+   "label": "Narnia Günlükleri",
+   "aliases": [
+    "Aslan, Cadı ve Dolap",
+    "Narnia"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "Q485093",
+   "sl": 57
+  },
+  {
+   "label": "Vahşetin Çağrısı",
+   "aliases": [],
+   "year": 1903,
+   "approx": false,
+   "src": "Q476871",
+   "sl": 54
+  },
+  {
+   "label": "Küçük Kadınlar",
+   "aliases": [],
+   "year": 1868,
+   "approx": false,
+   "src": "Q523076",
+   "sl": 52
+  },
+  {
+   "label": "Anne Yeşilin Kızı",
+   "aliases": [
+    "Yeşilin Kızı Anne"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "Q565911",
+   "sl": 52
+  },
+  {
+   "label": "Heidi",
+   "aliases": [],
+   "year": 1881,
+   "approx": false,
+   "src": "Q271697",
+   "sl": 51
+  },
+  {
+   "label": "Beyaz Diş",
+   "aliases": [],
+   "year": 1906,
+   "approx": false,
+   "src": "Q152267",
+   "sl": 48
+  },
+  {
+   "label": "Saftirik Greg'in Günlüğü",
+   "aliases": [
+    "Saftirik"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q1339580",
+   "sl": 45
+  },
+  {
+   "label": "Martı Jonathan Livingston",
+   "aliases": [
+    "Martı"
+   ],
+   "year": 1970,
+   "approx": false,
+   "src": "Q373536",
+   "sl": 45
+  },
+  {
+   "label": "Bitmeyecek Öykü",
+   "aliases": [],
+   "year": 1979,
+   "approx": false,
+   "src": "Q463108",
+   "sl": 44
+  },
+  {
+   "label": "Gizli Bahçe",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "Q472194",
+   "sl": 39
+  },
+  {
+   "label": "Siyah İnci",
+   "aliases": [],
+   "year": 1877,
+   "approx": false,
+   "src": "Q880092",
+   "sl": 36
+  },
+  {
+   "label": "Peter Pan",
+   "aliases": [],
+   "year": 1911,
+   "approx": false,
+   "src": "Q3435337",
+   "sl": 35
+  },
+  {
+   "label": "Momo",
+   "aliases": [],
+   "year": 1973,
+   "approx": false,
+   "src": "Q874381",
+   "sl": 35
+  },
+  {
+   "label": "Pollyanna",
+   "aliases": [
+    "Polyanna"
+   ],
+   "year": 1913,
+   "approx": false,
+   "src": "Q2348190",
+   "sl": 33
+  },
+  {
+   "label": "İki Yıl Okul Tatili",
+   "aliases": [],
+   "year": 1888,
+   "approx": false,
+   "src": "Q232055",
+   "sl": 33
+  },
+  {
+   "label": "Çocuk Kalbi",
+   "aliases": [],
+   "year": 1886,
+   "approx": false,
+   "src": "Q11336",
+   "sl": 32
+  },
+  {
+   "label": "Afacan Beşler",
+   "aliases": [],
+   "year": 1942,
+   "approx": false,
+   "src": "Q1134354",
+   "sl": 32
+  },
+  {
+   "label": "Winnie-the-Pooh",
+   "aliases": [
+    "Ayı Winnie"
+   ],
+   "year": 1926,
+   "approx": false,
+   "src": "Q3766392",
+   "sl": 31
+  },
+  {
+   "label": "Bambi",
+   "aliases": [],
+   "year": 1923,
+   "approx": false,
+   "src": "Q742753",
+   "sl": 31
+  },
+  {
+   "label": "Koca Sevimli Dev",
+   "aliases": [
+    "BFG"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q1476462",
+   "sl": 28
+  },
+  {
+   "label": "Pal Sokağı Çocukları",
+   "aliases": [],
+   "year": 1906,
+   "approx": false,
+   "src": "Q460661",
+   "sl": 27
+  },
+  {
+   "label": "Mary Poppins",
+   "aliases": [],
+   "year": 1934,
+   "approx": false,
+   "src": "Q858705",
+   "sl": 27
+  },
+  {
+   "label": "Aç Tırtıl",
+   "aliases": [],
+   "year": 1969,
+   "approx": false,
+   "src": "Q491657",
+   "sl": 25
+  },
+  {
+   "label": "Dev Şeftali",
+   "aliases": [],
+   "year": 1961,
+   "approx": false,
+   "src": "Q1426258",
+   "sl": 22
+  },
+  {
+   "label": "Mutlu Prens",
+   "aliases": [],
+   "year": 1888,
+   "approx": false,
+   "src": "Q1198734",
+   "sl": 19
+  },
+  {
+   "label": "Küçük Kara Balık",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q3725472",
+   "sl": 14
+  },
+  {
+   "label": "Stuart Little",
+   "aliases": [],
+   "year": 1945,
+   "approx": false,
+   "src": "Q5241443",
+   "sl": 14
+  },
+  {
+   "label": "Şeker Portakalı",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "Q3177209",
+   "sl": 13
+  },
+  {
+   "label": "Gizli Yediler",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q2165270",
+   "sl": 12
+  },
+  {
+   "label": "Küçük Cadı",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "Q16673720",
+   "sl": 8
+  },
+  {
+   "label": "Matilda",
+   "aliases": [],
+   "year": 1988,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Güneşi Uyandıralım",
+   "aliases": [],
+   "year": 1974,
+   "approx": false,
+   "src": "Q76890338",
+   "sl": 4
+  },
+  {
+   "label": "Charlie'nin Çikolata Fabrikası",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "tr:Charlie'nin Çikolata Fabrikası",
+   "sl": 3
+  },
+  {
+   "label": "Kaşağı",
+   "aliases": [],
+   "year": 1919,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Falaka",
+   "aliases": [],
+   "year": 1917,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Percy Jackson ve Şimşek Hırsızı",
+   "aliases": [
+    "Percy Jackson"
+   ],
+   "year": 2005,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Şimdiki Çocuklar Harika",
+   "aliases": [],
+   "year": 1967,
+   "approx": false,
+   "src": "tr:Şimdiki Çocuklar Harika",
+   "sl": 3
+  },
+  {
+   "label": "Bir Şeftali Bin Şeftali",
+   "aliases": [],
+   "year": 1969,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Çizgili Pijamalı Çocuk",
+   "aliases": [],
+   "year": 2006,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Gruffalo",
+   "aliases": [
+    "Tostoraman"
+   ],
+   "year": 1999,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Kaptan Düşükdon",
+   "aliases": [],
+   "year": 1997,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Cadılar",
+   "aliases": [],
+   "year": 1983,
+   "approx": false,
+   "src": "tr:Cadılar (film)",
+   "sl": 3
+  },
+  {
+   "label": "Kumkurdu",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "Q56083465",
+   "sl": 3
+  },
+  {
+   "label": "Noddy",
+   "aliases": [],
+   "year": 1949,
+   "approx": false,
+   "src": "Q42192377",
+   "sl": 3
+  },
+  {
+   "label": "Cin Ali",
+   "aliases": [],
+   "year": 1968,
+   "approx": false,
+   "src": "tr:Cin Ali",
+   "sl": 3
+  }
+ ]
+}

@@ -1,0 +1,1385 @@
+{
+ "pool": "oto_modeli",
+ "mode": "a",
+ "yearKind": "piyasa-cikisi",
+ "source": "curated+wikidata+wikipedia",
+ "rows": [
+  {
+   "label": "Ford Model T",
+   "aliases": [
+    "Model T"
+   ],
+   "year": 1908,
+   "approx": false,
+   "src": "Q182323",
+   "sl": 65
+  },
+  {
+   "label": "Volkswagen Beetle",
+   "aliases": [
+    "Vosvos",
+    "Beetle",
+    "Kaplumbağa"
+   ],
+   "year": 1938,
+   "approx": false,
+   "src": "Q152946",
+   "sl": 64
+  },
+  {
+   "label": "Ford Mustang",
+   "aliases": [
+    "Mustang"
+   ],
+   "year": 1964,
+   "approx": false,
+   "src": "Q183476",
+   "sl": 52
+  },
+  {
+   "label": "Tesla Cybertruck",
+   "aliases": [
+    "Cybertruck"
+   ],
+   "year": 2023,
+   "approx": false,
+   "src": "Q66311587",
+   "sl": 50
+  },
+  {
+   "label": "Volkswagen Polo",
+   "aliases": [
+    "Polo"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "Q247819",
+   "sl": 44
+  },
+  {
+   "label": "Ford Focus",
+   "aliases": [
+    "Focus"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "Q209029",
+   "sl": 44
+  },
+  {
+   "label": "Mini Cooper",
+   "aliases": [
+    "Mini"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "Q36024",
+   "sl": 44
+  },
+  {
+   "label": "Toyota Hilux",
+   "aliases": [
+    "Hilux"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q848607",
+   "sl": 40
+  },
+  {
+   "label": "Fiat Punto",
+   "aliases": [
+    "Punto"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "Q223864",
+   "sl": 39
+  },
+  {
+   "label": "Ford Mondeo",
+   "aliases": [
+    "Mondeo"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "Q275747",
+   "sl": 39
+  },
+  {
+   "label": "Hyundai Accent",
+   "aliases": [
+    "Accent"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "Q482410",
+   "sl": 39
+  },
+  {
+   "label": "Chevrolet Impala",
+   "aliases": [
+    "Impala"
+   ],
+   "year": 1958,
+   "approx": false,
+   "src": "Q226062",
+   "sl": 39
+  },
+  {
+   "label": "Dacia Logan",
+   "aliases": [
+    "Logan"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q668565",
+   "sl": 38
+  },
+  {
+   "label": "Ford Escort",
+   "aliases": [
+    "Escort"
+   ],
+   "year": 1968,
+   "approx": false,
+   "src": "Q504644",
+   "sl": 37
+  },
+  {
+   "label": "Opel Corsa",
+   "aliases": [
+    "Corsa"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "Q376916",
+   "sl": 37
+  },
+  {
+   "label": "Opel Insignia",
+   "aliases": [
+    "Insignia"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "Q580068",
+   "sl": 36
+  },
+  {
+   "label": "Nissan Qashqai",
+   "aliases": [
+    "Qashqai"
+   ],
+   "year": 2006,
+   "approx": false,
+   "src": "Q926124",
+   "sl": 36
+  },
+  {
+   "label": "Bugatti Chiron",
+   "aliases": [
+    "Chiron"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "Q19947779",
+   "sl": 36
+  },
+  {
+   "label": "Kia Picanto",
+   "aliases": [
+    "Picanto"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "Q494465",
+   "sl": 35
+  },
+  {
+   "label": "Volkswagen Tiguan",
+   "aliases": [
+    "Tiguan"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "Q782671",
+   "sl": 34
+  },
+  {
+   "label": "Suzuki Swift",
+   "aliases": [
+    "Swift"
+   ],
+   "year": 1983,
+   "approx": false,
+   "src": "Q750262",
+   "sl": 33
+  },
+  {
+   "label": "Ford Taunus",
+   "aliases": [
+    "Taunus"
+   ],
+   "year": 1939,
+   "approx": false,
+   "src": "Q1146705",
+   "sl": 23
+  },
+  {
+   "label": "Peugeot 301",
+   "aliases": [],
+   "year": 2012,
+   "approx": false,
+   "src": "Q1892787",
+   "sl": 22
+  },
+  {
+   "label": "Anadol A1",
+   "aliases": [
+    "Anadol"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "Q1814507",
+   "sl": 10
+  },
+  {
+   "label": "Renault Kangoo",
+   "aliases": [
+    "Kangoo"
+   ],
+   "year": 1997,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Fiat Uno",
+   "aliases": [
+    "Uno"
+   ],
+   "year": 1983,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Honda Jazz",
+   "aliases": [
+    "Jazz"
+   ],
+   "year": 2001,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Honda City",
+   "aliases": [
+    "City"
+   ],
+   "year": 1981,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Ford Transit",
+   "aliases": [
+    "Transit"
+   ],
+   "year": 1965,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Opel Astra",
+   "aliases": [
+    "Astra"
+   ],
+   "year": 1991,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Seat Leon",
+   "aliases": [
+    "Leon"
+   ],
+   "year": 1998,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Lamborghini Huracán",
+   "aliases": [
+    "Huracan"
+   ],
+   "year": 2014,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Land Rover Defender",
+   "aliases": [
+    "Defender"
+   ],
+   "year": 1983,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Jeep Wrangler",
+   "aliases": [
+    "Wrangler"
+   ],
+   "year": 1986,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Jeep Renegade",
+   "aliases": [
+    "Renegade"
+   ],
+   "year": 2014,
+   "approx": true,
+   "src": "m",
+   "sl": 5
+  },
+  {
+   "label": "Renault Clio",
+   "aliases": [
+    "Clio"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "tr:Renault Clio",
+   "sl": 3
+  },
+  {
+   "label": "Renault Megane",
+   "aliases": [
+    "Megane"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "tr:Renault Mégane",
+   "sl": 3
+  },
+  {
+   "label": "Renault Symbol",
+   "aliases": [
+    "Symbol"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "tr:Renault Symbol",
+   "sl": 3
+  },
+  {
+   "label": "Renault 12",
+   "aliases": [
+    "Toros",
+    "Renault Toros"
+   ],
+   "year": 1969,
+   "approx": false,
+   "src": "tr:Renault 12",
+   "sl": 3
+  },
+  {
+   "label": "Renault 9",
+   "aliases": [
+    "Broadway",
+    "Renault Broadway"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "tr:Renault 9",
+   "sl": 3
+  },
+  {
+   "label": "Renault Fluence",
+   "aliases": [
+    "Fluence"
+   ],
+   "year": 2009,
+   "approx": false,
+   "src": "tr:Renault Fluence",
+   "sl": 3
+  },
+  {
+   "label": "Renault Captur",
+   "aliases": [
+    "Captur"
+   ],
+   "year": 2013,
+   "approx": false,
+   "src": "tr:Renault Captur",
+   "sl": 3
+  },
+  {
+   "label": "Renault Taliant",
+   "aliases": [
+    "Taliant"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "tr:Renault Taliant",
+   "sl": 3
+  },
+  {
+   "label": "Fiat Egea",
+   "aliases": [
+    "Egea",
+    "Fiat Tipo"
+   ],
+   "year": 2015,
+   "approx": false,
+   "src": "tr:Fiat Egea",
+   "sl": 3
+  },
+  {
+   "label": "Fiat Linea",
+   "aliases": [
+    "Linea"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "tr:Fiat Linea",
+   "sl": 3
+  },
+  {
+   "label": "Fiat Albea",
+   "aliases": [
+    "Albea"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "tr:Fiat Albea",
+   "sl": 3
+  },
+  {
+   "label": "Fiat Doblo",
+   "aliases": [
+    "Doblo"
+   ],
+   "year": 2000,
+   "approx": false,
+   "src": "tr:Fiat Doblò",
+   "sl": 3
+  },
+  {
+   "label": "Fiat Fiorino",
+   "aliases": [
+    "Fiorino"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "tr:Fiat Fiorino",
+   "sl": 3
+  },
+  {
+   "label": "Fiat Palio",
+   "aliases": [
+    "Palio"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "tr:Fiat Palio",
+   "sl": 3
+  },
+  {
+   "label": "Fiat Panda",
+   "aliases": [
+    "Panda"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "tr:Fiat Panda",
+   "sl": 3
+  },
+  {
+   "label": "Fiat 500",
+   "aliases": [],
+   "year": 1957,
+   "approx": false,
+   "src": "tr:Fiat 500",
+   "sl": 3
+  },
+  {
+   "label": "Tofaş Şahin",
+   "aliases": [
+    "Şahin"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "tr:Tofaş Kuş Serisi",
+   "sl": 3
+  },
+  {
+   "label": "Tofaş Doğan",
+   "aliases": [
+    "Doğan"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "tr:Tofaş Kuş Serisi",
+   "sl": 3
+  },
+  {
+   "label": "Tofaş Kartal",
+   "aliases": [
+    "Kartal"
+   ],
+   "year": 1981,
+   "approx": false,
+   "src": "tr:Tofaş Kuş Serisi",
+   "sl": 3
+  },
+  {
+   "label": "Murat 124",
+   "aliases": [
+    "Hacı Murat"
+   ],
+   "year": 1971,
+   "approx": false,
+   "src": "tr:Tofaş Murat 124/Serçe",
+   "sl": 3
+  },
+  {
+   "label": "Murat 131",
+   "aliases": [],
+   "year": 1976,
+   "approx": false,
+   "src": "tr:Fiat 131",
+   "sl": 3
+  },
+  {
+   "label": "Devrim",
+   "aliases": [
+    "Devrim Arabası"
+   ],
+   "year": 1961,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Togg T10X",
+   "aliases": [
+    "Togg"
+   ],
+   "year": 2022,
+   "approx": false,
+   "src": "tr:Togg T10X",
+   "sl": 3
+  },
+  {
+   "label": "Togg T10F",
+   "aliases": [],
+   "year": 2025,
+   "approx": false,
+   "src": "tr:Togg T10F",
+   "sl": 3
+  },
+  {
+   "label": "Toyota Corolla",
+   "aliases": [
+    "Corolla"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "tr:Toyota Corolla",
+   "sl": 3
+  },
+  {
+   "label": "Toyota Yaris",
+   "aliases": [
+    "Yaris"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "tr:Toyota Yaris",
+   "sl": 3
+  },
+  {
+   "label": "Toyota C-HR",
+   "aliases": [
+    "C-HR"
+   ],
+   "year": 2016,
+   "approx": false,
+   "src": "tr:Toyota C-HR",
+   "sl": 3
+  },
+  {
+   "label": "Toyota Supra",
+   "aliases": [
+    "Supra"
+   ],
+   "year": 1978,
+   "approx": false,
+   "src": "tr:Toyota Supra",
+   "sl": 3
+  },
+  {
+   "label": "Honda Civic",
+   "aliases": [
+    "Civic"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "tr:Honda Civic",
+   "sl": 3
+  },
+  {
+   "label": "Honda Accord",
+   "aliases": [
+    "Accord"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "tr:Honda Accord",
+   "sl": 3
+  },
+  {
+   "label": "Honda CR-V",
+   "aliases": [
+    "CR-V"
+   ],
+   "year": 1995,
+   "approx": false,
+   "src": "tr:Honda CR-V",
+   "sl": 3
+  },
+  {
+   "label": "Volkswagen Golf",
+   "aliases": [
+    "Golf"
+   ],
+   "year": 1974,
+   "approx": false,
+   "src": "tr:Volkswagen Golf",
+   "sl": 3
+  },
+  {
+   "label": "Volkswagen Passat",
+   "aliases": [
+    "Passat"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "tr:Volkswagen Passat",
+   "sl": 3
+  },
+  {
+   "label": "Volkswagen Jetta",
+   "aliases": [
+    "Jetta"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "tr:Volkswagen Jetta",
+   "sl": 3
+  },
+  {
+   "label": "Volkswagen Caddy",
+   "aliases": [
+    "Caddy"
+   ],
+   "year": 1980,
+   "approx": false,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Volkswagen Transporter",
+   "aliases": [
+    "Transporter"
+   ],
+   "year": 1950,
+   "approx": false,
+   "src": "tr:Volkswagen Transporter",
+   "sl": 3
+  },
+  {
+   "label": "Ford Fiesta",
+   "aliases": [
+    "Fiesta"
+   ],
+   "year": 1976,
+   "approx": false,
+   "src": "Q15116297",
+   "sl": 3
+  },
+  {
+   "label": "Ford Kuga",
+   "aliases": [
+    "Kuga"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "tr:Ford Kuga",
+   "sl": 3
+  },
+  {
+   "label": "Ford Ranger",
+   "aliases": [
+    "Ranger"
+   ],
+   "year": 1983,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Opel Vectra",
+   "aliases": [
+    "Vectra"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "tr:Opel Vectra",
+   "sl": 3
+  },
+  {
+   "label": "Opel Mokka",
+   "aliases": [
+    "Mokka"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "tr:Opel Mokka",
+   "sl": 3
+  },
+  {
+   "label": "Opel Kadett",
+   "aliases": [
+    "Kadett"
+   ],
+   "year": 1937,
+   "approx": false,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Hyundai i20",
+   "aliases": [
+    "i20"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "tr:Hyundai i20",
+   "sl": 3
+  },
+  {
+   "label": "Hyundai i10",
+   "aliases": [
+    "i10"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "tr:Hyundai i10",
+   "sl": 3
+  },
+  {
+   "label": "Hyundai Tucson",
+   "aliases": [
+    "Tucson"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "tr:Hyundai Tucson",
+   "sl": 3
+  },
+  {
+   "label": "Hyundai Getz",
+   "aliases": [
+    "Getz"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "tr:Hyundai Getz",
+   "sl": 3
+  },
+  {
+   "label": "Hyundai Elantra",
+   "aliases": [
+    "Elantra"
+   ],
+   "year": 1990,
+   "approx": false,
+   "src": "tr:Hyundai Elantra",
+   "sl": 3
+  },
+  {
+   "label": "Hyundai Bayon",
+   "aliases": [
+    "Bayon"
+   ],
+   "year": 2021,
+   "approx": false,
+   "src": "tr:Hyundai Bayon",
+   "sl": 3
+  },
+  {
+   "label": "Kia Sportage",
+   "aliases": [
+    "Sportage"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "tr:Kia Sportage",
+   "sl": 3
+  },
+  {
+   "label": "Kia Rio",
+   "aliases": [],
+   "year": 2000,
+   "approx": false,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Dacia Duster",
+   "aliases": [
+    "Duster"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "tr:Dacia Duster",
+   "sl": 3
+  },
+  {
+   "label": "Dacia Sandero",
+   "aliases": [
+    "Sandero"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "tr:Dacia Sandero",
+   "sl": 3
+  },
+  {
+   "label": "Peugeot 206",
+   "aliases": [
+    "206"
+   ],
+   "year": 1998,
+   "approx": false,
+   "src": "tr:Peugeot 206",
+   "sl": 3
+  },
+  {
+   "label": "Peugeot 208",
+   "aliases": [
+    "208"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "tr:Peugeot 208",
+   "sl": 3
+  },
+  {
+   "label": "Peugeot 3008",
+   "aliases": [
+    "3008"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "tr:Peugeot 3008",
+   "sl": 3
+  },
+  {
+   "label": "Peugeot 308",
+   "aliases": [],
+   "year": 2007,
+   "approx": false,
+   "src": "tr:Peugeot 308",
+   "sl": 3
+  },
+  {
+   "label": "Peugeot 2008",
+   "aliases": [],
+   "year": 2013,
+   "approx": false,
+   "src": "tr:Peugeot 2008",
+   "sl": 3
+  },
+  {
+   "label": "Citroën C3",
+   "aliases": [
+    "Citroen C3",
+    "C3"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "tr:Citroën C3",
+   "sl": 3
+  },
+  {
+   "label": "Citroën C4",
+   "aliases": [
+    "Citroen C4",
+    "C4"
+   ],
+   "year": 2004,
+   "approx": false,
+   "src": "tr:Citroën C4",
+   "sl": 3
+  },
+  {
+   "label": "Citroën C5",
+   "aliases": [],
+   "year": 2001,
+   "approx": false,
+   "src": "tr:Citroën C5",
+   "sl": 3
+  },
+  {
+   "label": "Citroën 2CV",
+   "aliases": [],
+   "year": 1948,
+   "approx": false,
+   "src": "tr:Citroën 2CV",
+   "sl": 3
+  },
+  {
+   "label": "Skoda Octavia",
+   "aliases": [
+    "Octavia"
+   ],
+   "year": 1959,
+   "approx": false,
+   "src": "tr:Škoda Octavia",
+   "sl": 3
+  },
+  {
+   "label": "Skoda Superb",
+   "aliases": [
+    "Superb"
+   ],
+   "year": 1934,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Skoda Fabia",
+   "aliases": [
+    "Fabia"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "tr:Škoda Fabia",
+   "sl": 3
+  },
+  {
+   "label": "Seat Ibiza",
+   "aliases": [
+    "Ibiza"
+   ],
+   "year": 1984,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Nissan Juke",
+   "aliases": [
+    "Juke"
+   ],
+   "year": 2010,
+   "approx": false,
+   "src": "tr:Nissan Juke",
+   "sl": 3
+  },
+  {
+   "label": "Nissan Micra",
+   "aliases": [
+    "Micra"
+   ],
+   "year": 1982,
+   "approx": false,
+   "src": "tr:Nissan Micra",
+   "sl": 3
+  },
+  {
+   "label": "Nissan GT-R",
+   "aliases": [
+    "GTR"
+   ],
+   "year": 2007,
+   "approx": false,
+   "src": "tr:Nissan GT-R",
+   "sl": 3
+  },
+  {
+   "label": "Mercedes-Benz C Serisi",
+   "aliases": [
+    "Mercedes C Serisi",
+    "C180"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "tr:Mercedes C-Serisi",
+   "sl": 3
+  },
+  {
+   "label": "Mercedes-Benz E Serisi",
+   "aliases": [
+    "Mercedes E Serisi"
+   ],
+   "year": 1993,
+   "approx": false,
+   "src": "tr:Mercedes-Benz E Serisi",
+   "sl": 3
+  },
+  {
+   "label": "Mercedes-Benz G Serisi",
+   "aliases": [
+    "G Serisi",
+    "G Wagon"
+   ],
+   "year": 1979,
+   "approx": false,
+   "src": "tr:Mercedes-Benz G Serisi",
+   "sl": 3
+  },
+  {
+   "label": "BMW 3 Serisi",
+   "aliases": [
+    "BMW 3"
+   ],
+   "year": 1975,
+   "approx": false,
+   "src": "tr:BMW 3 Serisi",
+   "sl": 3
+  },
+  {
+   "label": "BMW 5 Serisi",
+   "aliases": [
+    "BMW 5"
+   ],
+   "year": 1972,
+   "approx": false,
+   "src": "tr:BMW 5 Serisi",
+   "sl": 3
+  },
+  {
+   "label": "BMW X5",
+   "aliases": [
+    "X5"
+   ],
+   "year": 1999,
+   "approx": false,
+   "src": "tr:BMW X5",
+   "sl": 3
+  },
+  {
+   "label": "BMW i8",
+   "aliases": [],
+   "year": 2014,
+   "approx": false,
+   "src": "tr:BMW i8",
+   "sl": 3
+  },
+  {
+   "label": "Audi A3",
+   "aliases": [
+    "A3"
+   ],
+   "year": 1996,
+   "approx": false,
+   "src": "tr:Audi A3",
+   "sl": 3
+  },
+  {
+   "label": "Audi A4",
+   "aliases": [
+    "A4"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "tr:Audi A4",
+   "sl": 3
+  },
+  {
+   "label": "Audi A6",
+   "aliases": [
+    "A6"
+   ],
+   "year": 1994,
+   "approx": false,
+   "src": "tr:Audi A6",
+   "sl": 3
+  },
+  {
+   "label": "Audi TT",
+   "aliases": [],
+   "year": 1998,
+   "approx": false,
+   "src": "tr:Audi TT",
+   "sl": 3
+  },
+  {
+   "label": "Audi Q7",
+   "aliases": [
+    "Q7"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "tr:Audi Q7",
+   "sl": 3
+  },
+  {
+   "label": "Tesla Model Y",
+   "aliases": [
+    "Model Y"
+   ],
+   "year": 2020,
+   "approx": false,
+   "src": "tr:Tesla Model Y",
+   "sl": 3
+  },
+  {
+   "label": "Tesla Model 3",
+   "aliases": [
+    "Model 3"
+   ],
+   "year": 2017,
+   "approx": false,
+   "src": "tr:Tesla Model 3",
+   "sl": 3
+  },
+  {
+   "label": "Tesla Model S",
+   "aliases": [
+    "Model S"
+   ],
+   "year": 2012,
+   "approx": false,
+   "src": "tr:Tesla Model S",
+   "sl": 3
+  },
+  {
+   "label": "Porsche 911",
+   "aliases": [],
+   "year": 1964,
+   "approx": false,
+   "src": "tr:Porsche 911",
+   "sl": 3
+  },
+  {
+   "label": "Porsche Cayenne",
+   "aliases": [
+    "Cayenne"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "tr:Porsche Cayenne",
+   "sl": 3
+  },
+  {
+   "label": "Ferrari F40",
+   "aliases": [],
+   "year": 1987,
+   "approx": false,
+   "src": "tr:Ferrari F40",
+   "sl": 3
+  },
+  {
+   "label": "Ferrari Enzo",
+   "aliases": [],
+   "year": 2002,
+   "approx": false,
+   "src": "tr:Ferrari Enzo",
+   "sl": 3
+  },
+  {
+   "label": "Lamborghini Aventador",
+   "aliases": [
+    "Aventador"
+   ],
+   "year": 2011,
+   "approx": false,
+   "src": "tr:Lamborghini Aventador",
+   "sl": 3
+  },
+  {
+   "label": "Lamborghini Urus",
+   "aliases": [
+    "Urus"
+   ],
+   "year": 2018,
+   "approx": false,
+   "src": "tr:Lamborghini Urus",
+   "sl": 3
+  },
+  {
+   "label": "Bugatti Veyron",
+   "aliases": [
+    "Veyron"
+   ],
+   "year": 2005,
+   "approx": false,
+   "src": "tr:Bugatti Veyron",
+   "sl": 3
+  },
+  {
+   "label": "Chevrolet Camaro",
+   "aliases": [
+    "Camaro"
+   ],
+   "year": 1966,
+   "approx": false,
+   "src": "tr:Chevrolet Camaro",
+   "sl": 3
+  },
+  {
+   "label": "Chevrolet Corvette",
+   "aliases": [
+    "Corvette"
+   ],
+   "year": 1953,
+   "approx": false,
+   "src": "tr:Chevrolet Corvette",
+   "sl": 3
+  },
+  {
+   "label": "Chevrolet Cruze",
+   "aliases": [
+    "Cruze"
+   ],
+   "year": 2008,
+   "approx": false,
+   "src": "tr:Chevrolet Cruze",
+   "sl": 3
+  },
+  {
+   "label": "Chevrolet Aveo",
+   "aliases": [
+    "Aveo"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "tr:Chevrolet Aveo",
+   "sl": 3
+  },
+  {
+   "label": "Lada Niva",
+   "aliases": [
+    "Niva"
+   ],
+   "year": 1977,
+   "approx": false,
+   "src": "tr:Lada Niva",
+   "sl": 3
+  },
+  {
+   "label": "Lada Samara",
+   "aliases": [
+    "Samara"
+   ],
+   "year": 1984,
+   "approx": false,
+   "src": "tr:Lada Samara",
+   "sl": 3
+  },
+  {
+   "label": "Range Rover",
+   "aliases": [],
+   "year": 1970,
+   "approx": false,
+   "src": "tr:Range Rover",
+   "sl": 3
+  },
+  {
+   "label": "Volvo XC90",
+   "aliases": [
+    "XC90"
+   ],
+   "year": 2002,
+   "approx": false,
+   "src": "tr:Volvo XC90",
+   "sl": 3
+  },
+  {
+   "label": "Mazda MX-5",
+   "aliases": [
+    "Miata"
+   ],
+   "year": 1989,
+   "approx": false,
+   "src": "tr:Mazda MX-5",
+   "sl": 3
+  },
+  {
+   "label": "Mitsubishi Lancer",
+   "aliases": [
+    "Lancer"
+   ],
+   "year": 1973,
+   "approx": false,
+   "src": "tr:Mitsubishi Lancer",
+   "sl": 3
+  },
+  {
+   "label": "Suzuki Vitara",
+   "aliases": [
+    "Vitara"
+   ],
+   "year": 1988,
+   "approx": false,
+   "src": "tr:Suzuki Vitara",
+   "sl": 3
+  },
+  {
+   "label": "Subaru Impreza",
+   "aliases": [
+    "Impreza"
+   ],
+   "year": 1992,
+   "approx": false,
+   "src": "tr:Subaru Impreza",
+   "sl": 3
+  },
+  {
+   "label": "Chery Tiggo",
+   "aliases": [
+    "Tiggo"
+   ],
+   "year": 2005,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "BYD Atto 3",
+   "aliases": [],
+   "year": 2021,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  },
+  {
+   "label": "Alfa Romeo Giulietta",
+   "aliases": [
+    "Giulietta"
+   ],
+   "year": 1954,
+   "approx": true,
+   "src": "m",
+   "sl": 3
+  }
+ ]
+}
