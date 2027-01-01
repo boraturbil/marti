@@ -5,6 +5,7 @@
 - `yayin/kopru.js`: Android back = Esc, native share sheet, keyboard height, service worker (web only). `yayin/yayin.css`: safe areas, 360 px fixes. Game changes: `sound.js` (silent in background, iOS volume through Web Audio), `ui/story.js` (native share, address only when `site` is set), `ui/overlay.js` (privacy link).
 - Android: `bash yayin/android-derle.sh` -> signed .aab/.apk in `yayin/dist/android`. The upload key is OUTSIDE the repo; never commit it. iOS: no Mac needed, `.github/workflows/ios.yml` (unsigned build + simulator on push; signed upload by hand, needs 4 repo secrets). Web: `.github/workflows/web.yml`, by hand, needs Pages enabled by the repo owner.
 - Checks: `node yayin/dene.mjs app|web WxH` plays the package start to finish; `node magaza/gorsel.mjs` rebuilds store screenshots.
+- Verified 2027-01-01 on CI (commit b155653): Android emulator (offline, keyboard, Back prompt, share sheet) and iPhone + iPad simulators (keyboard, share sheet). iOS keyboard fix: App.swift ignores only the container safe area, so SwiftUI shrinks the view; do not set the Keyboard plugin back to native resize. NOT verified: real phones, sound by ear, the signed iOS upload job.
 - Known: `walk_sync_test` fails on this PC before these changes too (page script not ready in time: `startDaily` of undefined).
 
 ## UPDATE 2026-12-06 (dal `claude/new100-finish`; read first)
