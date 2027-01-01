@@ -1,0 +1,27 @@
+(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["sl_sampiyon"]={
+"id":"sl_sampiyon","asOf":"2026-11","closed":true,"expect":24,"yearKind":"kurulus","sources":["wikidata"],"license":["CC0"],"cols":["label","aliases","year","src","sl","f"],"rows":[
+["FC Barcelona",["Fútbol Club Barcelona","Barcelona FC","Barcelona Football Club","FC Barcelona Football","F.C.B.","Football Club Barcelona","Barça","Barcelona","Football Club of Barcelona"],1899,"Q7156",155,4],
+["Real Madrid",["Real Madrid CF","Real Madrid Club de Fútbol","RMCF","Real FC","Real Football Club","Royal Madrid","Madrid Football Club","Madrid FC","Real Madrid Football Club","Royal Madrid Football Club"],1902,"Q8682",153,4],
+["Manchester United",["Manchester United F.C.","Man United","MUFC","Man Utd","Red Devils","Man U","Manchester United Football Club"],1878,"Q18656",149,4],
+["Liverpool",["Liverpool F.C.","L.F.C.","The Kop","FC Liverpool"],1892,"Q1130849",134,4],
+["Juventus",["Juventus FC","Juventus Turin","Juventus of Turin","J.F.C.","JuventusFootballClub","Juve"],1897,"Q1422",132,4],
+["AC Milan",["Milan","A.C.M.","Associazione Calcio Milan","Association Football Milan"],1899,"Q1543",127,4],
+["Chelsea",["Chelsea F.C.","Chelsea Football Club","The Pensioners"],1905,"Q9616",127,4],
+["FC Bayern Munich",["Bayern Munich","Bayern Muenchen","Bayern Munchen","FC Bayern Muenchen","FC Bayern Munchen","Bayern","FCBM","Munich","FCBM 1900","FCB Munich"],1900,"Q15789",125,4],
+["Inter Milan",["Internazionale Milano","The Inter","Internazionale","FC Internazionale Milano","I M","FCIM","F.C. Inter Milan","Inter Milano","F.C. Inter","Football Club Inter"],1908,"Q631",124,4],
+["Manchester City",["Manchester City F.C.","Man City","Citizens","Sky Blues","MCFC","City","The Sky Blues","The Citizens","Manchester City F.C. Soccer","Manchester City Football Club"],1880,"Q50602",118,4],
+["AFC Ajax",["Ajax","Ajax Amsterdam","Amsterdamsche Football Club Ajax"],1900,"Q81888",106,4],
+["Paris Saint-Germain",["Paris Saint-Germain FC","PSGFC","Paris","PSG","Paris SG","Paris Saint-Germain Football Club"],1970,"Q483020",104,4],
+["Aston Villa",["Aston Villa F.C.","Villa","The Villans","The Villa","AVFC","Aston Villa Football Club"],1874,"Q18711",103,4],
+["Borussia Dortmund",["BVB","Dortmund","Die Borussen","Die Schwarzgelben","The Black and Yellows","Ballspielverein Borussia 09 e.V. Dortmund"],1909,"Q41420",99,4],
+["FC Porto",["FCP","Futebol Clube do Porto","Porto"],1893,"Q128446",93,4],
+["S.L. Benfica",["Sport Lisboa e Benfica","Benfica","SLB"],1904,"Q131499",92,4],
+["Olympique de Marseille",["Olympique Marseille","OM","Marseille","Olympic of Marseille","Olympic Marseille","O Marseille"],1899,"Q132885",85,4],
+["Feyenoord",["Feyenoord Rotterdam"],1908,"Q134241",85,4],
+["PSV Eindhoven",["Philips Sport Vereniging","Eindhoven Football Club","PSV"],1913,"Q11938",84,4],
+["Celtic",["Celtic F.C.","Celtic Football Club","Celtic plc","The Celtic Football Club","The Hoops","The Bhoys","The Celts"],1887,"Q19593",81,4],
+["Nottingham Forest",["Nottingham Forest F.C.","Forest","Tricky Trees","NFFC","Nottm Forest","Nottingham Forest Football Club"],1865,"Q19490",80,4],
+["Hamburger SV",["HSV","Hamburger Sport-Verein","Hamburger","Hamburg SV","Hamburg Sport Club","Hamburg"],1887,"Q51974",78,4],
+["Red Star Belgrade",["FK Crvena zvezda","Crvena zvezda","FC Red Star","FC Red Star Belgrade","Red Star of Belgrade"],1945,"Q173009",73,4],
+["FCSB",["Steaua Bucureşti","Steaua","Fotbal Club FCSB"],1947,"Q179658",70,4]
+]};})(typeof window!=="undefined"?window:globalThis);

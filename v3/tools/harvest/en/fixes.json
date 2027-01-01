@@ -1,0 +1,919 @@
+{
+ "exclude": {
+  "sarki": "half of the pool is Turkish songs",
+  "antik_uygarlik": "40 rows, mostly empires from Turkish schoolbooks; a world audience would name many valid states that are missing",
+  "dans": "many rows are music styles, so the page views belong to the music article",
+  "dk_ev_sahibi": "country page views say nothing about World Cup hosts, and the pool has no other axis"
+ },
+ "pools": {
+  "element": {
+   "keepCodes": true,
+   "alias": {
+    "Hydrogen": [
+     "H"
+    ],
+    "Helium": [
+     "He"
+    ],
+    "Lithium": [
+     "Li"
+    ],
+    "Beryllium": [
+     "Be"
+    ],
+    "Boron": [
+     "B"
+    ],
+    "Carbon": [
+     "C"
+    ],
+    "Nitrogen": [
+     "N"
+    ],
+    "Oxygen": [
+     "O"
+    ],
+    "Fluorine": [
+     "F"
+    ],
+    "Neon": [
+     "Ne"
+    ],
+    "Sodium": [
+     "Na"
+    ],
+    "Magnesium": [
+     "Mg"
+    ],
+    "Aluminium": [
+     "Al",
+     "Aluminum"
+    ],
+    "Silicon": [
+     "Si"
+    ],
+    "Phosphorus": [
+     "P"
+    ],
+    "Sulfur": [
+     "S",
+     "Sulphur"
+    ],
+    "Chlorine": [
+     "Cl"
+    ],
+    "Argon": [
+     "Ar"
+    ],
+    "Potassium": [
+     "K"
+    ],
+    "Calcium": [
+     "Ca"
+    ],
+    "Scandium": [
+     "Sc"
+    ],
+    "Titanium": [
+     "Ti"
+    ],
+    "Vanadium": [
+     "V"
+    ],
+    "Chromium": [
+     "Cr"
+    ],
+    "Manganese": [
+     "Mn"
+    ],
+    "Iron": [
+     "Fe"
+    ],
+    "Cobalt": [
+     "Co"
+    ],
+    "Nickel": [
+     "Ni"
+    ],
+    "Copper": [
+     "Cu"
+    ],
+    "Zinc": [
+     "Zn"
+    ],
+    "Gallium": [
+     "Ga"
+    ],
+    "Germanium": [
+     "Ge"
+    ],
+    "Arsenic": [
+     "As"
+    ],
+    "Selenium": [
+     "Se"
+    ],
+    "Bromine": [
+     "Br"
+    ],
+    "Krypton": [
+     "Kr"
+    ],
+    "Rubidium": [
+     "Rb"
+    ],
+    "Strontium": [
+     "Sr"
+    ],
+    "Yttrium": [
+     "Y"
+    ],
+    "Zirconium": [
+     "Zr"
+    ],
+    "Niobium": [
+     "Nb"
+    ],
+    "Molybdenum": [
+     "Mo"
+    ],
+    "Technetium": [
+     "Tc"
+    ],
+    "Ruthenium": [
+     "Ru"
+    ],
+    "Rhodium": [
+     "Rh"
+    ],
+    "Palladium": [
+     "Pd"
+    ],
+    "Silver": [
+     "Ag"
+    ],
+    "Cadmium": [
+     "Cd"
+    ],
+    "Indium": [
+     "In"
+    ],
+    "Tin": [
+     "Sn"
+    ],
+    "Antimony": [
+     "Sb"
+    ],
+    "Tellurium": [
+     "Te"
+    ],
+    "Iodine": [
+     "I"
+    ],
+    "Xenon": [
+     "Xe"
+    ],
+    "Caesium": [
+     "Cs",
+     "Cesium"
+    ],
+    "Barium": [
+     "Ba"
+    ],
+    "Lanthanum": [
+     "La"
+    ],
+    "Cerium": [
+     "Ce"
+    ],
+    "Praseodymium": [
+     "Pr"
+    ],
+    "Neodymium": [
+     "Nd"
+    ],
+    "Promethium": [
+     "Pm"
+    ],
+    "Samarium": [
+     "Sm"
+    ],
+    "Europium": [
+     "Eu"
+    ],
+    "Gadolinium": [
+     "Gd"
+    ],
+    "Terbium": [
+     "Tb"
+    ],
+    "Dysprosium": [
+     "Dy"
+    ],
+    "Holmium": [
+     "Ho"
+    ],
+    "Erbium": [
+     "Er"
+    ],
+    "Thulium": [
+     "Tm"
+    ],
+    "Ytterbium": [
+     "Yb"
+    ],
+    "Lutetium": [
+     "Lu"
+    ],
+    "Hafnium": [
+     "Hf"
+    ],
+    "Tantalum": [
+     "Ta"
+    ],
+    "Tungsten": [
+     "W"
+    ],
+    "Rhenium": [
+     "Re"
+    ],
+    "Osmium": [
+     "Os"
+    ],
+    "Iridium": [
+     "Ir"
+    ],
+    "Platinum": [
+     "Pt"
+    ],
+    "Gold": [
+     "Au"
+    ],
+    "Mercury": [
+     "Hg"
+    ],
+    "Thallium": [
+     "Tl"
+    ],
+    "Lead": [
+     "Pb"
+    ],
+    "Bismuth": [
+     "Bi"
+    ],
+    "Polonium": [
+     "Po"
+    ],
+    "Astatine": [
+     "At"
+    ],
+    "Radon": [
+     "Rn"
+    ],
+    "Francium": [
+     "Fr"
+    ],
+    "Radium": [
+     "Ra"
+    ],
+    "Actinium": [
+     "Ac"
+    ],
+    "Thorium": [
+     "Th"
+    ],
+    "Protactinium": [
+     "Pa"
+    ],
+    "Uranium": [
+     "U"
+    ],
+    "Neptunium": [
+     "Np"
+    ],
+    "Plutonium": [
+     "Pu"
+    ],
+    "Americium": [
+     "Am"
+    ],
+    "Curium": [
+     "Cm"
+    ],
+    "Berkelium": [
+     "Bk"
+    ],
+    "Californium": [
+     "Cf"
+    ],
+    "Einsteinium": [
+     "Es"
+    ],
+    "Fermium": [
+     "Fm"
+    ],
+    "Mendelevium": [
+     "Md"
+    ],
+    "Nobelium": [
+     "No"
+    ],
+    "Lawrencium": [
+     "Lr"
+    ],
+    "Rutherfordium": [
+     "Rf"
+    ],
+    "Dubnium": [
+     "Db"
+    ],
+    "Seaborgium": [
+     "Sg"
+    ],
+    "Bohrium": [
+     "Bh"
+    ],
+    "Hassium": [
+     "Hs"
+    ],
+    "Meitnerium": [
+     "Mt"
+    ],
+    "Darmstadtium": [
+     "Ds"
+    ],
+    "Roentgenium": [
+     "Rg"
+    ],
+    "Copernicium": [
+     "Cn"
+    ],
+    "Nihonium": [
+     "Nh"
+    ],
+    "Flerovium": [
+     "Fl"
+    ],
+    "Moscovium": [
+     "Mc"
+    ],
+    "Livermorium": [
+     "Lv"
+    ],
+    "Tennessine": [
+     "Ts"
+    ],
+    "Oganesson": [
+     "Og"
+    ]
+   }
+  },
+  "vitamin": {
+   "alias": {
+    "Vitamin A": [
+     "A",
+     "Retinol"
+    ],
+    "Vitamin B1": [
+     "B1"
+    ],
+    "Vitamin B2": [
+     "B2"
+    ],
+    "Vitamin B3": [
+     "B3",
+     "Niacin"
+    ],
+    "Vitamin B5": [
+     "B5"
+    ],
+    "Vitamin B6": [
+     "B6"
+    ],
+    "Vitamin B7": [
+     "B7",
+     "Vitamin H"
+    ],
+    "Vitamin B9": [
+     "B9",
+     "Folic acid"
+    ],
+    "Vitamin B12": [
+     "B12"
+    ],
+    "Vitamin C": [
+     "C"
+    ],
+    "Vitamin D": [
+     "D"
+    ],
+    "Vitamin E": [
+     "E",
+     "Tocopherol"
+    ],
+    "Vitamin K": [
+     "K"
+    ]
+   }
+  },
+  "cicek": {},
+  "dk_sampiyon": {
+   "modesOff": [
+    "yaygin",
+    "nadir",
+    "klasik",
+    "gundem",
+    "antika",
+    "kesif"
+   ],
+   "misleading": "country page views say nothing about World Cup wins"
+  },
+  "para_birimi": {
+   "expect": {
+    "n": 162,
+    "why": "two Venezuelan rows in the source are the same Wikidata item"
+   },
+   "alias": {
+    "Indian rupee": [
+     "Rupee"
+    ],
+    "Turkish lira": [
+     "Lira"
+    ]
+   }
+  },
+  "saat_markasi": {
+   "modesOff": [
+    "yaygin",
+    "nadir",
+    "klasik",
+    "gundem",
+    "antika",
+    "kesif"
+   ],
+   "misleading": "Apple, Chanel and Burberry lead: views are for the company, not its watches"
+  },
+  "kozmetik_markasi": {
+   "modesOff": [
+    "yaygin",
+    "nadir",
+    "klasik",
+    "gundem",
+    "antika",
+    "kesif"
+   ],
+   "misleading": "Gucci, P&G and Louis Vuitton lead: views are for the company, not cosmetics"
+  },
+  "motosiklet_markasi": {
+   "modesOff": [
+    "yaygin",
+    "nadir",
+    "klasik",
+    "gundem",
+    "antika",
+    "kesif"
+   ],
+   "misleading": "BMW, Honda and Geely lead: views are for the car maker"
+  },
+  "bilgisayar_markasi": {
+   "modesOff": [
+    "yaygin",
+    "nadir",
+    "klasik",
+    "gundem",
+    "antika",
+    "kesif"
+   ],
+   "misleading": "Apple, Microsoft and Sony lead: views are for the whole company"
+  },
+  "telefon_markasi": {
+   "modesOff": [
+    "yaygin",
+    "nadir",
+    "klasik",
+    "gundem",
+    "antika",
+    "kesif"
+   ],
+   "misleading": "Apple, Sony and AT&T lead: views are for the whole company"
+  },
+  "elektronik_markasi": {
+   "modesOff": [
+    "yaygin",
+    "nadir",
+    "klasik",
+    "gundem",
+    "antika",
+    "kesif"
+   ],
+   "misleading": "Nvidia alone has 37%: stock market news"
+  },
+  "olimpiyat_sehri": {
+   "modesOff": [
+    "yaygin",
+    "nadir",
+    "klasik",
+    "gundem",
+    "antika",
+    "kesif"
+   ],
+   "misleading": "city page views say nothing about the Olympics"
+  },
+  "col": {
+   "noShare": {
+    "Antarctica": "views are for the continent, not the desert"
+   }
+  },
+  "cikolata_markasi": {
+   "label": {
+    "Q19613996": "Şölen"
+   }
+  },
+  "otomobil_markasi": {
+   "alias": {
+    "Volkswagen": [
+     "VW"
+    ],
+    "Ford Motor Company": [
+     "Ford"
+    ]
+   },
+   "noYear": {
+    "Tata Motors": "2024 is the demerged company"
+   }
+  },
+  "havayolu": {
+   "alias": {
+    "American Airlines": [
+     "American"
+    ]
+   }
+  },
+  "marvel_filmi": {
+   "alias": {
+    "Avengers: Infinity War": [
+     "Infinity War"
+    ],
+    "Captain America: The First Avenger": [
+     "Captain America"
+    ]
+   }
+  },
+  "dunya_romani": {
+   "alias": {
+    "Nineteen Eighty-Four": [
+     "1984"
+    ]
+   }
+  },
+  "teknoloji_sirketi": {
+   "alias": {
+    "Meta Platforms": [
+     "Facebook"
+    ]
+   }
+  },
+  "stadyum": {
+   "alias": {
+    "Estadio Azteca": [
+     "Azteca",
+     "Azteca Stadium"
+    ]
+   }
+  },
+  "dinozor": {
+   "alias": {
+    "Tyrannosaurus": [
+     "T. rex",
+     "T-Rex",
+     "Tyrannosaurus rex"
+    ]
+   }
+  },
+  "ulke": {
+   "alias": {
+    "United States": [
+     "US",
+     "USA",
+     "America"
+    ],
+    "Netherlands": [
+     "Holland"
+    ]
+   }
+  },
+  "baskent": {
+   "alias": {
+    "Kyiv": [
+     "Kiev"
+    ],
+    "New Delhi": [
+     "Delhi"
+    ]
+   }
+  },
+  "nba_oyuncusu": {
+   "alias": {
+    "Michael Jordan": [
+     "MJ"
+    ]
+   }
+  },
+  "hp_karakter": {
+   "alias": {
+    "Remus Lupin": [
+     "Lupin"
+    ]
+   }
+  },
+  "masal": {
+   "alias": {
+    "Pied Piper of Hamelin": [
+     "Pied Piper",
+     "The Pied Piper"
+    ]
+   }
+  },
+  "nobel_edebiyat": {
+   "alias": {
+    "Gabriel García Márquez": [
+     "García Márquez",
+     "Garcia Marquez"
+    ]
+   }
+  },
+  "firavun": {
+   "alias": {
+    "Tutankhamun": [
+     "Tut",
+     "King Tut"
+    ]
+   }
+  },
+  "cizgi_karakter": {
+   "alias": {
+    "Wile E. Coyote and the Road Runner": [
+     "Road Runner",
+     "Wile E. Coyote"
+    ]
+   },
+   "noShare": {
+    "Doctor Doom": "views follow a film release"
+   }
+  },
+  "film": {
+   "alias": {
+    "The Lord of the Rings: The Fellowship of the Ring": [
+     "Lord of the Rings"
+    ]
+   }
+  },
+  "gazli_icecek": {
+   "alias": {
+    "A&W Root Beer": [
+     "A&W",
+     "A and W"
+    ]
+   }
+  },
+  "bocek": {
+   "alias": {
+    "Ladybug": [
+     "Ladybird"
+    ]
+   }
+  },
+  "ulasim_araci": {
+   "alias": {
+    "Bicycle": [
+     "Bike"
+    ]
+   }
+  },
+  "kopek_irki": {
+   "alias": {
+    "American Cocker Spaniel": [
+     "Cocker Spaniel"
+    ],
+    "Jack Russell Terrier": [
+     "Jack Russell"
+    ]
+   }
+  },
+  "agac": {
+   "alias": {
+    "Sequoia sempervirens": [
+     "Redwood",
+     "Sequoia"
+    ],
+    "Olive tree": [
+     "Olive"
+    ],
+    "Coconut tree": [
+     "Coconut",
+     "Coconut palm"
+    ]
+   }
+  },
+  "yabanci_sarkici": {
+   "noShare": {
+    "Zendaya": "views are for the actress"
+   }
+  },
+  "f1_takimi": {
+   "alias": {
+    "Team Lotus": [
+     "Lotus"
+    ]
+   }
+  },
+  "dunya_sehri": {
+   "alias": {
+    "Los Angeles": [
+     "LA",
+     "L.A."
+    ]
+   }
+  },
+  "kutu_oyunu": {
+   "alias": {
+    "The Game of Life": [
+     "Life"
+    ]
+   }
+  },
+  "kasif": {
+   "alias": {
+    "Meriwether Lewis": [
+     "Lewis and Clark"
+    ]
+   }
+  },
+  "yonetmen": {
+   "alias": {
+    "Joel Coen": [
+     "Coen Brothers",
+     "The Coen Brothers"
+    ]
+   }
+  },
+  "abd_eyaleti": {}
+ },
+ "useLabel": {
+  "Electrophorus electricus": 1,
+  "Pterophyllum scalare": 1,
+  "Diplodus sargus": 1,
+  "Merlangius": 1,
+  "Alburnus tarichi": 1,
+  "Gryllotalpa gryllotalpa": 1,
+  "Kaloghlan": 1,
+  "Sharqiya Sands": 1,
+  "Sand steenbras": 1,
+  "Leerfish": 1,
+  "Maserati in motorsport": "Maserati",
+  "Old World sparrow": "Sparrow",
+  "Taraxacum officinale": "Dandelion",
+  "Nerium": "Oleander",
+  "Streptocarpus sect. Saintpaulia": "African violet",
+  "Cercis siliquastrum": "Judas tree",
+  "Thiamine": "Vitamin B1",
+  "Riboflavin": "Vitamin B2",
+  "Nicotinic acid": "Vitamin B3",
+  "Niacin": "Vitamin B3",
+  "Pantothenic acid": "Vitamin B5",
+  "Pyridoxine": "Vitamin B6",
+  "Biotin": "Vitamin B7",
+  "Folate": "Vitamin B9",
+  "Phoenicopterus": "Flamingo",
+  "Regulus": "Goldcrest",
+  "Fringilla": "Chaffinch",
+  "Picus": "Woodpecker",
+  "Leptoptilos": "Marabou stork",
+  "Batomorphi": "Ray",
+  "Gobiidae": "Goby",
+  "Thunnus": "Tuna",
+  "Squalius cephalus": "European chub",
+  "Lophius piscatorius": "Anglerfish",
+  "Esox": "Pike",
+  "Gadus": "Cod",
+  "Mullus barbatus": "Red mullet",
+  "Epinephelus marginatus": "Dusky grouper",
+  "Latimeria": "Coelacanth",
+  "Trachurus": "Horse mackerel",
+  "Diplodus vulgaris": "Common two-banded sea bream",
+  "Diplodus annularis": "Annular sea bream",
+  "Atherina": "Sand smelt",
+  "Spicara smaris": "Picarel",
+  "Umbrina cirrosa": "Shi drum",
+  "Lagocephalus sceleratus": "Silver-cheeked toadfish",
+  "Gaidropsarus": "Rockling",
+  "Acipenser": "Sturgeon",
+  "Bombyx mori": "Silkworm",
+  "Gryllidae": "Cricket",
+  "Caelifera": "Grasshopper",
+  "Tabanidae": "Horse-fly",
+  "Cimex lectularius": "Bed bug",
+  "Phasmatodea": "Stick insect",
+  "Coccinella septempunctata": "Ladybug",
+  "Pentatomidae": "Stink bug",
+  "Forficula auricularia": "Earwig",
+  "Silphidae": "Carrion beetle",
+  "Dynastinae": "Rhinoceros beetle",
+  "Lampyris noctiluca": "Firefly",
+  "Drosophila melanogaster": "Fruit fly",
+  "Blaps mortisaga": "Churchyard beetle",
+  "Lilium": "Lily",
+  "Nelumbo nucifera": "Lotus",
+  "Viola": "Violet",
+  "Narcissus": "Daffodil",
+  "Achillea millefolium": "Yarrow",
+  "Lavandula": "Lavender",
+  "Dianthus": "Carnation",
+  "Mimosa pudica": "Sensitive plant",
+  "Nymphaea": "Water lily",
+  "Ranunculus": "Buttercup",
+  "Centaurea cyanus": "Cornflower",
+  "Calendula officinalis": "Marigold",
+  "Hypericum perforatum": "St. John's wort",
+  "Syringa": "Lilac",
+  "Myosotis": "Forget-me-not",
+  "Hibiscus × rosa-sinensis": "Hibiscus",
+  "Galanthus": "Snowdrop",
+  "Primula": "Primrose",
+  "Passiflora": "Passion flower",
+  "Mirabilis jalapa": "Four o'clock flower",
+  "Malva sylvestris": "Common mallow",
+  "Vinca": "Periwinkle",
+  "Tropaeolum majus": "Nasturtium",
+  "Ipomoea": "Morning glory",
+  "Hydrangea macrophylla": "Hydrangea",
+  "Strelitzia": "Bird of paradise flower",
+  "Alcea": "Hollyhock",
+  "Antirrhinum majus": "Snapdragon",
+  "Matthiola": "Stock",
+  "Zantedeschia": "Calla lily",
+  "Tagetes patula": "French marigold",
+  "Fritillaria imperialis": "Crown imperial",
+  "Narcissus jonquilla": "Jonquil",
+  "Papaver rhoeas": "Poppy",
+  "Viola tricolor": "Wild pansy",
+  "Common sunflower": "Sunflower",
+  "Olea europaea": "Olive tree",
+  "Arecaceae": "Palm tree",
+  "Morus": "Mulberry",
+  "Populus": "Poplar",
+  "Tilia": "Linden",
+  "Fraxinus": "Ash",
+  "Crataegus": "Hawthorn",
+  "Citrus × sinensis": "Orange tree",
+  "Ginkgo biloba": "Ginkgo",
+  "Cedrus": "Cedar",
+  "Cupressus": "Cypress",
+  "Prunus cerasus": "Sour cherry",
+  "Sorbus": "Rowan",
+  "Adansonia": "Baobab",
+  "Pinus sylvestris": "Scots pine",
+  "Coffea": "Coffee tree",
+  "Taxus baccata": "Yew",
+  "Diospyros kaki": "Persimmon",
+  "Mespilus germanica": "Medlar",
+  "Platanus": "Plane tree",
+  "Salix babylonica": "Weeping willow",
+  "Santalum album": "Sandalwood",
+  "Pinus pinea": "Stone pine",
+  "Pinus nigra": "Black pine",
+  "Pistacia lentiscus": "Mastic tree",
+  "Ficus elastica": "Rubber fig",
+  "Aesculus": "Horse chestnut",
+  "Laurus": "Laurel",
+  "Pistacia terebinthus": "Terebinth",
+  "Pinus brutia": "Turkish pine",
+  "Celtis": "Hackberry",
+  "Eucalyptus camaldulensis": "Eucalyptus",
+  "Liquidambar orientalis": "Oriental sweetgum",
+  "Theobroma cacao": "Cacao tree",
+  "Elaeagnus": "Oleaster",
+  "Pyrus elaeagrifolia": "Wild pear",
+  "Magnetic levitation": "Maglev",
+  "High-speed rail": "High-speed train",
+  "The Adventures of Pinocchio": "Pinocchio",
+  "Alfa Romeo in Formula One": "Alfa Romeo",
+  "Mercedes-Benz in Formula One": "Mercedes-Benz",
+  "Audi in Formula One": "Audi",
+  "Renault in Formula One": "Renault",
+  "Aston Martin in Formula One": "Aston Martin",
+  "Honda in Formula One": "Honda",
+  "Cadillac in Formula One": "Cadillac",
+  "Porsche in Formula One": "Porsche",
+  "Washington, D.C.": "Washington, D.C.",
+  "Tripoli, Libya": "Tripoli",
+  "Kingston, Jamaica": "Kingston",
+  "Concepción, Chile": "Concepción",
+  "Trentino-Alto Adige/Südtirol": "Trentino-Alto Adige",
+  "Natural History Museum, London": "Natural History Museum",
+  "National Portrait Gallery, London": "National Portrait Gallery",
+  "Science Museum, London": "Science Museum",
+  "Museum of Fine Arts, Boston": "Museum of Fine Arts",
+  "Kingdom of the Netherlands": "Netherlands"
+ }
+}

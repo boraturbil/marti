@@ -1,0 +1,26 @@
+(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["olimpiyat_sehri"]={
+"id":"olimpiyat_sehri","asOf":"2026-11","closed":true,"expect":23,"yearKind":"ilk-ev-sahipligi","sources":["wikidata"],"license":["CC0"],"cols":["label","aliases","year","src","sl","f","years"],"rows":[
+["Paris",["City of Light","City of Love","Lutetia"],1900,"Q90",367,4,[1900,1924,2024]],
+["London",["London UK","Londinium","Loñ","Lundenwic","Londinio","Londini","Londiniensium","Augusta","Trinovantum","Kaerlud"],1908,"Q84",357,4,[1908,1948,2012]],
+["Rome",["The Eternal City","City of Seven Hills","Eternal City","The City of Marble","City of Marble","The Capital of the World","Capital of the World","Roma"],1960,"Q220",344,4,null],
+["Moscow",["City of Moscow","Mosky","Moskovĭ","Moskvi","Moskve","Moskva"],1980,"Q649",338,4,null],
+["Berlin",["DE-BE"],1936,"Q64",334,4,null],
+["Beijing",["Beiping","Peiping","Yanjing","Zhongdu","Khanbaliq","BJ","Pekin","Shuntian","Shuntianfu","Pe-king"],2008,"Q956",306,4,null],
+["Tokyo",["Tokyo-to","Tokyo Metropolis","Tokio","Tokyo Prefecture","Tokei","Edo","Jedo","Yedo","Tokyo Metropolitan prefecture"],1964,"Q1490",304,4,[1964,2020]],
+["Rio de Janeiro",["Rio de Janeiro city","City of Río de Janeiro","Rio"],2016,"Q8678",303,4,null],
+["Helsinki",["Helsingia","Helsingin kaupunki","Stadi","Hesa","Helsingfors"],1952,"Q1757",293,4,null],
+["Athens",["Athens city","Athenae"],1896,"Q1524",289,4,[1896,2004]],
+["Amsterdam",["Mokum","A'dam"],1928,"Q727",286,4,null],
+["Los Angeles",["Pink City","La La Land","Tinsel Town","City of Angels","City of Los Angeles","Double Dubuque","LA"],1932,"Q65",280,4,[1932,1984]],
+["Stockholm",["Sthlm"],1912,"Q1754",279,4,null],
+["Sydney",["Emerald City","Harbour City","Port Jackson","Greater Sydney","Gadi","Eora","Gadigal","Warrane"],2000,"Q3130",266,4,null],
+["Mexico City",["Mexico D.F.","City of Mexico","Mexico","CDMX","Ciudad de México"],1968,"Q1489",260,4,null],
+["Seoul",["Seoul Special City","Sŏul T'ŭkpyŏlsi","Wiryeseong","Namgyeong","Hanseong","Hanyang","Keijō","Keijou","Gyeongseong"],1988,"Q8684",260,4,null],
+["Barcelona",["B'na","Barcelona City","City of Barcelona","BCN"],1992,"Q1492",246,4,null],
+["Munich",["Muenchen","Monachium","München","Minga"],1972,"Q1726",241,6,null],
+["Melbourne",["Greater Melbourne","Naarm","Narrm","Melbs"],1956,"Q3141",210,4,null],
+["Atlanta",["Terminus","The Big Peach","Hotlanta","The ATL","The A","Marthasville"],1996,"Q23556",209,4,null],
+["Montreal",["City of Montreal","Ville de Montréal","Montreal/Tiohtia:ke","Tiohtia:ke/Montreal"],1976,"Q340",195,4,null],
+["Antwerp",["City of Antwerp","Anvers","Antwerpen"],1920,"Q12892",166,4,null],
+["St. Louis",["City of St. Louis","St. Louis City","STL"],1904,"Q38022",139,4,null]
+]};})(typeof window!=="undefined"?window:globalThis);

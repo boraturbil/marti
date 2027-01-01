@@ -1,0 +1,25 @@
+(function(r){(r.PUSULLA_POOLS=r.PUSULLA_POOLS||{})["satranc_sampiyon"]={
+"id":"satranc_sampiyon","asOf":"2026-11","closed":true,"expect":22,"yearKind":null,"sources":["wikidata"],"license":["CC0"],"cols":["label","aliases","year","src","sl","f"],"rows":[
+["Garry Kasparov",["Gary Kasparov","Garry Kimovich Kasparov","Garik Kimovich Weinstein","Kasparov"],null,"Q28614",121,0],
+["Bobby Fischer",["Robert James Fischer","Boby Fischer","Fischer"],null,"Q41314",117,0],
+["Magnus Carlsen",["Sven Magnus Øen Carlsen","Magnus Øen Carlsen","Carlsen"],null,"Q106807",113,0],
+["Viswanathan Anand",["Vishwanathan Anand","Anand"],null,"Q45747",103,0],
+["Anatoly Karpov",["Anatoly Yevgenyevich Karpov","Karpov"],null,"Q131674",91,0],
+["José Raúl Capablanca",["J. R. Capablanca","Capablanca"],null,"Q160702",89,0],
+["Emanuel Lasker",["Lasker"],null,"Q57095",88,0],
+["Alexander Alekhine",["Alexander Alexandrovich Alekhine","Alexander Aleksandrovich Alekhine","Alekhine"],null,"Q131374",86,0],
+["Mikhail Botvinnik",["Mikhail Moiseyevich Botvinnik","Botvinnik"],null,"Q178865",84,0],
+["Boris Spassky",["Boris Vasselievich Spassky","Boris Vasilievich Spassky","Spassky"],null,"Q177310",84,0],
+["Mikhail Tal",["Mikhail Nekhemievich Tal","Mihails Tāls","Tal"],null,"Q102664",80,0],
+["Tigran Petrosian",["Tigran Vartanovich Petrosian","Petrosian"],null,"Q180636",78,0],
+["Max Euwe",["Machgielis Euwe","Euwe"],null,"Q173714",77,0],
+["Vladimir Kramnik",["Vladimir Borisovich Kramnik","Kramnik"],null,"Q161092",75,0],
+["Wilhelm Steinitz",["William Steinitz","Steinitz"],null,"Q102648",74,0],
+["Gukesh Dommaraju",["Gukesh D","D. Gukesh","Dommaraju Gukesh","Dommaraju"],null,"Q56026072",70,0],
+["Vasily Smyslov",["Vasily Vasilyevich Smyslov","Smyslov"],null,"Q104148",65,0],
+["Veselin Topalov",["Veselin A. Topalov","Veselin Aleksandrov Topalov","Veselin Alexandrov Topalov","Topalov"],null,"Q172798",65,0],
+["Ding Liren",["Ting Li-žen","Liren"],null,"Q1191198",64,0],
+["Ruslan Ponomariov",["Ruslan Olegovich Ponomariov","Ruslan Olehovych Ponomariov","Ponomariov"],null,"Q207723",56,0],
+["Alexander Khalifman",["Alexander Valeryevich Khalifman","Khalifman"],null,"Q106374",53,0],
+["Rustam Kasimdzhanov",["Kasimdzhanov"],null,"Q489015",52,0]
+]};})(typeof window!=="undefined"?window:globalThis);

@@ -1,0 +1,313 @@
+# id|SUBJECT|article|scope (closed pools)|authority
+# following lines: wrong answers => reason
+tarayici|WEB BROWSER|a
+Google, Bing, Yahoo => This is a search engine, not a web browser.
+Windows, macOS, Linux, Android, iOS => This is an operating system, not a web browser.
+isletim_sistemi|OPERATING SYSTEM|an
+Chrome, Google Chrome, Firefox, Safari, Edge, Opera => This is a web browser, not an operating system.
+Photoshop, Word, Excel, Spotify, WhatsApp => This is an app, not an operating system.
+oyun_konsolu|GAME CONSOLE|a
+Computer, PC, Laptop, Phone, iPhone, iPad, Tablet => This is a general device, not a game console.
+Minecraft, FIFA, GTA, Mario, Zelda => This is a video game, not a console.
+sosyal_medya|SOCIAL MEDIA PLATFORM|a
+Google, Chrome, Amazon, eBay, Netflix => This is a search engine, browser, shop or streaming service, not social media.
+Television, TV, Radio, Newspaper => This is traditional media, not a social media platform.
+video_oyunu|VIDEO GAME|a
+PlayStation, Xbox, Nintendo, Atari => This is a console or a company, not a video game.
+Uno, Poker, Scrabble, Backgammon => This is a board or card game, not a video game.
+otomobil_markasi|CAR BRAND|a
+Corolla, Civic, Golf, Mustang, Model 3, Passat => This is a car model, not a brand.
+Boeing, Airbus => This company makes aircraft, not cars.
+havayolu|AIRLINE|an
+Boeing, Airbus, Cessna, Embraer => This is an aircraft maker, not an airline.
+Heathrow, JFK, LAX, Changi => This is an airport, not an airline.
+film|MOVIE|a
+Breaking Bad, Game of Thrones, Friends, Money Heist => This is a TV series, not a movie.
+Netflix, Cinema, IMDb, Hollywood => This is not the title of a movie.
+para_birimi|CURRENCY|a|Official currencies in use today|ISO 4217 / Wikidata
+Bitcoin, Ethereum, Tether, Gold, Silver => This is a cryptocurrency or a commodity, not an official currency.
+French franc, Deutsche Mark, German mark, Italian lira, Spanish peseta, Greek drachma => This currency is no longer in use.
+cikolata_markasi|CHOCOLATE BRAND|a
+Lay's, Doritos, Pringles, Cheetos => This is a snack brand, not a chocolate brand.
+Coca-Cola, Pepsi, Fanta, Red Bull => This is a drink brand, not a chocolate brand.
+Dark chocolate, Milk chocolate, White chocolate, Cocoa => This is a type of chocolate or an ingredient, not a brand.
+spor_markasi|SPORTSWEAR BRAND|a
+Gucci, Prada, Louis Vuitton, Chanel, Zara, H&M => This is a fashion brand, not a sportswear brand.
+Football, Basketball, Tennis, Swimming, Running => This is a sport, not a brand.
+Real Madrid, Barcelona, Manchester United => This is a sports club, not a sportswear brand.
+uygulama|MOBILE APP|a
+Android, iOS, Windows, macOS, Linux => This is an operating system, not a mobile app.
+iPhone, Samsung Galaxy, iPad => This is a device, not a mobile app.
+AutoCAD, SolidWorks, WinRAR => This is mainly desktop software, not a mobile app.
+web_sitesi|WEBSITE|a
+Google Chrome, Chrome, Safari, Firefox, Opera, Microsoft Edge => This is a web browser, not a website.
+Windows, Android, iOS, Linux => This is an operating system, not a website.
+HTML, CSS, JavaScript, HTTP => This is a web technology, not a website.
+teknoloji_sirketi|TECH COMPANY|a
+iPhone, Android, Windows, PlayStation, ChatGPT => This is a product, not a company.
+Nike, Adidas, Coca-Cola, McDonald's, Zara => This company is not a tech company.
+Elon Musk, Bill Gates, Steve Jobs, Mark Zuckerberg => This is a person, not a company.
+bilgisayar_markasi|COMPUTER BRAND|a
+Windows, macOS, Linux, Ubuntu => This is an operating system, not a computer brand.
+Nvidia, AMD, Kingston, Western Digital => This company makes computer parts, not computers.
+Google, Meta, Netflix, Spotify => This is an internet company, not a computer brand.
+yazilim|SOFTWARE PROGRAM|a
+Windows, macOS, Linux, Android, iOS => This is an operating system, not a single program.
+Python, Java, C++, JavaScript, Rust => This is a programming language, not a program.
+Processor, CPU, Graphics card, Motherboard, RAM, Keyboard => This is computer hardware, not software.
+elektronik_markasi|ELECTRONICS BRAND|an
+Television, TV, Refrigerator, Washing machine, Headphones, Phone => This is a type of device, not a brand.
+Nike, Zara, Gucci, Coca-Cola => This is a clothing or food brand, not an electronics brand.
+Best Buy, MediaMarkt, Currys => This is a store, not an electronics brand.
+fast_food|FAST FOOD CHAIN|a
+Hamburger, Burger, Pizza, French fries, Fries, Nuggets, Sandwich => This is a food, not a fast food chain.
+Starbucks, Costa Coffee, Caribou Coffee, Gloria Jean's => This is a coffee chain, not a fast food chain.
+Uber Eats, DoorDash, Deliveroo, Grubhub => This is a food delivery app, not a fast food chain.
+moda_markasi|FASHION BRAND|a
+Apple, Samsung, Sony, Toyota, BMW => This is a technology or car brand, not a fashion brand.
+Trousers, Pants, Dress, Jacket, Shirt, Shoes => This is a piece of clothing, not a brand.
+Amazon, eBay, Walmart => This is a store that sells many brands, not a fashion brand.
+gazli_icecek|SODA BRAND|a
+Evian, Volvic, Fiji Water, Dasani, Aquafina => This is a still water brand, not a soda brand.
+Lipton, Fuze Tea, Tropicana, Minute Maid => This is a juice or iced tea brand, not a soda brand.
+Heineken, Carlsberg, Budweiser, Corona => This is a beer brand, not a soda brand.
+motosiklet_markasi|MOTORCYCLE BRAND|a
+Toyota, Mercedes-Benz, Volkswagen, Ford, Renault, Fiat, Ferrari => This is a car maker, not a motorcycle brand.
+Trek, Giant, Specialized, Cannondale => This is a bicycle brand, not a motorcycle brand.
+Scooter, Chopper, Enduro, Dirt bike => This is a type of motorcycle, not a brand.
+saat_markasi|WATCH BRAND|a
+Chronograph, Automatic watch, Smartwatch, Pocket watch, Wall clock => This is a type of watch or clock, not a brand.
+Ray-Ban, Oakley, Persol => This is an eyewear brand, not a watch brand.
+Pandora, Swarovski => This is a jewelry brand, not a watch brand.
+kozmetik_markasi|COSMETICS BRAND|a
+Lipstick, Mascara, Foundation, Perfume, Shampoo, Cream => This is a product, not a brand.
+Sephora, Watsons, Rossmann, Boots, Ulta => This is a store chain, not a cosmetics brand.
+Ariel, Fairy, Domestos, Cif, Tide => This is a cleaning brand, not a cosmetics brand.
+oyuncak_markasi|TOY BRAND|a
+PlayStation, Xbox, Nintendo Switch, Game Boy => This is a game console, not a toy brand.
+Hamleys, Toys R Us, FAO Schwarz => This is a toy store, not a toy brand.
+Teddy bear, Toy car, Jigsaw puzzle, Spinning top, Kite => This is a type of toy, not a brand.
+disney_filmi|DISNEY ANIMATED MOVIE|a|Feature films of Walt Disney Animation Studios, 1937 to 2026|Walt Disney Animation Studios
+Toy Story, Finding Nemo, Cars, Up, Ratatouille, Coco, Inside Out => This is a Pixar movie, not a Walt Disney Animation Studios movie.
+Shrek, Ice Age, Madagascar, Kung Fu Panda, Anastasia => This movie was made by another studio.
+Mary Poppins, Pirates of the Caribbean, The Lion King 2 => This movie is not on the Walt Disney Animation Studios list.
+marvel_filmi|MARVEL CINEMATIC UNIVERSE MOVIE|a|Marvel Studios movies released up to November 2026|Marvel Studios
+Venom, Morbius, Madame Web, Kraven the Hunter, Logan, X-Men, Deadpool 2, The Amazing Spider-Man => This is a Marvel movie, but it is not part of the Marvel Cinematic Universe.
+Batman, Wonder Woman, Justice League, Joker, Aquaman => This is a DC movie.
+Loki, WandaVision, Avengers: Doomsday, Avengers: Secret Wars => This is a TV series or a movie that was not released yet.
+oscar_filmi|BEST PICTURE OSCAR WINNER|a|Winners of the Academy Award for Best Picture, 1st to 98th ceremony|Academy of Motion Picture Arts and Sciences
+The Shawshank Redemption, Pulp Fiction, Saving Private Ryan, Citizen Kane, La La Land, Inception, Interstellar => This movie did not win the Oscar for Best Picture.
+anime|ANIME|an
+Avatar: The Last Airbender, Ben 10, Winx Club, Miraculous, Arcane => This animation was not made in Japan, so it does not count as anime here.
+Hayao Miyazaki, Studio Ghibli => This is a director or a studio, not an anime.
+yabanci_dizi|TV SERIES|a
+Titanic, Inception, The Shawshank Redemption, The Lord of the Rings => This is a movie, not a TV series.
+Netflix, HBO, BBC, Disney+ => This is a channel or a streaming service, not a TV series.
+super_kahraman|SUPERHERO|a
+Thanos, Loki, Lex Luthor, Magneto, Green Goblin, Venom, Darth Vader, Joker => This character is a villain, not a superhero.
+Marvel, DC, Avengers, Justice League, X-Men => This is a team or a publisher, not a single hero.
+kutu_oyunu|BOARD GAME|a
+Uno, Poker, Bridge, Solitaire, Blackjack => This is a card game, not a board game.
+Minecraft, FIFA, GTA, Among Us => This is a video game.
+Hide and seek, Tag, Hopscotch, Dodgeball => This is a playground game, not a board game.
+dunya_muzesi|MUSEUM|a
+Colosseum, Eiffel Tower, Stonehenge, Taj Mahal, Pyramids => This is a monument, not a museum.
+Mona Lisa, Guernica, David => This is a work of art, not a museum.
+tablo|FAMOUS PAINTING|a
+David, The Thinker, Venus de Milo, Pietà => This is a sculpture, not a painting.
+Leonardo da Vinci, Van Gogh, Picasso, Monet, Rembrandt => This is a painter. Name a painting.
+dunya_romani|CLASSIC NOVEL|a
+Harry Potter, The Da Vinci Code, Twilight, The Hunger Games, The Kite Runner, A Game of Thrones => This is a modern bestseller. Only novels published up to 1990 count here.
+Hamlet, Romeo and Juliet, Iliad, The Iliad, Odyssey, The Odyssey, Divine Comedy => This is a play or a poem, not a novel.
+f1_takimi|FORMULA 1 TEAM|a
+Michael Schumacher, Schumacher, Lewis Hamilton, Hamilton, Max Verstappen, Verstappen, Ayrton Senna, Senna => This is a driver, not a team.
+Pirelli, Petronas, Shell, Marlboro => This is a sponsor or a supplier, not a team.
+sl_sampiyon|CHAMPIONS LEAGUE WINNER|a|Clubs that won the European Cup or the Champions League, 1956 to 2026|UEFA
+Atletico Madrid, Roma, Valencia, Bayer Leverkusen, Tottenham, Monaco => This club reached the final but never won it.
+Galatasaray, Fenerbahce, Sevilla, Napoli => This club never won the Champions League.
+stadyum|FOOTBALL STADIUM|a
+Madison Square Garden, Staples Center, O2 Arena => This is an indoor arena, not a football stadium.
+Silverstone, Monza => This is a race track, not a football stadium.
+yapay_zeka|AI MODEL OR TOOL|an
+Windows, Linux, Android, macOS => This is an operating system, not an AI tool.
+Excel, Word, Notepad, WinRAR => This is classic desktop software, not an AI tool.
+OpenAI, Anthropic, DeepMind => This is a company. Name one of its AI models or tools.
+antik_uygarlik|HISTORICAL STATE OR CIVILIZATION|a
+Germany, France, USA, Canada, Australia, Brazil => This is a modern country, not a historical state.
+Istanbul, London, New York, Paris => This is a city, not a state or a civilization.
+gezegen|PLANET OR DWARF PLANET|a|Solar System: 8 planets and 5 dwarf planets|IAU
+Sun, The Sun, Moon, The Moon, Titan, Europa, Phobos => The Sun is a star. The others are moons.
+Polaris, Sirius, Andromeda => This is a star or a galaxy outside the Solar System.
+element|ELEMENT|an|The 118 elements of the periodic table|IUPAC / Wikidata
+Water, Salt, Carbon dioxide, Ammonia, Methane, Sugar => This is a compound, not a chemical element.
+Fire, Earth, Air, Wood => This is not on the periodic table.
+Steel, Bronze, Brass => This is an alloy, not a chemical element.
+telefon_markasi|PHONE BRAND|a
+iPhone 15, Galaxy S24, Redmi Note 13 => This is a phone model, not a brand.
+Vodafone, Verizon, AT&T, T-Mobile, Orange => This is a network operator, not a phone maker.
+prog_dili|PROGRAMMING LANGUAGE|a
+English, Turkish, German, French, Spanish => This is a human language, not a programming language.
+Windows, Chrome, Photoshop => This is software, not a programming language.
+pixar|PIXAR MOVIE|a|Pixar feature films|Pixar
+Shrek, Ice Age, Madagascar, Kung Fu Panda, Despicable Me => This movie was made by another studio, not Pixar.
+The Lion King, Frozen, Moana, Aladdin, Zootopia => This is a Walt Disney Animation Studios movie, not a Pixar movie.
+dk_sampiyon|WORLD CUP WINNING COUNTRY|a|Countries that won the men's FIFA World Cup, 1930 to 2026|FIFA
+Netherlands, Portugal, Belgium, Croatia, Hungary, Mexico, USA => This country never won the men's World Cup.
+Real Madrid, Barcelona, Manchester United => This is a club, not a country.
+olimpiyat_sehri|SUMMER OLYMPICS HOST CITY|a|Cities that hosted the Summer Olympic Games|IOC
+Istanbul, Madrid, New York, Dubai, Toronto, Chicago => This city never hosted the Summer Olympics.
+Sochi, Innsbruck, Turin, Nagano, Vancouver, Salt Lake City => This city only hosted the Winter Olympics.
+dinozor|DINOSAUR|a
+Pteranodon, Pterodactyl, Pterodactylus, Quetzalcoatlus => This is a flying reptile (pterosaur), not a dinosaur.
+Mosasaurus, Plesiosaurus, Pliosaurus, Ichthyosaurus => This is a marine reptile, not a dinosaur.
+Mammoth, Woolly mammoth, Dimetrodon, Megalodon, Smilodon => This is a prehistoric animal, but not a dinosaur.
+vitamin|VITAMIN|a|The 13 vitamins defined for humans|Standard biochemistry classification
+Calcium, Iron, Magnesium, Zinc, Potassium, Iodine, Phosphorus => This is a mineral, not a vitamin.
+Omega 3, Protein, Collagen, Creatine => This is a nutrient or a supplement, not a vitamin.
+ulke|COUNTRY|a|193 UN member states plus Palestine and Vatican City|United Nations
+Europe, Asia, Africa, America, Antarctica => This is a continent, not a country.
+London, New York, Tokyo, Berlin, Paris => This is a city, not a country.
+Catalonia, Scotland, Wales, England, Texas, California, Greenland => This is not a UN member state.
+Taiwan, Kosovo => Only UN member states, Palestine and Vatican City count here.
+baskent|CAPITAL CITY|a|Capitals of 195 countries|United Nations / Wikidata
+Istanbul, New York, Sydney, Rio de Janeiro, Barcelona, Milan, Dubai, Shanghai, Toronto => This is a big city, but not the capital of its country.
+Turkey, France, Germany, Italy => This is a country, not a capital city.
+dunya_sehri|CITY|a
+Turkey, France, Japan, Germany => This is a country, not a city.
+Europe, Asia, Africa, Antarctica => This is a continent, not a city.
+abd_eyaleti|US STATE|a|The 50 states of the United States|US federal government (usa.gov)
+Los Angeles, Chicago, Miami, Las Vegas, San Francisco, Boston, Houston => This is a US city, not a state.
+Puerto Rico, Guam, DC, Washington DC, Washington D.C., District of Columbia => This is a US territory or district, not a state.
+Ontario, Quebec, Alberta => This is a Canadian province.
+kanada_eyalet|CANADIAN PROVINCE OR TERRITORY|a|10 provinces and 3 territories|Government of Canada
+Toronto, Vancouver, Montreal, Ottawa, Calgary => This is a Canadian city.
+Alaska, Washington, Michigan => This is a US state.
+col|DESERT|a
+Serengeti, Pampas, Siberian tundra => This is grassland or tundra, not a desert.
+Amazon, Congo Basin => This is a rainforest.
+yanardag|VOLCANO|a
+Everest, Mount Everest, K2, Mont Blanc, Matterhorn => This mountain is not a volcano.
+Pompeii, Herculaneum => This is a town that was buried by a volcano.
+gol|LAKE|a
+Black Sea, Mediterranean Sea, Aegean Sea, Baltic Sea, Red Sea => This is a sea, not a lake.
+Nile, Amazon, Danube, Euphrates, Mississippi => This is a river, not a lake.
+selale|WATERFALL|a
+Nile, Amazon, Zambezi => This is a river, not a waterfall.
+Grand Canyon, Old Faithful => This is not a waterfall.
+dil|LANGUAGE|a
+Latin alphabet, Cyrillic, Cyrillic alphabet, Hiragana, Katakana => This is an alphabet or a writing system, not a language.
+Python, Java, JavaScript => This is a programming language.
+Brazilian, American, Swiss, Belgian, Austrian, Mexican => There is no separate language with this name.
+kus|BIRD|a
+Bat => A bat is a flying mammal, not a bird.
+Butterfly, Bee, Dragonfly => This is an insect, not a bird.
+kopek_irki|DOG BREED|a
+Wolf, Jackal, Fox, Dingo, Hyena, Coyote => This is a wild animal, not a dog breed.
+Siamese, Maine Coon => This is a cat breed.
+kedi_irki|CAT BREED|a
+Tabby, Calico, Tortoiseshell, Tuxedo => This is a coat pattern, not a breed.
+Lion, Tiger, Leopard, Cheetah, Cougar, Puma, Lynx => This is a wild cat, not a cat breed.
+Golden Retriever, Poodle, Bulldog => This is a dog breed.
+balik|FISH|a
+Dolphin, Whale, Blue whale, Seal => This is a marine mammal, not a fish.
+Octopus, Squid, Shrimp, Crab, Lobster, Mussel, Jellyfish, Starfish => This is an invertebrate, not a fish.
+bocek|INSECT|an
+Spider, Scorpion, Tarantula, Tick => This is an arachnid, not an insect.
+Worm, Earthworm, Snail, Slug, Millipede, Centipede => This is not an insect. Insects have six legs.
+cicek|FLOWER|a
+Pine, Oak, Poplar, Plane tree => This is a tree.
+Parsley, Lettuce, Spinach => This is a vegetable or a herb, not a flower.
+agac|TREE|a
+Rose, Tulip, Daisy, Orchid => This is a flower.
+Wheat, Corn, Tomato, Strawberry, Watermelon => This plant is not a tree.
+olcu_birimi|UNIT OF MEASUREMENT|a
+Ruler, Scale, Thermometer, Stopwatch, Tape measure => This is a measuring tool, not a unit.
+Length, Weight, Temperature, Speed, Volume => This is a quantity, not a unit.
+burc|ZODIAC SIGN|a|The 12 signs of the Western zodiac|Western astrology
+Dragon, Rat, Monkey, Tiger, Rabbit, Snake => This is a Chinese zodiac animal. The question is about the 12 Western signs.
+Ophiuchus, Ursa Major, Orion => This is a constellation, not one of the 12 signs.
+Mercury, Venus, Mars, Jupiter, Sun => This is a planet or a star, not a zodiac sign.
+abd_baskani|US PRESIDENT|a|The 45 people who have been president of the United States|The White House
+Benjamin Franklin, Alexander Hamilton => This Founding Father was never president.
+Hillary Clinton, Kamala Harris, Al Gore, Bernie Sanders, John McCain, Mitt Romney => This politician was never president.
+Henry Kissinger, Martin Luther King, Winston Churchill => This person was never president of the United States.
+filozof|PHILOSOPHER|a
+Albert Einstein, Charles Darwin, Galileo Galilei => This person is known as a scientist, not as a philosopher.
+Leo Tolstoy, Dante => This person is a writer and does not count as a philosopher here.
+ressam|PAINTER|a
+Auguste Rodin, Rodin => This person was a sculptor, not a painter.
+Mona Lisa, Guernica, The Starry Night, Starry Night => This is a painting. Name a painter.
+kasif|EXPLORER|an
+Yuri Gagarin, Neil Armstrong, Buzz Aldrin => This person was an astronaut and does not count as an explorer here.
+Thomas Edison, Nikola Tesla, Alexander Graham Bell, Alexander Fleming => This person was an inventor or a scientist, not an explorer.
+muharebe|HISTORICAL WAR OR BATTLE|a
+Treaty of Versailles, Treaty of Lausanne, Treaty of Westphalia => This is a treaty, not a war.
+Russo-Ukrainian War, Ukraine War, Gaza War, Cold War => Ongoing conflicts and the Cold War do not count here.
+French Revolution, Industrial Revolution, Renaissance, Reformation => This is a historical event or period, not a war or a battle.
+yunan_tanri|GREEK GOD OR GODDESS|a
+Jupiter, Neptune, Mars, Venus, Minerva, Mercury, Cupid, Vulcan, Juno, Diana => This is a name from Roman mythology.
+Odin, Thor, Loki, Ra, Anubis, Osiris, Isis => This god is from Norse or Egyptian mythology.
+Achilles, Odysseus, Perseus, Theseus, Medusa, Minotaur, Pegasus => This is a hero or a creature, not a god.
+nobel_edebiyat|NOBEL PRIZE WINNER IN LITERATURE|a|Winners of the Nobel Prize in Literature, 1901 to 2026|NobelPrize.org
+Leo Tolstoy, Tolstoy, James Joyce, Joyce, Franz Kafka, Kafka, Jorge Luis Borges, Virginia Woolf, Haruki Murakami => This writer never won the Nobel Prize in Literature.
+Albert Einstein, Marie Curie => This person won a Nobel Prize in another field.
+dunya_yazari|WRITER|a
+Sherlock Holmes, Hamlet, Don Quixote, Harry Potter, Raskolnikov => This is a character, not a writer.
+Les Misérables, Crime and Punishment, War and Peace, The Metamorphosis, The Alchemist => This is a book, not a writer.
+firavun|EGYPTIAN PHARAOH|an
+Nefertiti, Nefertari, Tiye, Ankhesenamun => This is a royal wife and does not count as a pharaoh here.
+Imhotep => Imhotep was an architect and adviser, not a pharaoh.
+Ra, Anubis, Osiris, Horus, Amun => This is an Egyptian god, not a pharaoh.
+futbolcu|FOOTBALL PLAYER (SOCCER)|a
+Michael Jordan, Roger Federer, Usain Bolt, Michael Schumacher, Tom Brady => This athlete is not a soccer player.
+Real Madrid, Barcelona, Manchester United => This is a club, not a player.
+tenisci|TENNIS PLAYER|a
+Ma Long, Zhang Jike => This athlete plays table tennis.
+Wimbledon, Roland Garros, US Open => This is a tournament, not a tennis player.
+nba_oyuncusu|NBA PLAYER|an
+Los Angeles Lakers, Lakers, Chicago Bulls, Golden State Warriors => This is an NBA team, not a player.
+Lionel Messi, Tom Brady, Tiger Woods => This athlete is not an NBA player.
+ballon_dor|BALLON D'OR WINNER|a|Winners of the men's Ballon d'Or, 1956 to 2026|France Football
+Xavi, Iniesta, Andres Iniesta, Thierry Henry, Henry, Neymar, Maradona, Pele, Paolo Maldini, Maldini, Buffon, Lewandowski, Mbappe, Haaland, Lamine Yamal, Raul => This player never won the men's Ballon d'Or.
+Alexia Putellas, Aitana Bonmati, Megan Rapinoe, Ada Hegerberg => This question is about the men's award. This player won the women's award.
+dk_ev_sahibi|WORLD CUP HOST COUNTRY|a|Countries that hosted the men's FIFA World Cup, 1930 to 2026|FIFA
+Morocco, Portugal, Paraguay, Saudi Arabia => This country is planned as a future host. It has not hosted yet.
+Turkey, Netherlands, Belgium, Australia, China, Greece => This country never hosted the men's World Cup.
+satranc_sampiyon|WORLD CHESS CHAMPION|a|World champions, open section (FIDE champions 1999 to 2006 included)|FIDE
+Judit Polgar, Viktor Korchnoi, Korchnoi, Hikaru Nakamura, Nakamura, Fabiano Caruana, Caruana, Paul Morphy, Morphy, Ian Nepomniachtchi => This player never won the world title.
+Hou Yifan, Ju Wenjun, Susan Polgar => This player won the women's title. This question is about the open title.
+cizgi_karakter|CARTOON CHARACTER|a
+Looney Tunes, The Simpsons, The Smurfs, South Park => This is a series. Name one character.
+Walt Disney, Matt Groening => This is a real person, not a cartoon character.
+oyun_karakteri|VIDEO GAME CHARACTER|a
+Minecraft, GTA, FIFA, The Legend of Zelda, Tomb Raider, God of War, Mortal Kombat => This is a game. Name a character.
+Batman, Mickey Mouse, Shrek, Darth Vader => This character was not created for a video game.
+hp_karakter|HARRY POTTER CHARACTER|a
+Gandalf, Frodo, Merlin, Percy Jackson, Aslan => This character is from another story.
+Daniel Radcliffe, Emma Watson, Rupert Grint, J. K. Rowling, JK Rowling => This is a real person (an actor or the author).
+Hogwarts, Gryffindor, Slytherin, Quidditch, Dementor => This is a place, a house, a sport or a creature, not a character.
+masal|FAIRY TALE|a
+Hans Christian Andersen, Andersen, Brothers Grimm, Grimm, Aesop, Perrault => This is an author or a collector. Name a fairy tale.
+The Little Prince, Heidi, Harry Potter, Alice in Wonderland, Peter Pan => This is a novel or a play, not a fairy tale.
+dans|DANCE|a
+Rock, Pop, Jazz music, Blues, Reggae => This is a music style, not a dance.
+Pilates, Yoga, Gymnastics, Aerobics => This is a type of exercise, not a dance.
+yabanci_sarkici|SINGER OR BAND|a
+Mozart, Beethoven, Chopin, Bach => This is a composer, not a singer or a band.
+Spotify, YouTube, MTV => This is a service or a channel, not a singer or a band.
+yonetmen|FILM DIRECTOR|a
+Leonardo DiCaprio, Brad Pitt, Tom Hanks, Johnny Depp => This person is known as an actor, not as a director.
+Hans Zimmer, John Williams => This person is a film composer.
+nba_takimi|NBA TEAM|an|The 30 current NBA teams|National Basketball Association (NBA)
+Real Madrid, Panathinaikos, Olympiacos, Fenerbahce => This is a European basketball team, not an NBA team.
+Seattle SuperSonics, Harlem Globetrotters => This is not one of the 30 current NBA teams.
+ulasim_araci|VEHICLE|a
+Bridge, Tunnel, Highway, Motorway, Airport, Pier, Bus stop => This is a place or a structure, not a vehicle.
+Wheel, Steering wheel, Propeller => This is a part of a vehicle.
+alman_eyaleti|GERMAN STATE|a|The 16 states of Germany|Federal Government of Germany
+Munich, Cologne, Frankfurt, Stuttgart, Dortmund, Düsseldorf, Leipzig, Dresden => This is a German city, not a state.
+Tyrol, Vienna, Salzburg => This is an Austrian state.
+Prussia, Westphalia, Franconia => This is a historical region, not a state today.
+italya_bolgesi|REGION OF ITALY|a|The 20 regions of Italy|ISTAT
+Rome, Milan, Naples, Venice, Florence, Turin, Palermo, Bologna => This is an Italian city, not a region.
+Provence, Catalonia, Andalusia, Bavaria => This region is not in Italy.
