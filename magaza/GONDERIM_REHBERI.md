@@ -9,7 +9,7 @@ Uygulama kimliği `com.pusulla.app`: ilk yüklemeden sonra DEĞİŞTİRİLEMEZ.
 3. `HAK_KONTROLU.md` maddelerini gözden geçir.
 4. Yükleme anahtarı klasörünü (`%USERPROFILE%\pusulla-anahtar`) güvenli bir yere yedekle. Parola aynı klasörde. Depoya KOYMA.
 
-5. Sıralama sunucusunu kur (`sunucu/KURULUM.md`), sonra `ayar.json` içinde `siralama` alanını `true` yap. Kapalı kalırsa oyun sıralamasız yayınlanır; o durumda `BEYANLAR.md` içindeki veri toplama cevapları "Hayır / Data Not Collected" olmalı ve `PrivacyInfo.xcprivacy` eski boş haline dönmeli.
+5. Sıralama sunucusu kuruldu ve açık (1 Ocak 2027); `BEYANLAR.md` içindeki cevaplar buna göre.
 
 ## 1. Tarayıcı
 - Hazır klasör: `yayin/dist/web` (`node yayin/paketle.mjs` üretir). Herhangi bir statik barındırmaya olduğu gibi konur.
@@ -35,4 +35,4 @@ Uygulama kimliği `com.pusulla.app`: ilk yüklemeden sonra DEĞİŞTİRİLEMEZ.
 
 ## Denetim komutları
 - `node yayin/dene.mjs app 360x640` ve `node yayin/dene.mjs web 1366x768`: paketi tarayıcı motorunda baştan sona oynatır, hata/taşma/dış istek yazar.
-- `node magaza/gorsel.mjs [telefon|tablet|iphone|ipad|afis]`: mağaza görsellerini yeniden üretir.
+- `node magaza/gorsel.mjs [telefon|tablet|iphone|ipad|afis]`: mağaza görsellerini yeniden üretir. Günün sorularını gösterir; ikinci soruda marka ya da film karakteri varsa başına `ATLA=1` yaz.
