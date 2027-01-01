@@ -6,6 +6,8 @@
 - Android: `bash yayin/android-derle.sh` -> signed .aab/.apk in `yayin/dist/android`. The upload key is OUTSIDE the repo; never commit it. iOS: no Mac needed, `.github/workflows/ios.yml` (unsigned build + simulator on push; signed upload by hand, needs 4 repo secrets). Web: `.github/workflows/web.yml`, by hand, needs Pages enabled by the repo owner.
 - Checks: `node yayin/dene.mjs app|web WxH` plays the package start to finish; `node magaza/gorsel.mjs` rebuilds store screenshots.
 - Verified 2027-01-01 on CI (commit b155653): Android emulator (offline, keyboard, Back prompt, share sheet) and iPhone + iPad simulators (keyboard, share sheet). iOS keyboard fix: App.swift ignores only the container safe area, so SwiftUI shrinks the view; do not set the Keyboard plugin back to native resize. NOT verified: real phones, sound by ear, the signed iOS upload job.
+- Website: pusulla.com on our own server (the one that runs the Izmir game), files in `/srv/pusulla/guncel` (symlink to `surumler/<date>`), served by the shared Caddy. Deploy with `yayin/sunucu-yukle.sh`; no Caddy change needed. Only ever `systemctl reload caddy`, never restart (live game sockets). Izmir's `kur.sh` rewrites the whole Caddyfile and would drop the Pusulla blocks. 2027-01-01: server ready, waiting for the GoDaddy A record; after it, test the real address (certificate, www, play-through, offline).
+- The .aab/.apk and the store share screenshots were built before `site` was set; rebuild once the support e-mail is in `ayar.json`.
 - Known: `walk_sync_test` fails on this PC before these changes too (page script not ready in time: `startDaily` of undefined).
 
 ## UPDATE 2026-12-06 (dal `claude/new100-finish`; read first)

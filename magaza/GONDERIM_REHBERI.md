@@ -4,14 +4,15 @@ Sürüm, ad, site ve iletişim tek yerde: `yayin/ayar.json`. Her yeni yüklemede
 Uygulama kimliği `io.pusulla.app`: ilk yüklemeden sonra DEĞİŞTİRİLEMEZ.
 
 ## 0. Önce (sahibinin yapması gerekenler)
-1. `pusulla.io` alan adını al (1 Ocak 2027'de kayıtlı görünmüyordu). Sonra `ayar.json` içinde `site` = `pusulla.io`.
+1. Alan adı `pusulla.com` (alındı, `ayar.json` içinde yazılı). DNS: `@` için tek A kaydı sunucunun IP adresine, `www` için CNAME `@`; eski park kayıtları ve yönlendirme silinir, ad sunucuları değişmez.
 2. Destek e-postası aç, `ayar.json` içinde `iletisim` alanına yaz. İki alan da paketi değiştirir; ardından yeniden derle.
 3. `HAK_KONTROLU.md` maddelerini gözden geçir.
 4. Yükleme anahtarı klasörünü (`%USERPROFILE%\pusulla-anahtar`) güvenli bir yere yedekle. Parola aynı klasörde. Depoya KOYMA.
 
 ## 1. Tarayıcı
 - Hazır klasör: `yayin/dist/web` (`node yayin/paketle.mjs` üretir). Herhangi bir statik barındırmaya olduğu gibi konur.
-- GitHub Pages: depo sahibi Settings > Pages > Source = GitHub Actions yapar; dal `main`'e alındıktan sonra Actions > Web > Run workflow. Alan adı Pages ayarına yazılır, DNS yönlendirilir.
+- Kendi sunucumuz (kullanılan yol): `node yayin/paketle.mjs`, sonra `PUSULLA_SUNUCU=kullanici@sunucu PUSULLA_ANAHTAR=~/.ssh/anahtar bash yayin/sunucu-yukle.sh`. Geri alma komutu betiğin başında yazılı.
+- GitHub Pages yalnız yedek yol (`web.yml`).
 - Gizlilik adresi: `https://<site>/gizlilik.html`. İki mağaza da bu adresi ister, o yüzden web önce yayına girmeli.
 
 ## 2. Google Play

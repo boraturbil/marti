@@ -1,6 +1,6 @@
 /* Çevrimdışı oynama. Kabuk (kod, veri, yazı tipi) kurulurken alınır; arka planlar ilk görüldüğünde saklanır. Ses dosyaları (Range isteği) doğrudan ağdan gelir. */
 const SURUM = '__SURUM__';
-const KABUK = 'pusulla-kabuk-' + SURUM, RESIM = 'pusulla-resim-v1';
+const KABUK = 'pusulla-kabuk-' + SURUM, RESIM = 'pusulla-resim-__RESIM__';
 const DOSYALAR = __DOSYALAR__;
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(KABUK).then((c) => c.addAll(DOSYALAR.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));

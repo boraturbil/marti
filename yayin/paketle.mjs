@@ -78,7 +78,9 @@ for (const [hedef, web] of [[WEB, true], [APP, false]]) {
   const kabuk = ['./', 'kopru.js', 'surum.js', 'yayin.css', 'gizlilik.html', 'manifest.webmanifest', 'simge/192.png', ...[...liste].filter((f) => !f.startsWith('sound/') && !f.endsWith('.txt') && !/assets\/paper\/bg_(?!bogaz\.)/.test(f))];
   const oz = crypto.createHash('sha256');
   for (const f of kabuk) oz.update(f).update(fs.readFileSync(path.join(hedef, f === './' ? 'index.html' : f)));
-  yaz('sw.js', oku(path.join(Y, 'sw.js')).replace('__SURUM__', oz.digest('hex').slice(0, 12)).replace('__DOSYALAR__', () => JSON.stringify(kabuk)));
+  const rz = crypto.createHash('sha256');
+  for (const f of [...liste].filter((f) => f.endsWith('.webp')).sort()) rz.update(f).update(fs.readFileSync(path.join(hedef, f)));
+  yaz('sw.js', oku(path.join(Y, 'sw.js')).replace('__RESIM__', rz.digest('hex').slice(0, 12)).replace('__SURUM__', oz.digest('hex').slice(0, 12)).replace('__DOSYALAR__', () => JSON.stringify(kabuk)));
 }
 const boy = [...liste].reduce((t, f) => t + fs.statSync(path.join(V3, f)).size, 0);
 console.log(`Paket hazır: ${liste.size} oyun dosyası, ${(boy / 1048576).toFixed(1)} MB. Sürüm ${ayar.surum}.`);
