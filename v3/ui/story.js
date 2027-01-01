@@ -6,7 +6,7 @@
   var P = global.PUSULLA;
   var ui = P && P.ui;
   if (!ui) return;
-  var U = ui.util, h = U.h, doc = global.document;
+  var U = ui.util, tx = P.t, h = U.h, doc = global.document;
 
   var W = 1080, H = 1920; // Instagram üst/alt ~250 px arayüz altında kalır: içerik 236..1660 arasında
   var SRC = { bg: 'assets/paper/bg_bogaz.webp', cat: 'assets/paper/cat_happy.webp', rose: 'assets/paper/pusula.webp' };
@@ -164,7 +164,7 @@
     c.fillStyle = '#6f5d70'; c.font = '700 54px ' + FONT; c.fillText(mx, sx + sw + 6, y + 178);
     c.textAlign = 'center';
     c.fillStyle = INK; c.font = '700 40px ' + FONT;
-    c.fillText('puan' + (d.streak ? '  ·  seri ' + d.streak + ' gün' : ''), W / 2, y + 228);
+    c.fillText(tx('sh.points') + (d.streak ? tx('sh.streak', { n: d.streak }) : ''), W / 2, y + 228);
     // 8 mod x 3 soru kareleri (cevaplar gizli)
     var legs = d.legs || [], n = legs.length || 8, cell = 26, cg = 5, colW = 3 * cell + 2 * cg, gapX = 16;
     var gx = W / 2 - (n * colW + (n - 1) * gapX) / 2, gy = y + 256;
@@ -179,7 +179,7 @@
     }
     c.fillStyle = '#6f5d70'; c.font = '700 34px ' + FONT;
     var site = (P.config && P.config.SITE) || '';
-    c.fillText(site ? 'Sen de oyna: ' + site : 'Sen de oyna: Pusulla', W / 2, y + 330);
+    c.fillText(tx('sh.playToo', { site: site ? site + (P.lang === 'en' ? '/en' : '') : 'Pusulla' }), W / 2, y + 330);
     c.restore();
   }
 
@@ -192,7 +192,7 @@
       var rand = rng((d.dayNumber || 1) * 7919 + (d.score || 0));
       drawBg(c, im.bg);
       drawLogo(c, im.rose, rand);
-      drawRibbon(c, 'Günün oyunu' + (d.dayNumber ? ' #' + d.dayNumber : ''));
+      drawRibbon(c, tx('s.dayGame') + (d.dayNumber ? ' #' + d.dayNumber : ''));
       drawConfetti(c, rand);
       drawCat(c, im.cat);
       drawCard(c, d, rand);
@@ -219,12 +219,12 @@
   }
   function open(d, status) {
     close();
-    var note = h('p', { class: 'story-note', role: 'status', 'aria-live': 'polite', text: 'Görsel hazırlanıyor…' });
+    var note = h('p', { class: 'story-note', role: 'status', 'aria-live': 'polite', text: tx('sh.preparing') });
     var frame = h('div', { class: 'story-frame' });
     var acts = h('div', { class: 'story-acts' });
-    var win = h('div', { class: 'story-win', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Paylaşım görseli' }, [frame, h('div', { class: 'story-side' }, [
-      h('div', { class: 'story-title', text: 'Hikâyende paylaş' }),
-      h('p', { class: 'story-sub', text: 'Puanın ve 24 karen; cevaplar görünmez.' }),
+    var win = h('div', { class: 'story-win', role: 'dialog', 'aria-modal': 'true', 'aria-label': tx('sh.aria') }, [frame, h('div', { class: 'story-side' }, [
+      h('div', { class: 'story-title', text: tx('sh.title') }),
+      h('p', { class: 'story-sub', text: tx('sh.sub') }),
       acts, note
     ])]);
     ov = h('div', { class: 'story-ov', onclick: function (e) { if (e.target === ov) close(); } }, [win]);
@@ -234,25 +234,25 @@
       else if (e.key === 'Enter' && (!e.target || e.target.tagName !== 'BUTTON')) { e.preventDefault(); e.stopImmediatePropagation(); var b = acts.querySelector('.btn'); if (b) b.click(); }
     };
     global.addEventListener('keydown', onKey, true);
-    var name = 'pusulla-' + (d.dayNumber || 'gun') + '.png';
+    var name = 'pusulla-' + (d.dayNumber || tx('sh.file')) + '.png';
     make(d).then(function (cv) {
       if (!ov) return;
       cv.className = 'story-img';
       cv.setAttribute('role', 'img');
-      cv.setAttribute('aria-label', 'Pusulla günün sonucu: ' + (d.score || 0) + ' / ' + (d.max || 2400) + ' puan');
+      cv.setAttribute('aria-label', tx('sh.imgAria', { s: d.score || 0, n: d.max || 2400 }));
       frame.appendChild(cv);
       return toBlob(cv).then(function (blob) {
         if (!ov) return;
-        if (!blob) { note.textContent = 'Görseli kaydetmek için oyunu bir web adresinden aç (dosyadan açınca tarayıcı izin vermiyor).'; acts.appendChild(h('button', { class: 'btn btn-ghost', type: 'button', onclick: close }, ['KAPAT', U.kbd('Esc')])); return; }
+        if (!blob) { note.textContent = tx('sh.fileLocked'); acts.appendChild(h('button', { class: 'btn btn-ghost', type: 'button', onclick: close }, [tx('sh.close'), U.kbd('Esc')])); return; }
         var file = null;
         try { file = new global.File([blob], name, { type: 'image/png' }); } catch (e) { file = null; }
         var nav = global.navigator;
         var native = global.PUSULLA_NATIVE; // telefon uygulaması: sistem paylaşım penceresi (yayin/kopru.js)
         if (native && native.shareImage) {
           acts.appendChild(h('button', { class: 'btn btn-primary', type: 'button', onclick: function () {
-            native.shareImage(blob, name, d.shareText ? String(d.shareText) : 'Pusulla').then(function () { note.textContent = ''; }, function () { note.textContent = 'Paylaşım açılamadı.'; });
-          } }, ['PAYLAŞ']));
-          acts.appendChild(h('button', { class: 'btn btn-ghost', type: 'button', onclick: close }, ['KAPAT']));
+            native.shareImage(blob, name, d.shareText ? String(d.shareText) : 'Pusulla').then(function () { note.textContent = ''; }, function () { note.textContent = tx('sh.failed'); });
+          } }, [tx('s.share')]));
+          acts.appendChild(h('button', { class: 'btn btn-ghost', type: 'button', onclick: close }, [tx('sh.close')]));
           note.textContent = '';
           return;
         }
@@ -262,19 +262,19 @@
           var a = h('a', { href: url, download: name });
           doc.body.appendChild(a); a.click(); doc.body.removeChild(a);
           global.setTimeout(function () { global.URL.revokeObjectURL(url); }, 4000);
-          note.textContent = 'İndirildi: ' + name;
+          note.textContent = tx('sh.downloaded', { f: name });
           if (status) status.textContent = '';
         }
         if (canShare) {
           acts.appendChild(h('button', { class: 'btn btn-primary', type: 'button', onclick: function () {
-            nav.share({ files: [file], text: d.shareText ? String(d.shareText) : 'Pusulla' }).then(function () { note.textContent = 'Paylaşıldı.'; }, function (e) { if (!e || e.name !== 'AbortError') download(); });
-          } }, ['PAYLAŞ', U.kbd('↵')]));
-          acts.appendChild(h('button', { class: 'btn btn-ghost', type: 'button', onclick: download }, ['İNDİR']));
+            nav.share({ files: [file], text: d.shareText ? String(d.shareText) : 'Pusulla' }).then(function () { note.textContent = tx('sh.shared'); }, function (e) { if (!e || e.name !== 'AbortError') download(); });
+          } }, [tx('s.share'), U.kbd('↵')]));
+          acts.appendChild(h('button', { class: 'btn btn-ghost', type: 'button', onclick: download }, [tx('sh.download')]));
         } else {
-          acts.appendChild(h('button', { class: 'btn btn-primary', type: 'button', onclick: download }, ['İNDİR', U.kbd('↵')]));
+          acts.appendChild(h('button', { class: 'btn btn-primary', type: 'button', onclick: download }, [tx('sh.download'), U.kbd('↵')]));
         }
-        acts.appendChild(h('button', { class: 'btn btn-ghost', type: 'button', onclick: close }, ['KAPAT', U.kbd('Esc')]));
-        note.textContent = canShare ? '' : 'Görseli indirip Instagram hikâyene ekleyebilirsin.';
+        acts.appendChild(h('button', { class: 'btn btn-ghost', type: 'button', onclick: close }, [tx('sh.close'), U.kbd('Esc')]));
+        note.textContent = canShare ? '' : tx('sh.tip');
         var first = acts.querySelector('.btn');
         if (first) { try { first.focus({ preventScroll: true }); } catch (e) { first.focus(); } }
       });

@@ -4,7 +4,7 @@
   var P = global.PUSULLA;
   var ui = P && P.ui;
   if (!ui) return;
-  var U = ui.util, h = U.h;
+  var U = ui.util, tx = P.t, h = U.h;
   var els = {};
   var cur = { modeId: null, daily: false, era: null, eraYear: null, scene: null };
   var intro = { timer: 0, active: false, node: null, raf: 0 };
@@ -89,7 +89,7 @@
     var num = h('b', { class: 'cine-num', text: '0' });
     intro.node = h('div', { class: 'cine', 'aria-hidden': 'true' }, [
       h('div', { class: 'cine-card pane' }, [
-        h('div', { class: 'cine-era', text: title || 'TUR BİTTİ' }),
+        h('div', { class: 'cine-era', text: title || tx('s.roundOver') }),
         h('div', { class: 'cine-total' }, [num, h('small', { text: ' / ' + max })])
       ])
     ]);
@@ -140,16 +140,16 @@
     U.append(box, [
       h('div', { class: 'sum-head' }, [
         h('div', null, [
-          h('div', { class: 'over', style: 'color:var(--mode-' + id + ')', text: (arrowOf(id) ? arrowOf(id) + ' ' : '') + modeLabel(id) + ' · tur bitti' }),
+          h('div', { class: 'over', style: 'color:var(--mode-' + id + ')', text: (arrowOf(id) ? arrowOf(id) + ' ' : '') + tx('s.modeRoundOver', { mode: modeLabel(id) }) }),
           h('div', { class: 'big-score' }, [String(d.score || 0), h('small', { text: ' / ' + (d.max || 500) })])
         ]),
         squares(tiers, Math.max(5, rows.length))
       ])
     ]);
-    var table = rowsTable(rows, 'Tur özeti');
+    var table = rowsTable(rows, tx('s.roundTable'));
     if (rows.length) box.appendChild(table);
-    var acts = [btn('btn-primary', 'MENÜ', '↵', function () { U.act('toMenu'); })];
-    if (!cur.daily && id && id !== 'rota') acts.push(btn('btn-ghost', 'TEKRAR OYNA', null, function () { U.act('selectMode', id); }));
+    var acts = [btn('btn-primary', tx('btn.menu'), '↵', function () { U.act('toMenu'); })];
+    if (!cur.daily && id && id !== 'rota') acts.push(btn('btn-ghost', tx('s.again'), null, function () { U.act('selectMode', id); }));
     box.appendChild(h('div', { class: 'acts' }, acts));
     startIntro(eraTitle() || modeLabel(id), d.score || 0, d.max || 500);
   }
@@ -166,7 +166,7 @@
         h('span', { class: 'tex-pts', role: 'cell', text: '+' + (r.points || 0) }),
         h('span', { class: 'tex-ans', role: 'cell' }, [
           h('small', { class: 'tex-subj', text: r.subject || '' }),
-          isRealAnswer(r.answer) ? h('b', { text: r.answer }) : h('em', { text: (t === 'sure' ? 'süre doldu' : 'geçildi') })
+          isRealAnswer(r.answer) ? h('b', { text: r.answer }) : h('em', { text: tx(t === 'sure' ? 's.timeUp' : 's.passed') })
         ])
       ]));
     });
@@ -187,20 +187,20 @@
       h('div', { class: 'sum-head' }, [
         h('div', null, [
           h('div', { class: 'over mb-mode', style: 'color:var(--mode-' + id + ')', text: (arrowOf(id) ? arrowOf(id) + ' ' : '') + modeLabel(id) }),
-          h('div', { class: 'mb-step', text: 'Mod ' + ((d.routeIndex || 0) + 1) + ' / ' + (d.routeTotal || 8) }),
+          h('div', { class: 'mb-step', text: tx('s.modeN', { i: (d.routeIndex || 0) + 1, n: d.routeTotal || 8 }) }),
           h('div', { class: 'big-score' }, [String(score), h('small', { text: ' / ' + (d.max || 300) })])
         ]),
         ptSquares(rows.map(function (r) { return r.tierId || 'zayif'; }), 3, rows.map(function (r) { return r.points || 0; }))
       ])
     ]);
-    if (rows.length) box.appendChild(tierRows(rows, 'Mod sonucu'));
+    if (rows.length) box.appendChild(tierRows(rows, tx('s.modeTable')));
     box.appendChild(h('div', { class: 'mb-total' }, [
-      h('span', { text: 'Gün puanı' }), h('b', null, [String(d.dayScore || 0), h('small', { text: ' / ' + (d.dayMax || 2400) })])
+      h('span', { text: tx('s.dayScore') }), h('b', null, [String(d.dayScore || 0), h('small', { text: ' / ' + (d.dayMax || 2400) })])
     ]));
-    var label = 'SONRAKİ MOD' + (d.nextModeName ? ': ' + U.upper(d.nextModeName) : '');
+    var label = tx('s.nextMode') + (d.nextModeName ? ': ' + U.upper(d.nextModeName) : '');
     box.appendChild(h('div', { class: 'acts' }, [
       btn('btn-primary', label, '↵', function () { U.act('nextDailyMode'); }),
-      btn('btn-ghost', 'MENÜ', 'Esc', function () { U.act('toMenu'); })
+      btn('btn-ghost', tx('btn.menu'), 'Esc', function () { U.act('toMenu'); })
     ]));
     startIntro(modeLabel(id), score, d.max || 300);
   }
@@ -214,7 +214,7 @@
     ui.root.style.setProperty('--accent', 'var(--mode-rota)');
     var status = h('span', { class: 'note', role: 'status', 'aria-live': 'polite' });
     var legs = d.legs || [];
-    var grid = h('div', { class: 'ds-grid', role: 'table', 'aria-label': 'Günün sonucu' });
+    var grid = h('div', { class: 'ds-grid', role: 'table', 'aria-label': tx('s.day') });
     var total = 0;
     legs.forEach(function (L) {
       var pts = L.points || null;
@@ -228,22 +228,22 @@
       ]));
     });
     if (!legs.length) total = d.score || 0;
-    grid.appendChild(h('div', { class: 'ds-total' }, [h('span', { text: 'Toplam' }), h('b', { text: String(total) + ' / ' + (d.max || 2400) })]));
+    grid.appendChild(h('div', { class: 'ds-total' }, [h('span', { text: tx('total') }), h('b', { text: String(total) + ' / ' + (d.max || 2400) })]));
     U.append(box, [
       h('div', { class: 'sum-head ds-gold' }, [
         h('i', { class: 'ds-spark', 'aria-hidden': 'true', text: '✦' }), h('i', { class: 'ds-spark ds-spark--2', 'aria-hidden': 'true', text: '✦' }),
         h('div', null, [
-          h('div', { class: 'over', text: 'Günün oyunu' + (d.dayNumber ? ' #' + d.dayNumber : '') + ' · seri ' + (d.streak || 0) + ' gün' }),
-          h('div', { class: 'ds-title', text: 'Günün sonucu' })
+          h('div', { class: 'over', text: tx('s.dayGame') + (d.dayNumber ? ' #' + d.dayNumber : '') + tx('s.streak', { n: d.streak || 0 }) }),
+          h('div', { class: 'ds-title', text: tx('s.day') })
         ]),
-        h('div', { class: 'ds-big' }, [h('b', { text: String(total) }), h('small', { text: '/ ' + (d.max || 2400) + ' puan' })])
+        h('div', { class: 'ds-big' }, [h('b', { text: String(total) }), h('small', { text: tx('s.ofPts', { n: d.max || 2400 }) })])
       ]),
       grid
     ]);
     // yeni güne geri sayım: sorular her gece 00:00'da yenilenir
     var CD = ui.parts.countdown;
     if (CD) box.appendChild(h('div', { class: 'ds-next' }, [
-      h('div', { class: 'ds-next-txt' }, [h('b', { text: 'Yeni oyun' }), h('span', { text: 'Sorular her gece 00:00’da yenilenir.' })]),
+      h('div', { class: 'ds-next-txt' }, [h('b', { text: tx('s.newGame') }), h('span', { text: tx('s.midnight') })]),
       CD.tiles()
     ]));
     var story = ui.parts.story;
@@ -251,12 +251,12 @@
     if (story) {
       acts.push(h('button', { class: 'btn btn-primary', type: 'button', onclick: function () {
         story.open({ score: total, max: d.max || 2400, dayNumber: d.dayNumber, streak: d.streak, legs: legs, shareText: d.shareText }, status);
-      } }, [ico('share'), 'PAYLAŞ', U.kbd('↵')]));
+      } }, [ico('share'), tx('s.share'), U.kbd('↵')]));
     }
-    acts.push(btn(story ? 'btn-ghost' : 'btn-primary', 'MENÜ', story ? 'Esc' : '↵', function () { U.act('toMenu'); }));
+    acts.push(btn(story ? 'btn-ghost' : 'btn-primary', tx('btn.menu'), story ? 'Esc' : '↵', function () { U.act('toMenu'); }));
     acts.push(status);
     box.appendChild(h('div', { class: 'acts' }, acts));
-    startIntro('GÜNÜN OYUNU TAMAM', total, d.max || 2400);
+    startIntro(tx('s.dayDone'), total, d.max || 2400);
   }
 
   /* ---------- istatistik ---------- */
@@ -266,12 +266,12 @@
     var s = d && d.stats ? d.stats : (d || {});
     function pick() { for (var i = 0; i < arguments.length; i++) if (s[arguments[i]] !== undefined && s[arguments[i]] !== null) return s[arguments[i]]; return null; }
     var tiles = [
-      ['Oynanan gün', pick('playedDays', 'played')],
-      ['Seri', pick('streak')],
-      ['En uzun seri', pick('bestStreak')],
-      ['En iyi gün', pick('bestDayScore', 'best')]
+      [tx('st.played'), pick('playedDays', 'played')],
+      [tx('st.streak'), pick('streak')],
+      [tx('st.longest'), pick('bestStreak')],
+      [tx('st.best'), pick('bestDayScore', 'best')]
     ].filter(function (t) { return t[1] !== null; });
-    box.appendChild(h('div', { class: 'over', text: 'İstatistik' }));
+    box.appendChild(h('div', { class: 'over', text: tx('st.title') }));
     box.appendChild(h('div', { class: 'stat-grid', style: 'grid-template-columns:repeat(' + Math.max(1, tiles.length) + ',1fr)' }, tiles.map(function (t) {
       return h('div', null, [h('span', { class: 'over', text: t[0] }), h('b', { text: String(t[1]) })]);
     })));
@@ -280,7 +280,7 @@
     var totals = s.modeTotals || {}, counts = s.modeCounts || {};
     var modes = (U.cfg().MODE_ORDER || ROUTE).filter(function (m) { return m !== 'rota' && counts[m]; });
     if (modes.length) {
-      box.appendChild(h('div', { class: 'over over--dim', text: 'Mod ortalaması (soru başı, /100)' }));
+      box.appendChild(h('div', { class: 'over over--dim', text: tx('st.modeAvg') }));
       var mlist = h('div', { class: 'mbars' });
       modes.forEach(function (m) {
         var avg = Math.round((totals[m] || 0) / counts[m]);
@@ -298,7 +298,7 @@
       var sum = 0, order = ['tam', 'cokyakin', 'yakin', 'uzak', 'zayif'];
       order.forEach(function (t) { sum += +tc[t] || 0; });
       if (sum) {
-        box.appendChild(h('div', { class: 'over over--dim', text: 'Katman dağılımı' }));
+        box.appendChild(h('div', { class: 'over over--dim', text: tx('st.tiers') }));
         var bar = h('div', { class: 'tierbar', role: 'img', 'aria-label': order.map(function (t) { return U.tierLabel(t) + ' ' + (tc[t] || 0); }).join(', ') });
         var legend = h('div', { class: 'tierleg' });
         order.forEach(function (t) {
@@ -310,11 +310,11 @@
         box.appendChild(legend);
       }
     }
-    if (!modes.length && !tc) box.appendChild(h('p', { class: 'sub', text: 'Mod ortalamaları ve katman dağılımı, birkaç tur oynadıktan sonra burada görünür.' }));
+    if (!modes.length && !tc) box.appendChild(h('p', { class: 'sub', text: tx('st.empty') }));
     var reps = (s.reports !== undefined && s.reports !== null) ? s.reports : null;
     box.appendChild(h('div', { class: 'acts' }, [
-      btn('btn-primary', 'MENÜ', '↵', function () { U.act('toMenu'); }),
-      ui.parts.overlay ? btn('btn-ghost', 'BİLDİRİMLERİM' + (reps !== null ? ' (' + reps + ')' : ''), null, function () { ui.parts.overlay.open('reports'); }) : null
+      btn('btn-primary', tx('btn.menu'), '↵', function () { U.act('toMenu'); }),
+      ui.parts.overlay ? btn('btn-ghost', tx('st.reports') + (reps !== null ? ' (' + reps + ')' : ''), null, function () { ui.parts.overlay.open('reports'); }) : null
     ]));
   }
 
@@ -329,7 +329,7 @@
       els.sumBody = h('div', { class: 'sum' });
       els.sumTitle = h('div');
       els.center = h('main', { class: 'center' }, [els.sumBody]);
-      U.append(sec, [header('ÖZET'), els.center, foot([['↵', 'seçili düğme'], ['Esc', 'menü']])]);
+      U.append(sec, [header(tx('s.header')), els.center, foot([['↵', tx('key.selected')], ['Esc', tx('key.menu')]])]);
     },
     onShow: function () { focusFirst(els.sumBody); },
     onHide: function () { endIntro(); },
@@ -357,7 +357,7 @@
   ui.parts.stats = {
     init: function (sec) {
       els.statBody = h('div', { class: 'sum' });
-      U.append(sec, [header('İSTATİSTİK'), h('main', { class: 'center' }, [els.statBody]), foot([['↵', 'seçili düğme'], ['Esc', 'menü']])]);
+      U.append(sec, [header(tx('st.header')), h('main', { class: 'center' }, [els.statBody]), foot([['↵', tx('key.selected')], ['Esc', tx('key.menu')]])]);
     },
     onShow: function () { focusFirst(els.statBody); },
     onKey: keyToMenu,

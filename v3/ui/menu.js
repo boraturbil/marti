@@ -3,22 +3,11 @@
   'use strict';
   var ui = global.PUSULLA && global.PUSULLA.ui;
   if (!ui) return;
-  var U = ui.util, h = U.h;
+  var U = ui.util, t = global.PUSULLA.t, h = U.h;
 
   var ROUTE = ['yaygin', 'gundem', 'yeni', 'kesif', 'nadir', 'antika', 'eski', 'klasik']; // saat yönü
   var ARROWS = { yaygin: '↑', gundem: '↗', yeni: '→', kesif: '↘', nadir: '↓', antika: '↙', eski: '←', klasik: '↖' };
   function route() { var r = U.cfg().DAILY_ROUTE; return (r && r.length) ? r : ROUTE; }
-  var DESC = {
-    yaygin: 'Çoğu insanın aklına ilk gelen cevabı yaz. Tahmini paylarda ne kadar üstteysen o kadar puan.',
-    nadir: 'Geçerli ama az kişinin söyleyeceği cevabı bul. Listede hiç olmayan geçerli bir cevap tam puan alır.',
-    eski: 'Kümedeki en eski olanı yaz. Hedefe yıl olarak ne kadar yakınsan o kadar puan.',
-    yeni: 'Kümedeki en yeni olanı yaz. Veriler belli bir tarihte donar; daha yenisini bildirebilirsin.',
-    gundem: 'Hem yeni hem yaygın olanı yaz. Puan iki ölçütün birleşimidir: ikisine de ne kadar yakınsan o kadar yüksek.',
-    kesif: 'Hem yeni hem nadir olanı yaz. Puan iki ölçütün birleşimidir: ikisine de ne kadar yakınsan o kadar yüksek.',
-    antika: 'Hem eski hem nadir olanı yaz. Puan iki ölçütün birleşimidir: ikisine de ne kadar yakınsan o kadar yüksek.',
-    klasik: 'Hem eski hem yaygın olanı yaz. Puan iki ölçütün birleşimidir: ikisine de ne kadar yakınsan o kadar yüksek.',
-    rota: 'Herkes için aynı gün: pusulanın 8 yönünden saat yönünde 3’er soru, toplam 24. Çıkarsan kaldığın yerden devam edersin.'
-  };
   var DEG = { yaygin: 0, gundem: 45, yeni: 90, kesif: 135, nadir: 180, antika: 225, eski: 270, klasik: 315 };
 
   var rose = null, els = {}, data = { dailyProgress: {}, daily: null, best: null, streak: 0 };
@@ -27,13 +16,13 @@
   function isMix(id) { return id === 'klasik' || id === 'gundem' || id === 'antika' || id === 'kesif'; }
   function dailyMeta() { return data.daily || { done: 0, total: 24, started: false, completed: false, score: 0, tiers: {} }; }
 
-  function cap(t) { t = String(t || ''); return t.charAt(0).toLocaleUpperCase('tr') + t.slice(1).toLocaleLowerCase('tr'); }
+  var cap = U.cap, LOC = global.PUSULLA.locale;
 
   function todayText() {
     var d = new Date();
     try {
-      var wd = d.toLocaleDateString('tr-TR', { weekday: 'long' });
-      var dt = d.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
+      var wd = d.toLocaleDateString(LOC, { weekday: 'long' });
+      var dt = d.toLocaleDateString(LOC, { day: 'numeric', month: 'long', year: 'numeric' });
       return cap(wd) + ', ' + dt;
     } catch (e) { return ''; }
   }
@@ -44,8 +33,8 @@
     var dir = dirs[id];
     var mix = isMix(id);
     var info = U.modeInfo(id === 'rota' ? 'rota' : id);
-    var over = id === 'rota' ? 'Merkez · günlük' : (dir ? cap(dir.card) + ' · ' + ('00' + DEG[id]).slice(-3) + '°' + (mix ? ' · çapraz' : '') : '');
-    var title = id === 'rota' ? 'Oyna' : (dir ? cap(dir.name) : info.name);
+    var over = id === 'rota' ? t('menu.center') : (dir ? cap(dir.card) + ' · ' + ('00' + DEG[id]).slice(-3) + '°' + (mix ? t('menu.diagonal') : '') : '');
+    var title = id === 'rota' ? t('menu.play') : (dir ? cap(dir.name) : info.name);
     var color = id === 'rota' ? 'var(--mode-rota)' : 'var(--mode-' + id + ')';
     var prog = data.dailyProgress || {};
     var meta = dailyMeta();
@@ -54,17 +43,17 @@
       h('div', { class: 'over', text: over }),
       h('h2', { class: 'mi-title', style: 'color:' + color, text: title }),
       h('div', { class: 'mi-goal', text: info.hint || '' }),
-      h('p', { class: 'mi-desc', text: DESC[id] || '' })
+      h('p', { class: 'mi-desc', text: t('mode.' + id + '.desc') })
     ]);
 
     var f1, f2;
-    if (id === 'rota') { f1 = ['Bugün', meta.done, '/ ' + meta.total]; f2 = ['Seri', data.streak || 0, 'gün']; }
-    else { f1 = ['Günlük', Math.min(3, +prog[id] || 0), '/ 3']; f2 = ['Oyun', 'Serbest', '']; }
+    if (id === 'rota') { f1 = [t('menu.today'), meta.done, '/ ' + meta.total]; f2 = [t('menu.streak'), data.streak || 0, t('menu.daysUnit')]; }
+    else { f1 = [t('menu.daily'), Math.min(3, +prog[id] || 0), '/ 3']; f2 = [t('menu.game'), t('menu.free'), '']; }
     U.append(box, h('div', { class: 'facts' }, [f1, f2].map(function (f) {
       return h('div', null, [h('span', { class: 'over', text: f[0] }), h('b', null, [String(f[1]), f[2] ? h('small', { text: ' ' + f[2] }) : null])]);
     })));
 
-    var label = id === 'rota' ? (meta.completed ? 'Sonucu gör' : (meta.started ? 'Devam et' : 'Oyna')) : 'Serbest oyna';
+    var label = id === 'rota' ? t(meta.completed ? 'menu.seeResult' : (meta.started ? 'menu.continue' : 'menu.play')) : t('menu.freePlay');
     var btn = h('button', { class: 'btn btn-primary btn-cta', type: 'button', style: '--accent:' + color, onclick: function () { start(id); } }, [label, U.kbd('↵')]);
     U.append(box, btn);
   }
@@ -73,7 +62,7 @@
     var box = U.clear(els.log);
     var meta = dailyMeta();
     var prog = data.dailyProgress || {};
-    U.append(box, h('div', { class: 'over', text: 'Bugünün oyunu' }));
+    U.append(box, h('div', { class: 'over', text: t('menu.todayGame') }));
     var list = h('div', { class: 'legs' });
     route().forEach(function (id) {
       var n = Math.max(0, Math.min(3, +prog[id] || 0));
@@ -91,13 +80,13 @@
       ]));
     });
     box.appendChild(list);
-    U.append(box, h('div', { class: 'total' }, [h('span', { class: 'over', text: 'Toplam' }), h('b', null, [String(meta.done), h('small', { text: ' / ' + meta.total })])]));
+    U.append(box, h('div', { class: 'total' }, [h('span', { class: 'over', text: t('total') }), h('b', null, [String(meta.done), h('small', { text: ' / ' + meta.total })])]));
     var sub = [];
-    sub.push('Seri ' + (data.streak || 0) + ' gün');
-    if (data.best !== null && data.best !== undefined) sub.push('En iyi ' + data.best);
+    sub.push(t('streak.days', { n: data.streak || 0 }));
+    if (data.best !== null && data.best !== undefined) sub.push(t('best', { n: data.best }));
     U.append(box, h('div', { class: 'sub', text: sub.join(' · ') }));
     if (rose) rose.setProgress(prog, meta);
-    els.streak.textContent = 'Seri ' + (data.streak || 0) + ' gün';
+    els.streak.textContent = t('streak.days', { n: data.streak || 0 });
     syncCountdown(meta);
   }
 
@@ -111,16 +100,16 @@
       hub.classList.toggle('is-cd', cdOn);
       // gün bittiyse ortada yalnız sayaç (ortalanmış); değilse OYNA + x/24
       var top = hub.querySelector('.pc-rota'), tot = hub.querySelector('.pc-total');
-      if (top) { top.textContent = 'OYNA'; top.style.display = cdOn ? 'none' : ''; }
+      if (top) { top.textContent = t('mode.rota.name'); top.style.display = cdOn ? 'none' : ''; }
       if (tot) tot.setAttribute('y', cdOn ? '1' : '12');
     }
     if (cdBound || !hub) return;
     cdBound = true;
     CD.watch(function (ms) {
       if (!cdOn) return;
-      var t = hub.querySelector('.pc-total');
-      if (t) t.textContent = CD.fmt(ms);
-      hub.setAttribute('aria-label', 'Günün oyunu tamam. Yeni oyuna ' + CD.spoken(ms));
+      var c = hub.querySelector('.pc-total');
+      if (c) c.textContent = CD.fmt(ms);
+      hub.setAttribute('aria-label', t('menu.doneNext', { t: CD.spoken(ms) }));
     });
   }
 
@@ -166,25 +155,27 @@
   ui.parts.menu = {
     init: function (sec) {
       var snd = window.PUSULLA && window.PUSULLA.sound;
-      els.streak = h('span', { class: 'streak', text: 'Seri 0 gün' });
+      els.streak = h('span', { class: 'streak', text: t('streak.days', { n: 0 }) });
       var top = h('header', { class: 'top' }, [
         h('div', { class: 'top-l' }, [h('div', { class: 'date', text: todayText() }), els.streak]),
         h('div', { class: 'brand' }, [brandGlyph(), h('span', { text: 'Pusulla' })]),
         h('nav', { class: 'nav' }, [
-          h('button', { class: 'lnk', type: 'button', text: 'Nasıl oynanır', onclick: function () { if (ui.parts.overlay) ui.parts.overlay.open('help'); } }),
-          h('button', { class: 'lnk', type: 'button', text: 'İstatistik', onclick: function () { U.act('showStats'); } }),
-          h('button', { class: 'lnk', type: 'button', text: 'Hakkında', onclick: function () { if (ui.parts.overlay) ui.parts.overlay.open('about'); } }),
-          els.snd = h('button', { class: 'lnk lnk-snd', type: 'button', 'data-snd': '1', text: 'Ses', title: 'Sesi aç/kapat (M)', onclick: function () {
+          h('button', { class: 'lnk', type: 'button', text: t('menu.howto'), onclick: function () { if (ui.parts.overlay) ui.parts.overlay.open('help'); } }),
+          h('button', { class: 'lnk', type: 'button', text: t('menu.stats'), onclick: function () { U.act('showStats'); } }),
+          h('button', { class: 'lnk', type: 'button', text: t('menu.about'), onclick: function () { if (ui.parts.overlay) ui.parts.overlay.open('about'); } }),
+          els.snd = h('button', { class: 'lnk lnk-snd', type: 'button', 'data-snd': '1', text: t('menu.sound'), title: t('menu.soundTitle'), onclick: function () {
             var s = window.PUSULLA && window.PUSULLA.sound; if (s) s.setEnabled(!s.isEnabled());
-          } })
+          } }),
+          langButton()
         ])
       ]);
       // sound.js yazıyı "Ses: açık/kapalı" yapar; durumu aria-pressed'e çevir, yazıyı "Ses"e döndür
       function syncSnd() {
-        var t = els.snd.textContent; if (t === 'Ses') return;
-        var on = !/kapal/i.test(t);
+        var s = window.PUSULLA.sound;
+        if (els.snd.textContent === t('menu.sound')) return;
+        var on = !(s && s.isEnabled && !s.isEnabled());
         els.snd.setAttribute('aria-pressed', on ? 'true' : 'false');
-        els.snd.textContent = 'Ses';
+        els.snd.textContent = t('menu.sound');
       }
       if (global.MutationObserver) new global.MutationObserver(syncSnd).observe(els.snd, { childList: true, characterData: true, subtree: true });
       els.snd.setAttribute('aria-pressed', snd && snd.isEnabled && !snd.isEnabled() ? 'false' : 'true');
@@ -194,9 +185,9 @@
       els.log = h('aside', { class: 'log panel' });
       var main = h('main', { class: 'menu' }, [els.info, h('div', { class: 'center-col' }, [els.logoWrap, els.roseWrap]), els.log]);
       var foot = h('footer', { class: 'keys' }, [
-        h('span', null, [U.kbd('↑'), U.kbd('↓'), U.kbd('←'), U.kbd('→'), 'Yön seç']),
-        h('span', null, [U.kbd('S'), 'Oyna']),
-        h('span', null, [U.kbd('↵'), 'Başla'])
+        h('span', null, [U.kbd('↑'), U.kbd('↓'), U.kbd('←'), U.kbd('→'), t('menu.pick')]),
+        h('span', null, [U.kbd('S'), t('menu.play')]),
+        h('span', null, [U.kbd('↵'), t('menu.start')])
       ]);
       U.append(sec, [top, main, foot]);
 
@@ -261,6 +252,14 @@
       }
     }
   };
+
+  // TR / EN: yalnız İngilizce sürüm hazırsa görünür (config.js EN_READY)
+  function langButton() {
+    if (!U.cfg().EN_READY) return null;
+    var en = global.PUSULLA.lang === 'en';
+    return h('button', { class: 'lnk lnk-lang', type: 'button', 'aria-label': t('lang.aria'), title: t('lang.aria'), onclick: function () { global.PUSULLA.switchLang(); } }, [
+      h(en ? 'span' : 'b', { text: 'TR' }), ' / ', h(en ? 'b' : 'span', { text: 'EN' })]);
+  }
 
   function brandGlyph() {
     var wrap = h('span', { class: 'glyph', 'aria-hidden': 'true' });

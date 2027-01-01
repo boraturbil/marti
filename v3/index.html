@@ -6,13 +6,21 @@
   <title>PUSULLA</title>
   <!-- BEGIN GORSEL -->
   <!-- GORSEL:BASLA -->
+  <script src="i18n.js"></script>
+  <!-- DIL:SOZLUK -->
+  <script>
+    document.write(PUSULLA.lang === 'en'
+      ? '<script src="lang/en.js"><\/script>'
+      : '<script src="lang/tr.js"><\/script>');
+  </script>
+  <!-- /DIL:SOZLUK -->
   <link rel="preload" href="fonts/baloo2-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/baloo2-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/atkinson-next-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css?v=16">
-  <link rel="stylesheet" href="paper.css?v=24">
-  <script src="ui/core.js?v=3"></script>
-  <script src="ui/pixfont.js"></script>
+  <link rel="stylesheet" href="paper.css?v=25">
+  <script src="ui/core.js?v=4"></script>
+  <script src="ui/pixfont.js?v=2"></script>
   <script src="scenes/core.js?v=2"></script>
   <script src="scenes/bosphorus.js"></script>
   <script src="scenes/themes.js"></script>
@@ -27,17 +35,17 @@
   <script src="scenes/diorama.js?v=12"></script>
   <script src="ui/paperfx.js"></script>
   <script src="ui/logo.js"></script>
-  <script src="ui/rose.js?v=9"></script>
+  <script src="ui/rose.js?v=10"></script>
   <script src="ui/spin_core.js?v=9"></script>
-  <script src="ui/spin.js?v=9"></script>
-  <script src="ui/countdown.js?v=12"></script>
-  <script src="ui/menu.js?v=13"></script>
-  <script src="ui/charts.js"></script>
-  <script src="ui/tiers.js?v=15"></script>
-  <script src="ui/question.js?v=2"></script>
-  <script src="ui/screens.js?v=15"></script>
-  <script src="ui/story.js?v=16"></script>
-  <script src="ui/overlay.js"></script>
+  <script src="ui/spin.js?v=10"></script>
+  <script src="ui/countdown.js?v=13"></script>
+  <script src="ui/menu.js?v=14"></script>
+  <script src="ui/charts.js?v=2"></script>
+  <script src="ui/tiers.js?v=16"></script>
+  <script src="ui/question.js?v=3"></script>
+  <script src="ui/screens.js?v=16"></script>
+  <script src="ui/story.js?v=17"></script>
+  <script src="ui/overlay.js?v=2"></script>
   <!-- GORSEL:BITIR -->
   <!-- END GORSEL -->
 </head>
@@ -45,24 +53,31 @@
   <div id="app"></div>
 
   <script src="bus.js"></script>
-  <script src="config.js?v=16"></script>
+  <script src="config.js?v=17"></script>
   <script src="store.js"></script>
-  <script src="matcher.js"></script>
-  <script src="engine.js?v=18"></script>
+  <script src="matcher.js?v=2"></script>
+  <script src="engine.js?v=19"></script>
   <script src="daily.js"></script>
   <script src="data/_meta.js"></script>
-  <script src="pool_registry.js"></script>
   <script src="pool_loader.js"></script>
-  <script src="data/q_demo.js?v=4"></script>
-  <script src="data/q_demo2.js?v=4"></script>
-  <script src="data/q_new100.js"></script>
+  <!-- DIL:VERI (yalnız seçilen dilin soruları ve havuz kaydı yüklenir; paketle.mjs web sayfalarında bloğu sabit etiketlere çevirir) -->
+  <script>
+    document.write(PUSULLA.lang === 'en'
+      ? '<script src="data/en/pool_registry.js"><\/script>' +
+        '<script src="data/en/questions.js"><\/script>'
+      : '<script src="pool_registry.js"><\/script>' +
+        '<script src="data/q_demo.js?v=4"><\/script>' +
+        '<script src="data/q_demo2.js?v=4"><\/script>' +
+        '<script src="data/q_new100.js"><\/script>');
+  </script>
+  <!-- /DIL:VERI -->
   <script src="data/sibling_map.js"></script>
   <!-- BEGIN SES -->
   <!-- SES:BASLA -->
-  <script src="sound.js"></script>
+  <script src="sound.js?v=2"></script>
   <!-- SES:BITIR -->
   <!-- END SES -->
-  <script src="game.js?v=22"></script>
+  <script src="game.js?v=23"></script>
   <script src="ui_stub.js"></script>
 </body>
 </html>

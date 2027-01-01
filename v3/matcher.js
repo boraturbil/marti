@@ -1,6 +1,9 @@
 (function (root) {
   'use strict';
 
+  if (!(root.PUSULLA && root.PUSULLA.t) && typeof require === 'function') require('./i18n.js'); // node testleri
+  function isEn() { return root.PUSULLA.lang === 'en'; }
+
   var SPECIAL_FOLD_MAP = {
     'ç': 'c',
     'ğ': 'g',
@@ -187,8 +190,81 @@
     turk_dizisi: ['turk dizisi']
   };
 
+  /* ---------- İngilizce profil (yalnız PUSULLA.lang === 'en'; Türkçe kurallara dokunmaz) ---------- */
+  function words(str) { return str.split(','); }
+  function byLength(a, b) { return b.length - a.length; }
+  var EN_GENERIC = words('film,movie,series,tv show,show,song,book,novel,game,video game,city,town,district,country,state,team,club,brand,company,fruit,vegetable,soup,food,drink,animal,job,browser,planet,element,person,name,none,nothing,idk,dont know,i dont know,no idea,pass,skip,test');
+  // Yazılan cevabın sonundaki tür kelimesi: "mars planet", "titanic movie"
+  var EN_SUFFIXES = words('national football team,national team,football team,football club,operating system,programming language,mobile phone,phone brand,car brand,tv series,tv show,video game,web browser,dwarf planet,planet,city,country,state,province,movie,film,series,show,anime,song,album,novel,book,game,console,team,club,fc,brand,company,airline,airlines,airways,website,app,browser,language,currency,element,museum,painting,soup,dessert,fruit,vegetable,animal,bird,fish,flower,tree,breed,dog,cat,dance,instrument').sort(byLength);
+  var EN_PREFIXES = words('the city of,city of,the country of,republic of,lake,mount,river');
+  // Havuz adındaki tür kelimesi: oyuncu "nile", "everest", "heathrow" yazınca da eşleşsin
+  var EN_HEADS = words('international airport,airport,national park,operating system,programming language,motor company,river,lake,sea,ocean,island,islands,mountain,mountains,desert,falls,museum,bridge,castle,palace,tower,cathedral,abbey,temple,stadium,university,bank,airlines,airways,airline,motors,company,corporation,entertainment,studios,soup,cheese,bread,sauce,dance,music,tree').sort(byLength);
+  var EN_HEAD_PREFIXES = words('lake,mount,river,gulf of,isle of,sea of,university of,republic of');
+  // Tek başına cevap sayılmayacak kelimeler (tür kelimesi atılınca ya da yalnız ilk kelime yazılınca)
+  var EN_WEAK = {};
+  words('the,and,new,old,great,grand,big,little,long,north,south,east,west,northern,southern,eastern,western,central,united,saint,san,santa,los,las,port,cape,real,royal,national,international,world,general,american,air,black,white,red,blue,green,yellow,golden,dead,hot,sweet,sour,king,queen,prince,pope,sir,captain,doctor,super,first,second,last,one,two,three,lake,mount,river,gulf,isle,sea,republic,university,bank,city,english,british,french,italian,german,spanish,greek,turkish,chinese,japanese,indian,mexican,swiss,irish,scottish,russian,european,african,asian,this,that,how,what,when,who,for,from,with').forEach(function (w) { EN_WEAK[w] = true; });
+  // Çoğul s toleransı yalnız cins isim havuzlarında: film, marka ve kişi adlarında "Alien" ile "Aliens" ayrı kalır
+  var EN_PLURAL_POOLS = {};
+  words('meyve,sebze,tatli,hayvan,meslek,spor_dali,corba,kahvaltilik,makarna,kahve_cesidi,ekmek_hamur,dunya_yemegi,kuruyemis,sos,zeytinyagli,meze,bakliyat,baharat,icecek,turk_kebabi,peynir_cesidi,muzik_aleti,muzik_turu,spor_ekipmani,insan_organi,degerli_tas,kus,kopek_irki,kedi_irki,balik,bocek,cicek,agac,dinozor,ulasim_araci,bilgisayar_donanimi,icat,dans,olcu_birimi,para_birimi').forEach(function (p) { EN_PLURAL_POOLS[p] = true; });
+  var EN_IRREGULAR = { mice: 'mouse', geese: 'goose', teeth: 'tooth', feet: 'foot', men: 'man', women: 'woman', children: 'child', oxen: 'ox' };
+
+  function normalizeEn(input) {
+    return String(input)
+      .normalize('NFC')
+      .replace(/[\u200B\u200D\uFEFF]/g, '')
+      .replace(/\u00A0/g, ' ')
+      .toLowerCase()
+      .replace(/\u0307/g, '')
+      .replace(/['’‘`´ʻ]/g, '') // McDonald's = mcdonalds, O'Neill = oneill
+      .replace(/(^|[^a-z0-9])((?:[a-z]\.){2,}[a-z]?)(?![a-z])/g, function (m, pre, abbr) { return pre + abbr.replace(/\./g, ''); }) // U.S.A. = usa
+      .replace(/&/g, ' and ')
+      .replace(/([a-z0-9])(\+{1,3}|#)/g, function (m, c, sym) { return c + (sym === '#' ? ' sharp ' : sym.replace(/\+/g, ' plus ')); })
+      .replace(/[.,!?;:"“”…–—()\[\]{}\-_/\\+*=<>~|@#%^$]+/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .replace(/\bmt (?=[a-z])/g, 'mount ')
+      .replace(/\bst (?=[a-z])/g, 'saint ');
+  }
+  // "the beatles" -> "beatles"; kalan en az 2 harf olmalı
+  function dropArticle(key) {
+    var m = /^(?:the|an?) (.+)$/.exec(key);
+    return m && /[a-z0-9]{2}/.test(m[1]) ? m[1] : '';
+  }
+  function headStrippedKeysEn(key) {
+    var out = [], base = dropArticle(key) || key, i, rest;
+    function push(k) { if (k && !EN_WEAK[k] && out.indexOf(k) === -1) out.push(k); }
+    for (i = 0; i < EN_HEADS.length; i++) {
+      if (base.slice(-EN_HEADS[i].length - 1) === ' ' + EN_HEADS[i]) { push(base.slice(0, -EN_HEADS[i].length - 1)); break; }
+    }
+    for (i = 0; i < EN_HEAD_PREFIXES.length; i++) {
+      rest = EN_HEAD_PREFIXES[i] + ' ';
+      if (base.slice(0, rest.length) === rest) { push(base.slice(rest.length)); break; }
+    }
+    return out;
+  }
+  function pluralVariants(key) {
+    var at = key.lastIndexOf(' ') + 1, pre = key.slice(0, at), w = key.slice(at), out = [];
+    function push(x) { if (x.length >= 3) out.push(pre + x); }
+    if (EN_IRREGULAR[w]) push(EN_IRREGULAR[w]);
+    if (w.length < 3) return out;
+    if (/s$/.test(w)) {
+      if (/(ss|us|is)$/.test(w)) return out;
+      if (/ies$/.test(w)) push(w.slice(0, -3) + 'y');
+      if (/ves$/.test(w)) { push(w.slice(0, -3) + 'f'); push(w.slice(0, -3) + 'fe'); }
+      if (/(s|x|z|ch|sh|o)es$/.test(w)) push(w.slice(0, -2));
+      push(w.slice(0, -1));
+    } else {
+      push(w + 's');
+      if (/(x|z|ch|sh|o)$/.test(w)) push(w + 'es');
+      if (/[^aeiou]y$/.test(w)) push(w.slice(0, -1) + 'ies');
+    }
+    return out;
+  }
+  function genericWords() { return isEn() ? EN_GENERIC : GENERIC_WORDS; }
+
   function normalize(input) {
     if (input === null || input === undefined) return '';
+    if (isEn()) return normalizeEn(input);
     return String(input)
       .normalize('NFC')
       .replace(/[\u200B\u200D\uFEFF]/g, '')
@@ -407,9 +483,12 @@
     var headPending = []; // [anahtar, satır] — tür kelimesi atılmış ek anahtarlar
     var headPoolId = (question && question.pool) || (!Array.isArray(pool) && pool && pool.id) || '';
     var headsOn = !NO_HEAD_POOL_RE.test(headPoolId);
+    var en = isEn();
     function queueHeads(key, rowIdx) {
+      var bare = en ? dropArticle(key) : ''; // başlıklarda da: "The Batman" ← "batman"
+      if (bare) headPending.push([bare, rowIdx]);
       if (!headsOn) return;
-      var hs = headStrippedKeys(key);
+      var hs = en ? headStrippedKeysEn(key) : headStrippedKeys(key);
       for (var hh = 0; hh < hs.length; hh++) headPending.push([hs[hh], rowIdx]);
     }
 
@@ -445,15 +524,16 @@
     }
 
     // Genel kara liste + soru invalid grupları
-    for (var g = 0; g < GENERIC_WORDS.length; g++) {
-      invalidMap.set(GENERIC_WORDS[g], 'Belirli bir ad yazmalısın.');
+    var generic = genericWords();
+    for (var g = 0; g < generic.length; g++) {
+      invalidMap.set(generic[g], root.PUSULLA.t('m.generic'));
     }
 
     var invList = (question && Array.isArray(question.invalid)) ? question.invalid : [];
     for (var ii = 0; ii < invList.length; ii++) {
       var grp = invList[ii];
       if (!grp || !Array.isArray(grp.aliases)) continue;
-      var reason = grp.reason || 'Bu cevap bu soru için geçerli değil.';
+      var reason = grp.reason || root.PUSULLA.t('m.invalid');
       for (var ai = 0; ai < grp.aliases.length; ai++) {
         var iraw = normalize(grp.aliases[ai]);
         if (iraw && iraw !== fold(iraw)) strictInvalid.set(iraw, reason);
@@ -477,6 +557,7 @@
         var fparts = (fkeys[fk] || '').split(' ');
         if (fparts.length < 2 || fparts[0].length < 3 || !/[a-z]{3,}/.test(fparts[0])) continue;
         var w0 = fparts[0];
+        if (en && EN_WEAK[w0]) continue;
         if (exactMap.has(w0) || invalidMap.has(w0)) continue;
         var cur = firstWordMap.get(w0);
         if (cur === undefined || (fr.sl || 0) > (rows[cur].sl || 0)) firstWordMap.set(w0, fw);
@@ -488,7 +569,7 @@
       var hk = headPending[hp][0];
       var hkc = compact(hk);
       if (hkc.length < 3 || !/[a-z]{3,}/.test(hkc)) continue;
-      if (GENERIC_WORDS.indexOf(hk) !== -1 || invalidMap.has(hk) || invalidMap.has(hkc)) continue;
+      if (generic.indexOf(hk) !== -1 || invalidMap.has(hk) || invalidMap.has(hkc)) continue;
       addHeadKey(hk, headPending[hp][1], hk.length < 6);
       if (hkc !== hk) addHeadKey(hkc, headPending[hp][1], true);
     }
@@ -502,6 +583,7 @@
       strictInvalid: strictInvalid,
       buckets: buckets,
       size: rows.length,
+      plural: en && Boolean(EN_PLURAL_POOLS[headPoolId]),
       poolId: (question && question.pool) || (!Array.isArray(pool) && pool && pool.id) || '',
       subject: (question && question.subject) || ''
     };
@@ -513,6 +595,7 @@
   }
 
   function getActiveSuffixes(poolId, subjectFold) {
+    if (isEn()) return (subjectFold ? [subjectFold] : []).concat(EN_SUFFIXES);
     if (poolId && POOL_SUFFIXES[poolId]) return POOL_SUFFIXES[poolId];
     if (subjectFold) {
       var keys = Object.keys(POOL_SUFFIXES);
@@ -567,6 +650,7 @@
       var sp = subjectFold.split(' ');
       if (sp.length > 1 && sp[0].length >= 3) list.push(sp[0]);
     }
+    if (isEn()) return list.concat(EN_PREFIXES);
     if (poolId && POOL_PREFIXES[poolId]) {
       var pp = POOL_PREFIXES[poolId];
       for (var i = 0; i < pp.length; i++) {
@@ -581,11 +665,13 @@
     function pushCand(c) {
       if (!c || c === qFold) return;
       if (!hasEnoughLetters(c)) return;
-      if (GENERIC_WORDS.indexOf(c) !== -1) return;
+      if (genericWords().indexOf(c) !== -1) return;
       if (out.indexOf(c) === -1) out.push(c);
     }
 
     var baseList = [qFold];
+    var bare = isEn() ? dropArticle(qFold) : '';
+    if (bare) { pushCand(bare); baseList.push(bare); }
     var rawStr = rawInput === null || rawInput === undefined ? '' : String(rawInput);
     if (rawStr.indexOf('(') !== -1 && rawStr.indexOf(')') !== -1) {
       var noParen = normFold(rawStr.replace(/\([^)]*\)/g, ' '));
@@ -683,7 +769,7 @@
     }
 
     // 3. Ek soyma (en çok 2 katman, kök >= 3, ünsüz yumuşaması geri alma)
-    var stems = getStemVariants(key);
+    var stems = isEn() ? (index.plural ? pluralVariants(key) : []) : getStemVariants(key);
     for (var s = 0; s < stems.length; s++) {
       var st = stems[s];
       var stComp = compact(st);

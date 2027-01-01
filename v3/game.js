@@ -65,14 +65,14 @@
 
   // Menü modları: 8 bağımsız yön modu (4 ana + 4 çapraz combo) + OYNA
   var DEFAULT_MODES = [
-    { id: 'yaygin', label: 'YAYGIN', group: 'normal', dir: 'K ↑', kind: 'pop' },
-    { id: 'nadir', label: 'NADİR', group: 'normal', dir: 'G ↓', kind: 'pop' },
-    { id: 'eski', label: 'EN ESKİ', group: 'normal', dir: 'B ←', kind: 'time' },
-    { id: 'yeni', label: 'EN YENİ', group: 'normal', dir: 'D →', kind: 'time' },
-    { id: 'klasik', label: 'KLASİK', group: 'combo', dir: 'KB ↖', kind: 'combo' },
-    { id: 'gundem', label: 'GÜNDEM', group: 'combo', dir: 'KD ↗', kind: 'combo' },
-    { id: 'antika', label: 'ANTİKA', group: 'combo', dir: 'GB ↙', kind: 'combo' },
-    { id: 'kesif', label: 'KEŞİF', group: 'combo', dir: 'GD ↘', kind: 'combo' }
+    { id: 'yaygin', label: P.t('mode.yaygin.name'), group: 'normal', dir: 'K ↑', kind: 'pop' },
+    { id: 'nadir', label: P.t('mode.nadir.name'), group: 'normal', dir: 'G ↓', kind: 'pop' },
+    { id: 'eski', label: P.t('mode.eski.name'), group: 'normal', dir: 'B ←', kind: 'time' },
+    { id: 'yeni', label: P.t('mode.yeni.name'), group: 'normal', dir: 'D →', kind: 'time' },
+    { id: 'klasik', label: P.t('mode.klasik.name'), group: 'combo', dir: 'KB ↖', kind: 'combo' },
+    { id: 'gundem', label: P.t('mode.gundem.name'), group: 'combo', dir: 'KD ↗', kind: 'combo' },
+    { id: 'antika', label: P.t('mode.antika.name'), group: 'combo', dir: 'GB ↙', kind: 'combo' },
+    { id: 'kesif', label: P.t('mode.kesif.name'), group: 'combo', dir: 'GD ↘', kind: 'combo' }
   ];
 
   // Mock / fallback soru havuzu
@@ -216,10 +216,11 @@
   var lastWarnSecond = -1;
 
   function normText(s) {
-    return String(s || '')
-      .trim()
-      .toLocaleLowerCase('tr-TR')
-      .replace(/['’].*$/, '')
+    s = P.lower(String(s || '').trim());
+    // Türkçede kesme işaretinden sonrası ektir (Ankara'nın); İngilizcede adın parçasıdır (McDonald's)
+    if (P.lang === 'en') s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/&/g, 'and').replace(/\+/g, 'plus').replace(/#/g, 'sharp');
+    else s = s.replace(/['’].*$/, '');
+    return s
       .replace(/ç/g, 'c')
       .replace(/ğ/g, 'g')
       .replace(/ı/g, 'i')
@@ -435,7 +436,7 @@
     }
     loadingPools[poolId] = cb ? [cb] : [];
     var script = global.document.createElement('script');
-    script.src = 'data/pool/' + encodeURIComponent(poolId) + '.js';
+    script.src = (P.lang === 'en' ? 'data/en/pool/' : 'data/pool/') + encodeURIComponent(poolId) + '.js';
     script.async = true;
     var done = function (ok) {
       var cbs = loadingPools[poolId] || [];
@@ -1005,7 +1006,7 @@
           siblingHint: true,
           siblingId: sibQ.id,
           siblingSubject: sibQ.subject,
-          reason: '\u201C' + shown + '\u201D bir ' + sibQ.subject + '; ' + (q.subject || '') + ' de\u011Fil.'
+          reason: P.t('g.sibling', { raw: shown, other: sibQ.subject, subject: q.subject || '' })
         };
       }
     }
@@ -1051,7 +1052,7 @@
 
     // Yerlesik fallback matcher
     var n = normText(raw);
-    if (!n) return { type: 'invalid', reason: 'Bir şey yaz.' };
+    if (!n) return { type: 'invalid', reason: P.t('g.type') };
 
     // Gecersiz anahtarlar
     if (mergedInvalid.length) {
@@ -1060,7 +1061,7 @@
         var aliases = grp.aliases || [];
         for (var ai = 0; ai < aliases.length; ai++) {
           if (normText(aliases[ai]) === n) {
-            return { type: 'invalid', reason: grp.reason || 'Geçersiz cevap.' };
+            return { type: 'invalid', reason: grp.reason || P.t('q.invalid') };
           }
         }
       }
@@ -1506,7 +1507,7 @@
       state.pendingConfirm = null;
       state.locked = true;
       bus.emit('answer:timeout', {});
-      recordZeroResult('(süre doldu)', 'sure');
+      recordZeroResult(P.t('g.timeUp'), 'sure');
     };
     if (isQuestionDataReady(qT)) {
       finishTimeout();
@@ -2114,14 +2115,14 @@
     submit: function (text) {
       if (state.phase !== 'question' || state.locked || state.pendingConfirm) return;
       var raw = String(text || '').trim();
-      var tryKey = normText(raw) || raw.toLocaleLowerCase('tr-TR');
+      var tryKey = normText(raw) || P.lower(raw);
       if (!tryKey) return;
       var nowT = Date.now();
       if (state.triedInputs && state.triedInputs[tryKey] && nowT - state.triedInputs[tryKey] < 700) return; // çift tetik
       if (state.triedInputs) state.triedInputs[tryKey] = nowT;
       state.lastRawInput = raw;
       if (raw.length < 1) {
-        bus.emit('answer:invalid', { raw: raw, reason: 'Bir şey yaz.' });
+        bus.emit('answer:invalid', { raw: raw, reason: P.t('g.type') });
         return;
       }
 
@@ -2130,7 +2131,7 @@
         var res = matchAnswer(q, raw);
 
         if (res.type === 'invalid') {
-          bus.emit('answer:invalid', { raw: res.siblingHint ? '' : raw, reason: res.reason || 'Geçersiz cevap.' });
+          bus.emit('answer:invalid', { raw: res.siblingHint ? '' : raw, reason: res.reason || P.t('q.invalid') });
           return;
         }
 
@@ -2181,7 +2182,7 @@
 
       if (!accept) {
         // Hayir: soru bitmez, sayac akmaya devam eder; oyuncu yeniden yazar
-        bus.emit('answer:invalid', { raw: pending.raw, reason: 'Öneri reddedildi, yeniden yaz.' });
+        bus.emit('answer:invalid', { raw: pending.raw, reason: P.t('g.rejected') });
         return;
       }
 
@@ -2210,12 +2211,12 @@
       // Geçen oyuncu da örnek cevapları görsün: süre dolması gibi 0 puanlı sonuç paneli, SONRAKİ ile devam
       var qP = state.question;
       if (isQuestionDataReady(qP)) {
-        recordZeroResult('(geçildi)', 'pas');
+        recordZeroResult(P.t('g.passed'), 'pas');
       } else {
         var tokP = questionSeq;
         ensureQuestionData(qP, function () {
           if (tokP !== questionSeq || state.question !== qP || state.phase !== 'question') return;
-          recordZeroResult('(geçildi)', 'pas');
+          recordZeroResult(P.t('g.passed'), 'pas');
         });
       }
     },

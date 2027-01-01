@@ -8,7 +8,7 @@
   var ui = P.ui;
   if (!ui || !P.paper || !P.spinCore) return;
 
-  var KEY = 'pusulla.v3.spin', SESSION_END_MS = 4000, SETTLE_MS = 380, REC_MS = 1200, MOBILE = '(max-width: 640px)';
+  var KEY = global.PUSULLA.lang === 'en' ? 'pusulla.v3.en.spin' : 'pusulla.v3.spin', SESSION_END_MS = 4000, SETTLE_MS = 380, REC_MS = 1200, MOBILE = '(max-width: 640px)';
   var HOVER_IDLE_MS = 1300, LAUNCH_DELAY_MS = 350, OYNA_MS = 1300, OYNA_DELAY_MS = 300;
   var core = null, rose = null, wrap = null, hud = null, nEl = null, sEl = null, rEl = null;
   var drag = null, mode = 'idle', raf = 0, lastFrame = 0;
@@ -49,7 +49,7 @@
     hud = global.document.createElement('div');
     hud.className = 'spin-hud';
     hud.setAttribute('aria-hidden', 'true');
-    hud.innerHTML = '<b class="spin-n">0</b><span class="spin-l">tur</span><span class="spin-s"></span><span class="spin-r"></span>';
+    hud.innerHTML = '<b class="spin-n">0</b><span class="spin-l">' + global.PUSULLA.t('spin.turns') + '</span><span class="spin-s"></span><span class="spin-r"></span>';
     nEl = hud.querySelector('.spin-n'); sEl = hud.querySelector('.spin-s'); rEl = hud.querySelector('.spin-r');
     sec.appendChild(hud);
   }
@@ -63,9 +63,9 @@
     var rec = now() < recUntil;
     var hoverNow = mode === 'hover' || mode === 'launch';
     setText(nEl, 'n', String(core.combo));
-    setText(rEl, 'r', rec ? 'REKOR!' : 'rekor ' + core.best);
+    setText(rEl, 'r', rec ? global.PUSULLA.t('spin.record') : global.PUSULLA.t('spin.best', { n: core.best }));
     hud.classList.toggle('rec', rec);
-    setText(sEl, 's', rpmShown > 0 ? rpmShown + ' dev/dk' : '');
+    setText(sEl, 's', rpmShown > 0 ? global.PUSULLA.t('spin.rpm', { n: rpmShown }) : '');
   }
   function updateSpeed() {
     var t = now();

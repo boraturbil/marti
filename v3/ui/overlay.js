@@ -5,13 +5,13 @@
   var P = global.PUSULLA;
   var ui = P && P.ui;
   if (!ui) return;
-  var U = ui.util, h = U.h, doc = global.document;
+  var U = ui.util, tx = P.t, h = U.h, doc = global.document;
 
   var back = null, win = null, openName = null, returnTo = null, asOf = null, sessionReports = 0;
-  var FALLBACK_ATTR = 'Soru adayları Vikiveri (CC0), Vikipedi (CC BY-SA 4.0) ve GeoNames (CC BY 4.0) verilerinden derlenmiştir. Paylar yapay zekâ tahminidir.';
-  var KIND = { none: 'havuzda yok', fuzzy: 'yanlış eşleşme şüphesi', wrong: 'yanlış eşleşti' };
+  var KIND = { none: tx('rep.k.none'), fuzzy: tx('rep.k.fuzzy'), wrong: tx('rep.k.wrong') };
 
   function metaAttribution() {
+    if (P.lang !== 'tr') return { text: tx('o.attr'), fromMeta: false }; // data/_meta.js metni Türkçe
     var cands = [P.meta, P.data && P.data.meta, global.PUSULLA_META];
     for (var i = 0; i < cands.length; i++) {
       var m = cands[i];
@@ -20,7 +20,7 @@
         if (typeof t === 'string' && t.trim()) return { text: t, fromMeta: true };
       }
     }
-    return { text: FALLBACK_ATTR, fromMeta: false };
+    return { text: tx('o.attr'), fromMeta: false };
   }
   function readReports() {
     try { if (P.store && typeof P.store.readReports === 'function') return P.store.readReports() || []; } catch (e) { /* yok say */ }
@@ -41,7 +41,7 @@
     U.append(win, [
       h('div', { class: 'ov-head' }, [
         h('h2', { id: tid, class: 'ov-title', text: title }),
-        h('button', { class: 'btn btn-no ov-x', type: 'button', 'aria-label': 'Kapat', onclick: close }, ['Kapat', U.kbd('Esc')])
+        h('button', { class: 'btn btn-no ov-x', type: 'button', 'aria-label': tx('o.close'), onclick: close }, [tx('o.close'), U.kbd('Esc')])
       ]),
       h('div', { class: 'ov-body' }, body),
       acts && acts.length ? h('div', { class: 'ov-acts' }, acts) : null
@@ -50,23 +50,13 @@
 
   /* ---------- Nasıl oynanır ---------- */
   function help() {
-    var tiers = (U.cfg().TIERS || []).length ? U.cfg().TIERS : [
-      { id: 'tam', label: 'TAM İSABET', points: 100 }, { id: 'cokyakin', label: 'ÇOK YAKIN', points: 70 },
-      { id: 'yakin', label: 'YAKIN', points: 50 }, { id: 'uzak', label: 'UZAK', points: 30 }, { id: 'zayif', label: 'ZAYIF', points: 10 }];
-    var dirs = [
-      ['↑', 'yaygin', 'Yaygın', 'En çok yazılan cevabı söyle.'],
-      ['↓', 'nadir', 'Nadir', 'En az yazılan ama geçerli cevabı söyle.'],
-      ['←', 'eski', 'En eski', 'En erken tarihli cevabı söyle.'],
-      ['→', 'yeni', 'En yeni', 'En geç tarihli cevabı söyle.'],
-      ['↖', 'klasik', 'Klasik', 'Hem eski hem yaygın cevabı söyle.'],
-      ['↗', 'gundem', 'Gündem', 'Hem yeni hem yaygın cevabı söyle.'],
-      ['↙', 'antika', 'Antika', 'Hem eski hem nadir cevabı söyle.'],
-      ['↘', 'kesif', 'Keşif', 'Hem yeni hem nadir cevabı söyle.']
-    ];
+    var tiers = U.cfg().TIERS || [];
     var cm = U.cfg().MODES || {};
-    dirs.forEach(function (d) { if (cm[d[1]] && cm[d[1]].arrow) d[0] = cm[d[1]].arrow; });
-    frame('Nasıl oynanır', [
-      h('p', { class: 'ov-lead' }, ['Her soru aynı kalıpta: ', h('b', { text: 'Bir tane ___ söyle.' }), ' Aklına gelen cevabı yaz; puanını pusulada seçtiğin yön belirler.']),
+    var dirs = ['yaygin', 'nadir', 'eski', 'yeni', 'klasik', 'gundem', 'antika', 'kesif'].map(function (id) {
+      return [cm[id].arrow, id, U.cap(cm[id].name), cm[id].hint];
+    });
+    frame(tx('o.help'), [
+      h('p', { class: 'ov-lead' }, [tx('o.lead1'), h('b', { text: tx('o.lead2') }), tx('o.lead3')]),
       h('div', { class: 'ov-dirs' }, dirs.map(function (d) {
         return h('div', { class: 'ov-dir' }, [
           h('span', { class: 'ar', style: 'color:var(--mode-' + d[1] + ')', text: d[0] }),
@@ -76,47 +66,48 @@
       })),
       h('div', { class: 'ov-cols' }, [
         h('div', null, [
-          h('div', { class: 'over', text: 'Oyna' }),
-          h('p', { text: 'Pusulanın 8 yönünden saat yönünde 3’er soru, toplam 24. Günün oyunu herkes için aynıdır ve serini belirler; çıkarsan kaldığın yerden devam edersin. Bir yöne tıklarsan o modda 5 soruluk serbest tur oynarsın.' }),
-          h('div', { class: 'over', text: 'Süre ve cevap' }),
-          h('p', { text: 'Her soruda 30 saniye. 10 saniye sonra GEÇ açılır. Yazım hatasında “Şunu mu demek istedin?” diye sorulur. Havuzda bulunmayan bir cevabı BİLDİR ile işaretleyebilirsin.' })
+          h('div', { class: 'over', text: tx('o.play') }),
+          h('p', { text: tx('o.playText') }),
+          h('div', { class: 'over', text: tx('o.time') }),
+          h('p', { text: tx('o.timeText') })
         ]),
         h('div', null, [
-          h('div', { class: 'over', text: 'Puan (soru başı)' }),
+          h('div', { class: 'over', text: tx('o.points') }),
           h('div', { class: 'ov-tiers' }, tiers.map(function (t) {
             return h('div', null, [h('i', { style: 'background:var(--tier-' + t.id + ')' }), h('span', { text: t.label }), h('b', { text: String(t.points) })]);
           })),
-          h('p', { class: 'ov-small', text: 'Serbest tur 5 soru, en çok 500 puan; günün oyunu en çok 2400 puan (8 mod x 3 soru). Her modda soru puanı katmana göre sabittir: 100, 70, 50, 30, 10. Paylar yapay zekâ tahminidir.' })
+          h('p', { class: 'ov-small', text: tx('o.pointsText') })
         ])
       ]),
-      h('div', { class: 'over', text: 'Klavye' }),
+      h('div', { class: 'over', text: tx('o.keys') }),
       h('div', { class: 'ov-keys' }, [
-        h('span', null, [U.kbd('↑'), U.kbd('↓'), U.kbd('←'), U.kbd('→'), 'yön (iki ok birlikte: çapraz)']),
-        h('span', null, [U.kbd('Q'), U.kbd('W'), U.kbd('E'), U.kbd('A'), U.kbd('D'), U.kbd('Z'), U.kbd('X'), U.kbd('C'), 'yön']),
-        h('span', null, [U.kbd('S'), 'ya da ', U.kbd('5'), 'oyna (günün oyunu)']),
-        h('span', null, [U.kbd('↵'), 'başla / gönder']),
-        h('span', null, [U.kbd('Esc'), 'menü'])
+        h('span', null, [U.kbd('↑'), U.kbd('↓'), U.kbd('←'), U.kbd('→'), tx('o.kDir')]),
+        h('span', null, [U.kbd('Q'), U.kbd('W'), U.kbd('E'), U.kbd('A'), U.kbd('D'), U.kbd('Z'), U.kbd('X'), U.kbd('C'), tx('o.kDir2')]),
+        h('span', null, [U.kbd('S'), tx('o.kOr'), U.kbd('5'), tx('o.kPlay')]),
+        h('span', null, [U.kbd('↵'), tx('o.kStart')]),
+        h('span', null, [U.kbd('Esc'), tx('key.menu')])
       ])
-    ], [h('button', { class: 'btn btn-primary', type: 'button', onclick: close }, ['Anladım', U.kbd('↵')])]);
+    ], [h('button', { class: 'btn btn-primary', type: 'button', onclick: close }, [tx('o.gotIt'), U.kbd('↵')])]);
   }
 
   /* ---------- Hakkında ---------- */
   function about() {
     var a = metaAttribution();
     var n = readReports().length || sessionReports;
-    frame('Hakkında', [
-      h('p', { class: 'ov-lead' }, [h('b', { text: 'PUSULLA' }), ' — günlük yön bulmacası. Herkesin aklına gelen mi, kimsenin bilmediği mi? Bir yön seç, bir tane söyle.']),
-      h('div', { class: 'over', text: 'Veri ve atıf' }),
+    frame(tx('o.about'), [
+      h('p', { class: 'ov-lead' }, [h('b', { text: 'PUSULLA' }), tx('o.aboutLead')]),
+      h('div', { class: 'over', text: tx('o.data') }),
       h('p', { class: 'ov-attr', text: a.text }),
-      asOf ? h('p', { class: 'ov-small', text: 'Veri tarihi: ' + asOf + '. Bu tarihten yeni cevaplar havuzda olmayabilir; BİLDİR ile işaretleyebilirsin.' }) : null,
-      h('div', { class: 'over', text: 'Gizlilik' }),
-      h('p', { class: 'ov-small', text: 'Oyun internete bağlanmaz. İlerlemen ve bildirimlerin yalnız bu cihazda saklanır; kimlik bilgisi tutulmaz.' }),
-      P.version ? h('p', { class: 'ov-small', text: 'Sürüm ' + P.version }) : null
+      asOf ? h('p', { class: 'ov-small', text: tx('o.asof', { d: asOf }) }) : null,
+      h('div', { class: 'over', text: tx('o.privacy') }),
+      h('p', { class: 'ov-small', text: tx('o.privacyText') }),
+      P.version ? h('p', { class: 'ov-small', text: tx('o.version', { v: P.version }) }) : null
     ], [
-      h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { open('reports'); } }, ['Bildirimlerim (' + n + ')']),
-      global.PUSULLA_RELEASE ? h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { global.location.href = 'gizlilik.html'; } }, ['Gizlilik politikası']) : null,
-      global.PUSULLA_RELEASE && !global.PUSULLA_NATIVE && global.PUSULLA_SITE ? h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { global.location.href = 'nasil-oynanir/'; } }, ['Tanıtım sayfası']) : null,
-      h('button', { class: 'btn btn-primary', type: 'button', onclick: close }, ['Tamam', U.kbd('↵')])
+      h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { open('reports'); } }, [tx('o.reportsN', { n: n })]),
+      global.PUSULLA_RELEASE ? h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { global.location.href = tx('url.privacy'); } }, [tx('o.policy')]) : null,
+      global.PUSULLA_RELEASE && !global.PUSULLA_NATIVE && global.PUSULLA_SITE ? h('button', { class: 'btn btn-ghost', type: 'button', onclick: function () { global.location.href = tx('url.landing'); } }, [tx('o.landing')]) : null,
+      U.cfg().EN_READY ? h('button', { class: 'btn btn-ghost', type: 'button', lang: P.lang === 'en' ? 'tr' : 'en', onclick: function () { P.switchLang(); } }, [tx('o.lang')]) : null,
+      h('button', { class: 'btn btn-primary', type: 'button', onclick: close }, [tx('o.ok'), U.kbd('↵')])
     ]);
   }
 
@@ -126,11 +117,11 @@
     var status = h('span', { class: 'note', 'aria-live': 'polite' });
     var body = [];
     if (!list.length) {
-      body.push(h('p', { class: 'ov-lead', text: sessionReports ? 'Bu oturumda ' + sessionReports + ' bildirim yapıldı, ama kalıcı kayıt bulunamadı (deneme modu ya da tarayıcı depolaması kapalı).' : 'Henüz bildirim yok. Havuzda olmayan bir cevap yazdığında BİLDİR ile işaretleyebilirsin.' }));
+      body.push(h('p', { class: 'ov-lead', text: sessionReports ? tx('rep.session', { n: sessionReports }) : tx('rep.none') }));
     } else {
-      body.push(h('p', { class: 'ov-small', text: list.length + ' kayıt. Panoya kopyalayıp geliştiriciye iletebilirsin; kimlik bilgisi içermez.' }));
-      var tbl = h('div', { class: 'rep-list', role: 'table', 'aria-label': 'Bildirimlerim' });
-      tbl.appendChild(h('div', { class: 'rep rep--head', role: 'row' }, ['Tarih', 'Soru', 'Yazdığın', 'Tür'].map(function (t) { return h('span', { role: 'columnheader', text: t }); })));
+      body.push(h('p', { class: 'ov-small', text: tx('rep.count', { n: list.length }) }));
+      var tbl = h('div', { class: 'rep-list', role: 'table', 'aria-label': tx('rep.title') });
+      tbl.appendChild(h('div', { class: 'rep rep--head', role: 'row' }, [tx('rep.date'), tx('rep.q'), tx('rep.typed'), tx('rep.kind')].map(function (t) { return h('span', { role: 'columnheader', text: t }); })));
       list.slice().reverse().forEach(function (r) {
         r = r || {};
         tbl.appendChild(h('div', { class: 'rep', role: 'row' }, [
@@ -144,21 +135,21 @@
     }
     var canClear = !!(P.store && typeof P.store.clearReports === 'function') && list.length > 0;
     var armed = false, timer = null;
-    var clearBtn = h('button', { class: 'btn btn-no', type: 'button', disabled: !canClear }, ['Temizle']);
+    var clearBtn = h('button', { class: 'btn btn-no', type: 'button', disabled: !canClear }, [tx('rep.clear')]);
     clearBtn.addEventListener('click', function () {
       if (!armed) {
-        armed = true; clearBtn.firstChild.textContent = 'Emin misin? Temizle'; clearBtn.classList.add('btn-danger');
-        timer = global.setTimeout(function () { armed = false; clearBtn.firstChild.textContent = 'Temizle'; clearBtn.classList.remove('btn-danger'); }, 3500);
+        armed = true; clearBtn.firstChild.textContent = tx('rep.sure'); clearBtn.classList.add('btn-danger');
+        timer = global.setTimeout(function () { armed = false; clearBtn.firstChild.textContent = tx('rep.clear'); clearBtn.classList.remove('btn-danger'); }, 3500);
         return;
       }
       if (timer) global.clearTimeout(timer);
       try { P.store.clearReports(); } catch (e) { /* yok say */ }
       sessionReports = 0;
       reports();
-      var s = win.querySelector('.note'); if (s) s.textContent = 'Bildirimler temizlendi.';
+      var s = win.querySelector('.note'); if (s) s.textContent = tx('rep.cleared');
     });
-    frame('Bildirimlerim', body, [
-      h('button', { class: 'btn btn-primary', type: 'button', disabled: !list.length, onclick: function () { copyJSON(list, status); } }, ['Panoya kopyala (JSON)']),
+    frame(tx('rep.title'), body, [
+      h('button', { class: 'btn btn-primary', type: 'button', disabled: !list.length, onclick: function () { copyJSON(list, status); } }, [tx('rep.copy')]),
       clearBtn,
       status
     ]);
@@ -171,10 +162,10 @@
       var ok = false;
       try { ok = doc.execCommand('copy'); } catch (e) { ok = false; }
       win.removeChild(ta);
-      status.textContent = ok ? 'Panoya kopyalandı.' : 'Kopyalanamadı; tarayıcı izin vermedi.';
+      status.textContent = ok ? tx('rep.copied') : tx('rep.copyFail');
     }
     if (global.navigator && global.navigator.clipboard && global.navigator.clipboard.writeText) {
-      global.navigator.clipboard.writeText(txt).then(function () { status.textContent = 'Panoya kopyalandı.'; }, fallback);
+      global.navigator.clipboard.writeText(txt).then(function () { status.textContent = tx('rep.copied'); }, fallback);
     } else fallback();
   }
 

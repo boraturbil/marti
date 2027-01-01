@@ -23,11 +23,17 @@ const METIN = {
     b4: 'Questions and answers', sss: [['Is Pusulla free?', 'Yes. It is free in the browser, with no sign-up and no ads.'], ['When do new questions arrive?', 'Every night at midnight, by the clock on your device.'], ['Can I stop and continue later?', 'Yes. Your progress is kept on your device and you can continue the same day.'], ['Can I play in English?', 'Not yet. An English edition is in development.'], ['Do you collect my data?', 'No. Your progress and answers stay on your own device.']],
     diger: 'Türkçe', giz: 'Privacy policy (Turkish)', ana: 'Pusulla' } };
 
+// İngilizce oyun yayındayken (v3/config.js EN_READY: true) İngilizce sayfanın değişen metinleri
+const EN_HAZIR = { ...METIN.en, desc: 'Pusulla is a free daily trivia game. 24 questions from 8 compass directions, one answer in 30 seconds. No sign-up, no ads.', not: '', oyna: 'Play now', giz: 'Privacy policy',
+  giris: 'Pusulla is a free daily trivia game that asks everyone the same 24 questions each day. A question such as “Name a country” has many correct answers. The compass decides which one scores: the most popular, the rarest, the oldest or the newest.',
+  mod: [['Common', 'Name the most popular answer.'], ['Rare', 'Name a valid answer that few people look up.'], ['Oldest', 'Name the answer with the earliest date.'], ['Newest', 'Name the answer with the latest date.'], ['Classic', 'Name an answer that is both old and popular.'], ['Trending', 'Name an answer that is both new and popular.'], ['Antique', 'Name an answer that is both old and rare.'], ['Discovery', 'Name an answer that is both new and rare.']],
+  sss: METIN.en.sss.map(([s, c]) => s === 'Can I play in English?' ? [s, 'Yes. The English edition has its own questions and its own daily game. A Turkish edition is available too.'] : [s, c]).concat([['How is popularity measured?', 'By how often each answer is looked up on English Wikipedia, not by what other players type.']]) };
+
 const ld = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
-export const dilBaglari = (site) => Object.entries(YOL).map(([d, y]) => `<link rel="alternate" hreflang="${d}" href="https://${site}/${y}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="https://${site}/${YOL.en}">`;
-export const oyunVerisi = (ayar) => ld({ '@context': 'https://schema.org', '@type': 'VideoGame', name: ayar.ad, url: `https://${ayar.site}/`, description: ayar.aciklama, image: `https://${ayar.site}/simge/og.png`, inLanguage: 'tr', genre: ['Trivia', 'Bilgi yarışması'], gamePlatform: 'Web browser', applicationCategory: 'GameApplication', operatingSystem: 'Any', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' } });
-export function tanitim(dil, site) {
-  const m = METIN[dil], kok = dil === 'tr' ? '../' : '../../', url = `https://${site}/${YOL[dil]}`, oteki = dil === 'tr' ? 'en' : 'tr';
+export const dilBaglari = (site, yol = YOL) => Object.entries(yol).map(([d, y]) => `<link rel="alternate" hreflang="${d}" href="https://${site}/${y}">`).join('\n') + `\n<link rel="alternate" hreflang="x-default" href="https://${site}/${yol.en}">`;
+export const oyunVerisi = (ayar, dil = 'tr', aciklama = ayar.aciklama) => ld({ '@context': 'https://schema.org', '@type': 'VideoGame', name: ayar.ad, url: `https://${ayar.site}/${dil === 'en' ? 'en/' : ''}`, description: aciklama, image: `https://${ayar.site}/simge/og.png`, inLanguage: dil, genre: dil === 'en' ? ['Trivia', 'Quiz'] : ['Trivia', 'Bilgi yarışması'], gamePlatform: 'Web browser', applicationCategory: 'GameApplication', operatingSystem: 'Any', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: dil === 'en' ? 'USD' : 'TRY' } });
+export function tanitim(dil, site, enHazir = false) {
+  const ing = dil === 'en' && enHazir, m = ing ? EN_HAZIR : METIN[dil], kok = dil === 'tr' ? '../' : '../../', url = `https://${site}/${YOL[dil]}`, oteki = dil === 'tr' ? 'en' : 'tr', oyun = ing ? '../' : kok;
   return `<!DOCTYPE html>
 <html lang="${dil}">
 <head>
@@ -78,10 +84,10 @@ footer { padding: 20px 20px calc(32px + env(safe-area-inset-bottom, 0px)); borde
 </head>
 <body>
 <header><div class="ic">
-<nav><a href="${kok}">${m.ana}</a><a href="${kok}${YOL[oteki]}" hreflang="${oteki}" lang="${oteki}">${m.diger}</a></nav>
+<nav><a href="${oyun}">${m.ana}</a><a href="${kok}${YOL[oteki]}" hreflang="${oteki}" lang="${oteki}">${m.diger}</a></nav>
 <h1>${m.h1}</h1>
 <p>${m.giris}</p>${m.not ? `\n<p>${m.not}</p>` : ''}
-<a class="oyna" href="${kok}">${m.oyna}</a>
+<a class="oyna" href="${oyun}">${m.oyna}</a>
 </div></header>
 <main><div class="ic">
 <div class="kare">${KARE.map(([f, w, h], i) => `<img src="${kok}tanitim/${f}.webp" width="${w}" height="${h}" alt="${esc(m.alt[i])}"${i ? ' loading="lazy"' : ''}>`).join('')}</div>
@@ -93,18 +99,19 @@ footer { padding: 20px 20px calc(32px + env(safe-area-inset-bottom, 0px)); borde
 <p>${m.puan}</p>
 <h2>${m.b4}</h2>
 <div class="sss">${m.sss.map(([a, b]) => `<h3>${a}</h3><p>${b}</p>`).join('')}</div>
-<a class="oyna" href="${kok}">${m.oyna}</a>
+<a class="oyna" href="${oyun}">${m.oyna}</a>
 </div></main>
-<footer><div class="ic"><a href="${kok}">Pusulla</a><a href="${kok}gizlilik.html">${m.giz}</a></div></footer>
+<footer><div class="ic"><a href="${oyun}">Pusulla</a><a href="${kok}${ing ? 'privacy.html' : 'gizlilik.html'}">${m.giz}</a></div></footer>
 </body>
 </html>
 `;
 }
-export const sitemap = (site, gun) => `<?xml version="1.0" encoding="UTF-8"?>
+const ikili = (site, yol) => Object.entries(yol).map(([d, z]) => `<xhtml:link rel="alternate" hreflang="${d}" href="https://${site}/${z}"/>`).join('');
+export const sitemap = (site, gun, enHazir = false) => `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://${site}/</loc><lastmod>${gun}</lastmod></url>
-${Object.values(YOL).map((y) => `<url><loc>https://${site}/${y}</loc><lastmod>${gun}</lastmod>${Object.entries(YOL).map(([d, z]) => `<xhtml:link rel="alternate" hreflang="${d}" href="https://${site}/${z}"/>`).join('')}</url>`).join('\n')}
-<url><loc>https://${site}/gizlilik.html</loc><lastmod>${gun}</lastmod></url>
+${(enHazir ? ['', 'en/'] : ['']).map((y) => `<url><loc>https://${site}/${y}</loc><lastmod>${gun}</lastmod>${enHazir ? ikili(site, { tr: '', en: 'en/' }) : ''}</url>`).join('\n')}
+${Object.values(YOL).map((y) => `<url><loc>https://${site}/${y}</loc><lastmod>${gun}</lastmod>${ikili(site, YOL)}</url>`).join('\n')}
+<url><loc>https://${site}/gizlilik.html</loc><lastmod>${gun}</lastmod></url>${enHazir ? `\n<url><loc>https://${site}/privacy.html</loc><lastmod>${gun}</lastmod></url>` : ''}
 </urlset>
 `;
 export const robots = (site) => `User-agent: *\nAllow: /\nSitemap: https://${site}/sitemap.xml\n`;

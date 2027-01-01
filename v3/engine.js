@@ -4,13 +4,8 @@
   var CFG = (root.PUSULLA && root.PUSULLA.config) ||
     (typeof require === 'function' ? require('./config.js') : {});
 
-  var TIERS = CFG.TIERS || [
-    { id: 'tam',      label: 'TAM İSABET', points: 100, emoji: '🟨', cssVar: '--tier-tam' },
-    { id: 'cokyakin', label: 'ÇOK YAKIN',   points: 70,  emoji: '🟪', cssVar: '--tier-cokyakin' },
-    { id: 'yakin',    label: 'YAKIN',       points: 50,  emoji: '🟩', cssVar: '--tier-yakin' },
-    { id: 'uzak',     label: 'UZAK',        points: 30,  emoji: '🟦', cssVar: '--tier-uzak' },
-    { id: 'zayif',    label: 'ZAYIF',       points: 10,  emoji: '🟥', cssVar: '--tier-zayif' }
-  ];
+  var P = root.PUSULLA; // config.js kurar (t, lang)
+  var TIERS = CFG.TIERS;
 
   var TIER_MAP = CFG.TIER_MAP || {};
   if (!TIER_MAP.tam) {
@@ -19,20 +14,10 @@
     }
   }
 
-  var PASS_TIER = CFG.PASS_TIER || { id: 'pas', label: 'PAS', points: 0, emoji: '⬜', cssVar: '--tier-pas' };
-  var TIMEOUT_TIER = CFG.TIMEOUT_TIER || { id: 'sure', label: 'SÜRE DOLDU', points: 0, emoji: '⬜', cssVar: '--tier-sure' };
+  var PASS_TIER = CFG.PASS_TIER;
+  var TIMEOUT_TIER = CFG.TIMEOUT_TIER;
 
-  var ERAS = CFG.ERAS || [
-    { id: 'antik',        name: 'Antik Çağ',    min: -Infinity, max: 499 },
-    { id: 'ortacag',      name: 'Orta Çağ',     min: 500,       max: 1449 },
-    { id: 'erken_modern', name: 'Erken Modern', min: 1450,      max: 1799 },
-    { id: 'sanayi',       name: 'Sanayi Çağı',  min: 1800,      max: 1899 },
-    { id: 'yy20_basi',    name: '20. YY Başı',  min: 1900,      max: 1949 },
-    { id: 'elektronik',   name: 'Elektronik',   min: 1950,      max: 1989 },
-    { id: 'dijital',      name: 'Dijital Çağ',  min: 1990,      max: 2009 },
-    { id: 'akilli',       name: 'Akıllı Çağ',   min: 2010,      max: Infinity },
-    { id: 'simdi',        name: 'Şimdi',        min: null,      max: null }
-  ];
+  var ERAS = CFG.ERAS;
 
   function normalizeRow(row, cols) {
     if (!row) return null;
@@ -123,7 +108,7 @@
       for (var s = 0; s < ERAS.length; s++) {
         if (ERAS[s].id === 'simdi') return ERAS[s];
       }
-      return { id: 'simdi', name: 'Şimdi', min: null, max: null };
+      return { id: 'simdi', name: P.t('era.simdi'), min: null, max: null };
     }
     for (var i = 0; i < ERAS.length; i++) {
       var e = ERAS[i];
@@ -347,7 +332,7 @@
   function trLower(s) {
     var v = lowerMemo[s];
     // tr-TR yalnız I / İ / birleşik nokta (U+0307) için farklıdır; gerisinde düz toLowerCase aynı sonucu çok daha hızlı verir
-    if (v === undefined) v = lowerMemo[s] = /[Iİ̇]/.test(s) ? s.toLocaleLowerCase('tr-TR') : s.toLowerCase();
+    if (v === undefined) v = lowerMemo[s] = P.lang !== 'en' && /[Iİ̇]/.test(s) ? s.toLocaleLowerCase('tr-TR') : s.toLowerCase();
     return v;
   }
 
@@ -630,7 +615,7 @@
       var res = evalRow(rankedRows[i], modeId, shape, shareLookup, ps, timeStats);
       if (isTime && !hasYear(rankedRows[i])) {
         res.noYear = true;
-        res.message = 'Geçerli ama yılsız kayıt';
+        res.message = P.t('e.noYear');
       } else if (isTime) {
         res.noYear = false;
       }
@@ -704,7 +689,7 @@
     }
 
     if (playerIdx < 0 || playerIdx >= rows.length) {
-      return { points: 0, tierId: 'zayif', tier: tierById('zayif'), error: 'Satır havuzda bulunamadı' };
+      return { points: 0, tierId: 'zayif', tier: tierById('zayif'), error: P.t('e.noRow') };
     }
 
     var playerRes = all.results[playerIdx];

@@ -136,7 +136,7 @@ function main() {
     const html = fs.readFileSync(indexHtmlPath, 'utf8');
     for (const m of html.matchAll(/<script\b[^>]*?\bsrc="([^"]+)"/gi)) {
       const rel = m[1].split('?')[0];
-      if (/^data\//i.test(rel) || /^pool_registry\.js$/i.test(rel)) {
+      if (/^data\/(?!en\/)/i.test(rel) || /^pool_registry\.js$/i.test(rel)) {
         const full = path.resolve(v3Dir, rel);
         if (fs.existsSync(full) && !indexLoadedSet.has(full)) {
           indexLoadedSet.add(full);

@@ -5,17 +5,17 @@
   'use strict';
   var ui = global.PUSULLA && global.PUSULLA.ui;
   if (!ui) return;
-  var doc = global.document;
+  var doc = global.document, P = global.PUSULLA, tx = P.t;
 
   var DIRS = [
-    { id: 'yaygin', ang: 0,   main: true,  name: 'YAYGIN',  card: 'KUZEY' },
-    { id: 'gundem', ang: 45,  main: false, name: 'GÜNDEM',  card: 'KUZEYDOĞU' },
-    { id: 'yeni',   ang: 90,  main: true,  name: 'EN YENİ', card: 'DOĞU' },
-    { id: 'kesif',  ang: 135, main: false, name: 'KEŞİF',   card: 'GÜNEYDOĞU' },
-    { id: 'nadir',  ang: 180, main: true,  name: 'NADİR',   card: 'GÜNEY' },
-    { id: 'antika', ang: 225, main: false, name: 'ANTİKA',  card: 'GÜNEYBATI' },
-    { id: 'eski',   ang: 270, main: true,  name: 'EN ESKİ', card: 'BATI' },
-    { id: 'klasik', ang: 315, main: false, name: 'KLASİK',  card: 'KUZEYBATI' }
+    { id: 'yaygin', ang: 0,   main: true,  name: tx('mode.yaygin.name'),  card: tx('dir.yaygin') },
+    { id: 'gundem', ang: 45,  main: false, name: tx('mode.gundem.name'),  card: tx('dir.gundem') },
+    { id: 'yeni',   ang: 90,  main: true,  name: tx('mode.yeni.name'), card: tx('dir.yeni') },
+    { id: 'kesif',  ang: 135, main: false, name: tx('mode.kesif.name'),   card: tx('dir.kesif') },
+    { id: 'nadir',  ang: 180, main: true,  name: tx('mode.nadir.name'),   card: tx('dir.nadir') },
+    { id: 'antika', ang: 225, main: false, name: tx('mode.antika.name'),  card: tx('dir.antika') },
+    { id: 'eski',   ang: 270, main: true,  name: tx('mode.eski.name'), card: tx('dir.eski') },
+    { id: 'klasik', ang: 315, main: false, name: tx('mode.klasik.name'),  card: tx('dir.klasik') }
   ];
   var LEGS = ['yaygin', 'gundem', 'yeni', 'kesif', 'nadir', 'antika', 'eski', 'klasik']; // günlük rota, saat yönü
   var byId = {};
@@ -99,10 +99,10 @@
     wrap.className = 'rose rose--paper';
     function xy(r, a) { var p = pol(r, a); return p[0].toFixed(1) + ',' + p[1].toFixed(1); }
     var s = ['<img class="pc-dial" src="assets/paper/pusula.webp" alt="" draggable="false">',
-      '<svg class="pc-svg" viewBox="-216 -194 432 388" role="group" aria-label="Pusula: mod seç">'];
+      '<svg class="pc-svg" viewBox="-216 -194 432 388" role="group" aria-label="' + tx('rose.aria') + '">'];
     DIRS.forEach(function (d) {
       var w = d.main ? 24 : 21, RH = R; // etki alanı kadranla sınırlı (etiketlerin üstüne taşmaz)
-      s.push('<path class="hit" tabindex="0" role="button" data-id="' + d.id + '" aria-label="' + d.name + ' modu" d="M' + xy(34, d.ang - w) + ' L' + xy(RH, d.ang - w) + ' A' + RH + ' ' + RH + ' 0 0 1 ' + xy(RH, d.ang + w) + ' L' + xy(34, d.ang + w) + ' A34 34 0 0 0 ' + xy(34, d.ang - w) + 'Z"/>');
+      s.push('<path class="hit" tabindex="0" role="button" data-id="' + d.id + '" aria-label="' + tx('rose.mode', { name: d.name }) + '" d="M' + xy(34, d.ang - w) + ' L' + xy(RH, d.ang - w) + ' A' + RH + ' ' + RH + ' 0 0 1 ' + xy(RH, d.ang + w) + ' L' + xy(34, d.ang + w) + ' A34 34 0 0 0 ' + xy(34, d.ang - w) + 'Z"/>');
     });
     // ibre: kuzey ucu kırmızı, güney ucu çelik; iki yüzü farklı tonda katlanmış kağıt
     s.push('<g class="pc-needle" pointer-events="none"><g class="pc-sway">' +
@@ -110,8 +110,8 @@
       '<path d="M0 -124 L-15 -22 L0 -8 Z" fill="#e5484d"/><path d="M0 -124 L15 -22 L0 -8 Z" fill="#a51f2d"/>' +
       '<path d="M0 100 L-13 22 L0 8 Z" fill="#8a93a8"/><path d="M0 100 L13 22 L0 8 Z" fill="#4b5268"/></g></g>');
     s.push('<g class="pc-hub"><circle r="35" fill="#8a6416"/><circle r="32" fill="#e8b84a"/><circle r="26" fill="#fbf0d6"/>' +
-      '<text class="pc-rota" y="-5">OYNA</text><text class="pc-total" y="12">0/24</text></g>');
-    s.push('<circle class="hit hit--center" tabindex="0" role="button" data-id="rota" aria-label="Oyna: günün oyunu" cx="0" cy="0" r="35"/>');
+      '<text class="pc-rota" y="-5">' + tx('mode.rota.name') + '</text><text class="pc-total" y="12">0/24</text></g>');
+    s.push('<circle class="hit hit--center" tabindex="0" role="button" data-id="rota" aria-label="' + tx('rose.play') + '" cx="0" cy="0" r="35"/>');
     DIRS.forEach(function (d) {
       var q = pol(d.main ? TAG : TAG - 6, d.ang), w = d.main ? 82 : 64, h = d.main ? 36 : 32;
       var g = '<g class="pc-tag' + (d.main ? ' main' : '') + '" data-id="' + d.id + '" transform="translate(' + q[0].toFixed(1) + ' ' + q[1].toFixed(1) + ')"><g class="pc-lift">' +
@@ -149,7 +149,7 @@
         var n = Math.max(0, Math.min(3, +prog[id] || 0)); total += n;
         each('.pc-tag[data-id="' + id + '"] .pc-pip', function (p, i) { p.classList.toggle('on', i < n); });
       });
-      wrap.querySelector('.pc-total').textContent = (meta && meta.completed) ? 'TAMAM' : total + '/24';
+      wrap.querySelector('.pc-total').textContent = (meta && meta.completed) ? tx('rose.done') : total + '/24';
     };
     api.focusEl = function (id) {
       var el = wrap.querySelector('.hit[data-id="' + id + '"]');
@@ -224,14 +224,14 @@
     wrap.appendChild(cv);
 
     // erişilebilir tıklama/odak katmanı
-    var s = ['<svg class="rose-hit" viewBox="0 0 ' + LW + ' ' + LH + '" role="group" aria-label="Pusula: mod seç">'];
+    var s = ['<svg class="rose-hit" viewBox="0 0 ' + LW + ' ' + LH + '" role="group" aria-label="' + tx('rose.aria') + '">'];
     DIRS.forEach(function (d) {
       var w = d.main ? 24 : 21, r0 = 22, r1 = RO + 26;
       var o0 = pol(r1, d.ang - w), o1 = pol(r1, d.ang + w), i1 = pol(r0, d.ang + w), i0 = pol(r0, d.ang - w);
       var f = function (p) { return (CX + p[0]).toFixed(1) + ',' + (CY + p[1]).toFixed(1); };
       s.push('<path class="hit" tabindex="0" role="button" data-id="' + d.id + '" aria-label="' + d.name + ' modu' + '" d="M' + f(o0) + ' A' + r1 + ' ' + r1 + ' 0 0 1 ' + f(o1) + ' L' + f(i1) + ' A' + r0 + ' ' + r0 + ' 0 0 0 ' + f(i0) + 'Z"/>');
     });
-    s.push('<circle class="hit hit--center" tabindex="0" role="button" data-id="rota" aria-label="Oyna: günün oyunu" cx="' + CX + '" cy="' + CY + '" r="21"/></svg>');
+    s.push('<circle class="hit hit--center" tabindex="0" role="button" data-id="rota" aria-label="' + tx('rose.play') + '" cx="' + CX + '" cy="' + CY + '" r="21"/></svg>');
     wrap.insertAdjacentHTML('beforeend', s.join(''));
     container.appendChild(wrap);
 
@@ -296,10 +296,10 @@
       var rotaOn = st.focus === 'rota';
       disc(c, CX, CY, 21, K.panelSolid);
       ring(c, CX, CY, 21, rotaOn ? 3 : 2, rotaOn ? K.gold : K.cream);
-      text(c, 'OYNA', CX, CY - 15, { align: 'center', color: rotaOn ? K.gold : K.creamHi });
+      text(c, tx('mode.rota.name'), CX, CY - 15, { align: 'center', color: rotaOn ? K.gold : K.creamHi });
       var total = 0; LEGS.forEach(function (id) { total += Math.max(0, Math.min(3, +st.prog[id] || 0)); });
       var done = !!(st.meta && st.meta.completed);
-      text(c, done ? 'TAMAM' : total + '/24', CX, CY - 3, { align: 'center', color: done ? K.gold : '#cbb9dc' });
+      text(c, done ? tx('rose.done') : total + '/24', CX, CY - 3, { align: 'center', color: done ? K.gold : '#cbb9dc' });
       // etiketler (kadranın dışında, konturlu)
       DIRS.forEach(function (d) {
         var on = d.id === st.focus;

@@ -4,7 +4,7 @@
   var P = global.PUSULLA;
   var ui = P && P.ui;
   if (!ui) return;
-  var U = ui.util, h = U.h;
+  var U = ui.util, tx = P.t, h = U.h;
 
   var els = {}, badge = null;
   var st = {
@@ -35,7 +35,7 @@
     els.modeGoal.hidden = !info.hint;
     els.modeChip.title = info.hint || '';
     els.dailyTag.hidden = !st.daily;
-    els.dailyTag.textContent = 'GÜNLÜK · ' + ((st.routeIndex || 0) + 1) + '/' + (st.routeTotal || 8);
+    els.dailyTag.textContent = tx('q.daily') + ' · ' + ((st.routeIndex || 0) + 1) + '/' + (st.routeTotal || 8);
     if (badge) badge.setMode(id);
   }
 
@@ -48,7 +48,7 @@
       var cls = 'pip' + (t ? ' done' : '') + (!t && i === st.index ? ' now' : '');
       els.pips.appendChild(h('span', {
         class: cls, role: 'listitem', style: t ? 'background:var(--tier-' + t + ')' : null, text: t ? (PIP_SYM[t] || '') : '',
-        'aria-label': (i + 1) + '. soru' + (t ? ': ' + U.tierLabel(t) : (i === st.index ? ' (şimdi)' : ''))
+        'aria-label': tx('q.pip', { n: i + 1 }) + (t ? ': ' + U.tierLabel(t) : (i === st.index ? tx('q.now') : ''))
       }));
     }
   }
@@ -68,7 +68,7 @@
 
   function updateEraTag(eraId, year, scene) {
     if (!els.eraTag) return;
-    if (!eraId || eraId === 'simdi') { els.eraTag.textContent = 'BOĞAZ · ŞİMDİ'; return; }
+    if (!eraId || eraId === 'simdi') { els.eraTag.textContent = tx('q.here'); return; }
     var lbl = eraName(eraId, year, scene);
     var hasYear = year !== null && year !== undefined && year !== '' && !isNaN(+year);
     els.eraTag.textContent = hasYear ? (fy(+year) + ' · ' + lbl) : lbl;
@@ -90,7 +90,7 @@
       els.qline.appendChild(subjectNode(text || subj));
     }
     var bits = [];
-    bits.push(d.closed ? 'Kapalı küme' : 'Açık küme');
+    bits.push(d.closed ? tx('q.closed') : tx('q.open'));
     if (d.scope) bits.push(String(d.scope));
     U.clear(els.scope);
     bits.forEach(function (b, i) { if (i) els.scope.appendChild(h('i', { class: 'sep', text: '·' })); els.scope.appendChild(h('span', { text: b })); });
@@ -132,10 +132,10 @@
     U.clear(els.exitBox);
     els.exitBox.hidden = !on;
     if (on) {
-      els.exitBox.appendChild(h('span', { class: 'tx', text: 'Menüye dönülsün mü? İlerleme kaydedilir.' }));
+      els.exitBox.appendChild(h('span', { class: 'tx', text: tx('q.exit') }));
       els.exitBox.appendChild(h('span', { class: 'acts' }, [
-        h('button', { class: 'btn btn-ok', type: 'button', onclick: function () { setExitAsk(false); U.act('toMenu'); } }, ['MENÜYE DÖN', U.kbd('↵')]),
-        h('button', { class: 'btn btn-no', type: 'button', onclick: function () { setExitAsk(false); focusInput(); } }, ['DEVAM ET', U.kbd('Esc')])
+        h('button', { class: 'btn btn-ok', type: 'button', onclick: function () { setExitAsk(false); U.act('toMenu'); } }, [tx('q.toMenu'), U.kbd('↵')]),
+        h('button', { class: 'btn btn-no', type: 'button', onclick: function () { setExitAsk(false); focusInput(); } }, [tx('q.goOn'), U.kbd('Esc')])
       ]));
       var b = els.exitBox.querySelector('.btn-ok');
       if (b) { try { b.focus({ preventScroll: true }); } catch (e) { b.focus(); } }
@@ -153,9 +153,9 @@
     U.clear(els.keys);
     els.keys.classList.remove('keys--tl', 'tl-v-a');
     var items;
-    if (st.exitAsk) items = [[['↵'], 'menüye dön'], [['Esc'], 'devam et']];
-    else if (st.sub === 'confirm') items = [[['↵'], 'evet'], [['Esc'], 'hayır, düzelt']];
-    else if (st.sub === 'result') items = [[['↵'], st.index + 1 >= st.total ? (st.daily ? 'mod sonucu' : 'turu bitir') : 'sonraki soru'], [['Esc'], 'menü']];
+    if (st.exitAsk) items = [[['↵'], tx('q.key.toMenu')], [['Esc'], tx('q.key.goOn')]];
+    else if (st.sub === 'confirm') items = [[['↵'], tx('q.key.yes')], [['Esc'], tx('q.key.fix')]];
+    else if (st.sub === 'result') items = [[['↵'], st.index + 1 >= st.total ? tx(st.daily ? 'q.key.modeResult' : 'q.key.endRound') : tx('q.key.next')], [['Esc'], tx('key.menu')]];
     else items = []; // soru sırasında alt tuş etiketleri gösterilmez
     items.forEach(function (it) {
       els.keys.appendChild(h('span', null, it[0].map(U.kbd).concat([it[1]])));
@@ -163,11 +163,13 @@
   }
 
   /* ---------- sonuç ---------- */
+  // sahne adları scenes/core.js'te; çeviri anahtarı yoksa oradaki ad kalır
+  function sceneName(sc, id) { var k = 'scene.' + id, s = tx(k); return s === k ? sc.labels[id] : s; }
   function eraName(id, year, scene) {
     var sc = global.PUSULLA.scene;
     if (sc && sc.labels) {
-      if (scene && sc.labels[scene]) return sc.labels[scene];
-      if (sc.pick) { var th = sc.pick(id, year); if (sc.labels[th]) return sc.labels[th]; }
+      if (scene && sc.labels[scene]) return sceneName(sc, scene);
+      if (sc.pick) { var th = sc.pick(id, year); if (sc.labels[th]) return sceneName(sc, th); }
     }
     var list = U.cfg().ERAS || [];
     for (var i = 0; i < list.length; i++) if (list[i].id === id) return U.upper(list[i].name);
@@ -286,7 +288,7 @@
     var skipped = timedOut || passed;
     var shownTier = timedOut ? 'sure' : (passed ? 'pas' : tier);
     var isTam = tier === 'tam' && !skipped;
-    var labelText = timedOut ? 'SÜRE DOLDU' : (passed ? 'GEÇİLDİ' : U.tierLabel(tier));
+    var labelText = timedOut ? tx('tier.sure') : (passed ? tx('r.passed') : U.tierLabel(tier));
     var lit = skipped ? 0 : Math.max(0, TIER_ORDER.length - Math.max(0, TIER_ORDER.indexOf(tier)));
     // (a) katman şeridi yanar
     var strip = h('div', { class: 'res-strip', 'aria-hidden': 'true', style: '--c:var(--tier-' + shownTier + ')' });
@@ -307,7 +309,7 @@
         needle(skipped ? null : tier),
         labelNode
       ]),
-      h('div', { class: 'res-pts' }, [ptsNum, h('small', { text: ' puan' })])
+      h('div', { class: 'res-pts' }, [ptsNum, h('small', { text: tx('r.pts') })])
     ]);
     R.appendChild(head);
     countUp(ptsNum, pts);
@@ -318,7 +320,7 @@
     var line = h('p', { class: 'res-line' });
     if (timedOut || passed || !player.label || player.label === '—') {
       var hasDots = d.dots && d.dots.length;
-      line.appendChild(h('span', { text: (passed ? 'Geçtin' : (timedOut ? 'Süre doldu' : 'Bu soruda cevap yok')) + (hasDots ? ' — örnek cevaplar aşağıda.' : '.') }));
+      line.appendChild(h('span', { text: tx(passed ? 'r.youPassed' : (timedOut ? 'r.timeUp' : 'r.noAnswer')) + (hasDots ? tx('r.examples') : '.') }));
     } else {
       line.appendChild(h('span', { class: 'res-ans', text: player.label }));
       var meta = [];
@@ -329,7 +331,7 @@
     R.appendChild(line);
     var lv = st.lastValid;
     if (lv && lv.fuzzy && lv.raw) {
-      R.appendChild(h('p', { class: 'res-note' }, [q(lv.raw), ' → ', h('b', { text: lv.label }), ' olarak sayıldı.']));
+      R.appendChild(h('p', { class: 'res-note' }, [q(lv.raw), ' → ', h('b', { text: lv.label }), tx('r.countedAs')]));
     }
     var tlist = ui.parts.tiers ? ui.parts.tiers.pick(d) : null; // katman başına örnek (varsa)
     // oyuncunun cevabı tabloda "SEN" olarak duruyorsa üstteki tekrar satırını kaldır (panel kısalsın)
@@ -345,7 +347,7 @@
     }
     var best = (d.best && d.best[0]) || null;
     if (!tlist && best && best.label && best.label !== player.label) {
-      R.appendChild(h('p', { class: 'res-note' }, ['Hedefteki cevap: ', h('b', { text: best.label }), best.year !== null && best.year !== undefined ? ' (' + fy(best.year, best.approx) + ')' : '']));
+      R.appendChild(h('p', { class: 'res-note' }, [tx('r.target'), h('b', { text: best.label }), best.year !== null && best.year !== undefined ? ' (' + fy(best.year, best.approx) + ')' : '']));
     }
     // sonuçta arka plan görünsün: konu yazısını küçült (katman örneklerinde 2, grafikte 3 kat)
     var scv = els.qline.querySelector('.subj-cv');
@@ -360,7 +362,7 @@
     else if (ui.parts.charts && typeof ui.parts.charts.render === 'function') ui.parts.charts.render(els.chart, d);
     els.main.classList.toggle('res-compact', !!tlist);
     var last = st.index + 1 >= st.total;
-    var nextBtn = h('button', { class: 'btn btn-primary', type: 'button', onclick: function () { U.act('next'); } }, [global.PUSULLA.paper ? (last ? (st.daily ? 'Mod sonucu' : 'Turu bitir') : 'Sonraki') : (last ? (st.daily ? 'MOD SONUCU' : 'TURU BİTİR') : 'SONRAKİ'), U.kbd('↵')]);
+    var nextBtn = h('button', { class: 'btn btn-primary', type: 'button', onclick: function () { U.act('next'); } }, [global.PUSULLA.paper ? tx(last ? (st.daily ? 'r.modeResult' : 'r.endRound') : 'r.next') : tx(last ? (st.daily ? 'r.modeResultUp' : 'r.endRoundUp') : 'r.nextUp'), U.kbd('↵')]);
     // havuz boyutu yalnız grafik/katman başlığındaki alt yazıda geçer (burada tekrar yok)
     R.appendChild(h('div', { class: 'res-acts' }, [nextBtn]));
     topR.appendChild(body);
@@ -430,7 +432,7 @@
     init: function (sec) {
       els.badgeWrap = h('div', { class: 'mini', 'aria-hidden': 'true' });
       els.modeName = h('b');
-      els.dailyTag = h('em', { class: 'daily-tag', text: 'GÜNLÜK', hidden: true });
+      els.dailyTag = h('em', { class: 'daily-tag', text: tx('q.daily'), hidden: true });
       els.modeGoal = h('span', { class: 'mode-goal' });
       els.modeChip = h('div', { class: 'modechip' }, [
         els.badgeWrap,
@@ -439,34 +441,34 @@
           els.modeGoal
         ])
       ]);
-      els.pips = h('div', { class: 'pips', role: 'list', 'aria-label': 'Tur ilerlemesi' });
+      els.pips = h('div', { class: 'pips', role: 'list', 'aria-label': tx('q.progress') });
       els.score = h('b', { text: '0' });
       var top = h('header', { class: 'qtop top' }, [
         h('div', { class: 'qchips' }, [els.modeChip]),
         els.pips,
-        h('div', { class: 'qstats' }, [h('span', { class: 'over', text: 'PUAN' }), els.score])
+        h('div', { class: 'qstats' }, [h('span', { class: 'over', text: tx('q.score') }), els.score])
       ]);
 
       els.fill = h('div', { class: 'fill' });
       els.secs = h('span', { text: '30' });
-      els.timer = h('div', { class: 'timer', role: 'timer', 'aria-label': 'Kalan süre' }, [
+      els.timer = h('div', { class: 'timer', role: 'timer', 'aria-label': tx('q.timeLeft') }, [
         h('div', { class: 'track' }, [els.fill]),
-        h('div', { class: 'secs' }, [els.secs, h('small', { text: 'sn' })])
+        h('div', { class: 'secs' }, [els.secs, h('small', { text: tx('q.sec') })])
       ]);
 
       els.qline = h('div', { class: 'q-line' });
       els.scope = h('div', { class: 'scope', id: 'q-scope', role: 'tooltip' });
-      els.info = h('button', { class: 'qinfo', type: 'button', 'aria-label': 'Soru bilgisi', 'aria-describedby': 'q-scope', 'aria-expanded': 'false',
+      els.info = h('button', { class: 'qinfo', type: 'button', 'aria-label': tx('q.info'), 'aria-describedby': 'q-scope', 'aria-expanded': 'false',
         onclick: function () { setInfo(els.info.getAttribute('aria-expanded') !== 'true'); } }, [ico('info')]);
       els.info.addEventListener('blur', function () { setInfo(false); });
-      els.input = h('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'go', maxlength: '80', 'aria-label': 'Cevabın', placeholder: 'Cevabını yaz…' });
+      els.input = h('input', { type: 'text', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'go', maxlength: '80', 'aria-label': tx('q.answer'), placeholder: tx('q.placeholder') });
       els.input.addEventListener('input', function () {
         // öneri açıkken tek karakter bile değişirse öneri kalkar, yazmaya devam edilir
         if (st.sub === 'confirm') { dropConfirm(); U.act('cancelConfirm'); setSub('input'); }
       });
-      var send = h('button', { class: 'btn btn-primary btn-sq', type: 'button', 'aria-label': 'Gönder', title: 'Gönder (Enter)', onclick: function () { submit(); } }, [ico('enter')]);
+      var send = h('button', { class: 'btn btn-primary btn-sq', type: 'button', 'aria-label': tx('q.send'), title: tx('q.sendTitle'), onclick: function () { submit(); } }, [ico('enter')]);
       els.answer = h('div', { class: 'answer' }, [els.input, send]);
-      els.pass = h('button', { class: 'btn-text', type: 'button', hidden: true, onclick: function () { U.act('pass'); } }, [ico('skip', 'ico--sm'), 'GEÇ']);
+      els.pass = h('button', { class: 'btn-text', type: 'button', hidden: true, onclick: function () { U.act('pass'); } }, [ico('skip', 'ico--sm'), tx('q.pass')]);
       els.aux = h('div', { class: 'aux' }, [els.pass]);
       els.exitBox = h('div', { class: 'fb fb--exit', role: 'alertdialog', 'aria-live': 'assertive', hidden: true });
       els.fbs = h('div', { class: 'fbs', 'aria-live': 'polite' });
@@ -611,17 +613,17 @@
       'answer:invalid': function (d) {
         d = d || {};
         if (st.sub === 'confirm') { dropConfirm(); setSub('input'); }
-        addFb(h('div', { class: 'fb fb--bad' }, [h('span', { class: 'mk', text: '×' }), h('span', { class: 'tx' }, [d.raw ? q(d.raw) : null, d.raw ? ' — ' : '', String(d.reason || 'Geçersiz cevap.')])]));
+        addFb(h('div', { class: 'fb fb--bad' }, [h('span', { class: 'mk', text: '×' }), h('span', { class: 'tx' }, [d.raw ? q(d.raw) : null, d.raw ? ' — ' : '', String(d.reason || tx('q.invalid'))])]));
         shake();
         focusInput(); els.input.select();
       },
       'answer:none': function (d) {
         d = d || {};
-        var msg = st.closed ? 'bu listede yok. Yazımı kontrol et.' : 'havuzumda yok' + (st.asOf ? ' (veri: ' + st.asOf + ')' : '') + '. Başka dene ya da bildir.';
-        if (d.newerThanAsOf) msg = 'veri tarihimden daha yeni olabilir. Bildirirsen eklenebilir.';
+        var msg = st.closed ? tx('q.noneClosed') : tx('q.none', { asof: st.asOf ? tx('q.noneAsof', { d: st.asOf }) : '' });
+        if (d.newerThanAsOf) msg = tx('q.newer');
         var kids = [h('span', { class: 'mk', text: '?' }), h('span', { class: 'tx' }, [q(d.raw || ''), ' ' + msg])];
         if (d.canReport !== false) {
-          kids.push(h('span', { class: 'acts' }, [h('button', { class: 'btn btn-no', type: 'button', onclick: function () { U.act('report'); } }, ['BİLDİR'])]));
+          kids.push(h('span', { class: 'acts' }, [h('button', { class: 'btn btn-no', type: 'button', onclick: function () { U.act('report'); } }, [tx('q.report')])]));
         }
         addFb(h('div', { class: 'fb fb--none' }, kids));
         openPass();
@@ -631,10 +633,10 @@
         d = d || {};
         dropConfirm();
         addFb(h('div', { class: 'fb fb--confirm' }, [
-          h('span', { class: 'tx' }, [h('small', { text: '“' + (d.raw || '') + '” yazdın' }), 'Şunu mu demek istedin: ', h('b', { text: d.label || d.suggestion || '' }), '?']),
+          h('span', { class: 'tx' }, [h('small', { text: tx('q.typed', { s: d.raw || '' }) }), tx('q.didYouMean'), h('b', { text: d.label || d.suggestion || '' }), '?']),
           h('span', { class: 'acts' }, [
-            h('button', { class: 'btn btn-ok', type: 'button', onclick: function () { U.act('confirmSuggestion', true); } }, ['EVET', U.kbd('↵')]),
-            h('button', { class: 'btn btn-no', type: 'button', onclick: function () { U.act('confirmSuggestion', false); } }, ['HAYIR', U.kbd('Esc')])
+            h('button', { class: 'btn btn-ok', type: 'button', onclick: function () { U.act('confirmSuggestion', true); } }, [tx('q.yes'), U.kbd('↵')]),
+            h('button', { class: 'btn btn-no', type: 'button', onclick: function () { U.act('confirmSuggestion', false); } }, [tx('q.no'), U.kbd('Esc')])
           ])
         ]));
         setSub('confirm');
@@ -642,7 +644,7 @@
       'report:saved': function (d) {
         var n = (d && d.count) || 0;
         var btn = els.fbs.querySelector('.fb--none .acts');
-        if (btn) { U.clear(btn); btn.appendChild(h('span', { class: 'reported', text: 'Bildirildi' + (n ? ' · toplam ' + n : '') })); }
+        if (btn) { U.clear(btn); btn.appendChild(h('span', { class: 'reported', text: tx('q.reported') + (n ? tx('q.reportedN', { n: n }) : '') })); }
       },
       'answer:valid': function (d) { st.lastValid = d || null; },
       // süre dolarken motor kutudaki yazıyı ister (Enter'a basılmamış cevap)

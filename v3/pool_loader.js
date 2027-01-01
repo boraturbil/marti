@@ -60,7 +60,7 @@
     var reg = getRegistry();
     var pMeta = reg && reg.pools && reg.pools[poolId];
     if (pMeta && pMeta.src) return pMeta.src;
-    return 'data/pool/' + encodeURIComponent(poolId) + '.js';
+    return (P.lang === 'en' ? 'data/en/pool/' : 'data/pool/') + encodeURIComponent(poolId) + '.js';
   }
 
   function invalidSrcOf(q) {

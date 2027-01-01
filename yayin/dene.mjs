@@ -1,9 +1,10 @@
-// Paketi gerçek tarayıcı motorunda telefon boyutunda oynatır: node yayin/dene.mjs <web|app> <en>x<boy> <çıktı klasörü>
+// Paketi gerçek tarayıcı motorunda telefon boyutunda oynatır: node yayin/dene.mjs <web|app> <en>x<boy> <çıktı klasörü> <ölçek> <tr|en>
+// en yalnız İngilizceli pakette çalışır (EN_READY: true ya da PUSULLA_EN_VERI ile yapılmış deneme paketi; o paketin klasörü PUSULLA_CIKTI ile verilir)
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import { fileURLToPath } from 'node:url';
 const KOK = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const pup = createRequire(path.join(KOK, 'mobil/package.json'))('puppeteer-core');
-const [tur = 'app', boyut = '390x844', cikti = path.join(KOK, 'yayin/dist/kare'), olcek = '2'] = process.argv.slice(2);
-const [w, h] = boyut.split('x').map(Number), dir = path.join(KOK, tur === 'web' ? 'yayin/dist/web' : 'mobil/www');
+const [tur = 'app', boyut = '390x844', cikti = path.join(KOK, 'yayin/dist/kare'), olcek = '2', dil = 'tr'] = process.argv.slice(2);
+const [w, h] = boyut.split('x').map(Number), dir = process.env.PUSULLA_CIKTI ? path.join(path.resolve(process.env.PUSULLA_CIKTI), tur === 'web' ? 'web' : 'www') : path.join(KOK, tur === 'web' ? 'yayin/dist/web' : 'mobil/www');
 fs.mkdirSync(cikti, { recursive: true });
 const tip = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.png': 'image/png', '.woff2': 'font/woff2', '.mp3': 'audio/mpeg', '.webmanifest': 'application/manifest+json' };
 const sun = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split('?')[0]); if (p.endsWith('/')) p += 'index.html'; const f = path.join(dir, p); if (!f.startsWith(dir) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': tip[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); });
@@ -18,7 +19,9 @@ const bekle = (ms) => new Promise((o) => setTimeout(o, ms));
 let n = 0; const kare = async (ad) => { await s.screenshot({ path: path.join(cikti, `${boyut}_${String(++n).padStart(2, '0')}_${ad}.png`) }); const t = await s.evaluate(() => { const W = innerWidth, k = []; for (const e of document.querySelectorAll('button,input,.pane,h1,h2,p,.ds-row .pt,.ds-total b,.story-win')) { const r = e.getBoundingClientRect(); if (r.width && r.height && e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true }) && (r.right > W + 1 || r.left < -1)) k.push((e.className || e.tagName) + ' ' + Math.round(r.left) + '..' + Math.round(r.right)); } return { yatay: document.documentElement.scrollWidth > W + 1, tasan: k.slice(0, 5) }; }); if (t.yatay || t.tasan.length) console.log('TAŞMA', ad, JSON.stringify(t)); };
 const faz = () => s.evaluate(() => document.body.dataset.phase);
 const ADRES = process.env.PUSULLA_ADRES || `http://127.0.0.1:${sun.address().port}`; // gerçek siteyi denemek için: PUSULLA_ADRES=https://pusulla.com
-await s.goto(`${ADRES}/index.html`, { waitUntil: 'load' }); await bekle(2500);
+if (tur === 'app') await s.evaluateOnNewDocument((d) => localStorage.setItem('pusulla.lang', d), dil);
+await s.goto(`${ADRES}/${tur === 'web' && dil === 'en' ? 'en/' : ''}index.html`, { waitUntil: 'load' }); await bekle(2500);
+if (await s.evaluate(() => PUSULLA.lang) !== dil) { console.error(`Paket ${dil} dilinde açılmadı`); await b.close(); process.exit(1); }
 console.log('sürüm', await s.evaluate(() => JSON.stringify([PUSULLA_RELEASE, document.documentElement.className, document.body.dataset.phase])));
 await kare('menu');
 await s.evaluate(() => PUSULLA.ui.parts.overlay.open('help')); await bekle(500); await kare('yardim');
@@ -38,8 +41,8 @@ while (Date.now() < son) {
   else if (/day/i.test(f)) break; else await bekle(150);
 }
 await bekle(1500); await kare('gun-sonu'); console.log('soru', soru, 'faz', await faz());
-if (await s.evaluate(() => { const x = [...document.querySelectorAll('button')].find((e) => e.offsetParent && /PAYLAŞ/.test(e.textContent)); x && x.click(); return !!x; })) { await bekle(2500); await kare('paylas'); await s.keyboard.press('Escape'); }
+if (await s.evaluate(() => { const x = [...document.querySelectorAll('button')].find((e) => e.offsetParent && /PAYLAŞ|SHARE/.test(e.textContent)); x && x.click(); return !!x; })) { await bekle(2500); await kare('paylas'); await s.keyboard.press('Escape'); }
 await s.evaluate(() => PUSULLA.actions.showStats()); await bekle(800); await kare('istatistik');
 if (tur === 'web') { const c = await s.evaluate(async () => { await navigator.serviceWorker.ready; return (await caches.keys()).join(); }); console.log('önbellek', c); await s.setOfflineMode(true); await s.reload(); await bekle(1500); console.log('çevrimdışı açılış', await faz()); await s.setOfflineMode(false); }
-await s.goto(`${ADRES}/gizlilik.html`); await kare('gizlilik');
+await s.goto(`${ADRES}/${dil === 'en' ? 'privacy' : 'gizlilik'}.html`); await kare('gizlilik');
 console.log(hata.length ? 'HATALAR\n' + [...new Set(hata)].join('\n') : 'hata yok'); await b.close(); sun.close();

@@ -1,16 +1,20 @@
 (function (root) {
   'use strict';
 
+  // arayüz metni lang/*.js içinde; dil i18n.js'te seçilir (node testleri dosyayı buradan alır)
+  var P = (root.PUSULLA && root.PUSULLA.t) ? root.PUSULLA : require('./i18n.js');
+  var t = P.t, EN = P.lang === 'en';
+
   var T = function (id, label, points, emoji, cssVar) {
     return { id: id, label: label, points: points, emoji: emoji, cssVar: cssVar };
   };
 
   var TIERS = [
-    T('tam',      'TAM İSABET', 100, '🟨', '--tier-tam'),
-    T('cokyakin', 'ÇOK YAKIN',   70, '🟪', '--tier-cokyakin'),
-    T('yakin',    'YAKIN',       50, '🟩', '--tier-yakin'),
-    T('uzak',     'UZAK',        30, '🟦', '--tier-uzak'),
-    T('zayif',    'ZAYIF',       10, '🟥', '--tier-zayif')
+    T('tam',      t('tier.tam'), 100, '🟨', '--tier-tam'),
+    T('cokyakin', t('tier.cokyakin'),   70, '🟪', '--tier-cokyakin'),
+    T('yakin',    t('tier.yakin'),       50, '🟩', '--tier-yakin'),
+    T('uzak',     t('tier.uzak'),        30, '🟦', '--tier-uzak'),
+    T('zayif',    t('tier.zayif'),       10, '🟥', '--tier-zayif')
   ];
 
   var TIER_MAP = {};
@@ -22,7 +26,7 @@
   var MODES = {
     yaygin: {
       id: 'yaygin',
-      name: 'YAYGIN',
+      name: t('mode.yaygin.name'),
       dir: 'K',
       arrow: '↑',
       group: 'normal',
@@ -31,11 +35,11 @@
       requires: ['P'],
       dailyLeg: true,
       cssVar: '--mode-yaygin',
-      hint: 'En çok yazılan cevabı söyle.'
+      hint: t('mode.yaygin.hint')
     },
     nadir: {
       id: 'nadir',
-      name: 'NADİR',
+      name: t('mode.nadir.name'),
       dir: 'G',
       arrow: '↓',
       group: 'normal',
@@ -44,11 +48,11 @@
       requires: ['P'],
       dailyLeg: true,
       cssVar: '--mode-nadir',
-      hint: 'En az yazılan ama geçerli cevabı söyle.'
+      hint: t('mode.nadir.hint')
     },
     eski: {
       id: 'eski',
-      name: 'EN ESKİ',
+      name: t('mode.eski.name'),
       dir: 'B',
       arrow: '←',
       group: 'normal',
@@ -57,11 +61,11 @@
       requires: ['T'],
       dailyLeg: true,
       cssVar: '--mode-eski',
-      hint: 'En erken tarihli cevabı söyle.'
+      hint: t('mode.eski.hint')
     },
     yeni: {
       id: 'yeni',
-      name: 'EN YENİ',
+      name: t('mode.yeni.name'),
       dir: 'D',
       arrow: '→',
       group: 'normal',
@@ -70,11 +74,11 @@
       requires: ['T'],
       dailyLeg: true,
       cssVar: '--mode-yeni',
-      hint: 'En geç tarihli cevabı söyle.'
+      hint: t('mode.yeni.hint')
     },
     klasik: {
       id: 'klasik',
-      name: 'KLASİK',
+      name: t('mode.klasik.name'),
       dir: 'KB',
       arrow: '↖',
       group: 'combo',
@@ -83,11 +87,11 @@
       requires: ['T', 'P'],
       dailyLeg: true,
       cssVar: '--mode-klasik',
-      hint: 'Hem eski hem yaygın cevabı söyle.'
+      hint: t('mode.klasik.hint')
     },
     gundem: {
       id: 'gundem',
-      name: 'GÜNDEM',
+      name: t('mode.gundem.name'),
       dir: 'KD',
       arrow: '↗',
       group: 'combo',
@@ -96,11 +100,11 @@
       requires: ['T', 'P'],
       dailyLeg: true,
       cssVar: '--mode-gundem',
-      hint: 'Hem yeni hem yaygın cevabı söyle.'
+      hint: t('mode.gundem.hint')
     },
     antika: {
       id: 'antika',
-      name: 'ANTİKA',
+      name: t('mode.antika.name'),
       dir: 'GB',
       arrow: '↙',
       group: 'combo',
@@ -109,11 +113,11 @@
       requires: ['T', 'P'],
       dailyLeg: true,
       cssVar: '--mode-antika',
-      hint: 'Hem eski hem nadir cevabı söyle.'
+      hint: t('mode.antika.hint')
     },
     kesif: {
       id: 'kesif',
-      name: 'KEŞİF',
+      name: t('mode.kesif.name'),
       dir: 'GD',
       arrow: '↘',
       group: 'combo',
@@ -122,11 +126,11 @@
       requires: ['T', 'P'],
       dailyLeg: true,
       cssVar: '--mode-kesif',
-      hint: 'Hem yeni hem nadir cevabı söyle.'
+      hint: t('mode.kesif.hint')
     },
     rota: {
       id: 'rota',
-      name: 'OYNA',
+      name: t('mode.rota.name'),
       dir: 'MERKEZ',
       arrow: '◎',
       group: 'daily',
@@ -135,7 +139,7 @@
       requires: ['T', 'P'],
       dailyLeg: false,
       cssVar: '--mode-rota',
-      hint: 'Pusulanın 8 yönünden 3’er soru: toplam 24 soru.'
+      hint: t('mode.rota.hint')
     }
   };
 
@@ -187,15 +191,15 @@
   };
 
   var ERAS = [
-    { id: 'antik',        name: 'Antik Çağ',     min: -Infinity, max: 499 },
-    { id: 'ortacag',      name: 'Orta Çağ',      min: 500,       max: 1449 },
-    { id: 'erken_modern', name: 'Erken Modern',  min: 1450,      max: 1799 },
-    { id: 'sanayi',       name: 'Sanayi Çağı',   min: 1800,      max: 1899 },
-    { id: 'yy20_basi',    name: '20. YY Başı',   min: 1900,      max: 1949 },
-    { id: 'elektronik',   name: 'Elektronik',    min: 1950,      max: 1989 },
-    { id: 'dijital',      name: 'Dijital Çağ',   min: 1990,      max: 2009 },
-    { id: 'akilli',       name: 'Akıllı Çağ',    min: 2010,      max: Infinity },
-    { id: 'simdi',        name: 'Şimdi',         min: null,      max: null }
+    { id: 'antik',        name: t('era.antik'),     min: -Infinity, max: 499 },
+    { id: 'ortacag',      name: t('era.ortacag'),      min: 500,       max: 1449 },
+    { id: 'erken_modern', name: t('era.erken_modern'),  min: 1450,      max: 1799 },
+    { id: 'sanayi',       name: t('era.sanayi'),   min: 1800,      max: 1899 },
+    { id: 'yy20_basi',    name: t('era.yy20_basi'),   min: 1900,      max: 1949 },
+    { id: 'elektronik',   name: t('era.elektronik'),    min: 1950,      max: 1989 },
+    { id: 'dijital',      name: t('era.dijital'),   min: 1990,      max: 2009 },
+    { id: 'akilli',       name: t('era.akilli'),    min: 2010,      max: Infinity },
+    { id: 'simdi',        name: t('era.simdi'),         min: null,      max: null }
   ];
 
   var config = {
@@ -215,10 +219,12 @@
     COMBO_MODES: ['klasik', 'gundem', 'antika', 'kesif'],
     SKIP_AFTER: 5,
     WARN: 5,
-    EPOCH: '2026-12-01', // §8.2-S5
-    STORAGE_KEY: 'pusulla.v3',
-    REPORTS_STORAGE_KEY: 'pusulla.v3.reports',
-    SEED_PREFIX: 'pusulla|',
+    EN_READY: false, // İngilizce sürüm yayına hazır mı: dil düğmesi, /en/ sayfası ve paketteki İngilizce dosyalar buna bağlı
+    // her sürümün kendi gün numarası, kaydı ve günlük tohumu var
+    EPOCH: EN ? '2027-01-01' : '2026-12-01', // §8.2-S5
+    STORAGE_KEY: EN ? 'pusulla.v3.en' : 'pusulla.v3',
+    REPORTS_STORAGE_KEY: EN ? 'pusulla.v3.en.reports' : 'pusulla.v3.reports',
+    SEED_PREFIX: EN ? 'pusulla-en|' : 'pusulla|',
     BOTH_FEEDS_SINGLE: true,
     DAILY_LEGS: ['yaygin', 'nadir', 'eski', 'yeni'],
     NORMAL_MODES: ['yaygin', 'nadir', 'eski', 'yeni'],
@@ -411,8 +417,8 @@
       stadyum_01: ['yaygin', 'nadir', 'eski', 'yeni', 'klasik', 'gundem', 'antika', 'kesif'],
       satranc_sampiyon_01: ['yaygin', 'nadir']
     },
-    PASS_TIER: T('pas', 'PAS', 0, '⬜', '--tier-pas'),
-    TIMEOUT_TIER: T('sure', 'SÜRE DOLDU', 0, '⬜', '--tier-sure'),
+    PASS_TIER: T('pas', t('tier.pas'), 0, '⬜', '--tier-pas'),
+    TIMEOUT_TIER: T('sure', t('tier.sure'), 0, '⬜', '--tier-sure'),
     ERAS: ERAS
   };
 

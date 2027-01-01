@@ -4,34 +4,29 @@
   'use strict';
   var ui = global.PUSULLA && global.PUSULLA.ui;
   if (!ui) return;
-  var U = ui.util, h = U.h;
+  var U = ui.util, t = global.PUSULLA.t, h = U.h;
   var MAX_DOTS = 60;
 
   /* ---------- biçimlendirme ---------- */
   function fmtYear(y, approx) {
     if (y === null || y === undefined || y === '') return '';
     var n = +y;
-    var s = n < 0 ? 'MÖ ' + (-n) : String(n);
+    var s = n < 0 ? t('year.bc', { n: -n }) : String(n);
     return (approx ? '~' : '') + s;
   }
   function fmtShare(s) {
     if (s === null || s === undefined) return '';
     return global.PUSULLA.ui.fmtShare(s);
   }
-  var YEAR_KIND = {
-    kurulus: 'kuruluş', 'ilk-genel-surum': 'ilk genel sürüm', vizyon: 'vizyon', 'ilk-yayin': 'ilk yayın',
-    'piyasa-cikisi': 'piyasaya çıkış', kesif: 'keşif', firlatma: 'fırlatma', 'tahta-cikis': 'tahta çıkış',
-    'goreve-baslama': 'göreve başlama', 'ilk-ev-sahipligi': 'ilk ev sahipliği', 'ilk-sampiyonluk': 'ilk şampiyonluk',
-    'icat-yaklasik': 'icat (yaklaşık)'
-  };
+  function yearKind(k) { var s = t('yk.' + k); return s === 'yk.' + k ? '' : s; }
   function fmtSrc(src) {
     if (!src) return '';
     src = String(src);
-    if (/^Q\d+$/.test(src)) return 'Vikiveri';
-    if (src.indexOf('tr:') === 0) return 'Vikipedi: ' + src.slice(3);
+    if (/^Q\d+$/.test(src)) return t('src.wikidata');
+    if (/^(tr|en):/.test(src)) return t('src.wikipedia', { s: src.slice(3) });
     if (src.indexOf('gn:') === 0) return 'GeoNames';
-    if (src === 'm') return 'elle derlendi';
-    if (src === 'stub') return 'deneme verisi';
+    if (src === 'm') return t('src.manual');
+    if (src === 'stub') return t('src.stub');
     return src;
   }
 
@@ -54,8 +49,8 @@
       owner = btn;
       U.clear(card);
       var tags = [];
-      if (d.isPlayer) tags.push(h('span', { class: 'tag tag--you', text: 'Senin cevabın' }));
-      if (d.isBest) tags.push(h('span', { class: 'tag tag--best', text: 'Hedef' }));
+      if (d.isPlayer) tags.push(h('span', { class: 'tag tag--you', text: t('c.you') }));
+      if (d.isBest) tags.push(h('span', { class: 'tag tag--best', text: t('c.target') }));
       U.append(card, [
         tags.length ? h('div', { class: 'ic-tags' }, tags) : null,
         h('div', { class: 'ic-name', text: d.label || '' })
@@ -63,16 +58,16 @@
       var meta = [];
       if (d.year !== null && d.year !== undefined) {
         var yl = h('span', null, [h('b', { text: fmtYear(d.year, d.approx) })]);
-        if (d.yearKind && YEAR_KIND[d.yearKind]) yl.appendChild(global.document.createTextNode(' · ' + YEAR_KIND[d.yearKind]));
-        if (d.approx) yl.appendChild(h('span', { class: 'badge', text: 'yaklaşık' }));
+        if (d.yearKind && yearKind(d.yearKind)) yl.appendChild(global.document.createTextNode(' · ' + yearKind(d.yearKind)));
+        if (d.approx) yl.appendChild(h('span', { class: 'badge', text: t('c.approx') }));
         meta.push(yl);
       }
-      if (d.share !== null && d.share !== undefined) meta.push(h('span', null, [h('b', { text: fmtShare(d.share) }), ' pay']));
-      else if (d.kindHint === 'pop') meta.push(h('span', { text: 'pay listesinde yok' }));
+      if (d.share !== null && d.share !== undefined) meta.push(h('span', null, [h('b', { text: fmtShare(d.share) }), t('c.shareWord')]));
+      else if (d.kindHint === 'pop') meta.push(h('span', { text: t('c.noShare') }));
       if (meta.length) card.appendChild(h('div', { class: 'ic-meta' }, meta));
       if (d.info && d.info !== d.label) card.appendChild(h('p', { class: 'ic-info', text: String(d.info) }));
       var src = fmtSrc(d.src);
-      if (src) card.appendChild(h('div', { class: 'ic-src', text: 'Kaynak: ' + src }));
+      if (src) card.appendChild(h('div', { class: 'ic-src', text: t('c.source', { s: src }) }));
       card.hidden = false;
       // konum: noktanın üstünde, kutu içinde
       var br = box.getBoundingClientRect(), r = btn.getBoundingClientRect();
@@ -116,9 +111,9 @@
   function dotLabel(d) {
     var bits = [d.label || ''];
     if (d.year !== null && d.year !== undefined) bits.push(fmtYear(d.year, d.approx));
-    if (d.share !== null && d.share !== undefined) bits.push(fmtShare(d.share) + ' pay');
-    if (d.isPlayer) bits.push('senin cevabın');
-    if (d.isBest) bits.push('hedef');
+    if (d.share !== null && d.share !== undefined) bits.push(fmtShare(d.share) + t('c.shareWord'));
+    if (d.isPlayer) bits.push(t('c.youLower'));
+    if (d.isBest) bits.push(t('c.targetLower'));
     return bits.join(', ');
   }
 
@@ -134,7 +129,7 @@
   function renderTime(box, d) {
     var all = (d.dots || []).filter(function (x) { return x && x.year !== null && x.year !== undefined && x.year !== ''; });
     var noYear = (d.dots || []).length - all.length;
-    if (!all.length) { box.appendChild(h('p', { class: 'ch-empty', text: 'Bu soruda gösterilecek yıl verisi yok.' })); return; }
+    if (!all.length) { box.appendChild(h('p', { class: 'ch-empty', text: t('c.noYears') })); return; }
     var dots = sample(all, function (x) { return +x.year; });
     var W = chartW(box), PADX = 18, stepY = 12;
 
@@ -218,12 +213,12 @@
       return bottom + 18;
     }
     var topY = AXB + 6 + (maxLvl + 1) * stepY + 14;
-    placed.forEach(function (p) { if (p.d.isPlayer) topY = Math.max(topY, flag(p, 'flag--you', 'Sen · ' + fmtYear(p.d.year, p.d.approx))); });
-    placed.forEach(function (p) { if (p.d.isBest && !p.d.isPlayer) topY = Math.max(topY, flag(p, 'flag--best', 'Hedef · ' + fmtYear(p.d.year, p.d.approx))); });
+    placed.forEach(function (p) { if (p.d.isPlayer) topY = Math.max(topY, flag(p, 'flag--you', t('c.youShort') + ' · ' + fmtYear(p.d.year, p.d.approx))); });
+    placed.forEach(function (p) { if (p.d.isBest && !p.d.isPlayer) topY = Math.max(topY, flag(p, 'flag--best', t('c.target') + ' · ' + fmtYear(p.d.year, p.d.approx))); });
     stage.style.height = Math.max(70, topY) + 'px';
-    var dir = d.modeId === 'yeni' ? 'daha yeni →' : '← daha eski';
+    var dir = d.modeId === 'yeni' ? t('c.newer') : t('c.older');
     box.appendChild(h('div', { class: 'ch-head' }, [
-      h('span', { class: 'over', text: 'Zaman şeridi' }),
+      h('span', { class: 'over', text: t('c.time') }),
       h('span', { class: 'ch-dir', text: dir }),
       h('span', { class: 'ch-note', text: noteText(d, dots.length, all.length, noYear) })
     ]));
@@ -234,15 +229,15 @@
 
   function noteText(d, shown, total, noYear) {
     var bits = [];
-    if (shown < total || (d.poolSize && shown < d.poolSize)) bits.push('grafikte ' + shown);
-    if (noYear) bits.push(noYear + ' yılsız');
+    if (shown < total || (d.poolSize && shown < d.poolSize)) bits.push(t('c.shown', { n: shown }));
+    if (noYear) bits.push(t('c.noYearN', { n: noYear }));
     return bits.join(' · ');
   }
 
   /* ================= PAY LİSTESİ ================= */
   function renderPop(box, d) {
     var all = (d.dots || []).filter(Boolean);
-    if (!all.length) { box.appendChild(h('p', { class: 'ch-empty', text: 'Bu soruda gösterilecek pay verisi yok.' })); return; }
+    if (!all.length) { box.appendChild(h('p', { class: 'ch-empty', text: t('c.noShares') })); return; }
     var listed = all.filter(function (x) { return x.share !== null && x.share !== undefined; }).sort(function (a, b) { return b.share - a.share; });
     var unlisted = all.filter(function (x) { return x.share === null || x.share === undefined; });
     var MAXR = 7, rows = listed.slice(0, MAXR), gapAfter = false;
@@ -253,7 +248,7 @@
     var maxS = listed.length ? listed[0].share : 1;
 
     box.appendChild(h('div', { class: 'ch-head' }, [
-      h('span', { class: 'over', text: d.modeId === 'nadir' ? 'Pay sıralaması · en az yazılan kazanır' : 'Pay sıralaması' }),
+      h('span', { class: 'over', text: t(d.modeId === 'nadir' ? 'c.rankRare' : 'c.rank') }),
       h('span', { class: 'ch-note', text: noteText(d, rows.length, all.length, 0) })
     ]));
     var list = h('div', { class: 'ch ch-pop', role: 'list' });
@@ -269,8 +264,8 @@
         h('span', { class: 'pr-rank', text: on ? '#' + (rank + 1) : '—' }),
         h('span', { class: 'pr-name' }, [
           h('span', { class: 'pr-label', text: x.label || '' }),
-          x.isPlayer ? h('span', { class: 'tag tag--you', text: 'Sen' }) : null,
-          x.isBest ? h('span', { class: 'tag tag--best', text: '★ Hedef' }) : null
+          x.isPlayer ? h('span', { class: 'tag tag--you', text: t('c.youShort') }) : null,
+          x.isBest ? h('span', { class: 'tag tag--best', text: '★ ' + t('c.target') }) : null
         ]),
         h('span', { class: 'pr-bar' + (on ? '' : ' pr-bar--none') }, on ? [h('i', { style: 'width:' + w + '%' })] : []),
         h('span', { class: 'pr-val', text: on ? fmtShare(x.share) : '' })
@@ -288,7 +283,7 @@
   function renderCombo(box, d) {
     var all = (d.dots || []).filter(function (x) { return x && x.year !== null && x.year !== undefined; });
     var noYear = (d.dots || []).length - all.length;
-    if (!all.length) { box.appendChild(h('p', { class: 'ch-empty', text: 'Bu soruda gösterilecek iki eksenli veri yok.' })); return; }
+    if (!all.length) { box.appendChild(h('p', { class: 'ch-empty', text: t('c.noBoth') })); return; }
     var dots = sample(all, function (x) { return +x.year; });
     var W = chartW(box), H = W < 420 ? 220 : 190, P = 16;
     // yüzdelik eksenler: x = yıl sırası (eski → yeni), y = pay sırası (yaygın üstte; listede olmayan en altta)
@@ -307,10 +302,10 @@
       var on = d.modeId === q[0];
       map.appendChild(h('span', { class: 'quad ' + q[1] + (on ? ' on' : ''), style: 'color:var(--mode-' + q[0] + ')', text: ui.parts.rose.byId[q[0]].name }));
     });
-    map.appendChild(h('span', { class: 'axl axl-x0', text: '← eski' }));
-    map.appendChild(h('span', { class: 'axl axl-x1', text: 'yeni →' }));
-    map.appendChild(h('span', { class: 'axl axl-y0', text: '↑ yaygın' }));
-    map.appendChild(h('span', { class: 'axl axl-y1', text: 'nadir ↓' }));
+    map.appendChild(h('span', { class: 'axl axl-x0', text: t('c.axOld') }));
+    map.appendChild(h('span', { class: 'axl axl-x1', text: t('c.axNew') }));
+    map.appendChild(h('span', { class: 'axl axl-y0', text: t('c.axCommon') }));
+    map.appendChild(h('span', { class: 'axl axl-y1', text: t('c.axRare') }));
     var items = [];
     byYear.forEach(function (x, n) {
       var cls = 'dot' + (x.isPlayer ? ' dot--you' : '') + (x.isBest ? ' dot--best' : '');
@@ -321,7 +316,7 @@
       items.push({ el: b, d: x });
     });
     box.appendChild(h('div', { class: 'ch-head' }, [
-      h('span', { class: 'over', text: 'Çapraz harita' }),
+      h('span', { class: 'over', text: t('c.map') }),
       h('span', { class: 'ch-note', text: noteText(d, dots.length, all.length, noYear) })
     ]));
     box.appendChild(map);

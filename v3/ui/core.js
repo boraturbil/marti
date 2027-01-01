@@ -34,7 +34,9 @@
     return el;
   }
   function clear(el) { while (el && el.firstChild) el.removeChild(el.firstChild); return el; }
-  function upper(s) { return String(s == null ? '' : s).toLocaleUpperCase('tr-TR'); }
+  function upper(s) { return P.upper(s); }
+  // baş harfi büyük, gerisi küçük: KEŞİF -> Keşif, DISCOVERY -> Discovery
+  function cap(s) { s = String(s || ''); return P.upper(s.charAt(0)) + P.lower(s.slice(1)); }
   function kbd(label) { return h('kbd', { text: label }); }
   function cfg() { return P.config || {}; }
   function modeInfo(id) {
@@ -51,11 +53,10 @@
     try { return global.matchMedia && global.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; }
   }
 
-  var TIER_LABELS = { tam: 'TAM İSABET', cokyakin: 'ÇOK YAKIN', yakin: 'YAKIN', uzak: 'UZAK', zayif: 'ZAYIF', pas: 'PAS', sure: 'SÜRE DOLDU' };
   function tierLabel(id) {
     var m = cfg().TIER_MAP;
     if (m && m[id] && m[id].label) return m[id].label;
-    return TIER_LABELS[id] || upper(id || '');
+    return P.strings[P.lang]['tier.' + id] || upper(id || '');
   }
 
   /* ---------- ekran yönetimi ---------- */
@@ -63,7 +64,7 @@
     name: 'gorsel',
     parts: {},
     util: {
-      h: h, append: append, clear: clear, upper: upper, kbd: kbd, cfg: cfg,
+      h: h, append: append, clear: clear, upper: upper, cap: cap, kbd: kbd, cfg: cfg,
       modeInfo: modeInfo, act: act, reducedMotion: reducedMotion, tierLabel: tierLabel
     },
     root: null,
@@ -138,7 +139,7 @@
 
   /* Pay biçimi (kullanıcı kuralı 2026-11-29, tüm oyun): yanındaki değerle aynı görünecekse
      ekstra basamak eklenir (en çok 3); sıfır olmayan değer asla "%0" görünmez. */
-  function shareStr(n, d) { var s = d > 0 ? n.toFixed(d).replace(/.?0+$/, '') : String(Math.round(n)); return '%' + s.replace('.', ','); }
+  function shareStr(n, d) { var s = d > 0 ? n.toFixed(d).replace(/.?0+$/, '') : String(Math.round(n)); return P.lang === 'en' ? s + '%' : '%' + s.replace('.', ','); }
   function shareDigits(n) {
     if (!(n > 0)) return 0;
     var d = n >= 10 ? 0 : 1;
@@ -170,7 +171,7 @@
     }
     return nums.map(function (n, i) {
       if (n === null) return '';
-      if (n > 0 && n < 0.001) return '<%0,001';
+      if (n > 0 && n < 0.001) return P.lang === 'en' ? '<0.001%' : '<%0,001';
       return shareStr(n, dig[i]);
     });
   };

@@ -73,8 +73,8 @@
     '–': ['.....', '.....', '.....', '.....', '.....', '#####', '.....', '.....', '.....', '.....']
   };
 
-  function toUpperTR(text) {
-    return String(text == null ? '' : text).toLocaleUpperCase('tr-TR');
+  function toUpper(text) {
+    return root.PUSULLA.upper(text);
   }
 
   function glyphWidth(ch) {
@@ -84,7 +84,7 @@
 
   function measure(text, scale) {
     var s = Math.max(1, Math.round(scale || 1));
-    var str = toUpperTR(text);
+    var str = toUpper(text);
     if (!str.length) return { w: 0, h: 10 * s };
     var w = 0;
     for (var i = 0; i < str.length; i++) {
@@ -95,7 +95,7 @@
   }
 
   function missing(text) {
-    var str = toUpperTR(text);
+    var str = toUpper(text);
     var seen = {};
     var out = [];
     for (var i = 0; i < str.length; i++) {
@@ -112,7 +112,7 @@
     if (!ctx) return;
     opts = opts || {};
     var s = Math.max(1, Math.round(opts.scale || 1));
-    var str = toUpperTR(text);
+    var str = toUpper(text);
     if (!str.length) return;
 
     var m = measure(str, s);

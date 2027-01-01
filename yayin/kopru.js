@@ -43,7 +43,7 @@ if (yerel) {
   };
   // Android geri tuşu = oyundaki Esc; menüde, açık pencere yoksa uygulamayı arkaya alır.
   App.addListener('backButton', () => {
-    if (location.pathname.endsWith('gizlilik.html')) { location.replace('index.html'); return; }
+    if (/(gizlilik|privacy)\.html$/.test(location.pathname)) { location.replace('index.html'); return; }
     const pencere = document.querySelector('.story-ov, .ov-back:not([hidden])');
     if (document.body.dataset.phase === 'menu' && !pencere) { App.minimizeApp(); return; }
     (document.activeElement || document.body).dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', code: 'Escape', bubbles: true, cancelable: true }));
@@ -56,5 +56,5 @@ if (yerel) {
   const kapat = () => SplashScreen.hide({ fadeOutDuration: 250 }).catch(() => {});
   if (document.readyState === 'complete') setTimeout(kapat, 150); else window.addEventListener('load', () => setTimeout(kapat, 150));
 } else if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then((r) => r.active.postMessage({ dil: window.PUSULLA.lang })).catch(() => {}));
 }

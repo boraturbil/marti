@@ -5,7 +5,7 @@
   'use strict';
   var ui = global.PUSULLA && global.PUSULLA.ui;
   if (!ui) return;
-  var U = ui.util, h = U.h;
+  var U = ui.util, tx = global.PUSULLA.t, h = U.h;
 
   var ORDER = ['tam', 'cokyakin', 'yakin', 'uzak', 'zayif'];
   var POINTS = { tam: 100, cokyakin: 70, yakin: 50, uzak: 30, zayif: 10 };
@@ -74,10 +74,10 @@
     U.clear(box);
     var kind = d.kind || 'pop';
     var head = h('div', { class: 'ch-head' }, [
-      h('span', { class: 'over', text: 'Her katmandan bir örnek' })
+      h('span', { class: 'over', text: tx('t.head') })
     ]);
     box.appendChild(head);
-    var tbl = h('div', { class: 'tex', role: 'table', 'aria-label': 'Katman başına örnek cevaplar' });
+    var tbl = h('div', { class: 'tex', role: 'table', 'aria-label': tx('t.aria') });
     var shTxt = U.fmtShares(list.map(function (it) { return it.ex ? it.ex.share : null; }));
     list.forEach(function (it, li) {
       var ex = it.ex, t = it.tier;
@@ -91,7 +91,7 @@
         h('span', { class: 'tex-pts', text: '+' + tierPoints(t) }),
         h('span', { class: 'tex-ans' }, ex ? [
           h('b', { text: ex.label || '' })
-        ] : [h('em', { text: 'bu katmanda cevap yok' })]),
+        ] : [h('em', { text: tx('t.empty') })]),
         h('span', { class: 'tex-meta', text: meta.join(' · ') })
       ]));
     });
@@ -130,7 +130,7 @@
     var roads = (sc && sc.walker && (sc.walker.ROADS || sc.walker.roads)) || {};
     var rp = roads[theme] || roads.bogaz || ['#5a4a6e', '#7d6b94', '#392c4a'];
     footer.style.setProperty('--rd', rp[0]); footer.style.setProperty('--rl', rp[1]); footer.style.setProperty('--rk', rp[2]);
-    var bar = h('div', { class: 'tl', role: 'img', 'aria-label': 'Dönem zaman çizelgesi: ' + marks.map(function (m) { return m.label + ' ' + fy(m.y, m.approx); }).join(', ') });
+    var bar = h('div', { class: 'tl', role: 'img', 'aria-label': tx('t.timeline', { list: marks.map(function (m) { return m.label + ' ' + fy(m.y, m.approx); }).join(', ') }) });
     SEGS.forEach(function (s, i) {
       bar.appendChild(h('span', { class: 'tl-seg' + (i === curIdx ? ' is-cur' : ''), style: 'left:' + (i * 10) + '%;width:10%' }));
       if (i > 0) bar.appendChild(h('span', { class: 'tl-yr', style: 'left:' + (i * 10) + '%', text: fy(s[2]) }));

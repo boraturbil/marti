@@ -183,7 +183,7 @@
     try { document.body && (document.body.dataset.sound = cfg.on ? 'on' : 'off'); } catch (e) {}
     try {
       var bs = document.querySelectorAll('[data-snd]');
-      for (var i = 0; i < bs.length; i++) bs[i].textContent = cfg.on ? 'Ses: açık' : 'Ses: kapalı';
+      for (var i = 0; i < bs.length; i++) bs[i].textContent = P.t(cfg.on ? 'sound.on' : 'sound.off');
     } catch (e) {}
   }
   P.sound = {

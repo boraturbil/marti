@@ -9,6 +9,7 @@
   'use strict';
   var P = global.PUSULLA, ui = P && P.ui;
   if (!ui) return;
+  var t = P.t || require('../i18n.js').t;
   var U = ui.util, h = U.h;
 
   function msLeft(now) {
@@ -23,7 +24,7 @@
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function fmt(ms) { var p = parts(ms); return pad(p[0]) + ':' + pad(p[1]) + ':' + pad(p[2]); }
   // ekran okuyucu için: "5 saat 59 dakika" (saniyeyi okutmaz)
-  function spoken(ms) { var p = parts(ms); return (p[0] ? p[0] + ' saat ' : '') + p[1] + ' dakika'; }
+  function spoken(ms) { var p = parts(ms); return (p[0] ? t('cd.hours', { n: p[0] }) : '') + t('cd.minutes', { n: p[1] }); }
 
   var subs = [], timer = 0, dayKey = null;
   function today() { try { return P.daily && P.daily.getTodayKey ? P.daily.getTodayKey() : new Date().toDateString(); } catch (e) { return ''; } }
@@ -54,7 +55,7 @@
   function tiles(opts) {
     opts = opts || {};
     var box = h('span', { class: 'cd-tiles' + (opts.cls ? ' ' + opts.cls : ''), role: 'timer', 'aria-live': 'off' });
-    var cells = [], units = ['sa', 'dk', 'sn'];
+    var cells = [], units = [t('cd.h'), t('cd.m'), t('cd.s')];
     units.forEach(function (u, i) {
       var a = h('i', { text: '0' }), b = h('i', { text: '0' });
       cells.push([a, b]);
@@ -67,7 +68,7 @@
         if (cells[i][0].textContent !== s.charAt(0)) cells[i][0].textContent = s.charAt(0);
         if (cells[i][1].textContent !== s.charAt(1)) { cells[i][1].textContent = s.charAt(1); flip(cells[i][1]); }
       }
-      box.setAttribute('aria-label', 'Yeni oyuna ' + spoken(ms));
+      box.setAttribute('aria-label', t('cd.toNew', { t: spoken(ms) }));
     }, box);
     return box;
   }
