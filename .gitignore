@@ -20,3 +20,10 @@ mobil/anahtar*
 magaza/gorsel/**/*.jpg
 mobil/android/.kotlin/
 mobil/ios/App/CapApp-SPM/symlinks/
+
+# gizli anahtarlar: yalnızca boş örnek dosya depoya girer
+.env
+.env.*
+!.env.example
+*.p8
+*.p12

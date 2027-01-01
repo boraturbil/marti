@@ -1,7 +1,9 @@
 'use strict';
-// ElevenLabs SFX + music for the paper diorama style. Reads ELEVENLABS_API_KEY from env (never printed).
+// ElevenLabs SFX + music for the paper diorama style. Reads ELEVENLABS_API_KEY from env or the repo root .env (never printed).
 // node tools/gen_audio.js <rawDir> [name ...]   -> raw mp3 per item; existing files are skipped
 const fs = require('fs'), path = require('path');
+const ENV = path.join(__dirname, '../../.env'); // not in git; see .env.example
+if (fs.existsSync(ENV)) process.loadEnvFile(ENV);
 const KEY = process.env.ELEVENLABS_API_KEY;
 const raw = process.argv[2], only = process.argv.slice(3);
 const P = ' Real handmade paper and cardboard foley, close mic, dry, clean, no voice, no music.';
